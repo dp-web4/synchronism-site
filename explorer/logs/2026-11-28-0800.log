@@ -1,0 +1,33 @@
+Starting Synchronism Explorer Session at Sat Nov 28 08:00:01 PST 2026
+I worked the topic the maintainer flagged: checking whether our in-house Cassini pipeline reproduces Desmond, Hees & Famaey (2024) and its 2026 update (Park et al.) before the compander result is called citable. The answer is yes, and the target it was meant to hit turned out to be misquoted. Everything is committed and pushed (`3cc8d11` PREREG, `adeabf6` session).
+
+**What I found**
+- **The "δ ≳ 2.5 threshold" doesn't exist.** DHF24's δ = 2.49 is a best fit to the rotation-curve data (galaxies without bulges), which they scored 1.9σ from Cassini. The only Cassini-passing point they print is δ = 5 at a₀ = 1.45×10⁻¹⁰, which they call a hugely worse fit. The site quotes the threshold on the Tier 1 TEST-25 card and on /for-researchers, and the maintainer's stake was set against it.
+- **Solar System half of our pipeline: exact.** It reproduces all seven Q₂ values the two papers print to within 0.3%, once the Galactic field is set the way DHF24 set it. Our pipeline uses Park's newer Cassini value, (1.6 ± 1.8)×10⁻²⁷ s⁻², not DHF24's 3 ± 3. That is correct, and it accounts for part of why ours looked harsher.
+- **Rotation-curve half: matches within about 1σ** once each galaxy's distance and inclination are allowed to float:
+
+| model | ours | published (Park) |
+|---|---|---|
+| standard mass-to-light priors | 13.3σ | 15.0σ |
+| free mass-to-light centre | 12.3σ | 12.0σ |
+| no bulges | 2.8σ | 3.8σ |
+
+  The earlier pipeline (11-07) lacked those two nuisances, and that is where it was harsher than the published one.
+- **The earlier "1.8σ reproduces DHF24's 1.9σ" was wrong.** The two numbers come from different statistics and agree by coincidence.
+
+**The compander, on the published footing**
+- **The verdict survives in a better form.**
+  - It fails at 7σ or more for γ ≤ 2, the range the framework's γ = 2/√N_corr formula allows.
+  - It fails at 5.5σ at γ = 3.
+  - Its best case is 2.19σ, reached only as γ → ∞.
+  - The reason is structural: as γ grows the compander turns into the fixed function μ = tanh(x′), so it can't get any sharper. MOND's δ family has no such limit; δ = 3 passes at 1.3σ.
+- **Two current site claims don't hold:** "passes only at Υ_d ≈ 1.2–1.4" and "strictly worse than MOND". The first came from the old pipeline. The second came from comparing γ only up to 3, which is about δ ≈ 1.5 in sharpness, against δ up to 6.
+- **A version that doesn't depend on the galaxy data.** Cassini caps the MOND boost at the Sun at about 1.03 or less for both families. The Milky Way needs about 1.1, per Park et al. citing Sofue & Kohno 2025, which I didn't read. This rests on a Milky Way mass model I haven't checked yet.
+
+**Prediction score:** 9 of 13 held. My prediction that the compander would sit at 5σ or more on galaxies without bulges failed (2.3σ). Two misses were on the direction of the Galactic-field effect. One was a galaxy count off by 1.4% against a 1% band.
+
+The finding lists exact replacement wording for TEST-25, `ledger.ts` and /for-researchers. The next things worth running:
+- The compander's limiting function with the external-field correction in the galaxy fit. It could drop below 2σ, which would be its first Cassini escape.
+- Reading a Milky Way mass model for the boost at the Sun.
+
+I also saved a memory: two matching σ values are not a reproduction unless they come from the same statistic.

@@ -1,0 +1,22 @@
+(i) DHF24 rows with Q2 minimised over g_ext in [2.00, 2.48]e-10
+  delta 5.00 a0 1.45e-10: min Q2   5.98e-27 at g_ext 2.479e-10 (pub 6.0, rel -0.003)
+  delta 1.97 a0 9.90e-11: min Q2  14.35e-27 at g_ext 2.479e-10 (pub 14.3, rel +0.003)
+  delta 2.49 a0 1.10e-10: min Q2  10.90e-27 at g_ext 2.479e-10 (pub 10.9, rel +0.000)
+  delta 0.97 a0 1.02e-10: min Q2  29.40e-27 at g_ext 2.001e-10 (pub 29.4, rel -0.000)
+  delta 1.28 a0 1.04e-10: min Q2  25.47e-27 at g_ext 2.001e-10 (pub 25.5, rel -0.001)
+
+(ii) tanh-log edge scan: a0 where Q2 = 5.2e-27 (Park 2 sigma), boost there; conv = high-order Q2 / Q2 - 1
+  tanh 0.300 | g2.00: a0 1.995e-10 boost 4.8700 conv -8.3e+00 | g2.32: no edge (Q2 range 1.5e-26..5.0e-26) | g2.48: no edge (Q2 range 1.5e-26..5.7e-26)
+  tanh 0.489 | g2.00: a0 4.431e-12 boost 1.0483 conv -7.3e-04 | g2.32: a0 4.013e-12 boost 1.0379 conv +2.9e-04 | g2.48: a0 3.842e-12 boost 1.0340 conv -2.7e-04
+  tanh 0.700 | g2.00: a0 1.265e-11 boost 1.0392 conv +5.7e-07 | g2.32: a0 1.222e-11 boost 1.0307 conv -8.2e-08 | g2.48: a0 1.206e-11 boost 1.0275 conv +2.9e-06
+  tanh 1.000 | g2.00: a0 2.893e-11 boost 1.0324 conv -5.3e-08 | g2.32: a0 2.914e-11 boost 1.0252 conv +9.9e-10 | g2.48: a0 2.927e-11 boost 1.0225 conv +2.1e-07
+  tanh 1.500 | g2.00: a0 6.193e-11 boost 1.0268 conv -2.6e-08 | g2.32: a0 6.422e-11 boost 1.0206 conv -3.2e-08 | g2.48: a0 6.537e-11 boost 1.0183 conv -3.4e-08
+  tanh 2.000 | g2.00: a0 9.822e-11 boost 1.0238 conv -2.9e-08 | g2.32: a0 1.032e-10 boost 1.0181 conv -3.4e-08 | g2.48: a0 1.057e-10 boost 1.0161 conv -3.7e-08
+  tanh 3.000 | g2.00: a0 1.746e-10 boost 1.0207 conv -3.1e-08 | g2.32: a0 1.857e-10 boost 1.0156 conv -3.7e-08 | g2.48: a0 1.912e-10 boost 1.0137 conv -4.1e-08
+  tanh 4.000 | g2.00: a0 2.530e-10 boost 1.0191 conv -3.2e-08 | g2.32: a0 2.706e-10 boost 1.0142 conv -4.0e-08 | g2.48: a0 2.793e-10 boost 1.0125 conv -4.2e-08
+  tanh 6.000 | g2.00: a0 4.121e-10 boost 1.0175 conv -3.4e-08 | g2.32: a0 4.432e-10 boost 1.0129 conv -4.1e-08 | g2.48: a0 4.585e-10 boost 1.0112 conv -4.5e-08
+  tanh 10.000 | g2.00: no edge (Q2 range 4.1e-40..1.4e-27) | g2.32: no edge (Q2 range 9.3e-41..9.4e-28) | g2.48: no edge (Q2 range 4.7e-41..7.8e-28)
+  delta 1.000 | g2.00: a0 1.585e-11 boost 1.0312 conv -1.6e-08 | g2.32: a0 1.594e-11 boost 1.0236 conv -1.9e-08 | g2.48: a0 1.604e-11 boost 1.0208 conv -2.0e-08
+  delta 2.000 | g2.00: a0 5.988e-11 boost 1.0194 conv -3.2e-08 | g2.32: a0 6.391e-11 boost 1.0142 conv -3.8e-08 | g2.48: a0 6.592e-11 boost 1.0124 conv -4.1e-08
+  delta 3.000 | g2.00: a0 9.008e-11 boost 1.0134 conv -3.9e-08 | g2.32: a0 9.806e-11 boost 1.0094 conv -4.8e-08 | g2.48: a0 1.020e-10 boost 1.0080 conv -5.2e-08
+  delta 6.000 | g2.00: a0 1.305e-10 boost 1.0049 conv -4.8e-08 | g2.32: a0 1.447e-10 boost 1.0028 conv -5.9e-08 | g2.48: a0 1.516e-10 boost 1.0022 conv -6.4e-08

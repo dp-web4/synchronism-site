@@ -1,0 +1,6 @@
+B1 sample: 2700 points, 149 galaxies, 31 with bulge (DHF24: 2696/147/31)
+delta 2.5      a0 9.5293e-11 mu_d 0.798 m2lnL  -6821.44 | Q2   7.21 sigQ2 full 0.62 (cond 0.61) @g2.48 | Park  2.95σ | boost@2.32 1.0215
+delta 3.0      a0 9.5626e-11 mu_d 0.816 m2lnL  -6814.77 | Q2   4.07 sigQ2 full 0.44 (cond 0.44) @g2.48 | Park  1.33σ | boost@2.32 1.0081
+tanh 6         a0 5.5339e-10 mu_d 0.783 m2lnL  -6822.85 | Q2   8.96 sigQ2 full 0.71 (cond 0.70) @g2.48 | Park  3.80σ | boost@2.32 1.0304
+tanh 10        a0 9.2761e-10 mu_d 0.791 m2lnL  -6822.51 | Q2   7.63 sigQ2 full 0.66 (cond 0.65) @g2.48 | Park  3.15σ | boost@2.32 1.0233
+tanh limit     a0 9.3616e-11 mu_d 0.801 m2lnL  -6821.04 | Q2   5.73 sigQ2 full 0.57 (cond 0.56) @g2.48 | Park  2.19σ | boost@2.32 1.0142

@@ -1,0 +1,17 @@
+B1 sample: 2700 points, 149 galaxies, 31 with bulge (DHF24: 2696/147/31)
+arm nob: 118 galaxies
+  d(-2lnL)   +63.4  delta  1.00 | a0 8.248e-11 a0/shape 8.248e-11 sint 0.0422 mu 0.627 m2lnL   -6759.8 | Q2  26.25±0.48 @g2.00 Park 13.24σ | boost@2.32 1.2977
+  d(-2lnL)   +13.0  delta  1.50 | a0 9.186e-11 a0/shape 6.124e-11 sint 0.0406 mu 0.717 m2lnL   -6810.2 | Q2  19.71±0.66 @g2.00 Park  9.44σ | boost@2.32 1.1226
+  d(-2lnL)    +0.0  delta  2.00 | a0 9.438e-11 a0/shape 4.719e-11 sint 0.0402 mu 0.768 m2lnL   -6823.2 | Q2  12.59±0.78 @g2.48 Park  5.61σ | boost@2.32 1.0522
+  d(-2lnL)    +1.8  delta  2.50 | a0 9.523e-11 a0/shape 3.809e-11 sint 0.0402 mu 0.798 m2lnL   -6821.4 | Q2   7.20±0.61 @g2.48 Park  2.94σ | boost@2.32 1.0214
+  d(-2lnL)    +8.4  delta  3.00 | a0 9.563e-11 a0/shape 3.188e-11 sint 0.0405 mu 0.816 m2lnL   -6814.8 | Q2   4.07±0.44 @g2.48 Park  1.33σ | boost@2.32 1.0081
+  d(-2lnL)   +23.5  delta  4.00 | a0 9.609e-11 a0/shape 2.402e-11 sint 0.0410 mu 0.836 m2lnL   -6799.7 | Q2   1.46±0.20 @g2.48 Park -0.08σ | boost@2.32 1.0007
+  d(-2lnL)   +44.0  delta  6.00 | a0 9.661e-11 a0/shape 1.610e-11 sint 0.0417 mu 0.850 m2lnL   -6779.3 | Q2   0.49±0.06 @g2.48 Park -0.61σ | boost@2.32 1.0000
+  d(-2lnL)   +70.0  tanh  0.49 | a0 4.142e-11 a0/shape 8.469e-11 sint 0.0422 mu 0.601 m2lnL   -6752.8 | Q2  25.96±0.49 @g2.00 Park 13.06σ | boost@2.32 1.3750
+  d(-2lnL)   +22.1  tanh  1.00 | a0 8.784e-11 a0/shape 8.784e-11 sint 0.0409 mu 0.694 m2lnL   -6800.7 | Q2  21.17±0.62 @g2.00 Park 10.28σ | boost@2.32 1.1632
+  d(-2lnL)    +9.3  tanh  1.50 | a0 1.338e-10 a0/shape 8.923e-11 sint 0.0405 mu 0.729 m2lnL   -6813.6 | Q2  17.96±0.69 @g2.00 Park  8.49σ | boost@2.32 1.1030
+  d(-2lnL)    +4.3  tanh  2.00 | a0 1.801e-10 a0/shape 9.007e-11 sint 0.0403 mu 0.747 m2lnL   -6818.5 | Q2  15.55±0.82 @g2.48 Park  7.05σ | boost@2.32 1.0758
+  d(-2lnL)    +1.1  tanh  3.00 | a0 2.732e-10 a0/shape 9.107e-11 sint 0.0402 mu 0.765 m2lnL   -6821.8 | Q2  12.31±0.78 @g2.48 Park  5.47σ | boost@2.32 1.0513
+  d(-2lnL)    +0.2  tanh  4.00 | a0 3.665e-10 a0/shape 9.162e-11 sint 0.0402 mu 0.774 m2lnL   -6822.6 | Q2  10.64±0.74 @g2.48 Park  4.64σ | boost@2.32 1.0403
+  d(-2lnL)    +0.0  tanh  6.00 | a0 5.534e-10 a0/shape 9.223e-11 sint 0.0402 mu 0.783 m2lnL   -6822.8 | Q2   8.96±0.70 @g2.48 Park  3.81σ | boost@2.32 1.0304
+  d(-2lnL)    +0.3  tanh 10.00 | a0 9.277e-10 a0/shape 9.277e-11 sint 0.0402 mu 0.791 m2lnL   -6822.5 | Q2   7.63±0.65 @g2.48 Park  3.15σ | boost@2.32 1.0233

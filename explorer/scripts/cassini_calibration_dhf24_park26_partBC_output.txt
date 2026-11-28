@@ -1,0 +1,10 @@
+B1 sample: 2700 points, 149 galaxies, 31 with bulge (DHF24: 2696/147/31)
+--- Part B (delta family) ---
+B2 noBulge freehyper +D,i          shape 2.133±0.219 a0 9.4689e-11 (±2.8e-12) sint 0.0402 mu_d 0.777 m2lnL -6823.6 | Q2  10.88±2.74e-27 @g2.48 | Park  2.83σ  DHF  1.94σ  [228 ev, 12s]
+B2v noBulge freehyper no D,i       shape 1.375±0.114 a0 8.0805e-11 (±2.6e-12) sint 0.0651 mu_d 0.808 m2lnL -6093.1 | Q2  19.11±1.61e-27 @g2.00 | Park  7.25σ  DHF  4.73σ  [289 ev, 13s]
+B4 all fiducial +D,i               shape 1.074±0.068 a0 1.0166e-10 (±1.5e-12) sint 0.0347 m2lnL -12204.1 | Q2  28.02±0.83e-27 @g2.00 | Park 13.33σ  DHF  8.04σ  [118 ev, 21s]
+B5 all freehyper +D,i              shape 1.316±0.032 a0 1.0131e-10 (±1.1e-12) sint 0.0336 mu_d 0.675 mu_b 0.579 m2lnL -12307.8 | Q2  24.47±0.46e-27 @g2.00 | Park 12.30σ  DHF  7.07σ  [414 ev, 58s]
+--- Part C (compander tanh-log) ---
+C1 noBulge freehyper +D,i          shape 5.474±4.116 a0 5.0422e-10 (±3.9e-10) sint 0.0402 mu_d 0.782 m2lnL -6822.9 | Q2   9.28±2.84e-27 @g2.48 | Park  2.29σ  DHF  1.52σ  [512 ev, 33s]
+C2 all fiducial +D,i               shape 0.616±0.014 a0 6.2903e-11 (±5.8e-13) sint 0.0346 m2lnL -12195.4 | Q2  27.20±0.43e-27 @g2.00 | Park 13.83σ  DHF  7.98σ  [151 ev, 41s]
+C5 all freehyper +D,i              shape 1.011±0.020 a0 9.8303e-11 (±1.2e-12) sint 0.0337 mu_d 0.687 mu_b 0.564 m2lnL -12297.5 | Q2  23.07±0.53e-27 @g2.00 | Park 11.44σ  DHF  6.59σ  [461 ev, 100s]

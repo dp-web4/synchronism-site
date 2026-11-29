@@ -250,7 +250,7 @@ export default function CoherenceExplorer() {
           <div className="card">
             <label style={{ display: 'block', marginBottom: '0.5rem', fontSize: '0.9rem' }}>
               <strong>&#x03B3;, how wide the switch is</strong> = <span style={{ fontFamily: 'monospace', color: 'var(--color-accent-violet)' }}>{gamma < 0.1 ? gamma.toFixed(3) : gamma.toFixed(2)}</span>
-              {gamma > 0 && <span style={{ color: 'var(--color-text-muted)', fontSize: '0.85em' }}> &middot; 10&ndash;90% width {Math.log10((Math.exp(Math.atanh(0.9) / gamma) - 1) / (Math.exp(Math.atanh(0.1) / gamma) - 1)).toFixed(2)} dex (1 dex = a factor of 10 in density)</span>}
+              {gamma > 0 && <span title="Width of the rise from C = 0.1 to C = 0.9, in decades of density (1 dex = a factor of 10). Above γ ≈ 1 it barely shrinks; more γ mostly moves the rise to lower density." style={{ color: 'var(--color-text-muted)', fontSize: '0.8em' }}> &middot; width {Math.log10((Math.exp(Math.atanh(0.9) / gamma) - 1) / (Math.exp(Math.atanh(0.1) / gamma) - 1)).toFixed(2)} dex</span>}
             </label>
             <input
               type="range" min="0.01" max="4.0" step="0.01" value={gamma}
@@ -304,8 +304,9 @@ export default function CoherenceExplorer() {
               M/L more than twice stellar-population values, MOND&apos;s sharpest tested member does not.
               At the &#x03B3; galaxies prefer the bound fails; and once a<sub>0</sub> is taken from SPARC at each &#x03B3;, no &#x03B3; up to 3 passes Cassini (an earlier scan with a<sub>0</sub> held fixed had &#x03B3; &#x2273; 1.5 passing; corrected 2026-11-06). And the S-shape you see is a property of the log axis: with the density-keyed
               knee at &#x03C1;<sub>crit</sub> = 0.029&middot;V&sup2; (the units hybrid, not the archive&apos;s 0.028&middot;V<sup>0.5</sup>, at which the median is 0.0975 and 45 of 122 galaxies have points above the knee; explorer 2026-11-13), SPARC samples x = &#x03C1;/&#x03C1;<sub>crit</sub> at a median of ~7&times;10<sup>&minus;5</sup>,
-              where C = &#x03B3;x to 1.8% at worst (0.22&times; the data&apos;s precision on C) &mdash; a straight line. Toggle to
-              linear and zoom to x &lt; 10<sup>&minus;3</sup> to see the regime the data occupy at that knee (explorer measurement 2026-09-03). The free density fit puts the knee elsewhere: at 4.4&times;10<sup>&minus;6</sup> M<sub>&#x2609;</sub>/pc&sup3;, below every disc, so its discs sit at x ~ 10&sup3;&ndash;10&#x2075; in the log regime, not the linear one, where C runs about 0.31&ndash;0.49 and &#x03B3; and &#x03C1;<sub>c</sub> are separately identified. (The page opened at &#x03B3; = 0.49 until 2026-11-16; it now opens at a display value of 1.)
+              where C = &#x03B3;x to 1.8% at worst (0.22&times; the data&apos;s precision on C) &mdash; a straight line. This tool
+              cannot show that regime: its log axis stops at x = 10<sup>&minus;3</sup> and on the linear axis x &lt; 10<sup>&minus;3</sup> is 1/20,000 of the width, so
+              read the straight-line statement from the numbers, not the chart (explorer measurement 2026-09-03). The free density fit puts the knee elsewhere: at 4.4&times;10<sup>&minus;6</sup> M<sub>&#x2609;</sub>/pc&sup3;, below every disc, so its discs sit at x ~ 10&sup3;&ndash;10&#x2075; in the log regime, not the linear one, where C runs about 0.31&ndash;0.49 and &#x03B3; and &#x03C1;<sub>c</sub> are separately identified. (The page opened at &#x03B3; = 0.49 until 2026-11-16; it now opens at a display value of 1.)
             </p>
             <p style={{ color: '#fbbf24', fontSize: '0.75rem', marginTop: '0.35rem', borderLeft: '2px solid rgba(245,158,11,0.6)', paddingLeft: '0.5rem' }}>
               <strong>Two models, one curve (added 2026-09-06).</strong> &ldquo;&#x03B3; &#x2248; 0.49 fits SPARC and fails

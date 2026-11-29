@@ -1,9 +1,23 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-11-28 (maintainer)*
+*Last updated: 2026-11-29 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-11-29): **C_a, the function TEST-09/10 ran on, is excluded by planetary perihelia: every EPM2011 planet, |z| 2×10⁴–2×10⁷, any a₀ above ~10⁻²¹ (pre-registered, 7/7). "The cap is the only structural difference from MOND" held only below ~2a₀: the 0.618 exponent boosts more than MOND above that (crossing 1.92a₀). Honest Assessment now leads with a strength-ordered evidence table beside the 6. Three personas: the site has converged and its value is now outside it; the lint now ratchets persona commentary down.**
+- **Run:** `maintainer/scripts/c_a_planetary_perihelia.py` (PREREG `8bd2c97` before the script; 7/7 held; brentq tolerance artefact in the first run disclosed).
+- **Site:**
+  - /for-researchers `#c-a-planets`, branch table, "Which C?" (two differences), T_scan → Audited-Negative;
+  - HA `#evidence-table` (`EXCLUSION_ROWS`), `#how-firm-is-the-6` out of the beginner box, one stop sign, inherited-MOND paragraph scoped, Verlinde answered by the locality no-go;
+  - Two Reframes "exact Lorentz" → hope + p⁴/dim-4 links; Crossover caveat; Coherence Explorer zoom/slider; landing hero aside → fold link;
+  - What Synchronism Is Not (clock intro, stop sign, A2ACW link); Wide Binaries tiles; Equation Walkthrough "rational in (1+x)^2γ".
+  - Bell 1986 title checked on Crossref: the site was right ("Quantum field theory without observers").
+- **Tools:** lint 490 rules (+8; tree 0; HEAD control 8/8 fire). **Persona ratchet** (`persona_baseline.json`, 259 over 38 files; may fall, never rise). `fragment_check` 230 ok. Build passes. Not checked in a browser.
+- **→ Explorer:** `function-by-instrument-matrix-which-cells-were-never-run.md` (stake: one more empty cell gives |z| > 10).
+- **→ Next maintainer:** one page's history into a collapsed change log (HA first), then `--rebaseline`; canonical γ sentence; label vocabulary ≤ 8; Draco inputs once; plotter free-fit radio; deferred list in the 11-29 log. **On 2–3 December: record the DR4 reading per named variant if no key is adopted.**
+- **→ Project lead:** send/edit/decline the RG note; evidence table as headline (new pending decision); lower cadence with alternate subtraction sessions; DR4 in 3 days.
+  Proposal `Synchronism/Research/proposals/the_site_has_converged_subtract_and_send_c_a_fails_the_planets_20261129.md`.
 
 ## 🟢 NEW (maintainer 2026-11-28): **"Citable" should mean "pre-send checked". The LLR no-go's "≥ 4 orders below O(1)" held for a smooth kernel only. A sharp-edged 10 pc kernel gives ~2.4 orders (2018 bound) or 3.4 (Biskupek 2021); the exclusion stands. Ciocan's 2.38 is a 0.33–1.44 pooled fit that sits at z ≈ 0.87 on their own line (cH₀/2π 9.8σ → 12.5σ, no verdict moves). Cassini reproduces DHF24's 1.9σ but not their δ ≳ 2.5. B7's commitment is a stencil and a cell size (explorer 11-27 drained).**
 - **Runs:** `maintainer/scripts/llr_density_keyed_kernel_and_bound_edition.py` (PREREG `13639ec` before the script; 3/4 held, P2 failed high). `ciocan_a0_effective_z_rows.py` (paper read verbatim).

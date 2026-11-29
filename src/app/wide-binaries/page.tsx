@@ -143,15 +143,15 @@ export default function WideBinaries() {
 
         <div className="grid-3" style={{ margin: '1.5rem 0' }}>
           <div className="card" style={{ textAlign: 'center' }}>
-            <div style={{ fontSize: '1.3rem', fontWeight: 700, color: '#38bdf8' }}>Gaia DR3</div>
+            <div style={{ fontSize: '1.3rem', fontWeight: 700, color: '#38bdf8' }}>Gaia DR4</div>
             <div style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
-              Free, publicly available data
+              Released 2 December 2026; published analyses likely take months
             </div>
           </div>
           <div className="card" style={{ textAlign: 'center' }}>
-            <div style={{ fontSize: '1.3rem', fontWeight: 700, color: 'var(--color-accent-violet)' }}>~6 months</div>
+            <div style={{ fontSize: '1.3rem', fontWeight: 700, color: 'var(--color-accent-violet)' }}>Key dated</div>
             <div style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
-              Estimated analysis time
+              Reading key committed before the data (not adopted by the project lead)
             </div>
           </div>
           <div className="card" style={{ textAlign: 'center' }}>

@@ -9,6 +9,7 @@ import PathNav from '@/components/PathNav';
 import RelatedConcepts from '@/components/RelatedConcepts';
 import ValidationBadge from '@/components/ValidationBadge';
 import RefutationLedger from '@/components/RefutationLedger';
+import EvidenceTable from '@/components/EvidenceTable';
 import { TEST25_STATUS_SENTENCE, FRAMEWORK_CONTENT_CRITERION, LENSING_LEG_ASSUMPTION, TEST04A_BADGE, TEST04A_BADGE_LABEL, TEST04A_SIGMA_SENTENCE, PENDING_DECISIONS } from '@/lib/ledger';
 
 // One-sentence translation for readers without the statistics vocabulary.
@@ -118,24 +119,7 @@ export default function HonestAssessment() {
             (MOND is a 40-year-old rival theory that tweaks gravity instead of adding dark matter; &Lambda;CDM is the standard cosmology, dark
             matter plus a cosmological constant.) No prediction that differs from MOND or &Lambda;CDM survived the tests it ran: 6 refutations
             as currently counted, 0 predictions confirmed. <a href="#refutation-ledger" style={{ color: 'var(--color-accent-blue)' }}>Which six?</a>
-            <details style={{ marginTop: '0.3rem', fontSize: '0.82rem' }}>
-              <summary style={{ cursor: 'pointer', color: 'var(--color-text-muted)' }}>How firm is the 6? (for readers checking the bookkeeping)</summary>
-              <span style={{ display: 'block', marginTop: '0.3rem' }}>
-                The number depends on counting rules the project lead has not chosen: 4 to 8 under rules already on file
-                (<a href="#count-rule" style={{ color: 'var(--color-accent-blue)' }}>the rules</a>), and at most 5 of the six are independent.
-                Not all six are decisive tests on outside data. The &gamma;&nbsp;=&nbsp;2 pin (row #3) sits at
-                the threshold once each galaxy counts once instead of each data point, and row #6 is a construction check, not data.
-                Two of them (TEST-09, TEST-10) test one cap (a ceiling on how much extra gravity the formula can add). On
-                rotation curves TEST-09 fires only under the site&apos;s choice of cap; TEST-10 fires under every candidate cap,
-                though at the most permissive one (6.39) its M/L-independent part rests on two gas-dominated galaxies; there the cap is
-                excluded instead by one dwarf spheroidal, Draco (5&ndash;11&sigma; at the heaviest plausible stars under Wolf et al. 2010&apos;s mass estimator with every error source carried, no gas and no rule about light needed; about 12&sigma; on the dispersion error alone under Walker et al. 2009&apos;s smaller estimator). Crater II, which gave 4.2&sigma;, is observed to be disrupting (Limberg et al. 2025: a &asymp;7&sigma; velocity gradient along its tidal debris track), so it is not an equilibrium test (explorer 2026-11-19). Galaxy
-                weak-lensing data exclude the framework&apos;s own cap whichever way light is assumed to bend, and the most permissive cap only if hidden baryons are below about 6&times; the stars and cold gas. Those two share one cause, so no more than
-                five are independent. Under every counting rule on file four of the six stay: row #2 (TEST-10), row #4 (the
-                environment run), row #5 (TEST-25, the Cassini row inherited from MOND) and row #6 (the Bell/CHSH construction
-                check). The other two (row #1 TEST-09, row #3 the &gamma;&nbsp;=&nbsp;2 pin) depend on the rule. Of those four, only row #2 refutes
-                the framework&apos;s own content on outside data; of all six, three do (#1, #2, #3). <em>Criterion, stated once:</em> {FRAMEWORK_CONTENT_CRITERION} The TEST-25 row survives dropping bulge-dominated galaxies too, at 13&ndash;18&sigma;.
-              </span>
-            </details>
+            {' '}<span style={{ fontSize: '0.82rem', color: 'var(--color-text-muted)' }}>(4&ndash;8 depending on counting rules; <a href="#how-firm-is-the-6" style={{ color: 'var(--color-accent-blue)' }}>how firm</a>; <a href="#evidence-table" style={{ color: 'var(--color-accent-blue)' }}>what is excluded, by strength</a>)</span>
           </li>
           <li><strong>Where it fits galaxies, it is MOND in different notation</strong> (MOND = the 40-year-old rival theory that tweaks gravity instead of adding dark matter). Let its dial γ (which sets how wide its S-curve&apos;s rise is) be fitted freely, and the equation lands on MOND&apos;s own formula; set that dial to the value the framework itself chose (γ = 2) and it fails.</li>
           <li><strong>Its two genuinely different claims both failed.</strong> That ceiling on extra gravity (the faintest galaxies need roughly twice what it allows, even after allowing for measurement error and for having checked 153 galaxies) and a switch that turns on with local density instead of acceleration (the data reject that at every turn-on point tried).</li>
@@ -145,7 +129,8 @@ export default function HonestAssessment() {
         </ul>
         <p style={{ margin: '0.75rem 0 0', padding: '0.5rem 0.75rem', background: 'rgba(16,185,129,0.08)', borderRadius: '0.375rem', color: 'var(--color-text-secondary)' }}>
           <strong>On the Beginner Path? You&apos;re done.</strong> This box is the last stop: you now know what was proposed, how it
-          was tested and how it failed. Everything below is the audit trail, written for physicists, and you can leave it.
+          was tested and how it failed. Everything below is the audit trail, written for physicists, and you can leave it. To look up a
+          word later, the <Link href="/glossary" style={{ color: 'var(--color-accent-blue)' }}>Glossary</Link> is a reference, not another step.
         </p>
         <details style={{ marginTop: '0.5rem', fontSize: '0.78rem', color: 'var(--color-text-muted)' }}>
           <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
@@ -161,13 +146,6 @@ export default function HonestAssessment() {
 
 
 
-      <div style={{ maxWidth: '65ch', marginBottom: '1.5rem', padding: '0.7rem 1rem', background: 'rgba(16,185,129,0.07)', border: '1px solid rgba(16,185,129,0.35)', borderRadius: '0.375rem', fontSize: '0.9rem', color: 'var(--color-text-secondary)' }}>
-        <strong style={{ color: '#10b981' }}>New here, or on the Beginner Path?</strong> You can stop here &mdash; the rest of this
-        page is the detailed audit, kept for readers who want the evidence behind the verdict above. The Beginner Path ends
-        here. If you want to look up a word later, the{' '}
-        <Link href="/glossary" style={{ color: 'var(--color-accent-blue)' }}>Glossary</Link>{' '}
-        is a reference, not a sixth step.
-      </div>
 
       <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', maxWidth: '65ch' }}>
         <strong>Who is doing this work.</strong> Every audit, correction and computation on this page was made by AI agents:
@@ -213,6 +191,25 @@ export default function HonestAssessment() {
         </div>
       </div>
 
+      <EvidenceTable />
+            <details id="how-firm-is-the-6" style={{ marginBottom: '1rem', fontSize: '0.82rem', maxWidth: '75ch', color: 'var(--color-text-secondary)', scrollMarginTop: '5rem' }}>
+              <summary style={{ cursor: 'pointer', color: 'var(--color-text-muted)' }}>How firm is the 6? (for readers checking the bookkeeping)</summary>
+              <span style={{ display: 'block', marginTop: '0.3rem' }}>
+                The number depends on counting rules the project lead has not chosen: 4 to 8 under rules already on file
+                (<a href="#count-rule" style={{ color: 'var(--color-accent-blue)' }}>the rules</a>), and at most 5 of the six are independent.
+                Not all six are decisive tests on outside data. The &gamma;&nbsp;=&nbsp;2 pin (row #3) sits at
+                the threshold once each galaxy counts once instead of each data point, and row #6 is a construction check, not data.
+                Two of them (TEST-09, TEST-10) test one cap (a ceiling on how much extra gravity the formula can add). On
+                rotation curves TEST-09 fires only under the site&apos;s choice of cap; TEST-10 fires under every candidate cap,
+                though at the most permissive one (6.39) its M/L-independent part rests on two gas-dominated galaxies; there the cap is
+                excluded instead by one dwarf spheroidal, Draco (5&ndash;11&sigma; at the heaviest plausible stars under Wolf et al. 2010&apos;s mass estimator with every error source carried, no gas and no rule about light needed; about 12&sigma; on the dispersion error alone under Walker et al. 2009&apos;s smaller estimator). Crater II, which gave 4.2&sigma;, is observed to be disrupting (Limberg et al. 2025: a &asymp;7&sigma; velocity gradient along its tidal debris track), so it is not an equilibrium test (explorer 2026-11-19). Galaxy
+                weak-lensing data exclude the framework&apos;s own cap whichever way light is assumed to bend, and the most permissive cap only if hidden baryons are below about 6&times; the stars and cold gas. Those two share one cause, so no more than
+                five are independent. Under every counting rule on file four of the six stay: row #2 (TEST-10), row #4 (the
+                environment run), row #5 (TEST-25, the Cassini row inherited from MOND) and row #6 (the Bell/CHSH construction
+                check). The other two (row #1 TEST-09, row #3 the &gamma;&nbsp;=&nbsp;2 pin) depend on the rule. Of those four, only row #2 refutes
+                the framework&apos;s own content on outside data; of all six, three do (#1, #2, #3). <em>Criterion, stated once:</em> {FRAMEWORK_CONTENT_CRITERION} The TEST-25 row survives dropping bulge-dominated galaxies too, at 13&ndash;18&sigma;.
+              </span>
+            </details>
       <p id="count-rule" style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', background: 'rgba(245,158,11,0.06)', border: '1px solid rgba(245,158,11,0.25)', borderRadius: '0.375rem', padding: '0.5rem 0.75rem', scrollMarginTop: '5rem', marginBottom: '0.75rem' }}>
         <strong>The counting rules on file, and what each does to the 6</strong>. Deltas from the research ledger (2026-10-13, 10-16, 10-18, 10-24):
         &minus;1 if TEST-09 must exclude its threshold at 2&sigma; (the margin is 0.95&sigma; on a paired galaxy bootstrap, ~1.2&sigma; in the 07-18 run; this is a different rule from the zero-tolerance 2&sigma; <em>separation</em> on Tier 1, under which TEST-09 fires at all three ceilings); &minus;1 if the &gamma; = 2 pin is
@@ -463,7 +460,9 @@ export default function HonestAssessment() {
         <p style={{ color: 'var(--color-text-secondary)' }}>
           <strong>(0) The boost-ceiling pair (TEST-09/TEST-10 — executed 2026-07-14/15):</strong> The bounded
           boost C(a) caps gravitational amplification at 1/Ω<sub>m</sub>&nbsp;=&nbsp;3.17 — the framework&apos;s
-          only structural difference from MOND in the galaxy sector. (The one other structural feature anywhere is the
+          structural difference from MOND in the low-acceleration regime, where these tests live. (The other one is its
+          exponent 0.618, which matters above about 2a<sub>0</sub>: there it boosts more than MOND, and planetary perihelia exclude that
+          tail; see <Link href="/for-researchers#c-a-planets" style={{ color: '#f59e0b' }}>For Researchers</Link>.) (The one other structural feature anywhere is the
           dark-energy sign lock: the sector is freezing-class. DESI DR2 leans against freezing, but the family contains
           &Lambda;CDM at &gamma;&nbsp;=&nbsp;&frac12;, so its kill fires only when &Lambda;CDM&apos;s does, and on the local-density
           reading P(k) already pins it to &Lambda;. See{' '}
@@ -2038,7 +2037,7 @@ export default function HonestAssessment() {
           {[
             { name: 'Refracted Gravity (Matsakos & Diaferio 2016)', desc: 'The nearest neighbour, listed first for that reason. Its field equation ∇·[ε(ρ)∇Φ] = 4πGρ, with a density-keyed permittivity, IS the L2 equation this site\'s galaxy tests use — published a decade before this sector rediscovered it. Calibrated on DiskMass discs (Cesare et al. 2020) and on ellipticals (Cesare et al. 2022); its published covariant completion (Sanna, Matsakos & Diaferio 2023) was checked here on 2026-10-22 and, on that check, is not a usable dynamics: its scalar equation is exactly linear (ω = −1 Brans–Dicke with a 2.2 Gpc range, so nothing screens it), giving PPN γ = 0 against Cassini (~4×10⁴σ), Nordtvedt η = 1 against lunar ranging (~2×10³σ), and |Ġ/G| ≥ 0.99 H₀ from its own cosmology (≥ 900σ). Provenance (added 2026-11-10): this is a site computation by the explorer track, not a published PPN analysis, and it contradicts the authors, who present the theory as viable in the Solar System; the weak-field reduction is in the finding (explorer/findings/covariant-refracted-gravity-is-omega-minus-one-brans-dicke-fails-cassini-llr-and-never-reproduces-rg.md in the site repository) and has not been checked by anyone outside this project. Its weak field varies the scalar by ≤ 10⁻⁴ across a galaxy, so it does not reproduce RG\'s permittivity either (explorer 2026-10-22). Until that date this row said the completion was "exactly what this framework lacks"; adopting RG\'s dynamics would import that record. RG\'s elliptical-calibrated knee (0.0083 M☉/pc³) passes the globular-cluster slope test that this framework\'s knees fail. It shares the smoothing-length problem: Matsakos & Diaferio themselves say a density-keyed ε needs a smoothing scale D and postpone it. (Row added 2026-09-19; the table had omitted the one theory the site elsewhere says it rediscovered.)' },
             { name: 'MOND (Milgrom 1983)', desc: 'Began as an empirical μ-function; has had governing equations since AQUAL (Bekenstein & Milgrom 1984, a Lagrangian modified-Poisson theory) and QUMOND (Milgrom 2010). Synchronism\'s compander collapses onto MOND\'s simple μ at free-γ (SPARC RAR, ΔBIC=+7 vs ΔBIC=+184 for γ=2). (Corrected 2026-09-19: this row said "No dynamics, no governing equation" — false for forty years, and contradicted by the correction paragraph directly beneath this table, which cites AQUAL and QUMOND.)' },
-            { name: 'Verlinde Emergent Gravity (2016)', desc: 'Derives MOND-like rotation curves from entropy gradients in the Hubble volume. First lensing test: Brouwer et al. (2017), KiDS+GAMA — consistent. Superseded by Brouwer et al. (2021, KiDS-1000 lensing RAR, A&A 650, A113), which extends the RAR to much lower accelerations and finds a dependence on galaxy type that neither EG nor MOND predicts as formulated. Key question: does C(ρ) reduce to Verlinde in the low-acceleration limit? Not yet shown.' },
+            { name: 'Verlinde Emergent Gravity (2016)', desc: 'Derives MOND-like rotation curves from entropy gradients in the Hubble volume. First lensing test: Brouwer et al. (2017), KiDS+GAMA — consistent. Superseded by Brouwer et al. (2021, KiDS-1000 lensing RAR, A&A 650, A113), which extends the RAR to much lower accelerations and finds a dependence on galaxy type that neither EG nor MOND predicts as formulated. Does C(ρ) reduce to Verlinde in the low-acceleration limit? No, by construction: EG keys on enclosed baryonic mass, a non-local variable, and the locality no-go (earlier on this page) rules out a local-density law reproducing it. The open comparison is only between curves: for a point mass EG gives g = g_B + √(a_M g_B) with a_M = cH₀/6 (form from recall, not re-read), a different interpolating function from the compander at γ = ½ (MOND\'s simple μ); they agree only in the deep limit.' },
             { name: 'Superfluid dark matter (Berezhiani & Khoury 2015)', desc: 'The other major program that reproduces MOND phenomenology: dark matter that condenses into a superfluid inside galaxies, whose phonons mediate a MOND-like force, while behaving as ordinary CDM on cluster and cosmological scales. A hybrid, not a modified-gravity theory — and so an existence proof that "MOND in galaxies, ΛCDM in cosmology" (which is where this framework\'s fitted γ = ½ lands in both sectors) can come from one physical mechanism. No comparison with the compander exists. (Added 2026-09-19.)' },
             { name: 'TeVeS (Bekenstein 2004)', desc: 'Lorentz-covariant scalar-vector-tensor extension of MOND. Has galaxy-rotation and lensing predictions. Failed: requires dark matter for the Bullet Cluster; GW170817 constrains the tensor sector. No longer the benchmark relativistic completion — see AeST below.' },
             { name: 'AeST (Skordis & Złośnik 2021)', desc: 'Aether-scalar-tensor theory — the current benchmark relativistic MOND completion. Reproduces galaxy phenomenology, passes CMB power-spectrum tests where TeVeS failed, and GW speed equals c. Keyed on |∇Φ| — i.e. NON-local in density — which is exactly the escape class the locality no-go on this page identifies: the surviving relativistic MOND theory avoids the local-density trap that kills C(ρ). Caveat: post-2021 stability concerns are under active discussion; cite as "AeST-class," not AeST-final. (Added 2026-07-23 — a simulated-visitor researcher persona (an AI pass, not a human expert) correctly flagged that this table was frozen at TeVeS-2006 while the verdict "0 discriminating tests vs MOND+ΛCDM" was being scored against it.)' },
@@ -2051,7 +2050,7 @@ export default function HonestAssessment() {
           ))}
         </div>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
-          <strong>Current status:</strong> Synchronism&apos;s compander is <em>curve</em>-equivalent to MOND in the galaxy regime (free-γ = 0.49 ≡ MOND at SPARC precision) — not <em>theory</em>-equivalent (see caveat below). Relationship to Verlinde&apos;s entropic gravity is uncharted — whether C(ρ) is a sub-case, extension, or reparametrization of Verlinde in that regime has not been worked out. See <Link href="/galaxy-rotation" style={{ color: 'var(--color-accent-blue)' }}>Galaxy Rotation</Link> for the SPARC result.
+          <strong>Current status:</strong> Synchronism&apos;s compander is <em>curve</em>-equivalent to MOND in the galaxy regime (free-γ = 0.49 ≡ MOND at SPARC precision) — not <em>theory</em>-equivalent (see caveat below). C(ρ) cannot be a sub-case of Verlinde&apos;s entropic gravity: EG&apos;s state variable is enclosed mass, which the locality no-go separates from any local-density law. Only the curve comparison is open (see the Verlinde row above). See <Link href="/galaxy-rotation" style={{ color: 'var(--color-accent-blue)' }}>Galaxy Rotation</Link> for the SPARC result.
         </p>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginTop: '0.5rem' }}>
           <strong>CORRECTED 2026-08-09: this paragraph asserted &ldquo;there is no field equation anywhere in
@@ -2089,9 +2088,13 @@ export default function HonestAssessment() {
         </ul>
         <p id="inherited-mond-problems" style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '0.75rem', scrollMarginTop: '5rem' }}>
           <strong>MOND&apos;s known problems, inherited and made no better.</strong>{' '}
-          In galaxies the framework is MOND&apos;s interpolating function with a cap on the boost. A capped boost is never larger than
-          MOND&apos;s anywhere, so the framework inherits MOND&apos;s standing problem in galaxy clusters (MOND still needs roughly twice the
-          observed baryons there; Sanders 2003, Pointecouteau &amp; Silk 2005) and can only make it worse. The Bullet Cluster&apos;s
+          In galaxies the framework is a MOND-like interpolating function with a cap on the boost. Below about 2a<sub>0</sub> (the deep and
+          transition regimes, where clusters sit) the capped boost is never larger than MOND&apos;s, so the framework inherits MOND&apos;s
+          standing problem in galaxy clusters (MOND still needs roughly twice the observed baryons there; Sanders 2003, Pointecouteau &amp;
+          Silk 2005) and can only make it worse. Above about 2a<sub>0</sub> the order flips: C<sub>a</sub>&apos;s exponent 0.618 makes it
+          return to Newton more slowly than MOND, so it boosts <em>more</em> (1.15 vs 1.09 at 10a<sub>0</sub>), and in the Solar System that
+          slow return is excluded by planetary perihelia by 4&ndash;7 orders of magnitude (see{' '}
+          <Link href="/for-researchers#c-a-planets" style={{ color: 'var(--color-accent-blue)' }}>For Researchers</Link>). The Bullet Cluster&apos;s
           lensing&ndash;gas offset and the CMB peak heights need something that behaves like cold dark matter. The framework&apos;s own
           dark-energy sector already needs cold dark matter put in by hand (2026-09-22), and adding a real halo on top of the galaxy
           boost counts it twice (+0.28 dex on SPARC, explorer 2026-09-22). Which dark-matter story the framework keeps is an open

@@ -24,6 +24,23 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    # Added 2026-11-29 (visitor Passes 2-4; maintainer C_a perihelion run).
+    (r"only structural difference from MOND", "2026-11-29",
+     "C_a also differs by its 0.618 exponent, which boosts more than MOND above ~2 a0 and is excluded by perihelia", 1),
+    (r"A capped boost is never larger than\s+MOND&apos;s anywhere", "2026-11-29",
+     "false above ~2 a0 (C_a 1.15 vs MOND 1.09 at 10 a0); scope it to the deep and transition regimes", 1),
+    (r"the Lorentz transformation is the exact", "2026-11-29",
+     "contradicts the grid's direction-dependent p^4 term and the dim-4 LIV row; a hope, not a result", 1),
+    (r"zoom to x &lt; 10", "2026-11-29",
+     "the Coherence Explorer has no zoom and cannot display x < 1e-3", 1),
+    (r"does C\(ρ\) reduce to Verlinde in the low-acceleration limit\? Not yet shown", "2026-11-29",
+     "answered by the locality no-go: EG keys on enclosed mass", 1),
+    (r"Relationship to Verlinde&apos;s entropic gravity is uncharted", "2026-11-29",
+     "answered by the locality no-go; only the curve comparison is open", 1),
+    (r"g&sup2;\(0\) against photon duration at fixed window", "2026-11-29",
+     "T_scan is closed from both sides (g2(0) and single-photon interference) since 2026-11-22", 1),
+    (r"happen to be assigned &ldquo;1 correlated particle", "2026-11-29",
+     "the gamma = 2 galaxy assignment is disfavoured; lead with 'under the original assignment'", 1),
     # Added 2026-11-28 (visitor Passes 2-4; maintainer LLR kernel run).
     (r"At every (&#x2113;|ℓ) the bound sits at least", "2026-11-28",
      "four orders holds for a smooth kernel only; a top-hat 10 pc kernel gives ~2.4 orders (2018 bound) / 3.4 (2021)"),
@@ -924,6 +941,39 @@ def in_history_details(text, pos):
     return bool(m and HISTORY_SUMMARY.search(m.group(1)))
 
 
+PERSONA_BASELINE = pathlib.Path(__file__).resolve().parent / "persona_baseline.json"
+PERSONA_RE = re.compile(r"persona", re.IGNORECASE)
+
+
+def persona_count(text):
+    """Rendered-ish mentions of 'persona' in a .tsx file: skips // and /* */ comment lines and {/* */} JSX comments."""
+    text = re.sub(r"\{/\*.*?\*/\}", "", text, flags=re.DOTALL)
+    text = re.sub(r"/\*.*?\*/", "", text, flags=re.DOTALL)
+    return sum(len(PERSONA_RE.findall(ln)) for ln in text.split("\n") if not ln.lstrip().startswith("//"))
+
+
+def persona_ratchet(files):
+    """Added 2026-11-29. Visitor Pass 2 (high, asked by passes since 2026-11-24): running text mixes the current claim with
+    commentary about the review loop ('a simulated-visitor persona pointed out ...'). The count may fall, never rise:
+    a page may not carry more mentions than its baseline. Lower the baseline (--rebaseline) after a session removes some.
+    The research-philosophy calibration section is legitimately about the personas; its baseline is simply its count."""
+    import json
+    counts = {str(p.relative_to(ROOT.parent)): persona_count(p.read_text(encoding="utf-8")) for p in files if p.suffix == ".tsx"}
+    counts = {k: v for k, v in counts.items() if v}
+    if "--rebaseline" in sys.argv or not PERSONA_BASELINE.exists():
+        PERSONA_BASELINE.write_text(json.dumps(dict(sorted(counts.items())), indent=1) + "\n")
+        print(f"persona baseline written: {sum(counts.values())} mentions over {len(counts)} files")
+        return 0
+    base = json.loads(PERSONA_BASELINE.read_text())
+    over = 0
+    for k, v in sorted(counts.items()):
+        if v > base.get(k, 0):
+            print(f"{k}: persona mentions {v} > baseline {base.get(k, 0)}\n    -> state the current claim; credit the review loop in the session log, not the page")
+            over += 1
+    print(f"persona ratchet: {sum(counts.values())} mentions (baseline {sum(base.values())})")
+    return over
+
+
 def main():
     hits = 0
     files = sorted(p for p in ROOT.rglob("*") if p.suffix in (".ts", ".tsx"))
@@ -976,6 +1026,7 @@ def main():
                     lineno = text.count("\n", 0, m.start()) + 1
                     print(f"{path.relative_to(ROOT.parent)}:{lineno}: entity not decoded by JSX: {m.group(0)!r}\n    -> use the character or a numeric &#x....; reference")
                     hits += 1
+    hits += persona_ratchet(files)
     print(f"\n{hits} live retired phrase(s) across {len(files)} files, {len(RETIRED) + len(REQUIRES)} rules.")
     return 1 if hits else 0
 

@@ -347,11 +347,17 @@ export default function TwoReframes() {
           construction of their Markov Relevancy Horizon (MRH) in time.
         </p>
         <p>
-          This has a specific consequence for special relativity: the Lorentz transformation is the exact
-          mathematical description of how tick-averaged spatial configurations transform between observers
-          with different velocities &mdash; different temporal integration windows over the same underlying
-          tick sequence. Length contraction and time dilation are not mysterious forces; they are the geometry
-          of how different integration windows reconstruct the same ticks differently.
+          The framework hopes this has a specific consequence for special relativity: that the Lorentz
+          transformation describes how tick-averaged spatial configurations transform between observers with
+          different velocities (different temporal integration windows over the same underlying tick sequence),
+          so that length contraction and time dilation are the geometry of how different integration windows
+          reconstruct the same ticks. That is a hope, not a result. On a grid where signals move one cell per
+          tick, the reconstruction cannot be exactly Lorentzian: the grid&apos;s dispersion picks up a
+          direction-dependent p<sup>4</sup> term (<Link href="/for-researchers#grid-anisotropy" style={{ color: 'var(--color-accent-blue)' }}>For
+          Researchers</Link>), and generic lattice effects at the lowest order sit 15&ndash;27 orders of magnitude
+          above the bounds (<Link href="/for-researchers#dim4-liv" style={{ color: 'var(--color-accent-blue)' }}>dim-4 row</Link>).
+          Hiding the grid&apos;s rest frame from experiments at the 10<sup>&minus;18</sup>&ndash;10<sup>&minus;30</sup> level is
+          an open problem the framework has not solved.
         </p>
         <p>
           The &ldquo;single observer model&rdquo; in Synchronism follows from this: there is one tick

@@ -702,8 +702,9 @@ export default function ParameterDerivations() {
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>Added 2026-07-28 &mdash; flagged missing from this page by a simulated-visitor persona (grad student + researcher)</p>
             <p style={{ color: 'var(--color-text-secondary)' }}>
               <a href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</a> calls
-              the bounded acceleration boost B &#8804; 1/&#x03A9;<sub>m</sub> &#8776; 3.17 &ldquo;the framework&apos;s
-              only structural difference from MOND,&rdquo; and both executed discriminating tests (TEST-09&apos;s
+              the bounded acceleration boost B &#8804; 1/&#x03A9;<sub>m</sub> &#8776; 3.17 the framework&apos;s
+              structural difference from MOND in the low-acceleration regime (C<sub>a</sub>&apos;s 0.618 exponent is a second
+              one, above about 2a<sub>0</sub>, excluded by planetary perihelia), and both executed discriminating tests (TEST-09&apos;s
               BTFR slope, TEST-10&apos;s dwarf DM fractions) are corollaries of this one number. It carries the
               site&apos;s entire discriminating weight and, until today, appeared nowhere in this chain &mdash;
               a parameter-inventory gap, not a derivation.

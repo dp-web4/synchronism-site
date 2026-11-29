@@ -311,4 +311,76 @@ export const PENDING_DECISIONS: PendingDecision[] = [
   { item: 'Whether light follows the same effective potential as matter (the lensing leg depends on it)', routed: '2026-11-10', defaultIfNone: 'Lensing verdicts are printed as conditional', page: '/for-researchers' },
   { item: 'What the landing equation is, and one sentence stating the surviving content', routed: '2026-11-12', defaultIfNone: 'The landing leads with C(ρ) and its by-piece status table', page: '/' },
   { item: 'Which update rule the substrate has (nearest-neighbour is excluded by Bell experiments; a global instantaneous update is the Bohm class), and relabelling row #6', routed: '2026-11-20', defaultIfNone: 'Row #6 stays a construction check, with the data reading printed beside it', page: '/' },
+  { item: 'Whether the strength-ordered evidence table replaces the count of 6 as the headline', routed: '2026-11-29', defaultIfNone: 'The table leads the Honest Assessment ledger; the 6 stays the headline elsewhere', page: '/honest-assessment#evidence-table' },
+];
+
+// 2026-11-29: the evidence table. A graduate-physics simulated-visitor persona found the headline count inverted
+// relative to evidential weight: a ~2σ shape preference and a simulation are inside the 6, while the density law's
+// ΔBIC +2,843, lunar laser ranging and BBN sit outside it. The PENDING_DECISIONS default for the density-law rows is
+// "printed beside the count, not in it"; this table is that, ordered by strength. It does not change
+// REFUTATIONS_EXECUTED. Every number here is already on the page named in `where`; change it there and here together.
+export interface ExclusionRow {
+  what: string;
+  data: string;
+  strength: string;
+  counted: string;
+  where: string;
+}
+export const EXCLUSION_ROWS: ExclusionRow[] = [
+  {
+    what: 'C_a (the function TEST-09/10 ran on) as a universal acceleration law',
+    data: 'Planetary perihelion precessions (EPM2011, six planets)',
+    strength: 'Excluded at |z| 2×10⁴ (Jupiter) to 2×10⁷ (Mars); no a₀ above ~10⁻²¹ m/s² passes. Escape: restrict the law to galaxies, which no document does',
+    counted: 'No (second root under #1–#2)',
+    where: '/for-researchers#c-a-planets',
+  },
+  {
+    what: 'The density-keyed law C(ρ) (the landing equation) on galaxies',
+    data: 'SPARC rotation curves, both laws refit',
+    strength: 'ΔBIC +2,843; galaxy-bootstrap 95% range [2,178, 3,590]; worse in 105 of 122 galaxies',
+    counted: 'No (printed beside the count; project-lead decision)',
+    where: '/galaxy-rotation',
+  },
+  {
+    what: 'The density-keyed law in the Solar neighbourhood',
+    data: 'Lunar laser ranging (Ġ/G); Big Bang nucleosynthesis',
+    strength: 'LLR excludes 68 of 74 grid laws at a 1 pc smoothing length; BBN excludes the archive knee at 17–36σ',
+    counted: 'No (same decision)',
+    where: '/wide-binaries',
+  },
+  {
+    what: 'A local (nearest-neighbour) substrate reproducing quantum correlations',
+    data: 'Bell\'s theorem plus loophole-free Bell experiments (Hensen 2015, Giustina 2015, Shalm 2015)',
+    strength: 'Excluded: S = 2.42 ± 0.20 against the local bound 2 (Hensen); the in-house constructions stay at S ≤ 2',
+    counted: 'Yes (#6, booked as a construction check)',
+    where: '/#bell-and-clock',
+  },
+  {
+    what: 'The compander C_g under a modified-Poisson (QUMOND) completion',
+    data: 'Cassini quadrupole bound + SPARC',
+    strength: '14.5–19.3σ at every γ from 0.3 to 3 with M/L pinned; shared with MOND\'s slowly transitioning functions',
+    counted: 'Yes (#5, inherited from MOND)',
+    where: '/honest-assessment#refutation-ledger',
+  },
+  {
+    what: 'The boost cap 1/Ω_m = 3.17 (C_a\'s floor)',
+    data: 'SPARC dwarf dark-matter fractions; BTFR slope; Draco; weak-lensing RAR',
+    strength: 'TEST-10: 106 of 153 discs exceed the cap (3 stay above even the most permissive 6.39 at ≥ 3σ); TEST-09: 3.3σ but convention-dependent (0.95σ margin on its threshold); lensing leg conditional on a deflection rule',
+    counted: 'Yes (#1, #2; one root)',
+    where: '/honest-assessment#refutation-ledger',
+  },
+  {
+    what: 'The framework\'s own γ = 2 for the RAR transition shape',
+    data: 'SPARC radial acceleration relation',
+    strength: 'Disfavoured, not excluded: ΔBIC ≈ +2.7 by galaxy with each law\'s own Υ (about 2σ); +184 only if 2,807 points are independent',
+    counted: 'Yes (#3)',
+    where: '/honest-assessment#refutation-ledger',
+  },
+  {
+    what: 'A registered > 20% environment amplitude (S177)',
+    data: 'SPARC + Cosmicflows-4 density field',
+    strength: 'r² = 0.0001 against the registered > 0.20. Refutes the registration; the equation itself never predicted that size',
+    counted: 'Yes (#4)',
+    where: '/honest-assessment#refutation-ledger',
+  },
 ];

@@ -243,7 +243,7 @@ export default function Falsifiability() {
             Both fired criteria descend from the same constant: the bounded boost
             B<sub>max</sub> = 1/Ω<sub>m</sub> ≈ 3.17, described on{' '}
             <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>{' '}
-            as the framework&apos;s only structural difference from MOND. <strong>That constant is
+            as the framework&apos;s structural difference from MOND in the low-acceleration regime. <strong>That constant is
             asserted, not derived</strong> — and a boost is a ratio of dynamical to baryonic mass, whose
             cosmic value is Ω<sub>m</sub>/Ω<sub>b</sub> = 6.40, not 1/Ω<sub>m</sub> = 3.17. Under the
             larger ceiling, TEST-10&apos;s median-based statistic passes.

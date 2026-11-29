@@ -288,8 +288,8 @@ export default function PhaseBoundaryVisualizer() {
 
         <div style={{ marginBottom: '1.5rem', padding: '0.75rem 1rem', background: 'rgba(245,158,11,0.07)', borderRadius: '6px', borderLeft: '3px solid #f59e0b' }}>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', margin: 0 }}>
-            <strong>⚠ N<sub>corr</sub>-method caveat (important):</strong> Ideal gases and galaxies both map to &#x03B3; = 2.0 (N<sub>corr</sub> = 1), despite having completely different microphysics.
-            This is not a universality result &mdash; it is an artifact of how N<sub>corr</sub> is counted: both systems happen to be assigned &ldquo;1 correlated particle&rdquo; under the current counting convention.
+            <strong>⚠ N<sub>corr</sub>-method caveat (important):</strong> Under the framework&apos;s original galaxy assignment (&#x03B3; = 2, now disfavoured; see below), ideal gases and galaxies both mapped to &#x03B3; = 2.0 (N<sub>corr</sub> = 1), despite completely different microphysics.
+            This is not a universality result &mdash; it is an artifact of how N<sub>corr</sub> is counted: both systems were assigned &ldquo;1 correlated particle&rdquo; under that counting convention.
             When two physically unrelated systems produce the same &#x03B3;, &#x03B3; is classifying the <em>counting method</em>, not the system.
             Until a scale-invariant N<sub>corr</sub> recipe is established, every cross-scale &#x03B3; comparison is method-dependent.
             BCS superconductor placement uses N<sub>corr</sub> = 10<sup>7</sup> (&#x03B3; = 2/&#x221A;10<sup>7</sup> &#x2248; 6&#xD7;10<sup>&#x2212;4</sup>, matching the &#x03B3; Calculator preset); physical Cooper-pair volumes contain ~10<sup>6</sup>–10<sup>9</sup> pairs depending on material.

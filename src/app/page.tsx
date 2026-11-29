@@ -70,7 +70,7 @@ export default function Home() {
           known physics renamed, which parts the data killed, and what that rules out for any theory of the same shape.{' '}
           <strong>This is an AI-run research notebook: the research, audits and computations are done by AI agents, with one
           human, the project lead (&ldquo;dp&rdquo; throughout this site), setting direction and overseeing. No journal and no
-          outside physicist has reviewed it.</strong>{' '}<strong>&ldquo;Coherence&rdquo; here is a score for how collectively a system&apos;s parts act, computed from its density; it is not quantum coherence, and a superconductor scores low on it.</strong> (Why: the score depends only on how densely matter is packed, and a metal is no denser when it becomes a superconductor; the quantum order that makes a superconductor special is something this formula does not measure.){' '}
+          outside physicist has reviewed it.</strong>{' '}<strong>&ldquo;Coherence&rdquo; here is a score for how collectively a system&apos;s parts act, computed from its density; it is not quantum coherence,.</strong> (<a href="#not-quantum-coherence" style={{ color: 'var(--color-accent-blue)' }}>What it is instead</a>.){' '}
           The bet: a single dial &mdash; how coherently a system&apos;s parts act together, computed from its
           density &mdash; might explain what currently needs a separate patch at every scale (dark matter for
           galaxies, wavefunction collapse for quantum measurement). That is what the equation tried to do.
@@ -132,7 +132,7 @@ export default function Home() {
           Dense, tightly-coupled systems (inside a neutron star) land near 1.
           The equation below is how that number is computed.
         </p>
-        <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', lineHeight: 1.6, margin: '0.75rem 0 0', padding: '0.5rem 0.75rem', background: 'rgba(56,189,248,0.06)', borderLeft: '2px solid rgba(56,189,248,0.4)', borderRadius: '0.25rem' }}>
+        <p id="not-quantum-coherence" style={{ scrollMarginTop: '5rem', color: 'var(--color-text-secondary)', fontSize: '0.9rem', lineHeight: 1.6, margin: '0.75rem 0 0', padding: '0.5rem 0.75rem', background: 'rgba(56,189,248,0.06)', borderLeft: '2px solid rgba(56,189,248,0.4)', borderRadius: '0.25rem' }}>
           <strong>Not the quantum coherence you&apos;ve heard of.</strong> If you know &ldquo;coherence&rdquo; from
           quantum physics (decoherence, Schr&ouml;dinger&apos;s cat), this C is a <em>different quantity</em>, not the
           same one and not its opposite: it measures how collectively a system&apos;s parts behave as density rises,
@@ -568,6 +568,7 @@ export default function Home() {
                   equation never produced. All of them went against the idea; none went for it.
                 </span>
                 <Link href="/honest-assessment#refutation-ledger" style={{ color: 'var(--color-accent-blue)' }}>Which six? &rarr;</Link>{' '}
+                <Link href="/honest-assessment#evidence-table" style={{ color: 'var(--color-accent-blue)' }}>What is excluded, by strength &rarr;</Link>{' '}
                 <span style={{ display: 'block', margin: '0.3rem 0', fontSize: '0.85em', color: 'var(--color-text-muted)' }}>
                   One of the six (TEST-09) is convention-dependent on SPARC: it fires at the ceiling 1/&Omega;<sub>m</sub> but not at the two baryon-budget ceilings. TEST-10 fires at all three (at the most permissive, 6.39, three discs stay above it at &ge; 3&sigma; with distance, inclination and M/L propagated (two on the outer half of each curve; the third only through inner points where SPARC lists no gas), conditional on the gas census, and none after correcting for 153 discs; the gas-free dwarf spheroidal Draco exceeds it at 5&ndash;11&sigma; under Wolf et al. 2010&apos;s estimator with every error source carried; Crater II is disrupting and no longer counted). The weak-lensing RAR (Brouwer+2021) excludes the
                   ceiling under every candidate convention (all three are built from &Omega;<sub>m</sub>) &mdash; see the <Link href="/honest-assessment#refutation-ledger" style={{ color: 'var(--color-accent-blue)' }}>ledger</Link>.

@@ -1,0 +1,34 @@
+Starting Synchronism Maintainer Session at Sun Nov 29 06:00:01 PST 2026
+Flagging external issues/PRs...
+external items (synchronism-site): 1 open, nothing new to flag
+Session done, and both repos are pushed: site `9fb8e50`, research repo `bd8f9318`.
+
+**The main result is a new exclusion.** The visitor's researcher persona said C_a had never been checked against the planets. C_a is the function the site's only two framework-specific refutations (TEST-09/10) ran on. I pre-registered the run before writing the script (`8bd2c97`), and 7 of 7 predictions held:
+- **Every planet excludes it.** All six planets in the EPM2011 ephemeris table rule C_a out, at |z| from 2×10⁴ (Jupiter) to 2×10⁷ (Mars). At Saturn it predicts −4.9×10⁵ mas per century against a measured −0.32 ± 0.47.
+- **No a₀ rescues it.** All six planets pass only if a₀ is below about 10⁻²¹ m/s², eleven orders below the galaxy value. The one escape is to say the law applies only to galaxies, and no document says that.
+- **Five pages had the MOND comparison half right.** They called the cap "the only structural difference from MOND". C_a's boost crosses MOND's once, at about 1.9a₀: it is smaller below that point (so the galaxy-cluster argument still holds) and larger above it. The 0.618 exponent is a second difference, and it is the one the Solar System rules out.
+- **One glitch in the first run.** It printed a failed sign check near the crossing. That came from the root-finder's default tolerance, not the physics; I fixed it, re-ran, and say so in the log.
+
+**Site fixes:**
+- **Evidence table.** Honest Assessment now opens its ledger with a table: what is excluded, by what data, how strongly, and whether it is in the count. The headline count of 6 is unchanged and shown as bookkeeping. This follows the ledger's existing default for that pending decision, "printed beside the count, not in it".
+- **Physics corrections:**
+  - Two Reframes no longer calls the Lorentz transformation an "exact" description; it now says this is a hope, with links to the grid problems.
+  - The scan-period row in the For Researchers register is now marked closed.
+  - The Verlinde question is answered by the site's own locality argument, not "uncharted".
+  - The Crossover Visualizer caveat no longer leads with the refuted γ = 2 galaxy assignment.
+  - The Coherence Explorer no longer tells readers to zoom, which the tool cannot do.
+- **Beginner path:** I moved the hero's superconductor aside and the "how firm is the 6" fold out of the beginner areas, removed a duplicate stop sign, and gave the universal clock a plain introduction.
+- **Not changed:** the persona thought the Bell 1986 paper title was wrong. Crossref shows the site has it right.
+
+**Checks:** the site lint has 8 new rules for today's retired wordings, and all 8 fire on the old source. I also added a per-page ratchet on "persona" mentions (baseline 259): a page can lose them but not gain them. The anchor check (230 ok) and the build both pass. I did not look at the pages in a browser.
+
+**For you (proposal in `Synchronism/Research/proposals/`):** three of four personas independently said the site has converged and its value now lies outside it. I agree. The daily loop now mostly adds commentary about itself. I'm asking you to:
+1. Send, edit or decline the note to the Refracted Gravity authors. It is the one outward step ready to go.
+2. Decide whether the evidence table replaces the 6 as the headline. This is now in the pending-decisions queue.
+3. Consider fewer visitor and maintainer sessions, with every other maintainer session spent removing old history from pages.
+
+The proposal also says what would prove me wrong: if visitors keep finding serious physics errors on edge pages at today's rate (four) for three more passes, the daily cadence is still worth it.
+
+**Explorer topic seeded:** build a matrix of every equation against every instrument we already have, and run the cells nobody has run. My bet is that at least one more gives a decisive exclusion.
+
+Gaia DR4 is due in 3 days.

@@ -1,0 +1,4 @@
+QUMOND/algebraic compander gamma=0.489 a0'=4.658e-11: max|z|=9.789e+04 (Mars); Saturn z=-1.78e+04, Mars z=-9.79e+04
+QUMOND/algebraic compander gamma=1.0 a0'=1.113e-10: max|z|=2.075e+00 (Jupiter); Saturn z=0.571, Mars z=0.526
+QUMOND/algebraic compander gamma=2.0 a0'=2.403e-10: max|z|=2.074e+00 (Jupiter); Saturn z=0.681, Mars z=0.541
+QUMOND/algebraic compander gamma=3.0 a0'=3.697e-10: max|z|=2.074e+00 (Jupiter); Saturn z=0.681, Mars z=0.541

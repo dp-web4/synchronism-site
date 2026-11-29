@@ -1,0 +1,58 @@
+/home/dp/ai-workspace/synchronism-site/explorer/scripts/direct_tail_planetary_precession.py:66: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  avg = quad(integrand, 0, 2 * np.pi, limit=400, epsabs=0, epsrel=1e-11)[0] / (2 * np.pi)
+/home/dp/ai-workspace/synchronism-site/explorer/scripts/direct_tail_planetary_precession.py:66: IntegrationWarning: The maximum number of subdivisions (400) has been achieved.
+  If increasing the limit yields no improvement it is advised to analyze 
+  the integrand in order to determine the difficulties.  If the position of a 
+  local difficulty can be determined (singularity, discontinuity) one will 
+  probably gain from splitting up the interval and calling the integrator 
+  on the subranges.  Perhaps a special-purpose integrator should be used.
+  avg = quad(integrand, 0, 2 * np.pi, limit=400, epsabs=0, epsrel=1e-11)[0] / (2 * np.pi)
+== instrument controls ==
+  const-A Mercury: 6.66134e-16
+  const-A Saturn: 1.11022e-15
+  GR Mercury arcsec/cy num: 42.9807
+  GR Mercury arcsec/cy analytic: 42.9807
+
+== y = g_bar/1.2e-10 at each planet (circular) ==
+  Mercury  y = 3.298e+08
+  Venus    y = 9.445e+07
+  Earth    y = 4.942e+07
+  Mars     y = 2.129e+07
+  Jupiter  y = 1.826e+06
+  Saturn   y = 5.413e+05
+
+== envelope A_max(n): delta = A y^-n allowed by all six EPM2011 planets at 3 sigma ==
+   n      A_max        log10 A_max  binding   (lower edge >0 means a boost is REQUIRED; flagged)
+  0.250   5.1668e-10     -9.29    Mars
+  0.500   1.7581e-08     -7.75    Mars
+  0.618   1.0424e-07     -6.98    Mars
+  0.750   7.9720e-07     -6.10    Mars
+  1.000   4.0645e-05     -4.39    Mars
+  1.250   2.2092e-03     -2.66    Mars
+  1.500   1.0484e-01     -0.98    Saturn
+  1.740   2.1476e+00      0.33    Saturn
+  1.900   1.6255e+01      1.21    Saturn
+  2.000   5.7803e+01      1.76    Saturn
+  2.500   3.3969e+04      4.53    Saturn
+  3.000   2.0779e+07      7.32    Saturn
+  4.000   8.3773e+12     12.92    Saturn
+
+== named functions by asymptotic (n, A) at a0_ref = 1.2e-10 ==
+  function                                   n      A          A/A_max(n)   exact max|z| (binding)
+  MOND nu_n family n=1 (a0=1.2e-10)          1.000  1.000e+00    2.460e+04    8.711e+04 (Mars)
+  MOND nu_n family n=2 (a0=1.2e-10)          2.000  5.000e-01    8.650e-03    2.074e+00 (Jupiter)
+  MOND nu_n family n=3 (a0=1.2e-10)          3.000  3.333e-01    1.604e-08    2.074e+00 (Jupiter)
+  MOND nu_n family n=4 (a0=1.2e-10)          4.000  2.500e-01    2.984e-14    2.074e+00 (Jupiter)
+  MOND nu_n family n=6 (a0=1.2e-10)          6.000  1.667e-01    1.042e-25    2.074e+00 (Jupiter)
+  C_a (TEST-09/10), a0=1.05e-10              0.618  6.307e-01    6.047e+06    2.141e+07 (Mars)
+  compander gamma=0.489 (a0'/gamma=1.2e-10)  0.978  9.935e-01    3.465e+04    1.227e+05 (Mars)
+  compander gamma=0.87 (a0'/gamma=1.2e-10)   1.740  1.570e+00    7.309e-01    2.088e+00 (Jupiter)
+  compander gamma=1.0 (a0'/gamma=1.2e-10)    2.000  2.000e+00    3.460e-02    2.075e+00 (Jupiter)
+  compander gamma=2.0 (a0'/gamma=1.2e-10)    4.000  3.200e+01    3.820e-12    2.074e+00 (Jupiter)
+
+== critical n: smallest n at which A = 1 (MOND-normalised tail) passes ==
+  A = 1.0: n_crit = 1.680
+  A = 0.5: n_crit = 1.630
+  A = 2.0: n_crit = 1.740

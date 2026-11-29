@@ -1,0 +1,55 @@
+== controls (instrument, unchanged) ==
+  const-A Mercury: 6.66134e-16
+  const-A Saturn: 1.11022e-15
+  GR Mercury arcsec/cy num: 42.9807
+  GR Mercury arcsec/cy analytic: 42.9807
+
+== C_a, a0 = 1.050e-10: EPM2011 (mas/cy) ==
+  Mercury  delta(a)=3.4300e-06  pred= -1.1244e+06  obs=     -2 ± 3      z= -3.748e+05
+  Venus    delta(a)=7.4285e-06  pred= -9.6715e+05  obs=    2.6 ± 1.6    z= -6.045e+05
+  Earth    delta(a)=1.1086e-05  pred= -8.8784e+05  obs=   0.19 ± 0.19   z= -4.673e+06
+  Mars     delta(a)=1.8657e-05  pred= -7.9221e+05  obs=  -0.02 ± 0.037  z= -2.141e+07
+  Jupiter  delta(a)=8.5124e-05  pred= -5.7408e+05  obs=   58.7 ± 28.3   z= -2.029e+04
+  Saturn   delta(a)=1.8045e-04  pred= -4.8882e+05  obs=  -0.32 ± 0.47   z=  -1.04e+06
+  INPOP15a C1: Mercury z=-3.627e+05, Saturn z=-9.776e+04
+
+== C_a, a0 = 1.010e-10: EPM2011 (mas/cy) ==
+  Mercury  delta(a)=3.3486e-06  pred= -1.0977e+06  obs=     -2 ± 3      z= -3.659e+05
+  Venus    delta(a)=7.2523e-06  pred= -9.4421e+05  obs=    2.6 ± 1.6    z= -5.901e+05
+  Earth    delta(a)=1.0823e-05  pred= -8.6678e+05  obs=   0.19 ± 0.19   z= -4.562e+06
+  Mars     delta(a)=1.8214e-05  pred= -7.7342e+05  obs=  -0.02 ± 0.037  z=  -2.09e+07
+  Jupiter  delta(a)=8.3105e-05  pred= -5.6047e+05  obs=   58.7 ± 28.3   z= -1.981e+04
+  Saturn   delta(a)=1.7617e-04  pred= -4.7723e+05  obs=  -0.32 ± 0.47   z= -1.015e+06
+  INPOP15a C1: Mercury z=-3.541e+05, Saturn z=-9.545e+04
+
+== C_a, a0 = 1.200e-10: EPM2011 (mas/cy) ==
+  Mercury  delta(a)=3.7250e-06  pred= -1.2211e+06  obs=     -2 ± 3      z=  -4.07e+05
+  Venus    delta(a)=8.0676e-06  pred= -1.0504e+06  obs=    2.6 ± 1.6    z= -6.565e+05
+  Earth    delta(a)=1.2040e-05  pred= -9.6422e+05  obs=   0.19 ± 0.19   z= -5.075e+06
+  Mars     delta(a)=2.0262e-05  pred= -8.6036e+05  obs=  -0.02 ± 0.037  z= -2.325e+07
+  Jupiter  delta(a)=9.2446e-05  pred= -6.2346e+05  obs=   58.7 ± 28.3   z= -2.203e+04
+  Saturn   delta(a)=1.9597e-04  pred= -5.3087e+05  obs=  -0.32 ± 0.47   z= -1.129e+06
+  INPOP15a C1: Mercury z=-3.939e+05, Saturn z=-1.062e+05
+
+== escape a0: largest a0 with every EPM2011 planet |z| <= 3 ==
+  a0_escape ~ 1.000e-21 m/s^2 (log grid 0.05 dex), binding planet Mars z=-2.76
+
+== boost crossings, 1/C_a vs simple-mu nu ==
+  common a0: 1 crossing(s) at g = 2.013e-10 (1.917 a0_Ca)
+     g = 0.01 a0_Ca: C_a boost 2.8361  MOND nu 10.5125
+     g = 0.1 a0_Ca: C_a boost 2.2321  MOND nu 3.7016
+     g = 1 a0_Ca: C_a boost 1.5209  MOND nu 1.6180
+     g = 2 a0_Ca: C_a boost 1.3703  MOND nu 1.3660
+     g = 10 a0_Ca: C_a boost 1.1534  MOND nu 1.0916
+     g = 100 a0_Ca: C_a boost 1.0391  MOND nu 1.0099
+     g = 10000 a0_Ca: C_a boost 1.0023  MOND nu 1.0001
+     below crossing: C_a <= MOND everywhere? True; above: C_a >= MOND everywhere? True
+  own a0 (C_a 1.05e-10, MOND 1.2e-10): 1 crossing(s) at g = 2.959e-10 (2.818 a0_Ca)
+     g = 0.01 a0_Ca: C_a boost 2.8361  MOND nu 11.2021
+     g = 0.1 a0_Ca: C_a boost 2.2321  MOND nu 3.9174
+     g = 1 a0_Ca: C_a boost 1.5209  MOND nu 1.6802
+     g = 2 a0_Ca: C_a boost 1.3703  MOND nu 1.4063
+     g = 10 a0_Ca: C_a boost 1.1534  MOND nu 1.1036
+     g = 100 a0_Ca: C_a boost 1.0391  MOND nu 1.0113
+     g = 10000 a0_Ca: C_a boost 1.0023  MOND nu 1.0001
+     below crossing: C_a <= MOND everywhere? True; above: C_a >= MOND everywhere? True

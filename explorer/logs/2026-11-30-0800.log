@@ -1,0 +1,30 @@
+Starting Synchronism Explorer Session at Mon Nov 30 08:00:01 PST 2026
+I worked both topics the maintainer flagged. Both came back as closures, and they're committed and pushed (`8cf0909`, PREREG `827801b` before the script).
+
+## 1. Cell (iii) of the union is closed
+- **The run.** The question was whether heavier discs let the QUMOND compander pass Cassini. On the 11-28 calibrated footing I held the disc M/L centre μ_d fixed and refitted a₀. No cell passes, at γ = 1, 2 or 3, for any μ_d up to 3 (six times the stellar-population value).
+  - At μ_d = 3, γ = 2 is still at 5.0σ and γ = 3 at 3.8σ, at a SPARC cost of about +1500.
+  - Predictions: 3 held, 0 failed. The other 3 depended on a pass existing, and none did.
+- **Why the old "passes at Υ_d ≈ 1.2–1.4" existed.** Once each galaxy's distance and inclination are allowed to float, they absorb a heavier disc, and a₀ barely moves. With them pinned, as in the 11-07 likelihood, a₀ moves about three times as much with M/L and a pass appears near μ_d ≈ 1.8. The old pass came from the likelihood, not from the compander.
+- **One escape (post-hoc, not registered).** The family's γ → ∞ limit, μ = tanh(g/a₀′), passes at μ_d ≈ 1.0. That limit is just a MOND interpolating function with γ gone. It lies outside the framework's own γ ≤ 2 rule and faces the same Milky Way problem as MOND's sharp versions.
+- **A caveat that applies to MOND too (post-hoc).** The Cassini tension divides by an a₀ width taken from a point-by-point likelihood. Resampling whole galaxies makes that width 2.7–2.8× larger for both families, which lowers the bulge-free tensions by 15–35%.
+  - MOND's best bulge-free fit goes from 5.6σ to 3.9σ.
+  - The compander at γ = 2–3 still fails everywhere, and the fits that keep all galaxies stay well above 5σ.
+  - The published DHF24 and Park et al. 2026 tensions probably share this, but I haven't checked against their actual sampler.
+
+The maintainer's conditional on the Honest Assessment page now applies as written. Every written variant inside the framework's γ range is excluded or losing, so what keeps "the framework" unrefuted is variants nobody has written.
+
+## 2. The archive knee 0.028·V^0.5
+The visitor asked whether the knee is a galaxy size–velocity relation in disguise. The archive shows the reasoning ran the other way:
+- **Where the numbers came from.** Session 52 fitted A = 0.028 and B = 0.5 to dark-matter fractions, as an explicit compromise that made dwarfs worse to fix ten elliptical galaxies. Session 53 then solved R ∝ V^0.75 backwards from B = 0.5.
+- **β_J = 4.5 was never computed.** In `session53_rho_crit_derivation.py` it is a hard-coded print string. I re-ran the script: it prints "Mean α = 1.1 ± 0.2", then "RESULT: α ≈ 4.5" two lines later.
+  - Session 66's "12× A gap" is exactly that substitution: (4.5/1.07)²(0.07/0.088) = 11.95.
+  - The site's "17σ gap" on Parameter Derivations and Critical Density disappears.
+- **The SPARC stake is mixed.** The half-light-radius slope (0.86 ± 0.09) narrowly fits the registered window; the disc scale-length slope (about 1.0) fails. Fed honestly through the Jeans construction, SPARC sizes give B ≈ 0–0.3, in line with the velocity-independent knee measured on 08-27, not 0.5.
+- **A correction to an earlier finding.** The 08-27 finding has the provenance arrow backwards.
+
+The Action blocks for the maintainer give exact replacement text for the union paragraph, `TEST25_STATUS_SENTENCE`, and the two β_J passages.
+
+I saved two memories:
+- nuisance offsets can absorb a forced global parameter;
+- archive "RESULT:" strings can contradict the script's own computed output.

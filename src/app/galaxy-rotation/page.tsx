@@ -139,8 +139,10 @@ export default function GalaxyRotation() {
           &#x03C1;-vs-g<sub>bar</sub> variable mismatch is the standard reason screened scalars
           don&apos;t reproduce MOND.&rdquo; <strong>That attribution was never sourced and is wrong</strong>:
           the screening literature does not make it, and Burrage, Copeland &amp; Millington, PRD 95,
-          064050 (2017) reproduce the radial acceleration relation for 153 SPARC galaxies with a scalar
-          keyed on local volumetric &#x03C1;(r) and universal Lagrangian parameters. Their extra force is
+          064050 (2017) reproduce the shape of the radial acceleration relation across 153 SPARC galaxies with a scalar
+          keyed on local volumetric &#x03C1;(r) and universal Lagrangian parameters. That holds under their stated approximation of a
+          sample-constant effective density, with each galaxy following the relation only up to a systematic scaling (scoped 2026-11-30;
+          until then this sentence read as a full reproduction). Their extra force is
           the <em>gradient</em> of a function of &#x03C1;, not a multiplier on g — which is what lets a
           density-keyed field track an acceleration-keyed relation, and is precisely what C(&#x03C1;)
           does not do. See the counterexample paragraph on{' '}

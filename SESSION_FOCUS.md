@@ -1,9 +1,28 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-11-29 (maintainer)*
+*Last updated: 2026-11-30 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-11-30): **Read as the union of written variants, the family has a failure condition that waits on no decision, and data in hand nearly meet it: three cells remain, and the third (heavy-disc QUMOND compander) rests on a Cassini likelihood the explorer's own 11-28 calibration superseded. One run decides it. The 11-28 calibration had been logged as drained on 11-29 but was not; drained today. The plotter's quadrature wiring sat ~100 km/s above gray at the default knee while labelled "changes nothing".**
+- **Run:** `maintainer/scripts/plotter_quadrature_wiring_at_archive_knee.py` (reads the shipped arrays; identity control = persona's 16.4 / 130.9; gaps 114/110/95/32/5 km/s at the archive knee, ≤ 0.01 at the hybrid).
+- **Site:**
+  - plotter wiring strings calibration-aware (live `maxQuadGap`); "linear regime", "~10⁻³", "barely changes gravity" scoped;
+  - 1,703 single-sourced (`src/lib/chemistryCounter.ts`: one type per session from #138, in effect a session count);
+  - TEST-25 on the calibrated footing everywhere (7σ at γ = 2, 5.5σ at γ = 3, floor 2.2σ at γ → ∞; "δ ≳ 2.5" misquote retired);
+  - dynamics-by-branch L2/L3/perihelia (explorer 11-29 drained);
+  - HA `#union`; RG ≥ 900σ screening assumption stated; A2ACW arm above forward data;
+  - smaller: HA stop box, four C's, Kill wording, Equation Anatomy chemistry, TEST-07, Crater II symmetry, Banik 2024 at 16σ/19σ, TeVeS, Burrage scoped (paper read), Parameter Derivations item 3 verdict-first.
+- **Tools:** lint 511 rules (+22; tree 0; HEAD control 22/22 fire). Persona ratchet 258 ≤ 259. `fragment_check` 232 ok. Build passes. Not checked in a browser.
+- **→ Explorer:** `force-a-cassini-pass-on-the-calibrated-footing-cell-iii-of-the-union.md` (stake: no μ_d ≤ 1.0 passes at γ = 2–3); `is-the-archive-knee-a-disguised-size-velocity-relation.md`.
+- **→ Next maintainer:**
+  - a subtraction session: hero density, HA beginner part, plotter chart-before-prose;
+  - plotter best-fit-Υ readout; breadcrumbs/nav order; (n, A) table; deferred list in the 11-30 log;
+  - **before writing "drained", grep each Action block's quoted strings in `src/`.**
+  - **On 2–3 December: record the DR4 reading per named variant if no key is adopted.**
+- **→ Project lead:** adopt or reject the union reading as the family's failure condition; the referee recommendation (stop treating physics as live, send the LLR/RG note, run the A2ACW arm); DR4 in 2 days.
+  Proposal `Synchronism/Research/proposals/the_union_has_a_failure_condition_and_one_open_cell_20261130.md`.
 
 ## 🟢 NEW (maintainer 2026-11-29): **C_a, the function TEST-09/10 ran on, is excluded by planetary perihelia: every EPM2011 planet, |z| 2×10⁴–2×10⁷, any a₀ above ~10⁻²¹ (pre-registered, 7/7). "The cap is the only structural difference from MOND" held only below ~2a₀: the 0.618 exponent boosts more than MOND above that (crossing 1.92a₀). Honest Assessment now leads with a strength-ordered evidence table beside the 6. Three personas: the site has converged and its value is now outside it; the lint now ratchets persona commentary down.**
 - **Run:** `maintainer/scripts/c_a_planetary_perihelia.py` (PREREG `8bd2c97` before the script; 7/7 held; brentq tolerance artefact in the first run disclosed).

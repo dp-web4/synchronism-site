@@ -6,6 +6,7 @@ import PathNav from '@/components/PathNav';
 import RelatedConcepts from '@/components/RelatedConcepts';
 import TermTooltip from '@/components/TermTooltip';
 import { GALAXIES_RUN, GALAXIES_RUN_BREAKDOWN, GALAXIES_MECHANISM } from '@/lib/ledger';
+import { CHEM_COUNTER_SHORT } from '@/lib/chemistryCounter';
 
 export default function WhySynchronism() {
   return (
@@ -229,8 +230,8 @@ export default function WhySynchronism() {
             <h3>Chemistry: the matches turned out to be an old textbook formula</h3>
             <p style={{ color: 'var(--color-text-secondary)', marginBottom: '0.5rem' }}>
               The &#x03B3; &#x2248; 1 band&apos;s boundary reading is retracted, and its correlations are restatements of the Debye model (explained below).
-              The archive&apos;s chemistry &ldquo;phenomenon type&rdquo; counter reads 1,703 (a counter of phenomenon types, not of sessions; the chemistry corpus is 2,671 sessions), and most of those
-              phenomena fitted near the &#x03B3;&#x2248;1 boundary
+              The archive&apos;s chemistry &ldquo;phenomenon type&rdquo; counter reads 1,703 ({CHEM_COUNTER_SHORT}; the chemistry corpus is 2,671 sessions), and most of those
+              fits landed near the &#x03B3;&#x2248;1 boundary
               (sparse/independent &#x2194; dense/collective crossover).
               Sound velocity correlation: r = 0.982 &mdash; but each correlation is a fit, chosen after the data,
               against a quantity built from the material&apos;s Debye temperature, which already sets its sound speed.

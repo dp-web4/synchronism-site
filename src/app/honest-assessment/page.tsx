@@ -36,10 +36,12 @@ export default function HonestAssessment() {
         Updated as new results come in.
       </p>
       <p style={{ maxWidth: '65ch', fontSize: '0.9rem', margin: '0 0 1rem', color: 'var(--color-text-secondary)' }}>
-        <strong>Not a physicist?</strong> Read the{' '}
-        <a href="#plain-summary" style={{ color: 'var(--color-accent-blue)' }}>one-paragraph plain summary</a> and the &ldquo;If you read nothing else&rdquo; box under it, then{' '}
-        <a href="#non-physicist-takeaway" style={{ color: 'var(--color-accent-blue)' }}>what a non-physicist should take away</a>.
-        On the Beginner Path that is the whole of step 5 (about 4 minutes), and you can stop at the green &ldquo;you can stop here&rdquo; box. Everything after it is the detailed record.
+        <strong>Not a physicist?</strong> On the Beginner Path, step 5 is one box:{' '}
+        <a href="#if-you-read-nothing-else" style={{ color: 'var(--color-accent-blue)' }}>&ldquo;If you read nothing else&rdquo;</a> (about 4 minutes). It ends with
+        &ldquo;On the Beginner Path? You&apos;re done.&rdquo;, and you can stop there. The{' '}
+        <a href="#plain-summary" style={{ color: 'var(--color-accent-blue)' }}>plain summary</a> and{' '}
+        <a href="#non-physicist-takeaway" style={{ color: 'var(--color-accent-blue)' }}>what a non-physicist should take away</a> above it say the same at more length and are optional.
+        Everything after the box is the detailed record. (Until 2026-11-30 this note pointed to a &ldquo;you can stop here&rdquo; box that does not exist and listed three sections, while Learning Paths listed one.)
       </p>
 
       {/* Table of contents */}
@@ -168,6 +170,19 @@ export default function HonestAssessment() {
             with no single committed member, so a new dataset can refute a variant but not &ldquo;the framework&rdquo;. The default column
             says what this site does meanwhile.
           </span>
+        </p>
+        <p id="union" style={{ margin: '0 0 0.5rem', color: 'var(--color-text-secondary)', scrollMarginTop: '5rem' }}>
+          <strong style={{ color: 'var(--color-text-primary)' }}>What would refute the whole family?</strong>{' '}
+          Read as the <em>union</em> of the variants actually written down, the family has a failure condition that does not wait on any decision:
+          every row of the function &times; instrument matrix excluded (<Link href="/for-researchers#dynamics-per-branch" style={{ color: 'var(--color-accent-blue)' }}>dynamics by branch</Link>;
+          explorer 2026-11-29). On data already in hand that condition is close to met. Three cells are not yet excluded:
+          (i) density-keyed laws at &gamma; = 2 with a knee at or below 10<sup>&minus;3</sup> M<sub>&#x2609;</sub>/pc&sup3;, which survive lunar ranging but lose on SPARC like every density-keyed law;
+          (ii) the algebraic acceleration-keyed reading with no external-field effect, which is not a field theory, passes perihelia only at &gamma; &#x2273; 0.87, and is already
+          disfavoured by the trend across Chae 2023&apos;s two binned wide-binary points (4.7&ndash;6.4&sigma;); Gaia DR4 reads it next;
+          (iii) the QUMOND compander at &gamma; = 2&ndash;3 with discs about twice as heavy as stellar populations allow. Cell (iii) passed Cassini only on a likelihood
+          since superseded; on the footing calibrated against the published analyses it fails at 5.5&ndash;7&sigma; with M/L free, and whether any heavier M/L rescues it
+          has not been run. If that run finds no plausible M/L, every written variant that has an equation is excluded or losing, and what keeps &ldquo;the framework&rdquo;
+          unrefuted is variants nobody has written, not data. (Added 2026-11-30.)
         </p>
         <div style={{ overflowX: 'auto' }}>
         <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.8rem', color: 'var(--color-text-secondary)' }}>
@@ -2039,7 +2054,7 @@ export default function HonestAssessment() {
             { name: 'MOND (Milgrom 1983)', desc: 'Began as an empirical μ-function; has had governing equations since AQUAL (Bekenstein & Milgrom 1984, a Lagrangian modified-Poisson theory) and QUMOND (Milgrom 2010). Synchronism\'s compander collapses onto MOND\'s simple μ at free-γ (SPARC RAR, ΔBIC=+7 vs ΔBIC=+184 for γ=2). (Corrected 2026-09-19: this row said "No dynamics, no governing equation" — false for forty years, and contradicted by the correction paragraph directly beneath this table, which cites AQUAL and QUMOND.)' },
             { name: 'Verlinde Emergent Gravity (2016)', desc: 'Derives MOND-like rotation curves from entropy gradients in the Hubble volume. First lensing test: Brouwer et al. (2017), KiDS+GAMA — consistent. Superseded by Brouwer et al. (2021, KiDS-1000 lensing RAR, A&A 650, A113), which extends the RAR to much lower accelerations and finds a dependence on galaxy type that neither EG nor MOND predicts as formulated. Does C(ρ) reduce to Verlinde in the low-acceleration limit? No, by construction: EG keys on enclosed baryonic mass, a non-local variable, and the locality no-go (earlier on this page) rules out a local-density law reproducing it. The open comparison is only between curves: for a point mass EG gives g = g_B + √(a_M g_B) with a_M = cH₀/6 (form from recall, not re-read), a different interpolating function from the compander at γ = ½ (MOND\'s simple μ); they agree only in the deep limit.' },
             { name: 'Superfluid dark matter (Berezhiani & Khoury 2015)', desc: 'The other major program that reproduces MOND phenomenology: dark matter that condenses into a superfluid inside galaxies, whose phonons mediate a MOND-like force, while behaving as ordinary CDM on cluster and cosmological scales. A hybrid, not a modified-gravity theory — and so an existence proof that "MOND in galaxies, ΛCDM in cosmology" (which is where this framework\'s fitted γ = ½ lands in both sectors) can come from one physical mechanism. No comparison with the compander exists. (Added 2026-09-19.)' },
-            { name: 'TeVeS (Bekenstein 2004)', desc: 'Lorentz-covariant scalar-vector-tensor extension of MOND. Has galaxy-rotation and lensing predictions. Failed: requires dark matter for the Bullet Cluster; GW170817 constrains the tensor sector. No longer the benchmark relativistic completion — see AeST below.' },
+            { name: 'TeVeS (Bekenstein 2004)', desc: 'Lorentz-covariant scalar-vector-tensor extension of MOND. Has galaxy-rotation and lensing predictions. Failed: requires dark matter for the Bullet Cluster; GW170817 rules out the original TeVeS class as a dark-matter emulator (gravitational waves and light arrived together; e.g. Boran et al. 2018). No longer the benchmark relativistic completion — see AeST below.' },
             { name: 'AeST (Skordis & Złośnik 2021)', desc: 'Aether-scalar-tensor theory — the current benchmark relativistic MOND completion. Reproduces galaxy phenomenology, passes CMB power-spectrum tests where TeVeS failed, and GW speed equals c. Keyed on |∇Φ| — i.e. NON-local in density — which is exactly the escape class the locality no-go on this page identifies: the surviving relativistic MOND theory avoids the local-density trap that kills C(ρ). Caveat: post-2021 stability concerns are under active discussion; cite as "AeST-class," not AeST-final. (Added 2026-07-23 — a simulated-visitor researcher persona (an AI pass, not a human expert) correctly flagged that this table was frozen at TeVeS-2006 while the verdict "0 discriminating tests vs MOND+ΛCDM" was being scored against it.)' },
             { name: 'MOG / STVG (Moffat 2006)', desc: 'Running gravitational coupling with massive vector field. Makes post-Newtonian predictions beyond rotation curves. No direct comparison with Synchronism compander exists.' },
           ].map(f => (

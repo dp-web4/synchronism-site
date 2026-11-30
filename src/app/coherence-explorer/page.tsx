@@ -298,10 +298,11 @@ export default function CoherenceExplorer() {
               Famaey 2024 (MNRAS 530, 1781) exclude MOND&apos;s simple &#x03BC; at 8.7&#x03C3; fiducial (1.9&#x03C3; with M/L freedom and bulge
               galaxies removed). They tested MOND&apos;s functions, not this compander: the simple &#x03BC; is this curve at &#x03B3; = &frac12; exactly,
               with a<sub>0</sub>&prime; rescaled, and 0.49 sits inside SPARC&apos;s error (&plusmn;0.11) of &frac12;, so the transfer to 0.49 is this site&apos;s, not
-              theirs (TEST-25 on <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1</Link>). This site&apos;s own run on the compander gives
-              14.5&ndash;19.3&#x03C3; for every &#x03B3; from 0.3 to 3, but with M/L pinned; those &#x03C3; track the M/L prior (about 10&#x03C3; at &#x03B3; = 3 with
-              M/L free at 0.1 dex), so the number that travels is the M/L each family needs in order to pass: the compander needs a disc
-              M/L more than twice stellar-population values, MOND&apos;s sharpest tested member does not.
+              theirs (TEST-25 on <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1</Link>). This site&apos;s own run on the compander, calibrated against both published
+              analyses (2026-11-28), gives 11&ndash;14&#x03C3; with bulges kept, and 7&#x03C3; at &#x03B3; = 2 and 5.5&#x03C3; at &#x03B3; = 3 with bulges removed and M/L free.
+              The family has a sharpness ceiling (&mu; = tanh as &#x03B3; &rarr; &infin;, still 2.2&#x03C3;), which MOND&apos;s sharper members do not share.
+              (Until 2026-11-30 this said 14.5&ndash;19.3&#x03C3; with M/L pinned, and that passing needs a disc M/L more than twice stellar values; both came from an
+              older likelihood without distance or inclination nuisances.)
               At the &#x03B3; galaxies prefer the bound fails; and once a<sub>0</sub> is taken from SPARC at each &#x03B3;, no &#x03B3; up to 3 passes Cassini (an earlier scan with a<sub>0</sub> held fixed had &#x03B3; &#x2273; 1.5 passing; corrected 2026-11-06). And the S-shape you see is a property of the log axis: with the density-keyed
               knee at &#x03C1;<sub>crit</sub> = 0.029&middot;V&sup2; (the units hybrid, not the archive&apos;s 0.028&middot;V<sup>0.5</sup>, at which the median is 0.0975 and 45 of 122 galaxies have points above the knee; explorer 2026-11-13), SPARC samples x = &#x03C1;/&#x03C1;<sub>crit</sub> at a median of ~7&times;10<sup>&minus;5</sup>,
               where C = &#x03B3;x to 1.8% at worst (0.22&times; the data&apos;s precision on C) &mdash; a straight line. This tool

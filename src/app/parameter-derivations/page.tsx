@@ -211,8 +211,18 @@ export default function ParameterDerivations() {
               (Session 53). Empirically &#x03B2;<sub>J</sub> &#x2248; 1.1 &#x00B1; 0.2 across SPARC galaxies.
             </p>
             <div style={{ background: 'rgba(239, 68, 68, 0.12)', border: '1px solid rgba(239, 68, 68, 0.45)', borderRadius: '0.375rem', padding: '0.75rem', marginTop: '0.5rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
-              <strong style={{ color: '#ef4444' }}>✗ LEAD AUDIT ITEM — the velocity exponent has the wrong <em>sign</em> for MOND-matching (2026-07-02, propagated 2026-07-07).</strong>{' '}
-              The audit below catches A&apos;s provenance, but the more decisive failure is the exponent itself.
+              <strong style={{ color: '#ef4444' }}>✗ LEAD AUDIT ITEM — the velocity exponent is wrong (current verdict, 2026-08-28).</strong> Measured on SPARC (N = 129), the Jeans knee
+              carries no velocity exponent at all, &#x03C1;<sub>crit</sub> &prop; V<sup>&minus;0.16 &plusmn; 0.19</sup> (median 0.161
+              M&#x2299;/pc&sup3;). The framework&apos;s V<sup>+2</sup> is excluded at ~11&sigma; (one point per galaxy, N&nbsp;=&nbsp;129, galaxy bootstrap). A V<sup>&minus;2</sup> law <em>for this Jeans-construction knee</em> is excluded at ~10&sigma; by the same exponent, so the construction cannot be the a&#x2080; knee. That is not a test of MOND: MOND&apos;s transition density (the mean enclosed density where g<sub>bar</sub> = a&#x2080;) is a different quantity, and it scales as V<sup>&minus;2</sup> by construction on any sample that obeys the BTFR. The refutation stands as a <em>wrong exponent</em>, not a sign inversion, and there is no derived exponent to replace it: the archive gives three
+              incompatible provenances (stated Jeans formula &rarr; +0.5, code and usage &rarr; +2, MOND requirement &rarr; &minus;2). Whether a disc crosses the knee depends on the estimator (the withdrawn magnitude in the history below had assumed none does). This is the{' '}
+              <a href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>locality no-go</a>{' '}
+              (Milgrom instance) seen on the velocity axis: <em>a knee keyed on local volumetric density must
+              fall as V<sup>&minus;2</sup> to track an a&#x2080; acceleration threshold; the framework makes it
+              rise as V<sup>+2</sup></em>. Finding: <code>rho-crit-velocity-exponent-mond-requires-minus2.md</code>.
+            
+              <details style={{ marginTop: '0.5rem' }}>
+                <summary style={{ cursor: 'pointer' }}>History: the 2026-07-02 framing, whose magnitude was withdrawn 2026-08-28 (moved below the verdict 2026-11-30)</summary>
+                <p style={{ margin: '0.4rem 0 0' }}>The audit below catches A&apos;s provenance, but the more decisive failure is the exponent itself.
               For C(&rho;)&apos;s density threshold to coincide with MOND&apos;s acceleration threshold
               (g<sub>bar</sub> = a&#x2080;), the knee must sit at the baryonic density of the MOND transition
               radius. The BTFR (M<sub>bar</sub> = V&#x2074;/Ga&#x2080;) plus r<sub>t</sub> = V&sup2;/a&#x2080; force{' '}
@@ -226,16 +236,10 @@ export default function ParameterDerivations() {
               exponent. With the framework&apos;s own values (&rho;<sub>crit</sub> = 652 M&#x2299;/pc&sup3; at
               V=150), the entire luminous disk sits at C &#x2272; 0.28 and never crosses the knee. The V&sup2;
               exponent now has three mutually incompatible provenances — stated-Jeans &rarr; +0.5, code/usage
-              &rarr; +2, MOND-requirement &rarr; &minus;2 — and no derived one.<strong> Restated 2026-08-28 (propagated here 2026-09-24):</strong> measured on SPARC (N = 129), the Jeans knee
-              carries no velocity exponent at all, &#x03C1;<sub>crit</sub> &prop; V<sup>&minus;0.16 &plusmn; 0.19</sup> (median 0.161
-              M&#x2299;/pc&sup3;). The framework&apos;s V<sup>+2</sup> is excluded at ~11&sigma; (one point per galaxy, N&nbsp;=&nbsp;129, galaxy bootstrap). A V<sup>&minus;2</sup> law <em>for this Jeans-construction knee</em> is excluded at ~10&sigma; by the same exponent, so the construction cannot be the a&#x2080; knee. That is not a test of MOND: MOND&apos;s transition density (the mean enclosed density where g<sub>bar</sub> = a&#x2080;) is a different quantity, and it scales as V<sup>&minus;2</sup> by construction on any sample that obeys the BTFR. The refutation stands as a <em>wrong exponent</em>, not a sign inversion. The 240&times;&ndash;300,000&times;
+              &rarr; +2, MOND-requirement &rarr; &minus;2 — and no derived one. The 240&times;&ndash;300,000&times;
               magnitude is withdrawn: it used &#x03C1;<sub>crit</sub> = 0.029&middot;V&sup2;, but A = 0.028 was computed (Session 53, with a length scale fitted in Sessions 65&ndash;66)
-              for &#x03C1;<sub>crit</sub> = A&middot;V<sup>0.5</sup>. Whether a disc crosses the knee is therefore reopened and
-              estimator-dependent. This is the{' '}
-              <a href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>locality no-go</a>{' '}
-              (Milgrom instance) seen on the velocity axis: <em>a knee keyed on local volumetric density must
-              fall as V<sup>&minus;2</sup> to track an a&#x2080; acceleration threshold; the framework makes it
-              rise as V<sup>+2</sup></em>. Finding: <code>rho-crit-velocity-exponent-mond-requires-minus2.md</code>.
+              for &#x03C1;<sub>crit</sub> = A&middot;V<sup>0.5</sup>.</p>
+              </details>
             </div>
             <div style={{ background: 'rgba(239, 68, 68, 0.08)', border: '1px solid rgba(239, 68, 68, 0.3)', borderRadius: '0.375rem', padding: '0.75rem', marginTop: '0.5rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
               <strong style={{ color: '#ef4444' }}>✗ CLOSED — Audited-Negative (2026-06-07).</strong> The decisive test was run

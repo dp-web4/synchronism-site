@@ -4,6 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { navigationTree } from '@/lib/navigation';
 import { COUNT_MAP_SENTENCE, PENDING_DECISIONS } from '@/lib/ledger';
+import { CHEM_COUNTER_GLOSS } from '@/lib/chemistryCounter';
 import { learningPaths } from '@/lib/paths';
 
 // Landing step labels are computed from the path list (2026-10-09: two visitor personas
@@ -70,7 +71,7 @@ export default function Home() {
           known physics renamed, which parts the data killed, and what that rules out for any theory of the same shape.{' '}
           <strong>This is an AI-run research notebook: the research, audits and computations are done by AI agents, with one
           human, the project lead (&ldquo;dp&rdquo; throughout this site), setting direction and overseeing. No journal and no
-          outside physicist has reviewed it.</strong>{' '}<strong>&ldquo;Coherence&rdquo; here is a score for how collectively a system&apos;s parts act, computed from its density; it is not quantum coherence,.</strong> (<a href="#not-quantum-coherence" style={{ color: 'var(--color-accent-blue)' }}>What it is instead</a>.){' '}
+          outside physicist has reviewed it.</strong>{' '}<strong>&ldquo;Coherence&rdquo; here is a score for how collectively a system&apos;s parts act, computed from its density; it is not quantum coherence.</strong> (<a href="#not-quantum-coherence" style={{ color: 'var(--color-accent-blue)' }}>What it is instead</a>.){' '}
           The bet: a single dial &mdash; how coherently a system&apos;s parts act together, computed from its
           density &mdash; might explain what currently needs a separate patch at every scale (dark matter for
           galaxies, wavefunction collapse for quantum measurement). That is what the equation tried to do.
@@ -461,7 +462,7 @@ export default function Home() {
               convention-driven ones; the explorer's by-equation table (11-12) agrees. This states each piece's status; the count is unchanged. */}
           <section id="sector-status" style={{ marginBottom: '1.5rem', scrollMarginTop: '5rem' }}>
           <p id="family-not-one-theory" style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', margin: '0 0 0.75rem', scrollMarginTop: '5rem' }}>
-            <strong>&ldquo;The framework&rdquo; is currently a family, not one theory.</strong> Four different functions share the symbol C, two candidate dynamics are on offer, and {PENDING_DECISIONS.length} choices between versions are{' '}
+            <strong>&ldquo;The framework&rdquo; is currently a family, not one theory.</strong> Four different functions share the symbol C (a fifth, on the consciousness pages, is never defined), two candidate dynamics are on offer, and {PENDING_DECISIONS.length} choices between versions are{' '}
             <Link href="/honest-assessment#pending-decisions" style={{ color: 'var(--color-accent-blue)' }}>waiting on the project lead</Link>, so data can rule out versions but not the family as a whole. (Moved here from the opening paragraph 2026-11-24: a casual simulated-visitor persona met four C&apos;s before understanding one; the hero keeps a one-line pointer.)
             <br /><strong>Which label answers which question:</strong> a <em>status badge</em> describes one page&apos;s claim; a <em>scoreboard word</em> (Excluded, Is MOND, Is &Lambda;, Survives&hellip;) describes how a whole piece of the framework fared against data; a <em>ledger class</em> (framework-specific, inherited from MOND, construction check&hellip;) says what kind of refutation a counted row is; <em>operational states</em> and <em>lifecycle verbs</em> track where a test is in its life. To ask &ldquo;did this part of the theory survive contact with data?&rdquo;, read the scoreboard word.
           </p>
@@ -491,7 +492,7 @@ export default function Home() {
             <p style={{ fontSize: '0.75rem', color: 'var(--color-text-muted)', margin: '0.4rem 0 0', lineHeight: 1.55 }}>
               This is the site&apos;s reading of the{' '}
               <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>research ledger</Link>, by piece, not a count. Which variant is &ldquo;the framework&rdquo; is itself undecided: {PENDING_DECISIONS.length} forks are{' '}
-              <Link href="/honest-assessment#pending-decisions" style={{ color: 'var(--color-accent-blue)' }}>queued on the project lead</Link>, the oldest since August, so a new dataset can refute a variant but not the framework as a whole. The count of
+              <Link href="/honest-assessment#pending-decisions" style={{ color: 'var(--color-accent-blue)' }}>queued on the project lead</Link>, the oldest since August, so a new dataset can refute a variant but not the framework as a whole. Read as the union of the variants actually written down, it can be refuted, and is close to it: <Link href="/honest-assessment#union" style={{ color: 'var(--color-accent-blue)' }}>three cells remain</Link>. The count of
               refutations below is ledger bookkeeping and is unchanged: it counts tests registered with a failure condition, so the two strongest
               exclusions of the density law sit outside it. Whether they become counted rows is a decision for the project lead. Sources: explorer
               2026-11-12 (<code>exclusion_table_by_equation.py</code>, 44 executed losses by equation), the ledger blocks of 2026-09-24, 10-18,
@@ -717,7 +718,7 @@ export default function Home() {
               </div>
               <div className="card" style={{ textAlign: 'center' }}>
                 <div style={{ fontSize: '1.8rem', fontWeight: 700, color: 'var(--color-accent-violet)' }}>1,703</div>
-                <div style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }} title="Read from the archive's chemistry 'phenomenon type' counter at session #1,840; the chemistry corpus is 2,671 sessions.">The chemistry track&apos;s phenomenon-type counter, not a session count</div>
+                <div style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }} title={CHEM_COUNTER_GLOSS}>The chemistry track&apos;s &ldquo;phenomenon type&rdquo; counter: one per session, so a session count, not a count of distinct phenomena</div>
                 <div style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginTop: '0.2rem' }}>Read at session #1,840; the chemistry corpus is 2,671 sessions. 23 curated on-site; a 2-parameter null model matches or beats every correlation. The per-material γ table behind the 1,703 is unpublished, so the count is not reproducible.</div>
               </div>
               <div className="card" style={{ textAlign: 'center' }}>
@@ -770,8 +771,8 @@ export default function Home() {
               <Link href="/galaxy-rotation" className="card" style={{ textDecoration: 'none' }}>
                 <h3 style={{ color: 'var(--color-accent-blue)' }}>Galaxies</h3>
                 <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-                  Why do outer stars orbit too fast? Keyed on density, the equation barely changes gravity in a real
-                  galaxy and loses to MOND on SPARC. Keyed on acceleration it fits, and is MOND&apos;s own formula.
+                  Why do outer stars orbit too fast? Keyed on density, the equation gives the wrong shape of rotation curve at every
+                  calibration tried and loses to MOND on SPARC. Keyed on acceleration it fits, and is MOND&apos;s own formula.
                   The page opens with the plain version; new readers may prefer the Galaxy Curve Plotter first.
                   (The environment-scatter add-on failed on 141 SPARC galaxies against a 3D density map; the 14,610 above is a different
                   run, a qualitative curve match. The dark-matter mechanism carried a sign error on the Bullet Cluster.)

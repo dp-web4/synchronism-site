@@ -397,8 +397,12 @@ export default function CoherenceFunction() {
           <code>explorer/scripts/compander_family_aic_bic_real_sparc.py</code>, which inverts g<sub>bar</sub>&nbsp;=&nbsp;g<sub>obs</sub>&middot;&mu;(g<sub>obs</sub>/a<sub>0</sub>).
           The TEST-09/10 ceiling scripts are a different realization again: floored C keyed on g<sub>bar</sub>, with a
           1/&phi; exponent.)
-          The density-keyed form never leaves its linear regime in any SPARC disk and loses head-to-head at
-          &#x0394;BIC +2843 (archive 2026-08-24). Every number below is a statement about the acceleration-keyed
+          The density-keyed form loses head-to-head at &#x0394;BIC +2843 (archive 2026-08-24). Which regime its discs sit in depends on the knee:
+          at the retired units-hybrid 0.029&middot;V&sup2; none leaves the linear regime; at the archive&apos;s 0.028&middot;V<sup>0.5</sup>, 45 of 122
+          galaxies have points above the knee; and the free fit behind +2843 puts the knee at 4.4&times;10<sup>&minus;6</sup> M<sub>&#x2609;</sub>/pc&sup3;,
+          below every disc, so its discs sit in the log regime with C &asymp; 0.31&ndash;0.49 (see the{' '}
+          <Link href="/coherence-explorer" style={{ color: 'var(--color-accent-blue)' }}>Coherence Explorer</Link> caption). Until 2026-11-30 this
+          sentence said it &ldquo;never leaves its linear regime in any SPARC disk&rdquo;, which held only at the retired knee. Every number below is a statement about the acceleration-keyed
           branch; two simulated-visitor personas read this table as the density law and could not reconcile it with the
           straight line the Coherence Explorer shows &mdash; they were reading two models under one symbol.
           <table style={{ width: '100%', marginTop: '0.6rem', marginBottom: '0.6rem', borderCollapse: 'collapse', fontSize: '0.84rem' }}>

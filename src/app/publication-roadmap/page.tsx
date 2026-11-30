@@ -19,7 +19,7 @@ const papers = [
   {
     category: 'Chemistry / Materials',
     items: [
-      { name: 'γ Framework: 1,703 Phenomena', readiness: 0.75, novelty: 'Unified property scaling', circularity: '60%' },
+      { name: 'γ Framework: 1,703 chemistry sessions (one "type" per session)', readiness: 0.75, novelty: 'Unified property scaling', circularity: '60%' },
       { name: 'η Pair-Breaking as Design Target', readiness: 0.65, novelty: 'Materials optimization', circularity: '80%' },
       { name: 'Channel Independence Discovery', readiness: 0.50, novelty: 'γ_phonon ⊥ γ_spin finding', circularity: '10%' },
     ],

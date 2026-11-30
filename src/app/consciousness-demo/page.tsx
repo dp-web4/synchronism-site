@@ -68,7 +68,10 @@ export default function ConsciousnessDemo() {
           The <strong>C</strong> here is the 0&nbsp;&rarr;&nbsp;1 output of the density-keyed
           C<sub>&rho;</sub>&nbsp;=&nbsp;tanh(&gamma;&nbsp;ln(&rho;/&rho;<sub>crit</sub>&nbsp;+&nbsp;1)). It is <em>not</em> the C behind the
           site&apos;s galaxy fits: those use acceleration-keyed variants (C<sub>g</sub>, C<sub>a</sub>, order 0.3&ndash;1 on SPARC
-          discs), while C<sub>&rho;</sub> on the same discs is ~10<sup>&minus;3</sup> or below. See the glossary&apos;s{' '}
+          discs), while C<sub>&rho;</sub> on the same discs runs from ~10<sup>&minus;3</sup> to ~1 depending on which knee is used (~10<sup>&minus;3</sup> at the
+          retired units-hybrid knee; up to 0.99 in bright disc centres at the archive&apos;s 0.028&middot;V<sup>0.5</sup>; 0.31&ndash;0.49 at the free fit;
+          until 2026-11-30 this said &ldquo;~10<sup>&minus;3</sup> or below&rdquo;, true only at the first). Either way it is a different function of a
+          different variable. See the glossary&apos;s{' '}
           <Link href="/glossary#which-c-which-gamma" style={{ color: 'var(--color-accent-blue)' }}>Which C? Which &gamma;?</Link> entry. This demo asks
           <em> where on that one axis consciousness might sit</em>, and its honest answer is: nobody can currently
           say, because <strong>no calibration procedure maps EEG, fMRI, or IIT-&Phi; onto the C axis at all.</strong>

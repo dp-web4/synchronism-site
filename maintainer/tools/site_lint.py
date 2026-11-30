@@ -24,6 +24,33 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    # Added 2026-11-30 (visitor Passes 1-4; maintainer plotter re-run; explorer 11-28 Cassini calibration drained).
+    (r"not a session count", "2026-11-30",
+     "1,703 went up by one per session from #138 (1,703 = 1,840 - 137): in effect a session count; render src/lib/chemistryCounter.ts", 1),
+    (r"a counter of phenomenon types, not of sessions", "2026-11-30", "contradicts the type = session - 137 audit; use chemistryCounter.ts", 1),
+    (r"1,703 Phenomena", "2026-11-30", "1,703 is not a count of distinct phenomena"),
+    (r"never leaves its linear regime", "2026-11-30",
+     "true only at the retired 0.029 V^2 knee; 45/122 cross at the archive knee, the +2843 fit sits in the log regime"),
+    (r"on the same discs is ~10<sup>&minus;3</sup> or below", "2026-11-30", "C_rho runs ~1e-3 to ~1 depending on the knee"),
+    (r"barely changes gravity in a real", "2026-11-30", "true only at the cosmological knee; say it gets the shape wrong"),
+    (r"same result here, so it lies on the gray line", "2026-11-30",
+     "quadrature wiring sits up to 114 km/s above gray at the archive knee (plotter_quadrature_wiring_at_archive_knee.py)", 1),
+    (r"which does nothing at all", "2026-11-30", "quadrature wiring is inert only at the units-hybrid knee"),
+    (r"wires the same C the other way and does nothing\.", "2026-11-30", "quadrature wiring is inert only at the units-hybrid knee", 1),
+    (r"Cassini demands (&delta;|δ) (&#x2273;|≳) 2\.5", "2026-11-30",
+     "misquote: DHF24's delta = 2.49 is a bulge-free best fit; Cassini's demand is a curve in (a0, delta)"),
+    (r"reproduces the published 1\.9(σ|&sigma;)", "2026-11-30", "11-07 compared two different statistics; the Q2 reproduction is 2026-11-28's", 1),
+    (r"harsher than the published one on the published family", "2026-11-30", "calibrated 2026-11-28: on DHF24's footing the pipeline is slightly lenient", 1),
+    (r"C names five functions", "2026-11-30", "four physics functions plus an undefined consciousness construct"),
+    (r"specific pre-registered threshold", "2026-11-30", "TEST-09 is registered, not pre-registered", 1),
+    (r"&ldquo;you can stop here&rdquo; box", "2026-11-30", "no such box; quote 'On the Beginner Path? You're done.'"),
+    (r"quantum coherence,\.", "2026-11-30", "typo"),
+    (r"a number density of particles stands in", "2026-11-30", "chemistry fits used T/theta_D and 13.6 eV/IE proxies"),
+    (r"Newtonian-consistent with different cuts", "2026-11-30", "Banik et al. 2024: MOND excluded at 16 sigma; give both sides at published strength", 1),
+    (r"GW170817 constrains the tensor sector", "2026-11-30", "GW170817 rules out the original TeVeS class", 1),
+    (r"registered galaxy value — refuted", "2026-11-30", "gamma = 2 is disfavoured (~2 sigma by galaxy), not refuted", 1),
+    (r"Crater II is (the system )?where MOND(&apos;|\\')s (a-priori|advance) prediction held", "2026-11-30",
+     "Crater II's disruption removes it as a test of MOND's prediction as well as of the cap", 1),
     # Added 2026-11-29 (visitor Passes 2-4; maintainer C_a perihelion run).
     (r"only structural difference from MOND", "2026-11-29",
      "C_a also differs by its 0.618 exponent, which boosts more than MOND above ~2 a0 and is excluded by perihelia", 1),

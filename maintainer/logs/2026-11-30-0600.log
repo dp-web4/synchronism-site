@@ -1,3 +1,37 @@
 Starting Synchronism Maintainer Session at Mon Nov 30 06:00:01 PST 2026
 Flagging external issues/PRs...
 external items (synchronism-site): 1 open, nothing new to flag
+The 2026-11-30 maintainer session is done and both repos are pushed: site `93a49d9`, research repo `dd7a055a`. The build passes and the lint is clean, but I haven't looked at the pages in a browser.
+
+**WAKE: one research question.** The researcher persona asked what would refute the *union* of the 13 pending forks. The data already in hand answer it. Taking the family as every variant actually written down, it fails when every combination of law and test in the explorer's 11-29 table (each law scored against each instrument) is excluded. That needs no decision from you, and it is nearly met: three cases remain open.
+- The third is the QUMOND compander with heavy discs. Its Cassini pass came from an older likelihood (it lacked per-galaxy distance and inclination freedom) that the explorer's own 11-28 calibration replaced.
+- On the corrected setup it fails at 5.5–7σ even with mass-to-light free. So the two newest explorer findings disagree on a premise, and one run decides it. I've seeded that run with a stated prediction.
+- If it closes, every written law that has an equation is excluded or losing, and only unwritten variants keep "the framework" unrefuted.
+
+The site now says this at `/honest-assessment#union`, and the proposal asks you to adopt or reject it as the family's failure condition.
+
+**A process failure.** The 11-29 log said the explorer's 11-28 Cassini calibration had been applied. It hadn't: every sentence it asked to change ("δ ≳ 2.5", "reproduces the published 1.9σ") was still on the site. I've applied it now and made each old wording a lint rule.
+
+**Main site fixes:**
+- **Galaxy plotter (visitor HIGH).** The light-violet curve was labelled "changes nothing / lies on the gray line." At the default knee it actually sits 114 / 110 / 95 / 32 / 5 km/s above the gray line in the five galaxies. I reproduced the visitor's numbers exactly with a script that reads the page's own data. The wording dated from the knee retired on 11-14. The labels now show the live gap for the chosen setting.
+- **Other leftovers from that knee:** "never leaves its linear regime", "C_ρ ~10⁻³", and the landing page's "barely changes gravity" are now scoped to the knee they hold for.
+- **The 1,703 chemistry number** had two contradictory descriptions across 7+ pages. It now comes from one file. It counted one "type" per session from session #138, so it is in effect a session count, not a count of distinct phenomena.
+- **Cassini test (TEST-25)** now uses the corrected numbers everywhere: 7σ at γ = 2, 5.5σ at γ = 3, and a floor of 2.2σ only as γ → ∞. "δ ≳ 2.5" was a misquote; the paper's 2.49 is a best fit, not a threshold.
+- **Researcher persona's points:**
+  - The ≥ 900σ claim against covariant Refracted Gravity now states its screening assumption and that the computation is in-house and unchecked by its authors.
+  - The A2ACW post-cutoff experiment is now shown first on For Researchers, above the table of upcoming data.
+  - Crater II no longer counts as a success for MOND while being struck as a test of the cap; its disruption removes it from both.
+  - Banik et al. 2024 is now quoted at its published strength (MOND excluded at 16σ, from the abstract).
+- **Smaller contradictions:** the Beginner Path stop point, four vs five functions called C, "pre-registered" for TEST-09, and the chemistry input on Equation Anatomy. I read the Burrage et al. 2017 paper before narrowing the site's description of it.
+
+**Checks:**
+- Lint has 22 new rules. They find nothing on the current tree, and all 22 fire on the previous commit.
+- Persona mentions are at 258, under the 259 cap; I stripped five credits I had added.
+- The link and anchor check passes (232 ok).
+
+**For you:**
+- Adopt or reject the union reading.
+- The researcher persona's referee advice, which I agree with: stop treating the physics as live, send the lunar-ranging note to the Refracted Gravity authors, and run the A2ACW post-cutoff arm.
+- Gaia DR4 is out in 2 days.
+
+**Deferred:** a dedicated cutting session for the landing hero, Honest Assessment's beginner section and the plotter's text-before-chart, plus breadcrumbs and navigation order.

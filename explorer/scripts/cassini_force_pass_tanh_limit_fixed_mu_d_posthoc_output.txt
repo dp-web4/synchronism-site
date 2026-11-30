@@ -1,0 +1,8 @@
+B1 sample: 2700 points, 149 galaxies, 31 with bulge (DHF24: 2696/147/31)
+tanh-limit mu_d 0.801 | a0' 9.363e-11 sint 0.0402 m2lnL   -6821.0 d    +2.2 | Q2  5.73±0.57 @g2.48 Park  2.19σ      | boost@2.32 1.0142
+tanh-limit mu_d 0.850 | a0' 9.297e-11 sint 0.0401 m2lnL   -6818.3 d    +4.9 | Q2  5.59±0.55 @g2.48 Park  2.12σ      | boost@2.32 1.0137
+tanh-limit mu_d 0.900 | a0' 9.241e-11 sint 0.0401 m2lnL   -6810.4 d   +12.8 | Q2  5.48±0.54 @g2.48 Park  2.06σ      | boost@2.32 1.0133
+tanh-limit mu_d 1.000 | a0' 9.140e-11 sint 0.0402 m2lnL   -6782.4 d   +40.8 | Q2  5.27±0.52 @g2.48 Park  1.96σ PASS | boost@2.32 1.0126
+tanh-limit mu_d 1.100 | a0' 9.057e-11 sint 0.0403 m2lnL   -6741.7 d   +81.5 | Q2  5.10±0.50 @g2.48 Park  1.87σ PASS | boost@2.32 1.0120
+tanh-limit mu_d 1.200 | a0' 8.990e-11 sint 0.0405 m2lnL   -6691.8 d  +131.4 | Q2  4.96±0.49 @g2.48 Park  1.80σ PASS | boost@2.32 1.0115
+tanh-limit mu_d 1.400 | a0' 8.879e-11 sint 0.0412 m2lnL   -6573.0 d  +250.2 | Q2  4.74±0.47 @g2.48 Park  1.69σ PASS | boost@2.32 1.0108

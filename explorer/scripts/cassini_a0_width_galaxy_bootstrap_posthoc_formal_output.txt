@@ -1,0 +1,3 @@
+FULL g3 la0 -9.56349 formal sigma(log a0) 0.01283
+FULL d3 la0 -10.01942 formal sigma(log a0) 0.01183
+FULL lim la0 -10.02861 formal sigma(log a0) 0.01226

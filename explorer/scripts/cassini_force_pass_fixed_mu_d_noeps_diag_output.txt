@@ -1,0 +1,6 @@
+B1 sample: 2700 points, 149 galaxies, 31 with bulge (DHF24: 2696/147/31)
+USE_EPS False; arm nob: 118 galaxies; GRID -1.5..1.100
+gamma 3.00 mu_d 0.800 | a0 2.589e-10 sint 0.0655 m2lnL   -6077.8 d   +745.4 | Q2  10.95±0.43 @g2.48 Park   5.05σ      | boost@2.32 1.0440
+gamma 3.00 mu_d 1.220 | a0 2.213e-10 sint 0.0668 m2lnL   -5978.1 d   +845.1 | Q2   7.58±0.34 @g2.48 Park   3.27σ      | boost@2.32 1.0274
+gamma 3.00 mu_d 1.600 | a0 1.993e-10 sint 0.0698 m2lnL   -5737.1 d  +1086.1 | Q2   5.81±0.29 @g2.48 Park   2.31σ      | boost@2.32 1.0197
+gamma 3.00 mu_d 2.400 | a0 1.673e-10 sint 0.0781 m2lnL   -5115.5 d  +1707.7 | Q2   3.59±0.21 @g2.48 Park   1.10σ PASS | boost@2.32 1.0109

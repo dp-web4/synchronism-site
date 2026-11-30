@@ -1,0 +1,30 @@
+B1 sample: 2700 points, 149 galaxies, 31 with bulge (DHF24: 2696/147/31)
+arm nob: 118 galaxies; GRID -1.5..1.100
+gamma 1.00 mu_d 0.800 | a0 8.567e-11 sint 0.0408 m2lnL   -6785.1 d    +38.1 | Q2  20.69±0.61 @g2.00 Park  10.04σ      | boost@2.32 1.1569
+gamma 1.00 mu_d 1.000 | a0 8.263e-11 sint 0.0412 m2lnL   -6696.7 d   +126.5 | Q2  19.99±0.60 @g2.00 Park   9.69σ      | boost@2.32 1.1482
+gamma 1.00 mu_d 1.200 | a0 8.033e-11 sint 0.0421 m2lnL   -6565.8 d   +257.4 | Q2  19.45±0.60 @g2.00 Park   9.41σ      | boost@2.32 1.1417
+gamma 1.00 mu_d 1.400 | a0 7.851e-11 sint 0.0432 m2lnL   -6413.8 d   +409.4 | Q2  19.01±0.59 @g2.00 Park   9.19σ      | boost@2.32 1.1366
+gamma 1.00 mu_d 1.700 | a0 7.618e-11 sint 0.0452 m2lnL   -6168.8 d   +654.4 | Q2  18.44±0.59 @g2.00 Park   8.89σ      | boost@2.32 1.1302
+gamma 1.00 mu_d 2.000 | a0 7.415e-11 sint 0.0475 m2lnL   -5918.7 d   +904.5 | Q2  17.94±0.58 @g2.00 Park   8.63σ      | boost@2.32 1.1246
+gamma 1.00 mu_d 2.500 | a0 7.106e-11 sint 0.0517 m2lnL   -5510.5 d  +1312.7 | Q2  17.15±0.58 @g2.00 Park   8.22σ      | boost@2.32 1.1164
+gamma 1.00 mu_d 3.000 | a0 6.812e-11 sint 0.0564 m2lnL   -5124.4 d  +1698.8 | Q2  16.39±0.58 @g2.00 Park   7.82σ      | boost@2.32 1.1086
+gamma 2.00 mu_d 0.800 | a0 1.783e-10 sint 0.0402 m2lnL   -6814.8 d     +8.4 | Q2  15.27±0.81 @g2.48 Park   6.93σ      | boost@2.32 1.0739
+gamma 2.00 mu_d 1.000 | a0 1.728e-10 sint 0.0404 m2lnL   -6751.9 d    +71.3 | Q2  14.45±0.77 @g2.48 Park   6.57σ      | boost@2.32 1.0687
+gamma 2.00 mu_d 1.200 | a0 1.690e-10 sint 0.0410 m2lnL   -6641.6 d   +181.6 | Q2  13.89±0.74 @g2.48 Park   6.31σ      | boost@2.32 1.0652
+gamma 2.00 mu_d 1.400 | a0 1.660e-10 sint 0.0419 m2lnL   -6506.6 d   +316.6 | Q2  13.43±0.72 @g2.48 Park   6.10σ      | boost@2.32 1.0624
+gamma 2.00 mu_d 1.700 | a0 1.624e-10 sint 0.0435 m2lnL   -6281.9 d   +541.3 | Q2  12.90±0.71 @g2.48 Park   5.85σ      | boost@2.32 1.0592
+gamma 2.00 mu_d 2.000 | a0 1.594e-10 sint 0.0453 m2lnL   -6047.4 d   +775.8 | Q2  12.45±0.69 @g2.48 Park   5.63σ      | boost@2.32 1.0566
+gamma 2.00 mu_d 2.500 | a0 1.550e-10 sint 0.0488 m2lnL   -5657.6 d  +1165.6 | Q2  11.81±0.67 @g2.48 Park   5.32σ      | boost@2.32 1.0528
+gamma 2.00 mu_d 3.000 | a0 1.510e-10 sint 0.0525 m2lnL   -5282.8 d  +1540.4 | Q2  11.22±0.65 @g2.48 Park   5.03σ      | boost@2.32 1.0495
+gamma 3.00 mu_d 0.800 | a0 2.714e-10 sint 0.0402 m2lnL   -6820.2 d     +3.0 | Q2  12.14±0.77 @g2.48 Park   5.39σ      | boost@2.32 1.0504
+gamma 3.00 mu_d 1.000 | a0 2.638e-10 sint 0.0402 m2lnL   -6765.7 d    +57.5 | Q2  11.41±0.73 @g2.48 Park   5.06σ      | boost@2.32 1.0464
+gamma 3.00 mu_d 1.200 | a0 2.584e-10 sint 0.0408 m2lnL   -6662.2 d   +161.0 | Q2  10.90±0.70 @g2.48 Park   4.82σ      | boost@2.32 1.0437
+gamma 3.00 mu_d 1.400 | a0 2.543e-10 sint 0.0416 m2lnL   -6532.7 d   +290.5 | Q2  10.52±0.68 @g2.48 Park   4.64σ      | boost@2.32 1.0417
+gamma 3.00 mu_d 1.700 | a0 2.494e-10 sint 0.0430 m2lnL   -6314.8 d   +508.4 | Q2  10.07±0.66 @g2.48 Park   4.42σ      | boost@2.32 1.0394
+gamma 3.00 mu_d 2.000 | a0 2.454e-10 sint 0.0447 m2lnL   -6085.5 d   +737.7 | Q2   9.71±0.64 @g2.48 Park   4.24σ      | boost@2.32 1.0376
+gamma 3.00 mu_d 2.500 | a0 2.397e-10 sint 0.0479 m2lnL   -5702.0 d  +1121.2 | Q2   9.19±0.62 @g2.48 Park   3.99σ      | boost@2.32 1.0350
+gamma 3.00 mu_d 3.000 | a0 2.345e-10 sint 0.0514 m2lnL   -5331.3 d  +1491.9 | Q2   8.72±0.60 @g2.48 Park   3.76σ      | boost@2.32 1.0328
+B1 sample: 2700 points, 149 galaxies, 31 with bulge (DHF24: 2696/147/31)
+USE_EPS True; arm nob: 118 galaxies; GRID -1.5..1.100
+gamma 2.00 mu_d 0.747 | a0 1.801e-10 sint 0.0403 m2lnL   -6818.5 d     +4.7 | Q2  15.55±0.82 @g2.48 Park   7.05σ      | boost@2.32 1.0758
+gamma 3.00 mu_d 0.765 | a0 2.732e-10 sint 0.0402 m2lnL   -6821.8 d     +1.4 | Q2  12.32±0.78 @g2.48 Park   5.47σ      | boost@2.32 1.0513

@@ -1,0 +1,9 @@
+POST-HOC (not in PREREG 827801b): large-gamma cells, where the 11-28 profile put the compander's floor
+B1 sample: 2700 points, 149 galaxies, 31 with bulge (DHF24: 2696/147/31)
+USE_EPS True; arm nob: 118 galaxies; GRID -1.5..1.100
+gamma 10.00 mu_d 0.800 | a0 9.262e-10 sint 0.0402 m2lnL   -6822.4 d     +0.8 | Q2   7.60±0.65 @g2.48 Park   3.14σ      | boost@2.32 1.0231
+gamma 10.00 mu_d 0.900 | a0 9.130e-10 sint 0.0401 m2lnL   -6809.4 d    +13.8 | Q2   7.28±0.62 @g2.48 Park   2.98σ      | boost@2.32 1.0218
+gamma 10.00 mu_d 1.000 | a0 9.027e-10 sint 0.0401 m2lnL   -6779.2 d    +44.0 | Q2   7.03±0.60 @g2.48 Park   2.86σ      | boost@2.32 1.0208
+gamma 10.00 mu_d 1.100 | a0 8.943e-10 sint 0.0403 m2lnL   -6736.5 d    +86.7 | Q2   6.84±0.59 @g2.48 Park   2.77σ      | boost@2.32 1.0200
+gamma 10.00 mu_d 1.200 | a0 8.867e-10 sint 0.0406 m2lnL   -6684.8 d   +138.4 | Q2   6.66±0.57 @g2.48 Park   2.68σ      | boost@2.32 1.0193
+gamma 10.00 mu_d 1.400 | a0 8.750e-10 sint 0.0412 m2lnL   -6563.0 d   +260.2 | Q2   6.39±0.55 @g2.48 Park   2.54σ      | boost@2.32 1.0183

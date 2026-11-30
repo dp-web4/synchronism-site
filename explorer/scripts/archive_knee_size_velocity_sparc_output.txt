@@ -1,0 +1,19 @@
+parsed 175 galaxies
+
+== Vflat>0, all Q: N = 135 ==
+  R_eff      slope 0.861 ± 0.092 (boot)  scatter 0.242 dex | R0 at slope 0.75: 0.090 kpc/(km/s)^0.75 (x1.29 of 0.07) | R(100 km/s) fit 2.69 kpc vs archive 2.21
+             inverse-regression slope 1.974  (bracket for errors-in-V)
+  1.678 R_d  slope 0.997 ± 0.088 (boot)  scatter 0.233 dex | R0 at slope 0.75: 0.116 kpc/(km/s)^0.75 (x1.66 of 0.07) | R(100 km/s) fit 3.41 kpc vs archive 2.21
+             inverse-regression slope 1.892  (bracket for errors-in-V)
+  R_d        slope 0.997 ± 0.087 (boot)  scatter 0.233 dex | R0 at slope 0.75: 0.069 kpc/(km/s)^0.75 (x0.99 of 0.07) | R(100 km/s) fit 2.03 kpc vs archive 2.21
+             inverse-regression slope 1.892  (bracket for errors-in-V)
+
+== Vflat>0, Q<=2: N = 129 ==
+  R_eff      slope 0.914 ± 0.095 (boot)  scatter 0.231 dex | R0 at slope 0.75: 0.091 kpc/(km/s)^0.75 (x1.30 of 0.07) | R(100 km/s) fit 2.67 kpc vs archive 2.21
+             inverse-regression slope 1.997  (bracket for errors-in-V)
+  1.678 R_d  slope 1.038 ± 0.097 (boot)  scatter 0.224 dex | R0 at slope 0.75: 0.121 kpc/(km/s)^0.75 (x1.73 of 0.07) | R(100 km/s) fit 3.41 kpc vs archive 2.21
+             inverse-regression slope 1.931  (bracket for errors-in-V)
+  R_d        slope 1.038 ± 0.098 (boot)  scatter 0.224 dex | R0 at slope 0.75: 0.072 kpc/(km/s)^0.75 (x1.03 of 0.07) | R(100 km/s) fit 2.03 kpc vs archive 2.21
+             inverse-regression slope 1.931  (bracket for errors-in-V)
+
+archive 7-galaxy table (S53): OLS slope 0.622; mean R/V^0.75 = 0.088

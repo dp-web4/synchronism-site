@@ -67,9 +67,8 @@ export default function DarkEnergy() {
           (it is the definition of &Omega;<sub>m</sub>, not a fit &mdash; which is also why the archive&apos;s
           &ldquo;derived &Omega;<sub>&Lambda;</sub>&nbsp;=&nbsp;1&minus;&Omega;<sub>m</sub>&rdquo; is an identity,
           not a prediction), leaving <strong>&gamma; as the single parameter</strong>. Note the honest caveat
-          carried from the galaxy sector: &rho;<sub>crit</sub> is calibrated per sector (A&middot;V&sup2;<sub>flat</sub>{' '}
-          galactically; C&#x2080;&nbsp;=&nbsp;&Omega;<sub>m</sub> cosmologically), and the two calibrations are
-          unanchored against each other by ~10&sup1;&#x2070; &mdash; the &ldquo;one equation&rdquo; carries
+          carried from the galaxy sector: &rho;<sub>crit</sub> is calibrated per sector (A&middot;V<sub>flat</sub><sup>0.5</sup>{' '} galactically; C&#x2080;&nbsp;=&nbsp;&Omega;<sub>m</sub> cosmologically), and the two calibrations are
+          unanchored against each other by about seven orders of magnitude (cosmological knee &rho;<sub>&Lambda;</sub>/2 &asymp; 4&times;10<sup>&minus;8</sup> M<sub>&#x2609;</sub>/pc&sup3; against the archive&apos;s galactic 0.028&middot;V<sup>0.5</sup> &asymp; 0.4 at 200 km/s; the ~10&sup1;&#x2070; printed here until 2026-12-01 used 0.029&middot;V&sup2;, a units slip no archive fit uses) &mdash; the &ldquo;one equation&rdquo; carries
           sector-dependent constants, stated here where the sector is introduced.
         </p>
         <p>

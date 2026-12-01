@@ -7,6 +7,7 @@ import RelatedConcepts from '@/components/RelatedConcepts';
 import ValidationBadge from '@/components/ValidationBadge';
 import { THIRD_PARTY_CLAIM_LABEL } from '@/lib/ledger';
 import EquationDisplay from '@/components/EquationDisplay';
+import Dr4Glance from '@/components/Dr4Glance';
 
 export default function WideBinaries() {
   return (
@@ -134,8 +135,7 @@ export default function WideBinaries() {
 
         <h2>The Data</h2>
         <p>
-          The European Space Agency&apos;s Gaia mission (Data Release 3) provides the necessary
-          measurements: positions, proper motions, parallaxes, and radial velocities for over a
+          The European Space Agency&apos;s Gaia mission provides the necessary measurements (every published analysis so far uses Data Release 3; Data Release 4 is the tile below): positions, proper motions, parallaxes, and radial velocities for over a
           billion stars. From this, wide binary candidates can be identified and their orbital
           dynamics characterized.
           {' '}<a href="https://gea.esac.esa.int/archive/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-accent-blue)' }}>Gaia Archive (ESA) &rarr;</a>
@@ -145,7 +145,7 @@ export default function WideBinaries() {
           <div className="card" style={{ textAlign: 'center' }}>
             <div style={{ fontSize: '1.3rem', fontWeight: 700, color: '#38bdf8' }}>Gaia DR4</div>
             <div style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
-              Released 2 December 2026; published analyses likely take months
+              Scheduled for 2 December 2026; published analyses likely take months
             </div>
           </div>
           <div className="card" style={{ textAlign: 'center' }}>
@@ -204,8 +204,9 @@ export default function WideBinaries() {
         </div>
 
         <h2 id="dr4">Gaia DR4: 2 December 2026</h2>
+        <Dr4Glance />
         <p>
-          ESA has set DR4 (66 months of data) for 2 December 2026. A reading key for this framework (a table, written before the data, that turns each possible measured boost into the value of &#x03B3; it would imply) was committed before the data (<code>maintainer/scripts/wb_dr4_reading_key_PREREG.md</code>, 2026-11-06). Whatever DR4 shows, it <strong>cannot raise the novelty count</strong>: every outcome lands on a compander member (the compander is this framework&apos;s acceleration-keyed curve, C = tanh(&#x03B3; ln(1 + g/a<sub>0</sub>&prime;)), which is a MOND interpolating function at every &#x03B3;) that Cassini already excludes unless discs carry over twice their stellar-population M/L. What DR4 decides is MOND&apos;s question: today Chae et al. against Saad &amp; Ting on the same 36 systems, and the earlier large-sample analyses (Banik et al. 2024 and Pittordis &amp; Sutherland, which use the velocity-ratio statistic &#x1E7D;). The key is a dated mapping, not a registered test; adopting it gates on the project lead.
+          ESA has set DR4 (66 months of data) for 2 December 2026. A reading key for this framework (a table, written before the data, that turns each possible measured boost into the value of &#x03B3; it would imply) was committed before the data (<code>maintainer/scripts/wb_dr4_reading_key_PREREG.md</code>, 2026-11-06). Whatever DR4 shows, it <strong>cannot raise the novelty count</strong>: every outcome lands on a compander member (the compander is this framework&apos;s acceleration-keyed curve, C = tanh(&#x03B3; ln(1 + g/a<sub>0</sub>&prime;)), which is a MOND interpolating function at every &#x03B3;) that Cassini already excludes at every &#x03B3; the framework&apos;s rule allows; no disc M/L up to six times the stellar-population value changes that (explorer 2026-11-30). What DR4 decides is MOND&apos;s question: today Chae et al. against Saad &amp; Ting on the same 36 systems, and the earlier large-sample analyses (Banik et al. 2024 and Pittordis &amp; Sutherland, which use the velocity-ratio statistic &#x1E7D;). The key is a dated mapping, not a registered test; adopting it gates on the project lead.
         </p>
         <p id="dr4-decision-status" style={{ background: 'rgba(245,158,11,0.07)', border: '1px solid rgba(245,158,11,0.3)', borderRadius: '0.375rem', padding: '0.6rem 0.9rem', fontSize: '0.88rem', scrollMarginTop: '5rem' }}>
           <strong style={{ color: '#f59e0b' }}>Decision status, checked 2026-11-26 (6 days before release; first stamped 2026-11-13):</strong> the project lead has neither adopted
@@ -261,11 +262,11 @@ export default function WideBinaries() {
               (<code>maintainer/scripts/efe_free_corner_vs_chae2023_points.py</code> and its output.)</li>
             <li><strong>DR4 reading, dated before the data</strong> (key addenda 2026-11-11 and 2026-11-25): take R = boost at 0.2&times;10<sup>&minus;10</sup> divided by boost at
               1.0&times;10<sup>&minus;10</sup>&nbsp;m/s&sup2;. The corner predicts R = 1.79&ndash;1.84; MOND with the external field effect and Newton both predict R &asymp; 1.
-              R &ge; 1.5 has the corner&apos;s shape; R &le; 1.2 rules it out; in between is no result. A per-separation record out to 100&nbsp;kAU is also asked for.</li>
+              R &ge; 1.5 has the corner&apos;s shape; R &le; 1.2 rules it out; in between is no result. The low bin sits near 21&nbsp;kAU for a 1.5&nbsp;M<sub>&#x2609;</sub> pair, where clean samples thin out, so &ldquo;no result&rdquo; is the likely first-round outcome; what is then recorded, and by when, is in the <a href="#dr4-at-a-glance" style={{ color: 'var(--color-accent-blue)' }}>box above</a>. A per-separation record out to 100&nbsp;kAU is also asked for.</li>
           </ul>
         </div>
         <p>
-          Cassini already speaks to this question for modified-Poisson MOND. Desmond, Hees &amp; Famaey 2024 (MNRAS 530, 1781) state that the Solar-System quadrupole &ldquo;implies, to high precision, no deviation from Newtonian gravity in nearby wide binaries&rdquo;; Park et al. 2026 put an upper bound of 2% (95%) on the MOND boost at the Sun&apos;s position (no arXiv locator checked on this site yet; treat as pending, the rule that withdrew &ldquo;Saurabh &amp; Desmond 2024&rdquo;). So a Chae-type boost in DR4 would be in tension with Cassini for that class of theory, whatever it does for rotation curves.
+          Cassini already speaks to this question for modified-Poisson MOND. Desmond, Hees &amp; Famaey 2024 (MNRAS 530, 1781) state that the Solar-System quadrupole &ldquo;implies, to high precision, no deviation from Newtonian gravity in nearby wide binaries&rdquo;; Park, Hees, Famaey, Desmond &amp; Durakovic 2026 (Phys. Rev. D 114, 024066; arXiv:2602.17884, read in LaTeX source by the explorer on 2026-11-28, identifier re-checked 2026-12-01) put a 95% upper bound of 1.0&ndash;1.8% on the MOND boost at the Sun&apos;s position, by interpolating-function family. (Until 2026-12-01 this line said no locator had been checked; three other pages were already calibrating against the paper.) So a Chae-type boost in DR4 would be in tension with Cassini for that class of theory, whatever it does for rotation curves.
         </p>
 
         <h2>Current Observational Status (abstracts re-read 2026-11-08)</h2>

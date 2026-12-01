@@ -51,12 +51,12 @@ export default function QuantumPredictions() {
               <span style={{ fontSize: '0.75rem', padding: '0.15rem 0.5rem', borderRadius: '1rem', background: 'rgba(245, 158, 11, 0.15)', color: '#f59e0b' }}>Reparametrization (standard open-systems result)</span>
             </div>
             <div className="equation" style={{ margin: '0.75rem 0 0.25rem', fontSize: '0.95rem' }}>
-              &#x0393; = &#x03B3;&sup2;(1 &minus; c)
+              &#x0393; = &#x03BA;&sup2;(1 &minus; c)
             </div>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', textAlign: 'center', marginBottom: '0.75rem' }}>
-              Decoherence rate, where c = environmental noise correlation. Here &#x03B3; is a system&ndash;bath coupling
-              strength, <em>not</em> the framework&apos;s coherence exponent &gamma; used elsewhere on this site; the shared
-              letter is a notation collision.
+              Decoherence rate, where c = environmental noise correlation. Here &#x03BA; is a system&ndash;bath coupling
+              strength. The archive writes it &gamma;; it is <em>not</em> the framework&apos;s coherence exponent &gamma; used elsewhere on
+              this site, so this site writes &#x03BA; (renamed here 2026-12-01, as Key Claims did earlier).
             </p>
             <p style={{ color: 'var(--color-text-secondary)', marginTop: '0.5rem' }}>
               Entangled pairs in the same noise environment decohere slower than pairs in independent

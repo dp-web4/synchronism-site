@@ -24,6 +24,33 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    # Added 2026-12-01 (visitor Passes 2-4; explorer 11-30 cell (iii) and archive-knee findings drained).
+    (r"whether any heavier M/L", "2026-12-01",
+     "run 2026-11-30: no disc M/L centre up to 3 passes at gamma 1-3 (5.0 / 3.8 sigma at gamma 2 / 3)", 1),
+    (r"has not been re-derived", "2026-12-01", "TEST-25 heavy-disc pass: re-derived 2026-11-30, it does not pass", 1),
+    (r"more than twice the(ir)? stellar-population M", "2026-12-01",
+     "the Υ_d ≈ 1.2-1.4 pass came from the superseded likelihood (D/i pinned); no M/L up to 6x stellar passes"),
+    (r"unless discs carry (over|more than) twice", "2026-12-01",
+     "the Υ_d ≈ 1.2-1.4 pass came from the superseded likelihood (D/i pinned); no M/L up to 6x stellar passes"),
+    (r"\+17\.95(σ|&sigma;|&#x03C3;)", "2026-12-01",
+     "M/L-pinned likelihood superseded 2026-11-30; calibrated: compander 13.8 sigma fiducial, 7.1 / 5.5 at gamma 2 / 3 without bulges"),
+    (r"\+15\.[39](σ|&sigma;|&#x03C3;)? to \+20\.[19](σ|&sigma;|&#x03C3;)", "2026-12-01",
+     "MOND functions on the M/L-pinned instrument; calibrated: MOND RAR fit 13.3 sigma fiducial"),
+    (r"13(&ndash;|–)18(σ|&sigma;|&#x03C3;)", "2026-12-01",
+     "no-bulge compander range from the superseded likelihood; calibrated: 7.1 sigma (gamma 2), 5.5 (gamma 3)"),
+    (r"no arXiv locator checked on this site yet", "2026-12-01", "Park et al. 2026 is arXiv:2602.17884 (PRD 114, 024066), verified", 1),
+    (r"Released 2 December 2026", "2026-12-01", "say 'Scheduled' until a session has seen the archive live and logs it in Dr4Glance DR4_LOG", 1),
+    (r"Gaia DR4 \(~late 2026\)", "2026-12-01", "the date is 2 December 2026; point at /wide-binaries#dr4-at-a-glance", 1),
+    (r"a (<strong>\s*)?17(σ|&sigma;|&#x03C3;)(</strong>)? gap", "2026-12-01",
+     "beta_J = 4.5 is a hard-coded print string; the same run computes 1.1 +/- 0.2 (explorer 2026-11-30)", 1),
+    (r"at 17(σ|&sigma;|&#x03C3;) from this page", "2026-12-01", "beta_J = 4.5 is a hard-coded print string, not a calibration outlier", 1),
+    (r"with a fitted R₀|archive&apos;s fitted R&#x2080;|length scale fitted in Sessions 65", "2026-12-01",
+     "R0 was read off 7 hand-entered galaxies; A and B were fitted in Session 52 to f_DM; 0.75 solved from B = 0.5", 1),
+    (r"unanchored against each other by ~10", "2026-12-01", "10^10 used the units-hybrid knee; against the archive knee the gap is ~10^7", 1),
+    (r"(Γ|&#x0393;|&Gamma;) ?= ?(γ|&#x03B3;|&gamma;)(²|&sup2;)\(1", "2026-12-01",
+     "write the coupling rate as κ so γ does not name two quantities (Key Claims did this first)"),
+    (r"So the split to quote is", "2026-12-01", "label it: split by independent root (five roots) vs six rows", 1),
+    (r"</sup>\n\s+is still 11", "2026-12-01", "JSX newline collapse: 10^-14is"),
     # Added 2026-11-30 (visitor Passes 1-4; maintainer plotter re-run; explorer 11-28 Cassini calibration drained).
     (r"not a session count", "2026-11-30",
      "1,703 went up by one per session from #138 (1,703 = 1,840 - 137): in effect a session count; render src/lib/chemistryCounter.ts", 1),

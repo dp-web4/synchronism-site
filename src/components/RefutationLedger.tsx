@@ -69,7 +69,7 @@ export default function RefutationLedger() {
         (Brouwer et al. 2021, A&amp;A 650, A113) follows the extrapolated MOND branch down to g<sub>bar</sub> &asymp; 10<sup>&minus;15</sup> m/s&sup2;,
         where the boost the data require is about 110 at 10<sup>&minus;14</sup> and 350 at 10<sup>&minus;15</sup> (these two figures and the next three sentences are read off the fitted MOND curve; the published bins, which change the picture for the most permissive cap, are in the conditions below).
         Hidden hot gas lowers the required boost in proportion to the extra mass. Grant a 0.3 dex allowance below the MOND branch
-        and put every cosmic baryon inside the lensing radius (&times;5 on the baryons), and the requirement at 10<sup>&minus;14</sup>
+        and put every cosmic baryon inside the lensing radius (&times;5 on the baryons), and the requirement at 10<sup>&minus;14</sup>{' '}
         is still 11: <strong>1.7&times; the most permissive cap (6.39), 3.5&times; the site&apos;s</strong>. At 10<sup>&minus;13</sup> the same allowance
         lets the two baryon-budget caps through, so the kill rests on the two lowest bins, which sit 0.4&ndash;4 Mpc from the lens, where
         isolation cuts and neighbouring haloes matter. So the <em>registered</em> TEST-09 kill is convention-dependent, and the

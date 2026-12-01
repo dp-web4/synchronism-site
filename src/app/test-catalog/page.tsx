@@ -155,7 +155,7 @@ export default function TestCatalog() {
           not Synchronism-vs-MOND discrimination, but an internal-consistency squeeze: the SPARC-preferred
           γ interval and the Cassini Solar-System bound have an empty intersection, with points or with galaxies as the unit, under the
           scale-universal tanh-log QUMOND realization (published for the RAR-preferred interpolating functions: 1.9&ndash;15σ by mass model, 8.7σ fiducial;
-          this site&apos;s run for the compander at the SPARC fit gives +17.95σ with M/L pinned).
+          this site&apos;s calibrated run for the compander gives 13.8σ fiducial, and 7σ at γ = 2 even with bulges removed and M/L free).
           It is booked as inherited from MOND: on the same instrument McGaugh&apos;s RAR function fails by +15.9&ndash;20.9σ.
           See Tier 1 for the full statement.{' '}
           <Link href="/tier-1-existing" style={{ color: '#f59e0b' }}>
@@ -355,7 +355,7 @@ export default function TestCatalog() {
             environment claim was executed 2026-07-14 with r&sup2; = 0.0001 — refuted. That run is TEST-03s, a
             substitute; the ALFALFA-registered TEST-03 remains unrun.{' '}
             <em style={{ color: 'var(--color-text-muted)' }}>(ID corrected 2026-09-14; this label previously
-            said TEST-03, the ALFALFA TFR-scatter card.)</em> Wide binaries (TEST-02): <em>Self-Eliminating-or-Tie; density branch identically null in the wide/close ratio and excluded by SPARC and LLR (lunar laser ranging); acceleration branch already failed via TEST-25; DR3 dispute unresolved</em> —
+            said TEST-03, the ALFALFA TFR-scatter card.)</em> Wide binaries (TEST-02): <em>Self-Eliminating-or-Tie; density branch identically null in the wide/close ratio and excluded by SPARC and LLR (lunar laser ranging); acceleration branch already failed via TEST-25; DR3 dispute unresolved</em> (Gaia DR4 is scheduled for 2 December 2026; <Link href="/wide-binaries#dr4-at-a-glance" style={{ color: 'var(--color-accent-blue)' }}>what to expect and where the outcome is posted</Link>) —
             on the density-keyed branch the boost cancels in the wide/close ratio the test measures, so it predicts no signal
             at all; the branch is excluded independently by SPARC and by LLR (lunar laser ranging): as the Sun moves through
             the Galaxy the density-keyed law makes G vary at Ġ/G &asymp; 10⁻⁸&ndash;10⁻⁵ yr⁻¹, against LLR&apos;s (7.1 &plusmn; 7.6)&times;10⁻¹⁴

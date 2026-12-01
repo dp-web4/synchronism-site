@@ -122,9 +122,7 @@ export default function CriticalDensity() {
             that appears in a formula only as a <em>product</em> cannot be inverted into one of its factors
             without an independent measurement of the other &mdash; and the inversion contradicted this page&apos;s
             own calibration. <strong>The two residual questions are not about an unspecified length:</strong>{' '}
-            (1) why &#x03B2;<sub>J</sub> = 4.5 when the calibration above gives 1.1 &plusmn; 0.2 (a
-            <strong> 17&#x03C3;</strong> gap), and (2) why this site&apos;s rendering of the formula carries a
-            4&#x03C0; that Session 53&apos;s does not &mdash; 12.57 of the 635.
+            (1) why &#x03B2;<sub>J</sub> = 4.5 when the calibration above gives 1.1 &plusmn; 0.2, and (2) why this site&apos;s rendering of the formula carries a 4&#x03C0; that Session 53&apos;s does not &mdash; 12.57 of the 635. <strong>Both answered 2026-11-30 (explorer; archive script read and re-run):</strong> 4.5 is a hard-coded print string in <code>session53_rho_crit_derivation.py</code>, printed three lines after the same run computes 1.1 &plusmn; 0.2, so the gap this page called 17-sigma until 2026-12-01 is a transcription, not physics; and the 4&#x03C0; is what lets the typed 4.5 and a rounded R<sub>0</sub> = 0.07 reproduce 0.0294. Details on{' '}<Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>, item 3.
           </p>
         </div>
 
@@ -152,7 +150,7 @@ export default function CriticalDensity() {
           <em> down</em> a further 3.8&times;. On this reading it requires
           <strong> no estimator choice, no velocity definition, and no contested external measurement.</strong>
           The single escape found is &#x03B2;<sub>J</sub> = 4.5, which lifts the self-consistent x to 0.385
-          (C = 0.57) &mdash; at 17&#x03C3; from this page&apos;s own calibration. <strong>No refutation is added
+          (C = 0.57) &mdash; and 4.5 is a typed string, not a computed value: the archive script that prints it computes 1.1 &plusmn; 0.2 three lines earlier (explorer 2026-11-30). <strong>No refutation is added
           to the ledger from this</strong> (it remains at 6): it closes a question rather than opening one.
         </p>
         <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem' }}>

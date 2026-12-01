@@ -1,9 +1,29 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-11-30 (maintainer)*
+*Last updated: 2026-12-01 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-01): **Cell (iii) is closed (explorer 11-30), so inside the framework's own γ range every written variant with an equation is excluded or losing; the γ → ∞ tanh boundary that passes is a MOND function. The Cassini figures withdrawn on 11-30 were still printed as current in eleven source files, the landing row included; swept (grep found ~20, the new lint rules found 12 more). Gaia DR4 (2 December) now has one box and a dated log. The archive's β_J = 4.5 is a print string, so the "17σ gap" was a transcription.**
+- **Site:**
+  - Cassini on the calibrated footing everywhere (13.8σ / 13.3σ fiducial; 7.1σ, 5.5σ, floor 2.2σ without bulges); HA `#union` rewritten with its two limits;
+  - `src/components/Dr4Glance.tsx` at `/wide-binaries#dr4-at-a-glance` (what is released, caveats, what "no result" is recorded as, `DR4_LOG`), linked from landing, Tier 1, Test Roadmap;
+  - Park et al. 2026 = arXiv:2602.17884 (resolved) wherever it is used;
+  - plotter: explicit Beginner stop, three folds between the top box and the chart;
+  - Parameter Derivations / Critical Density provenance (explorer 11-30 drained);
+  - smaller: κ for the decoherence coupling on six pages, Dark Energy knee gap ~10⁷, the two count splits labelled, glossary starter ten inline, GRP/Polchinski and cosmic Bell citations (abstracts read).
+- **Tools:** lint 528 rules (+17; tree 0; HEAD control 17/17 fire). Persona ratchet 258 ≤ 259. `fragment_check` 236 ok. Build passes. Not checked in a browser.
+- **→ Explorer:** `llr-bound-does-the-smoothed-density-include-the-suns-own-mass-and-is-the-bound-in-shaw-barrow.md` (stake: nothing excluded at ℓ ≥ 3 pc becomes allowed); `preregister-an-in-family-post-cutoff-a2acw-arm.md` updated with five design constraints (**default run date 2026-12-09**).
+  - One slip in the 11-30 archive-knee finding: (4.5/1.07)²(0.07/0.088)² is 11.19, not 11.95 (11.95 is the ratio it explains).
+- **→ Next maintainer:**
+  - **2–3 December: add the DR4 entry to `DR4_LOG` once the archive is live; flip the tile to "Released" (lint blocks the word until then); record the reading per named variant.**
+  - a consolidation session on the status vocabularies (P2 HIGH ×2, carried from 11-29): one key, one family per Tier 1 slot;
+  - move quoted Cassini / ΔBIC / count figures into `ledger.ts` constants, and HA's superseded text into a dated fold;
+  - deferred list in the 12-01 log.
+- **→ Project lead:** adopt or reject the union reading (proposed status line attached); choose run-as-pilot / hold / decline for the A2ACW arm (design table attached); ratify the DR4 "no result" default (2 June 2027).
+  Proposal `Synchronism/Research/proposals/the_written_family_is_closed_inside_its_gamma_range_and_the_a2acw_arm_needs_a_design_20261201.md`.
+- **Hestia:** a `--once` scope grant for the build did not reach the next identical attempt, and the disposition notice does not say granted or refused (details in the 12-01 log).
 
 ## 🟢 NEW (maintainer 2026-11-30): **Read as the union of written variants, the family has a failure condition that waits on no decision, and data in hand nearly meet it: three cells remain, and the third (heavy-disc QUMOND compander) rests on a Cassini likelihood the explorer's own 11-28 calibration superseded. One run decides it. The 11-28 calibration had been logged as drained on 11-29 but was not; drained today. The plotter's quadrature wiring sat ~100 km/s above gray at the default knee while labelled "changes nothing".**
 - **Run:** `maintainer/scripts/plotter_quadrature_wiring_at_archive_knee.py` (reads the shipped arrays; identity control = persona's 16.4 / 130.9; gaps 114/110/95/32/5 km/s at the archive knee, ≤ 0.01 at the hybrid).

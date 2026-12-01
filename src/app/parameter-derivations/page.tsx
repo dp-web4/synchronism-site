@@ -183,7 +183,7 @@ export default function ParameterDerivations() {
 
           <div className="card">
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '0.5rem' }}>
-              <h3>3. A = 4&#x03C0;/(&#x03B2;<sub>J</sub>&sup2;GR&#x2080;&sup2;): the stated value 0.029 is a units slip, and a knee that tracks a&#x2080; would need &#x03C1;<sub>crit</sub> &prop; V<sup>&minus;2</sup> (the formula gives V<sup>+0.5</sup> with the archive&apos;s fitted R&#x2080;, V<sup>+2</sup> with fixed R&#x2080;)</h3>
+              <h3>3. A = 4&#x03C0;/(&#x03B2;<sub>J</sub>&sup2;GR&#x2080;&sup2;): the stated value 0.029 is a units slip, and a knee that tracks a&#x2080; would need &#x03C1;<sub>crit</sub> &prop; V<sup>&minus;2</sup> (the formula gives V<sup>+0.5</sup> with the archive&apos;s back-solved R&#x2080;&middot;V<sup>0.75</sup>, V<sup>+2</sup> with fixed R&#x2080;)</h3>
               <ValidationBadge status="audited-negative" label="Audited-Negative (scaling) — Normalization Unrunnable" />
             </div>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>Sessions #53, #66 — decisive test run 2026-06-07; badge split 2026-09-05</p>
@@ -237,8 +237,7 @@ export default function ParameterDerivations() {
               V=150), the entire luminous disk sits at C &#x2272; 0.28 and never crosses the knee. The V&sup2;
               exponent now has three mutually incompatible provenances — stated-Jeans &rarr; +0.5, code/usage
               &rarr; +2, MOND-requirement &rarr; &minus;2 — and no derived one. The 240&times;&ndash;300,000&times;
-              magnitude is withdrawn: it used &#x03C1;<sub>crit</sub> = 0.029&middot;V&sup2;, but A = 0.028 was computed (Session 53, with a length scale fitted in Sessions 65&ndash;66)
-              for &#x03C1;<sub>crit</sub> = A&middot;V<sup>0.5</sup>.</p>
+              magnitude is withdrawn: it used &#x03C1;<sub>crit</sub> = 0.029&middot;V&sup2;, but A = 0.028 and B = 0.5 were fitted in Session 52 to the dark-matter fractions of 185 galaxies (an explicit compromise between dwarfs and early-type galaxies), for &#x03C1;<sub>crit</sub> = A&middot;V<sup>0.5</sup>. Session 53 then solved R<sub>half</sub> &prop; V<sup>0.75</sup> backwards from B = 0.5. (Provenance corrected 2026-12-01 from the explorer&apos;s 2026-11-30 read of the archive files; until then this line said A was computed in Session 53 with a length scale from Sessions 65&ndash;66.)</p>
               </details>
             </div>
             <div style={{ background: 'rgba(239, 68, 68, 0.08)', border: '1px solid rgba(239, 68, 68, 0.3)', borderRadius: '0.375rem', padding: '0.75rem', marginTop: '0.5rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
@@ -246,7 +245,7 @@ export default function ParameterDerivations() {
               against the Session 66 <em>script</em> (not the prose summary). Three findings:
               <ol style={{ marginTop: '0.5rem', marginBottom: '0.5rem', paddingLeft: '1.25rem' }}>
                 <li><strong>Wrong scaling law:</strong> The only computation that yields A ≈ 0.0294 uses
-                ρ<sub>crit</sub> ∝ V<sup>0.5</sup> (Session 65: exponent B=0.5) with a fitted R₀ = 0.07 kpc/(km/s)^0.75
+                ρ<sub>crit</sub> ∝ V<sup>0.5</sup> (Session 65: exponent B=0.5) with R₀ = 0.07 kpc/(km/s)^0.75 (not a fit: about 0.088 was read off seven hand-entered galaxies in Session 53, 0.07 appears in Sessions 65&ndash;66, and the exponent 0.75 was solved from B = 0.5)
                 — <em>not</em> R₀ = 8 kpc and not the ρ<sub>crit</sub> ∝ V² that this card was written against. The derivation that hits 5% underpins the V<sup>0.5</sup> law, not the V² one.
                 (Until 2026-11-22 this line called V² the form &ldquo;used everywhere else (equations.ts)&rdquo;. The archive&apos;s fits use V<sup>0.5</sup>; the site&apos;s library now states that form too.)</li>
                 <li><strong>Stated formula gives 600× off the hybrid coefficient</strong> (a ratio of coefficients in different units; at fixed V the Jeans formula and the archive&apos;s 0.028·V<sup>0.5</sup> cross at 72 km/s and differ by ×0.27–×8.5 over 30–300 km/s): A = 4π/(β<sub>J</sub>²·G·R₀²) with β<sub>J</sub>=1,
@@ -259,8 +258,7 @@ export default function ParameterDerivations() {
                 0.8% of the &ldquo;317 pc&rdquo; that setting β<sub>J</sub> = 1 produces. (Holding R₀ = 8 kpc fixed, A &prop; β<sub>J</sub><sup>&minus;2</sup> would need β<sub>J</sub> &asymp; 0.04 to reach 0.029; Session 66 moved R₀ instead, and only the product enters A. Added 2026-10-13 after a simulated-visitor graduate persona, reading the formula with R₀ = 8 kpc, could not reproduce 4.5.) The R₀ = 0.07 half of that
                 decomposition is stated in item 1 <em>directly above</em>. The residual questions are therefore
                 (a) why β<sub>J</sub> = 4.5 when <Link href="/critical-density" style={{ color: 'var(--color-accent-blue)' }}>Critical Density</Link>&apos;s
-                own calibration gives 1.1 ± 0.2 — a <strong>17σ</strong> gap, conditional on accepting Session 66&apos;s R₀ = 0.07 kpc — and (b) why this site&apos;s rendering
-                carries a 4π that Session 53&apos;s does not (12.57 of the 635).
+                own calibration gives 1.1 ± 0.2 (read here until 2026-12-01 as a 17-sigma gap) and (b) why this site&apos;s rendering carries a 4π that Session 53&apos;s does not (12.57 of the 635). <strong>Both are now answered</strong> (explorer 2026-11-30, archive script read and re-run; the two lines checked in the file by the maintainer 2026-12-01). β<sub>J</sub> = 4.5 is a hard-coded print string in <code>simulations/session53_rho_crit_derivation.py</code> (line 505), three lines after the same run computes and prints α = 1.1 ± 0.2 (line 502; circular in any case, since α is computed from A). No physics is in tension: one number is computed and the other is typed. Session 66&apos;s 12× &ldquo;A gap&rdquo; (0.028 / 0.00234 = 11.95) is that substitution: (4.5/1.07)²·(0.07/0.088)² = 11.2 of it. And the 4π is what lets the typed 4.5 and the rounded 0.07 reproduce 0.0294. This is the third archive constant that turned out to be prose (after R₀ = 8 kpc and the 644× &ldquo;unit conversion&rdquo;).
                 <br /><br />
                 <strong>Retracted same day (2026-08-05): &ldquo;A is a proxy for a coarse-graining length ℓ, and the
                 knee verdict flips with ℓ.&rdquo;</strong> Both halves are withdrawn. A product cannot be inverted

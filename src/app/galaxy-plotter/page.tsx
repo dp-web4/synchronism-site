@@ -305,20 +305,30 @@ export default function GalaxyPlotter() {
       <PathNav currentPath="/galaxy-plotter" />
       <h1>Galaxy Curve Plotter</h1>
       <div style={{ maxWidth: '65ch', margin: '0.6rem 0 0', padding: '0.7rem 1rem', background: 'rgba(16,185,129,0.07)', border: '1px solid rgba(16,185,129,0.35)', borderRadius: '0.375rem', fontSize: '0.92rem', color: 'var(--color-text-secondary)' }}>
-        <strong style={{ color: '#10b981' }}>New here? Look at three things on the chart below.</strong> (A &ldquo;rotation curve&rdquo; is just how fast things orbit, plotted against distance from the galaxy&apos;s centre.)
+        <strong style={{ color: '#10b981' }}>New here? Look at three things on the chart, and you are done with this page.</strong>{' '}
+        <a href="#chart" style={{ color: 'var(--color-accent-blue)' }}>Jump to the chart &darr;</a>{' '}
+        (A &ldquo;rotation curve&rdquo; is just how fast things orbit, plotted against distance from the galaxy&apos;s centre.)
         <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.2rem', display: 'flex', flexDirection: 'column', gap: '0.25rem' }}>
           <li><strong>The dots</strong> are what telescopes measure: stars keep orbiting fast far from the centre.</li>
-          <li><strong>The dashed gray line</strong> is what the visible matter alone would give. It sags below the dots. That gap is the dark-matter puzzle. (Since 2026-11-10 the gray line is built from each galaxy&apos;s measured gas and stars, SPARC&apos;s own mass model, at a stellar mass-to-light ratio you can move with the slider below the galaxy buttons. Until then it was a stand-in built from the galaxy&apos;s speed.)</li>
-          <li><strong>Green and violet, the two equations.</strong> Green (MOND: an existing theory, from 1983, that gravity gets slightly stronger than Newton predicts where it is very weak, as at the far edges of galaxies) follows the dots (with no per-galaxy tuning: one universal constant and the measured gas and stars, which is why it is the rival worth comparing against). <strong>Solid violet</strong> (this framework&apos;s equation as written) does not: it is the gray line scaled up, still falling where the dots stay flat. <strong>In plain words: the only version of this framework&apos;s equation that fits these dots is MOND&apos;s formula written differently.</strong> Fed acceleration instead of density, the equation at &gamma; &asymp; &frac12; is MOND&apos;s formula, so that version is the green curve; there is no separate line for it. The chart is the version that failed (violet) against the version that survives (green), and the one that survives is MOND.</li>
+          <li><strong>The dashed gray line</strong> is what the visible matter alone would give. It sags below the dots. That gap is the dark-matter puzzle.</li>
+          <li><strong>Green and violet, the two equations.</strong> Green is MOND, an existing theory from 1983 in which gravity gets slightly stronger than Newton predicts where it is very weak, as at the far edges of galaxies. It follows the dots closely, with no per-galaxy tuning. <strong>Solid violet</strong> is this framework&apos;s equation as written. It does not follow them: it still falls where the dots stay flat. <strong>The only version of this framework&apos;s equation that fits these dots is MOND&apos;s formula written differently</strong>, so it has no line of its own; it is the green one.</li>
         </ul>
+        <p id="beginner-stop" style={{ margin: '0.5rem 0 0', padding: '0.45rem 0.7rem', background: 'rgba(16,185,129,0.12)', borderRadius: '0.3rem', scrollMarginTop: '5rem' }}>
+          <strong>On the Beginner Path? That is all you need from this page</strong> (about 6 minutes with the chart). Try one thing if you like: switch between NGC&nbsp;2403 and UGC&nbsp;128, two galaxies with the same top speed and very different brightness. Then go to step 4:{' '}
+          <Link href="/what-synchronism-is-not" style={{ color: 'var(--color-accent-blue)' }}>What Synchronism Is Not &rarr;</Link>{' '}
+          Everything else on this page is for people checking the work, and most of it is folded.
+        </p>
+        <details style={{ margin: '0.5rem 0 0' }}>
+          <summary style={{ cursor: 'pointer' }}>Two things beginners ask (optional)</summary>
         <p style={{ margin: '0.4rem 0 0' }}><strong>&ldquo;But First Encounter says the fitted &gamma; &asymp; 0.5 reproduces MOND?&rdquo;</strong> It does, and that is not a win. The fit that gives &gamma; &asymp; 0.5 feeds the equation acceleration, which is MOND&apos;s own input, instead of the density the framework names; with that swap the equation becomes MOND&apos;s formula and you get the green line back. That is why the site calls it a reparametrization. The violet line is the equation as written, keyed on density, and it fails. Why matching MOND still counts as <em>Failed</em>: fitting the same curves as an existing theory with a renamed formula adds nothing new. A match would only be news if the equation also predicted something MOND does not and that prediction held. Three such predictions were registered (a cap on how much gravity can be boosted, an effect of a galaxy&apos;s surroundings, and a density knee that grows with rotation speed), and each failed when tested. The surroundings effect was on the test list, though the equation itself turned out not to imply it.</p>
         <p style={{ margin: '0.4rem 0 0' }}>
-          Green matching these galaxies does not make MOND right everywhere: further down, the same MOND formula fails a Solar-System test
-          (the Cassini spacecraft&apos;s tracking), and MOND has other open problems. The point here is only that the violet curve does not match.
-          That is the whole lesson. Two extra lines (an old hand-drawn stand-in and a second violet variant) stay hidden unless you tick
-          them below the chart, and you can skip every &ldquo;For physicists&rdquo; block. Your next step is{' '}
-          <Link href="/what-synchronism-is-not" style={{ color: 'var(--color-accent-blue)' }}>What Synchronism Is Not &rarr;</Link>
+          <strong>&ldquo;So is MOND right?&rdquo;</strong> Green matching these galaxies does not make MOND right everywhere: further down, the same MOND formula fails a Solar-System test
+          (the Cassini spacecraft&apos;s tracking), and MOND has other open problems. Most physicists prefer dark matter; MOND is a minority position that fits galaxy rotation well and struggles elsewhere. The point here is only that the violet curve does not match.
         </p>
+        <p style={{ margin: '0.4rem 0 0' }}>
+          <strong>About the lines.</strong> (Since 2026-11-10 the gray line is built from each galaxy&apos;s measured gas and stars, SPARC&apos;s own mass model, at a stellar mass-to-light ratio you can move with the slider below the galaxy buttons. Until then it was a stand-in built from the galaxy&apos;s speed.) Two extra lines (an old hand-drawn stand-in and a second violet variant) stay hidden unless you tick them below the chart.
+        </p>
+        </details>
       </div>
 
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap', marginTop: '0.8rem' }}>
@@ -346,6 +356,9 @@ export default function GalaxyPlotter() {
       </p>
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
+        {/* 2026-12-01: folded. A casual simulated-visitor persona found Beginner step 3 (labelled ~6 min) to be one of the longest pages on the route; nothing was deleted. */}
+        <details style={{ margin: '0 0 1rem' }}>
+          <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)', fontSize: '0.9rem', marginBottom: '0.5rem' }}>For physicists: what exactly each curve on this tool draws, and since when</summary>
         <div style={{ background: 'rgba(56,189,248,0.08)', border: '1px solid rgba(56,189,248,0.3)', borderRadius: '0.375rem', padding: '0.6rem 0.9rem', marginBottom: '1rem', fontSize: '0.9rem', color: 'var(--color-text-secondary)' }}>
           <strong style={{ color: 'var(--color-accent-blue)' }}>What this tool is for:</strong>{' '}
           seeing the dark-matter problem itself — pick a real galaxy and watch the gray line (what
@@ -366,6 +379,7 @@ export default function GalaxyPlotter() {
           look like to fit the data, drawn by hand, not computed. The solid <em>violet</em> line is what the equation
           actually produces. Showing both is the point: the gap between them <em>is</em> the failure.
         </div>
+        </details>
         <p>
           <strong>The dark matter puzzle in one picture:</strong> Physics predicts that galaxies
           should rotate more slowly at their outer edges (like planets in the solar system — the
@@ -446,7 +460,7 @@ export default function GalaxyPlotter() {
           disc crosses further and a thicker one less (h stated here 2026-11-20, after a researcher simulated-visitor persona recomputed the crossings from this page&apos;s code).
           <br /><strong>One more cross-link the plot owes you:</strong> the green MOND reference uses the simple-&nu;
           function of Famaey &amp; Binney (2005) &mdash; not the RAR fit function the &Delta;BIC table on Galaxy Rotation uses (McGaugh&apos;s &nu;); the two are different functions and are not interchangeable toward the Solar System (corrected 2026-10-10; this note previously called the simple function &ldquo;the RAR-preferred choice&rdquo;) &mdash; and <em>also</em> a function TEST-25&apos;s instrument finds Cassini
-          excluding, at +15.3&sigma; to +20.1&sigma; (the +17.95&sigma; quoted until 2026-11-05 is the framework&apos;s compander at the SPARC fit, not the simple function; see below). The benchmark drawn here is a function this site refutes in the Solar System;
+          excluding (the compander family that contains it at &#x03B3; = &frac12; sits at 13.8&sigma; at its best &#x03B3;, on the calibrated footing; see below). The benchmark drawn here is a function this site refutes in the Solar System;
           that is a real tension in the comparison and not a drafting slip.
         </div>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginTop: '-0.5rem' }}>
@@ -538,6 +552,9 @@ export default function GalaxyPlotter() {
           <strong>Cross-system failure (locality no-go):</strong> a single global ρ<sub>crit</sub>(V<sub>flat</sub>) — no per-galaxy refit — exposes a ~1.7 dex offset between the local volumetric density ρ(r) and the observed g<sub>bar</sub> that MOND tracks. That cross-system gap is the reason local-density frameworks fail where MOND succeeds; the per-galaxy overlap you see here hides it by refitting ρ<sub>crit</sub> independently for each galaxy.
         </div>
         </details>
+        {/* 2026-12-01: folded. A casual simulated-visitor persona found Beginner step 3 (labelled ~6 min) to be one of the longest pages on the route; nothing was deleted. */}
+        <details style={{ margin: '0 0 1rem' }}>
+          <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)', fontSize: '0.9rem', marginBottom: '0.5rem' }}>For physicists: reading the plot in detail, which MOND is drawn, the failure in formulas, and what to notice about the two wirings (beginners can skip this)</summary>
         <div style={{ background: 'rgba(56,189,248,0.07)', border: '1px solid rgba(56,189,248,0.2)', borderRadius: '0.375rem', padding: '0.6rem 0.9rem', marginBottom: '1rem', fontSize: '0.85rem' }}>
           <strong>Reading this plot:</strong>{' '}
           <span style={{ color: 'var(--color-text-secondary)' }}>
@@ -567,15 +584,12 @@ export default function GalaxyPlotter() {
             quadrupole is set near 7,000&nbsp;AU, where the Sun&apos;s own field is about a&#x2080;. There the two functions are close.
             Run through{' '}
             <Link href="/tier-1-existing#TEST-25" style={{ color: 'var(--color-accent-blue)' }}>TEST-25</Link>&apos;s own instrument,
-            McGaugh&apos;s function fails Cassini by +15.9&sigma; to +20.9&sigma; and the simple function by +15.3&sigma; to +20.1&sigma;.
-            The framework&apos;s compander at the SPARC fit fails by +17.95&sigma; on the same instrument. Desmond, Hees &amp; Famaey
-            (2024) report 8.7&sigma; after marginalizing.
+            MOND&apos;s RAR fit fails Cassini at 13.3&sigma; and the framework&apos;s compander at 13.8&sigma; (fiducial M/L, footing calibrated against the published analyses, 2026-11-28). Published: 8.7&sigma; (Desmond, Hees &amp; Famaey 2024, against the 2014 Cassini value) and 3&ndash;15&sigma; (Park et al. 2026, arXiv:2602.17884, against the DE440 value). The +15&sigma; to +21&sigma; figures printed here until 2026-12-01 came from an in-house likelihood with M/L pinned and no distance or inclination freedom; they are superseded.
             <details style={{ marginTop: '0.35rem' }}>
               <summary style={{ cursor: 'pointer' }}>Revision note</summary>
               This note used to call McGaugh&apos;s exponential-return function &ldquo;Cassini-safe&rdquo; and say only the simple
               function fails. That reasoning used the high-acceleration tail at Saturn, but Cassini constrains the quadrupole
-              set in the transition region. A simulated-visitor persona (graduate physics) caught it. The numbers above come from a
-              pre-registered run: <code>maintainer/scripts/cassini_q2_mond_interpolating_functions.py</code>.
+              set in the transition region. A simulated-visitor persona (graduate physics) caught it. The exclusion of McGaugh&apos;s function was first found in a pre-registered run (the numbers above are from the later calibration): <code>maintainer/scripts/cassini_q2_mond_interpolating_functions.py</code>.
             </details>
           </div>
         </div>
@@ -687,6 +701,7 @@ export default function GalaxyPlotter() {
               The failure verdicts rest on those refutations, not on this picture.</li>
           </ul>
         </div>
+        </details>
 
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '1rem' }}>
           {galaxies.map((g, i) => (
@@ -758,7 +773,7 @@ export default function GalaxyPlotter() {
           </details>
         </details>
 
-        <div className="card" style={{ marginBottom: '1.5rem' }}>
+        <div id="chart" className="card" style={{ marginBottom: '1.5rem', scrollMarginTop: '5rem' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '0.5rem', flexWrap: 'wrap', gap: '0.5rem' }}>
             <span style={{ color: 'var(--color-text-primary)', fontWeight: 'bold' }}>{galaxy.name}</span>
             <span style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
@@ -784,6 +799,9 @@ export default function GalaxyPlotter() {
             <a href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</a>.</details>
           </div>
 
+          {/* 2026-12-01: folded. A casual simulated-visitor persona found Beginner step 3 (labelled ~6 min) to be one of the longest pages on the route; nothing was deleted. */}
+          <details style={{ margin: '0 0 1rem' }}>
+            <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)', fontSize: '0.9rem', marginBottom: '0.5rem' }}>For physicists: which wiring each violet line draws, and the two different C&apos;s behind &ldquo;max C&rdquo; and &ldquo;the floor&rdquo;</summary>
           <p style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', margin: '0 0 0.6rem' }}>
             <strong style={{ color: '#a78bfa' }}>Which wiring each violet line draws (2026-09-15; rewritten 2026-10-12, it still described the
             pre-10-08 chart):</strong> the <strong>solid</strong> line is the <em>division</em> reading, g = g<sub>bar</sub>/C<sub>f</sub> with
@@ -848,6 +866,7 @@ export default function GalaxyPlotter() {
             C<sub>&#x03C1;</sub>, C<sub>a</sub>, and the quadrature-vs-division wiring fork &mdash; and only the third
             was labelled.
           </div>
+          </details>
           {/* 2026-10-06: visitor found five overlaid curves with no step-by-step reading guide */}
           <div style={{ margin: '0 0 0.75rem', padding: '0.6rem 0.9rem', background: 'rgba(56,189,248,0.06)', border: '1px solid var(--color-border)', borderRadius: '0.375rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
             <p style={{ margin: '0 0 0.4rem' }}>

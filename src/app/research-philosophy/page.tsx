@@ -381,7 +381,7 @@ export default function ResearchPhilosophy() {
             Adversarial AIs in shared distribution badge the same patterns the training corpus rewards.
             The track record: <strong>6 claims audited to date were demoted
             on closer review, 2 of them confirmed to have carried a &ldquo;Validated&rdquo; badge</strong> (galaxy rotation, chemistry r=0.982, Born rule,
-            a₀ = cH₀/2π, decoherence protection &#x0393; = &#x03B3;&sup2;(1&minus;c), Bell-freezing c(d)), and
+            a₀ = cH₀/2π, decoherence protection &#x0393; = &#x03BA;&sup2;(1&minus;c) (the archive writes this coupling rate as &gamma;; it is &kappa; on this site so that &gamma; does not name two quantities), Bell-freezing c(d)), and
             3 more claims swept later also failed: 0 of 9 retained. The reviewers were LLM agents
             too, so this is one uncalibrated instrument overruling another, not an external expert verdict. By track record the 1.4% is an overestimate of what survives audit (0 of 9 retained); as a rate of discovery it is
             uninterpretable until the post-cutoff arm runs.

@@ -60,7 +60,7 @@ const notItems: { claim: string; plain: ReactNode; reality: ReactNode; note?: Re
         consciousness. That figure is a February 2026 snapshot and has not been recomputed since. It also predates the later audits (it still counts chemistry consistency checks as
         &ldquo;validated&rdquo;); the current prediction ledger records 0 confirmed novel predictions and does not publish a
         single untested-of-total figure. Two quantum results are consistent with published experiments (PRL 2024,
-        arXiv 2508.07046), but both are reparametrizations: the decoherence formula &Gamma; = &gamma;&sup2;(1&minus;c) is the
+        arXiv 2508.07046), but both are reparametrizations: the decoherence formula &Gamma; = &kappa;&sup2;(1&minus;c) (the archive writes this coupling rate as &gamma;; it is &kappa; on this site so that &gamma; does not name two quantities) is the
         textbook correlated-dephasing variance (Palma&ndash;Suominen&ndash;Ekert 1996); the Bell-freezing functional form
         c(d) was imported from waveguide QED. Session #581 (2026-02-08) audited the quantum arc specifically: zero confirmed
         quantum predictions, 4 quantum-arc reparametrizations, 1 refutation. The{' '}

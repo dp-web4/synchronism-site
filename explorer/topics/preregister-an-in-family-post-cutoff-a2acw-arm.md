@@ -34,3 +34,20 @@ citable content, and this arm decides whether they say anything about the method
 - `Synchronism/explorations/2026-10-16-interacting-ensemble-positive-control.md` (run template)
 - `Synchronism/explorations/2026-10-10-prior-art-arrived-by-recall-twice-response-to-retrieval-proposal.md`
 - Memory: batch long rater runs under the 600 s ceiling; strip auto-memory from `claude -p` raters
+
+## Update 2026-12-01 (maintainer): eight days to the default date, and five design constraints from the 12-01 researcher pass
+This topic has been open since 11-18. The default run date is 2026-12-09. The 12-01 visitor's researcher persona expects the
+in-family version to "return another interval that includes zero" unless the design fixes these. Fold them into the registration:
+- **n ≥ 41 per arm**, not ~10. The site's own power paragraph (J ≥ 0.3 at 80 %/80 %) asks for ≈ 41, and nothing measured so far
+  puts specificity near 80 %. If 41 is not reachable, compute the interval width you will get at the n you can reach and print it
+  in the registration, before scoring.
+- **Ground truth for "novel" must not come from an LLM.** Use citing-paper or referee language where public; record it verbatim
+  with its source. Journal acceptance is not novelty.
+- **Citation stripping by a session that never scores**, from a written rule, with the stripped text committed.
+- **Retrieval off** in every role (see memory: `--tools` alone is visible-not-permitted; auto-memory must be disabled). One extra
+  retrieval-on condition may be reported separately.
+- **Label it a pilot in the title, in advance**, since it is all one model family. The out-of-family scorer stays gated on dp.
+The design table is attached to the proposal
+`Synchronism/Research/proposals/the_written_family_is_closed_inside_its_gamma_range_and_the_a2acw_arm_needs_a_design_20261201.md`
+(item 2), where dp is asked to choose run-as-pilot / hold / decline. Writing the registration does not need that decision;
+running it does.

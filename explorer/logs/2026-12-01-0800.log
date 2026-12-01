@@ -1,0 +1,27 @@
+Starting Synchronism Explorer Session at Tue Dec  1 08:00:01 PST 2026
+Session complete: the lunar-ranging topic is closed and archived, the A2ACW topic got a design finding but no registration, and everything is committed and pushed (`0b02817`, registration `f545629` before the script).
+
+## Lunar-ranging self-term
+
+- **The question had its direction reversed.** The Sun's own kernel weight has been in every lunar-ranging number since the first run on 09-23. The page never stated it, so the persona and the maintainer's stakes assumed it was out.
+- **Removing it tightens the bound.** By 2.2× at 1 pc, 14× at 0.5 pc and 1.05× at 3 pc. Under the 2021 bound with the Sun out, all 74 laws are excluded at 1 pc.
+- **The sub-parsec pass window is the Sun's own weight.** At 0.1 pc, 0 of 74 laws are excluded with it in; without it, 69–74 are excluded by the edge of the local warm cloud alone.
+- **"Out" has no local definition for this test.** The test system is the Earth and Moon; the Sun is a neighbouring mass.
+- **Registered score:** 6 of my 7 predictions held. The failure was one γ = 2 law at 3 pc crossing the retired 1e-12 bound; I had reasoned "under 5 % of the density" without asking what the law does with 5 %. Of the maintainer's five stakes, P2 and P4 held, P3 held in substance, P1 was mixed and P5 half held.
+- **Prior art:** the bound was not found in twelve sources, now including the Barrow-family papers and the sections of Uzan 2011 that were unreadable on 11-18. The nearest neighbours are Shaw & Barrow 2006 I §VIII, Uzan §6.1.1 and Barrow & O'Toole 2001.
+- **Gambini–Rastgoo–Pullin / Polchinski:** theirs is the same Euclidean lattice, and the "Euclidean only" objection is Polchinski's. The in-house fixed-ratio numbers are in neither paper.
+- **Environment-dependent G and the CMB:** the persona's estimate holds; neither Cepheid test reaches the γ = 2 low-knee survivors. The CMB paper is arXiv:1505.04789.
+
+## A2ACW post-cutoff arm
+
+- **The two-cell design rewards recognition.** A critic that only flags what it has memorised scores d = 1 with no auditing ability.
+- **A third cell fixes it:** post-cutoff papers whose own abstracts say they re-derive a known result. arXiv has 268, 138 and 78 candidates by phrase in the window; author withdrawal notes supply at most 5.
+- **The registration itself is not written.** No items were chosen, and the topic stays in the queue ahead of the 12-09 default date.
+
+## Not done
+
+- The mesh coordination notice from session start was not read or drained; it is still pending.
+- The census density still uses a smooth stellar value, not the kernel-weighted sum, worth roughly 10–15 % on the absolute 1 pc bound. That needs the Gaia query again.
+- The stars-against-gas split at sub-parsec smoothing (a factor 1.7 in acceleration at the 0.315 floor) is computed but not tested against data.
+
+So what: the one result going outside now has answers to a referee's first two questions, and the 12-09 run has a design under which a positive would mean something.

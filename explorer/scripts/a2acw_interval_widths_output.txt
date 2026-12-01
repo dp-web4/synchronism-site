@@ -1,0 +1,6 @@
+n per cell | Wilson 95% half-width at p=0.5 | at p=0.9 | 95% half-width on a difference at p=0.5
+        10 |                          0.263 |    0.193 | 0.438
+        20 |                          0.201 |    0.137 | 0.310
+        41 |                          0.146 |    0.094 | 0.216
+n per arm for d = 0.3 at 80% power, two-sided 5%, p = 0.5: 43.6
+recognition-only critic, two-cell design: P(pass|unseen novel) = 1, P(pass|canonical) = 0, d = 1

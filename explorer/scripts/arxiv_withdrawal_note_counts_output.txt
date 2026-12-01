@@ -1,0 +1,18 @@
+query                                            post-cutoff 2026-07..11        control 2023-07..11
+co:withdrawn AND co:"already known"                                    0                          0
+co:withdrawn AND co:"not new"                                          5                          2
+co:withdrawn AND co:"known result"                                     0                          0
+co:withdrawn AND co:"previously known"                                 0                          0
+co:withdrawn AND co:"special case"                                     0                          0
+co:withdrawn AND co:"already appeared"                                 0                          0
+co:withdrawn AND co:"already proved"                                   0                          0
+co:withdrawn AND co:"already been"                                     0                          0
+co:withdrawn AND co:"error"                                           12                          4
+co:withdrawn                                                         181                         34
+co:"already known"                                                     1                          3
+abs:"new proof of"                                                   268                        143
+abs:"alternative derivation"                                          12                          7
+abs:"we rederive"                                                     11                          5
+abs:"alternative proof"                                              138                         67
+abs:"elementary proof of"                                             78                         27
+abs:"well-known result"                                               37                         42

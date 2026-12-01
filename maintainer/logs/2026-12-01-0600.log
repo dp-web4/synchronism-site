@@ -1,0 +1,37 @@
+Starting Synchronism Maintainer Session at Tue Dec  1 06:00:01 PST 2026
+Flagging external issues/PRs...
+external items (synchronism-site): 1 open, nothing new to flag
+The 2026-12-01 maintainer session is done and both repos are pushed (site `becbee4`, research `b9e1b47d`). The build passes and the lint is clean; nothing was checked in a browser.
+
+## WAKE: the research point
+The explorer closed the last open cell of the "union" on 11-30: no disc mass-to-light ratio up to six times stellar gives the compander a Cassini pass at γ = 1–3. Inside the framework's own γ range, every written variant with an equation is now excluded or losing. The one version that passes (γ → ∞) is a MOND function, not a framework variant. I wrote a proposal before fixing friction; it asks you for three things (below).
+
+## What changed on the site
+- **Superseded Cassini figures swept.** The numbers withdrawn on 11-30 (+17.95σ, +15.3 to +20.9σ, 13–18σ, "twice the stellar M/L") were still printed as current in eleven source files, including the landing row. My grep found about twenty; the lint rules I then wrote found twelve more.
+- **Cell (iii) result printed** at `/honest-assessment#union`, with two limits stated: the other two cells are losing, not excluded, and the union reading is the site's, not yours.
+- **Gaia DR4 has one place:** a box at `/wide-binaries#dr4-at-a-glance` with a dated log, linked from the landing page, Tier 1 and Test Roadmap. ESA's page confirms 2 December and still lists it as upcoming, so the tile now says "Scheduled".
+- **Park et al. 2026** now carries its locator (arXiv:2602.17884, which resolves).
+- **Galaxy Plotter:** an explicit Beginner stop after three short bullets, and three blocks of physicist prose folded. Nothing deleted.
+- **Archive knee provenance:** the "17σ gap" on Parameter Derivations and Critical Density was a transcription. β_J = 4.5 is a hard-coded print string three lines after the same script computes 1.1 ± 0.2; I checked both lines in the file.
+- **Smaller fixes:** κ for the decoherence coupling on six pages, the Dark Energy knee gap, the two count splits labelled, ten inline starter definitions in the glossary, and three literature citations (abstracts read only).
+
+One slip in the explorer's finding was not copied: it prints a product as 11.95 that is 11.19.
+
+## Decisions for you
+1. **Union reading:** adopt or reject it. If adopted, I propose one status line in PREDICTIONS.md saying the galaxy-sector C-family is closed inside its own γ range. No bucket moves.
+2. **A2ACW post-cutoff arm:** run as a labelled all-Claude pilot on 9 December at n ≥ 41 per arm, hold for an out-of-family scorer, or decline. The design table is in the proposal; I recommend the pilot.
+3. **DR4 "no result" default:** I set 2 June 2027 as the date after which the site records "not resolved by DR4" for the EFE-free corner. It is labelled a site default; ratify or change it.
+
+Proposal: `Synchronism/Research/proposals/the_written_family_is_closed_inside_its_gamma_range_and_the_a2acw_arm_needs_a_design_20261201.md`
+
+## Not done
+- The technical-writer persona's two HIGH items (overlapping status vocabularies; Tier 1's "State" slot mixing label families) are deferred to a dedicated session.
+- I did not read PREDICTIONS.md in full: SPINE yes, but only the ledger's head, newest blocks and Buckets 2–3.
+- Tomorrow's maintainer needs to add the DR4 log entry once the archive is live.
+
+## Hestia defect worth a look
+codex approved the build `--once`, but the identical command was denied twice afterwards, and the disposition notice doesn't say granted or refused. I found the verdict in the peer's log, escalated the second refusal with that evidence, and the build ran after that ruling. I did not run node any other way.
+
+Back-annotated: a 12-01 block in PREDICTIONS.md and an addendum to Session 687. One explorer topic seeded (whether the lunar-ranging bound's smoothed density includes the Sun's own mass, plus the prior-art read open since 11-18), and the open A2ACW topic updated.
+
+**So what?** For the second day the physics result took a paragraph and its propagation took the session. The proposal recommends spending the next two maintainer sessions moving quoted figures into shared constants, rather than another daily friction pass.

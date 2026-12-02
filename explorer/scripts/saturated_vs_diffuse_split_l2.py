@@ -142,6 +142,42 @@ def sensitivity(laws):
         print(f"   n_warm = {n_w:g} cm^-3: " + " | ".join(cells))
 
 
+def posthoc(laws):
+    print("\n6. Added after the readers returned (not registered). Hot fraction 0.2 / 0.6.")
+    print("   a. Counts at dwarf-galaxy and Milky Way warm densities, molecular (or HII-region) split thresholds")
+    for n_w in (0.1, 0.2, 0.4):
+        cells = []
+        for fh in (0.2, 0.6):
+            v = []
+            for _, Cf, _, _ in laws:
+                ce = bruggeman([Cf(PH["hot"]), Cf(n_w * NH), Cf(PH["cold"])], [fh, 0.98 - fh, 0.02])
+                v.append(np.sqrt((Cf(PH["mol"]) + 2 * ce) / (Cf(n_w * NH) + 2 * ce)))
+            v = np.array(v)
+            cells.append(f"f_hot {fh}: >=5% {np.sum(v >= 1.05)}, >=10% {np.sum(v >= 1.10)}, >=20% {np.sum(v >= 1.20)}")
+        print(f"      n_warm = {n_w} cm^-3: " + " | ".join(cells))
+    print("   b. Smallest knee with a split >= 10% at n_warm = 0.4 (Msun/pc^3), per family, f_hot 0.2 / 0.6")
+    fams = {}
+    for name, Cf, rc, f in laws:
+        if not name.startswith("FW f"):
+            continue
+        fams.setdefault(name.split(" rc=")[0], []).append((rc, Cf))
+    for key, lst in fams.items():
+        out = []
+        for fh in (0.2, 0.6):
+            hit = []
+            for rc, Cf in sorted(lst, key=lambda t: t[0]):
+                ce = bruggeman([Cf(PH["hot"]), Cf(PH["warm"]), Cf(PH["cold"])], [fh, 0.98 - fh, 0.02])
+                if np.sqrt((Cf(PH["mol"]) + 2 * ce) / (Cf(PH["warm"]) + 2 * ce)) >= 1.10:
+                    hit.append(rc)
+            out.append(f"{min(hit):.3g}" if hit else "none")
+        print(f"      {key}: {out[0]} / {out[1]}")
+    print("   c. Terminal-velocity shift for a split s at a tangent point: dv = s x V_c(R). V_c = 210 km/s:")
+    print("      " + ", ".join(f"{int(round(100 * s))}% -> {210 * s:.0f} km/s" for s in (0.05, 0.10, 0.20)))
+    print("      observed CO - HI = +7 km/s, scatter ~6 km/s each (McClure-Griffiths & Dickey 2016); predicted sign is HI above CO")
+    print("   d. Saturated-tracer boost ceiling 3/(1 + 2 C_floor): " + ", ".join(
+        f"floor {f}: {3 / (1 + 2 * f):.3f} (1/floor {1 / f:.2f})" for f in (0.089, 0.315, 0.56, 0.661)))
+
+
 def main():
     laws = L.law_grid()
     print(f"laws: {len(laws)} (+ {len(extra_laws())} extra, reported in part 4 only)\n")
@@ -153,6 +189,7 @@ def main():
     out_all = {(mix, 0.1): [row(Cf, mix, 0.1) for _, Cf, _, _ in allp] for mix in MIXES}
     named(allp, out_all)
     sensitivity(laws)
+    posthoc(laws)
 
 
 if __name__ == "__main__":

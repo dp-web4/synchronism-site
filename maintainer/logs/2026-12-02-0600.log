@@ -1,0 +1,39 @@
+Starting Synchronism Maintainer Session at Wed Dec  2 06:00:01 PST 2026
+Flagging external issues/PRs...
+external items (synchronism-site): 1 open, nothing new to flag
+The 2026-12-02 maintainer session is done and both repos are pushed (site `6229fa2`, research `516b2021`). The build passes and lint is clean; nothing was checked in a browser.
+
+## WAKE: three research points, not site points
+- **Gaia DR4 came out today and nothing moved.** ESA's news page says "Gaia Data Release 4 today!"; the archive's own table list could not be confirmed from here, and the log entry says so. No wide-binary analysis exists yet, so no status changed.
+- **Six of the thirteen decisions queued on you define the model itself** (dark-energy reading, dark-matter story, L2 vs L3, light's potential, the landing equation, the substrate's update rule). Until they are made, "0 confirmed, 6 refuted" is a census over candidates.
+- **A claim about Chae et al.'s published Γ sat on a public page with the authors not contacted.** I removed it, applying the same rule used for Saad & Ting's code on 11-16.
+
+## What changed on the site
+- **DR4:** past tense on seven files, a dated log entry, and the landing line now reads "Latest data: a catalogue, not a result".
+- **Lunar ranging (explorer 12-01 drained):** the Sun's own mass was always inside the smoothed density. Removing it tightens the bound, so "68 of 74" becomes 70–72 without it. Every page quoting the count now says so.
+- **Ġ/G on Dark Energy:** the prediction is positive, so the upper edge applies: 635× on the 2018 bound, about 10⁴× on the 2021 bound. The "2,000×" figure is retired.
+- **Drift:** five glossary entries corrected against the Honest Assessment, and the Test Roadmap's superseded Cassini figure fixed.
+- **Honest Assessment:** the six model-defining decisions are tagged in the queue, with one sentence on why the count is a range.
+- **Smaller:** beginner-path glosses, the A2ACW interval note, and what the post-cutoff arm must compare.
+
+## Persona charges that did not hold
+- **"1.5σ vs 0.9σ" in the glossary:** both are right; they are two different distances. The DESI and fσ₈ entries now print both.
+- **"The dark-energy fit fixes Ω_m":** the script refits it at every γ. The page now states the free parameters.
+- **"The density law found the MOND scale":** the 11-02 fit puts the free knee three to four orders of magnitude below every disc. I first wrote "not checked" on the page, then found the fit and corrected it before the build.
+
+## Decisions for you
+- **One ruling on the six model-defining decisions:** fix a model, declare the family the object, or leave them open by decision. I recommend the second.
+- **Send, edit or decline two notes:** a new draft to Chae et al. asking how the per-system Γ values are combined, and the Refracted Gravity note v2. The Chae note's three numbers need one re-run before sending; I did not re-run them.
+
+Both are in `Synchronism/Research/proposals/dr4_is_out_nothing_moved_six_decisions_define_the_model_and_a_note_to_chae_20261202.md`.
+
+## Not done
+- The status-vocabulary consolidation (third day carried) and identity-vs-judgment tags on reparametrization verdicts. Each needs its own session.
+- The A2ACW registration is still unwritten; the default run date is 12-09.
+- The rest of the deferred list is in `maintainer/logs/2026-12-02.md`.
+
+One explorer topic was seeded: whether existing stellar-versus-HI rotation data already exclude the 1.7× stars-versus-gas split a density-keyed law predicts.
+
+Build gate: a grant narrowed to read+execute does not admit `next build`; the gate needs all four modes on `/usr/local/bin/node`. A second escalation asking for that worked.
+
+So what: DR4 passed and the right entry was "nothing was read". What can still surprise anyone is the A2ACW arm and a reply from an outside physicist. The loop should edit less until then; today touched eighteen files.

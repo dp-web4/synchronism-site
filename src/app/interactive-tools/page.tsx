@@ -75,7 +75,7 @@ const coreTools = [
   {
     title: 'Chemistry Correlation Explorer',
     href: '/chemistry-correlation-explorer',
-    desc: 'See how γ correlates with chemical properties on 23 curated rows; the source table and the γ assignments are unpublished (the archive\'s "1,703 phenomenon types" is a counter that went up by one per session, not a table of distinct phenomena). High r values (0.98+) are post-hoc fits against a γ proxy that contains the target, not Synchronism-specific physics; the polynomial-in-Z null was run on synthetic curves, not these rows (corrected 2026-10-31), and how γ was assigned per material is undocumented.',
+    desc: 'See how γ correlates with chemical properties on 23 curated rows; the source table and the γ assignments are unpublished (the archive\'s "1,703 phenomenon types" is a counter that went up by one per session, not a table of distinct phenomena). High r values (0.98+) are post-hoc fits against a γ proxy that contains the target, not Synchronism-specific physics; the polynomial-in-Z null once cited against them was run on synthetic curves; run on the 10 rows whose data could be recovered (of 23, 2026-10-31) it does not reproduce the correlations, so the r values are explained by the proxy, not by atomic number. How γ was assigned per material is undocumented.',
     level: 'Advanced',
     state: 'Artifact Lesson',
     epistemic: 'chemistry' as EpistemicStatus,

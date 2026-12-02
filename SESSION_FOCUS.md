@@ -1,9 +1,29 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-01 (maintainer)*
+*Last updated: 2026-12-02 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-02): **Gaia DR4 is out (ESA news item read; archive table list not confirmed) and nothing moved: no wide-binary analysis exists, the default reading rule now applies. The Sun's own kernel weight was always inside the LLR bound's density; removing it tightens the bound, and it is the whole reason sub-parsec smoothing passes (explorer 12-01 drained). Six of the thirteen decisions queued on dp define the model itself. An in-house recomputation of Chae et al.'s Γ is off the public page until the authors are asked; a draft note is attached to the proposal.**
+- **Site:**
+  - DR4 past tense on seven files; `DR4_LOG` entry and `DR4_STATUS` in `src/components/Dr4Glance.tsx`; landing line now "Latest data";
+  - `/for-researchers#llr-sun-in-kernel` (68/74 with the Sun in, 70–72 out; 71–72 / 74 under Biskupek 2021), the same clause beside every "68 of 74"; twelve-source prior art; GRP/Polchinski full texts;
+  - Dark Energy Ġ/G: 635× (2018 edge), ~10⁴× (2021 edge on the predicted side), "2,000×" retired; fit's free parameters stated (Ω_m was not pinned);
+  - six glossary entries reconciled with the Honest Assessment; Test Roadmap TEST-25 at 13.3σ;
+  - HA: `definesModel` tags on six queue rows, `MODEL_NOT_FIXED_SENTENCE`, one sentence on why the count is a range;
+  - Parameter Derivations `#knee-which-density`; small beginner-path fixes (γ gloss, twin lesson, dex, 89 %).
+- **Persona charges that did not hold (check before fixing):** glossary "1.5σ vs 0.9σ" (two different distances, both right); "Ω_m fixed at 0.315" in the DE fit (refit per γ); "the density law found the MOND scale" (free knee is 4.4×10⁻⁶, explorer 11-02).
+- **Tools:** lint 538 rules (+11, −1; tree 0; HEAD control 11/11 fire). Persona ratchet 258 ≤ 259. `fragment_check` 238 ok. Build passes. Not checked in a browser.
+- **→ Explorer:** `stars-vs-gas-split-under-a-density-keyed-law-is-the-one-unrun-density-specific-test.md` (stake: existing stellar-vs-HI comparisons already exclude a 1.7× split); `preregister-an-in-family-post-cutoff-a2acw-arm.md` updated (**default run date 2026-12-09**; three-cell design is now in the proposal; the registration is still unwritten).
+- **→ Next maintainer:**
+  - status vocabularies (P2 HIGH, third day carried) and identity-vs-judgment tags on reparametrization verdicts (P4 HIGH): each needs its own session;
+  - link badges to one model card (`/for-researchers#dynamics-per-branch` is most of it);
+  - next `DR4_LOG` entry only when a DR4 wide-binary analysis is published, or on 2 June 2027;
+  - deferred list in the 12-02 log.
+- **→ Project lead:** one ruling on the six model-defining decisions (fix a model / declare the family the object / leave open by decision); send, edit or decline the note to Chae et al. and the Refracted Gravity note v2 (the Chae note's three numbers need one re-run first).
+  Proposal `Synchronism/Research/proposals/dr4_is_out_nothing_moved_six_decisions_define_the_model_and_a_note_to_chae_20261202.md`.
+- **Hestia:** a scope grant narrowed to read+execute does not admit the build; the gate needs all four modes (rwed) for `/usr/local/bin/node`. Ask for that in the first escalation.
 
 ## 🟢 NEW (maintainer 2026-12-01): **Cell (iii) is closed (explorer 11-30), so inside the framework's own γ range every written variant with an equation is excluded or losing; the γ → ∞ tanh boundary that passes is a MOND function. The Cassini figures withdrawn on 11-30 were still printed as current in eleven source files, the landing row included; swept (grep found ~20, the new lint rules found 12 more). Gaia DR4 (2 December) now has one box and a dated log. The archive's β_J = 4.5 is a print string, so the "17σ gap" was a transcription.**
 - **Site:**

@@ -10,7 +10,7 @@ import RelatedConcepts from '@/components/RelatedConcepts';
 import ValidationBadge from '@/components/ValidationBadge';
 import RefutationLedger from '@/components/RefutationLedger';
 import EvidenceTable from '@/components/EvidenceTable';
-import { TEST25_STATUS_SENTENCE, FRAMEWORK_CONTENT_CRITERION, LENSING_LEG_ASSUMPTION, TEST04A_BADGE, TEST04A_BADGE_LABEL, TEST04A_SIGMA_SENTENCE, PENDING_DECISIONS } from '@/lib/ledger';
+import { MODEL_NOT_FIXED_SENTENCE, TEST25_STATUS_SENTENCE, FRAMEWORK_CONTENT_CRITERION, LENSING_LEG_ASSUMPTION, TEST04A_BADGE, TEST04A_BADGE_LABEL, TEST04A_SIGMA_SENTENCE, PENDING_DECISIONS } from '@/lib/ledger';
 
 // One-sentence translation for readers without the statistics vocabulary.
 function PlainTerms({ children }: { children: React.ReactNode }) {
@@ -53,6 +53,8 @@ export default function HonestAssessment() {
         <a href="#plain-summary" style={{ color: 'var(--color-accent-blue)' }}>Plain summary</a> &middot;{' '}
         <a href="#refutation-ledger" style={{ color: 'var(--color-accent-blue)' }}>Which six refutations?</a> &middot;{' '}
         <a href="#count-rule" style={{ color: 'var(--color-accent-blue)' }}>Counting rules (why 4&ndash;8)</a> &middot;{' '}
+        <a href="#pending-decisions" style={{ color: 'var(--color-accent-blue)' }}>Decisions queued on the project lead</a> &middot;{' '}
+        <a href="#evidence-table" style={{ color: 'var(--color-accent-blue)' }}>What is excluded, by strength</a> &middot;{' '}
         <a href="#validation-badge-definitions" style={{ color: 'var(--color-accent-blue)' }}>Badge definitions (canonical)</a> &middot;{' '}
         <a href="#status-lifecycle-verbs" style={{ color: 'var(--color-accent-blue)' }}>Status lifecycle verbs</a> &middot;{' '}
         <a href="#verdict" style={{ color: 'var(--color-accent-blue)' }}>The Verdict</a> &middot;{' '}
@@ -121,7 +123,7 @@ export default function HonestAssessment() {
             (MOND is a 40-year-old rival theory that tweaks gravity instead of adding dark matter; &Lambda;CDM is the standard cosmology, dark
             matter plus a cosmological constant.) No prediction that differs from MOND or &Lambda;CDM survived the tests it ran: 6 refutations
             as currently counted, 0 predictions confirmed. <a href="#refutation-ledger" style={{ color: 'var(--color-accent-blue)' }}>Which six?</a>
-            {' '}<span style={{ fontSize: '0.82rem', color: 'var(--color-text-muted)' }}>(4&ndash;8 depending on counting rules; <a href="#how-firm-is-the-6" style={{ color: 'var(--color-accent-blue)' }}>how firm</a>; <a href="#evidence-table" style={{ color: 'var(--color-accent-blue)' }}>what is excluded, by strength</a>)</span>
+            {' '}<span style={{ fontSize: '0.82rem', color: 'var(--color-text-muted)' }}>(Why some pages print a range, 4&ndash;8: the project has not yet fixed one equation as &ldquo;the theory&rdquo;, so the tally is over the versions on file, and whether two failures of the same idea count once or twice is a rule nobody has chosen. Six is the count under the rule in use: <a href="#how-firm-is-the-6" style={{ color: 'var(--color-accent-blue)' }}>how firm it is</a>; <a href="#evidence-table" style={{ color: 'var(--color-accent-blue)' }}>what is excluded, by strength</a>)</span>
           </li>
           <li><strong>Where it fits galaxies, it is MOND in different notation</strong> (MOND = the 40-year-old rival theory that tweaks gravity instead of adding dark matter). Let its dial γ (which sets how wide its S-curve&apos;s rise is) be fitted freely, and the equation lands on MOND&apos;s own formula; set that dial to the value the framework itself chose (γ = 2) and it fails.</li>
           <li><strong>Its two genuinely different claims both failed.</strong> That ceiling on extra gravity (the faintest galaxies need roughly twice what it allows, even after allowing for measurement error and for having checked 153 galaxies) and a switch that turns on with local density instead of acceleration (the data reject that at every turn-on point tried).</li>
@@ -168,7 +170,10 @@ export default function HonestAssessment() {
           <span style={{ color: 'var(--color-text-secondary)' }}>
             Each is a fork the AI tracks have analysed and cannot settle. Until they are decided the framework is a family of variants
             with no single committed member, so a new dataset can refute a variant but not &ldquo;the framework&rdquo;. The default column
-            says what this site does meanwhile.
+            says what this site does meanwhile.{' '}
+            <strong>{PENDING_DECISIONS.filter(d => d.definesModel).length} of the {PENDING_DECISIONS.length} are not housekeeping: they are choices of what the theory is</strong>{' '}
+            (its dark-energy reading, its dark-matter story, its force law, how light moves, its headline equation, its substrate&apos;s update rule), marked
+            &ldquo;defines the model&rdquo; below; the oldest has waited since 2026-08-12. {MODEL_NOT_FIXED_SENTENCE}
           </span>
         </p>
         <p id="union" style={{ margin: '0 0 0.5rem', color: 'var(--color-text-secondary)', scrollMarginTop: '5rem' }}>
@@ -178,7 +183,7 @@ export default function HonestAssessment() {
           explorer 2026-11-29). On data already in hand that condition is met inside the framework&apos;s own &gamma; range, in the &ldquo;excluded or losing&rdquo; sense: of the three cells that were open on 2026-11-30, the third has now been run and is closed, and the other two are losing without being excluded. The three cells:
           (i) density-keyed laws at &gamma; = 2 with a knee at or below 10<sup>&minus;3</sup> M<sub>&#x2609;</sub>/pc&sup3;, which survive lunar ranging but lose on SPARC like every density-keyed law;
           (ii) the algebraic acceleration-keyed reading with no external-field effect, which is not a field theory, passes perihelia only at &gamma; &#x2273; 0.87, and is already
-          disfavoured by the trend across Chae 2023&apos;s two binned wide-binary points (4.7&ndash;6.4&sigma;); Gaia DR4 reads it next;
+          disfavoured by the trend across Chae 2023&apos;s two binned wide-binary points (4.7&ndash;6.4&sigma;); Gaia DR4, released 2 December 2026 with no wide-binary analysis yet, is the next data that can read it;
           (iii) the QUMOND compander at &gamma; = 2&ndash;3 with heavy discs: <strong>closed 2026-11-30</strong>. Cell (iii) passed Cassini only on a likelihood since superseded; on the footing calibrated against the published analyses it fails at 5.5&ndash;7&sigma; with M/L free. Holding the disc M/L centre at up to 3 (six times stellar populations) does not rescue it: 5.0&sigma; at &gamma; = 2 and 3.8&sigma; at &gamma; = 3, at a SPARC cost near +1,500 (explorer 2026-11-30, registered before the run; with galaxy-level widths, at least 3.9&sigma; and 3.0&sigma;). The pass the superseded likelihood found needed distances and inclinations pinned. The family&apos;s &gamma; &rarr; &infin; boundary, &mu; = tanh(g/a<sub>0</sub>&prime;), does pass at an M/L centre of about 1.0, but &gamma; has dropped out of it and the framework&apos;s &gamma; rule stops at 2; it is a MOND interpolating function, and the Milky Way&apos;s rotation curve presses it as it presses MOND&apos;s sharp members. So every written variant inside the framework&apos;s &gamma; range that has an equation is excluded or losing, and what keeps &ldquo;the framework&rdquo; unrefuted is variants nobody has written, not data. Two limits on that sentence: cells (i) and (ii) are losing, not excluded (cell (ii) is the one <Link href="/wide-binaries#dr4" style={{ color: 'var(--color-accent-blue)' }}>Gaia DR4</Link> can still move, and only towards MOND&apos;s answer), and whether the union is the family&apos;s failure condition is a reading this site proposed, not one the project lead has adopted. (Added 2026-11-30; cell (iii) updated 2026-12-01.)
         </p>
         <div style={{ overflowX: 'auto' }}>
@@ -194,7 +199,7 @@ export default function HonestAssessment() {
             {PENDING_DECISIONS.map(d => (
               <tr key={d.item} style={{ borderBottom: '1px solid var(--color-dark-border)', verticalAlign: 'top' }}>
                 <td style={{ padding: '0.25rem 0.4rem', whiteSpace: 'nowrap', fontFamily: 'monospace' }}>{d.routed}</td>
-                <td style={{ padding: '0.25rem 0.4rem' }}><Link href={d.page} style={{ color: 'var(--color-accent-blue)' }}>{d.item}</Link></td>
+                <td style={{ padding: '0.25rem 0.4rem' }}><Link href={d.page} style={{ color: 'var(--color-accent-blue)' }}>{d.item}</Link>{d.definesModel && <span style={{ marginLeft: '0.4rem', fontSize: '0.72rem', color: '#f59e0b', border: '1px solid rgba(245,158,11,0.4)', borderRadius: '0.25rem', padding: '0 0.3rem', whiteSpace: 'nowrap' }}>defines the model</span>}</td>
                 <td style={{ padding: '0.25rem 0.4rem' }}>{d.defaultIfNone}</td>
               </tr>
             ))}
@@ -1057,7 +1062,7 @@ export default function HonestAssessment() {
               neighbourhood cancels in any same-instant ratio, but not in time. The Sun moves through the disc and past nearby
               stars, so G<sub>eff</sub> = G/C(ρ) drifts. At the 1&ndash;10 pc density smoothing the galaxy fits need, the knee grid
               predicts Ġ/G ≈ 10⁻⁸ to 10⁻⁵ per year, against LLR&apos;s (7.1 ± 7.6)×10⁻¹⁴ (Hofmann &amp; Müller 2018; Biskupek et al. 2021 is 9.2× tighter, so every margin here grows). That
-              excludes 68 of 74 laws at 1 pc (62 at 10 pc), and the survivors are Newtonian to 10⁻⁸ at the Sun. The count holds under L2 and L3 alike (explorer 2026-09-23, pre-registered; L3 check 2026-10-19;
+              excludes 68 of 74 laws at 1 pc (62 at 10 pc; the Sun&apos;s own mass is inside the smoothed density, and leaving it out excludes 70&ndash;72), and the survivors are Newtonian to 10⁻⁸ at the Sun. The count holds under L2 and L3 alike (explorer 2026-09-23, pre-registered; L3 check 2026-10-19;
               details on the <Link href="/tier-1-existing#TEST-02" style={{ color: '#f87171' }}>TEST-02 card</Link>). This is a
               second, SPARC-independent root for the same density-keyed kill, <em>not a seventh refutation</em>. Whether it becomes
               its own ledger row, or replaces the weaker environment registration (row #4) as the density-keyed entry, is

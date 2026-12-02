@@ -469,7 +469,7 @@ export default function GalaxyPlotter() {
           McGaugh). MOND keys on acceleration, so it predicts the dimmer twin is more dark-matter dominated, which is what the dots
           show. A law keyed on local density makes its own prediction for the pair. At the default knee NGC 2403&apos;s bright centre crosses
           the knee (x &asymp; 2.9), so its boost there falls to about 1, while UGC 128 stays below it (x &le; 0.22): about 1.7 at its centre, rising toward the 3.17
-          cap outward. So the density law also boosts the dimmer twin more, the same direction as MOND, but through a knee set by V<sub>flat</sub> and under a cap.
+          cap outward. In plain words: the dimmer twin needs more extra gravity, MOND gets that right, and this equation also gives the dimmer twin more, but for a different reason and never more than its ceiling allows. (For physicists: the density law boosts the dimmer twin more, the same direction as MOND, but through a knee set by V<sub>flat</sub> and under a cap.)
           (Under the units-hybrid setting both discs sit on the floor and the violet line is the gray line scaled by 1.78; until 2026-11-20 this box described only
           that setting.) <strong style={{ color: '#10b981' }}>New here? That is the whole lesson; everything below the chart is for physicists.</strong> (Observed points switched from hand-drawn approximations to real
           SPARC rows on 2026-10-26; the UGC 128 row had been a 55 km/s curve that is not this galaxy.)

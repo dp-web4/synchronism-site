@@ -250,7 +250,7 @@ export default function CoherenceExplorer() {
           <div className="card">
             <label style={{ display: 'block', marginBottom: '0.5rem', fontSize: '0.9rem' }}>
               <strong>&#x03B3;, how wide the switch is</strong> = <span style={{ fontFamily: 'monospace', color: 'var(--color-accent-violet)' }}>{gamma < 0.1 ? gamma.toFixed(3) : gamma.toFixed(2)}</span>
-              {gamma > 0 && <span title="Width of the rise from C = 0.1 to C = 0.9, in decades of density (1 dex = a factor of 10). Above γ ≈ 1 it barely shrinks; more γ mostly moves the rise to lower density." style={{ color: 'var(--color-text-muted)', fontSize: '0.8em' }}> &middot; width {Math.log10((Math.exp(Math.atanh(0.9) / gamma) - 1) / (Math.exp(Math.atanh(0.1) / gamma) - 1)).toFixed(2)} dex</span>}
+              {gamma > 0 && <span title="Width of the rise from C = 0.1 to C = 0.9, in decades of density (1 dex = a factor of 10). Above γ ≈ 1 it barely shrinks; more γ mostly moves the rise to lower density." style={{ color: 'var(--color-text-muted)', fontSize: '0.8em' }}> &middot; width {Math.log10((Math.exp(Math.atanh(0.9) / gamma) - 1) / (Math.exp(Math.atanh(0.1) / gamma) - 1)).toFixed(2)} dex <span style={{ color: 'var(--color-text-muted)' }}>(powers of ten of density)</span></span>}
             </label>
             <input
               type="range" min="0.01" max="4.0" step="0.01" value={gamma}

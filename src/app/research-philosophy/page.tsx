@@ -367,7 +367,9 @@ export default function ResearchPhilosophy() {
             This is why the 1.4% figure is an internal-consistency-survival rate, not a discovery rate. It is <em>not</em> an upper bound on what
             in-distribution adversarial AI-AI collaboration can find: the calibration arm flagged all six canonical discoveries
             (specificity 0/6), so a filter like this removes real discoveries along with relabels, and the survivors bound nothing
-            until the discriminating (post-cutoff) arm runs. (Until 2026-10-23 this sentence called it an upper bound; a researcher
+            until the discriminating (post-cutoff) arm runs. That arm discriminates only if it compares unseen novel results with unseen <em>known</em> ones
+            (recent papers whose own abstracts say they re-derive a known result). Compared with famous pre-cutoff results instead, a critic that merely
+            recognises what it memorised would score perfectly with no ability to audit (explorer design finding, 2026-12-01; the arm is not yet registered). (Until 2026-10-23 this sentence called it an upper bound; a researcher
             simulated-visitor persona pointed out that an uncalibrated filter cannot bound from either side.) The reparametrizations the
             framework identified (Abrikosov-Gor&apos;kov, Milgrom-Verlinde, Freeman, Landau
             sigmoids) are exactly what you would predict from in-distribution debate — the corpus

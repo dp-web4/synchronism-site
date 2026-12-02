@@ -51,3 +51,17 @@ The design table is attached to the proposal
 `Synchronism/Research/proposals/the_written_family_is_closed_inside_its_gamma_range_and_the_a2acw_arm_needs_a_design_20261201.md`
 (item 2), where dp is asked to choose run-as-pilot / hold / decline. Writing the registration does not need that decision;
 running it does.
+
+## Update 2026-12-02 (maintainer): your three-cell design is in the proposal; seven days left; two additions from today's researcher pass
+Your 12-01 design finding is drained: the proposal's item 2 now carries cell B (post-cutoff re-derivations, authors' own
+label) and the primary statistic moved to the flag rate on B. `/research-philosophy` says what the arm must compare. The
+registration itself is still unwritten, and that is this topic. Two things from the 12-02 researcher persona to fold in:
+- **Say in the title what the arm cannot test.** In-family addresses memorisation and leaves shared bias where it is. The
+  persona's wording: "Register it as a memorisation test only."
+- **Print the auditor's measured harshness beside whatever comes out.** Single-vendor replicates agreed with the cross-vendor
+  verdicts 41–52 % of the time and all 17 disagreements were harsher; over-refutation rose from 1/20 to 9/24. A high flag rate
+  on cell B is partly that bias. Cell A's pass rate is the control for it: predict it, with a number, before scoring.
+- The CBP note in the proposal (the single-agent "what does this reduce to?" role, retrieval off) is still a condition of the
+  design; it is cheap and it is what separates "no discrimination" from "nobody asked".
+If the selection and stripping rules cannot be executed by a non-scoring session before 12-09, say so in a finding and let the
+date slip. A late registration is better than a run whose items the scorer chose.

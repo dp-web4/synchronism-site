@@ -10,8 +10,18 @@ import type { CSSProperties } from 'react';
  * DR4_LOG is the outcome record. Add entries newest first; do not edit earlier entries.
  */
 export const DR4_RELEASE_DATE = '2 December 2026';
+/** One status phrase, rendered wherever a page names the release (landing, Wide Binaries, Test Roadmap). */
+export const DR4_STATUS = 'released 2 December 2026';
+/** What a release-day reader needs: did it happen, and does anything change here. */
+export const DR4_STATUS_PLAIN =
+  'The catalogue came out on 2 December 2026. It is a star catalogue, not a gravity result: nothing on this site changed because of it, and outside analyses of widely separated star pairs will likely take months.';
 
 export const DR4_LOG: { date: string; entry: string }[] = [
+  {
+    date: '2026-12-02',
+    entry:
+      'Released, per ESA. Checked at 14:00 UTC through a text fetch: ESA\u2019s Gaia news page carries an item dated 2026-12-02, \u201cGaia Data Release 4 today!\u201d, and an earlier notice that the archive re-opens at 12:00 CET with DR4. The archive\u2019s own table list is script-rendered and was not confirmed from here. No wide-binary analysis of DR4 exists yet, so nothing was read against the key and no status on this site moved. The project lead has not ruled on the key, so the default on file applies from today: any DR4 analysis is read against the key as committed, labelled \u201cdated before the data, not adopted\u201d. Next entry: the first published DR4 wide-binary analysis, or 2 June 2027.',
+  },
   {
     date: '2026-12-01',
     entry:
@@ -36,10 +46,13 @@ export default function Dr4Glance() {
       }}
     >
       <strong style={{ color: '#38bdf8' }}>Gaia DR4 at a glance</strong>{' '}
-      <span style={{ color: 'var(--color-text-muted)', fontSize: '0.82rem' }}>(written 1 December 2026, before the release)</span>
+      <span style={{ color: 'var(--color-text-muted)', fontSize: '0.82rem' }}>(the four paragraphs below were written 1 December 2026, before the release, and are kept as written)</span>
+      <p style={{ ...row, background: 'rgba(16,185,129,0.08)', border: '1px solid rgba(16,185,129,0.3)', borderRadius: '0.375rem', padding: '0.45rem 0.7rem' }}>
+        <strong>Status, 2 December 2026.</strong> {DR4_STATUS_PLAIN} What was checked, and when, is the first entry of the log at the bottom of this box.
+      </p>
       <p style={row}>
         <strong>What is released.</strong> The European Space Agency&apos;s fourth Gaia star catalogue (66 months of
-        measurements of star positions and motions), scheduled for {DR4_RELEASE_DATE} (
+        measurements of star positions and motions), set for {DR4_RELEASE_DATE} (
         <a href="https://www.cosmos.esa.int/web/gaia/release" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-accent-blue)' }}>
           ESA release page
         </a>

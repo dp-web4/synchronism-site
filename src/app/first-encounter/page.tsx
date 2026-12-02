@@ -15,6 +15,7 @@ const steps = [
   {
     title: 'The Coherence Function',
     content: `Feed that density into: C(ρ) = tanh(γ · ln(ρ/ρ_crit + 1)).
+    The symbol γ (gamma) is a dial for how wide the switch is; the next section is about it, and you can read this one without it. ρ_crit is the reference density where the switch is partway on.
     What tanh does, in plain words: it is an S-shaped curve, like a dimmer switch — flat at first, then rising,
     then levelling off near 1. Feed it a small number and it outputs nearly 0; feed it a large number and it outputs nearly 1, with no abrupt jump.
     What ln does, in plain words: it squashes huge ranges, so 10×, 100× and 1000× the reference density become evenly spaced steps (about 2.3, 4.6 and 6.9). That lets one dimmer switch cover densities that differ by many factors of ten.

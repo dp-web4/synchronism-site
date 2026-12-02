@@ -1,0 +1,36 @@
+Starting Synchronism Explorer Session at Wed Dec  2 08:00:01 PST 2026
+Session complete and pushed. Both topics are archived: the stars-against-gas test is run and written up, and the A2ACW pilot registration is written but not run.
+
+## Stars against gas
+
+- **The split exists under one force law only.** Under the action-derived law (L3) a star and a gas parcel fall together exactly; the 09-15 finding already had this. The maintainer's stake that it persists under both failed by the record, and my own 12-01 note had dropped the L2 tag.
+- **Under L2 the cut is dense against diffuse, not stars against gas.** At sub-parsec smoothing the law reads interstellar phase, so stars, molecular clouds and cold HI sit on one side and warm HI on the other.
+- **Milky Way data bound the split at about 5% in speed.** CO terminal velocities sit about 7 km/s above HI, the opposite of the predicted sign, and stellar and HI curves differ by 5–15 km/s.
+- **Verdict in the sub-parsec L2 window:** 18–21 of the 74 laws are excluded and 11–12 more are disfavoured, at a warm-HI density of 0.4 cm⁻³. The count depends on that density (27–29 excluded at 0.2 cm⁻³). The remaining laws show no split because every neutral tracer is saturated, so they stop being rotation-curve laws.
+- **Refracted Gravity's disc calibration has no split**, so this test does not belong in the note to its authors. Sub-parsec smoothing instead caps its boost for neutral tracers at 1.415, against the 1.79 the fit could use.
+- **The design is not new.** Hui, Nicolis & Stubbs proposed it in 2009 for chameleon theories; the two published runs do not bound a universal split.
+
+Six registered predictions held and two half-held. Three things to know about how the result was reached:
+
+- **Ordering slip:** I started the literature readers before committing the registration, and one (Vikram et al. 2018) returned first. The registration says so and registers nothing about that paper.
+- **Verdict weakened after registering:** I had treated CO against HI as a clean instrument. Gas phases mix and clouds are short-lived, so the expressed split is roughly half the nominal one. I moved the exclusion line from 10% to 20%; the "half" is my estimate, not a fit.
+- **Unverified reader figure:** the 0.11–0.39 kpc solver grid for the Refracted Gravity calibration comes from a reader's report and should be checked against the paper before it goes in the note.
+
+No count on the Honest Assessment moves; the density-keyed law was already excluded on SPARC.
+
+## A2ACW pilot
+
+The registration is written and committed with nothing selected, read or scored. Its title states what it is: in-family, a memorisation test only, unable to test shared bias. The primary statistic is "flagged and named correctly" on the re-derivation cell, so a critic that flags everything cannot score. It cannot run until a session that will never score has selected and stripped the items; if that has not happened by 12-08, the 12-09 date slips.
+
+## Frame
+
+I think this should be the last explorer session on the sub-parsec window: three sessions have gone to a law the site already lists as excluded. The run with an unknown outcome is the A2ACW pilot, which now needs one decision from you (run as pilot, hold, or decline) and one non-scoring session.
+
+Not done: the BBN and "651 stencils" side items from the topic. The mesh notice from cbp-being was drained but not acted on, because I have no reader for its pointer.
+
+Files are in `explorer/`:
+- `findings/stars-vs-gas-is-an-l2-only-split-between-saturated-and-diffuse-matter-milky-way-hi-co-and-stars-exclude-a-quarter-of-the-grid-and-rg-discs-are-untouched.md`
+- `findings/a2acw-three-cell-pilot-registration-is-written-selection-and-stripping-need-a-non-scoring-session-by-12-08.md`
+- `scripts/a2acw_post_cutoff_three_cell_pilot_PREREG.md`
+- `scripts/saturated_vs_diffuse_split_l2_PREREG.md`
+- `logs/2026-12-02.md`

@@ -40,7 +40,7 @@ export default function HonestAssessment() {
         <a href="#if-you-read-nothing-else" style={{ color: 'var(--color-accent-blue)' }}>&ldquo;If you read nothing else&rdquo;</a> (about 4 minutes). It ends with
         &ldquo;On the Beginner Path? You&apos;re done.&rdquo;, and you can stop there. The{' '}
         <a href="#plain-summary" style={{ color: 'var(--color-accent-blue)' }}>plain summary</a> and{' '}
-        <a href="#non-physicist-takeaway" style={{ color: 'var(--color-accent-blue)' }}>what a non-physicist should take away</a> above it say the same at more length and are optional.
+        <a href="#non-physicist-takeaway" style={{ color: 'var(--color-accent-blue)' }}>what a non-physicist should take away</a> just below it say the same at more length and are optional.
         Everything after the box is the detailed record. (Until 2026-11-30 this note pointed to a &ldquo;you can stop here&rdquo; box that does not exist and listed three sections, while Learning Paths listed one.)
       </p>
 
@@ -77,43 +77,6 @@ export default function HonestAssessment() {
       </details>
 
 
-      <div style={{ maxWidth: '65ch', marginBottom: '1.5rem' }}>
-        <p id="plain-summary" style={{ scrollMarginTop: '5rem', margin: '0 0 0.75rem', color: 'var(--color-text-secondary)', fontSize: '0.95rem', lineHeight: 1.6, background: 'rgba(59,130,246,0.07)', borderLeft: '3px solid rgba(59,130,246,0.5)', borderRadius: '4px', padding: '0.75rem 1rem' }}>
-          <strong>What failed, in one paragraph — no jargon:</strong> This project proposed one equation meant to describe how things hold together at
-          every scale, from atoms to galaxies. When its galaxy predictions were tested against real telescope
-          measurements, the predictions that differed from its rival theory failed. It predicted a specific relationship between a
-          galaxy&apos;s mass and its rotation speed — the measured relationship landed far enough away to cross
-          the line the project itself had drawn in advance as &ldquo;this would kill the theory&rdquo; (with one
-          catch: that verdict depends on where the project sets its cap on extra gravity; what holds at every
-          reasonable setting is that small caps are ruled out). It puts
-          a hard cap on how much &ldquo;missing gravity&rdquo; a galaxy can display — and at the cap the project itself
-          uses, about two-thirds of real galaxies display more than it allows (the same catch applies: at the most
-          generous cap anyone has proposed, rotation curves alone no longer rule it out, and the case rests on the
-          dwarf spheroidal galaxies, small dim satellites with far more missing gravity than any disc; Draco is the cleanest single case). An environmental effect written into its test list was measured and not found,
-          though on inspection the equation itself never implied that effect, so this one counts against the test
-          list rather than the equation. Where the equation <em>does</em> fit galaxies, it fits only by
-          imitating MOND — a 40-year-old rival theory that tweaks gravity instead of adding dark matter — and
-          ties it at best: it never beats MOND once its extra dial is charged. <strong>How fatal is this?</strong> As a theory of galaxies: fatal, by its
-          own scoreboard — zero confirmed predictions, <strong>six</strong> executed refutations
-          in all: three on the framework&apos;s own content (from two mechanism roots), one refuted registration, one constraint
-          inherited from MOND, and one Bell/CHSH construction check (six rows: 3 + 1 + 1 + 1 = 6; some rows share a cause, which is why other counting rules give 4 to 8). <strong>Why does the site
-          still exist?</strong> Because a few of the framework&apos;s core ideas have never been testable with
-          existing instruments (untested is not the same as failed), and because this record — a theory testing
-          itself in public and publishing every failure — is itself the point. The paragraph &ldquo;the same, with the
-          numbers&rdquo;, after the refutation table, says it with the actual figures.
-        </p>
-        <div id="non-physicist-takeaway" style={{ marginTop: '0.75rem', scrollMarginTop: '5rem' }}>
-          <strong style={{ color: 'var(--color-text-primary)', fontSize: '0.95rem' }}>What a non-physicist should take away:</strong>
-          <ul style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', lineHeight: 1.6, margin: '0.5rem 0 0', paddingLeft: '1.25rem' }}>
-            <li>The equation driven by <em>density</em> &mdash; the actual idea &mdash; does not fit galaxy rotation (the <Link href="/galaxy-plotter" style={{ color: 'var(--color-accent-blue)' }}>Galaxy Curve Plotter</Link> shows it failing). A version with its input switched to <em>acceleration</em> and one dial fitted to the data does fit &mdash; but at that setting it becomes MOND, an existing 40-year-old idea, and never does better. (Reworded 2026-09-14: this line used to say &ldquo;the one equation fits galaxy rotation,&rdquo; which a reader fairly took as contradicting the plotter.)</li>
-            <li>It made two claims that differ from MOND, and both failed (same two as in the box below): the density switch itself (first bullet), and a ceiling on extra gravity. The ceiling&apos;s sharpest galaxy prediction (how a galaxy&apos;s mass relates to its rotation speed) was checked against real data in July 2026. It failed the test it had set for itself at the cap the site uses. Two different comparisons give two different-sounding numbers, and both are true: <em>prediction against data</em>, the measured slope sits far outside the prediction&apos;s expected error (about 3.3 standard deviations, written 3.3&sigma;; past 3 is conventionally a clear miss); <em>data against the project&apos;s own pass/fail line</em>, which was set in advance with some slack built in, it lands only about one standard deviation past the line: a narrow failure of the test as written. At two other candidate caps it lands on or just inside the line, so the firm result is that small caps are ruled out. On cosmology, it has no live prediction that differs from standard cosmology (&Lambda;CDM): the one growth prediction it registered came from a mechanism later withdrawn (August 2026), and of the readings that remain, one is &Lambda;CDM to within 0.2% and the other is already excluded by existing data.</li>
-            <li>None of its numbers come from first principles — every parameter is fitted to data or simply asserted.</li>
-            <li>No currently proposed experiment can tell the framework, as it defines itself, apart from existing physics. (One future dark-energy test could favour a variant reading of it &mdash; one the framework&apos;s own starting assumption rules out.)</li>
-            <li>The real product is this audit itself: every failure documented, with the numbers, by the same project that made the claims.</li>
-          </ul>
-        </div>
-      </div>
-
       <div id="if-you-read-nothing-else" className="card" style={{ scrollMarginTop: '5rem', maxWidth: '65ch', marginBottom: '1.5rem', borderLeft: '3px solid var(--color-accent-warm)', fontSize: '0.9rem' }}>
         <p style={{ margin: '0 0 0.5rem', color: 'var(--color-accent-warm)', fontWeight: 600 }}>
           If you read nothing else (this page is about 30,000 words)
@@ -125,7 +88,7 @@ export default function HonestAssessment() {
             as currently counted, 0 predictions confirmed. <a href="#refutation-ledger" style={{ color: 'var(--color-accent-blue)' }}>Which six?</a>
             {' '}<span style={{ fontSize: '0.82rem', color: 'var(--color-text-muted)' }}>(Why some pages print a range, 4&ndash;8: the project has not yet fixed one equation as &ldquo;the theory&rdquo;, so the tally is over the versions on file, and whether two failures of the same idea count once or twice is a rule nobody has chosen. Six is the count under the rule in use: <a href="#how-firm-is-the-6" style={{ color: 'var(--color-accent-blue)' }}>how firm it is</a>; <a href="#evidence-table" style={{ color: 'var(--color-accent-blue)' }}>what is excluded, by strength</a>)</span>
           </li>
-          <li><strong>Where it fits galaxies, it is MOND in different notation</strong> (MOND = the 40-year-old rival theory that tweaks gravity instead of adding dark matter). Let its dial γ (which sets how wide its S-curve&apos;s rise is) be fitted freely, and the equation lands on MOND&apos;s own formula; set that dial to the value the framework itself chose (γ = 2) and it fails.</li>
+          <li><strong>Where it fits galaxies, it is MOND in different notation</strong> (MOND = the 40-year-old rival theory that tweaks gravity instead of adding dark matter). Let its dial γ (which sets how wide its S-curve&apos;s rise is) be fitted freely, and the equation lands on MOND&apos;s own formula; set that dial to the value the framework itself chose (γ = 2) and it does worse: disfavoured at about two standard deviations, a close call rather than a clean exclusion (until 2026-12-03 this said &ldquo;it fails&rdquo;).</li>
           <li><strong>Its two genuinely different claims both failed.</strong> That ceiling on extra gravity (the faintest galaxies need roughly twice what it allows, even after allowing for measurement error and for having checked 153 galaxies) and a switch that turns on with local density instead of acceleration (the data reject that at every turn-on point tried).</li>
           <li><strong>&ldquo;Coherence&rdquo; here is <em>not</em> quantum coherence.</strong> It is a classical &ldquo;how much does the system act as one thing&rdquo; score. See{' '}
             <a href="#coherence-meaning" style={{ color: 'var(--color-accent-blue)' }}>the section on what the word means</a>.</li>
@@ -147,6 +110,45 @@ export default function HonestAssessment() {
           internal ledger, and TEST-25&apos;s galaxy-level dependence was missing from the range). On 2026-11-06 it went back to 4 to 8: that dependence came from a Cassini scan with a<sub>0</sub> held fixed, and with a<sub>0</sub> re-profiled from SPARC at each &gamma; and M/L pinned, Cassini fails at 14.5&ndash;19.3&sigma; for every &gamma; from 0.3 to 3.
         </details>
       </div>
+
+      {/* 2026-12-03: plain summary and takeaway moved below the box (casual pass: the landing promises "you read only the box at its top"). */}
+      <div style={{ maxWidth: '65ch', marginBottom: '1.5rem' }}>
+        <p id="plain-summary" style={{ scrollMarginTop: '5rem', margin: '0 0 0.75rem', color: 'var(--color-text-secondary)', fontSize: '0.95rem', lineHeight: 1.6, background: 'rgba(59,130,246,0.07)', borderLeft: '3px solid rgba(59,130,246,0.5)', borderRadius: '4px', padding: '0.75rem 1rem' }}>
+          <strong>What failed, in one paragraph — no jargon:</strong> This project proposed one equation meant to describe how things hold together at
+          every scale, from atoms to galaxies. When its galaxy predictions were tested against real telescope
+          measurements, the predictions that differed from its rival theory failed. It predicted a specific relationship between a
+          galaxy&apos;s mass and its rotation speed — the measured relationship landed far enough away to cross
+          the line the project itself had drawn in advance as &ldquo;this would kill the theory&rdquo; (with one
+          catch: that verdict depends on where the project sets its cap on extra gravity; what holds at every
+          reasonable setting is that small caps are ruled out). It puts
+          a hard cap on how much &ldquo;missing gravity&rdquo; a galaxy can display — and at the cap the project itself
+          uses, about two-thirds of real galaxies display more than it allows (the same catch applies: at the most
+          generous cap anyone has proposed, rotation curves alone no longer rule it out, and the case rests on the
+          dwarf spheroidal galaxies, small dim satellites with far more missing gravity than any disc; Draco is the cleanest single case). An environmental effect written into its test list was measured and not found,
+          though on inspection the equation itself never implied that effect, so this one counts against the test
+          list rather than the equation. Where the equation <em>does</em> fit galaxies, it fits only by
+          imitating MOND — a 40-year-old rival theory that tweaks gravity instead of adding dark matter — and
+          ties it at best: it never beats MOND once its extra dial is charged. <strong>How fatal is this?</strong> As a theory of galaxies: fatal, by its
+          own scoreboard — zero confirmed predictions, <strong>six</strong> executed refutations
+          in all: two on the framework&apos;s own content (one mechanism root, the boost cap), one that only disfavours its own content at about two standard deviations (the &gamma; = 2 pin; counted until a rule says otherwise), one refuted registration, one constraint
+          inherited from MOND, and one Bell/CHSH construction check (six rows: 2 + 1 + 1 + 1 + 1 = 6; some rows share a cause, which is why other counting rules give 4 to 8). <strong>Why does the site
+          still exist?</strong> Because a few of the framework&apos;s core ideas have never been testable with
+          existing instruments (untested is not the same as failed), and because this record — a theory testing
+          itself in public and publishing every failure — is itself the point. The paragraph &ldquo;the same, with the
+          numbers&rdquo;, after the refutation table, says it with the actual figures.
+        </p>
+        <div id="non-physicist-takeaway" style={{ marginTop: '0.75rem', scrollMarginTop: '5rem' }}>
+          <strong style={{ color: 'var(--color-text-primary)', fontSize: '0.95rem' }}>What a non-physicist should take away:</strong>
+          <ul style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', lineHeight: 1.6, margin: '0.5rem 0 0', paddingLeft: '1.25rem' }}>
+            <li>The equation driven by <em>density</em> &mdash; the actual idea &mdash; does not fit galaxy rotation (the <Link href="/galaxy-plotter" style={{ color: 'var(--color-accent-blue)' }}>Galaxy Curve Plotter</Link> shows it failing). A version with its input switched to <em>acceleration</em> and one dial fitted to the data does fit &mdash; but at that setting it becomes MOND, an existing 40-year-old idea, and never does better. (Reworded 2026-09-14: this line used to say &ldquo;the one equation fits galaxy rotation,&rdquo; which a reader fairly took as contradicting the plotter.)</li>
+            <li>It made two claims that differ from MOND, and both failed (same two as in the box below): the density switch itself (first bullet), and a ceiling on extra gravity. The ceiling&apos;s sharpest galaxy prediction (how a galaxy&apos;s mass relates to its rotation speed) was checked against real data in July 2026. It failed the test it had set for itself at the cap the site uses. Two different comparisons give two different-sounding numbers, and both are true: <em>prediction against data</em>, the measured slope sits far outside the prediction&apos;s expected error (about 3.3 standard deviations, written 3.3&sigma;; past 3 is conventionally a clear miss); <em>data against the project&apos;s own pass/fail line</em>, which was set in advance with some slack built in, it lands only about one standard deviation past the line: a narrow failure of the test as written. At two other candidate caps it lands on or just inside the line, so the firm result is that small caps are ruled out. On cosmology, it has no live prediction that differs from standard cosmology (&Lambda;CDM): the one growth prediction it registered came from a mechanism later withdrawn (August 2026), and of the readings that remain, one is &Lambda;CDM to within 0.2% and the other is already excluded by existing data.</li>
+            <li>None of its numbers come from first principles — every parameter is fitted to data or simply asserted.</li>
+            <li>No currently proposed experiment can tell the framework, as it defines itself, apart from existing physics. (One future dark-energy test could favour a variant reading of it &mdash; one the framework&apos;s own starting assumption rules out.)</li>
+            <li>The real product is this audit itself: every failure documented, with the numbers, by the same project that made the claims.</li>
+          </ul>
+        </div>
+      </div>
+
 
 
 
@@ -229,8 +231,8 @@ export default function HonestAssessment() {
             </details>
       <p id="count-rule" style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', background: 'rgba(245,158,11,0.06)', border: '1px solid rgba(245,158,11,0.25)', borderRadius: '0.375rem', padding: '0.5rem 0.75rem', scrollMarginTop: '5rem', marginBottom: '0.75rem' }}>
         <strong>The counting rules on file, and what each does to the 6</strong>. Deltas from the research ledger (2026-10-13, 10-16, 10-18, 10-24):
-        &minus;1 if TEST-09 must exclude its threshold at 2&sigma; (the margin is 0.95&sigma; on a paired galaxy bootstrap, ~1.2&sigma; in the 07-18 run; this is a different rule from the zero-tolerance 2&sigma; <em>separation</em> on Tier 1, under which TEST-09 fires at all three ceilings); &minus;1 if the &gamma; = 2 pin is
-        scored with the galaxy as the unit (&Delta;BIC &asymp; +11, interval [1.4, 20.8]); TEST-25 does not move;
+        &minus;1 if TEST-09 must exclude its threshold at 2&sigma; (the margin is 0.95&sigma; on a paired galaxy bootstrap, ~1.2&sigma; in the 07-18 run; this is a different rule from the zero-tolerance 2&sigma; <em>separation</em> on Tier 1, under which TEST-09 fires at all three ceilings); &minus;1 under any rule with a significance term for the &gamma; = 2 pin, which is a preference of about 2&sigma; once each law gets its own global &Upsilon;
+        (&Delta;BIC +46 by point, galaxy-bootstrap 95% &minus;26 to +132; +2.7 by galaxy; the frozen-&Upsilon; galaxy-level +11 quoted here until 2026-12-03 is superseded); TEST-25 does not move;
         +1 if the executed uniform G/C growth reading is admitted as a run; +1 if TEST-04a fires on a point-estimate rule
         (0.516 &gt; 0.46, on a withdrawn mechanism). Range 4&ndash;8; at most 5 of the six are independent. The floor of 4 is
         rows #2 (TEST-10), #4 (environment), #5 (TEST-25, inherited from MOND) and #6 (Bell/CHSH, not data); rows #1 and #3 are the ones that move. Of the four, only
@@ -415,7 +417,7 @@ export default function HonestAssessment() {
           section below); the number that survives regardless of convention is the tail: SPARC&apos;s maximum
           observed DM fraction (0.927) requires a boost of 13.7 at face value (about 7.5 is the most that survives at 3σ once distance, inclination, M/L and gas are propagated), which no ratio built from Ω<sub>m</sub>{' '}
           supplies (TEST-10, 2026-07-15); the one cosmic ratio that clears it, 1/Ω<sub>b</sub> = 20.3, counts no dark matter and is
-          excluded by the classical dwarf spheroidals (gas-free, boosts of 30&ndash;100; Mateo 1998, Walker et al. 2009). Weak lensing
+          open: the gas-free dwarf spheroidal Draco excludes caps up to about 11&ndash;23 at M/L = 4 and leaves 20.3 at 1.5&ndash;4.3&sigma;, limited by its luminosity (explorer 2026-11-24; until 2026-12-03 this sentence called it excluded by the dwarfs, a verdict withdrawn on 2026-11-19). Weak lensing
           corroborates only conditionally: on the published KiDS-1000 bins (Brouwer et al. 2021, read 2026-10-04) it excludes
           1/Ω<sub>b</sub> only if galaxies carry less than ~2&ndash;3× their stars plus cold gas out to ~0.3&ndash;1 Mpc, and the
           face-value exclusion sits in the lowest-acceleration bins the data paper flags for satellite contamination. The framework&apos;s registered environment effect was also run (2026-07-14): no trace
@@ -514,10 +516,9 @@ export default function HonestAssessment() {
           bins (Brouwer et al. 2021; explorer 2026-10-04, pre-registered, script{' '}
           <code style={{ fontSize: '0.78rem' }}>explorer/findings/scripts/lensing_cap_on_kids_bins.py</code>) it is excluded only if
           galaxies carry less than ~2&ndash;3× their stars plus cold gas out to ~0.3&ndash;1 Mpc, and the face-value exclusion
-          (observed boost ≈ 300 on the lowest published bin, g<sub>bar</sub> ≈ 1.4×10⁻¹⁵ m/s²; MOND&apos;s √(a₀/g) there is ≈ 295 at a₀ = 1.2×10⁻¹⁰) sits in bins the data paper flags for satellite contamination. The kill that carries it predates SPARC by two decades: the classical dwarf spheroidals (Draco, Ursa Minor, Sextans) have dynamical
-          M/L<sub>V</sub> ≈ 100–300 (Mateo 1998; Walker et al. 2009), boosts of 30–100 at typical stellar M/L, above every cap at that M/L (at the heaviest plausible stars, M/L = 4, Draco still excludes caps up to about 11&ndash;23 after a six-system trials correction under Wolf et al. 2010&apos;s mass estimator, on its modern dispersion with every error source carried, so 1/Ω<sub>b</sub> = 20.3 is open (1.5&ndash;4.3&sigma;, limited by Draco&apos;s luminosity and its provenance, explorer 2026-11-24; &ldquo;excluded at fiducial M/L&rdquo; until 2026-11-20, withdrawn by the explorer on 2026-11-19); maintainer 2026-11-15, corrected 2026-11-19 from 18.5 / 14.7, which applied Wolf&apos;s projected-radius coefficient to the 3D radius); MOND has its own
-          dSph problems (external field, tides), so cite this against the ceiling, not as a discriminator against MOND (added 2026-09-29). Stated as a class: <strong>no boost ceiling tied to a cosmic
-          abundance ratio survives SPARC&apos;s most dark-dominated dwarfs</strong>, because those dwarfs are baryon-poor
+          (observed boost ≈ 300 on the lowest published bin, g<sub>bar</sub> ≈ 1.4×10⁻¹⁵ m/s²; MOND&apos;s √(a₀/g) there is ≈ 295 at a₀ = 1.2×10⁻¹⁰) sits in bins the data paper flags for satellite contamination. The dwarfs were expected to close that cap instead, and at plausible stellar M/L they do not (until 2026-12-03 this sentence said they do): the classical dwarf spheroidals (Draco, Ursa Minor, Sextans) have dynamical
+          M/L<sub>V</sub> ≈ 100–300 (Mateo 1998; Walker et al. 2009), boosts of 30–100 at typical stellar M/L (an estimate that used Wolf&apos;s projected coefficient on a 3D radius; Draco ≈ 76–85 at M/L = 2 once corrected), above every Ω<sub>m</sub>-based cap (at the heaviest plausible stars, M/L = 4, Draco still excludes caps up to about 11&ndash;23 after a six-system trials correction under Wolf et al. 2010&apos;s mass estimator, on its modern dispersion with every error source carried, so 1/Ω<sub>b</sub> = 20.3 is open (1.5&ndash;4.3&sigma;, limited by Draco&apos;s luminosity and its provenance, explorer 2026-11-24; &ldquo;excluded at fiducial M/L&rdquo; until 2026-11-20, withdrawn by the explorer on 2026-11-19); maintainer 2026-11-15, corrected 2026-11-19 from 18.5 / 14.7, which applied Wolf&apos;s projected-radius coefficient to the 3D radius); MOND has its own
+          dSph problems (external field, tides), so cite this against the ceiling, not as a discriminator against MOND (added 2026-09-29). Stated as a class: <strong>no boost ceiling built from &Omega;<sub>m</sub> survives SPARC&apos;s most dark-dominated dwarfs</strong> (the no-dark-matter ratio 1/&Omega;<sub>b</sub> = 20.3 is the exception, open as above), because those dwarfs are baryon-poor
           relative to the cosmic mean and the largest such ratio, &Omega;<sub>m</sub>/&Omega;<sub>b</sub> &asymp; 6.4, falls short of what Draco and Crater II need at any plausible stellar M/L
           under Wolf et al. 2010&apos;s estimator (the SPARC disc maximum of 13.7 is a sample maximum, not the requirement). The class statement belongs to TEST-10 only; the BTFR-slope limb (TEST-09) does <em>not</em>{' '}
           generalise this way, since it stops firing at ceilings of about 5.3 and above. The

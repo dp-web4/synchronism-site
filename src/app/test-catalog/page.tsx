@@ -121,8 +121,8 @@ export default function TestCatalog() {
           consistency checks until a kill criterion is publicly registered <em>before</em> the relevant
           dataset is analyzed. <strong>Two words, kept apart:</strong> <em>registered</em> means the kill criterion was
           written down before the test was <em>run</em>; <em>pre-registered</em> means before the <em>data existed</em>.
-          TEST-09&apos;s BTFR kill is registered, not pre-registered: its &gt;&nbsp;0.3 threshold was fixed on 2026-04-24, eleven
-          weeks before the 2026-07-14 run, but SPARC had been public since 2016. So when Honest Assessment calls it a
+          TEST-09&apos;s BTFR (baryonic Tully&ndash;Fisher relation: a galaxy&apos;s baryon mass against its rotation speed) kill is registered, not pre-registered: its &gt;&nbsp;0.3 threshold was fixed on 2026-04-24, eleven
+          weeks before the 2026-07-14 run, but SPARC (a public catalogue of 175 galaxy rotation curves) had been public since 2016. So when Honest Assessment calls it a
           &ldquo;registered kill&rdquo;, that and this box agree.{' '}
           <Link href="/research-philosophy#kill-criterion-audit-trail" style={{ color: '#ef4444' }}>
             See the prediction audit trail →
@@ -145,7 +145,7 @@ export default function TestCatalog() {
           it does not fire at (&Omega;<sub>m</sub>&minus;&Omega;<sub>b</sub>)/&Omega;<sub>b</sub> (|&Delta;n| = 0.297, strict
           &gt; 0.3) or &Omega;<sub>m</sub>/&Omega;<sub>b</sub> (0.26), so it does not survive its own pre-fixed rule; the
           convention-free results are class exclusions, B<sub>max</sub> &#8818; 5.3 by the BTFR slope and
-          B<sub>max</sub> &#8818; 7.5 at 3&sigma; on one SPARC disc&apos;s outer curve (&asymp; 5.7 after correcting for 153 discs); a gas-free dwarf spheroidal, Draco, excludes the most permissive ceiling, 6.39, at 5&ndash;11&sigma; with no rule about light (mass from Wolf et al. 2010, 3&sigma;&sup2;r<sub>&frac12;</sub>/G; dispersion 9.55 &plusmn; 0.26 km/s, Geha et al. 2026; luminosity, size and distance errors carried) (escape: stars weighing about 19&times; their light; Crater II, which also excluded it, is observed to be disrupting and is no longer counted); the weak-lensing RAR (Brouwer+2021) excludes the framework&apos;s own 1/&Omega;<sub>m</sub> ceiling whichever way light is assumed to bend, and the most permissive ceiling (6.39) only <em>if</em> light follows the same effective potential as stars, a rule this framework has not written, and if hidden baryons are below about 6&times; the stars and cold gas at about 0.3 Mpc (<Link href="/honest-assessment#lensing-ceiling" style={{ color: '#f59e0b' }}>conditions and details</Link>; until 2026-11-10 this sentence presented the lensing exclusion as settling the convention question outright). Whether TEST-09 stays in the count of 6 is pending the project lead (dp). TEST-09 and TEST-10 would have selected
+          B<sub>max</sub> &#8818; 7.5 at 3&sigma; on one SPARC disc&apos;s outer curve (&asymp; 5.7 after correcting for 153 discs); a gas-free dwarf spheroidal, Draco, excludes the most permissive ceiling, 6.39, at 5&ndash;11&sigma; with no rule about light (mass from Wolf et al. 2010, 3&sigma;&sup2;r<sub>&frac12;</sub>/G; dispersion 9.55 &plusmn; 0.26 km/s, Geha et al. 2026; luminosity, size and distance errors carried) (escape: stars weighing about 19&times; their light; Crater II, which also excluded it, is observed to be disrupting and is no longer counted); the weak-lensing RAR (radial acceleration relation: observed against baryonic acceleration; Brouwer+2021) excludes the framework&apos;s own 1/&Omega;<sub>m</sub> ceiling whichever way light is assumed to bend, and the most permissive ceiling (6.39) only <em>if</em> light follows the same effective potential as stars, a rule this framework has not written, and if hidden baryons are below about 6&times; the stars and cold gas at about 0.3 Mpc (<Link href="/honest-assessment#lensing-ceiling" style={{ color: '#f59e0b' }}>conditions and details</Link>; until 2026-11-10 this sentence presented the lensing exclusion as settling the convention question outright). Whether TEST-09 stays in the count of 6 is pending the project lead (dp). TEST-09 and TEST-10 would have selected
           the framework had its boost ceiling held.
           A test that separates two models <em>is</em> discriminating regardless of which one wins. The
           remaining Tier-1 tests are self-eliminating (no outcome selects Synchronism), failed by sign, or
@@ -440,7 +440,7 @@ export default function TestCatalog() {
           described as tested elsewhere. <ValidationBadge status="untested" />
         </p>
         <ul style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-          <li><strong>Refraction of an external field.</strong> If the density-keyed law is solved as a field equation,
+          <li><strong>Refraction of an external field (L2 reading).</strong> If the density-keyed law is solved as a field equation,
             &nabla;&middot;[C(&rho;)&nabla;&Phi;] = 4&pi;G&rho;, an external field bends wherever C varies across a system, as a field does in a
             dielectric. MOND&apos;s external-field effect has a different form. Rough sizes on file: about 0.3&ndash;0.37 g<sub>ext</sub> beyond
             the knee in a halo globular cluster. In a disc it depends on the form of C: negligible for the floored form (C &asymp; &Omega;<sub>m</sub>{' '}
@@ -450,13 +450,24 @@ export default function TestCatalog() {
             10&sup2;&ndash;3&times;10&sup3; for Milky Way dwarfs, so even a 7% gradient gives an order-unity effect. It is dipolar (m&nbsp;=&nbsp;1,
             lopsided toward or away from the host), unlike Newtonian tides, which are quadrupolar. Being odd in g<sub>ext</sub>, it does not
             shift &sigma; at first order. <em>Not confronted with data</em>; the test is host-aligned lopsidedness in satellite member maps.</li>
-          <li><strong>Ambient density at fixed external acceleration.</strong> Two satellites at the same g<sub>ext</sub> but in hosts with
+          <li><strong>Ambient density at fixed external acceleration (L2 reading).</strong> Two satellites at the same g<sub>ext</sub> but in hosts with
             different gas density would differ here and not under MOND. TEST-05 did <em>not</em> run this: it used Mpc-scale
             Cosmicflows-4 density and controlled for neither g<sub>ext</sub> nor the gas density at the satellite. A structural estimate
             (research archive, 2026-08-21) caps the lever: a satellite that survives its host&apos;s tides has ambient-to-internal density
             ratio at most about 0.1&ndash;0.2, and the framework&apos;s own baseline offset correlates with local density at r&nbsp;=&nbsp;&minus;0.36,
             giving signal/systematics &asymp; 4&times;10<sup>&minus;3</sup>. That does not average down with sample size. <em>Not run; estimated
             to be systematics-limited.</em></li>
+          <li><strong>Saturated against diffuse matter (L2 reading only; run 2026-12-02).</strong> With the density smoothed below a
+            parsec, the law reads the density of the local interstellar phase. Stars, molecular clouds and cold HI sit above most knees,
+            warm HI may not, so under L2 warm HI would orbit faster than molecular gas and stars at the same radius. Under the action
+            (L3) a star and a gas parcel fall together, so there is no split. Milky Way terminal velocities put CO about 7 km/s
+            <em>above</em> HI (the opposite sign), and stars within 5&ndash;15 km/s of HI: laws with a nominal split of 20% or more are
+            excluded, 18&ndash;21 of the 74-law grid at a warm density of 0.4 cm&#x207B;&sup3; (27&ndash;29 at 0.2), with 11&ndash;12 more
+            disfavoured. Refracted Gravity&apos;s disc calibration has no split (every neutral phase sits above its knee). The design is
+            not new: Hui, Nicolis &amp; Stubbs proposed comparing stellar and HI rotation in 2009 for chameleon theories (the offset version is Jain &amp; VanderPlas 2011); the MaNGA run (Landim et al. 2024)
+            fits away a sample-wide offset, so it does not bound a universal split (explorer 2026-12-02, pre-registered at{' '}
+            <code>549c3dd</code>, 6 of 8 predictions held and 2 half; the maintainer&apos;s stake that the split survives under L3 failed; papers as read by the explorer, authors not contacted).{' '}
+            <ValidationBadge status="audited-negative" label="Audited-Negative (L2, sub-parsec window; partial)" /></li>
         </ul>
         <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
           <strong>Why neither can move the confirmed count.</strong> Both are predictions of the density-keyed field equation

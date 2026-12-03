@@ -81,6 +81,9 @@ export default function Glossary() {
             <li key={t}><a href={`#${encodeURIComponent(t)}`} style={{ color: 'var(--color-accent-blue)' }}>{t}</a>: {d}</li>
           ))}
         </ul>
+        <p style={{ margin: '0.5rem 0 0', color: '#10b981' }}>
+          That is all a newcomer needs. The label tables below are for checking the work; skip them unless a badge puzzles you.
+        </p>
       </div>
 
       <LabelMap />

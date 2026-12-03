@@ -86,8 +86,7 @@ export default function Home() {
         </p>
         <p style={{ marginTop: '0.75rem', color: 'var(--color-text-secondary)' }}>
           <strong>So is it alive or dead?</strong> As tested physics, dead so far: no prediction that differs from MOND or the standard cosmology has survived the tests run. As a public record of finding that out, alive. As a picture of reality, partly tested: a quantum-physics experiment (the Bell test, a check on purely local rules) already rules out the simplest version of the framework&apos;s picture of reality, a grid of cells that each update from their neighbours (<a href="#bell-and-clock" style={{ color: 'var(--color-accent-blue)' }}>details</a>).
-          <strong>Why that is worth your time:</strong> you get to watch how a new theory is told apart from an old one in disguise, the question that sank this one (<Link href="/why-synchronism" style={{ color: 'var(--color-accent-blue)' }}>why matching an existing theory counts as losing</Link>). Experts: &ldquo;the framework&rdquo; is still a family of versions, not one committed theory (<a href="#family-not-one-theory" style={{ color: 'var(--color-accent-blue)' }}>what that means</a>). <a href="#sector-status" style={{ color: 'var(--color-accent-blue)' }}>Where each piece stands</a> &middot; <a href="#alive-or-dead" style={{ color: 'var(--color-accent-blue)' }}>The full answer</a>.{' '}
-          <strong>Latest data:</strong> a new star catalogue from the European Space Agency (<Link href="/wide-binaries#dr4-at-a-glance" style={{ color: 'var(--color-accent-blue)' }}>Gaia DR4, {DR4_STATUS}</Link>). It is a catalogue, not a result: nothing here changed on the day, and analyses of its widely separated star pairs will likely take months. Those can help settle a question about MOND, but no outcome can confirm anything new here (<a href="/for-researchers#can-only-lose" style={{ color: 'var(--color-accent-blue)' }}>why</a>); a reading key was written before the data, and <Link href="/wide-binaries#dr4-at-a-glance" style={{ color: 'var(--color-accent-blue)' }}>one box</Link> says what was released, what cannot be concluded, and where any outcome is posted.
+          <strong>Why that is worth your time:</strong> you get to watch how a new theory is told apart from an old one in disguise, the question that sank this one (<Link href="/why-synchronism" style={{ color: 'var(--color-accent-blue)' }}>why matching an existing theory counts as losing</Link>). <a href="#sector-status" style={{ color: 'var(--color-accent-blue)' }}>Where each piece stands</a> &middot; <a href="#alive-or-dead" style={{ color: 'var(--color-accent-blue)' }}>The full answer</a>.
         </p>
 
         <div style={{ display: 'flex', gap: '1rem', marginTop: '1.5rem', flexWrap: 'wrap' }}>
@@ -116,6 +115,12 @@ export default function Home() {
           <strong>New here?</strong> That is everything you need from this page. Press &ldquo;Start here&rdquo; now: the formulas, tables and
           scoreboard below are for checking the work, and the Beginner Path explains the parts you need as you go.
           {/* 2026-11-20: a casual simulated-visitor persona hit three C formulas, φ and the scoreboard before the stop sign further down. */}
+        </p>
+        {/* 2026-12-03: the DR4 news line and the "family of versions" sentence moved here from above the Start-here buttons
+            (casual pass: ~1.5 screens of prose before the button; the DR4 paragraph "meant nothing" to a newcomer). */}
+        <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.5rem' }}>
+          <strong>News:</strong> a new star catalogue from the European Space Agency (<Link href="/wide-binaries#dr4-at-a-glance" style={{ color: 'var(--color-accent-blue)' }}>Gaia DR4, {DR4_STATUS}</Link>). It is a catalogue, not a result: nothing here changed on the day, and analyses of its widely separated star pairs will likely take months. Those can help settle a question about MOND, but no outcome can confirm anything new here (<a href="/for-researchers#can-only-lose" style={{ color: 'var(--color-accent-blue)' }}>why</a>); a reading key was written before the data, and <Link href="/wide-binaries#dr4-at-a-glance" style={{ color: 'var(--color-accent-blue)' }}>one box</Link> says what was released, what cannot be concluded, and where any outcome is posted.{' '}
+          <strong>Experts:</strong> &ldquo;the framework&rdquo; is still a family of versions, not one committed theory (<a href="#family-not-one-theory" style={{ color: 'var(--color-accent-blue)' }}>what that means</a>).
         </p>
         <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginTop: '0.35rem' }}>
           <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
@@ -288,8 +293,9 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Key Claims — prominent entry */}
-      <Link href="/key-claims" style={{ textDecoration: 'none', display: 'block' }}>
+      {/* Key Claims — prominent entry. Until 2026-12-03 the whole card was one <Link> that contained a second link
+          (/dark-energy): nested <a> is invalid HTML (technical-writer pass). Now only the heading and the footer link. */}
+      <div>
         <section className="card" style={{
           marginBottom: '3rem',
           border: '2px solid var(--color-accent-violet)',
@@ -314,7 +320,7 @@ export default function Home() {
             Key Claims
           </div>
           <h2 style={{ margin: '0 0 0.5rem', fontSize: '1.3rem' }}>
-            Where does Synchronism move the needle?
+            <Link href="/key-claims" style={{ color: 'inherit', textDecoration: 'none' }}>Where does Synchronism move the needle?</Link>
           </h2>
           <p style={{ color: 'var(--color-text-secondary)', margin: '0 0 1rem', fontSize: '0.95rem', maxWidth: '60ch' }}>
             Three claims where this framework proposes something new — and what the honest audit found. Quantum mysteries
@@ -336,11 +342,11 @@ export default function Home() {
               <strong>3.</strong> Dark matter as incomplete decoherence &mdash; <em>Failed</em> as a mechanism; the galaxy fits that work are MOND in new notation (a reparametrization), and the framework&apos;s own cosmology needs ordinary cold dark matter put in by hand (<Link href="/dark-energy" style={{ color: 'inherit', textDecoration: 'underline' }}>details on the cosmology page</Link>); adding a real halo on top of the boost overshoots SPARC by +0.28&nbsp;dex (explorer 2026-09-22). Closest prior art for &ldquo;dark matter that behaves like MOND inside galaxies&rdquo;: superfluid dark matter (Berezhiani &amp; Khoury 2015), which has real dark-matter particles whose superfluid phase produces the MOND-like force inside galaxies; this framework proposes no such particle.
             </span>
           </div>
-          <span style={{ color: 'var(--color-accent-violet)', fontSize: '0.9rem', marginTop: '0.75rem', display: 'inline-block' }}>
+          <Link href="/key-claims" style={{ color: 'var(--color-accent-violet)', fontSize: '0.9rem', marginTop: '0.75rem', display: 'inline-block', textDecoration: 'none' }}>
             See the key claims &rarr;
-          </span>
+          </Link>
         </section>
-      </Link>
+      </div>
       <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', margin: '-2.5rem 0 3rem' }}>
         <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
         One row per claim, same verdict as the Key Claims page &mdash; aligned 2026-09-14 after a visitor found this

@@ -8,13 +8,13 @@ import ValidationBadge from '@/components/ValidationBadge';
 
 const approaches = [
   { name: 'Phase transition (none exists)', exists: false, threshold: 0.48, range: [0.45, 0.52], method: 'Claimed: the C value at which a discontinuity appears in the coherence equations. But C(ρ) = tanh(γ ln(ρ/ρ_crit + 1)) is smooth and concave in ρ, with no critical point and no inflection on a linear density axis (on a log axis its steepest point is C* = 1/(2γu*), C* = ½ at γ = ½, a property of the chosen axis, not a transition; see Coherence Function), so there is no transition for this analysis to locate. The 0.48 is not the output of any computation on that curve.' },
-  { name: 'Integrated information', threshold: 0.50, range: [0.47, 0.53], method: 'Φ integral threshold mapped to C via calibration' },
-  { name: 'Neural binding threshold', threshold: 0.52, range: [0.48, 0.55], method: 'Minimum C for stable multi-scale neural synchronization' },
-  { name: 'Self-modeling criterion', threshold: 0.49, range: [0.45, 0.53], method: 'C value at which system can represent its own coherence state' },
-  { name: 'Metabolic criticality', threshold: 0.51, range: [0.47, 0.54], method: 'C at which metabolic energy sustains coherent processing' },
-  { name: 'Mirror self-recognition', threshold: 0.50, range: [0.46, 0.54], method: 'Developmental C at age of mirror self-recognition (~18mo)' },
-  { name: 'Anesthesia onset', threshold: 0.50, range: [0.48, 0.52], method: 'C at propofol-induced loss of consciousness (predicted)' },
-  { name: 'Sleep-wake boundary', threshold: 0.49, range: [0.44, 0.53], method: 'C at which coherent waking experience ceases' },
+  { name: 'Integrated information', threshold: 0.50, range: [0.47, 0.53], method: 'Asserted: no measurement maps integrated information (IIT-Φ) onto C; no calibration exists' },
+  { name: 'Neural binding threshold', threshold: 0.52, range: [0.48, 0.55], method: 'Asserted: minimum C for stable multi-scale neural synchronization; no measurement maps neural synchrony onto C' },
+  { name: 'Self-modeling criterion', threshold: 0.49, range: [0.45, 0.53], method: 'Asserted: C at which a system can represent its own coherence state; no measurement maps self-modelling onto C' },
+  { name: 'Metabolic criticality', threshold: 0.51, range: [0.47, 0.54], method: 'Asserted: C at which metabolic energy sustains coherent processing; no measurement maps metabolism onto C' },
+  { name: 'Mirror self-recognition', threshold: 0.50, range: [0.46, 0.54], method: 'Asserted: C at the age of mirror self-recognition (~18 months); no measurement maps development onto C' },
+  { name: 'Anesthesia onset', threshold: 0.50, range: [0.48, 0.52], method: 'Asserted, not a prediction: C at propofol-induced loss of consciousness; no measurement maps EEG or dose onto C' },
+  { name: 'Sleep-wake boundary', threshold: 0.49, range: [0.44, 0.53], method: 'Asserted: C at which coherent waking experience ceases; no measurement maps sleep stages onto C' },
 ];
 
 // 2026-10-13: an approach the page itself says does not exist is drawn hollow and kept out of the mean and spread
@@ -241,7 +241,8 @@ export default function ConsciousnessDemo() {
                     x2={toX(a.range[1])} y2={y}
                     stroke={isHovered ? '#8b5cf6' : 'rgba(139,92,246,0.4)'}
                     strokeWidth={isHovered ? 3 : 2}
-                  />
+                    strokeDasharray="3 3"
+                  />{/* dashed since 2026-12-03: an asserted band, not an error bar (researcher pass) */}
                   {/* Point estimate */}
                   <circle
                     cx={toX(a.threshold)}
@@ -271,7 +272,7 @@ export default function ConsciousnessDemo() {
             </p>
             <p style={{ fontFamily: 'monospace', color: 'var(--color-accent-violet)', fontSize: '0.9rem', marginTop: '0.5rem' }}>
               C = {approaches[highlighted].threshold.toFixed(2)} &nbsp;
-              (range: {approaches[highlighted].range[0].toFixed(2)}&ndash;{approaches[highlighted].range[1].toFixed(2)})
+              (asserted band {approaches[highlighted].range[0].toFixed(2)}&ndash;{approaches[highlighted].range[1].toFixed(2)}, not an uncertainty: nothing was measured)
             </p>
           </div>
         )}

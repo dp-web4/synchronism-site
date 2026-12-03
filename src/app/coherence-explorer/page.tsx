@@ -15,9 +15,9 @@ function coherence(rho: number, gamma: number, rhoCrit: number): number {
 const PRESET_CAPTIONS: { g: number; short: string; label: string }[] = [
   { g: 0.046, short: 'γ = 0.05 · density fit (lost)', label: 'γ = 0.046 — the density version’s free fit to galaxies (its fitted knee is off this axis, so the drawn curve is not that fit; it lost, ΔBIC +2843)' },
   { g: 0.49, short: 'γ = 0.49 · galaxy fit', label: 'γ = 0.49 — the galaxy fit of the acceleration version (MOND there); drawn here for its shape only' },
-  { g: 0.5, short: 'γ = ½ · same as MOND', label: 'γ = ½ exactly — the same curve as MOND’s formula (MOND’s simple μ function; see note below)' },
+  { g: 0.5, short: 'γ = ½ · MOND’s μ (if fed acceleration)', label: 'γ = ½ exactly — the same curve as MOND’s formula (MOND’s simple μ function; see note below)' },
   { g: 1.0, short: 'γ = 1 · start', label: 'γ = 1 — the starting value (display only)' },
-  { g: 2.0, short: 'γ = 2 · original guess', label: 'γ = 2 — steep: the framework’s original guess (disfavoured on SPARC; at the threshold once galaxies are the unit)' },
+  { g: 2.0, short: 'γ = 2 · original guess', label: 'γ = 2 — steep: the framework’s original guess (disfavoured on SPARC at about 2σ once each law gets its own M/L; not excluded)' },
 ];
 
 export default function CoherenceExplorer() {

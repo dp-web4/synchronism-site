@@ -5,6 +5,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import PathNav from '@/components/PathNav';
 import RelatedConcepts from '@/components/RelatedConcepts';
 import ValidationBadge from '@/components/ValidationBadge';
+import { badgeOneLiner } from '@/lib/statusLabels';
 
 export default function ResearchPhilosophy() {
   return (
@@ -84,7 +85,14 @@ export default function ResearchPhilosophy() {
           </Link>. The taxonomy has two families, plus three retired labels (Validated, Strongly Supported, MOND-shared) that survive only in revision notes on old pages:
         </p>
 
-        <div style={{ background: 'rgba(239,68,68,0.08)', border: '1px solid rgba(239,68,68,0.35)', borderRadius: '0.375rem', padding: '0.6rem 0.85rem', marginBottom: '1rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
+        <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', marginBottom: '1rem' }}>
+          The one-line definitions below are rendered from the site&apos;s single label registry, the same text every badge shows
+          on hover. All label systems on the site (badges, scoreboard words, card states) are explained in one place, the{' '}
+          <Link href="/glossary#label-map" style={{ color: 'var(--color-accent-blue)' }}>Glossary label map</Link>; this page keeps only the
+          rationale for having two badge families.
+        </p>
+        <details style={{ fontSize: '0.78rem', color: 'var(--color-text-muted)', marginBottom: '1rem' }}>
+          <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
           <strong style={{ color: '#f87171' }}>Single-sourced 2026-08-08 &mdash; this page was a second copy, and
           it had already drifted.</strong> Until today the chips below carried their own definition text while this
           same paragraph named Honest Assessment canonical. The copies disagreed: <em>Failed</em> read
@@ -97,7 +105,9 @@ export default function ResearchPhilosophy() {
           Now,&rdquo; &ldquo;Untestable&rdquo; &mdash; one keystroke from <em>Untested</em>, which means something
           else) used but nowhere defined. Freezing that vocabulary to a machine-readable list is queued as a
           maintainer task; this is the first installment.
-        </div>
+          (2026-12-03: the &ldquo;queued&rdquo; registry exists as <code>src/lib/statusLabels.ts</code>; the chips below showed only a
+          &ldquo;see canonical legend&rdquo; link until today, when a technical-writer pass found nine names with no definitions.)
+        </details>
 
         <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '0.5rem' }}>
           <strong>MRH-relationship tags</strong> (MRH = <em>Markov Relevancy Horizon</em>, the framework&apos;s
@@ -108,23 +118,23 @@ export default function ResearchPhilosophy() {
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginBottom: '1rem' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
             <ValidationBadge status="active-mrh" />
-            <span style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>&mdash; see <Link href="/honest-assessment#validation-badge-definitions" style={{ color: 'var(--color-accent-blue)' }}>canonical legend</Link></span>
+            <span style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>&mdash; {badgeOneLiner('Active-MRH')}</span>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
             <ValidationBadge status="parallel-paths" />
-            <span style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>&mdash; see <Link href="/honest-assessment#validation-badge-definitions" style={{ color: 'var(--color-accent-blue)' }}>canonical legend</Link></span>
+            <span style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>&mdash; {badgeOneLiner('Parallel-Paths')}</span>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
             <ValidationBadge status="sidelined" />
-            <span style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>&mdash; see <Link href="/honest-assessment#validation-badge-definitions" style={{ color: 'var(--color-accent-blue)' }}>canonical legend</Link></span>
+            <span style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>&mdash; {badgeOneLiner('Sidelined')}</span>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
             <ValidationBadge status="superseded" />
-            <span style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>&mdash; see <Link href="/honest-assessment#validation-badge-definitions" style={{ color: 'var(--color-accent-blue)' }}>canonical legend</Link></span>
+            <span style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>&mdash; {badgeOneLiner('Superseded')}</span>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
             <ValidationBadge status="audited-negative" />
-            <span style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>&mdash; see <Link href="/honest-assessment#validation-badge-definitions" style={{ color: 'var(--color-accent-blue)' }}>canonical legend</Link></span>
+            <span style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>&mdash; {badgeOneLiner('Audited-Negative')}</span>
           </div>
         </div>
 
@@ -134,27 +144,26 @@ export default function ResearchPhilosophy() {
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginBottom: '1rem' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
             <ValidationBadge status="untested" />
-            <span style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>&mdash; see <Link href="/honest-assessment#validation-badge-definitions" style={{ color: 'var(--color-accent-blue)' }}>canonical legend</Link></span>
+            <span style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>&mdash; {badgeOneLiner('Untested')}</span>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
             <ValidationBadge status="speculative" />
-            <span style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>&mdash; see <Link href="/honest-assessment#validation-badge-definitions" style={{ color: 'var(--color-accent-blue)' }}>canonical legend</Link></span>
+            <span style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>&mdash; {badgeOneLiner('Speculative')}</span>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
             <ValidationBadge status="reparametrization" />
-            <span style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>&mdash; see <Link href="/honest-assessment#validation-badge-definitions" style={{ color: 'var(--color-accent-blue)' }}>canonical legend</Link></span>
+            <span style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>&mdash; {badgeOneLiner('Reparametrization')}</span>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
             <ValidationBadge status="failed" />
-            <span style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>&mdash; see <Link href="/honest-assessment#validation-badge-definitions" style={{ color: 'var(--color-accent-blue)' }}>canonical legend</Link></span>
+            <span style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>&mdash; {badgeOneLiner('Failed')}</span>
           </div>
         </div>
 
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '1.5rem' }}>
-          <strong>Deprecated</strong> (kept for back-compat with existing usages; do not appear in new content):{' '}
+          <strong>Retired</strong> (appear only in revision notes):{' '}
           &ldquo;Validated&rdquo;, &ldquo;Strongly Supported&rdquo; and &ldquo;MOND-shared&rdquo;{' '}
           &mdash; verdict-shaped; conflicts with the stewardship discipline (nothing is honestly characterizable as &ldquo;established&rdquo; at the current stage).
-          Existing usages being migrated incrementally by the daily maintainer track.
         </p>
 
         <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '0.5rem' }}>

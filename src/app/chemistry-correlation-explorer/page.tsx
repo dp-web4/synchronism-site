@@ -103,7 +103,7 @@ export default function ChemistryCorrelationExplorer() {
       <Breadcrumbs currentPath="/chemistry-correlation-explorer" />
       <h1>Chemistry Correlation Explorer</h1>
       {/* Badge added 2026-10-08: graduate-physics visitor found this tool unbadged on page and index */}
-      <ValidationBadge status="reparametrization" label="r values are post-hoc fits in a γ proxy that contains the target; γ assignments and the row list are unpublished, so r carries no evidence either way until the procedure is published" />
+      <ValidationBadge status="reparametrization" label="r values carry no evidence: the top rows restate the Debye temperature or the ionization energy (the γ proxy contains the target), and the rest are untraced or failed" />
       <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginTop: '0.4rem' }}>
         <strong>Read the r values with this caveat first:</strong> the per-material γ (or N<sub>corr</sub>) assignment table has not been
         published. If γ was set per material with the property in view, a high r between γ and that property carries no

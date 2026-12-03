@@ -15,7 +15,7 @@ export default function GalaxyRotation() {
       <Breadcrumbs currentPath="/galaxy-rotation" />
       <PathNav currentPath="/galaxy-rotation" />
       <h1>Galaxy Rotation Curves</h1>
-      <ValidationBadge status="failed" label="Failed — density-keyed form ΔBIC +2843; γ = 2 compander disfavoured at about 2σ: ΔBIC ≈ +11 at galaxy level and +184 by point with Υ frozen, +2.7 and +46 with each law's own Υ" />{' '}
+      <ValidationBadge status="failed" label="Failed — density-keyed form ΔBIC +2843; γ = 2 compander disfavoured at about 2σ (each law's own Υ: ΔBIC +46 by point, galaxy-bootstrap 95% −26 to +132; ≈ 2σ from a γ = 2 twin world); the frozen-Υ +184 / +11 are history" />{' '}
       <ValidationBadge status="reparametrization" label="Acceleration-keyed fit is a MOND μ at every γ; MOND's simple μ exactly at γ = ½ (algebraic wiring; the action form gives a different μ)" />
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         <p>

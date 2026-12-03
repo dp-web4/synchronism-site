@@ -20,7 +20,7 @@ export default function ParameterDerivations() {
           factor 2 is not rigorously derived; CLT is invoked for correlated DOF where CLT doesn&apos;t apply).
           ρ<sub>crit</sub> = 0.028·V<sub>flat</sub><sup>0.5</sup> (the archive&apos;s form) is <strong>calibrated</strong>: it comes from a Jeans-style estimate whose length scale was fitted, and V<sub>flat</sub> is the input. The form ρ<sub>crit</sub> = 0.029·V<sub>flat</sub>² that some pages reason from puts that coefficient on a different power of V, a units slip (item 3).
           The scaling constants are dimensional analyses with 3–10% errors that may reflect implicit calibration
-          rather than predictive accuracy. The functional form tanh is <strong>motivated</strong> by analogy with the sigmoid/compander family (μ-law, Hill, logistic), not uniquely derived. <strong>Update (2026-06-07):</strong> A-from-Jeans — the only surviving first-principles candidate — is now audited-negative: the derivation that produces 0.029 uses a different scaling law (ρ<sub>crit</sub> ∝ V<sup>0.5</sup>) than the framework's stated ρ<sub>crit</sub> ∝ V², and the stated formula gives A ≈ 4.6×10⁻⁵ (600× off). Zero parameters have independent first-principles derivations. A more accurate title: <em>Parameter Calibration &amp; Honest Ansätze</em>.
+          rather than predictive accuracy. The functional form tanh is <strong>motivated</strong> by analogy with the sigmoid/compander family (μ-law, Hill, logistic), not uniquely derived. <strong>Update (2026-06-07):</strong> A-from-Jeans — the only surviving first-principles candidate — is now audited-negative: the derivation that produces 0.029 uses a different scaling law (ρ<sub>crit</sub> ∝ V<sup>0.5</sup>) than the framework's stated ρ<sub>crit</sub> ∝ V², and the knee&apos;s velocity dependence, measured on SPARC, is ρ<sub>crit</sub> ∝ V<sup>−0.16 ± 0.19</sup>: about 11σ from the stated V² and 3.5σ from the archive&apos;s V<sup>0.5</sup>. (The often-quoted &ldquo;600× off&rdquo; is a ratio of coefficients in different units; item 3 explains why it is not the number to lead with.) Zero parameters have independent first-principles derivations. A more accurate title: <em>Parameter Calibration &amp; Honest Ansätze</em>.
           Read this page before concluding the equation is derived.
         </p>
       </div>
@@ -755,7 +755,7 @@ export default function ParameterDerivations() {
               Pre-fixed rule: the kill stands iff it fires under every candidate. It does not. <strong>Both
               discriminating galaxy-sector kills now rest on the same undefended choice of cosmic ratio</strong>, and
               the convention-free form of TEST-09 is the class exclusion <em>B<sub>max</sub> &#8818; 5.3 is excluded
-              by the SPARC BTFR slope</em> &mdash; the slope analogue of TEST-10&apos;s B<sub>max</sub> &#8818; 14.
+              by the SPARC BTFR slope</em> &mdash; the slope analogue of TEST-10&apos;s B<sub>max</sub> &#8818; 7.5 (3&sigma;, one disc; &asymp; 5.7 after a 153-disc trials correction; the &ldquo;&#8818; 14&rdquo; printed here until 2026-12-03 was one disc&apos;s maximum, retired 2026-11-08).
               A free scan shows why the sweep bites at all: the predicted slope moves monotonically from 3.26 at
               B<sub>max</sub> = 2 to 3.89 at B<sub>max</sub> = 100, a range of 0.62, so the ceiling is a real lever on
               this observable rather than a labelling choice. Count unchanged; the recount gates on the project lead (proposal open

@@ -132,8 +132,8 @@ export default function CoherenceFunction() {
               <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>).
               Refracted Gravity&apos;s floor &#x03B5;<sub>0</sub> is its answer to the same question.
               In a thin disc the &nabla;C&middot;&nabla;&Phi; term refracts field lines and the two differ by up to 5.9&times;
-              (bounded by the ceiling) once the knee sits inside the disc; at this framework&apos;s own knee, which never enters
-              a disc, they coincide. Form (b) is <strong>Refracted Gravity&apos;s field equation</strong> (Matsakos &amp; Diaferio
+              (bounded by the ceiling) once the knee sits inside the disc. At the units-hybrid knee 0.029&middot;V², which never enters
+              a disc, they coincide; at the archive&apos;s own 0.028&middot;V<sup>0.5</sup>, 45 of 122 SPARC galaxies have points above the knee (bright centres; <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>, item 1), so there the two forms differ (until 2026-12-03 this sentence called the hybrid &ldquo;this framework&apos;s own knee&rdquo;). Form (b) is <strong>Refracted Gravity&apos;s field equation</strong> (Matsakos &amp; Diaferio
               2016). RG&apos;s permittivity is a floored Hill switch, &#x03B5; = &#x03B5;<sub>0</sub> + (1&minus;&#x03B5;<sub>0</sub>)&middot;y<sup>p</sup>/(1+y<sup>p</sup>)
               with y = &#x03C1;/&#x03C1;<sub>c</sub>. That is identical in closed form to the archive&apos;s floored Hill form C<sub>&#x03A9;</sub>, but{' '}
               <em>not</em> to the headline tanh(&#x03B3;&middot;ln(1+x)) on this page. The two coincide only at &#x03B3; = &frac12; (Hill p = 1,

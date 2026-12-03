@@ -130,7 +130,7 @@ export default function KeyClaims() {
               </div>
               <div className="card" style={{ padding: '0.75rem', margin: 0, borderLeft: '2px solid var(--color-accent-violet)' }}>
                 <div style={{ fontSize: '0.75rem', color: 'var(--color-accent-violet)', marginBottom: '0.25rem' }}>Synchronism</div>
-                <div style={{ fontSize: '0.9rem' }}>Decoherence = phase desynchronization (only the reversible, inhomogeneous part, T<sub>2</sub>*, is recoverable, and spin echo and dynamical decoupling already recover it; loss to environmental entanglement, T<sub>2</sub>, is not)</div>
+                <div style={{ fontSize: '0.9rem' }}>Decoherence = phase desynchronization (only the static, inhomogeneous dephasing, the part that separates T<sub>2</sub>* from T<sub>2</sub>, is refocused by a spin echo; dynamical decoupling can go further for slow baths; Markovian loss to the environment cannot be reversed. Until 2026-12-03 this said T<sub>2</sub>* is the recoverable part, but T<sub>2</sub>* is the total free-decay time)</div>
               </div>
             </div>
           </div>

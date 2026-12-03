@@ -24,6 +24,29 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    # Added 2026-12-03 (visitor Passes 3-4: canonical page contradicted itself on 1/Omega_b; gamma = 2 pin grouped with refutations).
+    (r"carry that kill instead", "2026-12-03",
+     "1/Omega_b = 20.3 is open (Draco 1.5-4.3 sigma at M/L = 4; dSph exclusion withdrawn 2026-11-19)", True),
+    (r"20\.3, counts no dark matter and is\s+excluded", "2026-12-03",
+     "1/Omega_b = 20.3 is open (Draco 1.5-4.3 sigma at M/L = 4; dSph exclusion withdrawn 2026-11-19)", True),
+    (r"The kill that carries it predates SPARC", "2026-12-03",
+     "the dwarfs do not carry the 1/Omega_b kill at plausible M/L (withdrawn 2026-11-19)", True),
+    (r"(three|3) rows? refute content|three refute the framework|Of all six, three meet it", "2026-12-03",
+     "the gamma = 2 pin is a ~2 sigma preference (own-Upsilon dBIC +46, bootstrap -26..+132): 2 rows refute framework content on data, 1 disfavours it", True),
+    (r"at the threshold once galaxies are the unit", "2026-12-03",
+     "gamma = 2 pin: disfavoured ~2 sigma with each law's own M/L (frozen-Upsilon galaxy-level +11 superseded)", True),
+    (r"galaxy as the unit \(&Delta;BIC &asymp; \+11", "2026-12-03",
+     "counting rule cited the frozen-Upsilon estimator; own-Upsilon is +46 by point (-26..+132), +2.7 by galaxy", True),
+    (r"ΔBIC ≈ \+11 at galaxy level and \+184 by point with Υ frozen", "2026-12-03",
+     "badge: lead with the own-Upsilon estimator; frozen-Upsilon numbers are history", True),
+    (r"(&#8818;|&#x2272;|≲|&lesssim;)\s*14(?![.\d])", "2026-12-03",
+     "TEST-10 'B_max <~ 14' was one disc's maximum (retired 2026-11-08); bound is ~7.5 at 3 sigma, ~5.7 trials-corrected"),
+    (r"own knee, which never enters", "2026-12-03",
+     "the knee that never enters a disc is the units-hybrid 0.029 V^2; at the archive's 0.028 V^0.5, 45/122 SPARC discs cross it", True),
+    (r"\(600(&times;|×) off\)\. Zero parameters", "2026-12-03",
+     "lead with the knee exponent (-0.16 +- 0.19 vs +2), not the units-dependent 600x", True),
+    (r"three on the framework&apos;s own content|\(γ = 2\) and it fails", "2026-12-03",
+     "gamma = 2 pin is a ~2 sigma preference; plain summary now reads 2 + 1 (disfavoured) + 1 + 1 + 1", True),
     # Added 2026-12-01 (visitor Passes 2-4; explorer 11-30 cell (iii) and archive-knee findings drained).
     (r"whether any heavier M/L", "2026-12-01",
      "run 2026-11-30: no disc M/L centre up to 3 passes at gamma 1-3 (5.0 / 3.8 sigma at gamma 2 / 3)", 1),

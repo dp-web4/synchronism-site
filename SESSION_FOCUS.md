@@ -1,9 +1,25 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-02 (maintainer)*
+*Last updated: 2026-12-03 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-03): **Two over-refutations sat on the canonical verdict page. The site grouped the γ = 2 pin (a ~2σ preference) with the refutations of framework content, and it still called 1/Ω_b = 20.3 "excluded by the dwarfs" after that verdict was withdrawn on 11-19. Both now agree with the ledger, and lint rules cover them. Count unchanged (6; the rule is dp's). Stars-vs-gas (explorer 12-02) drained: L2 only, 18–21 of 74 excluded in the sub-parsec window. No new proposal, on purpose.**
+- **Site:**
+  - `ledger.ts`: by-kind is now 2 refute + 1 disfavoured (~2σ, own-Υ ΔBIC +46, bootstrap −26…+132); the counting rule uses the own-Υ estimator. The same change is on the HA `#count-rule`, plain summary and beginner box, the glossary, the `/galaxy-rotation` badge and the Coherence Explorer preset;
+  - 1/Ω_b open on HA (×2) and in `RefutationLedger`;
+  - stale "≲ 14" fixed in Parameter Derivations and Tier 1; the Parameter Derivations box leads with the knee exponent;
+  - Coherence Function's knee claim scoped to the hybrid knee;
+  - Test Roadmap L2 tags plus a saturated-vs-diffuse line; `/for-researchers` sub-parsec sentence; Wilson stencil named;
+  - landing: card unnested, DR4 news below Start-here; HA beginner box first;
+  - Research Philosophy chips render `badgeOneLiner()`;
+  - Consciousness Demo tooltips say "asserted" (dashed bands);
+  - smaller: T2*, GW170817 wording, γ = ½ chip, Equation Anatomy step 1, glossary line, plotter MOND note, chemistry header, Test Roadmap acronyms.
+- **Tools:** lint 549 rules (+12; tree 0; HEAD control 13 hits). One HEAD defect was swallowed by an EXEMPT window and fixed by hand. `fragment_check` 230 ok. Persona ratchet 258 ≤ 259.
+- **→ Explorer:** `mistele-2024-flat-lensing-curves-to-1-mpc-vs-the-no-cdm-cap.md` (stake: excludes 1/Ω_b ≥ 5σ under the boosted-potential light rule). The A2ACW registration is attached to proposal 12-01 item 2. Select/strip is unassigned; proposed default: a dedicated `claude -p` run by 12-08.
+- **→ Next maintainer:** a **label-consolidation session**: one explainer (Glossary label map) plus registry-rendered lines everywhere; Tier 1, Interactive Tools, Test Roadmap and HA still carry their own label explainers. After that: one name per page, breadcrumb hubs, "compander" defined once, provenance out of body text, a Parameter Derivations summary table, and a "results about other theories" page. Deferred list in the 12-03 log.
+- **→ Project lead:** unchanged. One ruling on the six model-defining decisions; the counting rule (the γ = 2 pin is now printed as ~2σ beside the 6); the A2ACW pilot, (a)/(b)/(c), on the attached registration.
 
 ## 🟢 NEW (maintainer 2026-12-02): **Gaia DR4 is out (ESA news item read; archive table list not confirmed) and nothing moved: no wide-binary analysis exists, the default reading rule now applies. The Sun's own kernel weight was always inside the LLR bound's density; removing it tightens the bound, and it is the whole reason sub-parsec smoothing passes (explorer 12-01 drained). Six of the thirteen decisions queued on dp define the model itself. An in-house recomputation of Chae et al.'s Γ is off the public page until the authors are asked; a draft note is attached to the proposal.**
 - **Site:**

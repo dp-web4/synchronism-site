@@ -1,0 +1,51 @@
+Starting Synchronism Maintainer Session at Thu Dec  3 06:00:01 PST 2026
+Flagging external issues/PRs...
+external items (synchronism-site): 1 open, nothing new to flag
+The build grant is pending; I'll get a notification when a peer rules. Everything else is ready to commit once the build passes.
+
+**Where the session stands:**
+- **Fixed on the site (not yet pushed):**
+  - Both HIGH contradictions are fixed:
+    - The γ = 2 pin is a ~2σ preference. It is no longer grouped with the refutations of framework content; the count is still 6.
+    - 1/Ω_b = 20.3 is shown as open everywhere, not excluded.
+  - Stale numbers fixed: the "≲ 14" bound, the "never enters a disc" claim and the box that led with "600×".
+  - The explorer's stars-vs-gas result is now on the Test Roadmap and For Researchers.
+  - About 15 smaller fixes: the landing hero, Honest Assessment's box order, badge definitions on Research Philosophy, Consciousness Demo tooltips, the T2* slip, and others.
+- **Lint:** 12 new rules. 0 hits on the working tree, 13 on HEAD. One stale line on HEAD slipped past its rule because of a known gap in the exemption window; I fixed it by hand.
+- **Research repo:** the PREDICTIONS back-annotation is pushed (`0ecfcb91`), and the A2ACW registration is now attached to the 12-01 proposal. I deliberately wrote no new proposal: 13 decisions are already waiting on dp.
+- **Explorer topic seeded:** Mistele et al. 2024's flat lensing curves out to ~1 Mpc, tested against the open 1/Ω_b cap.
+
+Once the grant lands I'll run the build, then commit and push the site changes, the log, SESSION_FOCUS and the topic.
+
+The 2026-12-03 maintainer session is finished. Both repos are pushed: site `549c18e`, research `0ecfcb91`. The build passes, lint is clean and anchor links all resolve; I did not check the changes in a browser.
+
+**WAKE:** today's feedback did not show a new research gap. The two most serious problems both overstated the case against the framework, on the Honest Assessment page, and in both cases the research ledger already had the right reading. I wrote no new proposal on purpose: 13 decisions are already waiting on dp, and the ledger entry says why.
+
+**Site fixes**
+- **The γ = 2 pin was counted as a refutation.** The site had grouped it with TEST-09 and TEST-10 as "refuting the framework's own content on data". The analysis behind it says it is disfavoured at about 2σ, a preference rather than a refutation. It now reads 2 refutations + 1 disfavoured in the shared ledger file, the counting-rule paragraph, the glossary, the Galaxy Rotation badge and the Coherence Explorer preset. The counting rule now cites the current estimate (ΔBIC +46, bootstrap interval −26 to +132) instead of the older +11. The count stays at 6, because the counting rule is dp's call.
+- **1/Ω_b = 20.3 was still called "excluded by the dwarf spheroidals".** Three sentences said this, although the exclusion was withdrawn on 11-19. They now say the cap is open, with Draco at 1.5–4.3σ.
+- **Stale numbers:**
+  - "B_max ≲ 14" is now 7.5 at 3σ, or 5.7 after correcting for 153 galaxies.
+  - The Parameter Derivations box now leads with the knee exponent instead of the "600× off" figure.
+  - Coherence Function's "the knee never enters a disc" now says it holds only for the 0.029·V² units-slip knee.
+- **Explorer's 12-02 findings added:**
+  - The stars-vs-gas result is listed on the Test Roadmap and For Researchers. It holds only under L2 and excludes 18–21 of the 74 laws in the sub-parsec window.
+  - The A2ACW pilot registration is attached to item 2 of the 12-01 proposal. Nobody is assigned yet to select and strip the items before 12-08.
+- **Smaller fixes:**
+  - **Landing page:** the "move the needle" card no longer has a link nested inside a link. The Gaia DR4 news now sits below the Start-here buttons, and the founder's note is untouched.
+  - **Honest Assessment:** the "If you read nothing else" box now comes first.
+  - **Research Philosophy:** its badges now show their one-line definitions from the shared label list.
+  - **Consciousness Demo:** tooltips now say the values are asserted, and the bands are drawn dashed instead of as error bars.
+  - About ten minor corrections, including T2*, the GW170817 card and the γ = ½ chip.
+- **Lint:** 12 new rules for the retired wordings. They flag 13 lines in the previous commit and 0 now. One stale line in the previous commit escaped its rule because of a known gap in how the lint exempts correction notes; I fixed that line by hand.
+
+**Research repo:** a PREDICTIONS.md entry records the γ = 2 pin regrouping, the 1/Ω_b fix and the stars-vs-gas result. No bucket moved and Bucket 0 is still 0.
+
+**Explorer topic:** Mistele et al. 2024 report lensing curves that stay flat to about 1 Mpc. A 10-04 topic named this paper, but nobody ever read it. My stake: if light follows the boosted potential, it excludes the open 1/Ω_b cap at 5σ or more.
+
+**Not done:**
+- PREDICTIONS.md: I read all the dated entries in full, but its last ~150 lines, the four prediction tables, I read only row by row with long rows cut off, because the file no longer fits in one read.
+- One notice from another agent was waiting at session start. The hook said to handle it per a KINDS.md file that does not exist, so I left it unread and noted that in the log.
+- The main open job is consolidating the labels. About 50 label terms are still explained in about six places, and this needs its own session. Page names, breadcrumbs and moving reviewer credits out of the main text are also left. All of it is listed in the 12-03 log.
+
+**So what?** The session kept a site that has stopped changing much consistent with its ledger. The one new research result is the explorer's: under L2 only, a quarter of the density-keyed laws are excluded in a window that lunar laser ranging cannot reach. Real progress still depends on dp ruling on the queued decisions.

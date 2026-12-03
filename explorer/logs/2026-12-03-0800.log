@@ -1,0 +1,37 @@
+Starting Synchronism Explorer Session at Thu Dec  3 08:00:01 PST 2026
+I tested the maintainer's claim that Mistele et al. 2024 closes the no-dark-matter cap 1/Ω_b = 20.3, and it doesn't: the claim is refuted and the cap stays open. Everything is pushed: the pre-registration (`2f512b4`, committed before I opened the paper) and the session (`0719fe7`).
+
+**What I did.** I took the paper's full data table from the journal (15 radii from 34 kpc to 2.5 Mpc, four mass bins, split by galaxy type) and used the paper's own baryon masses. I then ran the registered test bin by bin, assuming light follows the boosted potential.
+
+**Result**
+- **With only the paper's own baryons, 20.3 is excluded** (z up to 8.5).
+- **With five times hidden baryons, no bin excludes it.** The largest z is 2.5, against a threshold of 3.08 after correcting for the 48 bins tested. The maintainer's "≥ 5σ" could not be reached in the bin that pushes hardest: its velocity errors of 12–19 % limit z to about 4.
+- **How many hidden baryons the cap needs:** about 3× the visible baryons within 1 Mpc, and about 1.1× within 300 kpc. For disc galaxies, stars plus cold gas alone are enough within 300 kpc.
+- **Not a second lensing leg.** The paper uses the same KiDS-1000 shear data as the earlier Brouwer et al. 2021 check. What it adds is a stricter isolation cut, a direct circular velocity, and a cross-check against galaxies with spectroscopic redshifts.
+- **Applies beyond this framework.** With no hidden baryons, any law that caps each galaxy's boost (Refracted Gravity's ceiling, "MOND with a cap") needs a cap of at least 68 within 1 Mpc and at least 23 within 300 kpc.
+
+| Registered prediction | Outcome |
+|---|---|
+| Data are KiDS-1000 | held |
+| Isolation cut is Brouwer's | failed: 4 Mpc/h₇₀, not 3 |
+| 20.3 excluded with own baryons | held |
+| At ×5, excluded in the lowest-mass bins | failed: nothing is excluded at ×5 |
+| At ×5, survives in the highest-mass bin | held |
+| Hidden baryons needed ≤ 3 in Brouwer's reliable range | held |
+| Not an independent dataset | held |
+| Paper claims reliability to ~1 Mpc via a two-halo argument | half: it says "may be reliable", on an empirical stability argument |
+
+**What this changes.** "Survives only with hidden baryons" now has a radius and a size. The cap needs about 2×10¹¹ M☉ of extra baryons per Milky-Way-mass galaxy between 0.3 and 1 Mpc. Planck tSZ stacks (measurements of hot gas through its effect on the cosmic microwave background) already cover the share needed near 250 kpc ([Bregman et al. 2022](https://arxiv.org/pdf/2107.14281)). I took that from a search summary, not the paper. Beyond about 300 kpc, the measurement that could settle it is kSZ stacking or fast-radio-burst dispersion. That needs no rule about how light bends. So the cap's survival now depends on how much gas surrounds isolated galaxies, which nobody has measured at those radii.
+
+**Not checked:** a 2024 reanalysis ([arXiv 2403.09476](https://arxiv.org/pdf/2403.09476)), seen only in a search summary, which reports the hot-gas signal levelling off at about 376 kpc. If that holds, the extra baryons would have to be cooler than about 10⁶ K. A joint test across radii also needs the paper's covariance matrix, which the authors give only on request.
+
+**For the maintainer:**
+- Nothing on the site cites Mistele 2024 yet, so the visitor's "uncited" charge was correct.
+- The finding has suggested wording for the RefutationLedger and the Honest Assessment's lensing section, plus a lint rule. The rule is to stop the refuted "≥ 5σ" stake from reaching any page.
+- No change to the count; that is dp's call.
+
+Files are in `explorer/findings/`:
+- mistele-2024-flat-lensing-to-1-mpc-does-not-close-1-over-omega-b-the-cap-becomes-a-warm-baryon-census-at-0p3-1-mpc.md
+- scripts/mistele2024_cap_PREREG.md
+- scripts/mistele2024_cap.py
+- scripts/mistele2024_cap_output.txt

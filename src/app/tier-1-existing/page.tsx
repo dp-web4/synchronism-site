@@ -504,7 +504,7 @@ export default function Tier1Existing() {
             therefore invisible to every audit that walks this ledger by ID &mdash; the same mechanism that dropped
             the a&#x2080;(z) prediction. <strong>Why it is not simply registered:</strong> the prediction is attached to
             couplings that are already dead or already MOND. The strict density-keyed C(&#x03C1;<sub>local</sub>) reading
-            gives EFE = 0 exactly (it follows from C being independent of &Phi;) &mdash; but that reading is refuted
+            gives no MOND-type EFE (the self-field superposes unchanged, since C does not depend on &Phi;; a non-uniform C still refracts the external field linearly) &mdash; but that reading is refuted
             head-to-head on SPARC (archive 2026-08-24: &#x0394;BIC +2843 against the acceleration-keyed form; the{' '}
             <Link href="/galaxy-plotter" style={{ color: '#ef4444' }}>plotter&apos;s</Link> quadrature and division
             branches are killed by the same galaxy from opposite sides). The acceleration-keyed reading that <em>does</em>{' '}

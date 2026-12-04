@@ -219,7 +219,7 @@ export default function CoherenceExplorer() {
               const kneeX = pad.left + ((Math.log10(rhoCrit) - xMin) / (xMax - xMin)) * plotW;
               return (
                 <>
-                  <text x={pad.left + 4} y={pad.top + plotH - 6} fill="#9ca3af" fontSize="8.5">&larr; sparse: far below the knee (a galaxy disc sits ~10&sup3; below the knee the framework asserts for it)</text>
+                  <text x={pad.left + 4} y={pad.top + plotH - 6} fill="#9ca3af" fontSize="8.5">&larr; sparse: far below the knee (at the archive knee a typical disc point sits ~10× below it; some bright centres cross it)</text>
                   <text x={pad.left + plotW - 4} y={pad.top + 12} textAnchor="end" fill="#9ca3af" fontSize="8.5">far above the knee: dense, parts act together &rarr;</text>
                   {kneeX > pad.left && kneeX < pad.left + plotW && (
                     <>

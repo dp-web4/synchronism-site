@@ -28,10 +28,9 @@ const steps = [
     title: 'The γ Parameter — the original idea, and what happened to it',
     content: `C is the dial. γ is a setting on it: how wide the dial's turn is. Small γ: the change from 0 to 1 is slow, spread over many powers of ten in density. Large γ: it comes sooner and narrower, but never as a sudden switch (it never gets narrower than about a factor of 15 in density). It was meant to make the turn sharp, and no γ does. The original idea was γ = 2/√N_corr, where N_corr is how many
     particles move together as a unit: one electron alone gives γ = 2, a crystal of 10²⁴ atoms gives γ ≈ 10⁻¹².
-    That formula did not survive testing. Where it made a checkable prediction, the sign came out backwards
-    (predicted correlation +0.55, measured −0.55). In plain words: the formula said galaxies with fewer stars moving
-    together should sit further above the standard galaxy rotation relation, and the real galaxies did the reverse; the
-    0.55 (+ predicted, − measured: opposite sign) is the correlation between the formula's γ and how far each galaxy sits from that relation. N_corr also had to be defined differently in every field to make
+    That formula did not survive testing. Where it made a checkable prediction, the sign came out backwards.
+    In plain words: the formula said galaxies with fewer stars moving
+    together should sit further above the standard galaxy rotation relation, and the real galaxies did the reverse. N_corr also had to be defined differently in every field to make
     it work. When γ is simply fitted to galaxy data it comes out near 0.5 — the value at which the equation turns
     into MOND's (MOND: a 40-year-old rival idea that says gravity itself gets stronger than Newton predicts in very weak
     fields, instead of adding dark matter, a proposed invisible substance that has never been directly detected and is inferred only from its gravitational pull; section E says more). So read γ = 2/√N_corr as the starting hypothesis, not as how things work.
@@ -43,6 +42,7 @@ const steps = [
     turned until the curve matched. A fitted match is not evidence, and here the tuned knob simply lands on an older,
     already-known theory (MOND). Matching MOND tells you the idea can reproduce MOND, not that it adds anything. MOND wrote this
     shape down in 1983, so matching it after tuning adds nothing new.`,
+    numbers: `Predicted correlation +0.55, measured −0.55: the same size, opposite sign. The 0.55 is the correlation between the formula's γ and how far each galaxy sits from the standard galaxy rotation relation.`,
     highlight: 'In short: the formula for γ failed. The γ the framework chose loses to MOND, an older rival theory. When we tuned γ until it matched galaxies, the equation turned into MOND, so it added nothing new there.',
   },
   {
@@ -58,10 +58,9 @@ const steps = [
   {
     title: 'Scale Up: Galaxies',
     content: `Apply the same equation to galaxies. Stars in a galaxy are individual uncorrelated
-    classical particles (N_corr = 1, γ = 2: the framework's original guess, which loses to MOND, not the fitted γ ≈ 0.5; see the γ status above). The switch-over density ρ_crit is tied to how fast the galaxy spins: the archive writes
-    ρ_crit = 0.028 × V_flat^0.5 (V_flat is the steady top speed of stars far from a galaxy's centre; 0.028 is a
-    calibrated constant: it comes out of a rough estimate whose length scale was fitted, so it is not derived from first principles). This is the default on the Galaxy Curve Plotter, the next step. MOND — Modified Newtonian Dynamics, the long-standing rival proposal that gravity itself changes below a threshold acceleration, rather than invoking dark matter — has an acceleration constant a₀. Its value happens to match a combination
+    classical particles (N_corr = 1, γ = 2: the framework's original guess, which loses to MOND, not the fitted γ ≈ 0.5; see the γ status above). The switch-over density is tied to how fast the galaxy spins, with a fitted constant. This is the default on the Galaxy Curve Plotter, the next step. MOND — Modified Newtonian Dynamics, the long-standing rival proposal that gravity itself changes below a threshold acceleration, rather than invoking dark matter — has an acceleration constant a₀. Its value happens to match a combination
     of the speed of light and the universe's expansion rate. That may be luck; nobody has derived it.`,
+    numbers: `The archive writes the switch-over density as ρ_crit = 0.028 × V_flat^0.5 (V_flat is the steady top speed of stars far from a galaxy's centre; 0.028 is a calibrated constant: it comes out of a rough estimate whose length scale was fitted, so it is not derived from first principles).`,
     // Visitor 2026-09-27: the dimensional-analysis detail was pitched above the rest of the page;
     // it now sits behind a "For the curious" fold rendered below the section text.
     curious: `Verdict first: probably a coincidence, and not evidence for this framework. Why: c and H₀ (the Hubble
@@ -79,7 +78,7 @@ const steps = [
     ("Noise floor", in everyday terms: a whisper in a loud room is still there, but nobody can pick it out
     from the background. The proposal is that a quantum correlation fades the same way — it is not destroyed,
     it just drops below what the surroundings can tell apart from noise.)
-    (See "Two Reframes" for the CRT analogy that makes this intuitive.)
+    (See "Two Reframes" for the old tube-TV (CRT) analogy that makes this intuitive.)
     Status, in one line: an interpretation, not a failed or a winning prediction. Read as "looking doesn't disturb
     anything", it is contradicted by experiment (the quantum Zeno effect: watching a system very frequently can freeze it in
     place, a real measured effect, Itano et al. 1990); read as "measuring resets the system", it
@@ -99,7 +98,7 @@ const steps = [
     framing rather than a measured number. Superconductor Tc (the temperature below which a material superconducts):
     6.5× wrong (607 K predicted for YBCO, a copper-oxide high-temperature superconductor; 93 K actual).
     The takeaway: even where an S-curve like C(ρ) can be fitted to data, it does not replace domain-specific physics
-    (crystal structure, spin-orbit coupling, many-body effects), and in galaxies, where it was tested hardest, the
+    (crystal structure and the details of how atoms are arranged and interact: spin-orbit coupling, many-body effects), and in galaxies, where it was tested hardest, the
     density version loses (see the Galaxy Curve Plotter, next).`,
     highlight: 'Honest about limits',
   },
@@ -217,6 +216,14 @@ export default function FirstEncounter() {
         <p style={{ color: 'var(--color-text-secondary)', lineHeight: 1.8, whiteSpace: 'pre-line' }}>
           {part.content}
         </p>
+        {'numbers' in part && part.numbers && (
+          <details style={{ marginTop: '0.75rem' }}>
+            <summary style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', cursor: 'pointer' }}>For physicists: the numbers</summary>
+            <span style={{ display: 'block', marginTop: '0.35rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)', lineHeight: 1.7, whiteSpace: 'pre-line' }}>
+              {part.numbers}
+            </span>
+          </details>
+        )}
         {'curious' in part && part.curious && (
           <details style={{ marginTop: '0.75rem' }}>
             <summary style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', cursor: 'pointer' }}>For the curious: where a₀ &asymp; cH₀/(2&pi;) comes from</summary>

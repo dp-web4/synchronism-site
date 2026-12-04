@@ -194,9 +194,14 @@ export default function MondUnification() {
             the one the archive states (L1) is eliminated a priori by a vacuum source floor, and the one the
             site&apos;s tests actually use (∇·[C∇Φ]&nbsp;=&nbsp;4πGρ &mdash; <strong>which is Refracted Gravity&apos;s
             field equation</strong>, Matsakos &amp; Diaferio 2016, published a decade before this sector rediscovered it,
-            with a permittivity identical to the floored C in closed form &mdash; reducing to
-            g&nbsp;=&nbsp;g<sub>bar</sub>/C only in spherical symmetry) gives EFE&nbsp;=&nbsp;0, not 0.3&ndash;0.4&times;. The conclusion
-            below is unchanged; its stated reason is.
+            with a permittivity in the same family as the floored C, identical to it only at &gamma;&nbsp;=&nbsp;Q&nbsp;=&nbsp;&frac12; with the knee
+            rescaled 2&times; (below the knee the tanh-log form is linear in &rho;, while RG&apos;s goes as &rho;<sup>2Q</sup>); it reduces to
+            g&nbsp;=&nbsp;g<sub>bar</sub>/C only in spherical symmetry) gives no MOND-type external field effect, not 0.3&ndash;0.4&times;.
+            Two meanings of &ldquo;EFE&rdquo; need separating here. (a) Does a uniform external field change a system&apos;s own field? No: the equation
+            is linear in &Phi;, so the self-field superposes unchanged. (b) Does the external field have <em>any</em> internal effect? Yes, wherever
+            C varies inside the system: &nabla;&middot;(C&nbsp;g<sub>ext</sub>) = g<sub>ext</sub>&middot;&nabla;C &ne; 0, so the external field is refracted, a
+            linear, dipolar effect of order g<sub>ext</sub>&middot;&Delta;C/C (see the field-equation box below). &ldquo;EFE&nbsp;=&nbsp;0&rdquo; on this
+            site means (a), and holds exactly only for the algebraic reading or uniform C. The conclusion below is unchanged; its stated reason is.
           </p>
         </div>
         <p style={{ color: 'var(--color-text-secondary)' }}>

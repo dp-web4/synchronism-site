@@ -71,7 +71,12 @@ export default function ConsciousnessDemo() {
           discs), while C<sub>&rho;</sub> on the same discs runs from ~10<sup>&minus;3</sup> to ~1 depending on which knee is used (~10<sup>&minus;3</sup> at the
           retired units-hybrid knee; up to 0.99 in bright disc centres at the archive&apos;s 0.028&middot;V<sup>0.5</sup>; 0.31&ndash;0.49 at the free fit;
           until 2026-11-30 this said &ldquo;~10<sup>&minus;3</sup> or below&rdquo;, true only at the first). Either way it is a different function of a
-          different variable. See the glossary&apos;s{' '}
+          different variable. <strong>And it cannot move across these transitions at all.</strong> Brain tissue is about 1&nbsp;g/cm&sup3;
+          (&asymp;&nbsp;1.5&times;10<sup>22</sup>&nbsp;M&#x2609;/pc&sup3;), some 22 orders of magnitude above every knee the site uses, so C<sub>&rho;</sub> &ge; 0.98 for every
+          &gamma; &ge; 0.046 on file (reaching 0.50 would need &gamma; &asymp; 0.01). More basically, anesthesia and falling asleep happen at fixed tissue
+          density. The landing page&apos;s superconductor objection applies word for word: a metal has the same electron density above and below its
+          transition, so a density-keyed formula cannot describe that transition. These rows would need a non-density input the framework has not
+          defined (added 2026-12-04). See the glossary&apos;s{' '}
           <Link href="/glossary#which-c-which-gamma" style={{ color: 'var(--color-accent-blue)' }}>Which C? Which &gamma;?</Link> entry. This demo asks
           <em> where on that one axis consciousness might sit</em>, and its honest answer is: nobody can currently
           say, because <strong>no calibration procedure maps EEG, fMRI, or IIT-&Phi; onto the C axis at all.</strong>
@@ -279,7 +284,7 @@ export default function ConsciousnessDemo() {
 
         {highlighted === null && (
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '1rem', textAlign: 'center' }}>
-            Hover over an approach to see details
+            Hover over an approach to see details. The dashed bars are asserted ranges, not uncertainties: nothing on this chart was measured.
           </p>
         )}
 

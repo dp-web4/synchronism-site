@@ -522,7 +522,7 @@ export const navigationTree: NavigationTree = {
     {
       title: 'Tier 2: Pilot Experiments',
       href: '/tier-2-pilots',
-      desc: '4 tests, $5K\u2013$150K each',
+      desc: '4 pilot protocols, unrunnable as stated (no fundable test yet)',
       keywords: ['tier 2', 'pilot', 'experiment', 'EEG', 'circadian'],
       prerequisites: ['/test-catalog'],
       related: ['/tier-1-existing', '/tier-3-major'],
@@ -546,7 +546,7 @@ export const navigationTree: NavigationTree = {
     {
       title: 'Decisive Tests: Status',
       href: '/top-5-tests',
-      desc: 'BAO, wide binary, anesthesia, GW-DM, cosmic interference',
+      desc: 'The former shortlist, now empty: every item excluded, shared with MOND/ΛCDM, or unrunnable',
       keywords: ['top', 'decisive', 'BAO', 'anesthesia', 'critical', 'key'],
       prerequisites: ['/test-catalog'],
       related: ['/tier-1-existing', '/tier-2-pilots', '/cosmic-interference'],

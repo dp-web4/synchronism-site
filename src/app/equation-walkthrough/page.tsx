@@ -6,12 +6,13 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import RelatedConcepts from '@/components/RelatedConcepts';
 import EquationDisplay from '@/components/EquationDisplay';
 import ValidationBadge from '@/components/ValidationBadge';
+import { NCORR_FORMULA_BADGE_LABEL } from '@/lib/ledger';
 
 const steps = [
   {
     title: 'Step 1: Start with density',
     equation: 'ρ — the local mass/energy density',
-    explanation: 'Everything begins with density. In a galaxy, ρ is the baryon density profile. In the chemistry fits nothing density-like goes in: each property used its own proxy for the ratio, T/θ_D for phonon properties and 13.6 eV / ionization energy for optical ones (see the Chemistry Correlation Explorer; until 2026-11-30 this said a number density of particles stood in, which the curated chemistry rows do not use). The same equation, with a different input in each field (until 2026-12-03 this read "the same starting point everywhere", which the sentence before it contradicts). (Definition note: the ontology pages define ρ more broadly as "presence within a relevancy boundary" — but every density-keyed test uses exactly this physical density, and no broader form has ever been operationalized. Not every executed test is density-keyed: the galaxy RAR fits, the γ = 2 pin, TEST-09/10 and the Cassini squeeze key C on acceleration instead (see Coherence Function, "which C"). This walkthrough uses the density definition. This sentence said "every executed test" until 2026-10-04.)',
+    explanation: 'Everything begins with density. In a galaxy, ρ is the baryon density profile. In the chemistry fits nothing density-like goes in: each property used its own proxy for the ratio, T/θ_D for phonon properties and 13.6 eV / ionization energy for optical ones (see the Chemistry Correlation Explorer). The same equation, with a different input in each field. (Definition note: the ontology pages define ρ more broadly as "presence within a relevancy boundary" — but every density-keyed test uses exactly this physical density, and no broader form has ever been operationalized. Not every executed test is density-keyed: the galaxy RAR fits, the γ = 2 pin, TEST-09/10 and the Cassini squeeze key C on acceleration instead (see Coherence Function, "which C"). This walkthrough uses the density definition.)',
     key: 'Density is the input the framework states. In galaxies that is the refuted version: fed density, the equation loses to the same equation fed acceleration by ΔBIC +2843 and is excluded again by lunar laser ranging; the form that fits rotation curves takes acceleration, MOND\'s own variable (Glossary: Which C? Which γ?). This tour follows the equation as stated.',
   },
   {
@@ -102,7 +103,10 @@ export default function EquationWalkthrough() {
             This legend used to define &#x03C1; as &ldquo;Presence &mdash; the density of compatible elements within the
             system&apos;s relevancy boundary&rdquo;, which disagreed with Step 1 directly below it. It also called
             &#x03C1;<sub>crit</sub> &ldquo;a characteristic scale parameter&rdquo;. Both rows now use the definitions from
-            Step 1 and the Glossary.
+            Step 1 and the Glossary. Step 1 itself: until 2026-10-04 it said &ldquo;every executed test&rdquo; is density-keyed; until
+            2026-11-30 it said a number density of particles stood in for &#x03C1; in the chemistry fits (the curated rows use T/&#x03B8;<sub>D</sub> and
+            13.6&nbsp;eV / ionization energy); until 2026-12-03 it called the input &ldquo;the same starting point everywhere&rdquo;.
+            These notes moved out of the step text on 2026-12-04.
           </details>
         </div>
 
@@ -200,7 +204,7 @@ export default function EquationWalkthrough() {
         }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.5rem', flexWrap: 'wrap' }}>
             <strong style={{ color: '#ef4444' }}>Honesty note — γ = 2/√N<sub>corr</sub>:</strong>
-            <ValidationBadge status="audited-negative" label="Audited-Negative — Sign Inverted for All Collective Systems" />
+            <ValidationBadge status="audited-negative" label={NCORR_FORMULA_BADGE_LABEL} />
           </div>
           <p style={{ margin: 0, lineHeight: 1.6 }}>
             Two independent failures in the formula&apos;s motivation: <strong>(1) Sign inverted.</strong>{' '}

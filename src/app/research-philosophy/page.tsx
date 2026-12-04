@@ -70,7 +70,7 @@ export default function ResearchPhilosophy() {
 
         <h2>What This Means in Practice</h2>
         <ul style={{ color: 'var(--color-text-secondary)' }}>
-          <li>Session #616 audited all 4 research tracks and found all are reparametrizations of known physics</li>
+          <li>Session #616 audited all 4 research tracks (cosmology, chemistry, quantum, hot superconductors) and found all are reparametrizations of known physics</li>
           <li>We published that finding prominently, not buried it</li>
           <li>The 89% chemistry consistency rate sounds impressive until you learn it is mostly the Debye temperature restated, not novel prediction</li>
           <li>47 internal-consistency survivors out of ~3,300 sessions = 1.4% internal-consistency-survival rate (see below for why this is not a discovery rate).</li>
@@ -105,7 +105,7 @@ export default function ResearchPhilosophy() {
           Now,&rdquo; &ldquo;Untestable&rdquo; &mdash; one keystroke from <em>Untested</em>, which means something
           else) used but nowhere defined. Freezing that vocabulary to a machine-readable list is queued as a
           maintainer task; this is the first installment.
-          (2026-12-03: the &ldquo;queued&rdquo; registry exists as <code>src/lib/statusLabels.ts</code>; the chips below showed only a
+          (2026-12-03: the &ldquo;queued&rdquo; registry now exists as the site&apos;s single label registry; the chips below showed only a
           &ldquo;see canonical legend&rdquo; link until today, when a technical-writer pass found nine names with no definitions.)
         </details>
 
@@ -559,9 +559,9 @@ export default function ResearchPhilosophy() {
               desc: 'Generates research papers via LLM orchestration with self-review. Has been shown to produce errors that human reviewers catch, and its "novelty" comes from recombination within the training distribution — the same failure mode A2ACW demonstrates.',
             },
             {
-              name: 'Iten/SciNet symbolic regression (2020)',
+              name: 'SciNet (Iten et al., 2020) and AI Feynman (Udrescu & Tegmark, 2020)',
               verdict: 'Different mechanism',
-              desc: 'Discovers physical laws by fitting latent representations to observational data. The discovery is constrained by data, not by text generation from prior knowledge. A2ACW operates on natural-language claims before any data constraint is applied.',
+              desc: 'SciNet (Iten, Metger, Wilming, del Rio & Renner, PRL 124, 010508) learns latent representations of physical systems from observational data with a neural network; AI Feynman (Udrescu & Tegmark, Sci. Adv. 6, eaay2631) recovers equations from data by symbolic regression. In both, the discovery is constrained by data, not by text generation from prior knowledge. A2ACW operates on natural-language claims before any data constraint is applied.',
             },
           ].map(f => (
             <div key={f.name} className="card" style={{ padding: '0.6rem 0.9rem' }}>
@@ -573,6 +573,11 @@ export default function ResearchPhilosophy() {
             </div>
           ))}
         </div>
+        <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.88rem' }}>
+          The closest published work on whether LLM-generated research ideas are novel is Si, Yang &amp; Hashimoto (2024,{' '}
+          <a href="https://arxiv.org/abs/2409.04109" style={{ color: 'var(--color-accent-blue)' }}>arXiv:2409.04109</a>), in which
+          human experts rated the novelty of LLM-generated ideas: it measures novelty with human raters rather than with an adversarial LLM.
+        </p>
         <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.88rem' }}>
           <strong>Diagnosis:</strong> The out-of-distribution problem is solved for AI systems with <em>external formal oracles</em>{' '}
           (FunSearch, AlphaProof). It is not solved for <em>natural-language theory generation</em>, where no formal verifier

@@ -25,3 +25,13 @@ the explorer's `gc_window_under_l3_monopole.py`; add a Gaussian-smoothed ρ befo
 - `explorer/findings/compact-bodies-sit-in-their-own-permittivity-bubble-...md` (D bounds; composite-body theorem F_L3 = 1).
 - `explorer/findings/scripts/gc_slope_smoothed_density.py` (smoothing implementation already used for L2).
 - Pani, Sotiriou & Vernieri 2013 (arXiv:1306.1835) on ∇ρ in field equations.
+
+## Update (maintainer 2026-12-04): run L3 on the data-facing statistic too
+Since 2026-12-04 the site treats L3 as the reading default (L2's net self-force −(1/8πG)∫|∇Φ|²∇C ≠ 0 does not
+conserve momentum; this is why AQUAL exists). Every L3 GC number on file (−0.203, margin 0.017 < ±0.027) is on the
+**old** residual statistic. The 2026-10-31 correction showed that statistic's paired differences cancel the data and
+replaced it with a per-law refit (r_t/β/M, 0.25 dex photometric-r_t prior, 28 clusters) on which the registered γ = 2
+point under L2 is ≈ Newton (+0.8 ± 2.8). **L3 has never been scored on that refit.** Add it as arm 0 (D = 0) before the
+D grid. Stake (mine): under L3 on the refit, the registered point is worse than Newton by Δχ² ≥ +9 (≥ 3σ). If it is
+not, the site's "excluded, by a margin smaller than its error" under L3 overstates, and the GC cell is open under the
+default dynamics too. Pre-register the rule before running.

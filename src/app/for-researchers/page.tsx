@@ -28,7 +28,12 @@ export default function ForResearchers() {
           prediction only <em>conditional on</em> the same substrate escaping its dimension-4 problem: loop corrections on any absolute-time grid generate
           Lorentz violation 15&ndash;27 orders above bounds unless a protecting mechanism exists, and none has been exhibited (register row directly above it).
           What an outside researcher can use is in the <a href="#other-theories" style={{ color: 'var(--color-accent-blue)' }}>results about other people&apos;s theories</a> and the
-          transferable negatives below.
+          transferable negatives below. Ranked by how new they are to an outside reader: the lunar-ranging &#x0120;/G null (#6) and the BBN G-ratio leg
+          (<Link href="/wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>Wide Binaries</Link>) are new combinations of published inputs; #1 and #2 are
+          worked instances of published no-gos, so cite the originals. For the AI-for-science reader the newest results are methodological: the
+          persona loop&apos;s measured catch rate on planted errors (31/40 on full text, 9/40 through fetch summaries) and the A2ACW calibration, both on{' '}
+          <Link href="/research-philosophy" style={{ color: 'var(--color-accent-blue)' }}>Research Philosophy</Link>. The loop&apos;s false-positive rate
+          (how often it &ldquo;corrects&rdquo; a true sentence) has not been measured (ordering added 2026-12-04).
         </p>
         <div style={{ fontSize: '0.92rem', color: 'var(--color-text-secondary)', borderLeft: '3px solid #ef4444', paddingLeft: '0.75rem', margin: '0 0 1rem' }}>
           <strong>Is any prediction that differs from MOND or &Lambda;CDM still alive?</strong> No, within the registered
@@ -76,7 +81,14 @@ export default function ForResearchers() {
           feel &asymp;&nbsp;0.63 of the Galactic field). <strong>L3</strong> derives the force from the action and adds a
           striction term; with a smoothing length, that term is sourced by every star&apos;s binding energy. Where the two have
           both been run they mostly agree; they disagree on the globular-cluster window, on the planets (the striction term)
-          and wherever a density knee sits inside a disc. Choosing one is a project-lead decision, not a computation. Until it is made,
+          and wherever a density knee sits inside a disc. Formally the choice is the project lead&apos;s, but physics already weighs on it.
+          Under L2 the net force on an isolated, lopsided body is &minus;(1/8&pi;G)&int;|&nabla;&Phi;|&sup2;&nabla;C&nbsp;d&sup3;x &ne; 0, so the body pushes
+          itself and momentum is not conserved. That defect is why Bekenstein &amp; Milgrom (1984) rebuilt MOND from a Lagrangian (AQUAL). Refracted
+          Gravity as published uses the same L2 form and carries the same defect. <strong>Reading default since 2026-12-04:</strong> the site
+          treats L3 as the candidate dynamics and reports L2 results as a diagnostic, labelled. The project lead has not ruled. Under L3 the registered
+          globular-cluster point is excluded by the coded rule, though by a margin (0.017) smaller than its statistical error (&plusmn;0.027), and
+          L3 has not been re-scored on the 2026-10-31 data-facing statistic. So the last cell the site calls open is open only on the
+          non-conservative reading, and only weakly closed on the other (the self-force identity is in the 2026-09-17 ledger block). Until the project lead rules,
           &ldquo;C(&rho;)&rdquo; names a family of interpolating functions with two candidate dynamics, not a theory with one
           set of predictions. Which one, if either, the framework means is the next research question, ahead of any new
           test. (Box added 2026-10-20 at a researcher simulated-visitor persona&apos;s request; the statement was previously
@@ -520,7 +532,7 @@ export default function ForResearchers() {
         {/* Artifact 1: locality no-go */}
         <div id="locality-no-go" className="card" style={{ marginBottom: '1.5rem', borderLeft: '3px solid #8b5cf6', scrollMarginTop: '5rem' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', flexWrap: 'wrap', gap: '0.5rem' }}>
-            <h2 style={{ margin: 0, fontSize: '1.1rem' }}>1. The local-density no-go — a quantified instance of Milgrom&apos;s non-locality obstruction</h2>
+            <h2 style={{ margin: 0, fontSize: '1.1rem' }}>1. The local-density no-go — a worked instance of a known no-go (Milgrom&apos;s non-locality obstruction); cite the originals</h2>
             <ValidationBadge status="audited-negative" />
           </div>
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0.35rem 0 0' }}>
@@ -794,7 +806,7 @@ export default function ForResearchers() {
         {/* Artifact 2 (numbered 3 until 2026-09-14): The dim-4 LIV exclusion — transferable result */}
         <div id="dim4-liv" className="card" style={{ marginBottom: '1.5rem', borderLeft: '3px solid #f59e0b', scrollMarginTop: '5rem' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', flexWrap: 'wrap', gap: '0.5rem' }}>
-            <h2 style={{ margin: 0, fontSize: '1.1rem' }}>2. Dim-4 radiative LIV exclusion of absolute-time discrete substrates — a citable no-go</h2>
+            <h2 style={{ margin: 0, fontSize: '1.1rem' }}>2. Dim-4 radiative LIV exclusion of absolute-time discrete substrates — a worked instance of a known no-go (Collins et al. 2004; Polchinski 2011)</h2>
             <div style={{ display: 'flex', gap: '0.4rem', flexWrap: 'wrap' }}>
               <ValidationBadge status="untested" />
               <ValidationBadge status="audited-negative" />
@@ -893,7 +905,7 @@ export default function ForResearchers() {
               If identity thresholds are fixed in the substrate/CMB frame, Earth&apos;s motion (v ≈ 370 km/s,
               β ≈ 1.2×10<sup>&#x2212;3</sup>) produces a fractional-frequency anisotropy: dipole ∼β ≈ 1.2×10<sup>&#x2212;3</sup>,
               quadrupole ∼β² ≈ 1.5×10<sup>&#x2212;6</sup>. Cavity-MM and clock-comparison experiments bound
-              this at 10<sup>&#x2212;18</sup>–10<sup>&#x2212;22</sup>. The prediction is <strong>11–19 orders of
+              this at 10<sup>&#x2212;18</sup>–10<sup>&#x2212;22</sup>. The prediction is <strong>12–19 orders of
               magnitude above existing limits</strong>. Escape: co-moving thresholds — survivable but non-novel
               (recovers standard SR with zero new content).
             </li>

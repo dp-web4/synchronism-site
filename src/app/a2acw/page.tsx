@@ -19,7 +19,7 @@ export default function A2ACW() {
         <div style={{ background: 'rgba(56,189,248,0.07)', border: '1px solid rgba(56,189,248,0.35)', borderRadius: '0.375rem', padding: '0.7rem 1rem', margin: '0 0 1.25rem', fontSize: '0.92rem', color: 'var(--color-text-secondary)' }}>
           <strong style={{ color: 'var(--color-accent-blue)' }}>What this program&apos;s record says about AI self-play (the citable part of this page):</strong>{' '}
           about 3,300 AI debate sessions produced zero refutations of the physics on their own. Five of the six refutations on the
-          scoreboard came from executing code against external data (SPARC, Cosmicflows-4, Cassini; the refuted registration is one of the five, run on
+          scoreboard came from executing code against external data (SPARC, Cosmicflows-4, Cassini; the unmeetable registration is one of the five, run on
           Cosmicflows-4); the sixth is a construction check whose oracle is a theorem. <strong>The one in-loop number with ground truth:</strong> the
           adversarial loop passed all six claims whose badges a later audit demoted, so it caught 0 of 6 (its catch rate can still be as high as
           0.46, Clopper&ndash;Pearson two-sided 95%). A coded pilot of 92 ledger corrections found that reading the program&apos;s own documents changed

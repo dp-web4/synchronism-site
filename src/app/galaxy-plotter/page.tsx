@@ -314,7 +314,7 @@ export default function GalaxyPlotter() {
           <li><strong>Green and violet, the two equations.</strong> Green is MOND, an existing theory from 1983 in which gravity gets slightly stronger than Newton predicts where it is very weak, as at the far edges of galaxies. It follows the dots closely, with no per-galaxy tuning. <strong>Solid violet</strong> is this framework&apos;s equation as written. It does not follow them: it still falls where the dots stay flat. <strong>The only version of this framework&apos;s equation that fits these dots is MOND&apos;s formula written differently</strong>, so it has no line of its own; it is the green one.</li>
         </ul>
         <p id="beginner-stop" style={{ margin: '0.5rem 0 0', padding: '0.45rem 0.7rem', background: 'rgba(16,185,129,0.12)', borderRadius: '0.3rem', scrollMarginTop: '5rem' }}>
-          <strong>On the Beginner Path? That is all you need from this page</strong> (about 6 minutes with the chart). Try one thing if you like: switch between NGC&nbsp;2403 and UGC&nbsp;128, two galaxies with the same top speed and very different brightness. Then go to step 4:{' '}
+          <strong>On the Beginner Path? That is all you need from this page</strong> (about 6 minutes with the chart). Try one thing if you like: switch between NGC&nbsp;2403 and UGC&nbsp;128, two galaxies with the same top speed and very different brightness. The dimmer one (UGC&nbsp;128) needs more extra gravity. Watch whether green and violet both rise to its dots: green does, violet stops at about 60% of the measured speed at the edge. Then go to step 4:{' '}
           <Link href="/what-synchronism-is-not" style={{ color: 'var(--color-accent-blue)' }}>What Synchronism Is Not &rarr;</Link>{' '}
           Everything else on this page is for people checking the work, and most of it is folded.
         </p>
@@ -341,7 +341,7 @@ export default function GalaxyPlotter() {
         <p style={{ margin: '0.3rem 0 0' }}>
           <strong>Failed:</strong> the density law C<sub>&rho;</sub> (&gamma; = 2) in the division wiring g = g<sub>bar</sub>/C, floored at &Omega;<sub>m</sub> (solid violet).
           By default the knee is the archive&apos;s own &rho;<sub>crit</sub> = 0.028&middot;V<sub>flat</sub><sup>0.5</sup>: the curve is near-Newtonian in bright centres and reaches the
-          3.17&times; ceiling in the outskirts, short of the dots (fitted on SPARC: &Delta;BIC +8,404). Under the units-hybrid 0.029&middot;V<sub>flat</sub>&sup2; (selectable;
+          3.17&times; ceiling in the outskirts (fitted on SPARC: &Delta;BIC +8,404). Against the dots it depends on the galaxy: on the faint discs (DDO&nbsp;154, UGC&nbsp;128, NGC&nbsp;2403&apos;s outskirts) it falls short, at 0.59&ndash;0.77 of the measured speed over the last three points; on NGC&nbsp;7331, whose needed boost stays under the cap, it runs 1&ndash;24&nbsp;% <em>above</em> the dots at the default &Upsilon; and fits fairly at &Upsilon; &asymp; 0.34 (&chi;&sup2;/N 8 against MOND&apos;s 1.5). The faint discs are where the cap fails, so they are the ones that discriminate (maintainer/scripts/plotter_violet_vs_dots_per_galaxy.py, 2026-12-04). Under the units-hybrid 0.029&middot;V<sub>flat</sub>&sup2; (selectable;
           the only curve before 2026-11-14) C<sub>&rho;</sub> &asymp; 10<sup>&minus;3</sup> sits under the floor everywhere, so that setting plots G &rarr; G/&Omega;<sub>m</sub>: the
           ceiling failing, not the shape of the density law. The quadrature wiring (dashed) is inert only under that units-hybrid setting; at the default knee it
           hands back about V<sub>flat</sub> in bright centres and overshoots them. <strong>Reparametrization:</strong> what matched MOND, the
@@ -394,7 +394,7 @@ export default function GalaxyPlotter() {
           gravity via density-dependent coupling. Only the first two fit the observations: dark-matter
           halos and MOND both reproduce these curves (MOND with one global constant, a&#x2080;, for every
           galaxy). The framework&apos;s own equation, as written (with the registered tests&apos; &#x03A9;<sub>m</sub> floor), does not &mdash; wired by division (solid violet below) it is
-          the visible-matter line, boosted little in bright centres and by at most 3.17&times; in the outskirts, still falling where the dots stay flat
+          the visible-matter line, boosted little in bright centres and by at most 3.17&times; in the outskirts, falling short of the dots on faint discs (it reaches about 60&ndash;65% of the measured speed at the edge of DDO&nbsp;154 and UGC&nbsp;128) and, on a bright disc like NGC&nbsp;7331 whose needed boost stays under the cap, near or a little above them
           (under the units-hybrid setting the boost is a constant 3.17&times;); wired in quadrature (dashed light
           violet) it overshoots the bright centres, because it hands back about V<sub>flat</sub> wherever C is near 1, and falls back to the
           visible-matter line in the outskirts. What matched MOND was either the hand-drawn amber stand-in or,
@@ -470,7 +470,7 @@ export default function GalaxyPlotter() {
           McGaugh). MOND keys on acceleration, so it predicts the dimmer twin is more dark-matter dominated, which is what the dots
           show. A law keyed on local density makes its own prediction for the pair. At the default knee NGC 2403&apos;s bright centre crosses
           the knee (x &asymp; 2.9), so its boost there falls to about 1, while UGC 128 stays below it (x &le; 0.22): about 1.7 at its centre, rising toward the 3.17
-          cap outward. In plain words: the dimmer twin needs more extra gravity, MOND gets that right, and this equation also gives the dimmer twin more, but for a different reason and never more than its ceiling allows. (For physicists: the density law boosts the dimmer twin more, the same direction as MOND, but through a knee set by V<sub>flat</sub> and under a cap.)
+          cap outward. In plain words: the dimmer twin needs more extra gravity, MOND gets that right, and this equation also gives the dimmer twin more, but not enough: it stays well short of UGC&nbsp;128&apos;s dots (about 60% of the observed speed over the last three points, against 66&ndash;77% on NGC&nbsp;2403), because its ceiling stops it. (For physicists: the density law boosts the dimmer twin more, the same direction as MOND, but through a knee set by V<sub>flat</sub> and under a cap.)
           (Under the units-hybrid setting both discs sit on the floor and the violet line is the gray line scaled by 1.78; until 2026-11-20 this box described only
           that setting.) <strong style={{ color: '#10b981' }}>New here? That is the whole lesson; everything below the chart is for physicists.</strong> (Observed points switched from hand-drawn approximations to real
           SPARC rows on 2026-10-26; the UGC 128 row had been a 55 km/s curve that is not this galaxy.)
@@ -728,7 +728,9 @@ export default function GalaxyPlotter() {
           <label htmlFor="upsd" style={{ display: 'block', marginBottom: '0.3rem' }}>
             <strong>How heavy are the stars? &Upsilon;<sub>disk</sub> = {upsD.toFixed(2)}</strong> (mass per unit of 3.6&nbsp;&mu;m light; the one knob the gray
             baryon line has. SPARC&apos;s convention is 0.5, with the bulge at 1.4&times; that. Drag it and watch every curve move together: the gray line
-            is built from each galaxy&apos;s measured gas, stellar disc and bulge, and the green, violet and light-violet lines are built on the gray.)
+            is built from each galaxy&apos;s measured gas, stellar disc and bulge, and the green, violet and light-violet lines are built on the gray.
+            Fair comparison: judge each curve at its own best &Upsilon;. At one shared &Upsilon; either can look better on a single galaxy (at 0.7 on NGC&nbsp;3198 violet beats green),
+            but with each law at its own best value MOND fits all five galaxies better.)
           </label>
           <input id="upsd" type="range" min="0.2" max="1.0" step="0.05" value={upsD} onChange={e => setUpsD(parseFloat(e.target.value))} style={{ width: '100%' }} />
         </div>

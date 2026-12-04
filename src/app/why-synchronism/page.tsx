@@ -136,9 +136,10 @@ export default function WhySynchronism() {
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem', borderLeft: '3px solid rgba(245,158,11,0.6)', paddingLeft: '0.75rem' }}>
           <strong style={{ color: '#f59e0b' }}>And this mapping is the wrong way round.</strong>{' '}
           &#x03B3; = 2/&#x221A;N<sub>corr</sub> is badged{' '}
-          <strong>audited-negative &mdash; sign-inverted for all collective systems</strong>: the real
-          systems with the most correlated particles (superconductors, Bose&ndash;Einstein condensates)
-          come out at the <em>wrong end</em> of the relation. So read the paragraph above as the
+          <strong>audited-negative</strong>. Two things are wrong with it. First, real transitions get sharp or broad as
+          <em>temperature</em> changes, and this formula has no temperature in it, only density. Second, where you can compare anyway, the
+          systems with the most correlated particles (BCS superconductors, dilute Bose&ndash;Einstein condensates, which have very sharp
+          transitions) come out at the <em>wrong end</em> of the relation; helium-4, whose transition is broad, is the one that fits. So read the paragraph above as the
           framework&apos;s stated intent, not as an established result. The relation is also arguably{' '}
           <em>empty</em> rather than merely inverted, since N<sub>corr</sub> is never measured
           independently &mdash; it is always back-solved from a fitted &#x03B3;, and the sign of a
@@ -231,7 +232,7 @@ export default function WhySynchronism() {
             <p style={{ color: 'var(--color-text-secondary)', marginBottom: '0.5rem' }}>
               The &#x03B3; &#x2248; 1 band&apos;s boundary reading is retracted, and its correlations are restatements of the Debye model (explained below).
               The archive&apos;s chemistry &ldquo;phenomenon type&rdquo; counter reads 1,703 ({CHEM_COUNTER_SHORT}; the chemistry corpus is 2,671 sessions), and most of those
-              fits landed near the &#x03B3;&#x2248;1 boundary
+              fits landed near the &#x03B3; &#x2248; 1 crossover band
               (sparse/independent &#x2194; dense/collective crossover).
               Sound velocity correlation: r = 0.982 &mdash; but each correlation is a fit, chosen after the data,
               against a quantity built from the material&apos;s Debye temperature, which already sets its sound speed.

@@ -5,12 +5,13 @@ import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import RelatedConcepts from '@/components/RelatedConcepts';
 import ValidationBadge from '@/components/ValidationBadge';
+import { GAMMA2_VERDICT_SHORT, NCORR_FORMULA_BADGE_LABEL } from '@/lib/ledger';
 import { GAMMA_BANDS, GAMMA_DEEP_COLLECTIVE_EDGE } from '@/lib/gammaBands';
 import { GAMMA_PRESETS, gammaFromNcorr, GALAXY_PIN_GAMMA, GALAXY_SPARC_GAMMA } from '@/lib/gammaPresets';
 
 function regimeInfo(g: number): { label: string; color: string; desc: string } {
   if (g > 1.4) return { label: `${GAMMA_BANDS.single.name} (${GAMMA_BANDS.single.range}: earliest rise)`, color: GAMMA_BANDS.single.color, desc: 'Few correlated particles; large γ makes C(ρ) rise earliest (the knee moves to about 0.77 ρ_crit/γ), but no steeper: the 10–90% width falls only from 1.50 dex at γ = 1 toward a 1.17-dex limit, so the family has no sharp member. C(ρ) near zero at galactic densities. Note: per Caveat 2, γ assigns the earliest rise to the least collective systems, opposite to condensed-matter intuition. (Row label read "γ-sharp" until 2026-11-10, under a sentence saying γ is not a sharpness; a technical-writer reader counted that as six names for one dial.)' };
-  if (g >= 0.6) return { label: `${GAMMA_BANDS.crossover.name} (${GAMMA_BANDS.crossover.range}; the "boundary" reading is retracted)`, color: GAMMA_BANDS.crossover.color, desc: 'Crossover zone (0.6 ≤ γ ≤ 1.4, i.e. N_corr ≈ 2.04–11.1, whole counts 3–11). C(ρ) has no phase transition here: tanh is smooth, so this is a crossover in γ, not a critical point. Fitted chemistry γ values cluster near this band, and the consciousness-threshold conjecture was placed here historically; neither placement follows from the equation.' };
+  if (g >= 0.6) return { label: `${GAMMA_BANDS.crossover.name} (${GAMMA_BANDS.crossover.range}; the "boundary" reading is retracted)`, color: GAMMA_BANDS.crossover.color, desc: 'Crossover band (0.6 ≤ γ ≤ 1.4, i.e. N_corr ≈ 2.04–11.1, whole counts 3–11). C(ρ) has no phase transition here: tanh is smooth, so this is a crossover in γ, not a critical point. Fitted chemistry γ values cluster near this band, and the consciousness-threshold conjecture was placed here historically; neither placement follows from the equation.' };
   if (g >= GAMMA_DEEP_COLLECTIVE_EDGE) return { label: `${GAMMA_BANDS.collective.name}, upper part (0.2 ≤ γ < 0.6: later rise)`, color: GAMMA_BANDS.collective.color, desc: 'Enzymes, magnets, large cooperative ensembles. C(ρ) is high. Note (Caveat 2): large N_corr → small γ → latest, lowest-slope rise — γ assigns the flattest curve to strongly correlated systems, which is inverted relative to real condensed-matter physics where strong correlations produce sharp transitions.' };
   return { label: `${GAMMA_BANDS.collective.name}, deep end (γ < 0.2: flattest)`, color: GAMMA_BANDS.collective.color, desc: 'Superconductors, BEC, superfluids (N_corr ≫ 1). C(ρ) saturates near 1. Note (Caveat 2): the smallest γ values (flattest C(ρ) curves) go to the most collective systems — BCS superconductors (N_corr~10⁷, γ~6×10⁻⁴) have the flattest transition in this formula, while real BCS has a very sharp Tc. See Caveat 2 for the sign-inversion explanation.' };
 }
@@ -43,7 +44,7 @@ export default function GammaCalculator() {
       </p>
       <div style={{ display: 'flex', alignItems: 'baseline', gap: '1rem', flexWrap: 'wrap', marginBottom: '0.5rem' }}>
         <h1 style={{ margin: 0 }}>&#x03B3; Calculator <span style={{ fontSize: '0.55em', fontWeight: 400, color: 'var(--color-text-muted)' }}>&mdash; a &#x03B3; formula kept to show how it fails</span></h1>
-        <ValidationBadge status="audited-negative" label="Formula Audited-Negative — Sign Inverted for All Collective Systems" />
+        <ValidationBadge status="audited-negative" label={`Formula ${NCORR_FORMULA_BADGE_LABEL}`} />
       </div>
       <p style={{ color: 'var(--color-text-primary)', fontSize: '1rem', marginBottom: '0.5rem' }}>
         <strong>This tool lets you explore how a failed formula fails.</strong> It computes
@@ -94,14 +95,14 @@ export default function GammaCalculator() {
           </p>
           <ol style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', paddingLeft: '1.25rem', margin: 0, lineHeight: 1.7 }}>
             <li>
-              <strong>&#x03B3; = 2/&#x221A;N<sub>corr</sub> is motivated, not rigorously derived.</strong> The 1/&#x221A;N scaling is a dimensional ansatz inspired by fluctuation theory — <em>not</em> a consequence of the CLT (which governs sample-mean fluctuation, not transition sharpness). The factor of 2 is not derived from first principles.
+              <strong>&#x03B3; = 2/&#x221A;N<sub>corr</sub> is motivated, not rigorously derived.</strong> The 1/&#x221A;N scaling is a dimensional ansatz inspired by fluctuation theory — <em>not</em> a consequence of the central limit theorem (CLT), which governs sample-mean fluctuation, not transition sharpness. The factor of 2 is not derived from first principles.
               {' '}<a href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)', fontSize: '0.85rem' }}>See Parameter Derivations for what is and isn&apos;t derived &rarr;</a>
             </li>
             <li>
               <strong>The direction of the N<sub>corr</sub>→sharpness mapping is inverted relative to the stated analogy (2026-06-06).</strong> In fluctuation theory, 1/&#x221A;N is a <em>width</em> — more correlation &#x2192; smaller width &#x2192; sharper transition. But in &#x03B3; = 2/&#x221A;N<sub>corr</sub>, more correlation &#x2192; larger N<sub>corr</sub> &#x2192; smaller &#x03B3; &#x2192; <em>flatter</em> tanh. This assigns the earliest, steepest-starting rise this family allows (&#x03B3;=2; no member of the family is a sharp switch) to the least-correlated system (ideal gas, no real phase transition) and the flattest (&#x03B3;&#x2248;6&#xD7;10<sup>&#x2212;4</sup>) to the most-correlated (BCS superconductor, which has a real sharp T<sub>c</sub>). The sign of the analogy is inverted — a structural issue independent of the prefactor. See <a href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</a> and research proposal <a href="https://github.com/dp-web4/Synchronism/blob/main/Research/proposals/gamma_ncorr_sign_inversion_sharpness.md" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-accent-blue)' }}><code>gamma_ncorr_sign_inversion_sharpness.md</code></a>.
             </li>
             <li>
-              <strong>Preset N<sub>corr</sub> values are back-fits, not measurements.</strong> For BCS superconductors, the physical Cooper-pair coherence volume contains 10<sup>6</sup>–10<sup>9</sup> pairs; the preset uses N<sub>corr</sub> = 10<sup>7</sup> (mid-range of physical estimates) — fitted to produce a plausible γ (6.32×10<sup>−4</sup>), not derived from the Hamiltonian. No protocol exists for converting a system&apos;s Hamiltonian into N<sub>corr</sub> without first fitting γ to observed behavior. Every γ &ldquo;prediction&rdquo; is therefore a consistency check on a back-fitted parameter, not a first-principles result.
+              <strong>Preset N<sub>corr</sub> values are back-fits, not measurements.</strong> For BCS superconductors, the physical Cooper-pair coherence volume contains 10<sup>6</sup>–10<sup>9</sup> pairs; the preset uses N<sub>corr</sub> = 10<sup>7</sup> (mid-range of physical estimates) — fitted to produce a plausible γ (6.32×10<sup>−4</sup>), not derived from the Hamiltonian (the energy function that sets the dynamics). No protocol exists for converting a system&apos;s Hamiltonian into N<sub>corr</sub> without first fitting γ to observed behavior. Every γ &ldquo;prediction&rdquo; is therefore a consistency check on a back-fitted parameter, not a first-principles result.
             </li>
           </ol>
         </div>
@@ -252,8 +253,7 @@ export default function GammaCalculator() {
             exponential return fits equally well). q = 1 is the value hard-coded in
             MOND&apos;s &ldquo;simple&rdquo; &#x03BC;-function, so &#x03B3; = 0.49 is not a constant awaiting
             derivation: it is the tanh family&apos;s encoding of MOND. The framework&apos;s asserted &#x03B3; = 2
-            means q = 4 — returning to Newton far too abruptly, which is the &#x0394;BIC = +184 (Υ frozen; +46 with Υ free per law) result
-            restated as a mechanism. See{' '}
+            means q = 4 — returning to Newton far too abruptly. That is the mechanism behind the &#x03B3; = 2 pin&apos;s SPARC verdict: {GAMMA2_VERDICT_SHORT}. See{' '}
             <Link href="/galaxy-rotation" style={{ color: 'var(--color-accent-violet)' }}>Galaxy Rotation</Link>.
           </p>
         </div>

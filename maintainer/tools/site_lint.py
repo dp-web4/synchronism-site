@@ -24,6 +24,23 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    # Added 2026-12-04 (visitor Passes 2-4: verdict copies drifted from canonical pages; ledger class had four names).
+    (r"[Ss]ign[ -][Ii]nverted for [Aa]ll [Cc]ollective [Ss]ystems", "2026-12-04",
+     "N_corr formula: no temperature axis; sign inverted for BCS and dilute BECs, not helium-4 (render NCORR_FORMULA_BADGE_LABEL)", True),
+    (r"refuted registration|registration that could not be met", "2026-12-04",
+     "ledger class name is 'unmeetable registration' (LabelMap)", True),
+    (r"identical to the floored C in closed form", "2026-12-04",
+     "RG's permittivity equals the floored C only at gamma = Q = 1/2 with the knee x2", True),
+    (r"galaxy disc sits ~10&sup3; below", "2026-12-04",
+     "at the archive knee a typical disc point is ~10x below the knee; some bright centres cross it", True),
+    (r"3 against the framework&apos;s own content on data", "2026-12-04",
+     "by kind: 2 refute framework content, 1 (gamma = 2 pin) disfavours it at ~2 sigma", True),
+    (r"(—|&mdash;) a citable no-go</h2>", "2026-12-04",
+     "For Researchers #2 is a worked instance of Collins et al. 2004 / Polchinski 2011", True),
+    (r"could favour a variant reading", "2026-12-04",
+     "Dark Energy: no win branch at DR3 (freezing is fit equally by 2002 constant-w Cardassian)", True),
+    (r"never more than its ceiling allows\.", "2026-12-04",
+     "plotter twin pair: violet stays well short of UGC 128 (about 60% of observed speed at the edge)", True),
     # Added 2026-12-03 (visitor Passes 3-4: canonical page contradicted itself on 1/Omega_b; gamma = 2 pin grouped with refutations).
     (r"carry that kill instead", "2026-12-03",
      "1/Omega_b = 20.3 is open (Draco 1.5-4.3 sigma at M/L = 4; dSph exclusion withdrawn 2026-11-19)", True),

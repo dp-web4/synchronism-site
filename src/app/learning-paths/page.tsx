@@ -115,7 +115,7 @@ export default function LearningPaths() {
         <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>,{' '}
         <Link href="/born-rule" style={{ color: 'var(--color-accent-blue)' }}>Born Rule</Link>,{' '}
         <Link href="/compression-action" style={{ color: 'var(--color-accent-blue)' }}>Compression Action</Link> and{' '}
-        <Link href="/cdm-discrimination" style={{ color: 'var(--color-accent-blue)' }}>CDM Discrimination</Link> &mdash;
+        <Link href="/dark-energy" style={{ color: 'var(--color-accent-blue)' }}>Dark Energy &amp; DESI</Link> &mdash;
         and the topic tracks reach 14 the difficulty paths don&apos;t. <strong>Advanced is the only path that
         covers the derivation chain</strong>; topic tracks are entry points, not complete coverage. Separately,{' '}
         {pathsWithTools.length === 0 ? `none of the ${learningPaths.length} paths` : `${pathsWithTools.length} of the ${learningPaths.length} paths (${pathsWithTools.map(p => p.name).join(', ')})`}{' '}

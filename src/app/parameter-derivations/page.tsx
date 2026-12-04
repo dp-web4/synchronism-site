@@ -362,8 +362,8 @@ export default function ParameterDerivations() {
               Classified as dimensional analysis / reparametrization on the honest assessment page.
             </p>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginTop: '0.5rem' }}>
-              <strong>The epoch fork is closed; branch (A) is forced, and every high-z test of it so far is
-              non-discriminating (current state 2026-09-19).</strong>{' '}
+              <strong>The epoch fork: branch (A) follows if the emergent scale tracks H(z), and every high-z test of it so far is
+              non-discriminating (current state 2026-09-19; &ldquo;closed&rdquo;/&ldquo;forced&rdquo; softened 2026-12-04).</strong>{' '}
               a&#x2080;(z) = cH(z)/2&#x03C0; has been checked against direct RAR intercepts (estimator-dominated; the anchor does not enter the slope; below),
               high-z TFR zero points, and 41 published f<sub>DM</sub>(R<sub>e</sub>) values; the f<sub>DM</sub> route
               splits by fitting method (Price MCMC vs Genzel least squares), so the <em>level</em> is
@@ -392,7 +392,8 @@ export default function ParameterDerivations() {
               be fundamental, which is the MOND position this framework explicitly rejects elsewhere
               (a&#x2080; is described as an <em>emergent</em> scale on this page and on{' '}
               <Link href="/mond-unification" style={{ color: 'var(--color-accent-blue)' }}>Relation to MOND</Link>).
-              An emergent a&#x2080; tied to the coherence transition forces branch (A): a&#x2080;(z) = cH(z)/2&#x03C0;.
+              An emergent a&#x2080; tied to H gives branch (A): a&#x2080;(z) = cH(z)/2&#x03C0;. Tied to &Lambda; instead (the face discussed below), it is constant, n&nbsp;=&nbsp;0,
+              which is branch (B) without a fundamental a&#x2080;. The framework has not said which; that is one of the project lead&apos;s open decisions.
             </p>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginTop: '0.5rem' }}>
               <strong>Branch (A), tested against direct RAR data:</strong> Ciocan et al. 2026

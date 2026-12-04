@@ -140,7 +140,10 @@ export default function TestCatalog() {
           <strong style={{ color: '#f59e0b' }}>Discrimination status:</strong>{' '}
           Of the 24 registry tests (TEST-01 to TEST-24), <strong>0 selected Synchronism over MOND+EFE+&Lambda;CDM (MOND with its external field effect, plus the standard &Lambda;-cold-dark-matter cosmology), and none still unrun can
           select the framework as postulated</strong>. The 2 added later do not change that: TEST-25&apos;s Cassini failure is shared with MOND&apos;s simple &mu;, and TEST-26 has no framework-specific outcome (its kill is shared with &Lambda;CDM, its win with wCDM).{' '}
-          <strong>2 executed tests did discriminate, and both selected MOND</strong> (TEST-09, BTFR slope: the prediction sits 3.3σ from the data: (3.753 − 3.347)/√(0.10² + 0.07²) = 3.3, with the observed slope&apos;s ±0.10 and the predicted slope&apos;s ±0.07 (both bootstrap 1σ, N = 123) combined in quadrature; dividing by the observed error alone gives ~4σ; TEST-10, dwarf DM fractions). &ldquo;Selected MOND&rdquo; means the MOND class with an unbounded boost; the particular simple &mu; that the free-&gamma; fit lands on is itself excluded by Cassini (TEST-25), so only MOND with a sharper return survives both. TEST-10 exceeds every candidate ceiling under its registered rule, which is a face-value count with no significance term (<Link href="/honest-assessment#test10-one-statement" style={{ color: 'var(--color-accent-blue)' }}>TEST-10 in one statement</Link>). TEST-09&apos;s kill is convention-dependent: it fired at
+          <strong>2 executed tests did discriminate, and both selected MOND</strong> (TEST-09, BTFR slope; TEST-10, dwarf DM fractions).
+          <details style={{ marginTop: '0.5rem' }}>
+          <summary style={{ cursor: 'pointer' }}>Details</summary>
+          TEST-09: the prediction sits 3.3σ from the data: (3.753 − 3.347)/√(0.10² + 0.07²) = 3.3, with the observed slope&apos;s ±0.10 and the predicted slope&apos;s ±0.07 (both bootstrap 1σ, N = 123) combined in quadrature; dividing by the observed error alone gives ~4σ. &ldquo;Selected MOND&rdquo; means the MOND class with an unbounded boost; the particular simple &mu; that the free-&gamma; fit lands on is itself excluded by Cassini (TEST-25), so only MOND with a sharper return survives both. TEST-10 exceeds every candidate ceiling under its registered rule, which is a face-value count with no significance term (<Link href="/honest-assessment#test10-one-statement" style={{ color: 'var(--color-accent-blue)' }}>TEST-10 in one statement</Link>). TEST-09&apos;s kill is convention-dependent: it fired at
           B<sub>max</sub> = 1/&Omega;<sub>m</sub> (n = 3.35, |&Delta;n| = 0.41 &gt; 0.3) but the 2026-09-18 ceiling sweep finds
           it does not fire at (&Omega;<sub>m</sub>&minus;&Omega;<sub>b</sub>)/&Omega;<sub>b</sub> (|&Delta;n| = 0.297, strict
           &gt; 0.3) or &Omega;<sub>m</sub>/&Omega;<sub>b</sub> (0.26), so it does not survive its own pre-fixed rule; the
@@ -157,7 +160,8 @@ export default function TestCatalog() {
           scale-universal tanh-log QUMOND realization (published for the RAR-preferred interpolating functions: 1.9&ndash;15σ by mass model, 8.7σ fiducial;
           this site&apos;s calibrated run for the compander gives 13.8σ fiducial, and 7σ at γ = 2 even with bulges removed and M/L free).
           It is booked as inherited from MOND: on the same calibrated instrument MOND&apos;s own RAR fit fails at 13.3σ.
-          See Tier 1 for the full statement.{' '}
+          See Tier 1 for the full statement.
+          </details>
           <Link href="/tier-1-existing" style={{ color: '#f59e0b' }}>
             See Tier 1 for per-test verdicts →
           </Link>

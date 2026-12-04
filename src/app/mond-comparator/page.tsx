@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import RelatedConcepts from '@/components/RelatedConcepts';
+import { GAMMA2_VERDICT_SHORT } from '@/lib/ledger';
 
 export default function MondComparator() {
   return (
@@ -64,7 +65,7 @@ export default function MondComparator() {
             <tbody>
               {[
                 ['a₀ origin', 'Empirical fit', 'Same coincidence restated (Reparametrization)'],
-                ['Galaxy rotation curves (RAR)', 'Good fit', 'Free γ lands on 0.489 ≈ ½, i.e. MOND\'s simple μ (Reparametrization). The framework\'s own γ = 2 loses by ΔBIC +184 (Υ frozen; +46 with Υ free per law) (Failed)'],
+                ['Galaxy rotation curves (RAR)', 'Good fit', `Free γ lands on 0.489 ≈ ½, i.e. MOND's simple μ (Reparametrization). The framework's own γ = 2 is ${GAMMA2_VERDICT_SHORT}`],
                 ['Stated variable', 'Acceleration', 'Local density ρ, but every quantitative galaxy fit used acceleration. Keyed on density, the best fit keeps only a weak response (γ → 0.046, boost ∝ ρ^−0.10, knee below every disc; that response is g_bar’s: at fixed g_bar, density adds nothing, partial slope +0.003, 95% CI −0.022 to +0.027) and loses by ΔBIC +2843'],
                 ['Boost at low acceleration', 'Unbounded', 'Capped at 1/Ω_m = 3.17 in one reading. Excluded by the SPARC BTFR slope for caps ≲ 5.3 (Failed; the headline kill depends on the cap convention)'],
                 ['RAR environment dependence', 'Via the external field effect', 'Predicted density dependence not seen: r² = 0.0001 vs a kill bar of 0.09 (Failed)'],
@@ -92,8 +93,8 @@ export default function MondComparator() {
             isn&apos;t. The density-keyed signal is too small for Gaia DR3, and the acceleration-keyed reading is MOND.
             The framework&apos;s two genuinely non-MOND features were the density keying and the bounded boost. The
             density keying fails on data (the environment test, and the locality argument on{' '}
-            <Link href="/key-claims">Key Claims</Link>). The bounded boost fails the BTFR slope for caps up to about
-            5.4. <strong>Open question:</strong> is there a version of C that differs from MOND anywhere data can reach
+            <Link href="/key-claims">Key Claims</Link>). The bounded boost fails the BTFR slope for caps
+            &#8818; 5.3. <strong>Open question:</strong> is there a version of C that differs from MOND anywhere data can reach
             and hasn&apos;t lost? If you can construct one, that is the most useful thing a reader could bring to this
             project. The scorecard is on <Link href="/honest-assessment">Honest Assessment</Link>.
           </p>

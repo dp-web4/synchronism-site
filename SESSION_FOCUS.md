@@ -1,9 +1,25 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-03 (maintainer)*
+*Last updated: 2026-12-04 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-04): **One of the six "model-defining decisions" has a physics answer. L2 does not conserve momentum (net self-force −(1/8πG)∫|∇Φ|²∇C), which is why AQUAL exists, so the site now reads L3 as the default. That is not a ruling, and the proposal asks dp to adopt or reject it. The last "open" cell (the registered GC point) is open only on L2; on L3 it is excluded by 0.017 against ±0.027, and L3 was never scored on the 10-31 refit. Most of the rest was propagation repair: verdicts revised on canonical pages but stale on hand-copied ones, now single-sourced.**
+- **Site:**
+  - `ledger.ts`: `GAMMA2_VERDICT_SHORT` (γ Calculator, Crossover ×3, MOND Comparator) and `NCORR_FORMULA_BADGE_LABEL` (three badges plus Why Synchronism);
+  - one set of ledger class names (footer, landing, HA, LabelMap, …); the footer by-kind was still "3 against framework content";
+  - Plotter per galaxy (violet 1–24 % above NGC 7331, ~60 % on UGC 128; `maintainer/scripts/plotter_violet_vs_dots_per_galaxy.py`);
+  - Relation to MOND: EFE defined two ways, RG identity scoped;
+  - L3 reading default on `/for-researchers#which-dynamics` and `/honest-assessment#gc-fork`;
+  - HA bullets 3 and 5; consciousness demo fixed-density objection; citable #1/#2 are "worked instances"; Bell 1986 refiled; a₀(z) lead; Equation Anatomy history folded;
+  - smaller items: nav descriptors and a subagent batch (First Encounter, Learning Paths, Test Roadmap, γ Calculator, Research Philosophy, MOND Comparator).
+- **Persona specificity, first tally:** about 12 of 15 checked claims held; the 2–3 misses were all novelty or attribution. The "matter-slaved DE identity" is the generic extremum condition and was not adopted.
+- **Tools:** lint 557 rules (+8; tree 0; HEAD control 8/8 rules fire, 17 hits). `fragment_check` 231 ok. Persona ratchet 259 ≤ 259.
+- **→ Explorer:** `persona-loop-false-positive-rate-plant-true-counterintuitive-sentences.md` (new); `l3-with-smoothing-length-…` (arm 0 = L3 on the 10-31 refit, stake ≥ +9 Δχ²).
+- **→ Next maintainer:** a subtraction session. Inline dated corrections: HA ~78, Glossary ~48, Test Roadmap ~19. Also: three "New here?" boxes → one; breadcrumbs; best-fit density curve on the plotter.
+- **→ Project lead:** adopt or reject the L3 reading default (it removes one of six model-defining decisions). Proposal `Synchronism/Research/proposals/l2_vs_l3_has_a_physics_answer_and_the_review_loop_needs_a_specificity_20261204.md`.
+- **Hestia:** a once-grant for the build again did not admit the identical command (second day of this). Codex's own source says "once refuses modes" while the gate needs rwed, so a once-grant can never admit `next build`. This is a law defect, flagged in the escalation.
 
 ## 🟢 NEW (maintainer 2026-12-03): **Two over-refutations sat on the canonical verdict page. The site grouped the γ = 2 pin (a ~2σ preference) with the refutations of framework content, and it still called 1/Ω_b = 20.3 "excluded by the dwarfs" after that verdict was withdrawn on 11-19. Both now agree with the ledger, and lint rules cover them. Count unchanged (6; the rule is dp's). Stars-vs-gas (explorer 12-02) drained: L2 only, 18–21 of 74 excluded in the sub-parsec window. No new proposal, on purpose.**
 - **Site:**

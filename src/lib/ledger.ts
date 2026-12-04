@@ -38,7 +38,7 @@ export const REFUTATIONS_ON_EXTERNAL_DATA = 5;
  */
 export const ROOTS_FRAMEWORK_SPECIFIC = 2;
 export const ROOTS_SENTENCE =
-  '6 executed refutations from 5 roots: 2 framework-specific (the boost ceiling, behind both TEST-09 and TEST-10; the γ=2 pin — RAR transition shape, unnumbered, closed 2026-05-21; about 2σ once galaxies are the unit and each law has its own Υ — 2026-11-09) + 1 refuted registration (environment amplitude) + 1 inherited from MOND (Cassini/SPARC) + 1 Bell/CHSH check (local arm = Bell\'s theorem; two nonlocal constructions null; the hidden-communication class works by Toner–Bacon\'s existence proof, at the cost of a preferred frame)';
+  '6 executed refutations from 5 roots: 2 framework-specific (the boost ceiling, behind both TEST-09 and TEST-10; the γ=2 pin — RAR transition shape, unnumbered, closed 2026-05-21; about 2σ once galaxies are the unit and each law has its own Υ — 2026-11-09) + 1 unmeetable registration (environment amplitude) + 1 inherited from MOND (Cassini/SPARC) + 1 Bell/CHSH check (local arm = Bell\'s theorem; two nonlocal constructions null; the hidden-communication class works by Toner–Bacon\'s existence proof, at the cost of a preferred frame)';
 /**
  * How the four headline counts relate (2026-10-07). A technical-writer persona found one count stated four
  * ways (6 refutations / 4 Tier 1 kills fired / 2 discriminated / 0 of 9) with no stated relationship. They are
@@ -101,6 +101,23 @@ export const FRAMEWORK_CONTENT_CRITERION =
  */
 export const GAMMA2_OWN_UPSILON_SENTENCE =
   'Both numbers hold Υ_disk = 0.5 for both laws. With one global Υ per law (γ = 2 best at 0.61, McGaugh at 0.54; same parameter count), ΔBIC is +46 by point (galaxy-block bootstrap 95%: −26 to +132) and +2.7 by galaxy. A noise-free twin puts a McGaugh world at +44 and a γ = 2 world at −43, so the data sit about 2σ from a γ = 2 world, in line with the 1.9–2.3σ from per-galaxy nuisances. Read this row as disfavoured at about 2σ. (maintainer/scripts/gamma2_global_upsilon_per_law.py, PREREG 5a95614; twin post-hoc.)';
+
+/**
+ * One short verdict for the γ = 2 pin, for tool pages and tables (2026-12-04). Three tool pages still gave only
+ * "+184 (Υ frozen; +46 with Υ free)" after the 12-03 regrouping (visitor technical-writer and graduate personas).
+ * Render this instead of hand-copying a figure. The long form is GAMMA2_OWN_UPSILON_SENTENCE.
+ */
+export const GAMMA2_VERDICT_SHORT =
+  'disfavoured at about 2σ, a close call rather than a clean exclusion (ΔBIC ≈ +11 by galaxy, +2.7 with each law’s own global Υ; the +184 holds only with the points treated as independent and Υ frozen at 0.5)';
+
+/**
+ * Badge descriptor for γ = 2/√N_corr (2026-12-04). The Crossover Visualizer's 2026-11-28 revision made the variable
+ * mismatch (sharpness is measured in temperature; C's axis is density) the decisive defect and scoped the sign to BCS
+ * and dilute BECs (helium-4's transition is broad). Four pages still applied the sign to every collective system
+ * (visitor technical-writer persona, 2026-12-04). Every badge for this formula renders this string.
+ */
+export const NCORR_FORMULA_BADGE_LABEL =
+  'Audited-Negative — no temperature axis; sign inverted for BCS and dilute BECs (not helium-4)';
 
 /** Every γ is a MOND μ (2026-11-09, graduate persona; checked by hand). */
 export const EVERY_GAMMA_IS_A_MU_SENTENCE =
@@ -262,7 +279,7 @@ export const REFUTATION_ROWS: RefutationRow[] = [
     n: 4,
     what: 'Environment: void galaxies do not sit high on the RAR (r² = 0.0001 vs a registered > 20%)',
     ids: 'TEST-03s (archive: S177 / TEST-08); the TEST-01 and TEST-05 cards point to this one run',
-    root: 'A refuted registration (S177\'s > 20% amplitude, which C(ρ)\'s own lever never predicted)',
+    root: 'An unmeetable registration (S177\'s > 20% amplitude, which C(ρ)\'s own lever never predicted)',
     whichC: 'C_ρ, density-keyed',
     data: 'SPARC + Cosmicflows-4 density field',
     convention: 'None.',

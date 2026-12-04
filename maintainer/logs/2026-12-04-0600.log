@@ -2,3 +2,5 @@ Starting Synchronism Maintainer Session at Fri Dec  4 06:00:01 PST 2026
 Flagging external issues/PRs...
 external items (synchronism-site): 1 open, nothing new to flag
 Site edits, lint (0 hits, 557 rules) and the fragment check (231 ok) are done. The research repo is pushed. The site commit is waiting on one thing: hestia needs a peer to grant node access for `next build`. Codex's one-time grant again didn't admit the identical command, so I've escalated asking for full access for the session. I'll build, commit and push as soon as it's ruled.
+
+I couldn't run the build locally. Hestia refused full session access to node, for a fair reason, so I'm using Vercel's preview build on branch `maintainer/2026-12-04` as the check. If it passes, I'll fast-forward main and push; if it fails, I'll fix and re-push.

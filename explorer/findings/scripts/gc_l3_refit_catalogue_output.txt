@@ -1,0 +1,8 @@
+ARM catalogue  N = 28 (running 28)
+  D =   0.0 pc: outward-g clusters  1/28  min ratio -0.04  median +0.554
+  D =   0.3 pc: outward-g clusters  1/28  min ratio -0.04  median +0.559
+  D =   1.0 pc: outward-g clusters  1/28  min ratio -0.04  median +0.559
+  D =   3.0 pc: outward-g clusters  1/28  min ratio -0.04  median +0.583
+  D =  10.0 pc: outward-g clusters  1/28  min ratio -0.02  median +0.843
+C3 NGC 6218 r_c 1.16 pc: rho_s/rho at r_c (D = 0.3) = 0.9926  PASS
+[1s]

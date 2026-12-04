@@ -1,0 +1,11 @@
+ModHubble (registered grids):  l3_0 - newton          +42.9 +/-   22.5  boot z +1.9  worse 22/28  sign-test p 1.9e-03 (~2.9 sigma 1-sided)  median +0.11
+ModHubble (wide grids):        l3_0 - newton          +35.6 +/-   20.8  boot z +1.7  worse 20/28  sign-test p 1.8e-02 (~2.1 sigma 1-sided)  median +0.14
+King (registered grids):       K_l3_0 - K_newton     +951.2 +/-  267.4  boot z +3.6  worse 27/28  sign-test p 1.1e-07 (~5.2 sigma 1-sided)  median +14.42
+King (wide grids):             K_l3_0 - K_newton     +585.1 +/-  142.4  boot z +4.1  worse 27/28  sign-test p 1.1e-07 (~5.2 sigma 1-sided)  median +11.09
+King (wide grids):             K_l2 - K_newton        -10.8 +/-    8.1  boot z -1.3  worse 9/28  sign-test p 9.8e-01 (~-2.1 sigma 1-sided)  median -0.02
+King, outward force clipped:   K_l3c_0 - K_newton    +978.3 +/-  280.8  boot z +3.5  worse 27/28  sign-test p 1.1e-07 (~5.2 sigma 1-sided)  median +14.03
+  newton_wide    sum chi2    237.5  median lrt +0.03  at lrt max (+1.0): 0  beta at +-0.6: 22
+  l3_0_wide      sum chi2    273.1  median lrt -0.02  at lrt max (+1.0): 0  beta at +-0.6: 22
+  K_newton_wide  sum chi2    281.4  median lrt +0.07  at lrt max (+1.0): 0  beta at +-0.6: 19
+  K_l2_wide      sum chi2    270.5  median lrt +0.07  at lrt max (+1.0): 0  beta at +-0.6: 18
+  K_l3_0_wide    sum chi2    866.5  median lrt +0.49  at lrt max (+1.0): 1  beta at +-0.6: 26

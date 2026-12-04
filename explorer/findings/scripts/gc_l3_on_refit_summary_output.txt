@@ -1,0 +1,120 @@
+Sum chi2 (data + r_t prior), 28 non-core-collapsed clusters
+  newton     272.49
+  l2         273.31
+  l3id       273.31
+  l3_0       315.42
+  l3_0.3     976.74
+  l3_1       885.88
+  l3_3       868.79
+  l3_10      814.65
+C1 Newton 272.5 / L2 273.3 reproduced (+-0.2): PASS
+C2 L3 with C'=0 equals L2 (|sum diff| < 0.2): PASS  (sum diff +0.000)
+
+Delta chi2 vs Newton (positive = worse than Newton), cluster bootstrap
+  l2       - newton     +0.81 +/-   2.81  z  +0.3   clusters worse 18/28
+  l3id     - newton     +0.81 +/-   2.81  z  +0.3   clusters worse 18/28
+  l3_0     - newton    +42.93 +/-  22.51  z  +1.9   clusters worse 22/28
+  l3_0.3   - newton   +704.25 +/- 210.34  z  +3.3   clusters worse 24/28
+  l3_1     - newton   +613.38 +/- 186.68  z  +3.3   clusters worse 25/28
+  l3_3     - newton   +596.29 +/- 181.45  z  +3.3   clusters worse 26/28
+  l3_10    - newton   +542.16 +/- 174.34  z  +3.1   clusters worse 26/28
+  l3_0     - l2        +42.12 +/-  23.42  z  +1.8   clusters worse 22/28
+
+Per-cluster chi2: newton, l2, l3_0  (d at best fit: newton / l3_0), best-fit min g/gs under L3 D=0
+  NGC 104     20.41   20.95   35.60   d +0.039 +0.081   lrt +0.06/-0.11  b +0.3/+0.3   min g/gs +1.00
+  NGC 288      4.22    4.40    5.57   d -0.073 -0.009   lrt +0.06/-0.02  b +0.3/+0.3   min g/gs +1.00
+  NGC 2808     8.67    8.69    8.95   d +0.011 +0.001   lrt +0.23/+0.14  b +0.3/+0.0   min g/gs +1.00
+  NGC 3201    15.06   13.29   32.42   d +0.141 +0.345   lrt +0.39/+0.48  b -0.3/+0.0   min g/gs +0.35
+  NGC 4833    15.77   15.77   15.81   d -0.025 -0.029   lrt -0.19/-0.19  b +0.3/+0.3   min g/gs +1.00
+  NGC 5024     3.91    4.01    2.19   d +0.008 +0.012   lrt -0.11/+0.23  b -0.3/-0.3   min g/gs +0.31
+  NGC 5139    23.86   23.78   23.96   d +0.026 -0.030   lrt -0.02/-0.02  b +0.3/+0.3   min g/gs +1.00
+  NGC 5272     1.24    3.37    4.88   d -0.049 +0.231   lrt +0.06/+0.31  b +0.3/+0.3   min g/gs +0.16
+  NGC 5634     6.91    6.50    9.37   d +0.215 +0.354   lrt +0.23/-0.02  b -0.3/-0.3   min g/gs +0.07
+  NGC 5897     1.76    1.75    1.74   d +0.306 +0.311   lrt -0.11/-0.11  b -0.3/+0.0   min g/gs +1.00
+  NGC 5927     2.15    2.14    2.56   d +0.050 -0.047   lrt -0.11/-0.11  b +0.3/+0.3   min g/gs +1.00
+  NGC 6101     7.65    7.65    7.65   d +0.062 +0.061   lrt -0.11/-0.11  b +0.0/+0.0   min g/gs +1.00
+  NGC 6121    10.01   10.04   11.70   d -0.028 +0.009   lrt -0.11/-0.19  b +0.0/+0.3   min g/gs +1.00
+  NGC 6205     4.69    4.74    5.91   d -0.034 +0.007   lrt -0.02/-0.11  b +0.3/+0.0   min g/gs +1.00
+  NGC 6218     8.24    8.23    8.05   d +0.156 +0.147   lrt -0.19/-0.19  b -0.3/-0.3   min g/gs +1.00
+  NGC 6254     3.41    3.44    4.08   d -0.027 +0.060   lrt -0.02/-0.11  b +0.3/+0.3   min g/gs +1.00
+  NGC 6304     4.03    4.02    3.95   d +0.037 +0.017   lrt -0.02/-0.02  b +0.0/+0.0   min g/gs +1.00
+  NGC 6362     4.41    4.42    4.69   d +0.091 +0.088   lrt -0.02/-0.11  b +0.3/+0.0   min g/gs +1.00
+  NGC 6366     2.40    2.40    2.40   d +0.016 +0.014   lrt +0.06/+0.06  b -0.3/-0.3   min g/gs +1.00
+  NGC 6401     2.50    2.51    2.57   d -0.065 -0.069   lrt -0.19/-0.19  b +0.3/+0.3   min g/gs +1.00
+  NGC 6402     1.17    1.17    1.18   d +0.013 +0.009   lrt +0.14/+0.14  b +0.0/+0.0   min g/gs +1.00
+  NGC 6440    85.20   85.20   85.20   d +0.285 +0.285   lrt -0.19/-0.19  b -0.3/-0.3   min g/gs +1.00
+  NGC 6637     4.64    4.65    4.99   d -0.163 -0.021   lrt +0.14/-0.19  b -0.3/+0.3   min g/gs +1.00
+  NGC 6652     4.79    4.77    4.34   d +0.318 +0.281   lrt +0.06/+0.06  b -0.3/-0.3   min g/gs +1.00
+  NGC 6656     4.00    4.00    4.16   d +0.014 -0.004   lrt -0.02/-0.02  b +0.3/+0.3   min g/gs +1.00
+  NGC 6779     7.38    7.38    7.44   d -0.079 -0.086   lrt -0.19/-0.19  b +0.3/+0.3   min g/gs +1.00
+  NGC 6809     1.24    1.24    1.16   d -0.004 +0.035   lrt +0.14/+0.14  b -0.3/+0.3   min g/gs +1.00
+  NGC 6934    12.77   12.76   12.88   d +0.212 +0.150   lrt -0.19/-0.19  b -0.3/-0.3   min g/gs +1.00
+
+Outward-g clusters, catalogue models at the registered knee: {'0.0': 1, '0.3': 1, '1.0': 1, '3.0': 1, '10.0': 1}
+Outward-g clusters at each arm's best fit: {'l3_0': 0, 'l3_0.3': 1, 'l3_1': 1, 'l3_3': 1, 'l3_10': 0}
+
+Predictions
+P1 dchi2(L3 D=0 - Newton) >= +9: +42.9  HELD
+P2 z >= 3: +1.9  FAILED
+P3 >= 3 outward-g clusters at L3 D=0 best fit: 0  FAILED
+P4 some D <= 10 with z < 2 and 0 outward-g (catalogue): []  FAILED
+P5 outward-g count non-increasing in D: [1, 1, 1, 1, 1]  HELD
+
+DECISION (pre-fixed)
+  arm 0: not excluded under the action on the refit
+  D grid: no D <= 10 pc rescues it
+
+==========================================================================================
+POST HOC: King (1962) smooth-edge mass model, same refit
+==========================================================================================
+  K_newton   sum chi2   285.29
+  K_l2       sum chi2   278.05
+  K_l3id     sum chi2   278.05
+  K_l3_0     sum chi2  1236.49
+  K_l3_0.3   sum chi2  1236.57
+  K_l3_1     sum chi2  1235.70
+  K_l3_3     sum chi2  1228.29
+  K_l3_10    sum chi2  1121.51
+C2K L3 C'=0 equals L2 under King: sum diff +0.000
+C4 |sum chi2 (D=0.3) - (D=0)| < 5 under King: 0.09  PASS
+King vs ModHubble, Newton: 285.3 vs 272.5
+  K_l2       - K_newton     -7.24 +/-    8.12  z  -0.9  clusters worse 13/28  outward-g at best fit 0
+  K_l3id     - K_newton     -7.24 +/-    8.12  z  -0.9  clusters worse 13/28  outward-g at best fit 0
+  K_l3_0     - K_newton   +951.20 +/-  267.35  z  +3.6  clusters worse 27/28  outward-g at best fit 27
+  K_l3_0.3   - K_newton   +951.28 +/-  267.30  z  +3.6  clusters worse 27/28  outward-g at best fit 27
+  K_l3_1     - K_newton   +950.41 +/-  267.11  z  +3.6  clusters worse 27/28  outward-g at best fit 26
+  K_l3_3     - K_newton   +943.01 +/-  265.66  z  +3.5  clusters worse 27/28  outward-g at best fit 25
+  K_l3_10    - K_newton   +836.22 +/-  250.05  z  +3.3  clusters worse 26/28  outward-g at best fit 17
+  K_l3_0 drop worst (NGC 5139, +197.5): +753.7; median per-cluster +14.42
+  per cluster (K_newton, K_l2, K_l3_0, lrt/beta/lf at K_l3_0, min g/gs):
+    NGC 104     20.67   22.76   213.80   lrt +0.48 b +0.3 lf -0.22  min g/gs -0.71
+    NGC 288      3.47    2.97    10.22   lrt +0.23 b +0.3 lf -0.23  min g/gs -0.32
+    NGC 2808     8.03    8.41   111.76   lrt +0.48 b +0.3 lf -0.22  min g/gs -3.08
+    NGC 3201    20.40   13.06    96.89   lrt +0.48 b -0.3 lf -0.41  min g/gs -0.02
+    NGC 4833    14.34   14.35    27.81   lrt +0.39 b -0.3 lf +0.03  min g/gs -0.97
+    NGC 5024     4.48    4.27     8.76   lrt +0.48 b -0.3 lf -0.24  min g/gs +0.13
+    NGC 5139    20.08   18.45   217.59   lrt +0.48 b +0.3 lf -0.11  min g/gs -0.62
+    NGC 5272     1.08    2.72    16.45   lrt +0.48 b +0.3 lf -0.22  min g/gs -0.07
+    NGC 5634     7.58    6.65    17.53   lrt +0.48 b +0.3 lf -0.01  min g/gs -0.22
+    NGC 5897     1.96    1.76    10.34   lrt +0.31 b +0.3 lf -0.24  min g/gs -0.09
+    NGC 5927     1.01    1.15    30.29   lrt +0.48 b +0.3 lf -0.08  min g/gs -0.43
+    NGC 6101     7.15    7.16     8.63   lrt +0.06 b +0.3 lf -0.19  min g/gs -17.35
+    NGC 6121    10.54    9.87    35.63   lrt +0.48 b -0.3 lf -0.03  min g/gs -0.71
+    NGC 6205     2.56    2.19    54.54   lrt +0.48 b +0.3 lf -0.08  min g/gs -0.46
+    NGC 6218     8.89    9.07    35.17   lrt +0.48 b +0.3 lf -0.02  min g/gs -0.60
+    NGC 6254     3.26    2.85    43.02   lrt +0.48 b +0.3 lf -0.14  min g/gs -0.87
+    NGC 6304     4.55    4.53     5.03   lrt +0.14 b -0.3 lf -0.07  min g/gs -9.37
+    NGC 6362     4.98    5.08    15.58   lrt +0.31 b +0.3 lf -0.07  min g/gs -0.71
+    NGC 6366     4.40    4.29     7.33   lrt +0.39 b +0.3 lf -0.17  min g/gs -4.25
+    NGC 6401     0.68    0.68     4.15   lrt +0.31 b -0.3 lf -0.00  min g/gs -2.40
+    NGC 6402     1.85    1.75    23.34   lrt +0.48 b -0.3 lf -0.09  min g/gs -7.85
+    NGC 6440    96.98   97.00   132.33   lrt +0.48 b -0.3 lf +0.15  min g/gs -45.07
+    NGC 6637     2.97    3.00     7.73   lrt +0.14 b -0.3 lf -0.07  min g/gs -20.81
+    NGC 6652     6.03    5.97     2.74   lrt -0.02 b +0.3 lf -0.08  min g/gs -31.93
+    NGC 6656     4.34    4.50    44.27   lrt +0.48 b +0.3 lf -0.09  min g/gs -1.55
+    NGC 6779     6.12    6.10    11.88   lrt +0.31 b -0.3 lf -0.04  min g/gs -1.51
+    NGC 6809     2.95    2.48     9.12   lrt +0.48 b +0.3 lf -0.05  min g/gs -1.06
+    NGC 6934    13.97   14.98    34.56   lrt +0.48 b +0.3 lf +0.05  min g/gs -0.66
+K1 z >= 2: +3.6 HELD;  K2 z >= 3: HELD
+K3 no D <= 10 gives z < 2: none  HELD
+POST-HOC VERDICT (smooth edge): excluded

@@ -1,0 +1,31 @@
+ARM K_l3_10  N = 28 (running 28)
+  [1/28] NGC 104   chi2  195.44 lrt +0.48 b +0.3 lf -0.21  min g/gs -0.66
+  [2/28] NGC 288   chi2    8.83 lrt +0.06 b +0.3 lf -0.27  min g/gs -0.41
+  [3/28] NGC 2808  chi2   95.07 lrt +0.06 b +0.3 lf -0.60  min g/gs +1.00
+  [4/28] NGC 3201  chi2   78.23 lrt +0.48 b -0.3 lf -0.36  min g/gs +0.03
+  [5/28] NGC 4833  chi2   27.77 lrt +0.39 b -0.3 lf +0.03  min g/gs -0.84
+  [6/28] NGC 5024  chi2    7.06 lrt +0.48 b -0.3 lf -0.24  min g/gs +0.16
+  [7/28] NGC 5139  chi2  213.63 lrt +0.48 b +0.3 lf -0.11  min g/gs -0.60
+  [8/28] NGC 5272  chi2   14.97 lrt +0.48 b +0.3 lf -0.20  min g/gs -0.03
+  [9/28] NGC 5634  chi2   15.23 lrt +0.39 b +0.3 lf -0.02  min g/gs -0.24
+  [10/28] NGC 5897  chi2    5.82 lrt -0.11 b +0.3 lf -0.43  min g/gs +1.00
+  [11/28] NGC 5927  chi2   27.86 lrt +0.48 b +0.3 lf -0.08  min g/gs -0.37
+  [12/28] NGC 6101  chi2    8.38 lrt +0.06 b +0.3 lf -0.17  min g/gs +1.00
+  [13/28] NGC 6121  chi2   35.00 lrt +0.48 b -0.3 lf -0.03  min g/gs -0.53
+  [14/28] NGC 6205  chi2   51.26 lrt +0.48 b +0.3 lf -0.07  min g/gs -0.41
+  [15/28] NGC 6218  chi2   31.17 lrt +0.48 b +0.3 lf -0.01  min g/gs -0.47
+  [16/28] NGC 6254  chi2   37.52 lrt +0.48 b +0.3 lf -0.13  min g/gs -0.74
+  [17/28] NGC 6304  chi2    4.75 lrt -0.02 b -0.3 lf -0.16  min g/gs +1.00
+  [18/28] NGC 6362  chi2   13.86 lrt +0.31 b +0.3 lf -0.06  min g/gs -0.57
+  [19/28] NGC 6366  chi2    2.79 lrt -0.11 b -0.3 lf -0.36  min g/gs +1.00
+  [20/28] NGC 6401  chi2    4.20 lrt +0.31 b -0.3 lf -0.00  min g/gs -1.98
+  [21/28] NGC 6402  chi2   21.54 lrt +0.48 b +0.3 lf -0.08  min g/gs -3.32
+  [22/28] NGC 6440  chi2  131.78 lrt +0.48 b -0.3 lf +0.15  min g/gs +1.00
+  [23/28] NGC 6637  chi2    7.41 lrt +0.14 b -0.3 lf -0.07  min g/gs +1.00
+  [24/28] NGC 6652  chi2    3.20 lrt -0.11 b +0.3 lf -0.06  min g/gs +1.00
+  [25/28] NGC 6656  chi2   41.89 lrt +0.48 b +0.3 lf -0.09  min g/gs -1.43
+  [26/28] NGC 6779  chi2   11.90 lrt +0.31 b -0.3 lf -0.04  min g/gs -1.29
+  [27/28] NGC 6809  chi2    8.31 lrt +0.48 b +0.3 lf -0.04  min g/gs -0.92
+  [28/28] NGC 6934  chi2   16.62 lrt -0.30 b +0.3 lf -0.30  min g/gs +1.00
+  sum chi2 1121.51
+[25s]

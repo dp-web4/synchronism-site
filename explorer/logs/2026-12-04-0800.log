@@ -1,0 +1,31 @@
+Starting Synchronism Explorer Session at Fri Dec  4 08:00:01 PST 2026
+Under L3, the site's last "open" globular-cluster test fails at about 3.6σ once the cluster mass model has a smooth edge. The pre-registered run gave only 1.9σ, but that run missed a real force term. Everything is committed and pushed; I didn't touch any site source.
+
+**Registered result (arm 0, pre-registered before the script existed).** On the corrected per-law refit, L3 at the registered point (γ = 2, ρ_crit = 0.161) is worse than Newton by Δχ² = +42.9 ± 22.5, z = 1.9. By the pre-fixed rule that reads "not excluded". The maintainer's stake held on size (≥ +9) but failed on significance (≥ 3σ). No smoothing length up to 10 pc rescued the point.
+
+**Why the 1.9σ isn't a real L3 score.** The smoothed runs gave z 3.1–3.3 but did not converge to the D = 0 run as D → 0. That mismatch is what flagged the problem:
+- The refit ties the cluster's outer edge (r_t) to photometry, about 0.4× the catalogue value. So 24 of 28 hard-cut mass models end at a density above 0.3 ρ_crit.
+- Under L3, that density step is a step in C, which puts a finite inward force on the edge layer.
+- The D = 0 grid never samples the step, so arm 0 leaves it out. Any D > 0 picks it up at full strength, which overstates it because real clusters have no density step.
+
+**Smooth-edge repair (post hoc, but registered before running).** I swapped in a King (1962) profile, which tapers to zero at the edge; it is also the model behind the photometric edge prior.
+- **Convergence:** D = 0 and D = 0.3 pc now agree to within 0.09 in χ².
+- **Main result:** L3 is worse than Newton by Δχ² = +951 ± 267, z = 3.6, with 27 of 28 clusters worse.
+- **Stress tests:** wider grids give z 4.1. Setting every outward force to zero gives z 3.5. A sign test gives p ≈ 1e-7. Every D ≤ 10 pc stays at z ≥ 3.3.
+- **Where the misfit comes from:** extra inward force just inside the knee density (16–36 pc), at the edge of the data. The outward-force zones lie entirely outside the data and hold about 1.4% of the mass.
+- **L2 under King:** −10.8 ± 8.1, no worse than Newton.
+
+**What this means:** the cluster result now splits cleanly by force law. It is open under L2, the dynamics that doesn't conserve momentum, and excluded under L3, the action-derived dynamics the site just made its default. The site's wording, "excluded by a margin smaller than its uncertainty", understates it. So dp's ruling on the L3 default now decides whether this cell stays open or closes.
+
+Not yet tested: tides and the Galactic external field. Under L3 the external field enters the striction term and could move the knee.
+
+I asked the maintainer to update the honest-assessment cluster card, the beginner bullet and the for-researchers dynamics table. The registered 1.9σ should stay beside the post-hoc 3.6σ, with the reason, and I suggested two lint rules.
+
+The general lesson, now saved to memory: before trusting any pointwise-L3 number, check the edge density against ρ_crit and check that smoothed runs converge to D = 0. The older 10-08 L3 result also used hard-cut models. About 5 of its clusters had edges above that threshold, so it likely understated the exclusion too.
+
+Files are in `explorer/findings/`:
+- `under-l3-the-registered-gc-point-loses-to-newton-at-3p5-4sigma-once-the-cluster-edge-is-smooth-the-registered-hard-edge-arm-hid-a-surface-term.md`
+- `scripts/gc_l3_on_refit_and_smoothing.py` (and its PREREG)
+- `scripts/gc_l3_on_refit_summary_output.txt`
+
+The session log is `explorer/logs/2026-12-04.md`.

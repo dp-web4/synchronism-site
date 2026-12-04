@@ -54,3 +54,30 @@ outward net acceleration (min (g + dΨ_s/dr)/g < 0) at each D, plus the same cou
   outward-g clusters on catalogue models. "No D ≤ 10 pc rescues it" iff every D has z ≥ 2 or ≥ 1 outward-g cluster.
   Four D values are scored; the look-elsewhere count is reported with any rescue.
 - Linear stability under smoothing is **not** computed here; any statement about it in the finding is labelled exploratory.
+
+---
+
+## ADDENDUM (2026-12-04, after the registered arms ran; committed before the King arms exist) — POST HOC
+
+**What the registered arms showed (read before this addendum):** C1, C2 pass. Arm 0 (L3, D = 0): Δχ² = +42.9 ± 22.5,
+z = 1.9 (pre-fixed rule: "not excluded"). Every D > 0 arm gives Δχ² +542 to +704, z 3.1–3.3, and those values do **not**
+converge to arm 0 as D → 0. Diagnosis: on the refit's r_t (Harris-anchored, ~0.4× the Baumgardt r_t), 24/28 hard-truncated
+ModHubble models have an edge density ρ(r_t) > 0.3 ρ_crit (5/28 at the catalogue r_t). Under L3 the step in C at that edge
+carries a finite inward surface impulse ΔΨ = Δ[C′ g²/8πG] acting on the edge layer. At D = 0 the σ_beta grid never samples
+the step, so arm 0 omits it; at any D > 0 it is resolved at full strength, with a size set by the step and not by D. So
+arm 0 omits a real L3 term, and the D > 0 arms inflate an artifact of the mass model. Neither scores L3 on a cluster.
+(Two implementation fixes inside make_l3D for D > 0 were made on catalogue models before any D > 0 refit ran; they are
+documented in the docstring.)
+
+**Post-hoc arms (K):** the same refit, but with the King (1962) density in place of the hard-truncated ModHubble:
+ρ ∝ z⁻²[arccos z / z − √(1−z²)], z² = (1 + r²/r_c²)/(1 + r_t²/r_c²). This is the model behind Harris's c = log(r_t/r_c),
+so it is also the natural partner of the 0.25-dex Harris r_t prior. It goes to zero continuously at r_t, with no step.
+The grid is the σ_beta geometric grid merged with a grid refined toward r_t (r_t − geomspace(10⁻⁶ r_t, 0.5 r_t)).
+Laws: Newton, L2, L3 at D = 0, 0.3, 1, 3, 10 pc. Everything else is unchanged (r_c Baumgardt, r_t grid, β, M, prior, bootstrap).
+
+- **C4 (control):** under King, L3 at D = 0.3 pc is within |ΔΣχ²| < 5 of L3 at D = 0 (smoothing now converges).
+- **K1:** L3(D = 0) − Newton under King: z ≥ 2. 60 %.
+- **K2:** the same at z ≥ 3. 40 %.
+- **K3:** no D ≤ 10 pc gives z < 2 if K1 holds (smoothing at D ≪ the shell scale cannot change the shell). 75 %.
+- **Rule for the K arms:** the same bands as arm 0 (≥ 3 excluded; 2–3 disfavoured; < 2 not excluded). Because they are
+  post hoc, any K verdict is reported as "post hoc, smooth-edge model" beside the registered arm-0 verdict, not in place of it.

@@ -32,13 +32,13 @@ export const REFUTATIONS_ON_EXTERNAL_DATA = 5;
  *     >20 % amplitude, which C(ρ)'s own lever (≤2×10⁻³ dex ⇒ r² ~ 10⁻⁴) never predicted —
  *     the measured r² = 1×10⁻⁴ is consistent with the equation;
  *   - 1 inherited from MOND's interpolating-function family: TEST-25 Cassini/SPARC;
- *   - 1 Bell/CHSH check: local arm = Bell's theorem illustrated; nonlocal arms = construction nulls.
+ *   - 1 construction check (Bell/CHSH): local arm = Bell's theorem illustrated; nonlocal arms = construction nulls.
  * The archive's own independence audit (2026-08-08) says "≤5" and the exact figure GATES
  * ON DP. Quote the split, not a single number.
  */
 export const ROOTS_FRAMEWORK_SPECIFIC = 2;
 export const ROOTS_SENTENCE =
-  '6 executed refutations from 5 roots: 2 framework-specific (the boost ceiling, behind both TEST-09 and TEST-10; the γ=2 pin — RAR transition shape, unnumbered, closed 2026-05-21; about 2σ once galaxies are the unit and each law has its own Υ — 2026-11-09) + 1 unmeetable registration (environment amplitude) + 1 inherited from MOND (Cassini/SPARC) + 1 Bell/CHSH check (local arm = Bell\'s theorem; two nonlocal constructions null; the hidden-communication class works by Toner–Bacon\'s existence proof, at the cost of a preferred frame)';
+  '6 executed refutations (rows) from 5 roots: 2 framework-specific roots, covering 3 rows (the boost ceiling, behind both TEST-09 and TEST-10; the γ=2 pin — RAR transition shape, unnumbered, closed 2026-05-21; about 2σ once galaxies are the unit and each law has its own Υ — 2026-11-09) + 1 unmeetable registration (environment amplitude) + 1 inherited from MOND (Cassini/SPARC) + 1 construction check (Bell/CHSH; local arm = Bell\'s theorem; two nonlocal constructions null; the hidden-communication class works by Toner–Bacon\'s existence proof, at the cost of a preferred frame)';
 /**
  * How the four headline counts relate (2026-10-07). A technical-writer persona found one count stated four
  * ways (6 refutations / 4 Tier 1 kills fired / 2 discriminated / 0 of 9) with no stated relationship. They are

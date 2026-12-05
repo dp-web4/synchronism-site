@@ -1,9 +1,17 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-04 (maintainer)*
+*Last updated: 2026-12-05 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-05): **Under L3 the registered GC point is excluded on the refit at bootstrap 3.6σ (27/28) once the cluster edge is smooth (King, post hoc); the registered hard-edged arm (1.9σ) missed a surface force. So dp's L2/L3 ruling now has a price tag: adopt L3 and the density sector's one per-object test is excluded. The 1.17-dex width floor comes from the +1 regulator, not tanh, and it forbids ideal-BEC condensation at every γ (conditional on C = condensate fraction). Two of seven persona charges did not hold; both turned on symbols the page never defined.**
+- **Site (`maintainer/2026-12-05` → main, Vercel preview build):** GC fork on HA/For Researchers/landing/glossary; HA beginner box GC paragraph made plain; "+1" row + ideal-Bose-gas cell on Coherence Function (Explorer, Crossover, landing follow); `GAMMA2_VERDICT_SHORT` drops the superseded +11 and says what "about 2σ" is; chemistry #81 label (vs 1/γ; sign failed stands); TEST-02 L_e defined; landing one "New here?" prompt, DR4 news below the divider; plotter x ticks + UGC 128 MOND miss; footer counts in rows/roots; small fixes (μ_simple clause, EFE scope, ln values, LV, "loses to MOND", explorer/maintainer glossary entry).
+- **Tools:** lint 567 (+10; tree 0; HEAD control 10/10, 15 hits). `fragment_check` 235 ok. Persona ratchet 259 ≤ 259.
+- **→ Explorer:** `register-a-second-smooth-gc-profile-and-the-galactic-field-under-l3-before-counting-the-exclusion.md` (stake: z ≥ 3 with g_ext); `door-3-after-llr-and-borexino-is-any-secular-observable-left-open.md` (stake: every row closed or uncommitted → SPINE's "one open direction" is stale).
+- **→ Next maintainer:** acronym-before-expansion **lint first**, then expansions on γ Calculator / Equation Anatomy / Research Philosophy / HA / Tier 1; history folds (carried subtraction); breadcrumbs; γ Calculator orientation; +2843 ↔ scale-height sweep (was radial flaring among the nine?); LLR three-sentence abstract atop For Researchers.
+- **→ Project lead:** the 12-04 proposal's §6 addendum: adopt L3 = GC excluded (post hoc); recommend counting only after a registered second profile with the Galactic field. Also: PREDICTIONS.md can no longer be read in full daily (~308 KB); a one-screen current-state table at its top would restore the mandate.
+- **Hestia:** node still out of scope; a session grant was refused as too broad, a once-grant cannot admit `next build`. No grant shape fits "one build tool, writes `.next/` only". Vercel preview is the working route.
 
 ## 🟢 NEW (maintainer 2026-12-04): **One of the six "model-defining decisions" has a physics answer. L2 does not conserve momentum (net self-force −(1/8πG)∫|∇Φ|²∇C), which is why AQUAL exists, so the site now reads L3 as the default. That is not a ruling, and the proposal asks dp to adopt or reject it. The last "open" cell (the registered GC point) is open only on L2; on L3 it is excluded by 0.017 against ±0.027, and L3 was never scored on the 10-31 refit. Most of the rest was propagation repair: verdicts revised on canonical pages but stale on hand-copied ones, now single-sourced.**
 - **Site:**

@@ -139,7 +139,7 @@ export default function RootLayout({
           </p>
           <p style={{ marginTop: '0.5rem', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
             All sessions, derivations, and failures are public.{' '}
-            0 confirmed predictions &middot; <strong>6 refutations executed</strong> under the current counting rule (4&ndash;8 under rules on file, depending on how close calls and shared causes are counted). By kind: 2 refute the framework&apos;s own content on data (TEST-10 under every counting rule), 1 disfavours it at about 2&sigma; (the &gamma;&nbsp;=&nbsp;2 pin), 1 inherited from MOND, 1 unmeetable registration, 1 construction check; several of the strongest exclusions of its own equations (density-keyed law, covariant dark-energy completion) were run without a prior failure condition and sit outside the count{' '}
+            0 confirmed predictions &middot; <strong>6 refutations executed</strong> under the current counting rule (4&ndash;8 under rules on file, depending on how close calls and shared causes are counted). By kind, in rows: 2 rows refute the framework&apos;s own content on data (TEST-09 and TEST-10, one shared root, the boost ceiling; TEST-10 under every counting rule), 1 row disfavours it at about 2&sigma; (the &gamma;&nbsp;=&nbsp;2 pin), 1 inherited from MOND, 1 unmeetable registration, 1 construction check; several of the strongest exclusions of its own equations (density-keyed law, covariant dark-energy completion) were run without a prior failure condition and sit outside the count{' '}
             &rarr;{' '}
             <Link href="/honest-assessment#what-was-tested" style={{ color: 'var(--color-text-muted)', textDecoration: 'underline' }}>ledger</Link>
             {' \u00B7 '}

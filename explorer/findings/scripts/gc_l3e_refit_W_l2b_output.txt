@@ -1,0 +1,32 @@
+ARM W_l2b  N = 28 (running 28)
+  [1/28] NGC 104   chi2    37.65 lrt -0.02 b +0.3 lf +0.09
+  [2/28] NGC 288   chi2     3.19 lrt -0.02 b +0.3 lf +0.22
+  [3/28] NGC 2808  chi2    11.39 lrt +0.06 b -0.3 lf +0.11
+  [4/28] NGC 3201  chi2    17.34 lrt +0.48 b +0.3 lf -0.03
+  [5/28] NGC 4833  chi2    14.37 lrt +0.14 b -0.3 lf -0.06
+  [6/28] NGC 5024  chi2     2.20 lrt -0.11 b -0.3 lf -0.23
+  [7/28] NGC 5139  chi2    19.83 lrt +0.31 b +0.3 lf -0.02
+  [8/28] NGC 5272  chi2     4.60 lrt +0.06 b +0.3 lf -0.08
+  [9/28] NGC 5634  chi2     6.70 lrt -0.02 b -0.3 lf -0.12
+  [10/28] NGC 5897  chi2     2.34 lrt -0.11 b -0.3 lf -0.10  CLAMPED
+  [11/28] NGC 5927  chi2     1.25 lrt +0.06 b +0.3 lf +0.12
+  [12/28] NGC 6101  chi2     9.53 lrt +0.23 b -0.3 lf -0.13
+  [13/28] NGC 6121  chi2    13.79 lrt +0.23 b -0.3 lf -0.11
+  [14/28] NGC 6205  chi2     2.46 lrt -0.11 b +0.0 lf +0.09
+  [15/28] NGC 6218  chi2    12.81 lrt +0.31 b -0.3 lf -0.05
+  [16/28] NGC 6254  chi2     4.40 lrt +0.14 b +0.3 lf +0.03
+  [17/28] NGC 6304  chi2     6.15 lrt +0.31 b -0.3 lf -0.13
+  [18/28] NGC 6362  chi2     7.75 lrt +0.23 b -0.3 lf -0.08
+  [19/28] NGC 6366  chi2     9.09 lrt +0.48 b -0.3 lf -0.17
+  [20/28] NGC 6401  chi2     0.45 lrt -0.02 b -0.3 lf -0.13
+  [21/28] NGC 6402  chi2     2.83 lrt +0.23 b -0.3 lf -0.06
+  [22/28] NGC 6440  chi2   116.72 lrt +0.48 b -0.3 lf +0.07
+  [23/28] NGC 6637  chi2     2.26 lrt +0.14 b -0.3 lf -0.12
+  [24/28] NGC 6652  chi2     8.98 lrt +0.06 b -0.3 lf -0.07
+  [25/28] NGC 6656  chi2     7.29 lrt +0.39 b -0.3 lf -0.10
+  [26/28] NGC 6779  chi2     5.14 lrt -0.19 b -0.3 lf -0.01
+  [27/28] NGC 6809  chi2     5.06 lrt +0.48 b -0.3 lf -0.05
+  [28/28] NGC 6934  chi2    19.08 lrt +0.14 b +0.0 lf +0.04
+  sum chi2 354.68
+  Wilson W0 clamps: 774/10509 calls; best fits clamped 1/28
+[10s]

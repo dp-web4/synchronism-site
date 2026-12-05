@@ -1,0 +1,2 @@
+C3 l=1 solver: interior f/r 0.5825 vs 3e_out/(e_in+2e_out) 0.5798  PASS
+Wilson table: W0 0.20-8.87, r_t/r_c 6.76-2.19e+03, monotonic True

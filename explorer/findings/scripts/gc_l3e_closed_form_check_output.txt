@@ -1,0 +1,23 @@
+(A) NGC 288 catalogue Wilson model, g_ext 4.45 (km/s)^2/pc, K 182.9 Msun pc^-3 (km/s)^2
+   r/pc       rho dP code(unif) closed form  ratio dP refracted dsig2 refr
+   0.50       153        125.33      125.28  1.000        75.15       0.49
+   1.98       105        125.33      125.28  1.000        75.15       0.71
+   4.97      27.9        125.33      125.28  1.000        75.15       2.69
+  10.06      3.56        125.33      125.28  1.000        75.15      21.13
+  20.04     0.234        103.02      103.09  0.999        66.18     282.42
+  30.19    0.0329          7.46        7.42  1.005        12.41     376.94
+  39.90   0.00684          0.26        0.26  1.007         0.79     115.19
+
+(B) P6: g_e(Sun) 6.70 (km/s)^2/pc = 2.17e-10 m/s^2; K = 416 Msun pc^-3 (km/s)^2 = P/k 2.04e+06 K cm^-3; rho_c <-> n = 4.65 cm^-3
+  n_in   50 / n_out  0.5: C 1.000/0.453  bracket 0.674  dP/k uniform  1.37e+06  refraction-low (x(C_out/C_in)^2)  2.82e+05  vs CNM p/k 10^3.58 = 3802: x74-361
+  n_in   20 / n_out  0.5: C 0.998/0.453  bracket 0.667  dP/k uniform  1.36e+06  refraction-low (x(C_out/C_in)^2)   2.8e+05  vs CNM p/k 10^3.58 = 3802: x74-358
+  n_in   50 / n_out  0.2: C 1.000/0.373  bracket 0.683  dP/k uniform  1.39e+06  refraction-low (x(C_out/C_in)^2)  1.93e+05  vs CNM p/k 10^3.58 = 3802: x51-366
+  n_in   10 / n_out  1.0: C 0.986/0.569  bracket 0.589  dP/k uniform   1.2e+06  refraction-low (x(C_out/C_in)^2)     4e+05  vs CNM p/k 10^3.58 = 3802: x105-316
+  n_in    5 / n_out  0.5: C 0.930/0.453  bracket 0.467  dP/k uniform  9.51e+05  refraction-low (x(C_out/C_in)^2)  2.26e+05  vs CNM p/k 10^3.58 = 3802: x59-250
+
+(C) post hoc: WNM (n 0.5) -> CNM (n 50) at every archived knee; Sun, D = 0; CNM p/k 10^3.58
+  gamma 0.489 rho_c  0.1610 (n_c    4.65): bracket 0.478  dP/k  9.73e+05 (sphere  4.25e+05)  x   112-   256 CNM  well sqrt(2 dPsi)  38.9 km/s
+  gamma 2.000 rho_c  0.1610 (n_c    4.65): bracket 0.674  dP/k  1.37e+06 (sphere  6.98e+05)  x   184-   361 CNM  well sqrt(2 dPsi)  78.3 km/s
+  gamma 0.489 rho_c  1.2250 (n_c   35.39): bracket 0.114  dP/k  2.33e+05 (sphere  1.41e+05)  x    37-    61 CNM  well sqrt(2 dPsi)  12.1 km/s
+  gamma 2.000 rho_c 12.1200 (n_c  350.12): bracket 0.019  dP/k  3.89e+04 (sphere  2.77e+04)  x     7-    10 CNM  well sqrt(2 dPsi)   4.1 km/s
+  gamma 0.489 rho_c  0.0079 (n_c    0.23): bracket 0.489  dP/k  9.96e+05 (sphere  7.36e+05)  x   194-   262 CNM  well sqrt(2 dPsi)  90.2 km/s

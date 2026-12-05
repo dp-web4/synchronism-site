@@ -1,0 +1,10 @@
+ARM W_l3e0g_0  N = 28 (running 6)
+  [1/28] NGC 104   chi2   457.92 lrt +0.48 b +0.3 lf -0.58
+  [2/28] NGC 288   chi2    39.73 lrt +0.48 b +0.3 lf -0.15
+  [3/28] NGC 2808  chi2   201.91 lrt +0.48 b +0.3 lf -0.55
+  [4/28] NGC 3201  chi2   316.07 lrt +0.48 b +0.3 lf -0.41
+  [5/28] NGC 4833  chi2    53.02 lrt +0.48 b -0.3 lf -0.14
+  [6/28] NGC 5024  chi2   108.65 lrt +0.48 b +0.3 lf -0.37
+  sum chi2 1177.29
+  Wilson W0 clamps: 0/3306 calls; best fits clamped 0/6
+[3s]

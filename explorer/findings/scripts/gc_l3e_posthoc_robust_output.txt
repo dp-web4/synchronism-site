@@ -1,0 +1,6 @@
+W_l3e_0 min dchi2 219.9 top-cluster share 0.31 median ratio chi2 1379 p(28/28)=3.7e-09
+W_l3eb_0 min dchi2 51.3 top-cluster share 0.34 median ratio chi2 1287 p(28/28)=3.7e-09
+K_l3e_0 min dchi2 298.3 top-cluster share 0.19 median ratio chi2 1650 p(28/28)=3.7e-09
+W_l3_0 min dchi2 -4.5 top-cluster share 0.19 median ratio chi2 9 p(28/28)=3.7e-09
+W_l3e_0 bootstrap median dchi2 2.5pct 4923 min over boots 2529
+W_l3eb_0 bootstrap median dchi2 2.5pct 3648 min over boots 1546

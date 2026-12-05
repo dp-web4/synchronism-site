@@ -18,7 +18,7 @@ const steps = [
     The symbol γ (gamma) is a dial for how wide the switch is; the next section is about it, and you can read this one without it. ρ_crit is the reference density where the switch is partway on.
     What tanh does, in plain words: it is an S-shaped curve, like a dimmer switch — flat at first, then rising,
     then levelling off near 1. Feed it a small number and it outputs nearly 0; feed it a large number and it outputs nearly 1, with no abrupt jump.
-    What ln does, in plain words: it squashes huge ranges, so 10×, 100× and 1000× the reference density become evenly spaced steps (about 2.3, 4.6 and 6.9). That lets one dimmer switch cover densities that differ by many factors of ten.
+    What ln does, in plain words: it squashes huge ranges, so 10×, 100× and 1000× the reference density become evenly spaced steps (about 2.4, 4.6 and 6.9: ln of 11, 101 and 1001, because of the +1). That lets one dimmer switch cover densities that differ by many factors of ten.
     Out comes a number between 0 and 1. Zero means sparse and independent — few neighbors, each element acting on its own.
     One means dense and collective — everything interacting, behavior dominated by the crowd.
     Why a superconductor, everything marching in step, does not score high: C here depends only on how densely matter is packed, and a metal is no denser once it becomes superconducting. The quantum order that makes it special is something this formula cannot see. That mismatch with the marching-band picture is part of what went wrong.`,

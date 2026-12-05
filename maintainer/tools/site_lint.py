@@ -24,6 +24,25 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    # Added 2026-12-05 (explorer 12-04 GC refit under L3; visitor Passes 1-4: +1 regulator, chemistry label, small slips).
+    (r"margin smaller than its (statistical )?(error|uncertainty)", "2026-12-05",
+     "GC point under L3: excluded at bootstrap 3.6 sigma on the 10-31 refit with a smooth (King) edge, post hoc; 0.017 vs 0.027 was the retired statistic", True),
+    (r"excluded too, narrowly \(2026-10-08\)", "2026-12-05",
+     "GC point under L3: narrowly on the old statistic, ~3.6 sigma on the refit (smooth edge, post hoc)", True),
+    (r">tanh saturation<|row &ldquo;tanh saturation", "2026-12-05",
+     "the 1.17-dex width floor comes from the +1 in ln(1+x) (C -> tanh(gamma x) at large gamma), not from tanh", True),
+    (r"\(σ vs γ_phonon\)", "2026-12-05",
+     "chemistry #81: the -0.414 is sigma vs 1/gamma_phonon (vs gamma_phonon it is +0.403); sign failed stands", True),
+    (r"falsified placeholder", "2026-12-05",
+     "N_corr formula: audit verdict from a temperature-axis analogy, not a test on C's density axis"),
+    (r"an ideal gas has no phase transition|an ideal gas, which has no", "2026-12-05",
+     "an ideal Bose gas does transition (BEC, 0.95 dex, outside the family at every gamma): say 'ideal classical gas'", True),
+    (r"once x is read as g/a", "2026-12-05",
+     "C = x/(x+2) is mu_simple(g/a0) with g/a0 = x/2", True),
+    (r"density fit \(lost\)", "2026-12-05", "say what it lost to: 'loses to MOND'", True),
+    (r"about 2\.3, 4\.6 and 6\.9", "2026-12-05", "ln(1+x) at 10/100/1000 is 2.4, 4.6, 6.9", True),
+    (r"ΔBIC ≈ \+11 by galaxy, \+2\.7 with each law", "2026-12-05",
+     "gamma = 2 short verdict: own-Upsilon +46 by point / +2.7 by galaxy; frozen-Upsilon +11 is superseded", True),
     # Added 2026-12-04 (visitor Passes 2-4: verdict copies drifted from canonical pages; ledger class had four names).
     (r"[Ss]ign[ -][Ii]nverted for [Aa]ll [Cc]ollective [Ss]ystems", "2026-12-04",
      "N_corr formula: no temperature axis; sign inverted for BCS and dilute BECs, not helium-4 (render NCORR_FORMULA_BADGE_LABEL)", True),

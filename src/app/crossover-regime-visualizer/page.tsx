@@ -34,7 +34,7 @@ const regions = [
     range: [1.4, 4.0],
     systems: ['Ideal gases', 'Single atoms', 'Few-particle systems', 'Uncorrelated matter'],
     physics: 'Few correlated particles (small N_corr, large γ) — the single-particle / uncorrelated regime. Individual behavior dominates; rapid decoherence. γ = 2 (N_corr = 1) is the value the framework asserts for galaxies — but on the SPARC RAR ensemble γ = 2 is ' + GAMMA2_VERDICT_SHORT + '; the free fit gives γ ≈ 0.49, which back-implies N_corr ≈ 17 and contradicts the N_corr = 1 premise. The galaxy marker below is shown at the asserted value with that verdict flagged.',
-    realityCheck: 'Reality check: an ideal gas has no phase transition at all — yet the formula assigns it the sharpest curve on the map: maximal sharpness with nothing to be sharp about. And the galaxies the framework pins here at γ = 2 are disfavoured on SPARC data (ΔBIC = +184, Υ frozen; +46 with Υ free per law).',
+    realityCheck: 'Reality check: an ideal classical gas has no phase transition at all (an ideal Bose gas does: it condenses, sharply, which this family cannot draw at any γ) — yet the formula assigns it the sharpest curve on the map: maximal sharpness with nothing to be sharp about. And the galaxies the framework pins here at γ = 2 are disfavoured on SPARC data (ΔBIC = +184, Υ frozen; +46 with Υ free per law).',
   },
 ];
 
@@ -249,8 +249,10 @@ export default function PhaseBoundaryVisualizer() {
         />
         <p style={{ color: '#f87171', fontSize: '0.82rem', marginBottom: '0.5rem' }}>
           <strong>What to notice as you drag:</strong> BCS superconductors and BECs land at the far <em>flat</em> (left)
-          end &mdash; yet a BCS superconductor&apos;s real transition is among the sharpest in nature &mdash; while an ideal gas, which has no
-          phase transition at all, lands at the early-rise end (&#x03B3; = 2). That inversion is the lesson. (Until 2026-11-22 this said BECs and superfluids are among the sharpest too;
+          end &mdash; yet a BCS superconductor&apos;s real transition is among the sharpest in nature &mdash; while an ideal classical gas, which has no
+          phase transition at all, lands at the early-rise end (&#x03B3; = 2). (An ideal <em>Bose</em> gas does have one, sharp in density at fixed
+          temperature, 0.95 dex wide; no &#x03B3; in this family is that narrow: see{' '}
+          <a href="/coherence-function#what-the-template-forbids" style={{ color: 'var(--color-accent-blue)' }}>What the Template Forbids</a>.) That inversion is the lesson. (Until 2026-11-22 this said BECs and superfluids are among the sharpest too;
           a researcher simulated-visitor persona pointed out that helium-4&apos;s critical region is broad. The inversion holds for BCS.)
         </p>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.82rem', marginBottom: '1.5rem' }}>

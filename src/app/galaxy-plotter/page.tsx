@@ -320,9 +320,9 @@ export default function GalaxyPlotter() {
         </p>
         <details style={{ margin: '0.5rem 0 0' }}>
           <summary style={{ cursor: 'pointer' }}>Two things beginners ask (optional)</summary>
-        <p style={{ margin: '0.4rem 0 0' }}><strong>&ldquo;But First Encounter says the fitted &gamma; &asymp; 0.5 reproduces MOND?&rdquo;</strong> It does, and that is not a win. The fit that gives &gamma; &asymp; 0.5 feeds the equation acceleration, which is MOND&apos;s own input, instead of the density the framework names; with that swap the equation becomes MOND&apos;s formula and you get the green line back. That is why the site calls it a reparametrization. The violet line is the equation as written, keyed on density, and it fails. Why matching MOND still counts as <em>Failed</em>: fitting the same curves as an existing theory with a renamed formula adds nothing new. A match would only be news if the equation also predicted something MOND does not and that prediction held. Three such predictions were registered (a cap on how much gravity can be boosted, an effect of a galaxy&apos;s surroundings, and a density knee that grows with rotation speed), and each failed when tested. The surroundings effect was on the test list, though the equation itself turned out not to imply it.</p>
+        <p style={{ margin: '0.4rem 0 0' }}><strong>&ldquo;But First Encounter says the fitted &gamma; &asymp; 0.5 reproduces MOND?&rdquo;</strong> It does, and that is not a win. The fit that gives &gamma; &asymp; 0.5 feeds the equation acceleration, which is MOND&apos;s own input, instead of the density the framework names; with that swap the equation becomes MOND&apos;s formula and you get the green line back. That is why the site calls it a reparametrization. The violet line is the equation as written, keyed on density, and it fails. Why matching MOND still counts as <em>Failed</em>: fitting the same curves as an existing theory with a renamed formula adds nothing new. A match would only be news if the equation also predicted something MOND does not and that prediction held. Its two claims of its own (a cap on how much gravity can be boosted, and a switch keyed on density, registered with a knee that grows with rotation speed) failed when tested; a third registered test, an effect of a galaxy&apos;s surroundings, also failed, but the equation itself turned out not to imply it.</p>
         <p style={{ margin: '0.4rem 0 0' }}>
-          <strong>Green is MOND with nothing adjusted</strong> (stellar M/L 0.5, catalogue distance): misses of 10&ndash;15% at this setting are expected (a reader re-running this page&apos;s arrays found DDO 154, NGC 3198 and NGC 7331 running high by about that much), and the slider shows how much M/L moves it.{' '}
+          <strong>Green is MOND with nothing adjusted</strong> (stellar M/L 0.5, catalogue distance): misses of 10&ndash;15% at this setting are expected (a reader re-running this page&apos;s arrays found DDO 154, NGC 3198 and NGC 7331 running high by about that much). On UGC 128 the miss is in shape, not level: green runs about 19% low at 6&ndash;9&nbsp;kpc and 5&ndash;13% high beyond 26&nbsp;kpc (fixed distance and inclination; published fits that float them do better; added 2026-12-05, reproduced from the shipped arrays). The slider shows how much M/L moves it.{' '}
           <strong>&ldquo;So is MOND right?&rdquo;</strong> Green matching these galaxies does not make MOND right everywhere: further down, the same MOND formula fails a Solar-System test
           (the Cassini spacecraft&apos;s tracking), and MOND has other open problems. Most physicists prefer dark matter; MOND is a minority position that fits galaxy rotation well and struggles elsewhere. The point here is only that the violet curve does not match.
         </p>
@@ -932,6 +932,20 @@ export default function GalaxyPlotter() {
                 </g>
               );
             })}
+
+            {/* x ticks (kpc). Added 2026-12-05: only the y axis had numbers, so a reader could not tell how far out the dots are
+                or compare galaxies (visitor enthusiast persona). Step chosen so there are at most ~7 ticks. */}
+            {(() => {
+              const step = [0.5, 1, 2, 5, 10, 20, 50].find(s => xMax / s <= 7) ?? 100;
+              const ticks: number[] = [];
+              for (let r = 0; r <= xMax + 1e-9; r += step) ticks.push(Number(r.toFixed(2)));
+              return ticks.map(r => (
+                <g key={`xt-${r}`}>
+                  <line x1={toX(r)} y1={pad.top + plotH} x2={toX(r)} y2={pad.top + plotH + 4} stroke="#6b7280" />
+                  <text x={toX(r)} y={pad.top + plotH + 16} textAnchor="middle" fill="#6b7280" fontSize="9">{r}</text>
+                </g>
+              ));
+            })()}
 
             {/* Axes */}
             <line x1={pad.left} y1={pad.top} x2={pad.left} y2={pad.top + plotH} stroke="#6b7280" />

@@ -92,7 +92,7 @@ export default function HonestAssessment() {
           <li><strong>Its two genuinely different claims both failed.</strong> (1) A ceiling on how much extra gravity a galaxy can get: the faintest galaxies need roughly twice that ceiling, even after allowing for measurement error. (2) A switch that turns on with local density instead of acceleration: the data reject it at every turn-on point tried.</li>
           <li><strong>&ldquo;Coherence&rdquo; here is <em>not</em> quantum coherence.</strong> It is a classical &ldquo;how much does the system act as one thing&rdquo; score. See{' '}
             <a href="#coherence-meaning" style={{ color: 'var(--color-accent-blue)' }}>the section on what the word means</a>.</li>
-          <li><strong>What survives is the record, not the physics:</strong> a public, reproducible account of how a theory kills itself honestly, a few negative results other theories can reuse, and one question still open, and only weakly: star clusters (globular clusters, dense balls of stars; <a href="#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>below</a>). Under the force law that follows from the framework&apos;s own equations, the cluster test rules out the framework&apos;s dial setting, though by a margin smaller than its uncertainty. It looks marginally consistent only under a second force law, and that law lets a lopsided body push itself along (it does not conserve momentum), which physics normally rejects; MOND was rebuilt in 1984 for exactly this reason. Since 2026-12-04 the site reads the first force law as the default; the project lead has not ruled. Cluster masses estimated without assuming Newton&apos;s gravity first would still be needed to call it closed. &ldquo;Untested&rdquo; on this page means nobody has looked yet; &ldquo;Failed&rdquo; means someone looked.</li>
+          <li><strong>What survives is the record, not the physics:</strong> a public, reproducible account of how a theory kills itself honestly, a few negative results other theories can reuse, and one test that is not settled: dense star clusters (globular clusters; <a href="#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>details below</a>). Under the version of the equations the site treats as the default, the clusters rule out the framework&apos;s setting; under an older version that physics normally rejects, they do not. Which version is the theory is still undecided. &ldquo;Untested&rdquo; on this page means nobody has looked yet; &ldquo;Failed&rdquo; means someone looked.</li>
         </ul>
         <p style={{ margin: '0.75rem 0 0', padding: '0.5rem 0.75rem', background: 'rgba(16,185,129,0.08)', borderRadius: '0.375rem', color: 'var(--color-text-secondary)' }}>
           <strong>On the Beginner Path? You&apos;re done.</strong> This box is the last stop: you now know what was proposed, how it
@@ -1125,8 +1125,12 @@ export default function HonestAssessment() {
             </div>
             <p style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', margin: '0.25rem 0 0.5rem' }}>
               <strong>Reading default (2026-12-04):</strong> L2 does not conserve momentum (an isolated lopsided body pushes itself), so the site
-              now treats the action-derived L3 as the candidate dynamics and L2 as a diagnostic. On that reading the registered point is excluded,
-              by a margin smaller than its statistical error. The project lead has not ruled; see{' '}
+              now treats the action-derived L3 as the candidate dynamics and L2 as a diagnostic. On that reading the registered point is excluded on
+              the 2026-10-31 data-facing refit: with a smooth-edged (King 1962) cluster profile, L3 fits worse than Newton by &Delta;&chi;&sup2; &asymp; +950 &plusmn; 270
+              (bootstrap 3.6&sigma;, 27 of 28 clusters worse, every smoothing length up to 10 pc; explorer 2026-12-04, <em>post hoc</em>: the smooth
+              profile was chosen after the registered hard-edged arm ran). The registered hard-edged arm gave 1.9&sigma;, but its clusters end at a
+              density step above the knee, and the surface force that step carries under L3 falls between grid points. Under L2 the point is as
+              good as Newton (&minus;7 &plusmn; 8). The project lead has not ruled; see{' '}
               <a href="/for-researchers#which-dynamics" style={{ color: 'var(--color-accent-blue)' }}>which dynamics</a>.
             </p>
             <PlainTerms>
@@ -1137,7 +1141,8 @@ export default function HonestAssessment() {
               used. If the setting resets inside each cluster &mdash; which the framework <em>had</em> predicted, seven
               months earlier, and nobody had run &mdash; the clusters are marginally consistent, but only if the density switch
               acts in the simple algebraic way (L2). Under the framework&apos;s own action (L3), which adds a force the simple
-              version leaves out, the registered setting is excluded too, narrowly (2026-10-08). The price of the L2 survival
+              version leaves out, the registered setting is excluded too: narrowly on the old statistic (2026-10-08), and at about 3.6σ on the
+              data-facing refit once the cluster edge is modelled smoothly (2026-12-04, post hoc). The price of the L2 survival
               is that &ldquo;one equation&rdquo; becomes two.
             </PlainTerms>
             <p style={{ color: 'var(--color-text-secondary)' }}>
@@ -1224,11 +1229,21 @@ export default function HonestAssessment() {
               controls: L2 reproduces the published γ&nbsp;=&nbsp;2 row on all 27 grid points; L3 with C′ forced to 0 equals L2): at the
               measured knee 0.161&nbsp;M<sub>☉</sub>/pc³ the residual moves from −0.111 (<em>marginal</em>) to <strong>−0.203 (<em>excluded</em>,
               bar 0.186)</strong>, and 5 of the 42 clusters have outward net gravity somewhere on their profile. The margin over the bar is
-              0.017, less than the ±0.027 statistical error, so this is excluded by the rule, not by a wide margin. Under the
+              0.017, less than the ±0.027 statistical error, so this is excluded by the rule, not by a wide margin (on the retired residual
+              statistic; for the refit see the next bullet). Under the
               pre-fixed decision rule the registered prediction <strong>survives under L2 only</strong>. One of the four registered predictions failed:
               L3 opens two &ldquo;ok&rdquo; knee bands at γ&nbsp;=&nbsp;2, ρ<sub>c</sub> ≤ 0.0125 and 4.8&ndash;7.7&nbsp;M<sub>☉</sub>/pc³. Neither is a knee any archive
               document names (post-hoc; the measured galaxy knee is 0.161).
               Script: <code style={{ fontSize: '0.75rem' }}>maintainer/scripts/gc_registered_gamma2_under_l3.py</code> (+ <code style={{ fontSize: '0.75rem' }}>_PREREG.md</code>, <code style={{ fontSize: '0.75rem' }}>_output.txt</code>).
+              <br />&bull; <strong>The registered row under L3 on the data-facing refit (explorer 2026-12-04; registered at site <code style={{ fontSize: '0.75rem' }}>4767883</code>,
+              addendum <code style={{ fontSize: '0.75rem' }}>0840bcf</code>).</strong> 28 clusters, r<sub>t</sub>, β and M free, 0.25-dex prior on the Harris tidal radius.
+              The registered arm (hard-edged ModHubble, D = 0): L3 &minus; Newton &Delta;&chi;&sup2; = +42.9 &plusmn; 22.5, bootstrap 1.9σ, &ldquo;not
+              excluded&rdquo; by the pre-fixed rule. That arm is not a valid L3 score: 24 of 28 model clusters end at a density above 0.3&nbsp;ρ<sub>c</sub>,
+              so C steps through its knee at the edge, and under L3 that step carries a surface force a D = 0 grid never samples (every D &gt; 0 arm
+              recovers it, z 3.1&ndash;3.3). With a King (1962) profile, which goes smoothly to zero at r<sub>t</sub> (added as a dated addendum before it ran,
+              so <em>post hoc</em>): &Delta;&chi;&sup2; = +951 &plusmn; 267, bootstrap 3.6σ, 27 of 28 clusters worse, D = 0 and D = 0.3&nbsp;pc agreeing to 0.09;
+              3.3&ndash;3.6σ for every D ≤ 10&nbsp;pc, 4.1σ on wider grids, 3.5σ with all outward forces clipped. L2 under the same King refit: &minus;7.2 &plusmn; 8.1.
+              Not modelled: tides and the Galactic field inside L3&apos;s |∇Φ|² term. Scripts: <code style={{ fontSize: '0.75rem' }}>explorer/findings/scripts/gc_l3_on_refit_*.py</code>.
               <br />&bull; <strong>So the fork is open only under L2, and L2 has costs of its own.</strong> L2 has no action, and it violates the
               third law for composite bodies. A compact body sits in its own high-C bubble, so under L2 a halo cluster feels about
               0.63&ndash;0.64 of the Galactic field a diffuse tracer feels at the window&apos;s edges. Halo-cluster and disc-giant
@@ -1328,7 +1343,7 @@ export default function HonestAssessment() {
               datasets are sending γ to the point where the framework has no content of its own 
               &mdash; the clusters exclude the density law at every placement the framework uses.
               If γ <em>resets per Markov blanket</em> (P611.2: N<sub>corr</sub> = 1 inside a resolved-member system, so γ = 2),
-              the clusters are marginally consistent at MOND-with-EFE&apos;s level under L2 (under the action, L3, excluded narrowly at the measured knee, 2026-10-08; see <a href="#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>the fork card</a>) &mdash; and the coherence function is not
+              the clusters are marginally consistent at MOND-with-EFE&apos;s level under L2 (under the action, L3, excluded at the measured knee: narrowly on the old statistic, 2026-10-08, and at about 3.6σ on the refit with a smooth cluster edge, 2026-12-04, post hoc; see <a href="#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>the fork card</a>) &mdash; and the coherence function is not
               one function. This is not an ad-hoc rescue: it was registered seven months before the test, on independent
               reasoning, and it makes a further prediction &mdash; <strong>γ = 2 for every resolved-member system</strong>{' '}
               and γ ≈ ½ for unresolved ones. That ladder is the first time the N<sub>corr</sub> machinery has done predictive

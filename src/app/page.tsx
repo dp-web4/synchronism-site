@@ -68,7 +68,6 @@ export default function Home() {
           (a marching band) for how much its parts act together, and that number is computed from how dense the system is. One dial, one
           equation, every scale.{' '}
           <strong>We proposed this. We tested it. It did not hold as stated. What follows is what we learned.</strong>{' '}
-          <Link href={learningPaths[0].steps[0].href} style={{ color: 'var(--color-accent-blue)', fontWeight: 600 }}>New here? Start here: {learningPaths[0].steps[0].title} ({learningPaths[0].steps[0].time}) &rarr;</Link>{' '}
           Read on to watch a big idea get tested in public and lose honestly: which parts turned out to be
           known physics renamed, which parts the data killed, and what that rules out for any theory of the same shape.{' '}
           <strong>This is an AI-run research notebook: the research, audits and computations are done by AI agents, with one
@@ -114,19 +113,12 @@ export default function Home() {
         </p>
         <p style={{ color: '#10b981', fontSize: '0.85rem', marginTop: '0.5rem' }}>
           <strong>New here?</strong> That is everything you need from this page. Press &ldquo;Start here&rdquo; now: the formulas, tables and
-          scoreboard below are for checking the work, and the Beginner Path explains the parts you need as you go.
+          scoreboard below are for checking the work, and the Beginner Path explains the parts you need as you go. If a word stops you,
+          the glossary has <Link href="/glossary#start-with-ten" style={{ color: '#10b981' }}>ten words to learn first</Link>.
+          {/* 2026-12-05 (casual persona): three separate "New here? Start here" prompts sat above the divider; this is now the only one
+              (the hero's inline link and the green box under the coherence note were removed; the box's glossary link moved here). */}
           {/* 2026-11-20: a casual simulated-visitor persona hit three C formulas, φ and the scoreboard before the stop sign further down. */}
         </p>
-        {/* 2026-12-03: the DR4 news line and the "family of versions" sentence moved here from above the Start-here buttons
-            (casual pass: ~1.5 screens of prose before the button; the DR4 paragraph "meant nothing" to a newcomer). */}
-        <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.5rem' }}>
-          <strong>News:</strong> a new star catalogue from the European Space Agency (<Link href="/wide-binaries#dr4-at-a-glance" style={{ color: 'var(--color-accent-blue)' }}>Gaia DR4, {DR4_STATUS}</Link>). It is a catalogue, not a result: nothing here changed on the day, and analyses of its widely separated star pairs will likely take months. Those can help settle a question about MOND, but no outcome can confirm anything new here (<a href="/for-researchers#can-only-lose" style={{ color: 'var(--color-accent-blue)' }}>why</a>); a reading key was written before the data, and <Link href="/wide-binaries#dr4-at-a-glance" style={{ color: 'var(--color-accent-blue)' }}>one box</Link> says what was released, what cannot be concluded, and where any outcome is posted.{' '}
-          <strong>Experts:</strong> &ldquo;the framework&rdquo; is still a family of versions, not one committed theory (<a href="#family-not-one-theory" style={{ color: 'var(--color-accent-blue)' }}>what that means</a>).
-        </p>
-        <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginTop: '0.35rem' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
-          <em>Corrected 2026-09-10:</em> the Beginner Path time read &ldquo;~30 min&rdquo; while step 5 was a ~18,000-word page (then; about 30,000 words today) &mdash; well over an hour on its own.
-        </details>
       </section>
 
       {/* Plain-language framing first */}
@@ -140,27 +132,22 @@ export default function Home() {
           Dense, tightly-coupled systems (inside a neutron star) land near 1.
           The equation below is how that number is computed.
         </p>
-        <p id="not-quantum-coherence" style={{ scrollMarginTop: '5rem', color: 'var(--color-text-secondary)', fontSize: '0.9rem', lineHeight: 1.6, margin: '0.75rem 0 0', padding: '0.5rem 0.75rem', background: 'rgba(56,189,248,0.06)', borderLeft: '2px solid rgba(56,189,248,0.4)', borderRadius: '0.25rem' }}>
+        <div id="not-quantum-coherence" style={{ scrollMarginTop: '5rem', color: 'var(--color-text-secondary)', fontSize: '0.9rem', lineHeight: 1.6, margin: '0.75rem 0 0', padding: '0.5rem 0.75rem', background: 'rgba(56,189,248,0.06)', borderLeft: '2px solid rgba(56,189,248,0.4)', borderRadius: '0.25rem' }}>
           <strong>Not the quantum coherence you&apos;ve heard of.</strong> If you know &ldquo;coherence&rdquo; from
           quantum physics (decoherence, Schr&ouml;dinger&apos;s cat), this C is a <em>different quantity</em>, not the
           same one and not its opposite: it measures how collectively a system&apos;s parts behave as density rises,
           while quantum coherence measures whether a system keeps a shared quantum phase. The two are separate
           axes, so a superconductor can be as quantum-coherent as matter gets and still score low C here (
-          <Link href="/coherence-explorer" style={{ color: 'var(--color-accent-blue)' }}>terminology note</Link>).{' '}
-          <strong>Why it scores low, in plain words:</strong> the formula γ&nbsp;=&nbsp;2/√N<sub>corr</sub> gives a system
+          <Link href="/coherence-explorer" style={{ color: 'var(--color-accent-blue)' }}>terminology note</Link>).
+          {/* 2026-12-05: folded; it put γ = 2/√N_corr in the beginner zone above the divider (casual persona). */}
+          <details style={{ marginTop: '0.35rem' }}><summary style={{ cursor: 'pointer' }}>Why a superconductor scores low here (uses the γ formula)</summary>
+          <strong>In plain words:</strong> the formula γ&nbsp;=&nbsp;2/√N<sub>corr</sub> gives a system
           with <em>more</em> parts moving together a <em>flatter</em> curve, so at any ordinary density it scores low. Real
           superconductors switch on sharply, in temperature. C(ρ) has no temperature in it, and a metal has the same electron density above and below its transition, so this formula cannot describe that transition at all. The low score comes only from a hand-assigned N<sub>corr</sub>, which has no measurement protocol. It is the
           framework&apos;s audited failure showing through, not a calculation about superconductors (
           <Link href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>γ Calculator</Link>).
-        </p>
-        {/* 2026-11-06 (casual simulated-visitor persona): the Where to Start cards sit below the hardest content; a beginner
-            pointer here, before the equation card and the refutation tallies. */}
-        <p style={{ margin: '0.75rem 0 0', padding: '0.5rem 0.75rem', background: 'rgba(16,185,129,0.08)', borderLeft: '3px solid #10b981', borderRadius: '0.25rem', fontSize: '0.92rem' }}>
-          <strong>New here?</strong> The next sections get technical fast.{' '}
-          <Link href={BEGINNER_STEPS[0].href} style={{ color: '#10b981' }}>Start with {BEGINNER_STEPS[0].title} ({BEGINNER_STEPS[0].time}) &rarr;</Link>{' '}
-          or jump to <a href="#where-to-start" style={{ color: '#10b981' }}>Where to Start</a>.
-          If a word stops you, the glossary has <Link href="/glossary#start-with-ten" style={{ color: '#10b981' }}>ten words to learn first</Link>.
-        </p>
+          </details>
+        </div>
       </section>
 
       {/* 2026-11-24: two green stop boxes were not enough (casual persona skimmed the ledger below); a real section break. */}
@@ -171,6 +158,18 @@ export default function Home() {
         The equation, the scoreboard, the counts and the tables. Nothing below is needed to follow the idea; a beginner loses nothing by pressing{' '}
         <Link href={BEGINNER_STEPS[0].href} style={{ color: '#10b981' }}>Start with {BEGINNER_STEPS[0].title}</Link> instead.
       </p>
+      <div style={{ marginBottom: '1rem' }}>
+        {/* 2026-12-03: the DR4 news line and the "family of versions" sentence moved below the Start-here buttons, and on 2026-12-05 below the divider
+            (casual pass: ~1.5 screens of prose before the button; the DR4 paragraph "meant nothing" to a newcomer). */}
+        <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.5rem' }}>
+          <strong>News:</strong> a new star catalogue from the European Space Agency (<Link href="/wide-binaries#dr4-at-a-glance" style={{ color: 'var(--color-accent-blue)' }}>Gaia DR4, {DR4_STATUS}</Link>). It is a catalogue, not a result: nothing here changed on the day, and analyses of its widely separated star pairs will likely take months. Those can help settle a question about MOND, but no outcome can confirm anything new here (<a href="/for-researchers#can-only-lose" style={{ color: 'var(--color-accent-blue)' }}>why</a>); a reading key was written before the data, and <Link href="/wide-binaries#dr4-at-a-glance" style={{ color: 'var(--color-accent-blue)' }}>one box</Link> says what was released, what cannot be concluded, and where any outcome is posted.{' '}
+          <strong>Experts:</strong> &ldquo;the framework&rdquo; is still a family of versions, not one committed theory (<a href="#family-not-one-theory" style={{ color: 'var(--color-accent-blue)' }}>what that means</a>).
+        </p>
+        <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginTop: '0.35rem' }}>
+          <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+          <em>Corrected 2026-09-10:</em> the Beginner Path time read &ldquo;~30 min&rdquo; while step 5 was a ~18,000-word page (then; about 30,000 words today) &mdash; well over an hour on its own.
+        </details>
+      </div>
 
       {/* The Equation */}
       <section className="card card-highlight" style={{ marginBottom: '3rem' }}>
@@ -208,7 +207,7 @@ export default function Home() {
         <div style={{ textAlign: 'center', color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
           <p style={{ marginBottom: '0.5rem' }}>
             <strong style={{ color: 'var(--color-accent-violet)' }}>C</strong> = coherence (0 = sparse/independent, 1 = dense/collective) &nbsp;
-            <strong style={{ color: 'var(--color-accent-violet)' }}>&#x03B3;</strong> = how wide the switch is and how early C leaves zero (small &#x03B3; stretches it over many decades; large &#x03B3; cannot squeeze it below about 1.17 decades, so no &#x03B3; gives a sharp switch; the proposed &#x03B3; = 2/&#x221A;N<sub>corr</sub> relation is sign-inverted vs. mean-field physics and audited-negative — see <a href="/gamma-calculator" style={{ color: 'var(--color-accent-violet)' }}>&#x03B3; Calculator</a>) &nbsp;
+            <strong style={{ color: 'var(--color-accent-violet)' }}>&#x03B3;</strong> = how wide the switch is and how early C leaves zero (small &#x03B3; stretches it over many decades; large &#x03B3; cannot squeeze it below about 1.17 decades, so no &#x03B3; gives a sharp switch, a floor set by the &ldquo;+1&rdquo; in the formula; the proposed &#x03B3; = 2/&#x221A;N<sub>corr</sub> relation is sign-inverted vs. mean-field physics and audited-negative — see <a href="/gamma-calculator" style={{ color: 'var(--color-accent-violet)' }}>&#x03B3; Calculator</a>) &nbsp;
             <strong style={{ color: 'var(--color-accent-violet)' }}>&#x03C1;<sub>crit</sub></strong> = the &ldquo;knee&rdquo;: a reference density, not a phase-transition point and not the midpoint (on a log axis the steepest point sits at 2&#x03C1;<sub>crit</sub> for &#x03B3; = &frac12;, where C = 0.50, and at about 0.42&#x03C1;<sub>crit</sub> for &#x03B3; = 2, where C &asymp; 0.60; at &#x03C1;<sub>crit</sub> itself the &#x03B3; = 2 curve is already at 0.88)
           </p>
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginBottom: '0.25rem' }}>
@@ -604,7 +603,7 @@ export default function Home() {
                 and its one registered per-object test, globular clusters at &gamma; = 2, came back a{' '}
                 <Link href="/honest-assessment#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>fork</Link>, not a kill. That fork is open
                 only under the algebraic reading (L2, no action). Under the framework&apos;s action (L3), the registered γ = 2 point at the measured
-                knee is excluded too (2026-10-08, pre-registered, by a margin smaller than its error). Which reading is the theory has not been decided.
+                knee is excluded too: at about 3.6σ on the data-facing refit with a smooth cluster edge (2026-12-04, post hoc; the registered hard-edged arm gave 1.9σ and missed an edge force). Which reading is the theory has not been decided.
                 <details style={{ marginTop: '0.4rem' }}>
                   <summary style={{ cursor: 'pointer' }}>Which object each refutation tested (realization, variable, wiring, root)</summary>
                   <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.8rem', marginTop: '0.4rem' }}>

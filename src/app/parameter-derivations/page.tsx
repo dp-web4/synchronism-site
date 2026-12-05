@@ -102,7 +102,7 @@ export default function ParameterDerivations() {
               the flattest possible curve. &ldquo;Underived ansatz&rdquo; understates the problem:
               the relation is anti-correlated with the physical intuition that motivates it.
               Any first-principles derivation must recover γ that <em>increases</em> with N<sub>corr</sub>{' '}
-              to match mean-field expectations — making the formula a falsified placeholder, not a gap to fill.
+              to match mean-field expectations. So the formula contradicts the mean-field intuition it borrows (an audit verdict built on a temperature-axis analogy; on C&apos;s own axis, density, see the ideal-Bose-gas row in <a href="/coherence-function#what-the-template-forbids" style={{ color: 'var(--color-accent-blue)' }}>What the Template Forbids</a>): a placeholder that failed audit, not a gap to fill. (Until 2026-12-05 this said &ldquo;falsified placeholder&rdquo;, which claimed more than an analogy can carry.)
             </p>
           </div>
 

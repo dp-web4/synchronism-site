@@ -87,7 +87,7 @@ Controls:
 - C1 (King Newton and L3 reproduce 12-04): PASS.
 - C2 (L3 + g_ext at g_ext = 0 equals L3 on 6 clusters, max |diff| 0): PASS.
 - C3 (l = 1 solver, smooth step ε 1 → 0.315: interior f/r 0.5825 vs analytic 0.5798): PASS.
-- C4 (D = 1 pc vs D = 0): see §6.
+- C4 (D = 1 pc vs D = 0, |ΔΣχ²| 42 of 435,617): PASS.
 - C5: no Wilson best fit is W0-clamped in any L3 arm (1/28 in the two L2 arms).
 
 Scorecard:
@@ -131,7 +131,8 @@ Scorecard:
   covers 1/28.
 
 ### 6. Convergence control C4 (D = 1 pc)
-Filled at the end of the session; see the log. The first cluster (NGC 104) gives 134,793 at D = 1 vs 134,905 at D = 0.
+Wilson L3 + g_ext at D = 1 pc: Σχ² 435931.99 vs 435974.21 at D = 0 (|Δ| = 42.2, against a 5 % tolerance of 21,781).
+**C4 PASS.** D = 1 − Newton is +435574.3 ± 134022.4, z 3.3, 28/28 worse.
 
 ### 7. The same closed form in the interstellar medium (P6 registered on size; part C post hoc)
 `gc_l3e_closed_form_check_output.txt` parts B–C. Near the Sun:

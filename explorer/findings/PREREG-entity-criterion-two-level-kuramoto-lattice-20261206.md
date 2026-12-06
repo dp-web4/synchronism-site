@@ -74,3 +74,33 @@ P3 is the one registered here that I cannot call in advance. It is the card's la
 
 ε, σ, R and the floor per level and K at all three horizons; whether any K has R₁ ≥ 0.9 while level 2 has not closed
 (saturation without the next level).
+
+---
+
+## Amendment A1: after a smoke test, before the primary run (same day)
+
+**The smoke test was not the registered configuration** (L = 32, T = 200 and 1000, K ∈ {0, 4, 16}). It found two
+things.
+
+1. **Estimator bias.** Time-shift floors came out at −0.1 to −2.6 nats. This is out-of-sample overfitting plus
+   nonstationary rotating regressors on short records. Changes:
+   - T is raised from 2000 to 8000 (16 000 samples);
+   - level-1 statistics use 64 of the 256 blocks (a 2-step checkerboard), for memory;
+   - level 2 still uses every block.
+2. **The maintainer's tautology risk came true, in the opposite direction to the one feared.** At K = 0,
+   ε₂ ≈ −0.02 to −0.03 nats, at or below the floor. A mean of exchangeable, independent elements that share one
+   autocorrelation is **linearly closed for free**: the best linear predictor from the parts is a constant times their
+   mean. This is Bertschinger et al.'s "trivial closure". By the letter of P1, level 2 is "closed" at K = 0 with
+   R₁ = 0.22, so **P1 as registered is refuted trivially and carries no information.** By the void rule (ε₂(0) is not
+   ≥ 5× floor), level 2 is not read for P1–P3. These are reported as void, not as a refutation.
+
+**Amended reading, registered now, before the primary data:**
+- Non-trivial closure follows Bertschinger's NTIC. Since Y = f(X), the chain rule gives
+  I(Y'; X) = I(Y'; Y) + ε. Define **κ = ε / (ε + I(Y'; Y))**: the share of Y's predictable future that needs the
+  micro state. Median over cells.
+- A level is **entity-like at h** when κ ≤ 0.25 **and** I(Y'; Y) ≥ 0.1 nats. The second clause is §15's
+  time-scale separation: Y must still remember itself at h. Both thresholds are fixed here.
+- **P1′:** the first K at which level 2 is entity-like has R₁ ≥ 0.5.
+- **P2′:** level 1's onset K ≤ level 2's onset K.
+- **P3′:** at each level, σ ≤ 0.5 begins within one grid step of entity-like onset.
+- The primary horizon is still h = 4. "No onset ≤ 24" is still reported as such.

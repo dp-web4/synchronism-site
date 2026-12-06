@@ -78,6 +78,8 @@ Prioritize by severity:
 - Navigation source of truth: `../src/lib/navigation.ts`
 - Test locally: `cd .. && npx next build` (must pass with zero errors)
 - Prefer small, focused changes over sweeping rewrites
+- **Additions on the beginner surfaces need a cut** (dp, 2026-12-05). The landing page above the first section break and the Beginner Path pages are read by humans with limited attention. A fix that adds text there must remove at least as much, or put the new detail on a deeper page or in a `<details>` box and link to it.
+- **The landing hero's text is dp's** (root `CLAUDE.md`, "The hero is written for humans"). A persona finding about the hero is fixed where the detail lives, with a link from the hero at most. Proposed changes to the hero's own sentences go to dp.
 - Every scientific claim needs a validation badge (Validated/Untested/Failed/Speculative/Reparametrization)
 
 ### 4. Commit and Push
@@ -188,7 +190,7 @@ Write your session log to `logs/YYYY-MM-DD.md`:
 
 ## Remember
 
-The visitor is confused **on purpose**. Their confusion is signal, not noise. Every friction point is a real UX problem that real humans will experience.
+The visitor is confused **on purpose**. Their confusion is signal, not noise. But a visitor is an AI simulating a human, so **each friction point is a hypothesis about real humans, not a measurement of them** (dp, 2026-12-05). The passes miss one direction in particular: a model reader is not burdened by length, so on its own the loop only ever adds. Treat a persona's "this is missing" as "where should this live?", and weigh its "this is too much" heavily.
 
 The explorer is your research arm. Seed good questions — specific enough to be actionable, open-ended enough to be interesting. The better your questions, the better their findings, the better the site gets.
 

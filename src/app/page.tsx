@@ -57,36 +57,34 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Hero */}
-      <section style={{ marginBottom: '3rem' }}>
-        <p className="eyebrow">An Open Research Notebook — Not a Theory of Everything</p>
+      {/* Hero (rewritten for human readers, dp 2026-12-05). dp: the earlier hero "grabs the visiting mind and
+          leads it to a destination, optimizing efficiency"; it "targets how AI think more than how humans do, and
+          can feel rough to many/most humans". It had grown by accretion: each simulated-visitor pass added the
+          caveat it missed, in the place readers look first. Keep this one short: the question, the story in
+          plain words, who did the work, where to go. Every detail it used to carry is further down the page
+          (scoreboard, #alive-or-dead, #bell-and-clock, #not-quantum-coherence); link to it, don't pull it back up. */}
+      <section style={{ marginBottom: '3rem', maxWidth: '68ch' }}>
+        <p className="eyebrow">An open research notebook, not a theory of everything</p>
         <h1 className="hero-title">
           How does coherence enable emergence across scales?
         </h1>
         <p className="hero-subtitle">
-          <strong>One attempted quantitative realization (audited below):</strong> every system, from an atom to a galaxy, gets one number between 0 (a crowd of strangers) and 1
-          (a marching band) for how much its parts act together, and that number is computed from how dense the system is. One proposed dial, one
-          proposed equation, every scale.{' '}
-          <strong>We proposed this. We tested it. It did not hold as stated. What follows is what we learned.</strong>{' '}
-          Read on to watch a big idea get tested in public and lose honestly: which parts turned out to be
-          known physics renamed, which parts the data killed, and what that rules out for any theory of the same shape.{' '}
-          <strong>This is an AI-run research notebook: the research, audits and computations are done by AI agents, with one
-          human, the project lead (&ldquo;dp&rdquo; throughout this site), setting direction and overseeing. No journal and no
-          outside physicist has reviewed it.</strong>{' '}<strong>&ldquo;Coherence&rdquo; here is a score for how collectively a system&apos;s parts act, computed from its density; it is not quantum coherence.</strong> (<a href="#not-quantum-coherence" style={{ color: 'var(--color-accent-blue)' }}>What it is instead</a>.){' '}
-          The bet: a single dial &mdash; how coherently a system&apos;s parts act together, computed from its
-          density &mdash; might explain what currently needs a separate patch at every scale (dark matter for
-          galaxies, wavefunction collapse for quantum measurement). That is what the equation tried to do.
-          Tested against real data, it has not won: the one galaxy test that could tell it apart from existing ideas collapsed it onto MOND
-          (Modified Newtonian Dynamics &mdash; a 40-year-old idea that gravity itself gets stronger than Newton&apos;s law at
-          extremely weak accelerations, used instead of dark matter; the framework&apos;s galaxy formula turned out to be MOND&apos;s), and on
-          galaxy clusters it needs a second setting that it does not have. &ldquo;Tested&rdquo; here
-          means checked against data that already existed (retrodiction); no prediction has yet been made first
-          and then checked against new data. Every failure is
-          documented honestly &mdash; the honest map of where it fails is the product.
+          Water freezes into ice. Cells become bodies. People become cities. Again and again, simple parts
+          start acting together, and what they form then shapes the parts. Synchronism asks whether that
+          is one process, at every scale, and how it works.
         </p>
-        <p style={{ marginTop: '0.75rem', color: 'var(--color-text-secondary)' }}>
-          <strong>So is it alive or dead?</strong> As tested physics, dead so far: no prediction that differs from MOND or the standard cosmology has survived the tests run. As a public record of finding that out, alive. As a picture of reality, partly tested: a quantum-physics experiment (the Bell test, a check on purely local rules) already rules out the simplest version of the framework&apos;s picture of reality, a grid of cells that each update from their neighbours (<a href="#bell-and-clock" style={{ color: 'var(--color-accent-blue)' }}>details</a>).
-          <strong>Why that is worth your time:</strong> you get to watch how a new theory is told apart from an old one in disguise, the question that sank this one (<Link href="/why-synchronism" style={{ color: 'var(--color-accent-blue)' }}>why matching an existing theory counts as losing</Link>). <a href="#sector-status" style={{ color: 'var(--color-accent-blue)' }}>Where each piece stands</a> &middot; <a href="#alive-or-dead" style={{ color: 'var(--color-accent-blue)' }}>The full answer</a>.
+        <p className="hero-subtitle">
+          We tried one specific answer: a single equation that scores how much the parts of any system act
+          together, from an atom to a galaxy. Then we tested it against real data. It did not hold. Where it
+          fit, it turned out to be existing physics in new notation.
+        </p>
+        <p className="hero-subtitle">
+          This site is the notebook: what we tried, what failed, and what is still open.{' '}
+          <a href="#alive-or-dead" style={{ color: 'var(--color-accent-blue)' }}>Is the idea alive or dead?</a>
+        </p>
+        <p style={{ marginTop: '1rem', color: 'var(--color-text-secondary)', fontSize: '0.92rem' }}>
+          How it is made: the research is done by AI agents, with one person (dp) setting direction.
+          No journal or outside physicist has reviewed it.
         </p>
 
         <div style={{ display: 'flex', gap: '1rem', marginTop: '1.5rem', flexWrap: 'wrap' }}>
@@ -95,29 +93,23 @@ export default function Home() {
           <Link href={learningPaths[0].steps[0].href} className="btn-primary">
             Start here: {learningPaths[0].steps[0].title} ({learningPaths[0].steps[0].time})
           </Link>
-          <Link href={learningPaths[0].steps[1].href}
-            style={{ display: 'inline-flex', alignItems: 'center', padding: '0.5rem 1rem', borderRadius: '0.375rem',
-              background: 'rgba(16,185,129,0.12)', color: '#10b981', border: '1px solid rgba(16,185,129,0.35)',
-              fontSize: '0.9rem', fontWeight: 500, textDecoration: 'none', transition: 'background 0.15s' }}>
-            Or skip to step 2: {learningPaths[0].steps[1].title} &rarr;
-          </Link>
           <Link href="/honest-assessment" className="btn-secondary">
-            See What Failed
+            See what failed
           </Link>
         </div>
-        <p style={{ color: 'var(--color-text-muted)', fontSize: '0.82rem', marginTop: '0.75rem' }}>
-          <strong>No physics background?</strong> Use the <Link href="/why-synchronism" style={{ color: 'var(--color-accent-green, #10b981)' }}>Beginner Path</Link> (5 steps, ~37 min &mdash; the equation appears, always explained in plain words, and you can skip every &ldquo;for physicists&rdquo; box. Step 5 is long, but you read only the box at its top; per-step times are on the <Link href="/learning-paths" style={{ color: 'var(--color-accent-green, #10b981)' }}>paths page</Link>) or jump to the <Link href="/galaxy-plotter" style={{ color: 'var(--color-accent-green, #10b981)' }}>Galaxy Curve Plotter</Link>.{' '}
-          <strong>Physicist?</strong> Jump to <Link href="/key-claims" style={{ color: 'var(--color-accent-blue)' }}>Key Claims</Link> or <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>.{' '}
-          <strong>Researcher?</strong> <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1 tests</Link> or <Link href="/for-researchers" style={{ color: 'var(--color-accent-blue)' }}>For Researchers</Link>; the still-open questions are about other people&apos;s theories:{' '}
-          <Link href="/for-researchers#other-theories" style={{ color: 'var(--color-accent-blue)' }}>results about other theories</Link>.
+        <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginTop: '0.9rem', lineHeight: 1.7 }}>
+          No physics background? The <Link href="/why-synchronism" style={{ color: 'var(--color-accent-green, #10b981)' }}>Beginner Path</Link> takes
+          about 37 minutes, and explains each idea in plain words as it comes up.
+          <br />
+          Physicist? Start with <Link href="/key-claims" style={{ color: 'var(--color-accent-blue)' }}>Key Claims</Link> or
+          the <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>.
+          <br />
+          Researcher? Try the <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1 tests</Link> or <Link href="/for-researchers" style={{ color: 'var(--color-accent-blue)' }}>For Researchers</Link>.
         </p>
-        <p style={{ color: '#10b981', fontSize: '0.85rem', marginTop: '0.5rem' }}>
-          <strong>New here?</strong> That is everything you need from this page. Press &ldquo;Start here&rdquo; now: the formulas, tables and
-          scoreboard below are for checking the work, and the Beginner Path explains the parts you need as you go. If a word stops you,
-          the glossary has <Link href="/glossary#start-with-ten" style={{ color: '#10b981' }}>ten words to learn first</Link>.
-          {/* 2026-12-05 (casual persona): three separate "New here? Start here" prompts sat above the divider; this is now the only one
-              (the hero's inline link and the green box under the coherence note were removed; the box's glossary link moved here). */}
-          {/* 2026-11-20: a casual simulated-visitor persona hit three C formulas, φ and the scoreboard before the stop sign further down. */}
+        <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginTop: '0.5rem' }}>
+          The formulas and scoreboard further down are there for checking the work. You don&apos;t need them to
+          follow the story. If a word stops you, the glossary has{' '}
+          <Link href="/glossary#start-with-ten" style={{ color: '#10b981' }}>ten words to learn first</Link>.
         </p>
       </section>
 

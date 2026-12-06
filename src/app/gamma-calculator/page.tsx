@@ -375,6 +375,7 @@ export default function GammaCalculator() {
             </tbody>
           </table>
         </div>
+      </section>
 
       <RelatedConcepts currentPath="/gamma-calculator" />
     </>

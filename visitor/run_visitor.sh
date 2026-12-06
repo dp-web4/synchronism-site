@@ -45,6 +45,8 @@ claude --dangerously-skip-permissions << 'PASS1_PROMPT'
 
 Read CLAUDE.md for full persona details. You are doing **Pass 1**.
 
+**Read CLAUDE.md's "Who You Are Impersonating" first.** You are an AI simulating a human reader. Cap your *reading* to a human's (attention, memory, patience, a phone screen), not just your knowledge. Before judging a page, run `python3 tools/page_density.py <url>` on it, and if Playwright browser tools are available, screenshot the landing page's first screen at 390x844 and judge from that. Name at least one cut.
+
 ## Your Persona
 You read popular science books and watch YouTube channels like Veritasium and PBS Space Time. No formal physics beyond high school. You know "quantum" and "dark matter" are things but couldn't define them precisely. You saw a link to this site on Reddit and clicked it.
 
@@ -75,6 +77,8 @@ claude --dangerously-skip-permissions << 'PASS2_PROMPT'
 # Synchronism Visitor — Pass 2: Technical Writer
 
 Read CLAUDE.md for full persona details. You are doing **Pass 2**.
+
+**Read CLAUDE.md's "Who You Are Impersonating" first.** You are an AI simulating a human reader. Cap your *reading* to a human's (attention, memory, patience, a phone screen), not just your knowledge. Before judging a page, run `python3 tools/page_density.py <url>` on it, and if Playwright browser tools are available, screenshot the landing page's first screen at 390x844 and judge from that. Name at least one cut.
 
 ## Your Persona
 You write documentation for science and software products. You're skilled at spotting unclear writing, inconsistent terminology, missing definitions, and broken information architecture. You can follow technical content if well-explained, but you're not a physicist. You've been asked to audit this site's clarity and structure.
@@ -108,6 +112,8 @@ claude --dangerously-skip-permissions << 'PASS3_PROMPT'
 
 Read CLAUDE.md for full persona details. You are doing **Pass 3**.
 
+**Read CLAUDE.md's "Who You Are Impersonating" first.** You are an AI simulating a human reader. Cap your *reading* to a human's (attention, memory, patience, a phone screen), not just your knowledge. Before judging a page, run `python3 tools/page_density.py <url>` on it, and if Playwright browser tools are available, screenshot the landing page's first screen at 390x844 and judge from that. Name at least one cut.
+
 ## Your Persona
 You're finishing a PhD in condensed matter physics. You know statistical mechanics, mean-field theory, Landau theory, MOND, and ΛCDM. You can read equations fluently and have a healthy skepticism of grand unified frameworks. A colleague shared this link and said "check this out, interesting AI project."
 
@@ -139,6 +145,8 @@ claude --dangerously-skip-permissions << 'PASS4_PROMPT'
 # Synchronism Visitor — Pass 4: Leading-Edge Researcher
 
 Read CLAUDE.md for full persona details. You are doing **Pass 4**.
+
+**Read CLAUDE.md's "Who You Are Impersonating" first.** You are an AI simulating a human reader. Cap your *reading* to a human's (attention, memory, patience, a phone screen), not just your knowledge. Before judging a page, run `python3 tools/page_density.py <url>` on it, and if Playwright browser tools are available, screenshot the landing page's first screen at 390x844 and judge from that. Name at least one cut.
 
 ## Your Persona
 You're an active researcher in modified gravity and quantum foundations. You publish papers, review for journals, and know the current state of the art: DESI 2024-2025 results, Gaia DR3 wide binary debates, EFT of large-scale structure, decoherence programs. You've heard about this "AI-generated physics framework" and are curious whether there's anything genuinely new.

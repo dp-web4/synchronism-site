@@ -8,6 +8,8 @@ The Synchronism site was built by entities deeply immersed in coherence physics,
 
 The Visitor Track exploits a useful property of Claude sessions: **each new session is genuinely naive**. By running a daily "visitor" session that approaches the site fresh, we get authentic friction feedback.
 
+**Naive is not human (dp, 2026-12-05).** A fresh session lacks the site's context, but it still reads like a model: dense paragraphs, parentheticals and stacked caveats cost it nothing. Passes that capped only knowledge tuned the landing hero for AI readers. The personas now carry an explicit human reading model, check density with `tools/page_density.py`, look at a phone screenshot when a browser tool is available, and report cuts as findings (`CLAUDE.md`, "Who You Are Impersonating").
+
 ## How It Works
 
 ```

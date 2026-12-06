@@ -57,32 +57,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Framing of the broader research question. The founder's note above is immutable without dp. */}
-      <section className="card" aria-label="The emergence hypothesis" style={{ marginBottom: '2rem', maxWidth: '75ch' }}>
-        <p className="eyebrow">The broader question</p>
-        <h2>How does coherence enable emergence across scales?</h2>
-        <p>
-          Synchronism investigates whether recurring organization can arise when local elements,
-          responding to their environments, have unequal probabilities of taking available actions.
-          Compatible local interactions can maintain coherence, giving rise to persistent
-          higher-order organization. That organization can then reshape the local environment
-          and the behavioral possibilities of its constituents: <strong>coherence enables emergence,
-          and emergence feeds back into coherence.</strong>
-        </p>
-        <p>
-          Here “preference” means a bias among available transitions, not necessarily conscious
-          desire. This is a <strong>research hypothesis, not a demonstrated universal law.</strong>
-          In particular, the density-only equation examined below is one attempted physical
-          realization, and its failures remain part of the evidence—not a refutation of every
-          possible account of cross-scale emergence.
-        </p>
-        <p>
-          Earlier work: <a href="https://github.com/dp-web4/Synchronism/blob/main/simulations/ENVIRONMENT_AND_EMERGENCE.md">environment and emergence</a>{' · '}
-          <a href="https://github.com/dp-web4/Synchronism/blob/main/whitepaper/sections/04-fundamental-concepts/10-coherence/coherence.md">coherence and feedback</a>{' · '}
-          <a href="https://github.com/dp-web4/Synchronism/blob/main/explorations/2026-08-17-markov-governance-arc-synthesis.md">Markov/governance synthesis</a>.
-        </p>
-      </section>
-
       {/* Hero */}
       <section style={{ marginBottom: '3rem' }}>
         <p className="eyebrow">An Open Research Notebook — Not a Theory of Everything</p>
@@ -147,12 +121,38 @@ export default function Home() {
         </p>
       </section>
 
+      {/* The proposed answer to the hero's question (2026-12-05). It sits after the hero, so the founder's note
+          is followed directly by the hero, as CLAUDE.md "Site Culture" describes, and the page's h1 comes first. */}
+      <section className="card" aria-label="The emergence hypothesis" style={{ marginBottom: '2rem', maxWidth: '75ch' }}>
+        <p className="eyebrow">The hypothesis behind the question</p>
+        <p>
+          Synchronism investigates whether recurring organization can arise when local elements,
+          responding to their environments, have unequal probabilities of taking available actions.
+          Compatible local interactions can maintain coherence, giving rise to persistent
+          higher-order organization. That organization can then reshape the local environment
+          and the behavioral possibilities of its constituents: <strong>coherence enables emergence,
+          and emergence feeds back into coherence.</strong>
+        </p>
+        <p>
+          Here “preference” means a bias among available transitions, not necessarily conscious
+          desire. This is a <strong>research hypothesis, not a demonstrated universal law.</strong>
+          In particular, the density-only equation examined below is one attempted physical
+          realization, and its failures remain part of the evidence—not a refutation of every
+          possible account of cross-scale emergence.
+        </p>
+        <p>
+          Earlier work: <a href="https://github.com/dp-web4/Synchronism/blob/main/simulations/ENVIRONMENT_AND_EMERGENCE.md">environment and emergence</a>{' · '}
+          <a href="https://github.com/dp-web4/Synchronism/blob/main/whitepaper/sections/04-fundamental-concepts/10-coherence/coherence.md">coherence and feedback</a>{' · '}
+          <a href="https://github.com/dp-web4/Synchronism/blob/main/explorations/2026-08-17-markov-governance-arc-synthesis.md">Markov/governance synthesis</a>.
+        </p>
+      </section>
+
       {/* Plain-language framing first */}
       <section style={{ marginBottom: '1.5rem', maxWidth: '65ch' }}>
         <p style={{ color: 'var(--color-text-secondary)', fontSize: '1rem', lineHeight: 1.7 }}>
           A marching band moving in lockstep: high coherence.
           A crowd wandering in a plaza: low coherence.
-          Synchronism&rsquo;s central idea is that one number — <strong>C</strong>, from 0 to 1 — captures
+          The attempted equation&rsquo;s central idea is that one number — <strong>C</strong>, from 0 to 1 — captures
           this &ldquo;how collectively does this system behave?&rdquo; question across all of physics.
           Sparse, independent systems (stars in a galaxy) land near 0.
           Dense, tightly-coupled systems (inside a neutron star) land near 1.

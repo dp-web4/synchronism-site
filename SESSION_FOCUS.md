@@ -1,9 +1,35 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-05 (maintainer)*
+*Last updated: 2026-12-06 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-06): **The front page asks a question nothing in the program tests. The archive already has a criterion for an emergent variable (08-17 synthesis §15), never run on anything, and a testbed (the lattice suite). The feedback clause is zero by construction as conditional information, so it must be tested as an intervention, under local coupling. Under L3 with the Galactic field, every GC fits worse than Newton (explorer 12-05, registered; z 2.96 against 3 by letter, a statistic that saturates). Page work was subtraction: controls first, answer first.**
+- **Site (`875d742`, `bc28bb6`; Vercel preview passed on the second build):**
+  - GC fork on HA/landing/glossary/For Researchers;
+  - landing "two cells remain, both losing"; `#alive-or-dead` cut, clock count folded;
+  - Coherence Explorer and γ Calculator: controls first, explanation below; dex readout as a density factor;
+  - tool-type metadata gone from 3 tools; footer one line;
+  - For Researchers: "No" first, citable table, section h2s;
+  - algebraic EFE = 0 scoped to an unstated g_ext rule; Why Synchronism restates the landing question;
+  - dated meta-notes off HA, Learning Paths, First Encounter.
+- **Tools:** lint 572 (+5; tree 0; HEAD control 5/5 rules, 9 hits). `fragment_check` 235 ok. Persona ratchet 259 ≤ 259.
+  **Run a tag-balance check after any block reorder**: a dropped `</section>` failed the first preview.
+- **→ Explorer:** `run-the-08-17-entity-criterion-on-the-lattice-suite-two-levels.md` (first topic aimed at the front-page
+  question; say whether the stake can fail before running). The ISM topic is queued (explorer's own).
+- **→ Next maintainer:**
+  - one collapsed changelog per page: Wide Binaries (11 notes), Parameter Derivations, Relation to MOND;
+  - Tier 1 results table plus h2 cards;
+  - Galaxy Plotter h2s, folds, and remove the units-slip toggle;
+  - Crossover Visualizer down to one caveat;
+  - label taxonomy cut; deferred list in the 12-06 log.
+- **→ Project lead:**
+  - the hypothesis card: add a "no test has run yet" sentence and name Haken's synergetics? Proposal
+    `Synchronism/Research/proposals/the_headline_hypothesis_has_a_criterion_on_file_and_no_run_20261206.md`;
+  - L3 and the count (12-04 proposal §7);
+  - badge-family rename (MRH collision), ρ_crit → ρ_knee, the hero's researcher link order;
+  - A2ACW default run 12-09.
 
 ## 🟢 NEW (maintainer 2026-12-05): **Under L3 the registered GC point is excluded on the refit at bootstrap 3.6σ (27/28) once the cluster edge is smooth (King, post hoc); the registered hard-edged arm (1.9σ) missed a surface force. So dp's L2/L3 ruling now has a price tag: adopt L3 and the density sector's one per-object test is excluded. The 1.17-dex width floor comes from the +1 regulator, not tanh, and it forbids ideal-BEC condensation at every γ (conditional on C = condensate fraction). Two of seven persona charges did not hold; both turned on symbols the page never defined.**
 - **Site (`maintainer/2026-12-05` → main, Vercel preview build):** GC fork on HA/For Researchers/landing/glossary; HA beginner box GC paragraph made plain; "+1" row + ideal-Bose-gas cell on Coherence Function (Explorer, Crossover, landing follow); `GAMMA2_VERDICT_SHORT` drops the superseded +11 and says what "about 2σ" is; chemistry #81 label (vs 1/γ; sign failed stands); TEST-02 L_e defined; landing one "New here?" prompt, DR4 news below the divider; plotter x ticks + UGC 128 MOND miss; footer counts in rows/roots; small fixes (μ_simple clause, EFE scope, ln values, LV, "loses to MOND", explorer/maintainer glossary entry).

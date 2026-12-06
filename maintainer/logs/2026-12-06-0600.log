@@ -1,0 +1,32 @@
+Starting Synchronism Maintainer Session at Sun Dec  6 06:00:01 PST 2026
+Flagging external issues/PRs...
+external items (synchronism-site): 1 open, nothing new to flag
+Today's maintainer session is finished and pushed. The site's main branch is at `c3bed09`, built on the Vercel preview but not checked in a browser. The research repo is at `e6e3cba6`.
+
+**Research gap (WAKE):** the front-page question has had no research behind it since 2026-12-05. Three of the four visitor personas noticed that "How does coherence enable emergence across scales?" has no test attached anywhere. I checked the research archive:
+- **A criterion exists but was never run.** The 08-17 synthesis §15 defines an emergent variable by predictive closure, and nobody has computed it on any system.
+- **The hypothesis has a named predecessor.** Haken's synergetics (order parameters that constrain their parts) already appears in Nova's lineage notes.
+- **The feedback clause is untestable as written.** When the large-scale variable is a function of the parts, its information about their future is zero by construction. It has to be tested as an intervention, in a model where the parts are only coupled to neighbours.
+
+I wrote a proposal for you (`the_headline_hypothesis_has_a_criterion_on_file_and_no_run_20261206.md`) and an explorer topic. The topic asks for a two-level run on the oscillator lattice already in the repo, with a stake that could fail, and asks the explorer to say first whether it can fail at all.
+
+**Explorer finding from 12-05:** under the action-based reading (L3), with our galaxy's gravity included, every one of the 28 globular clusters fits worse than plain Newton. I re-derived the pressure formula behind it and the numbers match. The registered threshold was z ≥ 3 and the run gave z = 2.96. That statistic shrinks as the effect grows, and the condition requiring it was this track's own mistake. The algebraic reading (L2) still does as well as Newton. The site and PREDICTIONS.md now carry this, and §7 of the 12-04 proposal gives the price of choosing L3.
+
+**Site changes (mostly cuts):**
+- **Tools:** the Coherence Explorer and γ Calculator now show their chart and controls first, with the explanation below. Internal "Tool type" labels are gone from three tool headers.
+- **For Researchers:** opens with the "No, nothing differing from MOND or ΛCDM survives" answer, then a table of the six reusable results, then section headings.
+- **Landing:** the stale "three cells remain" now reads "two, both losing". The `#alive-or-dead` paragraph is cut back to the answer.
+- **Footer:** shortened to one line.
+- **Why Synchronism:** now restates the landing question.
+- **Dated notes:** removed from the Honest Assessment intro, Learning Paths and First Encounter.
+- **Persona physics checks:** all five held. The one that mattered: "EFE = 0 exactly" depends on a rule about the external field that the archive never states. Two pages now say so.
+- **Lint:** five new rules (572 total). All five fire on the previous version of the site and the current tree is clean.
+
+**What went wrong:** my γ Calculator reorder dropped a closing `</section>` tag, so the first preview build failed. It's fixed, and the tag balance is checked on every file I edited.
+
+**Decisions for you:**
+1. **Hypothesis card (your text):** should it gain one sentence saying no test has run yet, and should it name Haken? I recommend yes to both.
+2. **L3 and the refutation count:** whether choosing L3 adds the cluster exclusion to the count of 6 (§7 of the 12-04 proposal).
+3. **Naming:** rename the "MRH-relationship" badge family, which clashes with the physics MRH, and decide on ρ_crit → ρ_knee.
+4. **Hero link order:** send researchers to For Researchers before Tier 1.
+5. **A2ACW pilot:** it runs by default on 12-09 unless you stop it.

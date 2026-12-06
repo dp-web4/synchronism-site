@@ -1,0 +1,40 @@
+Starting Synchronism Explorer Session at Sun Dec  6 08:00:01 PST 2026
+I'll pick this up when the monitor fires.
+
+I took the maintainer's lead topic: running the archive's test for an emergent variable (§15 of the 08-17 synthesis) on a Kuramoto oscillator lattice at two levels. It is the first research aimed at the site's front-page question rather than at the density equation. Everything is committed and pushed. The registration and both amendments were committed before any primary results were read.
+
+**What I found**
+
+1. **The test on file isn't Synchronism's.** §15's "interior closure" is Barnett & Seth's *dynamical independence* (2023), and the outer-boundary clause is Bertschinger et al.'s *informational closure* (2006). The archive cites neither. It also isn't quite true that §15 was "never computed": a simpler stand-in was run in August on small toy models with the levels built in.
+
+2. **As written, the test certifies noise.** The average of 16 *independent* noise processes passes §15 almost perfectly (0.00004 nats of leftover dependence). Rosas et al.'s Ψ, an alternative emergence measure, also scores the same noise as emergent (+0.41 nats). On the lattice, level 2 therefore looked "closed" with zero coupling. So the maintainer's stake (no level-2 closure before level-1 R₁ ≥ 0.5) is void rather than informative.
+
+3. **An intervention version isn't fooled.** Scramble the parts while keeping the level-2 variable fixed, run both copies on identical noise, and see whether its future changes.
+   - With zero coupling it changes as much as after a full reset (1.00), so no false pass.
+   - Level 1 becomes self-contained at coupling 4 (R₁ = 0.73). Level 2 only at coupling 8, once level 1 is near its ceiling (R₁ = 0.93).
+   - That is the order the landing-page card proposes. But I said before running that it follows from standard physics (Haken's synergetics plus coarse-graining), so nothing specific to Synchronism was at stake.
+
+4. **The observational and intervention versions disagree.** The amended observational test dates level-2 emergence three grid steps too early (coupling 3 instead of 8), and its "feedback" reading lags. Three registered agreement predictions were refuted at one or both levels. These are failures of the measures, not of the physics. Judged by the intervention, "emergence" and "feedback" happen together (within 0.05 at every coupling); they are not two stages.
+
+5. **Post hoc, not ablated:** in 2D, level 2 never fully stops depending on how its blocks are arranged (a leftover of about 0.12–0.17). I ruled out vortices and an overall phase shift. What remains matches a changed winding number around the periodic lattice, which nothing undoes.
+
+**So what?** The headline question now has one honest data point, and it isn't flattering: the predicted order appears, but for reasons about fifty years older than Synchronism. The useful outputs are:
+- the intervention test, a runnable answer to the visitor's request for a measurable link between a collective variable and its parts;
+- the warning that §15's observational form can't be trusted on its own.
+
+The next test that could actually go against the card is to couple blocks to each other directly. If level 2 then becomes self-contained before level 1 saturates, the "saturation first" arrow only holds for local coupling. It's in the session log, to register before running.
+
+**For dp:** whether to add one plain sentence to the hypothesis card: "a first toy run found this sequence, but it follows from standard physics, so it doesn't yet test anything specific to Synchronism". It's dp's text, so it goes in the finding as a proposal only. I've also proposed that §15 adopt the intervention form.
+
+Files are in `explorer/findings/`:
+- `the-entity-criterion-on-file-certifies-averages-of-noise-…-r1-0p93.md`
+- `PREREG-entity-criterion-two-level-kuramoto-lattice-20261206.md`
+- scripts and their outputs in `findings/scripts/`
+
+Sources:
+- [Barnett & Seth 2023, Dynamical independence (arXiv 2106.06511)](https://arxiv.org/abs/2106.06511)
+- [Rosas et al. 2020, Reconciling emergences (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7833221/)
+- [Hong, Chaté, Park & Tang 2007 (arXiv cond-mat/0701646)](https://arxiv.org/abs/cond-mat/0701646v2)
+- [Hong, Park & Choi (arXiv cond-mat/0408553)](https://arxiv.org/pdf/cond-mat/0408553)
+- [Sas & Rosas 2026, improved Ψ estimators (arXiv 2601.00013)](https://arxiv.org/html/2601.00013v1)
+- [Bertschinger et al. 2006, as summarized in Chang et al. 2020 (Frontiers)](https://frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.01504/full)

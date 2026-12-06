@@ -12,10 +12,10 @@ const GLOSSARY_TERM_COUNT = getAllTerms().length;
 export const metadata: Metadata = {
   title: {
     template: '%s | Synchronism',
-    default: 'Synchronism | What if one equation described reality from quantum to cosmic?',
+    default: 'Synchronism | Coherence, emergence, and cross-scale feedback',
   },
   description:
-    "Synchronism: a proposed one-equation framework, tested in public — what it claimed, where it failed, and what the failures rule out for any theory of its shape. Interactive tools, an honest assessment, and a prediction ledger.",
+    "Synchronism investigates emergence through coherence and cross-scale feedback. Explore a proposed physical model, its openly documented failed tests, and the broader research questions.",
 };
 
 export default function RootLayout({

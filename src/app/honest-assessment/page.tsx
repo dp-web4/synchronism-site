@@ -41,7 +41,7 @@ export default function HonestAssessment() {
         &ldquo;On the Beginner Path? You&apos;re done.&rdquo;, and you can stop there. The{' '}
         <a href="#plain-summary" style={{ color: 'var(--color-accent-blue)' }}>plain summary</a> and{' '}
         <a href="#non-physicist-takeaway" style={{ color: 'var(--color-accent-blue)' }}>what a non-physicist should take away</a> just below it say the same at more length and are optional.
-        Everything after the box is the detailed record. (Until 2026-11-30 this note pointed to a &ldquo;you can stop here&rdquo; box that does not exist and listed three sections, while Learning Paths listed one.)
+        Everything after the box is the detailed record.
       </p>
 
       {/* Table of contents */}
@@ -1125,12 +1125,12 @@ export default function HonestAssessment() {
             </div>
             <p style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', margin: '0.25rem 0 0.5rem' }}>
               <strong>Reading default (2026-12-04):</strong> L2 does not conserve momentum (an isolated lopsided body pushes itself), so the site
-              now treats the action-derived L3 as the candidate dynamics and L2 as a diagnostic. On that reading the registered point is excluded on
-              the 2026-10-31 data-facing refit: with a smooth-edged (King 1962) cluster profile, L3 fits worse than Newton by &Delta;&chi;&sup2; &asymp; +950 &plusmn; 270
-              (bootstrap 3.6&sigma;, 27 of 28 clusters worse, every smoothing length up to 10 pc; explorer 2026-12-04, <em>post hoc</em>: the smooth
-              profile was chosen after the registered hard-edged arm ran). The registered hard-edged arm gave 1.9&sigma;, but its clusters end at a
-              density step above the knee, and the surface force that step carries under L3 falls between grid points. Under L2 the point is as
-              good as Newton (&minus;7 &plusmn; 8). The project lead has not ruled; see{' '}
+              now treats the action-derived L3 as the candidate dynamics and L2 as a diagnostic. On that reading the registered point is excluded:
+              with the cluster placed in the Galaxy&apos;s gravitational field (which earlier L3 runs left out) and the registered Wilson profile,
+              every one of 28 clusters fits worse than Newton, the median cluster&apos;s &chi;&sup2; by about 1,400&times; (explorer 2026-12-05, pre-registered).
+              The cause is that the Galactic field&apos;s energy, multiplied by C&prime;, squeezes the cluster where its density crosses the knee.
+              The registered bootstrap test returned z = 2.96 against a threshold of 3; that statistic shrinks as the effect grows, because one
+              cluster carries a third of the sum. Under L2 the point is as good as Newton (+1 &plusmn; 19). The project lead has not ruled; see{' '}
               <a href="/for-researchers#which-dynamics" style={{ color: 'var(--color-accent-blue)' }}>which dynamics</a>.
             </p>
             <PlainTerms>
@@ -1141,8 +1141,8 @@ export default function HonestAssessment() {
               used. If the setting resets inside each cluster &mdash; which the framework <em>had</em> predicted, seven
               months earlier, and nobody had run &mdash; the clusters are marginally consistent, but only if the density switch
               acts in the simple algebraic way (L2). Under the framework&apos;s own action (L3), which adds a force the simple
-              version leaves out, the registered setting is excluded too: narrowly on the old statistic (2026-10-08), and at about 3.6σ on the
-              data-facing refit once the cluster edge is modelled smoothly (2026-12-04, post hoc). The price of the L2 survival
+              version leaves out, the registered setting is excluded too: once the cluster sits in our galaxy&apos;s gravity, every cluster
+              fits worse than plain Newton, by a wide margin (2026-12-05). The price of the L2 survival
               is that &ldquo;one equation&rdquo; becomes two.
             </PlainTerms>
             <p style={{ color: 'var(--color-text-secondary)' }}>
@@ -1244,6 +1244,16 @@ export default function HonestAssessment() {
               so <em>post hoc</em>): &Delta;&chi;&sup2; = +951 &plusmn; 267, bootstrap 3.6σ, 27 of 28 clusters worse, D = 0 and D = 0.3&nbsp;pc agreeing to 0.09;
               3.3&ndash;3.6σ for every D ≤ 10&nbsp;pc, 4.1σ on wider grids, 3.5σ with all outward forces clipped. L2 under the same King refit: &minus;7.2 &plusmn; 8.1.
               Not modelled: tides and the Galactic field inside L3&apos;s |∇Φ|² term. Scripts: <code style={{ fontSize: '0.75rem' }}>explorer/findings/scripts/gc_l3_on_refit_*.py</code>.
+              This is the <em>isolated-cluster limit</em>, superseded by the next bullet.
+              <br />&bull; <strong>The registered row under L3 with the Galactic field (explorer 2026-12-05; PREREG <code style={{ fontSize: '0.75rem' }}>4c8395c</code>).</strong>{' '}
+              At the knee radius the Galactic field exceeds the cluster&apos;s own field in 28 of 28 clusters (median 8&times;, range 2.2&ndash;18&times;), and L3&apos;s
+              striction term goes as C&prime;(ρ)|∇Φ|²/8πG, so the isolated runs left out a term ~60&times; the one they kept. For a uniform external field it
+              integrates to a confining pressure K[C(ρ) &minus; C(ρ<sub>out</sub>) &minus; ρC&prime;(ρ) + ρ<sub>out</sub>C&prime;(ρ<sub>out</sub>)], K = g<sub>ext</sub>²/8πG
+              (code matches to 0.1%). Registered Wilson profile: Σ&chi;² 435,974 against Newton&apos;s 358; King 269,437; every cluster worse by ≥ 220.
+              The registered bootstrap criterion (z ≥ 3) failed by its letter at z = 2.96: NGC 104 carries a third of the sum, and the statistic fell
+              from 4.1 to 3.2 as the effect grew. Adding the ambient baryon density rescues one bulge cluster (NGC 6440) and no other.
+              L2 under the same run: +1.3 &plusmn; 19.4 (as good as Newton). Not modelled: the dipole cross-term (~0.25 of the monopole) and tides.
+              Scripts: <code style={{ fontSize: '0.75rem' }}>explorer/findings/scripts/gc_l3e_*.py</code>.
               <br />&bull; <strong>So the fork is open only under L2, and L2 has costs of its own.</strong> L2 has no action, and it violates the
               third law for composite bodies. A compact body sits in its own high-C bubble, so under L2 a halo cluster feels about
               0.63&ndash;0.64 of the Galactic field a diffuse tracer feels at the window&apos;s edges. Halo-cluster and disc-giant
@@ -1343,7 +1353,7 @@ export default function HonestAssessment() {
               datasets are sending γ to the point where the framework has no content of its own 
               &mdash; the clusters exclude the density law at every placement the framework uses.
               If γ <em>resets per Markov blanket</em> (P611.2: N<sub>corr</sub> = 1 inside a resolved-member system, so γ = 2),
-              the clusters are marginally consistent at MOND-with-EFE&apos;s level under L2 (under the action, L3, excluded at the measured knee: narrowly on the old statistic, 2026-10-08, and at about 3.6σ on the refit with a smooth cluster edge, 2026-12-04, post hoc; see <a href="#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>the fork card</a>) &mdash; and the coherence function is not
+              the clusters are marginally consistent at MOND-with-EFE&apos;s level under L2 (under the action, L3, excluded at the measured knee once the Galactic field is included: every cluster worse than Newton, 2026-12-05; see <a href="#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>the fork card</a>) &mdash; and the coherence function is not
               one function. This is not an ad-hoc rescue: it was registered seven months before the test, on independent
               reasoning, and it makes a further prediction &mdash; <strong>γ = 2 for every resolved-member system</strong>{' '}
               and γ ≈ ½ for unresolved ones. That ladder is the first time the N<sub>corr</sub> machinery has done predictive

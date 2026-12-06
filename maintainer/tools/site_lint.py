@@ -24,6 +24,16 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    # Added 2026-12-06 (explorer 12-05: GC under L3 with the Galactic field; visitor Passes 1-4: stale count, EFE rule, tool headers).
+    (r"at about 3\.6(σ|&sigma;) on the\s+(data-facing )?refit", "2026-12-06",
+     "GC point under L3: 3.6 sigma (King, post hoc) was the isolated-cluster limit; with the Galactic field every cluster fits worse than Newton (explorer 2026-12-05, PREREG 4c8395c)", True),
+    (r">three cells remain<", "2026-12-06",
+     "the union has two cells left, both losing (cell iii closed 2026-11-30)", True),
+    (r"satisfies the Strong Equivalence\s+Principle by construction", "2026-12-06",
+     "algebraic EFE = 0 needs g_ext not divided by C, a rule the archive never states; otherwise a g_ext*dC/C term appears", True),
+    (r"a 6-step interactive", "2026-12-06", "Equation Anatomy has 8 steps", True),
+    (r"Tool type: <strong>", "2026-12-06",
+     "internal Kind/State taxonomy is for the Interactive Tools index, not tool headers (visitor 2026-12-06)", True),
     # Added 2026-12-05 (explorer 12-04 GC refit under L3; visitor Passes 1-4: +1 regulator, chemistry label, small slips).
     (r"margin smaller than its (statistical )?(error|uncertainty)", "2026-12-05",
      "GC point under L3: excluded at bootstrap 3.6 sigma on the 10-31 refit with a smooth (King) edge, post hoc; 0.017 vs 0.027 was the retired statistic", True),

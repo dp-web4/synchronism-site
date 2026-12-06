@@ -349,12 +349,6 @@ export default function GalaxyPlotter() {
           visitor met this spec as the first thing on step 3 of the Beginner Path.
         </p>
       </details>
-      {/* 2026-09-15: visitor saw "Reparametrization" here and "Model Explainer" on the tools index and could not tell which applied */}
-      <p style={{ color: 'var(--color-text-muted)', fontSize: '0.78rem', marginTop: '0.35rem' }}>
-        Tool type: <strong>Model Explainer</strong> (the Interactive Tools index grouping &mdash; shows how the equation
-        works, not a verdict) &middot; Claim status: the two badges above. The label says what kind of tool this is;
-        the badges say how its claims stand.
-      </p>
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         {/* 2026-12-01: folded. A casual simulated-visitor persona found Beginner step 3 (labelled ~6 min) to be one of the longest pages on the route; nothing was deleted. */}

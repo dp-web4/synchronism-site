@@ -56,11 +56,6 @@ export default function PhaseBoundaryVisualizer() {
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap', marginTop: '0.35rem' }}>
         <ValidationBadge status="audited-negative" label={`γ = 2/√N_corr — ${NCORR_FORMULA_BADGE_LABEL}`} />
       </div>
-      <p style={{ color: 'var(--color-text-muted)', fontSize: '0.78rem', marginTop: '0.35rem' }}>
-        Tool type: <strong>Model Explainer &middot; Artifact Lesson</strong> (the Interactive Tools index Kind and State
-        tags &mdash; Artifact Lesson is an operational state, not a level: a tool kept to show a failure, not a verdict) &middot; Claim status: <strong>Audited-Negative</strong>, the
-        badge above.
-      </p>
       <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginTop: '0.25rem' }}>
         Formerly &ldquo;Phase Boundary Visualizer&rdquo;; the URL carried that name until 2026-10-23, when a technical-writer
         simulated-visitor persona pointed out that it still asserted the retracted claim in every link. C(&#x03C1;) is analytic everywhere &mdash;

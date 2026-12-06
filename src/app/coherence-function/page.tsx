@@ -51,7 +51,7 @@ export default function CoherenceFunction() {
           <Link href="/equation-walkthrough" style={{ color: 'var(--color-accent-blue)' }}>
             Walk through it step by step &rarr;
           </Link>{' '}
-          (a 6-step interactive with the same symbols in plain language).
+          (an 8-step tour with the same symbols in plain language).
         </div>
 
         <div style={{ background: 'rgba(139,92,246,0.07)', border: '1px solid rgba(139,92,246,0.3)', borderRadius: '0.375rem', padding: '0.75rem 1rem', marginBottom: '1rem', fontSize: '0.88rem', color: 'var(--color-text-secondary)' }}>

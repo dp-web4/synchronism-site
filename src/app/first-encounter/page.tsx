@@ -139,9 +139,7 @@ export default function FirstEncounter() {
       </div>
 
       <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '0.75rem' }}>
-        7 short sections on this one page, lettered A&ndash;G &mdash; about 10 minutes in all. (The step counter
-        above is this page&apos;s place in the Beginner path; the letters are only for the sections inside this page.
-        The sections appear one at a time: use the <strong>Continue</strong> button below each section, or the progress bar, to move between them.)
+        7 short sections, about 10 minutes in all.
       </p>
       <p style={{ color: 'var(--color-text-muted)', fontSize: '0.82rem', marginBottom: '2rem' }}>
         <strong>New here?</strong> This ~10-minute intro is the fastest path to understanding the framework.

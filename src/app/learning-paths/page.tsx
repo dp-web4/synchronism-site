@@ -109,8 +109,7 @@ export default function LearningPaths() {
         Choose by difficulty level or by topic. Each path builds concepts sequentially.
       </p>
       <p style={{ color: 'var(--color-text-muted)', marginBottom: '2rem', maxWidth: '65ch', fontSize: '0.85rem' }}>
-        <strong>The two groupings are not equivalent</strong> (corrected 2026-08-05 &mdash; this page previously
-        promised they &ldquo;cover the same pages,&rdquo; which its own link lists contradict). The difficulty
+        <strong>The two groupings are not equivalent.</strong> The difficulty
         paths reach 10 pages no topic track does &mdash; including{' '}
         <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>,{' '}
         <Link href="/born-rule" style={{ color: 'var(--color-accent-blue)' }}>Born Rule</Link>,{' '}

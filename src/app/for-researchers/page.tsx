@@ -18,6 +18,31 @@ export default function ForResearchers() {
       <h1>For Researchers: What&apos;s Citable</h1>
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
+        {/* 2026-12-06: answer first, then the citable list as a table (graduate and researcher simulated-visitor personas: the "No" sat 279 words into a 10,000-word preamble). */}
+        <div id="answer-first" style={{ margin: '0 0 1.25rem', fontSize: '0.92rem', color: 'var(--color-text-secondary)', scrollMarginTop: '5rem' }}>
+          <p style={{ fontSize: '1.05rem', color: 'var(--color-text-primary)', margin: '0 0 0.6rem' }}>
+            <strong>Is any prediction that differs from MOND or &Lambda;CDM still alive? No,</strong> within the tests and readings run so far
+            (<a href="#still-alive" style={{ color: 'var(--color-accent-blue)' }}>scope</a>). What an outside researcher can reuse is six negative results and two measurements about AI-run science.
+          </p>
+          <div style={{ overflowX: 'auto' }}>
+            <table style={{ borderCollapse: 'collapse', fontSize: '0.85rem', width: '100%' }}>
+              <thead><tr><th style={{ textAlign: 'left', padding: '0.3rem 0.6rem 0.3rem 0' }}>Result</th><th style={{ textAlign: 'left', padding: '0.3rem 0' }}>In one line</th></tr></thead>
+              <tbody>
+              <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#locality-no-go" style={{ color: 'var(--color-accent-blue)' }}>1. Local-density no-go</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Worked instance of Milgrom&apos;s non-locality obstruction; cite the original</td></tr>
+              <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#dim4-liv" style={{ color: 'var(--color-accent-blue)' }}>2. Dim-4 Lorentz violation on absolute-time grids</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Loop corrections land 15&ndash;27 orders above bounds unless a protecting mechanism exists; worked instance of Collins et al. 2004</td></tr>
+              <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#chsh" style={{ color: 'var(--color-accent-blue)' }}>3. CHSH substrate check</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>S &le; 2 in every construction built (local arm 1.98); Bell&apos;s theorem illustrated</td></tr>
+              <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#unidentifiability" style={{ color: 'var(--color-accent-blue)' }}>4. Density-keyed unidentifiability</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Below the knee C &asymp; &gamma;x, so &gamma; and the knee cannot be measured separately</td></tr>
+              <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#gc-window" style={{ color: 'var(--color-accent-blue)' }}>5. Globular-cluster window on density-keyed knees</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Conditional (L2) null, quoted as slope residuals against Newton and MOND+EFE</td></tr>
+              <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#gdot-llr" style={{ color: 'var(--color-accent-blue)' }}>6. Lunar-ranging &#x0120;/G null for ambient-density-keyed G</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>68 of 74 density-keyed laws excluded at 1 pc smoothing (62 at 10 pc)</td></tr>
+              <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><Link href="/research-philosophy" style={{ color: 'var(--color-accent-blue)' }}>Methodology (not physics)</Link></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Persona-loop catch rate on planted errors: 31/40 on full text, 9/40 through fetch summaries; and the A2ACW audit calibration</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p style={{ fontSize: '0.82rem', color: 'var(--color-text-muted)', margin: '0.5rem 0 0' }}>
+            Ranked by how new they are to an outside reader: #6 and the BBN G-ratio leg are new combinations of published inputs; #1 and #2 are worked instances of published no-gos.
+          </p>
+        </div>
+        <h2 style={{ fontSize: '1.2rem', margin: '0 0 0.75rem' }}>The answer in full: what can still move, and which dynamics</h2>
         {/* Added 2026-11-18: a researcher persona assembled this from the four forward-data rows and asked for it first. */}
         <p id="can-only-lose" style={{ fontSize: '1rem', color: 'var(--color-text-primary)', margin: '0 0 0.9rem', fontWeight: 600 }}>
           No dataset on the horizon can confirm a novel prediction of this framework. Every release on file (Gaia DR4, out since 2 December 2026 with no wide-binary analysis yet;
@@ -35,7 +60,7 @@ export default function ForResearchers() {
           <Link href="/research-philosophy" style={{ color: 'var(--color-accent-blue)' }}>Research Philosophy</Link>. The loop&apos;s false-positive rate
           (how often it &ldquo;corrects&rdquo; a true sentence) has not been measured (ordering added 2026-12-04).
         </p>
-        <div style={{ fontSize: '0.92rem', color: 'var(--color-text-secondary)', borderLeft: '3px solid #ef4444', paddingLeft: '0.75rem', margin: '0 0 1rem' }}>
+        <div id="still-alive" style={{ fontSize: '0.92rem', color: 'var(--color-text-secondary)', borderLeft: '3px solid #ef4444', paddingLeft: '0.75rem', margin: '0 0 1rem', scrollMarginTop: '5rem' }}>
           <strong>Is any prediction that differs from MOND or &Lambda;CDM still alive?</strong> No, within the registered
           tests and the readings run so far. Every prediction that differed sits in a branch already excluded (the
           framework&apos;s density-keyed C<sub>&rho;</sub>: environment null, &Delta;BIC +2843 on SPARC read algebraically, lunar laser ranging;
@@ -46,8 +71,7 @@ export default function ForResearchers() {
           versions of the equation actually run; it does not cover two things nobody has built: a substrate that could pass Bell
           tests, and &ldquo;door #3&rdquo; (the archive names three routes to a distinct prediction: #1 galaxy profiles, closed; #2
           discreteness and Lorentz violation, see <a href="#dim4-liv" style={{ color: 'var(--color-accent-blue)' }}>below</a>; #3 slow drifts
-          over time, a direction with no registered bet). <em style={{ color: 'var(--color-text-muted)' }}>(Lead shortened 2026-10-23; a
-          technical-writer simulated-visitor persona said it read like a changelog. The L3 detail is in the fold.)</em>
+          over time, a direction with no registered bet). 
           <details style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', marginTop: '0.4rem' }}>
             <summary style={{ cursor: 'pointer' }}>Detail: the action-derived (L3) dynamics and lunar ranging</summary>
             A gap that stayed open until 2026-10-19, density-keyed L3
@@ -86,9 +110,10 @@ export default function ForResearchers() {
           itself and momentum is not conserved. That defect is why Bekenstein &amp; Milgrom (1984) rebuilt MOND from a Lagrangian (AQUAL). Refracted
           Gravity as published uses the same L2 form and carries the same defect. <strong>Reading default since 2026-12-04:</strong> the site
           treats L3 as the candidate dynamics and reports L2 results as a diagnostic, labelled. The project lead has not ruled. Under L3 the registered
-          globular-cluster point is excluded on the 2026-10-31 data-facing refit: with a smooth-edged King profile it fits worse than Newton by
-          &Delta;&chi;&sup2; &asymp; +950 &plusmn; 270 (bootstrap 3.6&sigma;, 27 of 28 clusters, every smoothing length up to 10 pc; post hoc, since the smooth
-          profile was chosen after the registered hard-edged arm gave 1.9&sigma; while missing a surface force at the cluster edge; explorer 2026-12-04,{' '}
+          globular-cluster point is excluded once the Galactic field enters L3&apos;s |&nabla;&Phi;|&sup2; term (the field exceeds the cluster&apos;s own at the
+          knee in 28 of 28 clusters): on the registered Wilson profile every cluster fits worse than Newton, &Sigma;&chi;&sup2; 435,974 against 358 (explorer
+          2026-12-05, PREREG <code>4c8395c</code>; the registered bootstrap z = 2.96 misses its threshold of 3 by letter, a statistic that falls as the effect grows; the earlier
+          isolated-cluster runs, 1.9&sigma; hard-edged and 3.6&sigma; King post hoc, are superseded),{' '}
           <a href="/honest-assessment#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>details</a>). So the last cell the site calls open is open only on the
           non-conservative reading, and closed on the other (the self-force identity is in the 2026-09-17 ledger block). Until the project lead rules,
           &ldquo;C(&rho;)&rdquo; names a family of interpolating functions with two candidate dynamics, not a theory with one
@@ -151,6 +176,7 @@ export default function ForResearchers() {
           </table>
           <p style={{ marginTop: '0.4rem' }}>Two consequences. Cassini&apos;s Q<sub>2</sub> is an external-field observable, so it tests the second row, not the first. The perihelion tail tests both acceleration-keyed rows: for a point-mass Sun QUMOND gives g = &nu;(g<sub>N</sub>/a<sub>0</sub>)g<sub>N</sub> at the planets, the same as the algebraic reading, so both are excluded at &gamma; &lt; 0.87 (explorer 2026-11-29; until then this said the perihelion tail tests the first row only). And &ldquo;&rho;&rdquo; means mass density in rows 3&ndash;5; the ontology pages&apos; broader &ldquo;Presence&rdquo; reading has no equation of motion of its own.</p>
         </div>
+        <h2 style={{ fontSize: '1.2rem', margin: '1.5rem 0 0.75rem' }}>What differs from MOND, &Lambda;CDM or standard QM, and what a referee asks</h2>
         <div id="distinct-content" style={{ fontSize: '0.9rem', color: 'var(--color-text-secondary)', borderLeft: '3px solid #f59e0b', paddingLeft: '0.75rem', margin: '0 0 1rem', scrollMarginTop: '5rem' }}>
           <strong>Distinct-content register: everything on this site that differs from MOND, &Lambda;CDM or standard QM, in one place.</strong>{' '}
           Until 2026-10-22 these items sat on four pages under four framings, and this page named only one of them (a researcher
@@ -305,6 +331,7 @@ export default function ForResearchers() {
           This page said &ldquo;0 tests currently discriminating&rdquo; until 2026-07-27, which booked the framework&apos;s two
           strongest empirical results as zero; the bolded line was reunified 2026-08-08.
         </details>
+        <h2 style={{ fontSize: '1.2rem', margin: '1.5rem 0 0.75rem' }}>Results about other people&apos;s theories</h2>
         <div id="other-theories" style={{ fontSize: '0.88rem', color: 'var(--color-text-secondary)', borderLeft: '3px solid #10b981', paddingLeft: '0.75rem', margin: '0 0 1.25rem', scrollMarginTop: '5rem' }}>
           <p style={{ margin: '0 0 0.4rem' }}>
             <strong>Results about other people&apos;s theories (added 2026-11-17).</strong> The six artifacts below concern this framework&apos;s own branches.
@@ -377,6 +404,7 @@ export default function ForResearchers() {
             researcher persona raised it (2026-11-17): &ldquo;the site&apos;s external value has moved.&rdquo;
           </p>
         </div>
+        <h2 style={{ fontSize: '1.2rem', margin: '1.5rem 0 0.75rem' }}>Upcoming data, and where to start</h2>
         <div id="forward-data" style={{ marginBottom: '1.25rem', fontSize: '0.85rem' }}>
           <strong>What upcoming data can still move</strong>. None of these can confirm a novel prediction. Each can only
           refute a reading or leave it standing.
@@ -446,8 +474,8 @@ export default function ForResearchers() {
               <code>explorer/findings/scripts/gc_slope_with_mond.py</code>). Quote residuals (density law at &#x03B3; = 0.489, knee 0.161: &minus;0.196 to &minus;0.199 &plusmn; 0.027 with the mass scale refitted under the law itself,
               &minus;0.211 on catalogue masses as in the Honest Assessment table; MOND+EFE &minus;0.093), not ratios. The registered &#x03B3; = 2 point is
               &minus;0.111 (marginal) under L2 and &minus;0.203 (excluded, narrowly) under L3 (2026-10-08, pre-registered, retired residual statistic).
-              On the 2026-10-31 data-facing refit, L3 with a smooth-edged King profile is worse than Newton at bootstrap 3.6&sigma; (27/28 clusters; post hoc,
-              explorer 2026-12-04); L2 is as good as Newton.
+              With the Galactic field included in L3&apos;s striction term, every one of 28 clusters fits worse than Newton on the registered profile
+              (explorer 2026-12-05); L2 is as good as Newton.
             </li>
             <li>
               <a href="#unidentifiability" style={{ color: 'var(--color-accent-blue)' }}>4. Density-keyed unidentifiability</a>:
@@ -722,7 +750,8 @@ export default function ForResearchers() {
             self-force is &minus;(1/8πG)&int;|&nabla;Φ|²&nabla;C d³x, and striction cancels it exactly. Linearity gives
             superposition, not EFE&nbsp;=&nbsp;0: an external field is refracted wherever &nabla;C &ne; 0, giving a linear EFE of
             order g<sub>ext</sub>&Delta;C/C without striction and a nonlinear one with it. EFE&nbsp;=&nbsp;0 exactly holds for the
-            algebraic reading only. Details and the floored/unfloored scope:{' '}
+            algebraic reading only, and there only if the external field is not divided by the local C (the archive does not say; if it is, the
+            algebraic reading also gives a term of order g<sub>ext</sub>&Delta;C/C). Details and the floored/unfloored scope:{' '}
             <Link href="/mond-unification#field-equation" style={{ color: 'var(--color-accent-blue)' }}>Relation to MOND</Link>.
             (Two overstatements corrected; see revision notes.)
           </p>

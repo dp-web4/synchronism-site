@@ -207,8 +207,11 @@ export default function MondUnification() {
         <p style={{ color: 'var(--color-text-secondary)' }}>
           Applying the framework&apos;s actual structure instead: C is a function of <strong>local matter
           density ρ</strong> alone. A uniform external gravitational field does not change ρ. So an algebraic
-          g<sub>obs</sub>&nbsp;=&nbsp;g<sub>bar</sub>/C(ρ) modification <strong>satisfies the Strong Equivalence
-          Principle by construction and predicts EFE&nbsp;=&nbsp;0 exactly</strong>. That holds for the algebraic reading only.
+          g<sub>obs</sub>&nbsp;=&nbsp;g<sub>bar</sub>/C(ρ) modification <strong>predicts EFE&nbsp;=&nbsp;0 exactly, provided the external field
+          is not itself divided by C</strong>. The archive never states that rule. If g<sub>bar</sub> includes the external field g<sub>ext</sub>, each part of a
+          body falls at g<sub>ext</sub>/C(x), so the body&apos;s internal motions pick up g<sub>ext</sub>[1/C(x) &minus; 1/C(x<sub>cm</sub>)], a term of order
+          g<sub>ext</sub>&Delta;C/C, the same order as the field-equation refraction below; EFE&nbsp;=&nbsp;0 then holds only where C is uniform across the body.
+          Either way it is a statement about the algebraic reading only.
           The field-equation completion refracts an external field, as the next box shows. It is a sharper structural
           claim than &ldquo;0.3&ndash;0.4&times; MOND.&rdquo; Three qualifications an expert reader supplies
           immediately, stated here so they don&apos;t have to: <strong>(1)</strong> EFE&nbsp;=&nbsp;0 <em>is</em> the Strong Equivalence Principle, which

@@ -127,7 +127,7 @@ export default function Home() {
         </p>
         <p>
           Here “preference” means a bias among available transitions, not necessarily conscious
-          desire. This is a <strong>research hypothesis, not a demonstrated universal law.</strong>
+          desire. This is a <strong>research hypothesis, not a demonstrated universal law.</strong>{' '}
           In particular, the density-only equation examined below is one attempted physical
           realization, and its failures remain part of the evidence—not a refutation of every
           possible account of cross-scale emergence.
@@ -517,7 +517,7 @@ export default function Home() {
             <p style={{ fontSize: '0.75rem', color: 'var(--color-text-muted)', margin: '0.4rem 0 0', lineHeight: 1.55 }}>
               This is the site&apos;s reading of the{' '}
               <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>research ledger</Link>, by piece, not a count. Which variant is &ldquo;the framework&rdquo; is itself undecided: {PENDING_DECISIONS.length} forks are{' '}
-              <Link href="/honest-assessment#pending-decisions" style={{ color: 'var(--color-accent-blue)' }}>queued on the project lead</Link>, the oldest since August, so a new dataset can refute a variant but not the framework as a whole. Read as the union of the variants actually written down, it can be refuted, and is close to it: <Link href="/honest-assessment#union" style={{ color: 'var(--color-accent-blue)' }}>three cells remain</Link>. The count of
+              <Link href="/honest-assessment#pending-decisions" style={{ color: 'var(--color-accent-blue)' }}>queued on the project lead</Link>, the oldest since August, so a new dataset can refute a variant but not the framework as a whole. Read as the union of the variants actually written down, it can be refuted, and is close to it: <Link href="/honest-assessment#union" style={{ color: 'var(--color-accent-blue)' }}>two cells remain, both losing</Link>. The count of
               refutations below is ledger bookkeeping and is unchanged: it counts tests registered with a failure condition, so the two strongest
               exclusions of the density law sit outside it. Whether they become counted rows is a decision for the project lead. Sources: explorer
               2026-11-12 (<code>exclusion_table_by_equation.py</code>, 44 executed losses by equation), the ledger blocks of 2026-09-24, 10-18,
@@ -621,7 +621,7 @@ export default function Home() {
                 and its one registered per-object test, globular clusters at &gamma; = 2, came back a{' '}
                 <Link href="/honest-assessment#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>fork</Link>, not a kill. That fork is open
                 only under the algebraic reading (L2, no action). Under the framework&apos;s action (L3), the registered γ = 2 point at the measured
-                knee is excluded too: at about 3.6σ on the data-facing refit with a smooth cluster edge (2026-12-04, post hoc; the registered hard-edged arm gave 1.9σ and missed an edge force). Which reading is the theory has not been decided.
+                knee is excluded too: placed in our galaxy&apos;s gravitational field, every one of 28 clusters fits worse than Newton (2026-12-05, pre-registered). Which reading is the theory has not been decided.
                 <details style={{ marginTop: '0.4rem' }}>
                   <summary style={{ cursor: 'pointer' }}>Which object each refutation tested (realization, variable, wiring, root)</summary>
                   <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.8rem', marginTop: '0.4rem' }}>
@@ -689,24 +689,20 @@ export default function Home() {
             <p id="why-keep-reading" style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', margin: '0.6rem 0 0', scrollMarginTop: '5rem' }}>
               <strong id="alive-or-dead" style={{ scrollMarginTop: '5rem' }}>So is the idea alive or dead?</strong> As tested physics: dead as far as it has been tested — no prediction
               that differs from MOND or ΛCDM survived the tests run so far, and this site says so. As a public record of how you find that out
-              honestly, it is alive and still being worked. As an ontology it is partly tested. Its own density substrate was run on Bell&apos;s
-              test and reaches S = 1.85, below Bell&apos;s local bound of 2 (the bare local construction: 1.98), as Bell&apos;s theorem requires of any local model; loophole-free experiments exclude every such model (Giustina et al. 2015 at 11.5 standard deviations; Shalm et al. 2015; Hensen et al. 2015); substrates with hidden communication were never
-              built (<Link href="/for-researchers#chsh" style={{ color: 'var(--color-accent-blue)' }}>details</Link>). Its other sharp commitment, a single absolute clock, is something instruments <em>have</em>{' '}
-              looked at for twenty years (Lorentz-violation searches), and the framework owes an answer to a known
-              naturalness problem there (<Link href="/for-researchers" style={{ color: 'var(--color-accent-blue)' }}>For Researchers</Link>,
-              artifact 2). Its other novel bets are untested, several because they are not yet sharp enough to test.{' '}
+              honestly, it is alive and still being worked. As an ontology it is partly tested: its simplest version fails Bell&apos;s test, and its
+              single absolute clock runs into a known problem (<a href="#bell-and-clock" style={{ color: 'var(--color-accent-blue)' }}>details</a>).
+              Its other novel bets are untested.{' '}
               <strong>Why keep reading a theory with zero confirmed predictions?</strong>{' '}
               Because this is what testing an idea in public looks like &mdash; you get to watch a
               theory be taken apart honestly: which claims collapsed into known physics, which died
               against data, and what that rules out for <em>any</em> theory of the same shape. The
-              autopsy is the product. In one sentence: the headline equation has no derived link to
-              galaxy rotation at all &mdash; the fits on this site run on the standard machinery of
-              MOND (Modified Newtonian Dynamics — a 40-year-old rival theory that tweaks gravity
-              instead of adding dark matter), and everywhere the equation&apos;s own variants
-              genuinely differed from MOND, the data killed them. What would count
+              autopsy is the product. What would count
               as a confirmation is a prediction that <em>differs</em> from MOND and &Lambda;CDM and
               wins; no test currently on the books can deliver that.
             </p>
+            {/* 2026-12-06: folded; the hero sends beginners to #alive-or-dead and this sat in their second screen (casual simulated visitor). */}
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', margin: '0.5rem 0 0' }}>
+            <summary style={{ cursor: 'pointer' }}>One count the scoreboard doesn&apos;t capture: the absolute clock</summary>
             <p style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', margin: '0.5rem 0 0' }}>
               <strong>One count the scoreboard doesn&apos;t capture:</strong> the &ldquo;6 refutations&rdquo; counts
               only tests <em>executed</em> against registered criteria. Separately, the framework&apos;s
@@ -720,6 +716,7 @@ export default function Home() {
               <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
               The &ldquo;6 refutations&rdquo; count read &ldquo;4&rdquo; until 2026-08-09 &mdash; the pre-recount number, stale here while the footer said 6.{' '}
               The preferred-frame range was corrected 2026-08-09 from &ldquo;11 to 28&rdquo; to 16&ndash;28 (the &ldquo;11&rdquo; had no derivation behind it), and on 2026-10-30 to 15&ndash;27 (α/π = 2.3&times;10<sup>&minus;3</sup>). A leftover sentence calling 16&ndash;28 &ldquo;the range the computation actually yields&rdquo; was removed 2026-11-06 (graduate simulated-visitor persona).
+            </details>
             </details>
           </section>
 

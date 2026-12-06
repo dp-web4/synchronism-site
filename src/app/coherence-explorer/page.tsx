@@ -13,7 +13,7 @@ function coherence(rho: number, gamma: number, rhoCrit: number): number {
 }
 
 const PRESET_CAPTIONS: { g: number; short: string; label: string }[] = [
-  { g: 0.046, short: 'γ = 0.05 · density fit (loses to MOND)', label: 'γ = 0.046 — the density version’s free fit to galaxies (its fitted knee is off this axis, so the drawn curve is not that fit; it lost, ΔBIC +2843)' },
+  { g: 0.046, short: 'γ = 0.05 · density fit (loses to MOND)', label: 'γ = 0.046 — the density version’s free fit to galaxies (its fitted knee is off this axis, so the drawn curve is not that fit; it lost, ΔBIC +2843). At this γ the rise spans about 13 powers of ten of density, more than this chart shows, so at the default ρ_crit the curve stops short of the C = 0.5 line.' },
   { g: 0.49, short: 'γ = 0.49 · galaxy fit', label: 'γ = 0.49 — the galaxy fit of the acceleration version (MOND there); drawn here for its shape only' },
   { g: 0.5, short: 'γ = ½ · MOND’s μ (if fed acceleration)', label: 'γ = ½ exactly — the same curve as MOND’s formula (MOND’s simple μ function; see note below)' },
   { g: 1.0, short: 'γ = 1 · start', label: 'γ = 1 — the starting value (display only)' },
@@ -74,119 +74,12 @@ export default function CoherenceExplorer() {
         <strong>What this toy is for:</strong> seeing the shape of the S-curve and what &#x03B3; does to it. It does
         not model any real material, and the density axis has no units. It opens at &#x03B3; = 1, a middle value picked for display, not a fitted number. <strong>One thing to try first:</strong> drag &#x03B3; up to 2 (the framework&apos;s original guess), then
         down to 0.5 and watch the S flatten into a gentle ramp. That flattening is what happens when the curve is fitted
-        to galaxies, and at &#x03B3; = &frac12; the ramp has exactly the shape of MOND&apos;s formula (when it is fed acceleration instead of density), which is why the galaxy fit is not a new prediction. The fitted &#x03B3; values quoted elsewhere on the site belong to other versions of this curve; they are explained in the &ldquo;For physicists&rdquo; note under the sliders.
+        to galaxies, and at &#x03B3; = &frac12; the ramp has exactly the shape of MOND&apos;s formula (when it is fed acceleration instead of density), which is why the galaxy fit is not a new prediction.
       </p>
 
       {/* Badge moved below the intro 2026-11-21 (casual visitor: jargon before touching anything); label in plain words */}
       <ValidationBadge status="reparametrization" label="At one dial setting (γ = ½) this curve is a formula physics already had (MOND's, when fed acceleration; and, in the dark-energy sector, standard cosmology's Λ, the cosmological constant), so it is not new" />
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
-        <div className="card" style={{ marginBottom: '1.5rem', borderLeft: '3px solid var(--color-accent-violet)' }}>
-          <h3 style={{ marginBottom: '0.5rem' }}>What is coherence?</h3>
-          <p style={{ color: 'var(--color-accent-warm)', fontSize: '0.95rem', marginBottom: '0.75rem', fontStyle: 'italic' }}>
-            Coherence &#x2248; 0 is like a crowd of strangers in a plaza &mdash; everyone moving independently, no shared rhythm.
-            Coherence &#x2248; 1 is like a marching band &mdash; everyone in lockstep.
-            This curve shows how a system transitions between the two as density increases.
-          </p>
-          <p style={{ color: 'var(--color-text-secondary)', marginBottom: '0.5rem' }}>
-            This tool plots the coherence function &mdash; the single equation at the heart of Synchronism.
-            It takes a density (&#x03C1;) and returns a coherence value between 0 (sparse/independent)
-            and 1 (dense/collective).
-          </p>
-          <p style={{ color: 'var(--color-accent-warm)', fontSize: '0.95rem', marginBottom: '0.5rem' }}>
-            After trying &#x03B3;, move &#x03C1;<sub>crit</sub>: it slides the curve sideways without changing its shape.
-          </p>
-          <details style={{ marginBottom: '0.25rem' }}>
-          <summary style={{ cursor: 'pointer', color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-            For physicists: what the formula gets wrong, the &#x03B3; regimes, and the fine print (folded 2026-11-13 so the page starts as a beginner tool)
-          </summary>
-          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '0.5rem', marginTop: '0.5rem', padding: '0.5rem 0.75rem', background: 'rgba(139,92,246,0.07)', borderRadius: '0.375rem', borderLeft: '2px solid rgba(139,92,246,0.4)' }}>
-            <strong>What this shows / what it gets wrong:</strong> the tool shows how the curve&apos;s
-            shape responds to its two settings, &#x03B3; and &#x03C1;<sub>crit</sub> (density is the axis, not a setting) &mdash; that part is faithful. What the formula gets
-            wrong, and you should know before sliding: the &#x03B3; = 2/&#x221A;N<sub>corr</sub> sharpness
-            rule runs <em>backwards</em> against real condensed-matter physics (the most correlated
-            systems get the flattest curves; real BCS transitions are among nature&apos;s sharpest), and
-            the &#x201C;&#x03C1;<sub>crit</sub>&#x201D; slider marks a <em>saturation knee</em>, not the
-            curve&apos;s midpoint &mdash; at &#x03C1;<sub>crit</sub> and &#x03B3; = 2 the curve already reads
-            C &#x2248; 0.88, and the true C = 0.5 midpoint sits near 0.32&#x00B7;&#x03C1;<sub>crit</sub>.
-            Both numbers are &#x03B3;-specific: the live readout by the &#x03C1;<sub>crit</sub> slider
-            recomputes them as you drag &#x03B3;. Details in the caveats below.
-          </p>
-          <div style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginBottom: '0.5rem', padding: '0.5rem 0.75rem', background: 'rgba(239,68,68,0.06)', borderRadius: '0.375rem', borderLeft: '2px solid rgba(239,68,68,0.4)' }}>
-            <strong>&#x26A0; Terminology note for physicists:</strong> &ldquo;Coherence&rdquo; here means <em>density-driven collective ordering</em> (C&nbsp;&#x2248;&nbsp;0 = sparse/independent; C&nbsp;&#x2248;&nbsp;1 = dense/collective). It is a <em>different quantity</em> from <strong>quantum phase coherence</strong> as used in condensed-matter physics (off-diagonal long-range order), not its opposite: the two axes are orthogonal. Macroscopic quantum states show why &mdash; BEC/BCS condensates are simultaneously quantum-coherent <em>and</em> collective. That this equation nonetheless places them at low C (their large N<sub>corr</sub> flattens the curve through &#x03B3; = 2/&#x221A;N<sub>corr</sub>) is a property of that audited-negative, sign-inverted &#x03B3; map, not a sign that the two quantities run against each other.
-            <details style={{ marginTop: '0.35rem' }}>
-              <summary style={{ cursor: 'pointer' }}>Revision note</summary>
-              This note previously called site coherence &ldquo;<em>anti-correlated</em> with quantum phase coherence&rdquo; and, two sentences later, &ldquo;orthogonal&rdquo;; this note and the paragraph above it also labelled C&nbsp;&#x2248;&nbsp;0 &ldquo;quantum-like&rdquo; and C&nbsp;&#x2248;&nbsp;1 &ldquo;classical-like.&rdquo; Only &ldquo;orthogonal&rdquo; is defensible (condensates are both quantum-coherent and collective), so the anti-correlation wording and the quantum/classical labels were removed.
-            </details>
-          </div>
-          <p style={{ color: 'var(--color-text-secondary)', marginBottom: '0.5rem' }}>
-            <strong>&#x03B3;</strong> = 2/&#x221A;N<sub>corr</sub> was proposed as the transition sharpness. What it actually sets is the
-            initial slope (C &#x2248; &#x03B3;x at low density), how fast C approaches 1 and, below &#x03B3; &asymp; 1, the width of the switch (in dex, where 1 dex = a factor of 10 in density: 13 dex at &#x03B3; = 0.046, 1.9 at &frac12;); for &#x03B3; above ~1 it mostly moves the knee
-            (toward 0.77&nbsp;&#x03C1;<sub>crit</sub>/&#x03B3; as &#x03B3; grows, from 2u&nbsp;tanh&nbsp;u = 1; that asymptote is 13% low at &#x03B3; = 1 and 7% low at &#x03B3; = 2, against the exact inflection at 0.89 and 0.42&nbsp;&#x03C1;<sub>crit</sub>; corrected 2026-11-13 from 15% and 8%. In this sentence &ldquo;knee&rdquo; means the inflection point of C on a log-density axis, which at &#x03B3; &asymp; &frac12; sits near 2&#x03C1;<sub>crit</sub>, close to the C = 0.5 point; the chart&apos;s dotted marker is &#x03C1; = &#x03C1;<sub>crit</sub>, and &rho;<sub>crit</sub> itself is a reference scale, not the half-way point: C(&#x03C1;<sub>crit</sub>) = tanh(&#x03B3; ln 2), 0.60 at the default &#x03B3; = 1 and 0.33 at the fitted &#x03B3; &#x2248; 0.49) rather than sharpening it, so it trades off against &#x03C1;<sub>crit</sub>{' '}
-            (<a href="/gamma-boundary" style={{ color: 'var(--color-accent-blue)' }}>derivation</a>; added 2026-10-23).
-            High &#x03B3; (&gt; 1.4, small N<sub>corr</sub>) = <em>single-particle / uncorrelated</em> regime (ideal gases, free atoms);
-            &#x03B3; &#x2248; 1 = where the archive&apos;s fitted chemistry &#x03B3; values cluster &mdash; nothing in C(&#x03C1;) singles it out (<a href="/gamma-boundary" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Boundary</a>, retracted 2026-08-09);
-            low &#x03B3; (&lt; 0.6, large N<sub>corr</sub>) = <em>many particles moving together</em> (BEC, superconductors, superfluids) &mdash; which does <strong>not</strong> mean C near 1: low &#x03B3; gives <em>low</em> C at any plottable density (see &ldquo;What to notice&rdquo; below).
-            Note: these labels come only through &#x03B3; = 2/&#x221A;N<sub>corr</sub>, the relation this page&apos;s caveat below calls sign-inverted, so under that inversion they point the wrong way (flagged 2026-10-22). They describe the <em>number of correlated degrees of freedom</em>, not the standard quantum/classical distinction — BEC and BCS superconductors appear in the &ldquo;collective&rdquo; basin, which is correct (they have large N<sub>corr</sub>).
-          </p>
-          <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginBottom: '0.5rem', padding: '0.5rem 0.75rem', background: 'rgba(239,68,68,0.06)', borderRadius: '0.375rem', borderLeft: '2px solid rgba(239,68,68,0.4)' }}>
-            <strong>&#x26A0; Sign-inversion caveat:</strong> &#x03B3; = 2/&#x221A;N<sub>corr</sub> is <em>structurally
-            inverted</em> relative to real condensed-matter physics — more correlation (larger N<sub>corr</sub>) gives a{' '}
-            <em>smaller</em> &#x03B3;, i.e. a <em>flatter</em> transition, assigning the flattest curve to BCS
-            superconductors (which have a sharp real T<sub>c</sub>) and the sharpest curve to an ideal gas (which has
-            no real phase transition). See the{' '}
-            <a href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Calculator</a>{' '}
-            for the full sign-inversion accounting.
-          </p>
-          <p style={{ color: 'var(--color-accent-warm)', fontSize: '0.85rem' }}>
-            <strong>What to notice:</strong> Move &#x03B3; from 2.0 downward and watch the curve flatten.
-            Nothing special happens to the curve at &#x03B3; &#x2248; 1: it is
-            not a steepness extremum, and the old label placing chemistry and biology at a &#x03B3; &#x2248; 1 boundary was
-            retracted on <a href="/gamma-boundary" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Boundary</a> (chemistry
-            &#x03B3; values were fitted there; no biology placement follows from C). Notice also the two presets
-            &#x03B3; = 0.49 (&ldquo;galaxy fit&rdquo;) and &#x03B3; = &frac12; (&ldquo;same curve as MOND&rdquo;): they are almost the same
-            number because the free galaxy fit lands on MOND&apos;s curve. That is why the fit is not a new prediction. (The slope is actually largest at &#x03C1; = 0 on a linear
-            &#x03C1; axis; on a log axis, the peak slope grows as &#x03B3; <em>increases</em> &mdash;
-            e.g. peak dC/d(ln&#x03C1;) &#x2248; 0.375 at &#x03B3;=2 vs exactly 0.25 at &#x03B3;=0.5, i.e.
-            per decade on this chart&apos;s log&#x2081;&#x2080; axis &#x2248; 0.86 vs &#x2248; 0.58 (multiply by ln&nbsp;10
-            &#x2248; 2.303) &mdash; consistent with &#x03B3;=2 being the sharpest curve. Corrected 2026-09-15: these
-            were per-e-fold values labelled per decade.)
-            The slider goes down to &#x03B3; = 0.01: on the canonical ladder BEC sits near
-            &#x03B3; &#x2248; 2&#xD7;10<sup>&#x2212;3</sup> (N<sub>corr</sub> = 10<sup>6</sup>) and BCS
-            superconductors near &#x03B3; &#x2248; 6&#xD7;10<sup>&#x2212;4</sup>{' '}
-            (N<sub>corr</sub> = 10<sup>7</sup>) &mdash; both below the slider&apos;s floor (use the{' '}
-            <a href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Calculator</a>{' '}
-            to reach those regimes). At very low &#x03B3; the curve is nearly flat <em>near C&nbsp;=&nbsp;0</em> &mdash; a very
-            long, gentle ramp. At &#x03B3; = 0.01, C is still only 0.23 at 10<sup>10</sup>&times;&#x03C1;<sub>crit</sub>,
-            and reaching C = 0.5 takes ~10<sup>24</sup>&times;. <strong>Turning &#x03B3; down lowers C</strong> over any
-            density range you can plot, even though the &ldquo;many correlated particles&rdquo; label above sounds like
-            the opposite.
-          </p>
-          <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>
-            <strong>Why &#x03B3; is decoupled from N<sub>corr</sub> here:</strong> This tool sets &#x03B3;
-            directly to explore how curve shape depends on &#x03B3;, independently of any
-            physical system. The relationship &#x03B3; = 2/&#x221A;N<sub>corr</sub> links &#x03B3; to
-            real systems &mdash; use the{' '}
-            <a href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Calculator</a>{' '}
-            to enter a physical N<sub>corr</sub> and see where a real system lands.
-          </p>
-          </details>
-        </div>
-
-        <div style={{ background: 'rgba(139,92,246,0.07)', border: '1px solid rgba(139,92,246,0.2)', borderRadius: '0.375rem', padding: '0.75rem 1rem', marginBottom: '1rem', fontSize: '0.88rem' }}>
-          <strong>What the symbols do, in plain language:</strong>
-          <ul style={{ marginTop: '0.5rem', marginBottom: 0, color: 'var(--color-text-secondary)' }}>
-            <li><strong>ln(x)</strong> — logarithm: it compresses huge ranges into small ones. A density 1,000× bigger becomes only ~7 units bigger inside the equation (natural log); on this chart&apos;s base-10 axis the same jump is 3 gridlines. The compression does <em>not</em> let one curve span quantum to cosmic scales: at any sharp γ the tanh saturates within ~1.6 decades of the knee, which is why the &ldquo;80 orders of magnitude&rdquo; unification was refuted (Session 633; corrected here 2026-09-14).</li>
-            <li><strong>tanh(u)</strong> — the &ldquo;S-curve&rdquo; shape. At u = 0 it returns 0; as u grows it rises, steeply at first, and levels off toward 1. Here u = &#x03B3; ln(1 + &#x03C1;/&#x03C1;<sub>crit</sub>) is never negative, so C always runs from 0 (no density) to 1 (very dense). Think of a dimmer whose response &#x03B3; sets: gradual at &#x03B3; &#x2248; &frac12;, steeper at large &#x03B3;.</li>
-            <li><strong>&#x03B3;</strong> — small &#x03B3; = a long gentle ramp; above &#x03B3; &asymp; 1, more &#x03B3; mostly slides the curve left and narrows it only a little. No &#x03B3; makes the rise sudden: the 10&ndash;90% width is 1.50 dex at &#x03B3; = 1, 1.33 at 2 and 1.20 at 10, and never goes below 1.17 dex, its limit as &#x03B3; grows without bound (see the readout). That floor comes from the +1 in ln(1 + &#x03C1;/&#x03C1;<sub>crit</sub>), not from tanh (<a href="/coherence-function#what-the-template-forbids" style={{ color: 'var(--color-accent-blue)' }}>why</a>). <strong>Warning first:</strong> the framework&apos;s rule for <em>which</em> material gets which &#x03B3; (&#x03B3; = 2/&radic;N<sub>corr</sub>: free atoms &rarr; 2, superconductors &rarr; ~6×10⁻⁴) runs backwards against real condensed-matter physics, where superconductors switch on abruptly. So treat this tool as a shape toy for learning the curve, not a map of real materials (details further down).</li>
-            <li><strong>&#x03C1;<sub>crit</sub></strong> — the density where the dimensionless argument x = &#x03C1;/&#x03C1;<sub>crit</sub> equals 1; a reference point set by fitting, not a physical critical point and <em>not</em> the curve&apos;s midpoint: C(&#x03C1;<sub>crit</sub>) = tanh(&#x03B3; ln 2) is &#x03B3;-dependent (0.327 at &#x03B3; = 0.49, 0.60 at &#x03B3; = 1, 0.88 at &#x03B3; = 2 &mdash; the three values printed on three pages of this site are all correct, at those three &#x03B3;).</li>
-          </ul>
-        </div>
-        <p style={{ marginBottom: '1rem' }}>
-          Adjust &#x03B3; and &#x03C1;<sub>crit</sub> to see how the coherence function
-          C(&#x03C1;) = tanh(&#x03B3; &middot; ln(&#x03C1;/&#x03C1;<sub>crit</sub> + 1)) responds.
-          The dashed amber line marks C = 0.50; the dotted knee marker (&#x03C1; = &#x03C1;<sub>crit</sub>) is <em>not</em> where C = 0.5 &mdash; the curve&apos;s value there depends on &#x03B3; (its label shows it).
-        </p>
-
         <div className="card" style={{ marginBottom: '1.5rem' }}>
           <svg viewBox={`0 0 ${svgW} ${svgH}`} style={{ width: '100%', height: 'auto', display: 'block' }}>
             {/* Grid lines */}
@@ -239,6 +132,12 @@ export default function CoherenceExplorer() {
           </svg>
         </div>
 
+        <p style={{ marginBottom: '1rem' }}>
+          Adjust &#x03B3; and &#x03C1;<sub>crit</sub> to see how the coherence function
+          C(&#x03C1;) = tanh(&#x03B3; &middot; ln(&#x03C1;/&#x03C1;<sub>crit</sub> + 1)) responds.
+          The dashed amber line marks C = 0.50; the dotted knee marker (&#x03C1; = &#x03C1;<sub>crit</sub>) is <em>not</em> where C = 0.5 &mdash; the curve&apos;s value there depends on &#x03B3; (its label shows it).
+        </p>
+
         {/* Orientation line above the sliders (visitor 2026-09-23: beginners met the γ default with no frame). */}
         <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '1rem' }}>
           <strong>Before you drag:</strong> &#x03B3; is a shape dial. Drag it and watch the S change; that is all this toy shows.
@@ -250,7 +149,7 @@ export default function CoherenceExplorer() {
           <div className="card">
             <label style={{ display: 'block', marginBottom: '0.5rem', fontSize: '0.9rem' }}>
               <strong>&#x03B3;, how wide the switch is</strong> = <span style={{ fontFamily: 'monospace', color: 'var(--color-accent-violet)' }}>{gamma < 0.1 ? gamma.toFixed(3) : gamma.toFixed(2)}</span>
-              {gamma > 0 && <span title="Width of the rise from C = 0.1 to C = 0.9, in decades of density (1 dex = a factor of 10). Above γ ≈ 1 it barely shrinks; more γ mostly moves the rise to lower density." style={{ color: 'var(--color-text-muted)', fontSize: '0.8em' }}> &middot; width {Math.log10((Math.exp(Math.atanh(0.9) / gamma) - 1) / (Math.exp(Math.atanh(0.1) / gamma) - 1)).toFixed(2)} dex <span style={{ color: 'var(--color-text-muted)' }}>(powers of ten of density)</span></span>}
+              {gamma > 0 && <span title="Width of the rise from C = 0.1 to C = 0.9, in decades of density (1 dex = a factor of 10). Above γ ≈ 1 it barely shrinks; more γ mostly moves the rise to lower density." style={{ color: 'var(--color-text-muted)', fontSize: '0.8em' }}> &middot; width {Math.log10((Math.exp(Math.atanh(0.9) / gamma) - 1) / (Math.exp(Math.atanh(0.1) / gamma) - 1)).toFixed(2)} dex <span style={{ color: 'var(--color-text-muted)' }}>(the rise from 10% to 90% takes a {(() => { const w = Math.log10((Math.exp(Math.atanh(0.9) / gamma) - 1) / (Math.exp(Math.atanh(0.1) / gamma) - 1)); return w < 3 ? `${Math.round(Math.pow(10, w))}×` : `10^${w.toFixed(0)}×`; })()} increase in density)</span></span>}
             </label>
             <input
               type="range" min="0.01" max="4.0" step="0.01" value={gamma}
@@ -351,6 +250,8 @@ export default function CoherenceExplorer() {
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginTop: '0.25rem' }}>
               Lower &#x03C1;<sub>crit</sub> moves the whole curve left, and higher moves it right. It sets the scale, not the shape, and it does not mark a transition.
             </p>
+            <details style={{ marginTop: '0.4rem' }}>
+            <summary style={{ cursor: 'pointer', fontSize: '0.78rem', color: 'var(--color-text-secondary)' }}>For physicists: why this slider carries no shape information, and where C = 0.5 sits</summary>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.75rem', marginTop: '0.25rem', borderLeft: '2px solid rgba(139,92,246,0.6)', paddingLeft: '0.5rem' }}>
               <strong style={{ color: '#a78bfa' }}>This slider carries no shape information &mdash; and that is the
               point (added 2026-08-08).</strong> C depends on &#x03C1; and &#x03C1;<sub>crit</sub> only through the
@@ -379,6 +280,7 @@ export default function CoherenceExplorer() {
               SPARC-preferred &#x03B3; = 0.49 the midpoint is at 2.07&middot;&#x03C1;<sub>crit</sub>,
               i.e. <em>above</em> the knee).
             </p>
+            </details>
           </div>
         </div>
 
@@ -433,6 +335,110 @@ export default function CoherenceExplorer() {
               {coherence(rhoCrit * 100, gamma, rhoCrit).toFixed(4)}
             </p>
           </div>
+        </div>
+
+        {/* 2026-12-06: the explanation cards moved below the controls (all four simulated-visitor personas: ~2,000 words before the slider). */}
+        <h2 style={{ marginTop: '2rem' }}>What the curve means</h2>
+        <div className="card" style={{ marginBottom: '1.5rem', borderLeft: '3px solid var(--color-accent-violet)' }}>
+          <h3 style={{ marginBottom: '0.5rem' }}>What is coherence?</h3>
+          <p style={{ color: 'var(--color-accent-warm)', fontSize: '0.95rem', marginBottom: '0.75rem', fontStyle: 'italic' }}>
+            Coherence &#x2248; 0 is like a crowd of strangers in a plaza &mdash; everyone moving independently, no shared rhythm.
+            Coherence &#x2248; 1 is like a marching band &mdash; everyone in lockstep.
+            This curve shows how a system transitions between the two as density increases.
+          </p>
+          <p style={{ color: 'var(--color-text-secondary)', marginBottom: '0.5rem' }}>
+            This tool plots the coherence function &mdash; the single equation at the heart of Synchronism.
+            It takes a density (&#x03C1;) and returns a coherence value between 0 (sparse/independent)
+            and 1 (dense/collective).
+          </p>
+          <p style={{ color: 'var(--color-accent-warm)', fontSize: '0.95rem', marginBottom: '0.5rem' }}>
+            After trying &#x03B3;, move &#x03C1;<sub>crit</sub>: it slides the curve sideways without changing its shape.
+          </p>
+          <details style={{ marginBottom: '0.25rem' }}>
+          <summary style={{ cursor: 'pointer', color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
+            For physicists: what the formula gets wrong, the &#x03B3; regimes, and the fine print
+          </summary>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '0.5rem', marginTop: '0.5rem', padding: '0.5rem 0.75rem', background: 'rgba(139,92,246,0.07)', borderRadius: '0.375rem', borderLeft: '2px solid rgba(139,92,246,0.4)' }}>
+            <strong>What this shows / what it gets wrong:</strong> the tool shows how the curve&apos;s
+            shape responds to its two settings, &#x03B3; and &#x03C1;<sub>crit</sub> (density is the axis, not a setting) &mdash; that part is faithful. What the formula gets
+            wrong, and you should know before sliding: the &#x03B3; = 2/&#x221A;N<sub>corr</sub> sharpness
+            rule runs <em>backwards</em> against real condensed-matter physics (the most correlated
+            systems get the flattest curves; real BCS transitions are among nature&apos;s sharpest), and
+            the &#x201C;&#x03C1;<sub>crit</sub>&#x201D; slider marks a <em>saturation knee</em>, not the
+            curve&apos;s midpoint &mdash; at &#x03C1;<sub>crit</sub> and &#x03B3; = 2 the curve already reads
+            C &#x2248; 0.88, and the true C = 0.5 midpoint sits near 0.32&#x00B7;&#x03C1;<sub>crit</sub>.
+            Both numbers are &#x03B3;-specific: the live readout by the &#x03C1;<sub>crit</sub> slider
+            recomputes them as you drag &#x03B3;. Details in the caveats below.
+          </p>
+          <div style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginBottom: '0.5rem', padding: '0.5rem 0.75rem', background: 'rgba(239,68,68,0.06)', borderRadius: '0.375rem', borderLeft: '2px solid rgba(239,68,68,0.4)' }}>
+            <strong>&#x26A0; Terminology note for physicists:</strong> &ldquo;Coherence&rdquo; here means <em>density-driven collective ordering</em> (C&nbsp;&#x2248;&nbsp;0 = sparse/independent; C&nbsp;&#x2248;&nbsp;1 = dense/collective). It is a <em>different quantity</em> from <strong>quantum phase coherence</strong> as used in condensed-matter physics (off-diagonal long-range order), not its opposite: the two axes are orthogonal. Macroscopic quantum states show why &mdash; BEC/BCS condensates are simultaneously quantum-coherent <em>and</em> collective. That this equation nonetheless places them at low C (their large N<sub>corr</sub> flattens the curve through &#x03B3; = 2/&#x221A;N<sub>corr</sub>) is a property of that audited-negative, sign-inverted &#x03B3; map, not a sign that the two quantities run against each other.
+            <details style={{ marginTop: '0.35rem' }}>
+              <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+              This note previously called site coherence &ldquo;<em>anti-correlated</em> with quantum phase coherence&rdquo; and, two sentences later, &ldquo;orthogonal&rdquo;; this note and the paragraph above it also labelled C&nbsp;&#x2248;&nbsp;0 &ldquo;quantum-like&rdquo; and C&nbsp;&#x2248;&nbsp;1 &ldquo;classical-like.&rdquo; Only &ldquo;orthogonal&rdquo; is defensible (condensates are both quantum-coherent and collective), so the anti-correlation wording and the quantum/classical labels were removed.
+            </details>
+          </div>
+          <p style={{ color: 'var(--color-text-secondary)', marginBottom: '0.5rem' }}>
+            <strong>&#x03B3;</strong> = 2/&#x221A;N<sub>corr</sub> was proposed as the transition sharpness. What it actually sets is the
+            initial slope (C &#x2248; &#x03B3;x at low density), how fast C approaches 1 and, below &#x03B3; &asymp; 1, the width of the switch (in dex, where 1 dex = a factor of 10 in density: 13 dex at &#x03B3; = 0.046, 1.9 at &frac12;); for &#x03B3; above ~1 it mostly moves the knee
+            (toward 0.77&nbsp;&#x03C1;<sub>crit</sub>/&#x03B3; as &#x03B3; grows, from 2u&nbsp;tanh&nbsp;u = 1; that asymptote is 13% low at &#x03B3; = 1 and 7% low at &#x03B3; = 2, against the exact inflection at 0.89 and 0.42&nbsp;&#x03C1;<sub>crit</sub>; corrected 2026-11-13 from 15% and 8%. In this sentence &ldquo;knee&rdquo; means the inflection point of C on a log-density axis, which at &#x03B3; &asymp; &frac12; sits near 2&#x03C1;<sub>crit</sub>, close to the C = 0.5 point; the chart&apos;s dotted marker is &#x03C1; = &#x03C1;<sub>crit</sub>, and &rho;<sub>crit</sub> itself is a reference scale, not the half-way point: C(&#x03C1;<sub>crit</sub>) = tanh(&#x03B3; ln 2), 0.60 at the default &#x03B3; = 1 and 0.33 at the fitted &#x03B3; &#x2248; 0.49) rather than sharpening it, so it trades off against &#x03C1;<sub>crit</sub>{' '}
+            (<a href="/gamma-boundary" style={{ color: 'var(--color-accent-blue)' }}>derivation</a>; added 2026-10-23).
+            High &#x03B3; (&gt; 1.4, small N<sub>corr</sub>) = <em>single-particle / uncorrelated</em> regime (ideal gases, free atoms);
+            &#x03B3; &#x2248; 1 = where the archive&apos;s fitted chemistry &#x03B3; values cluster &mdash; nothing in C(&#x03C1;) singles it out (<a href="/gamma-boundary" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Boundary</a>, retracted 2026-08-09);
+            low &#x03B3; (&lt; 0.6, large N<sub>corr</sub>) = <em>many particles moving together</em> (BEC, superconductors, superfluids) &mdash; which does <strong>not</strong> mean C near 1: low &#x03B3; gives <em>low</em> C at any plottable density (see &ldquo;What to notice&rdquo; below).
+            Note: these labels come only through &#x03B3; = 2/&#x221A;N<sub>corr</sub>, the relation this page&apos;s caveat below calls sign-inverted, so under that inversion they point the wrong way (flagged 2026-10-22). They describe the <em>number of correlated degrees of freedom</em>, not the standard quantum/classical distinction — BEC and BCS superconductors appear in the &ldquo;collective&rdquo; basin, which is correct (they have large N<sub>corr</sub>).
+          </p>
+          <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginBottom: '0.5rem', padding: '0.5rem 0.75rem', background: 'rgba(239,68,68,0.06)', borderRadius: '0.375rem', borderLeft: '2px solid rgba(239,68,68,0.4)' }}>
+            <strong>&#x26A0; Sign-inversion caveat:</strong> &#x03B3; = 2/&#x221A;N<sub>corr</sub> is <em>structurally
+            inverted</em> relative to real condensed-matter physics — more correlation (larger N<sub>corr</sub>) gives a{' '}
+            <em>smaller</em> &#x03B3;, i.e. a <em>flatter</em> transition, assigning the flattest curve to BCS
+            superconductors (which have a sharp real T<sub>c</sub>) and the sharpest curve to an ideal gas (which has
+            no real phase transition). See the{' '}
+            <a href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Calculator</a>{' '}
+            for the full sign-inversion accounting.
+          </p>
+          <p style={{ color: 'var(--color-accent-warm)', fontSize: '0.85rem' }}>
+            <strong>What to notice:</strong> Move &#x03B3; from 2.0 downward and watch the curve flatten.
+            Nothing special happens to the curve at &#x03B3; &#x2248; 1: it is
+            not a steepness extremum, and the old label placing chemistry and biology at a &#x03B3; &#x2248; 1 boundary was
+            retracted on <a href="/gamma-boundary" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Boundary</a> (chemistry
+            &#x03B3; values were fitted there; no biology placement follows from C). Notice also the two presets
+            &#x03B3; = 0.49 (&ldquo;galaxy fit&rdquo;) and &#x03B3; = &frac12; (&ldquo;same curve as MOND&rdquo;): they are almost the same
+            number because the free galaxy fit lands on MOND&apos;s curve. That is why the fit is not a new prediction. (The slope is actually largest at &#x03C1; = 0 on a linear
+            &#x03C1; axis; on a log axis, the peak slope grows as &#x03B3; <em>increases</em> &mdash;
+            e.g. peak dC/d(ln&#x03C1;) &#x2248; 0.375 at &#x03B3;=2 vs exactly 0.25 at &#x03B3;=0.5, i.e.
+            per decade on this chart&apos;s log&#x2081;&#x2080; axis &#x2248; 0.86 vs &#x2248; 0.58 (multiply by ln&nbsp;10
+            &#x2248; 2.303) &mdash; consistent with &#x03B3;=2 being the sharpest curve. Corrected 2026-09-15: these
+            were per-e-fold values labelled per decade.)
+            The slider goes down to &#x03B3; = 0.01: on the canonical ladder BEC sits near
+            &#x03B3; &#x2248; 2&#xD7;10<sup>&#x2212;3</sup> (N<sub>corr</sub> = 10<sup>6</sup>) and BCS
+            superconductors near &#x03B3; &#x2248; 6&#xD7;10<sup>&#x2212;4</sup>{' '}
+            (N<sub>corr</sub> = 10<sup>7</sup>) &mdash; both below the slider&apos;s floor (use the{' '}
+            <a href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Calculator</a>{' '}
+            to reach those regimes). At very low &#x03B3; the curve is nearly flat <em>near C&nbsp;=&nbsp;0</em> &mdash; a very
+            long, gentle ramp. At &#x03B3; = 0.01, C is still only 0.23 at 10<sup>10</sup>&times;&#x03C1;<sub>crit</sub>,
+            and reaching C = 0.5 takes ~10<sup>24</sup>&times;. <strong>Turning &#x03B3; down lowers C</strong> over any
+            density range you can plot, even though the &ldquo;many correlated particles&rdquo; label above sounds like
+            the opposite.
+          </p>
+          <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>
+            <strong>Why &#x03B3; is decoupled from N<sub>corr</sub> here:</strong> This tool sets &#x03B3;
+            directly to explore how curve shape depends on &#x03B3;, independently of any
+            physical system. The relationship &#x03B3; = 2/&#x221A;N<sub>corr</sub> links &#x03B3; to
+            real systems &mdash; use the{' '}
+            <a href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Calculator</a>{' '}
+            to enter a physical N<sub>corr</sub> and see where a real system lands.
+          </p>
+          </details>
+        </div>
+
+        <div style={{ background: 'rgba(139,92,246,0.07)', border: '1px solid rgba(139,92,246,0.2)', borderRadius: '0.375rem', padding: '0.75rem 1rem', marginBottom: '1rem', fontSize: '0.88rem' }}>
+          <strong>What the symbols do, in plain language:</strong>
+          <ul style={{ marginTop: '0.5rem', marginBottom: 0, color: 'var(--color-text-secondary)' }}>
+            <li><strong>ln(x)</strong> — logarithm: it compresses huge ranges into small ones. A density 1,000× bigger becomes only ~7 units bigger inside the equation (natural log); on this chart&apos;s base-10 axis the same jump is 3 gridlines. The compression does <em>not</em> let one curve span quantum to cosmic scales: at any sharp γ the tanh saturates within ~1.6 decades of the knee, which is why the &ldquo;80 orders of magnitude&rdquo; unification was refuted (Session 633; corrected here 2026-09-14).</li>
+            <li><strong>tanh(u)</strong> — the &ldquo;S-curve&rdquo; shape. At u = 0 it returns 0; as u grows it rises, steeply at first, and levels off toward 1. Here u = &#x03B3; ln(1 + &#x03C1;/&#x03C1;<sub>crit</sub>) is never negative, so C always runs from 0 (no density) to 1 (very dense). Think of a dimmer whose response &#x03B3; sets: gradual at &#x03B3; &#x2248; &frac12;, steeper at large &#x03B3;.</li>
+            <li><strong>&#x03B3;</strong> — small &#x03B3; = a long gentle ramp; above &#x03B3; &asymp; 1, more &#x03B3; mostly slides the curve left and narrows it only a little. No &#x03B3; makes the rise sudden: the 10&ndash;90% width is 1.50 dex at &#x03B3; = 1, 1.33 at 2 and 1.20 at 10, and never goes below 1.17 dex, its limit as &#x03B3; grows without bound (see the readout). That floor comes from the +1 in ln(1 + &#x03C1;/&#x03C1;<sub>crit</sub>), not from tanh (<a href="/coherence-function#what-the-template-forbids" style={{ color: 'var(--color-accent-blue)' }}>why</a>). <strong>Warning first:</strong> the framework&apos;s rule for <em>which</em> material gets which &#x03B3; (&#x03B3; = 2/&radic;N<sub>corr</sub>: free atoms &rarr; 2, superconductors &rarr; ~6×10⁻⁴) runs backwards against real condensed-matter physics, where superconductors switch on abruptly. So treat this tool as a shape toy for learning the curve, not a map of real materials (details further down).</li>
+            <li><strong>&#x03C1;<sub>crit</sub></strong> — the density where the dimensionless argument x = &#x03C1;/&#x03C1;<sub>crit</sub> equals 1; a reference point set by fitting, not a physical critical point and <em>not</em> the curve&apos;s midpoint: C(&#x03C1;<sub>crit</sub>) = tanh(&#x03B3; ln 2) is &#x03B3;-dependent (0.327 at &#x03B3; = 0.49, 0.60 at &#x03B3; = 1, 0.88 at &#x03B3; = 2 &mdash; the three values printed on three pages of this site are all correct, at those three &#x03B3;).</li>
+          </ul>
         </div>
       </section>
 

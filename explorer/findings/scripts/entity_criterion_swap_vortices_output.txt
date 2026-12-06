@@ -1,0 +1,18 @@
+K=6
+  h=  0.0  vortices A=   10.5  B2=  132.0  Delta2=0.000  Delta2_globalrot_removed=0.038  |phi|=0.039 rad  frac rows/cols with changed torus winding=0.625
+  h=  0.5  vortices A=   10.5  B2=   83.5  Delta2=0.167  Delta2_globalrot_removed=0.177  |phi|=0.050 rad  frac rows/cols with changed torus winding=0.607
+  h=  2.0  vortices A=    9.5  B2=   45.5  Delta2=0.306  Delta2_globalrot_removed=0.310  |phi|=0.068 rad  frac rows/cols with changed torus winding=0.559
+  h=  8.0  vortices A=   10.5  B2=   22.5  Delta2=0.340  Delta2_globalrot_removed=0.340  |phi|=0.035 rad  frac rows/cols with changed torus winding=0.539
+  h= 32.0  vortices A=   12.0  B2=   12.5  Delta2=0.494  Delta2_globalrot_removed=0.496  |phi|=0.095 rad  frac rows/cols with changed torus winding=0.500
+K=12
+  h=  0.0  vortices A=    2.0  B2=   35.0  Delta2=0.000  Delta2_globalrot_removed=0.007  |phi|=0.007 rad  frac rows/cols with changed torus winding=0.322
+  h=  0.5  vortices A=    2.0  B2=   14.5  Delta2=0.165  Delta2_globalrot_removed=0.166  |phi|=0.007 rad  frac rows/cols with changed torus winding=0.275
+  h=  2.0  vortices A=    2.0  B2=   10.0  Delta2=0.182  Delta2_globalrot_removed=0.182  |phi|=0.008 rad  frac rows/cols with changed torus winding=0.229
+  h=  8.0  vortices A=    2.0  B2=    4.0  Delta2=0.142  Delta2_globalrot_removed=0.141  |phi|=0.012 rad  frac rows/cols with changed torus winding=0.113
+  h= 32.0  vortices A=    2.0  B2=    2.5  Delta2=0.130  Delta2_globalrot_removed=0.128  |phi|=0.022 rad  frac rows/cols with changed torus winding=0.088
+K=24
+  h=  0.0  vortices A=    2.0  B2=   17.5  Delta2=0.000  Delta2_globalrot_removed=0.014  |phi|=0.015 rad  frac rows/cols with changed torus winding=0.191
+  h=  0.5  vortices A=    2.0  B2=    9.5  Delta2=0.115  Delta2_globalrot_removed=0.118  |phi|=0.024 rad  frac rows/cols with changed torus winding=0.184
+  h=  2.0  vortices A=    2.0  B2=    5.5  Delta2=0.120  Delta2_globalrot_removed=0.127  |phi|=0.036 rad  frac rows/cols with changed torus winding=0.146
+  h=  8.0  vortices A=    2.0  B2=    2.0  Delta2=0.135  Delta2_globalrot_removed=0.138  |phi|=0.054 rad  frac rows/cols with changed torus winding=0.117
+  h= 32.0  vortices A=    2.0  B2=    2.0  Delta2=0.173  Delta2_globalrot_removed=0.169  |phi|=0.050 rad  frac rows/cols with changed torus winding=0.123

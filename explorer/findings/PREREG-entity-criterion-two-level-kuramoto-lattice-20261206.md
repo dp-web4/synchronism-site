@@ -104,3 +104,27 @@ things.
 - **P2′:** level 1's onset K ≤ level 2's onset K.
 - **P3′:** at each level, σ ≤ 0.5 begins within one grid step of entity-like onset.
 - The primary horizon is still h = 4. "No onset ≤ 24" is still reported as such.
+
+---
+
+## Amendment A2: interventional closure (written while the primary run was in progress, before any primary output was read)
+
+Script: `scripts/entity_criterion_intervention.py`.
+
+**Setup.** Same lattice and parameters. There are 6 snapshots per K, 50 time units apart, after burn-in. At each
+snapshot, four twins run on identical noise:
+- **A:** the original state.
+- **B1:** units permuted within every 4×4 block. Every Y₁ is unchanged.
+- **B2:** whole 4×4 block phase patterns permuted within each super-block. Every Y₂ is unchanged.
+- **C:** all phases redrawn uniformly (the positive control).
+
+**Measures.**
+- **Closure index:** Δ₁ = d₁(B1)/d₁(C) and Δ₂ = d₂(B2)/d₂(C), where d is the mean |ΔY| between twin and original.
+- **Micro relaxation:** μ = ⟨|Δe^{iθ}|⟩ for B1, divided by the same for C.
+
+**Predictions** (primary h = 2):
+- **P4:** at each level, the onset of Δ ≤ 0.25 is within one grid step of the observational entity-like onset (A1).
+- **P5:** the onset of μ ≤ 0.5 is within one grid step of the onset of σ₁ ≤ 0.5.
+
+**Expectation, stated now.** At K = 0, Δ₂ ≈ 1, so the intervention is *not* fooled by the trivial linear closure that
+voided P1. If that holds, the interventional form is the operational one §15 should adopt.

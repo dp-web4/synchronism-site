@@ -15,6 +15,18 @@ export default function WhySynchronism() {
       <PathNav currentPath="/why-synchronism" />
 
       <h1>Start Here: Why Synchronism?</h1>
+      <section className="section content-width">
+        <p>
+          <strong>The larger hypothesis:</strong> local elements have differently favored
+          behaviors within their environments. Sustained compatible interactions can form
+          coherent higher-order organizations, which then reshape the environments and
+          future possibilities of their constituents. Synchronism studies this recursive
+          cross-scale relationship; the proposed density equation discussed below was
+          one testable attempt to give part of it physical form, not the entire hypothesis.
+          The mechanism remains exploratory, and the equation's negative results stand.
+        </p>
+      </section>
+
       <p className="hero-subtitle" style={{ marginBottom: '0.5rem' }}>
         Physics has a fragmentation problem: quantum rules for the very small, gravity for the very large, and no one equation for both. Synchronism asks whether one principle
         could connect what we currently treat as separate domains.

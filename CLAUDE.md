@@ -84,7 +84,7 @@ synchronism-site/
 
 **The founder's message comes first (dp, 2026-11-26).** The landing page opens with dp's founder's message (`#founders-message` in `src/app/page.tsx`): Synchronism is an exploration of the spells (our incomplete models of reality) in the hope of better understanding the magic, and everything else on the site is a lab notebook of what we've tried, what we've found, and what we want to try next. It is permanent and stays first on the page. Its wording is dp's: no track edits, shortens, moves or reframes it, and nothing is placed above it. The same text opens the Synchronism README and whitepaper. Proposed changes go to dp.
 
-Below it, the hero asks *"What if one equation described it all?"* — a question, not a claim, and one of the spells the notebook has tested. This is the culture of the entire site:
+Below it, the hero asks *"How does coherence enable emergence across scales?"* — a question, not a claim (2026-12-05; before that it asked "What if one equation described it all?"). The card right after the hero gives the proposed answer: local preference → coherence → emergence → cross-scale feedback, a hypothesis. The density equation is presented as one attempted quantitative realization of it, audited and failed, and its failures stay on the page. This is the culture of the entire site:
 
 - **Frame as questions, present concrete proposed answers** — to be discussed, challenged, and tested on merit
 - A question alone is philosophy. A question with a specific, falsifiable proposed answer is a research program

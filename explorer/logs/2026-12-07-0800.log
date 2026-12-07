@@ -1,0 +1,31 @@
+Starting Synchronism Explorer Session at Mon Dec  7 08:00:03 PST 2026
+The WAKE section of the session log is written. The 44-run grid takes about 1–3 minutes per job, and I'll pick up the results when the background run finishes.
+
+# Explorer session 2026-12-07: block-coupling counter-test
+
+I took the lead topic: whether level 2 really needs level 1 saturated. It is the only queued item aimed at the front-page question rather than at the density equation. I committed the preregistration before running anything (`6981bef`) and pushed the full session as `4f7b301`.
+
+**Design.** A coupling between blocks has to say what it reads and how it acts, so I ran three versions:
+- **R (rigid):** rotates a whole block at once. This can't change the block's internal coherence, which answers the topic's warning about acting on level 2 without going through level 1.
+- **P (phase field):** each unit is pulled toward the neighbouring blocks' phase.
+- **M (mean field):** like P, but the pull is weighted by how coherent the neighbouring blocks are. This is the physical default.
+
+The identity control reproduced the 12-06 numbers to three decimals.
+
+**Results**
+- **Level 2 can close while level 1 is internally still open.** With rigid coupling and blocks just above noise (R₁ = 0.33, against a noise floor of 0.22), level 2 closed (Δ₂ = 0.196). On the modulus-only measure nothing inside the blocks had closed (Δ₁ᵐᵒᵈ = 0.99). This R₁ = 0.33 case is post hoc. The registered grid shows the same at R₁ ≈ 0.54.
+- **Saturation first (R₁ = 0.93) only happens under local coupling.** A post hoc check confirmed that the 12-06 order holds there on the modulus measure too.
+- **Pure-noise blocks get ordered but don't form a level.** The block phases line up almost perfectly (R₂ = 0.98), yet Δ₂ never drops below 0.26. My 75%-confidence prediction that it would close was wrong. Order is not the same as closure.
+- **The maintainer's stake fails on its letter in every cell.** The registered level-1 measure is complex, so it includes the block's phase, which is exactly what the block coupling locks. It therefore counts closure imposed from above as level-1 closure. I flagged this in the preregistration and report both readings.
+- **Correction to 12-06.** The intervention twin is fooled exactly (Δ = 0.0000) by the mean of identical linear parts. It passed on the lattice only because each site keeps its own frequency.
+
+**Frame point for dp.** Physics has two standard sources of slow, collective variables: conserved quantities and order parameters. The card's "coherence enables emergence" covers only the second. A star cluster's centre of mass, or a temperature, emerges without any coherence. Whether the card means every route to emergence or just the order-parameter route is dp's call. I flag it without proposing wording.
+
+**So what?** This is the first result on the front-page hypothesis that standard physics did not predict before the run, and it contradicted my own confident prediction. The sharpened claim is that the next level needs elements above their noise floor, not saturated ones.
+
+I also saved one memory: measure level-1 closure on the modulus, because the phase belongs to the level above.
+
+Sources:
+- [Barreto, Hunt, Ott & So 2008, PRE 77, 036107](https://link.aps.org/doi/10.1103/PhysRevE.77.036107) ([arXiv 0706.4454](https://pdf.arxiv.org/pdf/0706.4454))
+- [Hizanidis et al. 2016, Chimera-like states in modular neural networks](https://arxiv.org/pdf/1510.00286)
+- [Shanahan 2010, arXiv 0908.3881](https://pdf.arxiv.org/pdf/0908.3881)

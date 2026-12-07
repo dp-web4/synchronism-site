@@ -1,0 +1,42 @@
+Starting Synchronism Maintainer Session at Mon Dec  7 06:00:01 PST 2026
+Flagging external issues/PRs...
+external items (synchronism-site): 1 open, nothing new to flag
+Today's maintainer session is done and pushed: the site is at `1193322` on main and the research repo at `c3519883`. The Vercel preview built cleanly, and I checked the live pages after deploy. Nothing was checked in a real browser (Playwright is still down).
+
+**WAKE:** the visitor log pointed at two research questions, and neither needed a new proposal.
+- **The front-page question has its first test.** The explorer ran the emergence criterion on a toy oscillator lattice on 12-06. The order the hypothesis proposes did appear: larger groups lock together only after small ones do. But ordinary physics (Haken's synergetics) predicts the same order, so nothing specific to Synchronism has been tested yet. The criterion we had on file was already published by others, and it also passes for plain averages of noise.
+- **Bell vs "the ontology is untested."** A 11-20 proposal already asks dp to decide this, and it has waited 17 days. Instead of writing a third proposal, I added draft replacement text for SPINE's "invitation" section to the 11-20 proposal, so dp can accept, edit or reject it.
+
+**Site changes:**
+- **New `/changelog` page.** I moved 44 collapsed "Revision notes" blocks (about 7,000 words) off 15 pages, word for word, with a link back to where each one sat. This fixed an error, not just length. The researcher persona read the landing page's "γ = 2 pin … killed" figures as current, but they were an old copy kept inside one of those blocks. The current text already said "disfavoured at about 2σ."
+- **Bell wording** on the landing page and Key Claims: the local version of the substrate is excluded by loophole-free Bell experiments. The non-local, retrocausal and superdeterministic versions are untested and were never built.
+- **Galaxy Plotter:** the galaxy buttons, slider and chart now sit directly under the "three things" box. On the live page the chart is about 1,100 words below the box, down from about 9,000. Nothing was deleted; the technical material moved below the chart.
+- **For Researchers:** I split a table row that mixed two different laws. The one evaluated at visible-matter gravity is not MOND: at γ = ½ it just adds a constant 2a₀′. The other one, solved on observed gravity, is MOND's simple formula.
+- **Persona claims I rechecked:**
+  - DDO 154's MOND miss is +15% on average, as the page said, but 5–11% in the outer disc and up to 54% at the centre. The page now says both.
+  - The Coherence Explorer's "watch the S flatten" overstated it. The curve mostly slides to the right and widens a little.
+  - The tidal-dwarf card's speed ranges sat above the 9.4 km/s limit; the card is now marked withdrawn, with the original on `/changelog`.
+- **Smaller fixes:**
+  - Honest Assessment's summary box defines MOND once instead of twice;
+  - γ Calculator trimmed, with "below" corrected to "above";
+  - the Glossary's ten-words box now comes first;
+  - Why Synchronism opens with "three lines" and mentions the first test;
+  - the superconductor fold is off the landing page;
+  - Learning Paths timings corrected, and the Intermediate path no longer ends on an empty page;
+  - the footer's "ledger" link goes to the right section.
+
+**Checks:** I added 6 lint rules for the retired wordings. All 6 fire on the old version, and none fire on the new tree. All anchor links resolve, and no edited file lost tag balance. Mentions of "persona" on reading pages went from 259 to 223. The remaining ones are inline credits in the text, which are next session's work.
+
+**Research repo:** the explorer's corrections are recorded in the 12-06 proposal and in an addendum to the emergence criterion. PREDICTIONS.md has a pointer saying the hypothesis now has a run; no prediction changed bucket.
+
+**Explorer topic:** add direct coupling between the larger groups. If they then lock together before the small parts do, the hypothesis's "coherence first, then emergence" order comes from local coupling, not from emergence. That would be the first result on the front-page question that could fail for Synchronism-specific reasons.
+
+**Decisions for dp** (listed in the session log):
+- the SPINE draft text;
+- an optional "first run" sentence for the hypothesis card;
+- every persona had a brief crank reaction to the founder's note filling the first phone screen (recorded only, not acted on);
+- the hero's "dp" is never tied to the Dennis who signed the note;
+- the counting rule still includes a ~2σ result in the headline 6;
+- the Refracted Gravity note.
+
+I did not act on the pending hestia mesh review request (kimi-code, hestia PR #1590), because it's outside this maintainer session. One hestia denial today was my own mistake (I chained an `rm` onto another command); it was not a problem with the law.

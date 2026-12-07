@@ -22,14 +22,7 @@ export default function GammaRegimes() {
           temperature &#x03B8;<sub>D</sub> (1912) rather than adding new physics. This page describes those bands and why
           they are crossovers, not phase transitions.
         </p>
-        <details style={{ marginBottom: '1rem', fontSize: '0.78rem', color: 'var(--color-text-muted)' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
-          Until 2026-10-24 this page lived at <code>/phase-transitions</code> (old links redirect here) and opened
-          &ldquo;The coherence function predicts three distinct regimes, with transitions between them. The most interesting
-          physics happens at the boundaries &mdash; especially at &#x03B3; &#x2248; 1.&rdquo; The slug, that sentence, the H1 and
-          the badge said four different things (technical-writer simulated-visitor persona, same defect fixed on the
-          visualizer 2026-10-23). The badge descriptor said &ldquo;ledger Bucket 3&rdquo;, a term the site did not define.
-        </details>
+
 
         {/* Phase diagram visualization (CSS only) */}
         <div style={{
@@ -149,13 +142,7 @@ export default function GammaRegimes() {
             not define. The badge stays Failed because the claim was made and does not hold; it is not a measured exponent of
             this tanh. The function captures <em>where</em> fitted &#x03B3; values cluster, not <em>how</em> a transition unfolds.
           </p>
-          <details style={{ marginTop: '0.5rem', fontSize: '0.78rem', color: 'var(--color-text-muted)' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
-            Until 2026-10-24 the badge read &ldquo;Critical Exponents: 2&times; Off&rdquo; and the text said the exponents
-            &ldquo;are off by ~2&times; &hellip; because a compander has no critical point to generate exponents from&rdquo;. A
-            graduate-physics simulated-visitor persona pointed out that a function with no critical point cannot be 2&times; off
-            on its exponents, and asked which exponent was extracted from which fit. The archive records none.
-          </details>
+
         </div>
 
         <div style={{ marginTop: '2rem', display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>

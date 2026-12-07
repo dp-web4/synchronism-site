@@ -109,14 +109,7 @@ export default function LearningPaths() {
         Choose by difficulty level or by topic. Each path builds concepts sequentially.
       </p>
       <p style={{ color: 'var(--color-text-muted)', marginBottom: '2rem', maxWidth: '65ch', fontSize: '0.85rem' }}>
-        <strong>The two groupings are not equivalent.</strong> The difficulty
-        paths reach 10 pages no topic track does &mdash; including{' '}
-        <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>,{' '}
-        <Link href="/born-rule" style={{ color: 'var(--color-accent-blue)' }}>Born Rule</Link>,{' '}
-        <Link href="/compression-action" style={{ color: 'var(--color-accent-blue)' }}>Compression Action</Link> and{' '}
-        <Link href="/dark-energy" style={{ color: 'var(--color-accent-blue)' }}>Dark Energy &amp; DESI</Link> &mdash;
-        and the topic tracks reach 14 the difficulty paths don&apos;t. <strong>Advanced is the only path that
-        covers the derivation chain</strong>; topic tracks are entry points, not complete coverage. Separately,{' '}
+        Topic tracks are entry points; only the Advanced path covers the derivation chain. Separately,{' '}
         {pathsWithTools.length === 0 ? `none of the ${learningPaths.length} paths` : `${pathsWithTools.length} of the ${learningPaths.length} paths (${pathsWithTools.map(p => p.name).join(', ')})`}{' '}
         {pathsWithTools.length === 1 ? 'includes' : 'include'} an{' '}
         <Link href="/interactive-tools" style={{ color: 'var(--color-accent-blue)' }}>interactive tool</Link> as a step &mdash;

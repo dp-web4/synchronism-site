@@ -16,6 +16,28 @@ export default function WhySynchronism() {
 
       <h1>Start Here: Why Synchronism?</h1>
       <section className="section content-width">
+        <div style={{ background: 'rgba(16,185,129,0.07)', border: '1px solid rgba(16,185,129,0.25)', borderRadius: '0.5rem', padding: '1rem 1.25rem', marginBottom: '1.5rem' }}>
+          <p style={{ margin: '0 0 0.5rem 0' }}><strong>What happened, in three lines</strong></p>
+          <ul style={{ margin: 0, paddingLeft: '1.25rem', color: 'var(--color-text-secondary)', fontSize: '0.95rem' }}>
+            <li>The proposal: one equation for how &ldquo;crowding&rdquo; makes the parts of a system act as one, from atoms to galaxies.</li>
+            <li>It was tested against real data, mostly galaxies. Where it could be told apart from existing physics, it lost: 0 confirmed predictions, 6 refutations (<Link href="/honest-assessment#count-rule" style={{ color: 'var(--color-accent-blue)' }}>how we count</Link>).</li>
+            <li>What remains open is the question on the front page: how does coherence enable emergence across scales? One toy test has run (an oscillator lattice, 2026-12-06): small groups locked together before larger groups did, as proposed, but ordinary physics predicts the same order, so nothing specific to this project has been tested yet. This site shows the whole attempt, failures included.</li>
+          </ul>
+          <p style={{ margin: '0.75rem 0 0 0', fontSize: '0.9rem', color: 'var(--color-text-secondary)' }}>
+            <strong>Why does matching an existing theory count as losing?</strong> Where the equation fits galaxies, it turns into
+            MOND, a formula published in 1983. Rediscovering it predicts nothing MOND doesn&apos;t already predict, and a new
+            theory earns its place only by predicting something the old ones don&apos;t. New to the vocabulary?{' '}
+            <Link href="/glossary#start-with-ten" style={{ color: 'var(--color-accent-blue)' }}>Ten terms in two minutes &rarr;</Link>
+          </p>
+          <p style={{ margin: '0.75rem 0 0 0', fontSize: '0.9rem' }}>
+            <strong>Beginner path: that is all you need from this page.</strong> Continue to{' '}
+            <Link href="/first-encounter" style={{ color: 'var(--color-accent-blue)' }}>Step 2: First Encounter &rarr;</Link>{' '}
+            The rest of this page is folded below: its first two sections (the problem, and the approach with the crowd and marching-band picture) are plain English; the test details after them are technical.
+          </p>
+        </div>
+      </section>
+
+      <section className="section content-width">
         <p>
           <strong>The larger hypothesis:</strong> local elements have differently favored
           behaviors within their environments. Sustained compatible interactions can form
@@ -31,9 +53,6 @@ export default function WhySynchronism() {
         Physics has a fragmentation problem: quantum rules for the very small, gravity for the very large, and no one equation for both. Synchronism asks whether one principle
         could connect what we currently treat as separate domains.
       </p>
-      <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginBottom: '2rem' }}>
-        Beginner Path &middot; step 1.
-      </p>
 
       <section className="section content-width">
         <div style={{ background: 'rgba(139,92,246,0.07)', border: '1px solid rgba(139,92,246,0.2)', borderRadius: '0.5rem', padding: '1rem 1.25rem', marginBottom: '1.5rem' }}>
@@ -42,25 +61,6 @@ export default function WhySynchronism() {
           </p>
         </div>
 
-        <div style={{ background: 'rgba(16,185,129,0.07)', border: '1px solid rgba(16,185,129,0.25)', borderRadius: '0.5rem', padding: '1rem 1.25rem', marginBottom: '1.5rem' }}>
-          <p style={{ margin: '0 0 0.5rem 0' }}><strong>What happened, in three lines</strong></p>
-          <ul style={{ margin: 0, paddingLeft: '1.25rem', color: 'var(--color-text-secondary)', fontSize: '0.95rem' }}>
-            <li>The proposal: one equation for how &ldquo;crowding&rdquo; makes the parts of a system act as one, from atoms to galaxies.</li>
-            <li>It was tested against real data, mostly galaxies. Where it could be told apart from existing physics, it lost: 0 confirmed predictions, 6 refutations (<Link href="/honest-assessment#count-rule" style={{ color: 'var(--color-accent-blue)' }}>how we count</Link>).</li>
-            <li>What remains open is the question on the front page: how does coherence enable emergence across scales? Nobody has tested it yet. The project&apos;s picture of how it could work is one grid ticking, with every observer a pattern inside it; the simplest version of that picture already fails a test from quantum physics. This site shows the whole attempt, failures included.</li>
-          </ul>
-          <p style={{ margin: '0.75rem 0 0 0', fontSize: '0.9rem', color: 'var(--color-text-secondary)' }}>
-            <strong>Why does matching an existing theory count as losing?</strong> Where the equation fits galaxies, it turns into
-            MOND, a formula published in 1983. Rediscovering it predicts nothing MOND doesn&apos;t already predict, and a new
-            theory earns its place only by predicting something the old ones don&apos;t. New to the vocabulary?{' '}
-            <Link href="/glossary#start-with-ten" style={{ color: 'var(--color-accent-blue)' }}>Ten terms in two minutes &rarr;</Link>
-          </p>
-          <p style={{ margin: '0.75rem 0 0 0', fontSize: '0.9rem' }}>
-            <strong>Beginner path: that is all you need from this page.</strong> Continue to{' '}
-            <Link href="/first-encounter" style={{ color: 'var(--color-accent-blue)' }}>Step 2: First Encounter &rarr;</Link>{' '}
-            The rest of this page is folded below: its first two sections (the problem, and the approach with the crowd and marching-band picture) are plain English; the test details after them are technical.
-          </p>
-        </div>
 
       </section>
 

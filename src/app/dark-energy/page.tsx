@@ -539,17 +539,7 @@ export default function DarkEnergy() {
 
       <ScriptsNote />
       <RelatedConcepts currentPath="/dark-energy" />
-      <details id="corrections-log" style={{ margin: '2rem 0', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-        <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim). Dated corrections moved here from the running text on 2026-11-08, verbatim, in page order.</summary>
-        <ul style={{ paddingLeft: '1.1rem' }}>
-          <li>corrected 2026-09-27 from &ldquo;the framework&apos;s one live falsifiable position&rdquo;; until 2026-11-05 this page also called it &ldquo;a live position&rdquo; here and &ldquo;a currently-disfavoured falsifiable position&rdquo; further down, three statuses for one sector</li>
-          <li>Corrected 2026-10-09; this sentence previously read &ldquo;wins only if the data move into the quadrant it allows&hellip; not impossible by construction&rdquo;, 2026-09-14. That sentence was right that a tie-on-fit can win on selection in principle, and wrong that the shape could be resolved: it is a level difference, not a shape difference, at DR3 precision.</li>
-          <li>&minus;1.24 at &Omega;<sub>m</sub>&nbsp;=&nbsp;0.30, the value this sentence quoted until 2026-10-21 without naming its &Omega;<sub>m</sub></li>
-          <li>Corrected 2026-09-24: this box used to say &ldquo;one algebraic fact with two faces&rdquo; and &ldquo;both sectors independently pin the framework&rdquo; (retired wording). That contradicted the notation-not-derivation paragraph further down this page.</li>
-          <li>Until 2026-10-13 this item said the centrals were carried from the abstract and &ldquo;should be re-verified&rdquo;; a simulated-visitor researcher persona noted it was one lookup.</li>
-          <li>worded &ldquo;requires the crossing&rdquo; until 2026-10-26; a thawing-only result would have killed the family without firing that text</li>
-        </ul>
-      </details>
+
     </>
   );
 }

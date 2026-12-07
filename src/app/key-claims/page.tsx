@@ -13,8 +13,7 @@ export default function KeyClaims() {
       <Breadcrumbs currentPath="/key-claims" />
       <h1>Key Claims</h1>
       <p className="hero-subtitle" style={{ marginBottom: '0.5rem' }}>
-        Where Synchronism says something new &mdash; not restatements in different notation,
-        but claims that would advance understanding if confirmed.
+        The framework&apos;s three claims, what is new in each, and how each fared.
       </p>
 
       <section className="section content-width">
@@ -87,7 +86,10 @@ export default function KeyClaims() {
             <em>Proposed:</em> quantum &ldquo;mysteries&rdquo; &mdash; superposition, collapse, entanglement, the measurement
             problem &mdash; are synchronization phenomena in a phase field, and the observer plays no special role, just as
             the Earth plays no special role in planetary orbits. This is an interpretation, not a result: it has no rate
-            parameter, and its substrate constructions stay at the classical Bell bound (S &le; 2).
+            parameter, and its substrate constructions stay at the classical Bell bound (S &le; 2). Loophole-free Bell
+            experiments (2015) exceed that bound, so a <em>local</em> substrate is excluded by data. The interpretation the
+            badge scores survives only as a non-local, retrocausal or superdeterministic substrate, none of them built here
+            (<Link href="/#bell-and-clock" style={{ color: 'var(--color-accent-blue)' }}>the Bell row</Link>).
           </p>
 
           <h3 style={{ fontSize: '0.9rem', color: 'var(--color-accent-violet)', marginBottom: '0.5rem' }}>The reframe</h3>
@@ -120,7 +122,7 @@ export default function KeyClaims() {
               </div>
               <div className="card" style={{ padding: '0.75rem', margin: 0, borderLeft: '2px solid var(--color-accent-violet)' }}>
                 <div style={{ fontSize: '0.75rem', color: 'var(--color-accent-violet)', marginBottom: '0.25rem' }}>Synchronism</div>
-                <div style={{ fontSize: '0.9rem' }}>Entanglement = one extended phase pattern, not two correlated particles <span style={{ fontSize: '0.75rem', color: 'var(--color-text-muted)' }}>(Speculative. The framework&apos;s own local construction stays at the classical Bell bound, S&nbsp;&le;&nbsp;2; reaching the quantum value needs a primitive the ontology does not yet contain. See <Link href="/measurement-without-observers" style={{ color: 'var(--color-accent-blue)' }}>Measurement Without Observers</Link>.)</span></div>
+                <div style={{ fontSize: '0.9rem' }}>Entanglement = one extended phase pattern, not two correlated particles <span style={{ fontSize: '0.75rem', color: 'var(--color-text-muted)' }}>(Speculative. The framework&apos;s own local construction stays at the classical Bell bound, S&nbsp;&le;&nbsp;2, which experiments exceed; reaching the quantum value needs a primitive the ontology does not yet contain. See <Link href="/measurement-without-observers" style={{ color: 'var(--color-accent-blue)' }}>Measurement Without Observers</Link>.)</span></div>
               </div>
             </div>
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.5rem' }}>
@@ -172,12 +174,7 @@ export default function KeyClaims() {
             <Link href="/measurement-without-observers" style={{ color: 'var(--color-accent-blue)' }}>Measurement Without Observers</Link>:
             &ldquo;No Differing Prediction&rdquo;). Proposed engineering consequences (current status per badge):
           </p>
-          <details style={{ fontSize: '0.75rem', color: 'var(--color-text-muted)', margin: '0.25rem 0 0.5rem' }}>
-            <summary>Revision notes (history; not the current claim)</summary>
-            Until 2026-10-16 this heading read &ldquo;Why this isn&apos;t just an interpretation&rdquo; and the lead said the
-            reframe &ldquo;generates different [predictions]&rdquo;, while every sub-card below was badged Reparametrization.
-            Flagged by a simulated-visitor researcher persona, 2026-10-16.
-          </details>
+
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', margin: '1rem 0' }}>
             <div className="card" style={{ padding: '0.75rem 1rem', margin: 0, borderLeft: '2px solid #f59e0b' }}>
@@ -886,16 +883,7 @@ export default function KeyClaims() {
       </section>
 
       <RelatedConcepts currentPath="/key-claims" />
-      <details id="corrections-log" style={{ margin: '2rem 0', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-        <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim). Dated corrections moved here from the running text on 2026-11-08, verbatim, in page order.</summary>
-        <ul style={{ paddingLeft: '1.1rem' }}>
-          <li>Until 2026-10-07 this paragraph said the formula &ldquo;dissolves the hard problem&rdquo; and that free will &ldquo;emerges&rdquo;, unhedged; the target pages already called that an overclaim.</li>
-          <li>Until 2026-10-22 this line read &ldquo;Theoretical: 8 approaches converge on 0.50&rdquo; under this heading, with the caveat only below it.</li>
-          <li>&ldquo;14,760&rdquo; stood here until 2026-09-06; corrected to the ledger figure.</li>
-          <li>Until 2026-11-07 this read &ldquo;explain all observed variance&rdquo;, an overclaim for MOND.</li>
-          <li>Until 2026-10-21 this sentence said TEST-05 &ldquo;in fact met its own registered criterion&rdquo;, without the split.</li>
-        </ul>
-      </details>
+
     </>
   );
 }

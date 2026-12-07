@@ -79,16 +79,16 @@ export default function HonestAssessment() {
 
       <div id="if-you-read-nothing-else" className="card" style={{ scrollMarginTop: '5rem', maxWidth: '65ch', marginBottom: '1.5rem', borderLeft: '3px solid var(--color-accent-warm)', fontSize: '0.9rem' }}>
         <p style={{ margin: '0 0 0.5rem', color: 'var(--color-accent-warm)', fontWeight: 600 }}>
-          If you read nothing else (this page is about 30,000 words)
+          If you read nothing else (this page is over 30,000 words)
         </p>
         <ul style={{ margin: 0, paddingLeft: '1.2rem', color: 'var(--color-text-secondary)', display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
-          <li><strong>The one equation failed its galaxy tests. Where it fits, it is MOND in different notation. As a theory of galaxies: fatal.</strong>{' '}
-            (MOND is a 40-year-old rival theory that tweaks gravity instead of adding dark matter; &Lambda;CDM is the standard cosmology, dark
-            matter plus a cosmological constant.) No prediction that differs from MOND or &Lambda;CDM survived the tests it ran: 6 refutations
-            as currently counted, 0 predictions confirmed. <a href="#refutation-ledger" style={{ color: 'var(--color-accent-blue)' }}>Which six?</a>
-            {' '}<span style={{ fontSize: '0.82rem', color: 'var(--color-text-muted)' }}>(Why some pages print a range, 4&ndash;8: the project has not yet fixed one equation as &ldquo;the theory&rdquo;, so the tally is over the versions on file, and whether two failures of the same idea count once or twice is a rule nobody has chosen. Six is the count under the rule in use: <a href="#how-firm-is-the-6" style={{ color: 'var(--color-accent-blue)' }}>how firm it is</a>; <a href="#evidence-table" style={{ color: 'var(--color-accent-blue)' }}>what is excluded, by strength</a>)</span>
+          <li><strong>The one equation failed its galaxy tests. As a theory of galaxies: fatal.</strong>{' '}
+            No prediction that differs from MOND (a 40-year-old rival theory that tweaks gravity instead of adding dark matter) or
+            &Lambda;CDM (the standard cosmology, dark matter plus a cosmological constant) survived the tests it ran: 6 refutations as
+            currently counted, 0 predictions confirmed. <a href="#refutation-ledger" style={{ color: 'var(--color-accent-blue)' }}>Which six?</a>{' '}
+            <span style={{ fontSize: '0.82rem', color: 'var(--color-text-muted)' }}>(<a href="#how-firm-is-the-6" style={{ color: 'var(--color-accent-blue)' }}>Why some pages say 4&ndash;8</a>.)</span>
           </li>
-          <li><strong>Where it fits galaxies, it is MOND in different notation</strong> (MOND = the 40-year-old rival theory that tweaks gravity instead of adding dark matter). Let its dial γ (which sets how wide its S-curve&apos;s rise is) be fitted freely, and the equation lands on MOND&apos;s own formula; set that dial to the value the framework itself chose (γ = 2) and it does worse: disfavoured at about two standard deviations, a close call rather than a clean exclusion (until 2026-12-03 this said &ldquo;it fails&rdquo;).</li>
+          <li><strong>Where it fits galaxies, it is MOND in different notation.</strong> Let its dial γ (which sets how wide its S-curve&apos;s rise is) be fitted freely, and the equation lands on MOND&apos;s own formula. Set that dial to the value the framework itself chose (γ = 2) and it does worse: disfavoured at about two standard deviations, a close call rather than a clean exclusion.</li>
           <li><strong>Its two genuinely different claims both failed.</strong> (1) A ceiling on how much extra gravity a galaxy can get: the faintest galaxies need roughly twice that ceiling, even after allowing for measurement error. (2) A switch that turns on with local density instead of acceleration: the data reject it at every turn-on point tried.</li>
           <li><strong>&ldquo;Coherence&rdquo; here is <em>not</em> quantum coherence.</strong> It is a classical &ldquo;how much does the system act as one thing&rdquo; score. See{' '}
             <a href="#coherence-meaning" style={{ color: 'var(--color-accent-blue)' }}>the section on what the word means</a>.</li>
@@ -99,16 +99,7 @@ export default function HonestAssessment() {
           was tested and how it failed. Everything below is the audit trail, written for physicists, and you can leave it. To look up a
           word later, the <Link href="/glossary" style={{ color: 'var(--color-accent-blue)' }}>Glossary</Link> is a reference, not another step.
         </p>
-        <details style={{ marginTop: '0.5rem', fontSize: '0.78rem', color: 'var(--color-text-muted)' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
-          Until 2026-10-06 the first bullet said &ldquo;every decisive test it ran on real data&rdquo;, which its own table
-          contradicted (researcher simulated-visitor persona). On 2026-10-20 &Lambda;CDM and &ldquo;cap&rdquo; were defined in
-          place, &ldquo;rows #1 and #2&rdquo; became &ldquo;those two&rdquo;, and the table of contents and plain summary were moved
-          above the refutation table (technical-writer and casual simulated-visitor personas: this is the Beginner Path&apos;s last
-          step, and the plain content sat ~5,000 words down). On 2026-10-24 the first bullet was led with its plainest sentences, the counting-rule caveats moved into a collapsed
-          note, and the range became 3 to 8 (casual and graduate simulated-visitor personas: the box beginners are sent to read like an
-          internal ledger, and TEST-25&apos;s galaxy-level dependence was missing from the range). On 2026-11-06 it went back to 4 to 8: that dependence came from a Cassini scan with a<sub>0</sub> held fixed, and with a<sub>0</sub> re-profiled from SPARC at each &gamma; and M/L pinned, Cassini fails at 14.5&ndash;19.3&sigma; for every &gamma; from 0.3 to 3.
-        </details>
+
       </div>
 
       {/* 2026-12-03: plain summary and takeaway moved below the box (casual pass: the landing promises "you read only the box at its top"). */}
@@ -395,14 +386,7 @@ export default function HonestAssessment() {
           B&nbsp;≤&nbsp;3.17 ceiling, not by the presence or absence of a Lagrangian.
           (<a href="#landscape" style={{ color: 'var(--color-accent-blue)' }}>Full statement &darr;</a>)
         </p>
-        <details style={{ margin: '0 0 0.75rem', fontSize: '0.78rem', color: 'var(--color-text-muted)' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
-          From 2026-07-23 to 2026-08-09 this paragraph said &ldquo;there is no field equation anywhere in this
-          framework&apos;s galaxy sector &mdash; no action, no Lagrangian, no covariant formulation, no dynamics.&rdquo; That was
-          false: Appendix D had existed since 2025-12-01, and the site asserted its non-existence for seven months without
-          grepping for it. Which force law goes with the field equation (L2 or L3) is still unstated; see{' '}
-          <Link href="/for-researchers#which-dynamics" style={{ color: 'var(--color-accent-blue)' }}>For Researchers</Link>.
-        </details>
+
         <p style={{ margin: '0 0 0.75rem', color: 'var(--color-text-secondary)', fontSize: '0.95rem', lineHeight: 1.6 }}>
           <strong>The same, with the numbers:</strong> The framework&apos;s built-in ceiling on how much it can
           boost gravity (B<sub>max</sub>) forces a galaxy mass&ndash;speed relation (the BTFR, TEST-09, run
@@ -435,14 +419,7 @@ export default function HonestAssessment() {
           squeeze and Bell/CHSH substrate test were added to the count on 2026-07-30 &mdash; both were already
           executed and badged Failed/Refuted elsewhere on the site).
         </p>
-        <details style={{ margin: '0 0 0.75rem', fontSize: '0.78rem', color: 'var(--color-text-muted)' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision notes for the plain summary</summary>
-          Added 2026-07-24 for readers on the beginner path. It read &ldquo;four executed refutations&rdquo; until
-          2026-08-09 and &ldquo;three to four independent roots&rdquo; until 2026-09-05, while the landing page said two;
-          three simulated-visitor personas caught the drift on one day. The count is now imported site-wide from one
-          source file. On 2026-10-15 the cap parenthetical was shortened and this history moved out of the paragraph
-          (simulated-visitor casual persona: &ldquo;the no-jargon paragraph isn&apos;t jargon-free&rdquo;).
-        </details>
+
       </div>
 
 
@@ -600,7 +577,7 @@ export default function HonestAssessment() {
             mean-density (Cardassian) reading of the dark-energy sector, which the framework&apos;s local-density postulate
             forbids (on the local fluid reading, P(k) pins &#x03B3; = &frac12; to about 5&times;10<sup>&minus;6</sup>, i.e. |2&#x03B3; &minus; 1| &#x2272; 10<sup>&minus;5</sup>); it cannot select the
             framework as postulated. See <Link href="/dark-energy" style={{ color: 'var(--color-accent-blue)' }}>Dark Energy</Link>.
-           
+
           </li>
           <li>
             <strong>2 executed tests discriminated between them, and both selected MOND</strong> — TEST-09
@@ -627,20 +604,7 @@ export default function HonestAssessment() {
             <br />So the failure at the RAR-preferred functions is shared, which is what &ldquo;inherited&rdquo; means, and the framework cannot use the route MOND still has. Refutation classification is ledger governance
             and gates on the project lead. The executed count stays at 6 either way. Script and pre-registration:{' '}
             <code>maintainer/scripts/cassini_q2_mond_interpolating_functions.py</code>.
-            <details style={{ marginTop: '0.5rem', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-              <summary style={{ cursor: 'pointer' }}>Revision notes</summary>
-              <ul style={{ margin: '0.3rem 0 0', paddingLeft: '1.1rem' }}>
-                <li>2026-09-10: a researcher persona argued TEST-25 should be reclassified as framework-specific, because &ldquo;MOND
-                picks a different &micro; and survives. Synchronism cannot.&rdquo; The maintainer agreed, citing a 2.10× compander-form
-                penalty.</li>
-                <li>2026-09-16: the 2.10× was withdrawn. It also changed the knee and the floor form, and the function-only swap ties at
-                50.83 vs 51.45. The recommendation was withdrawn, but the box still carried the asymmetry sentence.</li>
-                <li>2026-09-16: item (3) below led with the unmarginalized +17.95σ, calling it &ldquo;by far the sharpest number on the site&rdquo;; the lead moved to the marginalized 8.7σ.</li>
-                <li>2026-09-17: a graduate-physics persona pointed out that the site&apos;s own citation contradicts the asymmetry. A
-                pre-registered run found McGaugh&apos;s RAR function excluded on TEST-25&apos;s instrument. Lesson kept from 09-16: moving
-                against yourself is not a substitute for controls.</li>
-              </ul>
-            </details>
+
           </div>
         </div>
         <p style={{ color: 'var(--color-text-secondary)' }}>
@@ -2314,7 +2278,7 @@ export default function HonestAssessment() {
           What remains is a frame-level wager (a single-observer model of the universe in which measurement is
           synchronization; see <Link href="/two-reframes" style={{ color: 'var(--color-accent-blue)' }}>Two Reframes</Link>),
           a short list of untested bets, and a public record of how the quantitative claims were tested and lost.
-         
+
         </p>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>
           &ldquo;All models are wrong; some are useful.&rdquo; &mdash;{' '}
@@ -2323,33 +2287,7 @@ export default function HonestAssessment() {
       </section>
 
       <RelatedConcepts currentPath="/honest-assessment" />
-      <details id="corrections-log" style={{ margin: '2rem 0', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-        <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim). Dated corrections moved here from the running text on 2026-11-08, verbatim, in page order.</summary>
-        <ul style={{ paddingLeft: '1.1rem' }}>
-          <li>this anchor was linked from the homepage and the footer but did not exist until 2026-10-27</li>
-          <li>until 2026-11-06 a &minus;1 stood here: its in-house intersection seemed to reopen at galaxy level, at &gamma; &asymp; 1.5&ndash;1.7, but that Cassini pass came from a scan holding a<sub>0</sub> fixed; with a<sub>0</sub> from SPARC at each &gamma; and M/L pinned, Cassini fails at 14.5&ndash;19.3&sigma; for every &gamma; from 0.3 to 3, maintainer/scripts/cassini_q2_at_sparc_profiled_a0_high_gamma.py</li>
-          <li>Until 2026-10-06 this sentence led with a lensing kill &ldquo;1.71× short at 10⁻¹⁵&rdquo;, read off a represented curve rather than the published bins.</li>
-          <li>&ldquo;enhancement&rdquo;; read 1.16&nbsp;±&nbsp;0.13, the QSO row, until 2026-10-10</li>
-          <li>the previously quoted &ldquo;conservative ≈33&rdquo; was a guessed discount, retired 2026-09-29</li>
-          <li>&ldquo;Could select&rdquo; until 2026-09-14 &mdash; false for TEST-09/10, which would have selected the framework had its boost ceiling held; they ran and selected MOND. &ldquo;No unrun test can&rdquo; until 2026-09-22 &mdash; false for TEST-26 on the mean-density reading.</li>
-          <li>until 2026-10-16 this sentence said &ldquo;laboratory data&rdquo;; the B1 run is a simulation</li>
-          <li>Failed is a badge, not one of these; the earlier wording listed it as a fourth &ldquo;operational label&rdquo;, corrected 2026-10-15</li>
-          <li>corrected 2026-10-12: read &ldquo;inside the &plusmn;5% the H₀ tension allows&rdquo;, which a 12% gap is not; graduate simulated-visitor persona</li>
-          <li>corrected 2026-10-31, graduate-physics simulated-visitor persona</li>
-          <li>reworded 2026-09-16 from &ldquo;the value SPARC and DESI both select&rdquo;</li>
-          <li>~0.6σ; this read 1.16&nbsp;±&nbsp;0.13, Table 9&apos;s QSO row, until 2026-10-10</li>
-          <li>Corrected 2026-07-02: a 2026-07-01 explorer re-execution and an independent 2026-07-02 simulated-visitor Pass&nbsp;4 researcher read both flagged the same overclaim.</li>
-          <li>Corrected 2026-08-09: this read &ldquo;it still has no field equation to source a growth suppression from in the first place.&rdquo; Appendix D §D.3 does state effective Einstein equations G<sub>μν</sub>&nbsp;=&nbsp;8πG&nbsp;T<sub>μν</sub>/C(ρ), which are cosmology-capable; nobody has ever solved them for the growth history and compared. The gap is an unrun calculation, not a missing object &mdash; which makes it a task rather than an excuse.</li>
-          <li>corrected 2026-10-10 from 1.16&plusmn;0.13, the QSO row</li>
-          <li>Disambiguated 2026-10-14; the sentence used to read &ldquo;MOND&apos;s required V<sup>&minus;2</sup> at ~10&sigma; too&rdquo;, which a simulated-visitor researcher persona read as a 10&sigma; anti-MOND result.</li>
-          <li>A prior version of this page said both 0.50 and 0.64 were &ldquo;rejected at p &lt; 0.0001&rdquo;; the 0.64 rejection had no source in any repository and was removed 2026-07-08.</li>
-          <li>Error bar added 2026-09-06: &ldquo;above SH0ES by several σ&rdquo; was an error-bar deflation &mdash; the explorer&apos;s 2026-07-26 finding, which this page never absorbed until a researcher persona re-derived it.</li>
-          <li>the badge above says so since 2026-11-07; until then it read &ldquo;No prediction&rdquo;, which this paragraph contradicts</li>
-          <li>its published w(z) table carried a sign error and a dropped &minus;1 term; the corrected w<sub>eff</sub>(z=0) for &gamma;=2 is &minus;1.26 at &Omega;<sub>m</sub>&nbsp;=&nbsp;0.315 (&minus;1.24 at 0.30, quoted here until 2026-10-21), not the &ldquo;&gt;&nbsp;0&rdquo; the archive reported</li>
-          <li>DR2 BAO + Planck distance priors + Dovekie SN; this sentence read &ldquo;has not been done&rdquo; until 2026-09-06</li>
-          <li>This paragraph previously read, until 2026-09-25, as an older one saying the framework&apos;s &ldquo;best results come from cosmology&rdquo;; the ledger now has the cosmology sector as &Lambda;CDM where it lives and excluded where it differs.</li>
-        </ul>
-      </details>
+
     </>
   );
 }

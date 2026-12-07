@@ -649,19 +649,7 @@ export default function GalaxyRotation() {
       </section>
 
       <RelatedConcepts currentPath="/galaxy-rotation" />
-      <details id="corrections-log" style={{ margin: '2rem 0', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-        <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim). Dated corrections moved here from the running text on 2026-11-08, verbatim, in page order.</summary>
-        <ul style={{ paddingLeft: '1.1rem' }}>
-          <li>This bullet said &ldquo;cluster vs. field galaxies show different scatter &mdash; the effect is real but sub-threshold&rdquo; until 2026-10-21; no run behind it was found.</li>
-          <li>corrected 2026-10-12: read &ldquo;inside the &plusmn;5% the H₀ tension allows&rdquo;, which a 12% gap is not; graduate simulated-visitor persona</li>
-          <li>The primes were missing until 2026-10-24; in units of Milgrom&apos;s a&#x2080; = 2a&#x2080;&prime; the same point reads g<sub>bar</sub>/a&#x2080; = 0.005 &rarr; 0.073, graduate simulated-visitor persona.</li>
-          <li>corrected 2026-09-24; this used to read &ldquo;one algebraic fact with two faces&rdquo;</li>
-          <li>Corrected 2026-10-31: an earlier &ldquo;10.6σ&rdquo; here was a paired difference in which the observed slope cancels; it measured how far apart the models are, not which one the data prefer.</li>
-          <li>Session 177&apos;s claim, r&sup2; = 0.0001 on 2026-07-14; this line previously credited TEST-03 with tripping a kill criterion, a metric conflation corrected on Tier 1 in July</li>
-          <li>this page kept the retired &ldquo;triggered&rdquo; wording until 2026-09-11, two months after Tier 1 and Honest Assessment dropped it</li>
-          <li>read 1.16&nbsp;±&nbsp;0.13, the QSO row, until 2026-10-10</li>
-        </ul>
-      </details>
+
     </>
   );
 }

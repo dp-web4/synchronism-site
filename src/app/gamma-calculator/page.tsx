@@ -220,20 +220,10 @@ export default function GammaCalculator() {
       <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.95rem', marginBottom: '0.5rem' }}>
         <strong>In one sentence: &#x03B3; sets how wide the coherence S-curve&apos;s rise is</strong> as density
         rises. Small &#x03B3; = a slow fade stretched over many powers of ten. Big &#x03B3; = the rise comes earlier, but it does not
-        become a switch: however big &#x03B3; gets, going from 10% to 90% still takes about a factor of 15 in density. The live curve below redraws
+        become a switch: however big &#x03B3; gets, going from 10% to 90% still takes about a factor of 15 in density. The live curve above redraws
         as you change N<sub>corr</sub>.
       </p>
       <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '0.5rem' }}>
-        <strong style={{ color: 'var(--color-accent-blue)' }}>What this tool is for:</strong> pick a
-        physical system (ideal gas &rarr; BEC presets) or enter N<sub>corr</sub> yourself, and see the
-        &#x03B3; the formula assigns and how it reshapes the coherence S-curve. What to conclude: not a
-        physical estimate, but a live demonstration of the formula&apos;s central defect &mdash; watch
-        the most-correlated systems get the <em>flattest</em> curves, which is backwards.{' '}
-        <strong>Why is a formula we know is wrong still interactive?</strong> So you can see the flaw
-        yourself: click the &ldquo;Ideal gas&rdquo; preset, then &ldquo;BCS superconductor&rdquo; (a metal whose electrons pair up and move in lockstep, so it
-        conducts with zero resistance below a critical temperature: the <em>most</em> collective system here), and
-        notice the far more collective system gets the far <em>flatter</em> curve. Real superconductors
-        have among the sharpest transitions in nature (sharp in temperature; this curve&apos;s axis is density, so the comparison is loose) — you just watched the formula get that backwards.{' '}
         <strong>Does that contradict &ldquo;superconductors score low C&rdquo; on other pages?</strong> No, it is the same fact. The flat curve <em>is</em> the low C. &ldquo;Backwards&rdquo; compares that output with the real material. And C(ρ) has no temperature in it, so it cannot describe a superconductor&apos;s transition at all: the only input is an N<sub>corr</sub> assigned by hand, which has no measurement protocol.
       </p>
       <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '1rem' }}>
@@ -248,7 +238,7 @@ export default function GammaCalculator() {
         {/* Load-bearing caveats — promoted to top */}
         <div className="card" style={{ marginBottom: '1.5rem', borderLeft: '3px solid #f59e0b', background: 'rgba(245, 158, 11, 0.05)' }}>
           <p style={{ color: 'var(--color-text-secondary)', fontWeight: 600, marginBottom: '0.25rem', fontSize: '0.9rem' }}>
-            Three caveats before using this tool:
+            Three caveats:
           </p>
           <ol style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', paddingLeft: '1.25rem', margin: 0, lineHeight: 1.7 }}>
             <li>
@@ -305,13 +295,9 @@ export default function GammaCalculator() {
             This tool maps that count to &#x03B3; = 2/&#x221A;N<sub>corr</sub> and shows which physical regime results.
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', marginBottom: 0 }}>
-            <strong>What to do with it:</strong> press the BEC and BCS presets. The formula gives them the <em>flattest</em>{' '}
-            curves on the site; in reality they switch on <em>sharply</em> at a critical temperature. That mismatch is the
-            audited failure this tool exists to show. (An earlier version of this line placed a chemistry regime boundary at &#x03B3; &#x2248; 1;
-            that was retracted on{' '}
-            <a href="/gamma-boundary" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Boundary</a>: chemistry &#x03B3; values
-            were fitted near 1, and nothing in C(&#x03C1;) singles it out.) C(&#x03C1;) itself is a smooth crossover here, not a phase transition (tanh has no non-analyticity).
-            The presets below cover common systems:
+            C(&#x03C1;) itself is a smooth crossover, not a phase transition (tanh has no non-analyticity), and nothing in it singles
+            out &#x03B3; &#x2248; 1 (<a href="/gamma-boundary" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Boundary</a>).
+            The presets:
             {' '}<strong>BCS</strong> = Bardeen-Cooper-Schrieffer superconductors (electrons paired by phonons, conventional: Al, Nb, Pb);
             {' '}<strong>BEC</strong> = Bose-Einstein Condensate (ultra-cold atoms collapsed into a single quantum state).
             Both are quantum systems that appear in the &ldquo;collective&rdquo; regime because they have large N<sub>corr</sub>.

@@ -88,15 +88,7 @@ export default function ForResearchers() {
           branch that moves the confirmed-novel count&rdquo;. (AQUAL: Bekenstein &amp; Milgrom&apos;s 1984 field-equation form of MOND;
             L2/L3: the two candidate field equations, see the glossary.)
           </details>
-          <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.4rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
-            <ul style={{ margin: '0.3rem 0 0', paddingLeft: '1.1rem' }}>
-              <li>2026-10-20: the in-disc L3 door moved from &ldquo;probably closed, not shown closed&rdquo; (10-19, while the
-              striction force on the lunar orbit was uncomputed) to closed, after the explorer computed it. The striction
-              term turned out to be sourced by the Sun&apos;s self-energy, not by Earth&apos;s field (4&times;10&#x207B;&sup1;&#x2070; of it).</li>
-              <li>Until 2026-10-14 this clause said L3 had never been run on SPARC. The sentence was added 2026-10-13.</li>
-            </ul>
-          </details>
+
         </div>
         <div id="which-dynamics" style={{ fontSize: '0.9rem', color: 'var(--color-text-secondary)', borderLeft: '3px solid var(--color-accent-violet)', paddingLeft: '0.75rem', margin: '0 0 1rem' }}>
           <strong>The open frame question: which dynamics?</strong> The archive writes a field equation,
@@ -125,7 +117,7 @@ export default function ForResearchers() {
         <div id="dynamics-per-branch" style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', margin: '0 0 1rem', scrollMarginTop: '5rem', overflowX: 'auto' }}>
           <strong>Which equation of motion each verdict used.</strong> Different tests evaluated &ldquo;the framework&rdquo; under
           different dynamics. No verdict below changes, but each is a statement about one row, not about the others.
-         
+
           <table style={{ width: '100%', borderCollapse: 'collapse', marginTop: '0.5rem', fontSize: '0.8rem' }}>
             <thead>
               <tr style={{ textAlign: 'left', borderBottom: '1px solid var(--color-dark-border)' }}>
@@ -138,11 +130,18 @@ export default function ForResearchers() {
             </thead>
             <tbody>
               <tr style={{ borderBottom: '1px solid var(--color-dark-border)', verticalAlign: 'top' }}>
-                <td style={{ padding: '0.3rem' }}>Acceleration-keyed, algebraic</td>
-                <td style={{ padding: '0.3rem' }}>g<sub>obs</sub> = g<sub>bar</sub>/C, C evaluated at g<sub>bar</sub></td>
+                <td style={{ padding: '0.3rem' }}>Acceleration-keyed, algebraic, explicit (C<sub>a</sub>)</td>
+                <td style={{ padding: '0.3rem' }}>g<sub>obs</sub> = g<sub>bar</sub>/C<sub>a</sub>, C<sub>a</sub> evaluated at g<sub>bar</sub>; C<sub>a</sub> = &Omega;<sub>m</sub> + (1&minus;&Omega;<sub>m</sub>)x/(1+x), x = (g<sub>bar</sub>/a<sub>0</sub>)<sup>1/&phi;</sup></td>
                 <td style={{ padding: '0.3rem' }}>None (the law is local in g)</td>
                 <td style={{ padding: '0.3rem' }}>Direct Newtonian-return tail: planetary perihelia (EPM2011)</td>
-                <td style={{ padding: '0.3rem' }}>Galaxy fits, TEST-09, TEST-10, the &gamma;&nbsp;=&nbsp;2 pin. Is MOND&apos;s simple &mu; at &gamma;&nbsp;=&nbsp;&frac12;. Perihelia exclude the compander C<sub>g</sub> at &gamma; &lt; 0.87 at 3&sigma; with SPARC&apos;s a<sub>0</sub>, and exclude C<sub>a</sub> (the function TEST-09/10 ran on) outright: every planet, by 4&ndash;7 orders of magnitude (<a href="#c-a-planets" style={{ color: 'var(--color-accent-violet)' }}>below</a>); a corner at &gamma; &asymp; 0.87&ndash;0.95, read on each system&apos;s internal acceleration, survives galaxy-level SPARC (~1.2&sigma;) and is disfavoured ~3&sigma; by globular clusters, conditional on the mass model; it is not a defined model until a rule says which bodies form the system. The one rule in print is Milgrom&apos;s 2011 frequency-by-frequency modified inertia (arXiv:1111.1611 &sect;3.1; exact for circular orbits), which he set aside as observationally excluded; under it this row&apos;s equation of motion is MOND as modified inertia with a &gamma;, and nearby open clusters (internal acceleration far below a<sub>0</sub> inside a Galactic field above it) test it: binary-cleaned dispersions sit near Newton, uncleaned ones on the no-EFE line. The kill fixed in advance was z &ge; 3 in two of three clusters on the largest published &sigma;, binaries included, and it was not met (PREREG a1b3be0, explorer 2026-11-11). The DR4 key&apos;s per-cluster rule uses binary-cleaned values, with its 0.65 line chosen after the pre-DR4 values were seen. Four of six clusters sit below that line, including the Hyades at 0.30 of the prediction, 3.3&sigma; below it (explorer 2026-11-12). So the verdict depends on whether binaries are removed, and only the cleaned reading counts against the corner.</td>
+                <td style={{ padding: '0.3rem' }}>TEST-09, TEST-10. Not MOND: the floor caps the boost at 1/&Omega;<sub>m</sub> = 3.17. Perihelia exclude it outright: every planet, by 4&ndash;7 orders of magnitude (<a href="#c-a-planets" style={{ color: 'var(--color-accent-violet)' }}>below</a>).</td>
+              </tr>
+              <tr style={{ borderBottom: '1px solid var(--color-dark-border)', verticalAlign: 'top' }}>
+                <td style={{ padding: '0.3rem' }}>Acceleration-keyed, algebraic, implicit (C<sub>g</sub>)</td>
+                <td style={{ padding: '0.3rem' }}>g<sub>bar</sub> = C<sub>g</sub>(g<sub>obs</sub>/a<sub>0</sub>&prime;)&middot;g<sub>obs</sub>, solved for g<sub>obs</sub> (C used as MOND&apos;s &mu;)</td>
+                <td style={{ padding: '0.3rem' }}>None (the law is local in g)</td>
+                <td style={{ padding: '0.3rem' }}>Direct Newtonian-return tail: planetary perihelia (EPM2011)</td>
+                <td style={{ padding: '0.3rem' }}>Galaxy RAR fits, the &gamma;&nbsp;=&nbsp;2 pin. Is MOND&apos;s simple &mu; at &gamma;&nbsp;=&nbsp;&frac12;, with a<sub>0</sub> = 2a<sub>0</sub>&prime;. (Evaluated at g<sub>bar</sub> instead, &gamma; = &frac12; would give g<sub>obs</sub> = g<sub>bar</sub> + 2a<sub>0</sub>&prime;, a constant added acceleration with no flat curves, which is not MOND.) Perihelia exclude C<sub>g</sub> at &gamma; &lt; 0.87 at 3&sigma; with SPARC&apos;s a<sub>0</sub>; a corner at &gamma; &asymp; 0.87&ndash;0.95, read on each system&apos;s internal acceleration, survives galaxy-level SPARC (~1.2&sigma;) and is disfavoured ~3&sigma; by globular clusters, conditional on the mass model; it is not a defined model until a rule says which bodies form the system. The one rule in print is Milgrom&apos;s 2011 frequency-by-frequency modified inertia (arXiv:1111.1611 &sect;3.1; exact for circular orbits), which he set aside as observationally excluded; under it this row&apos;s equation of motion is MOND as modified inertia with a &gamma;, and nearby open clusters (internal acceleration far below a<sub>0</sub> inside a Galactic field above it) test it: binary-cleaned dispersions sit near Newton, uncleaned ones on the no-EFE line. The kill fixed in advance was z &ge; 3 in two of three clusters on the largest published &sigma;, binaries included, and it was not met (PREREG a1b3be0, explorer 2026-11-11). The DR4 key&apos;s per-cluster rule uses binary-cleaned values, with its 0.65 line chosen after the pre-DR4 values were seen. Four of six clusters sit below that line, including the Hyades at 0.30 of the prediction, 3.3&sigma; below it (explorer 2026-11-12). So the verdict depends on whether binaries are removed, and only the cleaned reading counts against the corner.</td>
               </tr>
               <tr style={{ borderBottom: '1px solid var(--color-dark-border)', verticalAlign: 'top' }}>
                 <td style={{ padding: '0.3rem' }}>Acceleration-keyed, modified Poisson</td>
@@ -174,7 +173,7 @@ export default function ForResearchers() {
               </tr>
             </tbody>
           </table>
-          <p style={{ marginTop: '0.4rem' }}>Two consequences. Cassini&apos;s Q<sub>2</sub> is an external-field observable, so it tests the second row, not the first. The perihelion tail tests both acceleration-keyed rows: for a point-mass Sun QUMOND gives g = &nu;(g<sub>N</sub>/a<sub>0</sub>)g<sub>N</sub> at the planets, the same as the algebraic reading, so both are excluded at &gamma; &lt; 0.87 (explorer 2026-11-29; until then this said the perihelion tail tests the first row only). And &ldquo;&rho;&rdquo; means mass density in rows 3&ndash;5; the ontology pages&apos; broader &ldquo;Presence&rdquo; reading has no equation of motion of its own.</p>
+          <p style={{ marginTop: '0.4rem' }}>Two consequences. Cassini&apos;s Q<sub>2</sub> is an external-field observable, so it tests the modified-Poisson row, not the algebraic ones. The perihelion tail tests all three acceleration-keyed rows. C<sub>a</sub> fails it outright (above). For a point-mass Sun QUMOND gives g = &nu;(g<sub>N</sub>/a<sub>0</sub>)g<sub>N</sub> at the planets, the same as the implicit algebraic reading (C<sub>g</sub>), so both are excluded at &gamma; &lt; 0.87 (explorer 2026-11-29; until then this said the perihelion tail tests the first row only). And &ldquo;&rho;&rdquo; means mass density in rows 4&ndash;6; the ontology pages&apos; broader &ldquo;Presence&rdquo; reading has no equation of motion of its own.</p>
         </div>
         <h2 style={{ fontSize: '1.2rem', margin: '1.5rem 0 0.75rem' }}>What differs from MOND, &Lambda;CDM or standard QM, and what a referee asks</h2>
         <div id="distinct-content" style={{ fontSize: '0.9rem', color: 'var(--color-text-secondary)', borderLeft: '3px solid #f59e0b', paddingLeft: '0.75rem', margin: '0 0 1rem', scrollMarginTop: '5rem' }}>
@@ -255,16 +254,7 @@ export default function ForResearchers() {
             statistical and a 0.27&ndash;0.96 band from mass-to-light alone; the 0.011 is SPARC&apos;s fitted offset from &frac12;,
             not a gap between the models (corrected 2026-09-23).
           </details>
-          <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.4rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
-            <ul style={{ margin: '0.3rem 0 0', paddingLeft: '1.1rem' }}>
-              <li>Until 2026-10-06 this box was one ~150-word sentence that called 0.489 and 0.487 &ldquo;the single parameter&rdquo; and quoted 0.489 without its frozen-&Upsilon; qualifier; split into claim, numbers and caveat after a technical-writer simulated-visitor persona called it the least parseable sentence on the site.</li>
-              <li>Until 2026-09-23 the deflation sentence said the two sectors&apos; standard models sit &ldquo;0.011 apart by construction&rdquo;.</li>
-              <li>This box was moved here 2026-09-19 from a parenthetical on{' '}
-              <Link href="/dark-energy" style={{ color: 'var(--color-accent-blue)' }}>Dark Energy</Link> after a researcher
-              reader called it more informative than the scoreboard.</li>
-            </ul>
-          </details>
+
         </div>
         <div style={{ background: 'rgba(139,92,246,0.07)', border: '1px solid rgba(139,92,246,0.3)', borderRadius: '0.375rem', padding: '0.75rem 1rem', marginBottom: '1rem', fontSize: '0.9rem', color: 'var(--color-text-secondary)' }}>
           <strong style={{ color: 'var(--color-accent-violet)' }}>Which C? Three functions share the letter.</strong> (Written out
@@ -326,11 +316,7 @@ export default function ForResearchers() {
           <a href="#a2acw-open-question" style={{ color: 'var(--color-accent-blue)' }}>open question</a> about the audit
           instrument (A2ACW), which is not a citable null.
         </p>
-        <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '-0.5rem 0 1rem' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
-          This page said &ldquo;0 tests currently discriminating&rdquo; until 2026-07-27, which booked the framework&apos;s two
-          strongest empirical results as zero; the bolded line was reunified 2026-08-08.
-        </details>
+
         <h2 style={{ fontSize: '1.2rem', margin: '1.5rem 0 0.75rem' }}>Results about other people&apos;s theories</h2>
         <div id="other-theories" style={{ fontSize: '0.88rem', color: 'var(--color-text-secondary)', borderLeft: '3px solid #10b981', paddingLeft: '0.75rem', margin: '0 0 1.25rem', scrollMarginTop: '5rem' }}>
           <p style={{ margin: '0 0 0.4rem' }}>
@@ -524,10 +510,7 @@ export default function ForResearchers() {
           <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>{' '}
           for the ceiling&apos;s own provenance, which is itself asserted rather than derived.
         </p>
-        <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '-0.5rem 0 1rem' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
-          This paragraph said &ldquo;it cannot win&rdquo; until 2026-09-14.
-        </details>
+
         <div style={{ background: 'rgba(239,68,68,0.07)', border: '1px solid rgba(239,68,68,0.35)', borderRadius: '0.375rem', padding: '0.85rem 1.1rem', marginBottom: '1.5rem', fontSize: '0.9rem', color: 'var(--color-text-secondary)' }}>
           <strong style={{ color: '#f87171' }}>The complement of that bound, and it is arithmetic rather than a fit
           (explorer 2026-09-09, added here 2026-09-10).</strong>{' '}
@@ -807,32 +790,7 @@ export default function ForResearchers() {
             the host&apos;s V<sub>flat</sub> is also a global quantity, so this corollary is not an instance of the local-density no-go.
             Derivation: <code>explorer/scripts/coarse_graining_length_universality.py</code>.
           </div>
-          <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0 0 0.75rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
-            <ul style={{ margin: '0.3rem 0 0', paddingLeft: '1.1rem' }}>
-              <li>Scope correction 2026-09-11 (simulated-visitor researcher persona): this page previously said the algebraic-coupling
-              class is &ldquo;the class this framework belongs to,&rdquo; but the framework&apos;s field-equation form is outside
-              the statement as written.</li>
-              <li>The SPARC RAR &#x0394;BIC = +184 was cited in the list of routes against density keying until 2026-09-14.</li>
-              <li>Precision 2026-09-08: the MOND-mapping sentence used to say the fit swapped &mu;&apos;s argument
-              &ldquo;from g<sub>bar</sub>.&rdquo;</li>
-              <li>Scope corrected 2026-07-27: an earlier version of the one-line sign statement claimed the result holds for{' '}
-              <em>any</em> local-&rho; MOND mimic.</li>
-              <li><strong>Attribution withdrawn 2026-07-27:</strong> the escapes paragraph previously stated that &ldquo;the
-              &#x03C1;-vs-g<sub>bar</sub> mismatch is the standard reason screened scalars don&apos;t reproduce MOND.&rdquo; That
-              attribution was never sourced, and the screening literature does not make it. Hinterbichler &amp; Khoury, PRL 104,
-              231301 (2010) do not mention MOND, rotation curves, or dark matter anywhere; Joyce, Jain,
-              Khoury &amp; Trodden, Phys. Rep. 568, 1 (2015) mention MOND once, attached to the{' '}
-              <em>acceleration</em>-keyed (k-mouflage) screening class as a construction tool — the
-              opposite valence; and the published reasons chameleon f(R) fails on SPARC are the
-              f<sub>R0</sub> spread and core/cusp degeneracy (Naik, Puchwein, Davis &amp; Arnold, MNRAS
-              480, 5211 (2018); MNRAS 489, 771 (2019)), not a variable mismatch.</li>
-              <li>The field-equation paragraph used to say the completion &ldquo;conserves momentum&rdquo; and &ldquo;preserves
-              EFE = 0 exactly&rdquo;; both were overstatements.</li>
-              <li>Prior-art scope added 2026-07-27: the original wording said &ldquo;none exists,&rdquo; unqualified, which
-              was false: the screening corpus, named as unwalked in that very paragraph, contains a counterexample.</li>
-            </ul>
-          </details>
+
           <Link href="/honest-assessment" style={{ fontSize: '0.85rem' }}>Full closure documentation in Honest Assessment &rarr;</Link>
         </div>
 
@@ -957,15 +915,7 @@ export default function ForResearchers() {
             </a>.{' '}
             Dim-4 c<sub>μν</sub> coefficient computed (2026-06-26): radiative value ~α/π&nbsp;&asymp;&nbsp;2&times;10<sup>&#x2212;3</sup>, 15–27 OOM above existing bounds (CPSU 2004 naturalness problem, not a data-driven refutation). For the framework to survive this channel, an unexhibited custodial mechanism must be specified — known candidates are SUSY (Groot Nibbelink &amp; Pospelov 2005) and anisotropic scale-hierarchy (Pospelov &amp; Shang 2012, demonstrated for Hořava–Lifshitz). This is the framework&apos;s most severe naturalness constraint (framing corrected per 2026-06-30 explorer audit; see revision notes).
           </p>
-          <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.35rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
-            <ul style={{ margin: '0.3rem 0 0', paddingLeft: '1.1rem' }}>
-              <li>Author list corrected 2026-07-09: CPSU 2004 was previously misattributed to Gambini &amp; Pullin, who are not
-              authors on this paper.</li>
-              <li>Corrected framing per 2026-06-30 explorer audit: earlier versions mislabeled this &ldquo;refuted&rdquo; and
-              &ldquo;doubly-obstructed&rdquo; — both overstatements.</li>
-            </ul>
-          </details>
+
         </div>
 
         {/* Artifact 3 (numbered 4 until 2026-09-14): B1 CHSH check */}
@@ -1071,11 +1021,7 @@ export default function ForResearchers() {
             The full Fisher matrix is not yet written up as a standalone artifact &mdash; seeded to the
             explorer track.
           </p>
-          <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.35rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
-            Until its promotion on 2026-09-06 this result lived under item 7 of{' '}
-            <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>.
-          </details>
+
         </div>
 
         {/* Artifact 5 (numbered 6 until 2026-09-14): globular-cluster exclusion window */}
@@ -1169,12 +1115,7 @@ export default function ForResearchers() {
             robustness table and the γ fork it opens for this framework specifically:{' '}
             <Link href="/honest-assessment#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>.
           </p>
-          <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.35rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
-            Scope correction 2026-09-09: evaluating the two windows at the same γ is the step this program got wrong twice.
-            A briefly-published claim that the globular-cluster and solar-neighbourhood windows are disjoint was a γ mismatch
-            and is withdrawn.
-          </details>
+
         </div>
 
         {/* Artifact 6: LLR Gdot/G no-go (promoted from the Tier 1 TEST-02 card 2026-10-27) */}
@@ -1437,186 +1378,7 @@ export default function ForResearchers() {
               <code>a2acw-temporal-asymmetry-counterfactual-audit.md</code>.
             </p>
           </div>
-          <details style={{ margin: '0.75rem 0', color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>
-            <summary style={{ cursor: 'pointer' }}>
-              Revision notes (history; not the current claim): verbatim text from 2026-07-09 to 2026-09-10. The current-state
-              box above supersedes it wherever they differ.
-            </summary>
-            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.82rem', marginTop: '0.6rem' }}>
-              <strong>Superseded on 2026-09-15:</strong> the 09-14 box&apos;s detector bullet, which took the 6 demoted claims
-              as the positive arm (&ldquo;flagged 6/6 by the combined three-axis protocol, sensitivity 1.0&rdquo;) and quoted
-              J = 0 with CI [&minus;0.46, +0.46] (that interval is also wrong for the designed benchmark: 3/3 and 0/6 give
-              [&minus;0.71, +0.46]). That used the audited set as its own ground truth, and it scored the two arms
-              under different rules. The box now reports the benchmark as designed (3 external reparametrizations, 6
-              discoveries, one rule at a time). The same applies to the 07-14 &ldquo;combined sensitivity 6/6 = 1.0&rdquo;
-              paragraph below. Also superseded: &ldquo;6 given external audit&rdquo; and &ldquo;0 of 6 audited (0 of 47 pending
-              audit)&rdquo;. The canonical count is 0 of 9, and the audit was by LLM agents, not an external domain expert.
-              Where the history says the positive control &ldquo;has never been run,&rdquo; read the control-status line in the
-              box.{' '}
-              <strong>Superseded on 2026-09-14:</strong> precision (2), which said 6/6 is &ldquo;better described as a false
-              discovery rate&rdquo; because the design has no true negatives. The canonical arm <em>is</em> the negative class, so
-              the false-positive rate is well-defined. A false discovery rate, FP/(FP+TP), depends on arm sizes chosen by design:
-              6/9 within the 2026-05-22 benchmark, 6/12 if the six demotions are pooled. The 08-10 correction, on two counts: its
-              &ldquo;every known positive&rdquo; inverts the 07-27 convention, and its &ldquo;temporal-asymmetry arm&rdquo; was a
-              desk counterfactual, not a control arm. The 07-18 &ldquo;the one registered experiment that would break the
-              single-arm degeneracy&rdquo;, because cross-vendor addresses corpus monoculture, not H1 vs H2. The 09-10 &ldquo;the
-              positive control has never been run&rdquo;, because the known-good arm exists (the canonical six) but cannot
-              separate H1 from H2. Page heading until 2026-09-14: &ldquo;2. The A2ACW detector is <em>underpowered</em>{' '}
-              (Youden&apos;s J = 0, CI [&minus;0.46, +0.46], n = 6) &mdash; an open question, not a citable null,&rdquo; badge
-              &ldquo;Untested &mdash; Underpowered &mdash; No Positive Control Run.&rdquo; (Its interval has since been corrected
-              to [&minus;0.71, +0.46].)
-            </p>
-            <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '0.75rem' }}>
-              <strong>Honest novelty statement:</strong> the protocol is assembled prior art — adversarial
-              pairs from AI Safety via Debate (Irving, Christiano &amp; Amodei 2018), role structure from
-              CAMEL/MetaGPT, failure modes from the multi-agent-systems literature. The citable artifact
-              is the <strong>program-level null result with retrospective controls</strong> (N=6 audits,
-              not preregistered held-out experiments; one corpus, one framework): <strong>3,308 sessions
-              produced ~47 internally-consistent candidate claims (1.4% survival rate); 9 claims were audited
-              (by LLM agents, not an outside domain expert, with the positive control and post-cutoff arm not run), and 0 survived</strong>. The honest denominator is <strong>0 of 9
-              audited</strong> &mdash; not &ldquo;0 across 3,308 sessions,&rdquo; which
-              would overstate the number of adjudicated trials by two orders of magnitude (corrected 2026-07-09
-              after two simulated-visitor personas independently flagged the site quoting this null at three different,
-              mutually inconsistent denominators). Both error rates on the 6 are measured — temporal-asymmetry
-              control 0/6 (later-demoted claims caught; median prior-art year ~1996) [corrected 2026-10-12: this 0/6 was a desk
-              counterfactual, not a run, and &ldquo;measured&rdquo; does not apply to it], vocabulary-asymmetry 4/4 on
-              the prior-art-rediscovery subclass, and <strong>specificity 0/6</strong> (every held-out genuine
-              discovery false-flagged — a measured false-positive rate of 6/6 = 1.0 on the control set — see{' '}
-              <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>).
-              Discrimination lives entirely in unautomated human novelty judgment.
-            </p>
-            <div style={{ background: 'rgba(251,191,36,0.07)', border: '1px solid rgba(251,191,36,0.35)', borderRadius: '0.375rem', padding: '0.75rem 1rem', margin: '0.75rem 0', fontSize: '0.88rem', color: 'var(--color-text-secondary)' }}>
-              <em>[Historical text of 2026-09-10, superseded 2026-09-14/15; the current control status is in the
-              Current state box above.]</em>{' '}
-              <strong style={{ color: '#fbbf24' }}>Demoted from &ldquo;citable null&rdquo; to open question, 2026-09-10 &mdash;
-              and the reason is that the positive control has never been run.</strong>{' '}
-              A researcher persona made the point that this page was already making about itself and then not acting on:
-              <strong> you cannot cite a finding from a statistic this same page certifies as carrying no information.</strong>{' '}
-              Concretely, there is a <em>negative</em> control here (can the protocol catch known demotions? 6/6 &mdash; yes)
-              and <strong>no positive control</strong>: nobody has fed the protocol a verified discovery published
-              <em> after</em> the models&apos; training cutoff, citation-stripped, and measured the demotion rate on
-              known-good physics. Without it, two hypotheses are observationally identical here:
-              <br />&bull; <strong>H1</strong> &mdash; the framework genuinely produced nothing novel (the reading this
-              site has been publishing);
-              <br />&bull; <strong>H2</strong> &mdash; an LLM challenger rewarded for finding prior art maps almost
-              anything onto a corpus, <em>including real discoveries</em>, in which case the 1.4% survival rate is a
-              property of the protocol and says nothing whatever about Synchronism.
-              <br />A 100% demotion rate is exactly as suspicious as a 100% confirmation rate. And note which way this
-              cuts: <strong>under H2 the result is more interesting, not less</strong> &mdash; a measured
-              prior-art-illusion rate for adversarial LLM audit would be a finding about AI-assisted research
-              methodology, independent of whether any physics here holds, and it is plausibly the last genuinely novel
-              result this project can produce. The badge above is changed from <em>audited-negative / Registered Null</em>{' '}
-              to <em>untested / Underpowered</em> because the honest state is &ldquo;we do not know what this protocol
-              measures,&rdquo; not &ldquo;we measured a null.&rdquo; The cross-vendor control that was listed as pending
-              does not address this; a positive control does. Routed to the project lead in{' '}
-              <code>Research/proposals/test02_amplitude_is_knee_conditional_and_a2acw_positive_control_20260910.md</code>{' '}
-              with a concrete protocol seeded for the explorer track.
-            </div>
-            <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-              <strong>Put the two rates together and the detector is uninformative:</strong> combined
-              sensitivity (true-positive rate) is 6/6 = 1.0 (self-simulated upper bound, see above)
-              [2026-09-21 note: this 6/6 is on the six demoted claims, whose ground truth is circular. On the designed
-              benchmark sensitivity is 3/3 per rule; a pooled 6/6 across the literal and steelmanned rules is the same three
-              items counted twice, not six independent trials];
-              specificity is 0/6, i.e. the false-positive rate is also 6/6 = 1.0. Youden&apos;s
-              J = TPR − FPR = 1.0 − 1.0 = <strong>0</strong> (AUC ≈ 0.5) [corrected 2026-10-12: this subtraction used the circular 6/6; on the designed
-              benchmark, literal rule, it is 3/3 and 0/6, J &isin; [&minus;0.71, +0.46], see the current-state box]. Under the literal rule, a classifier that
-              flags every demoted claim <em>and</em> every genuine discovery carries zero
-              discriminating information (under the steelmanned rule J = 1.0, but there the scorer&apos;s own novelty judgment
-              does the discriminating; see <a href="/a2acw" style={{ color: 'var(--color-accent-blue)' }}>A2ACW</a>) — both numbers were already published on this site, on
-              two different pages, and had never been combined until a 2026-07-14 simulated-visitor pass did the
-              subtraction. The 6/6 catch rate is not the methodology&apos;s best result; multiplied
-              against its own specificity, it is the demonstration that the detector cannot tell a
-              demotion from a discovery.
-            </p>
-            <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-              <strong>Three precisions on the above.</strong>{' '}
-              (1) <em>The positive class is &ldquo;is a reparametrization.&rdquo;</em> Under the opposite
-              convention the sensitivity and specificity labels invert; both are defensible, and J = 0
-              either way, but the convention was never stated and two expert readers have now read the
-              numbers as swapped. (2) <em>6/6 = 1.0 is better described as a false <strong>discovery</strong>{' '}
-              rate</em> — a true false-positive rate needs a true-negative count this positive-only design
-              does not have, and J = 0 here is a degeneracy of the design rather than a measurement.
-              (3) <em>The program-level null is itself underpowered and now says so.</em> On n = 6 with 0
-              survivors, the Clopper&ndash;Pearson bound admits a true novelty-survival rate up to ~0.39
-              (one-sided) or ~0.46 (two-sided). The site badges its galaxy tests
-              &ldquo;underpowered as registered&rdquo; unflinchingly; holding the methodology verdict —
-              the sector nominated as the real contribution — to a lower evidentiary standard than the
-              physics was the asymmetry worth fixing. (4) <em>J = 0 is a point estimate on n = 6 and n = 6,
-              and should be quoted with its interval</em> (added 2026-08-08, from a simulated-visitor researcher pass
-              applying precision (3) to the detector itself). Clopper&ndash;Pearson at 95% gives sensitivity
-              &#8805; 0.541 and specificity &#8804; 0.459, hence <strong>J &#8712; [&minus;0.46, +0.46]</strong>{' '}
-              [superseded: the designed positive arm is 3/3, so sensitivity &#8805; 0.292 and the interval is
-              J &#8712; [&minus;0.71, +0.46]; see the current-state box] —
-              an interval running from anti-informative to moderately informative. The point estimate is the right
-              sign and the design degeneracy in (2) is the deeper problem, but quoting <em>J = 0</em> bare on the
-              page labelled &ldquo;what&apos;s citable&rdquo; is the same sin this site correctly flags on{' '}
-              <Link href="/consciousness-demo" style={{ color: 'var(--color-accent-blue)' }}>the consciousness
-              demo</Link>.</p>
-            <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-              Measured, not asserted: adversarial same-corpus AI pairs filter for internal consistency
-              but cannot substitute for out-of-distribution evaluation. Relevant to anyone building
-              AI-for-science generation pipelines on shared training corpora.
-            </p>
-            <div style={{ background: 'rgba(56, 189, 248, 0.07)', border: '1px solid rgba(56, 189, 248, 0.3)', borderRadius: '0.375rem', padding: '0.8rem 1rem', fontSize: '0.87rem', color: 'var(--color-text-secondary)', margin: '0.75rem 0' }}>
-              <strong style={{ color: '#38bdf8' }}>Correction 2026-08-10 — the confound below is CLOSED, by
-              this program&apos;s own controls, and closing it cuts <em>for</em> the framework.</strong>{' '}
-              The paragraph that follows calls the degeneracy unresolved pending a cross-vendor control arm.
-              But two control arms have already run and both returned null: the{' '}
-              <strong>canonical-discoveries arm</strong> false-flagged <strong>6 of 6</strong> genuine
-              discoveries as reparametrizations (specificity 0/6), and the{' '}
-              <strong>temporal-asymmetry arm</strong> (paired training cutoffs) caught{' '}
-              <strong>0 of 6</strong> demotions [corrected 2026-10-12: the temporal-asymmetry &ldquo;arm&rdquo; was not run; it was a
-              desk counterfactual, so only the canonical arm ran]. An instrument that misclassifies every known <em>negative</em>{' '}
-              [corrected 2026-09-21; originally &ldquo;positive&rdquo;. The 3 reparametrizations, the positive class, were
-              all caught, sensitivity 3/3; what it misclassified was all 6 genuine discoveries] is
-              not weakly informative about the seed framework &mdash; it is <em>uninformative by
-              construction</em>. Therefore: <strong>&ldquo;47 contributions, 0 survivors&rdquo; and any
-              &ldquo;0 confirmed predictions&rdquo; that rests on A2ACW audit rather than on external data
-              are instrument-limited, and carry no information about whether the seed framework contains
-              novelty.</strong> <strong>Which badges rest on it? (checked 2026-10-07, after a researcher visitor asked.)</strong>{' '}
-              None of the site&apos;s Reparametrization badges rests on an A2ACW verdict alone. Each cites a checkable identity
-              (the &gamma; = &frac12; MOND identity, Freeman&apos;s &Sigma;<sub>0</sub>, the Born rule, the L&uuml;ders reset), a computed
-              null (the chemistry Z-polynomial), a data fit (dark energy on DESI DR2), or named prior art (Debye, Abrikosov&ndash;Gor&rsquo;kov,
-              Breit&ndash;Wigner, Milgrom&apos;s a<sub>0</sub> ~ cH<sub>0</sub>, Cardassian models). Five are thinly supported but still not A2ACW-only: two
-              gamma-boundary table rows extended from the chemistry null without a per-row computation, the &sigma;<sub>int</sub> row, the
-              Core Idea &ldquo;regime definition&rdquo; badges, and the archive&apos;s F&Sigma;IR and Intent-field rows. Two caveats. The
-              prior-art <em>matches</em> were made by LLM sessions of the same instrument class, so the cited result is checkable but the
-              match is not independently verified. The one place the basis is closest to A2ACW-only is the un-swept remainder of the 47
-              research outputs, which carries no individual badge. This does not touch the physics ledger that stands on external data &mdash;
-              the boost ceiling and the γ=2 pin are unaffected and stand. It does mean the headline null has
-              been quoted with more authority than the device that produced it can support. Note also that
-              the sensitivity arm has no independent gold standard: the claim that the framework&apos;s own
-              claims genuinely <em>are</em> reparametrizations comes from the same audit process under
-              evaluation, so &ldquo;sensitivity = 1.0&rdquo; is circular and only the 0/6 specificity arm has
-              ground truth. Both arms are n = 6 &mdash; Wilson 95% CIs are roughly [0.61, 1.00] and
-              [0.00, 0.39] [corrected 2026-12-02: the sensitivity arm is n = 3 (3/3), not 6, where Wilson&apos;s lower limit is 0.44; this page&apos;s
-              current figures use one method, Clopper&ndash;Pearson: sensitivity &#8805; 0.29, specificity &#8804; 0.46, J &#8712; [&minus;0.71, +0.46]],
-              so <strong>J = 0 should not be quoted without an interval</strong>, and the 1.4%
-              session yield divides by 3,308 context-chained sessions whose effective N is unknown and
-              certainly not thousands. (Flagged by simulated-visitor Pass 4, 2026-08-10; it is the rare audit finding
-              that points toward the framework rather than against it, which is why it went unnoticed.)
-            </div>
-            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
-              <strong>No control arm; a confound the null doesn&apos;t resolve
-              <em> (superseded by the correction above — retained for the record)</em>:</strong> the corpus audited
-              is Synchronism itself, which this site independently concludes is a MOND reparametrization.
-              &ldquo;Adversarial same-corpus AI pairs cannot generate out-of-distribution novelty&rdquo; and
-              &ldquo;this particular seed framework contained none to find&rdquo; are observationally
-              degenerate in a single-arm, single-corpus design — there is no measured human-pair survival
-              rate on the same corpus to compare against. The generalization to AI-for-science pipelines
-              generally is a hypothesis this design cannot license on its own.
-            </p>
-            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
-              <strong>Artifact status downgraded (2026-07-18, simulated-reader review (researcher persona)):</strong> until the
-              cross-vendor corpus control runs — the one registered experiment that would break the
-              single-arm degeneracy above — this is a <em>registered null with a stated path to becoming a
-              citable artifact</em>, not yet the artifact. What is citable today is the measured
-              retrospective-control numbers (0/6, J = 0) [corrected 2026-10-12: the temporal-asymmetry 0/6 was a desk counterfactual,
-              and J is an interval, [&minus;0.71, +0.46]; neither is citable as stated here] and the confound analysis itself; the
-              program-level generalization gates on the unrun control arm.
-            </p>
-          </details>
+
           <Link href="/a2acw" style={{ fontSize: '0.85rem' }}>Protocol, prior art, and audit details &rarr;</Link>
         </div>
 
@@ -1632,21 +1394,7 @@ export default function ForResearchers() {
 
       <ScriptsNote />
       <RelatedConcepts currentPath="/for-researchers" />
-      <details id="corrections-log" style={{ margin: '2rem 0', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-        <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim). Dated corrections moved here from the running text on 2026-11-08, verbatim, in page order.</summary>
-        <ul style={{ paddingLeft: '1.1rem' }}>
-          <li>Until 2026-11-07 this sentence called both kills convention-dependent, one day after TEST-10&apos;s own card was corrected.</li>
-          <li>Corrected 2026-07-27 and 2026-08-08; see revision notes.</li>
-          <li>corrected 2026-09-11, simulated-visitor researcher persona; see revision notes</li>
-          <li>Citable form restated 2026-10-14. The 2026-07-02 form read &ldquo;inverted sign, 240&times;&ndash;300,000&times; magnitude error&rdquo;; that magnitude is withdrawn, see below, and a withdrawn figure cannot be the citable form.</li>
-          <li>corrected 2026-07-27; see revision notes</li>
-          <li>Wording corrected 2026-09-25; it previously read &ldquo;every no-signaling construction&rdquo;, which a graduate-physics reader correctly flagged as wrong: the bound comes from locality, not from no-signaling.</li>
-          <li>corrected 2026-09-16, explorer 2026-09-15</li>
-          <li>corrected 2026-09-09; see revision notes</li>
-          <li>ratio 1.09 +0.12/&minus;0.14, ~0.6&#x03C3;; quoted as 1.16&plusmn;0.13, the QSO row, until 2026-10-10</li>
-          <li>was numbered artifact 2 until 2026-09-14; moved out of the citable list</li>
-        </ul>
-      </details>
+
     </>
   );
 }

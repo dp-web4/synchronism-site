@@ -109,15 +109,7 @@ export default function BornRule() {
           construction). An argument for non-contextual <em>probabilities</em> without non-contextual{' '}
           <em>values</em> would be a contribution. None exists here yet.
         </p>
-        <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', marginBottom: '1.5rem' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision notes</summary>
-          2026-09-19: until today this section claimed coherence conservation &ldquo;provides the missing physical
-          principle that makes the Born rule necessary rather than postulated&rdquo; and compared it to Noether&apos;s
-          theorem (stated backwards: Noether runs from symmetry to conservation law). Two paragraphs later the same
-          page called the argument a reparametrization, and the badge agreed with the second. A graduate-student
-          reader listed the four failures above; each was checked against the theorem&apos;s statement. Also removed:
-          &ldquo;quantum speedup = coherent parallelism&rdquo;.
-        </details>
+
 
         <h2>Connection to Quantum Computing</h2>
         <p>

@@ -121,13 +121,7 @@ export default function DarkMatter() {
           The density-keyed coherence function C(&#x03C1;) contains no a&#x2080; at all, so this number is
           dimensional bookkeeping, not something the framework derives.
         </p>
-        <details style={{ fontSize: '0.75rem', color: 'var(--color-text-muted)', margin: '0.25rem 0 1rem' }}>
-          <summary>Revision notes (history; not the current claim)</summary>
-          Until 2026-10-16 this section said &ldquo;the coherence function predicts where and why the transition
-          occurs&rdquo; and labelled the equation &ldquo;The MOND acceleration scale emerges from cosmology&rdquo;, while the
-          page&apos;s own Related Concepts box called a&#x2080; &#x2248; cH&#x2080;/2&#x03C0; a 1983 coincidence. Flagged by a
-          simulated-visitor graduate-physics persona, 2026-10-16.
-        </details>
+
 
         <h2>What This Means</h2>
         <p>

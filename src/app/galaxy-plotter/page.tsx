@@ -322,9 +322,9 @@ export default function GalaxyPlotter() {
           <summary style={{ cursor: 'pointer' }}>Two things beginners ask (optional)</summary>
         <p style={{ margin: '0.4rem 0 0' }}><strong>&ldquo;But First Encounter says the fitted &gamma; &asymp; 0.5 reproduces MOND?&rdquo;</strong> It does, and that is not a win. The fit that gives &gamma; &asymp; 0.5 feeds the equation acceleration, which is MOND&apos;s own input, instead of the density the framework names; with that swap the equation becomes MOND&apos;s formula and you get the green line back. That is why the site calls it a reparametrization. The violet line is the equation as written, keyed on density, and it fails. Why matching MOND still counts as <em>Failed</em>: fitting the same curves as an existing theory with a renamed formula adds nothing new. A match would only be news if the equation also predicted something MOND does not and that prediction held. Its two claims of its own (a cap on how much gravity can be boosted, and a switch keyed on density, registered with a knee that grows with rotation speed) failed when tested; a third registered test, an effect of a galaxy&apos;s surroundings, also failed, but the equation itself turned out not to imply it.</p>
         <p style={{ margin: '0.4rem 0 0' }}>
-          <strong>Green is MOND with nothing adjusted</strong> (stellar M/L 0.5, catalogue distance): misses of 10&ndash;15% at this setting are expected (a reader re-running this page&apos;s arrays found DDO 154, NGC 3198 and NGC 7331 running high by about that much). On UGC 128 the miss is in shape, not level: green runs about 19% low at 6&ndash;9&nbsp;kpc and 5&ndash;13% high beyond 26&nbsp;kpc (fixed distance and inclination; published fits that float them do better; added 2026-12-05, reproduced from the shipped arrays). The slider shows how much M/L moves it.{' '}
-          <strong>&ldquo;So is MOND right?&rdquo;</strong> Green matching these galaxies does not make MOND right everywhere: further down, the same MOND formula fails a Solar-System test
-          (the Cassini spacecraft&apos;s tracking), and MOND has other open problems. Most physicists prefer dark matter; MOND is a minority position that fits galaxy rotation well and struggles elsewhere. The point here is only that the violet curve does not match.
+          <strong>Green is MOND with nothing adjusted</strong> (stellar M/L 0.5, catalogue distance): misses of 10&ndash;15% on average are expected at this setting (DDO 154, NGC 3198 and NGC 7331 run high by about that much), and most of it is in the centres: DDO 154 is 5&ndash;11% high beyond 2&nbsp;kpc and up to 54% high at its innermost point. On UGC 128 the miss is in shape, not level: green runs about 19% low at 6&ndash;9&nbsp;kpc and 5&ndash;13% high beyond 26&nbsp;kpc (fixed distance and inclination; published fits that float them do better; added 2026-12-05, reproduced from the shipped arrays). The slider shows how much M/L moves it.{' '}
+          <strong>&ldquo;So is MOND right?&rdquo;</strong> Green matching these galaxies does not make MOND right everywhere: the simple formula drawn here fails a Solar-System test
+          (the Cassini spacecraft&apos;s tracking; sharper MOND formulas pass it), and MOND has other open problems. Most physicists prefer dark matter; MOND is a minority position that fits galaxy rotation well and struggles elsewhere. The point here is only that the violet curve does not match.
         </p>
         <p style={{ margin: '0.4rem 0 0' }}>
           <strong>About the lines.</strong> (Since 2026-11-10 the gray line is built from each galaxy&apos;s measured gas and stars, SPARC&apos;s own mass model, at a stellar mass-to-light ratio you can move with the slider below the galaxy buttons. Until then it was a stand-in built from the galaxy&apos;s speed.) Two extra lines (an old hand-drawn stand-in and a second violet variant) stay hidden unless you tick them below the chart.
@@ -351,6 +351,346 @@ export default function GalaxyPlotter() {
       </details>
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
+
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '1rem' }}>
+          {galaxies.map((g, i) => (
+            <button
+              key={g.name}
+              onClick={() => setSelected(i)}
+              style={{
+                background: i === selected ? 'var(--color-accent-violet)' : 'var(--color-dark-surface)',
+                color: i === selected ? '#fff' : 'var(--color-text-secondary)',
+                border: '1px solid var(--color-dark-border)',
+                borderRadius: '4px',
+                padding: '0.3rem 0.75rem',
+                cursor: 'pointer',
+                fontSize: '0.85rem',
+              }}
+            >
+              {g.name}
+            </button>
+          ))}
+        </div>
+
+        <div style={{ margin: '0 0 1rem', padding: '0.6rem 0.9rem', background: 'rgba(156,163,175,0.08)', border: '1px solid var(--color-border)', borderRadius: '0.375rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
+          <label htmlFor="upsd" style={{ display: 'block', marginBottom: '0.3rem' }}>
+            <strong>How heavy are the stars? &Upsilon;<sub>disk</sub> = {upsD.toFixed(2)}</strong> (mass per unit of 3.6&nbsp;&mu;m light; the one knob the gray
+            baryon line has. SPARC&apos;s convention is 0.5, with the bulge at 1.4&times; that. Drag it and watch every curve move together: the gray line
+            is built from each galaxy&apos;s measured gas, stellar disc and bulge, and the green, violet and light-violet lines are built on the gray.
+            Fair comparison: judge each curve at its own best &Upsilon;. At one shared &Upsilon; either can look better on a single galaxy (at 0.7 on NGC&nbsp;3198 violet beats green),
+            but with each law at its own best value MOND fits all five galaxies better.)
+          </label>
+          <input id="upsd" type="range" min="0.2" max="1.0" step="0.05" value={upsD} onChange={e => setUpsD(parseFloat(e.target.value))} style={{ width: '100%' }} />
+        </div>
+
+        <div id="chart" className="card" style={{ marginBottom: '1.5rem', scrollMarginTop: '5rem' }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '0.5rem', flexWrap: 'wrap', gap: '0.5rem' }}>
+            <span style={{ color: 'var(--color-text-primary)', fontWeight: 'bold' }}>{galaxy.name}</span>
+            <span style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
+              {galaxy.type}
+            </span>
+          </div>
+          <svg viewBox={`0 0 ${svgW} ${svgH}`} style={{ width: '100%', height: 'auto', display: 'block' }}>
+            {/* Grid */}
+            {[0, 0.25, 0.5, 0.75, 1.0].map(frac => {
+              const y = pad.top + (1 - frac) * plotH;
+              const v = (frac * yMax).toFixed(0);
+              return (
+                <g key={frac}>
+                  <line x1={pad.left} y1={y} x2={pad.left + plotW} y2={y} stroke="rgba(255,255,255,0.06)" />
+                  <text x={pad.left - 8} y={y + 4} textAnchor="end" fill="#6b7280" fontSize="9">{v}</text>
+                </g>
+              );
+            })}
+
+            {/* x ticks (kpc). Added 2026-12-05: only the y axis had numbers, so a reader could not tell how far out the dots are
+                or compare galaxies (visitor enthusiast persona). Step chosen so there are at most ~7 ticks. */}
+            {(() => {
+              const step = [0.5, 1, 2, 5, 10, 20, 50].find(s => xMax / s <= 7) ?? 100;
+              const ticks: number[] = [];
+              for (let r = 0; r <= xMax + 1e-9; r += step) ticks.push(Number(r.toFixed(2)));
+              return ticks.map(r => (
+                <g key={`xt-${r}`}>
+                  <line x1={toX(r)} y1={pad.top + plotH} x2={toX(r)} y2={pad.top + plotH + 4} stroke="#6b7280" />
+                  <text x={toX(r)} y={pad.top + plotH + 16} textAnchor="middle" fill="#6b7280" fontSize="9">{r}</text>
+                </g>
+              ));
+            })()}
+
+            {/* Axes */}
+            <line x1={pad.left} y1={pad.top} x2={pad.left} y2={pad.top + plotH} stroke="#6b7280" />
+            <line x1={pad.left} y1={pad.top + plotH} x2={pad.left + plotW} y2={pad.top + plotH} stroke="#6b7280" />
+            <text x={pad.left + plotW / 2} y={svgH - 8} textAnchor="middle" fill="#9ca3af" fontSize="11">Radius (kpc; 1 kpc ≈ 3,260 light-years)</text>
+            <text x={14} y={pad.top + plotH / 2} textAnchor="middle" fill="#9ca3af" fontSize="11" transform={`rotate(-90,14,${pad.top + plotH / 2})`}>V (km/s)</text>
+
+            {/* Newtonian curve (dashed gray) */}
+            <path
+              d={modelPoints.map((p, i) => `${i === 0 ? 'M' : 'L'}${toX(p.r).toFixed(1)},${toY(p.vNew).toFixed(1)}`).join(' ')}
+              fill="none" stroke="#6b7280" strokeWidth="1.5" strokeDasharray="5 3"
+            />
+
+            {/* MOND curve (green dashed) — real simple-ν interpolating function */}
+            <path
+              d={modelPoints.map((p, i) => `${i === 0 ? 'M' : 'L'}${toX(p.r).toFixed(1)},${toY(p.vMond).toFixed(1)}`).join(' ')}
+              fill="none" stroke="#22c55e" strokeWidth="1.5" strokeDasharray="6 3"
+            />
+
+            {/* Hand-tuned stand-in (amber dotted — recolored 2026-07-23; hidden by default 2026-10-08 so skimmers can't take it for the theory) */}
+            {showStandIn && <path
+              d={modelPoints.map((p, i) => `${i === 0 ? 'M' : 'L'}${toX(p.r).toFixed(1)},${toY(p.vSyn).toFixed(1)}`).join(' ')}
+              fill="none" stroke="#f59e0b" strokeWidth="1.5" strokeDasharray="2 4" opacity="0.75"
+            />}
+
+            {/* C(ρ), quadrature display wiring (light violet, dashed) — hugs the baryon line only at the units-hybrid knee; at the archive knee it overshoots bright centres (2026-11-30); hidden by default 2026-10-22 */}
+            {showQuad && <path
+              d={modelPoints.map((p, i) => `${i === 0 ? 'M' : 'L'}${toX(p.r).toFixed(1)},${toY(p.vSynReal).toFixed(1)}`).join(' ')}
+              fill="none" stroke="#c4b5fd" strokeWidth="1.5" strokeDasharray="3 3"
+            />}
+
+            {/* C(ρ), division wiring g = g_bar/C floored at Ω_m (violet solid) — the form the ledger tests */}
+            <path
+              d={modelPoints.map((p, i) => `${i === 0 ? 'M' : 'L'}${toX(p.r).toFixed(1)},${toY(p.vSynDiv).toFixed(1)}`).join(' ')}
+              fill="none" stroke="#8b5cf6" strokeWidth="2.5"
+            />
+
+            {/* Observed data points (blue dots) */}
+            {galaxy.points.map(([r, v, e], i) => (
+              <g key={i}>
+                <line x1={toX(r)} x2={toX(r)} y1={toY(Math.max(v - e, 0))} y2={toY(v + e)} stroke="#38bdf8" strokeWidth="1" opacity="0.6" />
+                <circle cx={toX(r)} cy={toY(v)} r="4" fill="#38bdf8" />
+              </g>
+            ))}
+
+            {/* Legend */}
+            <circle cx={pad.left + 20} cy={pad.top + 15} r="4" fill="#38bdf8" />
+            <text x={pad.left + 30} y={pad.top + 19} fill="#38bdf8" fontSize="10">Observed (what telescopes measure)</text>
+            <line x1={pad.left + 20 - 8} y1={pad.top + 30} x2={pad.left + 20 + 8} y2={pad.top + 30} stroke="#8b5cf6" strokeWidth="2.5" />
+            <text x={pad.left + 30} y={pad.top + 34} fill="#8b5cf6" fontSize="10">This framework&apos;s equation (tested reading, failed)</text>
+            <line x1={pad.left + 20 - 8} y1={pad.top + 45} x2={pad.left + 20 + 8} y2={pad.top + 45} stroke="#22c55e" strokeWidth="1.5" strokeDasharray="4 2" />
+            <text x={pad.left + 30} y={pad.top + 49} fill="#22c55e" fontSize="10">MOND, the rival theory (gravity changes in weak fields)</text>
+            <line x1={pad.left + 20 - 8} y1={pad.top + 60} x2={pad.left + 20 + 8} y2={pad.top + 60} stroke="#6b7280" strokeWidth="1.5" strokeDasharray="3 2" />
+            <text x={pad.left + 30} y={pad.top + 64} fill="#6b7280" fontSize="10">Newton, visible matter only (no dark matter, no change to gravity)</text>
+            {showQuad && <>
+              <line x1={pad.left + 20 - 8} y1={pad.top + 75} x2={pad.left + 20 + 8} y2={pad.top + 75} stroke="#c4b5fd" strokeWidth="1.5" strokeDasharray="3 3" />
+              <text x={pad.left + 30} y={pad.top + 79} fill="#c4b5fd" fontSize="10">Same equation, untested second wiring (no visible effect)</text>
+            </>}
+            {showStandIn && <>
+              <line x1={pad.left + 20 - 8} y1={pad.top + (showQuad ? 90 : 75)} x2={pad.left + 20 + 8} y2={pad.top + (showQuad ? 90 : 75)} stroke="#f59e0b" strokeWidth="1.5" strokeDasharray="2 4" opacity="0.75" />
+              <text x={pad.left + 30} y={pad.top + (showQuad ? 94 : 79)} fill="#f59e0b" fontSize="10" opacity="0.9">NOT the theory — illustration stand-in: hand-drawn to show what a working boost would look like</text>
+            </>}
+          </svg>
+          <p style={{ fontSize: '0.78rem', color: 'var(--color-text-muted)', margin: '0.4rem 0 0' }}>
+            {calib === 'archive'
+              ? <>The violet line is Newton&apos;s shape boosted by at most &times;{Math.sqrt(1/0.315).toFixed(2)} in speed (= &radic;{(1/0.315).toFixed(2)}, the floored boost in gravity). On this galaxy it is about &times;{(1 / Math.sqrt(0.315 + 0.685 * maxC)).toFixed(2)} where the disc is densest, rising toward &times;{Math.sqrt(1/0.315).toFixed(2)} where it thins out{maxC >= 0.5 ? ' (near the gray line at the centre)' : ' (this disc is too faint for the switch to turn on, so it is boosted everywhere)'}.</>
+              : <>The violet line is Newton&apos;s shape &times;{Math.sqrt(1/0.315).toFixed(2)} in speed at every radius (= &radic;{(1/0.315).toFixed(2)}, the floored boost in gravity): under this units-hybrid setting C never leaves its floor.</>}
+            The technical definition of each curve (division vs quadrature reading, the &#x03A9;<sub>m</sub> floor, max C<sub>&#x03C1;</sub> on this disk = {maxC.toFixed(3)},
+            the simple-&#x03BD; MOND function and its BTFR mass) is in the &ldquo;Reading this plot&rdquo; list and the formula box on this page.
+          </p>
+          <div style={{ margin: '0.6rem 0 0.9rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
+            <p style={{ margin: '0.4rem 0 0', fontSize: '0.82rem' }}>
+              <em>Why should the gray line fall at all?</em> Under ordinary gravity, stars far from a galaxy&apos;s centre should orbit more
+              slowly, the way Neptune orbits the Sun more slowly than Earth, because almost all the visible mass is inside their orbit. A
+              &ldquo;rotation curve&rdquo; is just orbital speed plotted against distance from the centre.
+            </p>
+            <details style={{ marginTop: '0.4rem', fontSize: '0.82rem' }}>
+            <summary style={{ cursor: 'pointer' }}>Advanced: two optional lines, and what ticking them shows</summary>
+            <p style={{ margin: '0.3rem 0 0' }}>
+              The framework never fixed how C enters gravity: divided into it (solid violet) or added on top (light violet). The
+              second wiring is shown so you can check for yourself that it does not rescue the curve, rather than take the page&apos;s word that
+              the choice of wiring is not hiding a success. The amber stand-in is the hand-drawn curve this page used to show. What you learn by ticking them: amber shows the shape a
+              working curve would need, so you can see how far violet is from it; light violet shows that the other wiring fails
+              too, in a different place (it overshoots bright centres at the default knee and does nothing under the units-hybrid one), so the failure is not an artefact of how C was plugged in.
+              (Until 2026-11-30 this said the other wiring &ldquo;changes nothing&rdquo;. That was true only at the units-hybrid knee.)
+            </p>
+            <label style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', marginTop: '0.4rem', fontSize: '0.82rem', cursor: 'pointer' }}>
+              <input type="checkbox" checked={showStandIn} onChange={e => setShowStandIn(e.target.checked)} />
+              Show the old hand-drawn stand-in (amber dotted; <strong>not</strong> the theory, kept for the record)
+            </label>
+            <br />
+            <label style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', marginTop: '0.2rem', fontSize: '0.82rem', cursor: 'pointer' }}>
+              <input type="checkbox" checked={showQuad} onChange={e => setShowQuad(e.target.checked)} />
+              Show an alternative way of plugging C in (light violet dashed; {maxQuadGap < 1
+                ? 'at this setting it lies on the gray line'
+                : `at this setting it runs up to ${maxQuadGap.toFixed(0)} km/s above the gray line on this galaxy`})
+            </label>
+            </details>
+          </div>
+          <div style={{ background: 'rgba(245,158,11,0.08)', borderRadius: '4px', padding: '0.4rem 0.6rem', marginBottom: '0.75rem', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+            <strong style={{ color: '#f59e0b' }}>V<sub>flat</sub> = {galaxy.vflat} km/s (observed input)</strong>
+            {' '}&mdash; taken from SPARC for this galaxy and fed <em>into</em> the curves, not predicted by them. <strong>In plain words:</strong> both violet lines use this galaxy&apos;s measured speed to set themselves up (the green MOND line no longer does, since 2026-11-10), so where they land at large radius is partly the answer fed back in; the green line is also 7% low by its normalisation.
+            <details style={{ marginTop: '0.3rem' }}><summary style={{ cursor: 'pointer' }}>Detail for physicists (how V<sub>flat</sub> enters each curve, units, the 47 vs 62.8)</summary>
+            It enters both violet curves through &#x03C1;<sub>crit</sub> (0.028&middot;V<sub>flat</sub><sup>0.5</sup> by default, here {(0.028 * Math.sqrt(galaxy.vflat)).toFixed(2)} M<sub>&#x2609;</sub>/pc&sup3;; or the units-hybrid 0.029&middot;V<sub>flat</sub>&sup2;,
+            here {(0.029 * galaxy.vflat * galaxy.vflat).toFixed(0)} M<sub>&#x2609;</sub>/pc&sup3;), through the toy disc density that fed C<sub>&#x03C1;</sub> until 2026-11-17 (M<sub>b</sub> = 47&middot;V<sub>flat</sub>&#x2074;; now SPARC surface densities, which do not use V<sub>flat</sub>),
+            and the dashed quadrature curve a third time through its V<sub>flat</sub>&middot;C boost term. The gray baryon line no longer uses it (since 2026-11-10). <strong>A curve built from V<sub>flat</sub> cannot be a prediction of
+            V<sub>flat</sub>.</strong> Units: the code compares &#x03C1;<sub>crit</sub> with a disk density in
+            M<sub>&#x2609;</sub>/pc&sup3; with V<sub>flat</sub> in km/s, so the 0.029 carries units of
+            M<sub>&#x2609;</sub>&nbsp;pc<sup>&minus;3</sup>&nbsp;(km/s)<sup>&minus;2</sup>; the archive ledger states units
+            only for the V<sup>0.5</sup> law that coefficient was originally derived under, not for the V&sup2; law drawn
+            here. The green MOND curve no longer uses V<sub>flat</sub> at all: since 2026-11-10 its baryons are SPARC&apos;s measured components, so its outer
+            level is a prediction from one global a&#x2080; = 1.2&times;10<sup>&minus;10</sup> m/s&sup2; and the measured gas and stars, with
+            &Upsilon;<sub>disk</sub> the only knob, shared across galaxies. (Until then it ran on the BTFR mass 47&middot;V<sub>flat</sub><sup>4</sup>, which set
+            its flat level to 0.93&middot;V<sub>flat</sub> by construction: 47 corresponds to a&#x2080; &asymp; 1.6&times;10<sup>&minus;10</sup> while the
+            curve uses 1.2&times;10<sup>&minus;10</sup>, 1/(G&middot;a&#x2080;) &asymp; 63, and (47/63)<sup>1/4</sup> &asymp; 0.93. That circularity is gone.) See{' '}
+            <a href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</a>.</details>
+          </div>
+
+          {/* 2026-10-06: visitor found five overlaid curves with no step-by-step reading guide */}
+          <div style={{ margin: '0 0 0.75rem', padding: '0.6rem 0.9rem', background: 'rgba(56,189,248,0.06)', border: '1px solid var(--color-border)', borderRadius: '0.375rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
+            <p style={{ margin: '0 0 0.4rem' }}>
+              <strong>Start here:</strong> compare the gray line (Newton, visible matter only) with the dots (observed), then the green (MOND) line.
+            </p>
+            <strong>How to read this chart, in three steps</strong>
+            <ol style={{ margin: '0.35rem 0 0', paddingLeft: '1.3rem' }}>
+              <li><strong style={{ color: '#38bdf8' }}>Blue dots</strong> are what telescopes measure: how fast stars and gas orbit at each distance from the centre.
+                The <strong style={{ color: '#9ca3af' }}>dashed gray line</strong> is what the visible matter alone should produce under ordinary (Newtonian) gravity.</li>
+              <li><strong>The gap</strong> between the gray line and the blue dots, growing toward the edge, is the missing gravity &mdash; the
+                dark-matter puzzle. The <strong style={{ color: '#22c55e' }}>green dashed line</strong> (MOND) closes it with no per-galaxy tuning.</li>
+              <li>The <strong style={{ color: '#8b5cf6' }}>solid violet line</strong> is Synchronism&apos;s density equation wired the way its
+                tests wire it (gravity divided by C). <em>At the archive&apos;s calibration (default since 2026-11-14) what you see depends on the galaxy: on bright discs (NGC 2403, NGC 3198, NGC 7331) the switch turns on inside the disc, so the line is near the gray one where the disc is dense and
+                reaches the ceiling where it is thin; on faint ones (DDO 154, UGC 128) it never turns on, so the line is boosted everywhere, least at the centre. {maxC >= 0.5 ? 'The galaxy shown now is the first kind.' : 'The galaxy shown now is the second kind.'} The legend under the chart gives the numbers. The rest of this step describes the units-hybrid setting.</em> There the disk is far too thin to reach the equation&apos;s switch, so C sits on its floor and
+                the boost in gravity is the same 3.17&times; at every radius, so in speed the curve is the gray line scaled up by &radic;3.17 &asymp; 1.78&times;. It overshoots the inner points and
+                still falls at the edge, where the dots stay flat &mdash; that is the failure. This holds on every galaxy in the menu:
+                with &#x03C1;<sub>crit</sub> = 0.029&middot;V<sub>flat</sub>&sup2;, C<sub>&#x03C1;</sub> stays below 0.01 everywhere on
+                every shipped disc (below 0.004 on SPARC surface densities since 2026-11-17; 0.0004&ndash;0.008 on the toy disc before that, and &ldquo;about 0.001&rdquo; before the 2026-10-26 switch to real SPARC rows), so the violet curve is the floor&apos;s constant boost, never the tanh&apos;s S-shape. In plain terms: on these discs the violet curve is the gray line times 1/&radic;&Omega;<sub>m</sub>, and &gamma; has no effect on it at all. What keeps the knee out of the discs is the calibration A = 0.029 in &#x03C1;<sub>crit</sub> = A&middot;V<sub>flat</sub>&sup2;. That A is about 600&times; larger than its own Jeans formula gives (4.6&times;10&#x207B;&#x2075;; <a href="/parameter-derivations" style={{ color: '#c4b5fd' }}>Parameter Derivations</a>). With the formula&apos;s value, &#x03C1;<sub>crit</sub> &asymp; 0.8 M&#x2609;/pc&sup3; at 130 km/s, disc midplanes sit at about a tenth of the knee, and the curve&apos;s shape would start to matter (added 2026-11-02, graduate-physics simulated-visitor persona; the archive&apos;s own 0.028&middot;V<sup>0.5</sup> knee is drawn by default since 2026-11-14). The tool never
+                exercises the curve&apos;s shape on a real galaxy, and that is the actual reason it fails. The <strong style={{ color: '#c4b5fd' }}>light violet
+                dashed line</strong> (off by default; checkbox below) is the same C wired the other way (added on top). Under the units-hybrid setting it does nothing; at the default knee it jumps to about V<sub>flat</sub> in bright centres, where C is near 1 (on this galaxy, at this setting, up to {maxQuadGap.toFixed(0)}&nbsp;km/s above the gray line). The two wirings fail in
+                opposite places; without the floor, the division wiring would run up to {maxRawRatio.toFixed(0)}&times; above the gray line, far off the chart.</li>
+            </ol>
+          </div>
+
+          {/* 2026-12-01: folded. A casual simulated-visitor persona found Beginner step 3 (labelled ~6 min) to be one of the longest pages on the route; nothing was deleted. */}
+          <details style={{ margin: '0 0 1rem' }}>
+            <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)', fontSize: '0.9rem', marginBottom: '0.5rem' }}>For physicists: which wiring each violet line draws, and the two different C&apos;s behind &ldquo;max C&rdquo; and &ldquo;the floor&rdquo;</summary>
+          <p style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', margin: '0 0 0.6rem' }}>
+            <strong style={{ color: '#a78bfa' }}>Which wiring each violet line draws (2026-09-15; rewritten 2026-10-12, it still described the
+            pre-10-08 chart):</strong> the <strong>solid</strong> line is the <em>division</em> reading, g = g<sub>bar</sub>/C<sub>f</sub> with
+            C<sub>f</sub> = &Omega;<sub>m</sub> + (1&minus;&Omega;<sub>m</sub>)&middot;C<sub>&#x03C1;</sub>, so C<sub>&#x03C1;</sub> &rarr; 0 means the
+            maximal boost 1/&Omega;<sub>m</sub> = 3.17&times;. The <strong>dashed</strong> line is the <em>quadrature</em> reading,
+            v&sup2; = v<sub>b</sub>&sup2; + [V<sub>flat</sub>&middot;C<sub>&#x03C1;</sub>]&sup2;, so C<sub>&#x03C1;</sub> &rarr; 0 means no boost.
+            The ledger&apos;s kills (<Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>TEST-09/TEST-10</Link>)
+            use the division wiring too &mdash; but with a{' '}
+            <strong>different C</strong>, the acceleration-keyed C<sub>a</sub> (see the box below), not this chart&apos;s C<sub>&#x03C1;</sub> held at a floor.
+            On <em>this</em> chart&apos;s C<sub>&#x03C1;</sub> the division boost is 1/C &asymp; {maxC > 0 ? (1 / maxC).toFixed(0) : '∞'}&times;
+            unfloored at the densest point, or up to 3.17&times; drawn, floored. Under the units-hybrid setting, for DDO&nbsp;154 (needs &asymp; 10&times;)
+            that is quadrature &asymp; 1&times; (under), floored division &asymp; 3&times; (under), unfloored division &asymp; 1000&times;
+            (over) &mdash; every wiring fails; the fork box above has the detail. Radius is in kpc (kiloparsecs):
+            1 kpc = 1,000 parsecs &asymp; 3,260 light-years.
+          </p>
+
+          <div style={{ margin: '0 0 0.9rem', padding: '0.7rem 0.9rem', background: 'rgba(56,189,248,0.08)', border: '1px solid rgba(56,189,248,0.35)', borderRadius: '0.375rem', fontSize: '0.82rem', color: 'var(--color-text-secondary)' }}>
+            <strong style={{ color: '#38bdf8' }}>&ldquo;max C = {maxC.toFixed(3)}&rdquo; and &ldquo;the floor at
+            &#x03A9;<sub>m</sub>&rdquo; are two different C&apos;s. Measured and corrected 2026-09-18.</strong>{' '}
+            A leading-edge simulated-visitor persona put the two numbers side by side on 2026-09-18 and concluded that the floor
+            (0.315) must bind everywhere, since the computed C never exceeded 0.001 at the knee the chart then drew &mdash; so that the galaxy sector
+            applies the <em>constant</em> 3.17, the tanh does no work, and TEST-09/TEST-10 are algebra rather than
+            data. The persona flagged the inference as unverified and asked for a source check before publishing. It
+            was run, on 123 real SPARC discs rather than this page&apos;s five-galaxy toy, and{' '}
+            <strong>the inference does not hold &mdash; because the two numbers describe different functions.</strong>
+            <br /><br />
+            &bull; <strong>C<sub>&#x03C1;</sub> = tanh(&#x03B3;&middot;ln(1+&#x03C1;/&#x03C1;<sub>crit</sub>))</strong>,
+            keyed on <em>density</em> &mdash; what this chart draws, and what &ldquo;max C = {maxC.toFixed(3)}&rdquo;
+            reports. It carries no floor. How high it gets depends entirely on the knee. At the units-hybrid knee
+            0.029&middot;V<sub>flat</sub>&sup2; (this chart&apos;s only curve until 2026-11-14, and the knee of the
+            2026-09-18 survey) the per-disc maximum over 123 SPARC discs has median 1.2&times;10<sup>&minus;3</sup> at
+            &#x03B3; = 2 and 0 of 123 reach &#x03A9;<sub>m</sub>. <strong>At the archive knee this chart now draws by
+            default (0.028&middot;V<sub>flat</sub><sup>0.5</sup>) the median is 0.84 at &#x03B3; = 2, and 111 of 123
+            discs exceed &#x03A9;<sub>m</sub> somewhere</strong> (57 of 123 at &#x03B3; = 0.489, median 0.29). DDO 154&apos;s
+            0.244 is among the lowest; UGC 6667 is lowest at 0.135. Rerun 2026-11-24 after a graduate simulated-visitor
+            persona noticed the old survey sitting beside the new default (predictions committed before running, 2 of 4
+            held; both Σ estimators agree;{' '}
+            <code>maintainer/scripts/plotter_survey_at_archive_knee.py</code>). The conclusion below does not depend on
+            it, because the floor lives on a different function.
+            <br />
+            &bull; <strong>C<sub>a</sub> = &#x03A9;<sub>m</sub> + (1&minus;&#x03A9;<sub>m</sub>)&middot;x/(1+x)</strong>,
+            x = (g<sub>bar</sub>/a&#x2080;)<sup>1/&#x03C6;</sup>, keyed on <em>acceleration</em> &mdash; what the
+            TEST-09 and TEST-10 scripts evaluate. Its floor is part of the functional form, not a clip. Over the 2,856 measured radii of the same
+            123 discs, C<sub>a</sub> itself runs <strong>0.329 to 0.954</strong> (per-radius median 0.515, IQR 0.235), and{' '}
+            <strong>0.00%</strong> of the 2,856 radii sit within 1% of the floor. The applied boost spans
+            1.05&times;&ndash;3.04&times;, and never reaches the 3.17 ceiling.
+            <br /><br />
+            So the two corollaries the persona drew are refuted on the framework&apos;s own data: the predicted
+            f<sub>DM</sub> is <em>not</em> a delta function at 0.685 (one value per disc at its outermost radius, N = 123: median 0.585, s.d. 0.062 &mdash; a different sample from the per-radius C<sub>a</sub> median above, which is why 1 &minus; 0.515 &ne; 0.585; stated 2026-10-10 &mdash; and <em>no</em> galaxy
+            within 0.01 of the cap), and TEST-09&apos;s slope is <em>not</em> ceiling-independent &mdash; it moves 0.62
+            across B<sub>max</sub> &isin; [2, 100]. <strong>What the sweep did find, and it is adverse:</strong>{' '}
+            TEST-09&apos;s kill is <Link href="/tier-1-existing" style={{ color: '#38bdf8' }}>convention-dependent</Link>,
+            firing only under the site&apos;s own undefended ceiling. Pre-registered at site commit{' '}
+            <code style={{ fontSize: '0.76rem' }}>89e0467</code>; script{' '}
+            <code style={{ fontSize: '0.76rem' }}>maintainer/scripts/which_C_carries_the_floor.py</code> (+{' '}
+            <code style={{ fontSize: '0.76rem' }}>_output.txt</code>), identity control reproduces TEST-09&apos;s
+            published n = 3.35 &plusmn; 0.07 exactly.
+            <br /><br />
+            <strong>The misreading is this page&apos;s defect, not the reader&apos;s.</strong> Both functions were
+            written &ldquo;C&rdquo; and the sentence above this box put one function&apos;s output range next to the
+            other function&apos;s floor. There are now <em>three</em> live objects behind the one symbol &mdash;
+            C<sub>&#x03C1;</sub>, C<sub>a</sub>, and the quadrature-vs-division wiring fork &mdash; and only the third
+            was labelled.
+          </div>
+          </details>
+        </div>
+
+
+        {/* 2026-11-14: calibration selector. Until today the violet curve drew only 0.029·V², the units hybrid (graduate-physics simulated-visitor persona; explorer 2026-11-13) */}
+        <details id="calibration" style={{ margin: '0 0 1rem', padding: '0.6rem 0.9rem', background: 'rgba(139,92,246,0.07)', border: '1px solid rgba(139,92,246,0.35)', borderRadius: '0.375rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
+          <summary style={{ cursor: 'pointer' }}><strong>For physicists: where is the density law&apos;s switch? (violet line only; the default is the archive&apos;s own form, and beginners can leave this closed)</strong></summary>
+          <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', margin: '0.35rem 0' }}>
+            <label style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', cursor: 'pointer' }}>
+              <input type="radio" name="calib" checked={calib === 'archive'} onChange={() => setCalib('archive')} />
+              Archive&apos;s form (current default)
+            </label>
+            <label style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', cursor: 'pointer' }}>
+              <input type="radio" name="calib" checked={calib === 'hybrid'} onChange={() => setCalib('hybrid')} />
+              Older units-hybrid form
+            </label>
+          </div>
+          <p style={{ fontSize: '0.78rem', color: 'var(--color-text-muted)', margin: '0 0 0.35rem' }}>
+            Formulas: archive&apos;s form &rho;<sub>crit</sub> = 0.028&middot;V<sub>flat</sub><sup>0.5</sup> (the 0.028 is in
+            M<sub>&#x2609;</sub>&nbsp;pc<sup>&minus;3</sup>&nbsp;(km/s)<sup>&minus;&frac12;</sup>); units-hybrid form
+            &rho;<sub>crit</sub> = 0.029&middot;V<sub>flat</sub>&sup2;.
+          </p>
+          Here &rho;<sub>crit</sub> = {rhoCritOf(galaxy.vflat, calib) < 1 ? rhoCritOf(galaxy.vflat, calib).toFixed(2) : rhoCritOf(galaxy.vflat, calib).toFixed(0)} M<sub>&#x2609;</sub>/pc&sup3;,
+          and the highest C<sub>&rho;</sub> on this disc is {maxC.toFixed(3)}.{' '}
+          <em>What that number means:</em> C<sub>&rho;</sub> runs from 0 to 1 and says how far the disc&apos;s density gets past the
+          equation&apos;s switch. Near 1, the solid violet line gets little extra gravity; near 0, it gets close to the full 3.17&times;
+          (the dashed second wiring reads it the other way round: near 0 means almost no extra gravity).{' '}
+          {calib === 'archive'
+            ? <>{maxC >= 0.5
+                ? <>In plain words: on this galaxy the switch sits inside the disc, so the violet line hugs the gray one near the centre (C<sub>&rho;</sub> near 1, little boost) and climbs toward the 1.78&times; speed ceiling (3.17&times; in gravity) toward the edge.</>
+                : <>In plain words: this galaxy is too faint for the switch to turn on anywhere (C<sub>&rho;</sub> never passes {maxC.toFixed(2)}), so the violet line is boosted everywhere: {(1 / Math.sqrt(0.315 + 0.685 * maxC)).toFixed(2)}&times; in speed at the disc&apos;s densest point, rising to the 1.78&times; speed ceiling (3.17&times; in gravity) where it thins out.</>}
+              {' '}That is the right <em>direction</em> (more boost where matter is thin), but it stops at the ceiling while the dots need more. On 122 SPARC galaxies this form loses to the acceleration law by &Delta;BIC +8,404 and is worse in 115 of them (2026-11-12).</>
+            : <>In plain words: this setting puts the switch hundreds of times above any disc&apos;s density, so C<sub>&rho;</sub> stays near 0 and the violet line is just the 1.78&times; ceiling at every radius. It shows the ceiling failing, not the shape of the density law. The 0.029 belongs to the archive&apos;s V<sup>0.5</sup> law; putting it on V&sup2; was a units slip (<Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>).</>}
+          <details style={{ marginTop: '0.3rem', fontSize: '0.8rem' }}>
+            <summary style={{ cursor: 'pointer' }}>Detail for physicists</summary>
+            The units-hybrid form was this page&apos;s only curve until 2026-11-14, when the archive&apos;s form became the default.
+            Both settings keep &gamma; = 2, the &Omega;<sub>m</sub> floor and division wiring, and, since 2026-11-17, SPARC&apos;s own surface densities (&Upsilon;<sub>d</sub>&middot;SB<sub>disk</sub> + bulge + &#x03A3;<sub>gas</sub>, h = 0.3 kpc), the convention of the 122-galaxy fits quoted next. Until then the density was a BTFR toy disc (M<sub>b</sub> = 47&middot;V<sub>flat</sub>&#x2074;).
+            The knee moves by &times;{(0.029 * galaxy.vflat * galaxy.vflat / (0.028 * Math.sqrt(galaxy.vflat))).toFixed(0)} between them for this galaxy. On the 122-galaxy SPARC loader (explorer 2026-11-13,
+            {' '}<code style={{ fontSize: '0.76rem' }}>explorer/findings/scripts/knee_crossing_at_each_calibration.py</code>): at 0.029&middot;V&sup2; no galaxy has a point above the knee (max x = 0.018);
+            at 0.028&middot;V<sup>0.5</sup>, 45 of 122 do (12.2% of points); at the Jeans-consistent 4.6&times;10<sup>&minus;5</sup>&middot;V&sup2;, 22 of 122. The density law is excluded at every
+            one of these by fitting (&Delta;BIC +2,843 with one global knee; +8,404 at the archive&apos;s form), not by a &ldquo;no disc reaches the knee&rdquo; argument. Much of the
+            explanatory text below was written for the hybrid; where it says C<sub>&rho;</sub> &lt; 0.01 on every disc, that holds for the hybrid setting only.
+          </details>
+        </details>
+
+        <p>
+          <strong>The dark matter puzzle in one picture:</strong> Physics predicts that galaxies
+          should rotate more slowly at their outer edges (like planets in the solar system — the
+          further out, the slower). They don&apos;t. The outer stars rotate just as fast as the inner
+          ones. Something invisible is adding gravity. Most physicists call it dark matter &mdash;
+          a proposed invisible substance that has never been directly detected; we infer it only
+          from its gravitational pull (whether it&apos;s real stuff or a placeholder for missing
+          physics is exactly what&apos;s being debated). MOND
+          (Modified Newtonian Dynamics) explains the same curves by changing the gravity law.
+          Synchronism proposed a third interpretation: the coherence function C(ρ) would mimic the extra
+          gravity via density-dependent coupling. Only the first two fit the observations: dark-matter
+          halos and MOND both reproduce these curves (MOND with one global constant, a&#x2080;, for every
+          galaxy). The framework&apos;s own equation, as written (with the registered tests&apos; &#x03A9;<sub>m</sub> floor), does not &mdash; wired by division (solid violet below) it is
+          the visible-matter line, boosted little in bright centres and by at most 3.17&times; in the outskirts, falling short of the dots on faint discs (it reaches about 60&ndash;65% of the measured speed at the edge of DDO&nbsp;154 and UGC&nbsp;128) and, on a bright disc like NGC&nbsp;7331 whose needed boost stays under the cap, near or a little above them
+          (under the units-hybrid setting the boost is a constant 3.17&times;); wired in quadrature (dashed light
+          violet) it overshoots the bright centres, because it hands back about V<sub>flat</sub> wherever C is near 1, and falls back to the
+          visible-matter line in the outskirts. What matched MOND was either the hand-drawn amber stand-in or,
+          in the archive&apos;s SPARC work, a fit that re-tunes &#x03C1;<sub>crit</sub> for each galaxy
+          (one extra free parameter per galaxy). The violet curve is not a fit of any kind: nothing in it
+          is adjusted to the dots.
+        </p>
         {/* 2026-12-01: folded. A casual simulated-visitor persona found Beginner step 3 (labelled ~6 min) to be one of the longest pages on the route; nothing was deleted. */}
         <details style={{ margin: '0 0 1rem' }}>
           <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)', fontSize: '0.9rem', marginBottom: '0.5rem' }}>For physicists: what exactly each curve on this tool draws, and since when</summary>
@@ -375,27 +715,6 @@ export default function GalaxyPlotter() {
           actually produces. Showing both is the point: the gap between them <em>is</em> the failure.
         </div>
         </details>
-        <p>
-          <strong>The dark matter puzzle in one picture:</strong> Physics predicts that galaxies
-          should rotate more slowly at their outer edges (like planets in the solar system — the
-          further out, the slower). They don&apos;t. The outer stars rotate just as fast as the inner
-          ones. Something invisible is adding gravity. Most physicists call it dark matter &mdash;
-          a proposed invisible substance that has never been directly detected; we infer it only
-          from its gravitational pull (whether it&apos;s real stuff or a placeholder for missing
-          physics is exactly what&apos;s being debated). MOND
-          (Modified Newtonian Dynamics) explains the same curves by changing the gravity law.
-          Synchronism proposed a third interpretation: the coherence function C(ρ) would mimic the extra
-          gravity via density-dependent coupling. Only the first two fit the observations: dark-matter
-          halos and MOND both reproduce these curves (MOND with one global constant, a&#x2080;, for every
-          galaxy). The framework&apos;s own equation, as written (with the registered tests&apos; &#x03A9;<sub>m</sub> floor), does not &mdash; wired by division (solid violet below) it is
-          the visible-matter line, boosted little in bright centres and by at most 3.17&times; in the outskirts, falling short of the dots on faint discs (it reaches about 60&ndash;65% of the measured speed at the edge of DDO&nbsp;154 and UGC&nbsp;128) and, on a bright disc like NGC&nbsp;7331 whose needed boost stays under the cap, near or a little above them
-          (under the units-hybrid setting the boost is a constant 3.17&times;); wired in quadrature (dashed light
-          violet) it overshoots the bright centres, because it hands back about V<sub>flat</sub> wherever C is near 1, and falls back to the
-          visible-matter line in the outskirts. What matched MOND was either the hand-drawn amber stand-in or,
-          in the archive&apos;s SPARC work, a fit that re-tunes &#x03C1;<sub>crit</sub> for each galaxy
-          (one extra free parameter per galaxy). The violet curve is not a fit of any kind: nothing in it
-          is adjusted to the dots.
-        </p>
         <details style={{ marginBottom: '1rem' }}>
           <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)', fontSize: '0.9rem', marginBottom: '0.5rem' }}>
             For physicists: the calibration, the two wirings, parsimony and the full audit trail (beginners can skip this)
@@ -698,321 +1017,6 @@ export default function GalaxyPlotter() {
         </div>
         </details>
 
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '1rem' }}>
-          {galaxies.map((g, i) => (
-            <button
-              key={g.name}
-              onClick={() => setSelected(i)}
-              style={{
-                background: i === selected ? 'var(--color-accent-violet)' : 'var(--color-dark-surface)',
-                color: i === selected ? '#fff' : 'var(--color-text-secondary)',
-                border: '1px solid var(--color-dark-border)',
-                borderRadius: '4px',
-                padding: '0.3rem 0.75rem',
-                cursor: 'pointer',
-                fontSize: '0.85rem',
-              }}
-            >
-              {g.name}
-            </button>
-          ))}
-        </div>
-
-        <div style={{ margin: '0 0 1rem', padding: '0.6rem 0.9rem', background: 'rgba(156,163,175,0.08)', border: '1px solid var(--color-border)', borderRadius: '0.375rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
-          <label htmlFor="upsd" style={{ display: 'block', marginBottom: '0.3rem' }}>
-            <strong>How heavy are the stars? &Upsilon;<sub>disk</sub> = {upsD.toFixed(2)}</strong> (mass per unit of 3.6&nbsp;&mu;m light; the one knob the gray
-            baryon line has. SPARC&apos;s convention is 0.5, with the bulge at 1.4&times; that. Drag it and watch every curve move together: the gray line
-            is built from each galaxy&apos;s measured gas, stellar disc and bulge, and the green, violet and light-violet lines are built on the gray.
-            Fair comparison: judge each curve at its own best &Upsilon;. At one shared &Upsilon; either can look better on a single galaxy (at 0.7 on NGC&nbsp;3198 violet beats green),
-            but with each law at its own best value MOND fits all five galaxies better.)
-          </label>
-          <input id="upsd" type="range" min="0.2" max="1.0" step="0.05" value={upsD} onChange={e => setUpsD(parseFloat(e.target.value))} style={{ width: '100%' }} />
-        </div>
-
-        {/* 2026-11-14: calibration selector. Until today the violet curve drew only 0.029·V², the units hybrid (graduate-physics simulated-visitor persona; explorer 2026-11-13) */}
-        <details id="calibration" style={{ margin: '0 0 1rem', padding: '0.6rem 0.9rem', background: 'rgba(139,92,246,0.07)', border: '1px solid rgba(139,92,246,0.35)', borderRadius: '0.375rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
-          <summary style={{ cursor: 'pointer' }}><strong>For physicists: where is the density law&apos;s switch? (violet line only; the default is the archive&apos;s own form, and beginners can leave this closed)</strong></summary>
-          <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', margin: '0.35rem 0' }}>
-            <label style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', cursor: 'pointer' }}>
-              <input type="radio" name="calib" checked={calib === 'archive'} onChange={() => setCalib('archive')} />
-              Archive&apos;s form (current default)
-            </label>
-            <label style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', cursor: 'pointer' }}>
-              <input type="radio" name="calib" checked={calib === 'hybrid'} onChange={() => setCalib('hybrid')} />
-              Older units-hybrid form
-            </label>
-          </div>
-          <p style={{ fontSize: '0.78rem', color: 'var(--color-text-muted)', margin: '0 0 0.35rem' }}>
-            Formulas: archive&apos;s form &rho;<sub>crit</sub> = 0.028&middot;V<sub>flat</sub><sup>0.5</sup> (the 0.028 is in
-            M<sub>&#x2609;</sub>&nbsp;pc<sup>&minus;3</sup>&nbsp;(km/s)<sup>&minus;&frac12;</sup>); units-hybrid form
-            &rho;<sub>crit</sub> = 0.029&middot;V<sub>flat</sub>&sup2;.
-          </p>
-          Here &rho;<sub>crit</sub> = {rhoCritOf(galaxy.vflat, calib) < 1 ? rhoCritOf(galaxy.vflat, calib).toFixed(2) : rhoCritOf(galaxy.vflat, calib).toFixed(0)} M<sub>&#x2609;</sub>/pc&sup3;,
-          and the highest C<sub>&rho;</sub> on this disc is {maxC.toFixed(3)}.{' '}
-          <em>What that number means:</em> C<sub>&rho;</sub> runs from 0 to 1 and says how far the disc&apos;s density gets past the
-          equation&apos;s switch. Near 1, the solid violet line gets little extra gravity; near 0, it gets close to the full 3.17&times;
-          (the dashed second wiring reads it the other way round: near 0 means almost no extra gravity).{' '}
-          {calib === 'archive'
-            ? <>{maxC >= 0.5
-                ? <>In plain words: on this galaxy the switch sits inside the disc, so the violet line hugs the gray one near the centre (C<sub>&rho;</sub> near 1, little boost) and climbs toward the 1.78&times; speed ceiling (3.17&times; in gravity) toward the edge.</>
-                : <>In plain words: this galaxy is too faint for the switch to turn on anywhere (C<sub>&rho;</sub> never passes {maxC.toFixed(2)}), so the violet line is boosted everywhere: {(1 / Math.sqrt(0.315 + 0.685 * maxC)).toFixed(2)}&times; in speed at the disc&apos;s densest point, rising to the 1.78&times; speed ceiling (3.17&times; in gravity) where it thins out.</>}
-              {' '}That is the right <em>direction</em> (more boost where matter is thin), but it stops at the ceiling while the dots need more. On 122 SPARC galaxies this form loses to the acceleration law by &Delta;BIC +8,404 and is worse in 115 of them (2026-11-12).</>
-            : <>In plain words: this setting puts the switch hundreds of times above any disc&apos;s density, so C<sub>&rho;</sub> stays near 0 and the violet line is just the 1.78&times; ceiling at every radius. It shows the ceiling failing, not the shape of the density law. The 0.029 belongs to the archive&apos;s V<sup>0.5</sup> law; putting it on V&sup2; was a units slip (<Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>).</>}
-          <details style={{ marginTop: '0.3rem', fontSize: '0.8rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Detail for physicists</summary>
-            The units-hybrid form was this page&apos;s only curve until 2026-11-14, when the archive&apos;s form became the default.
-            Both settings keep &gamma; = 2, the &Omega;<sub>m</sub> floor and division wiring, and, since 2026-11-17, SPARC&apos;s own surface densities (&Upsilon;<sub>d</sub>&middot;SB<sub>disk</sub> + bulge + &#x03A3;<sub>gas</sub>, h = 0.3 kpc), the convention of the 122-galaxy fits quoted next. Until then the density was a BTFR toy disc (M<sub>b</sub> = 47&middot;V<sub>flat</sub>&#x2074;).
-            The knee moves by &times;{(0.029 * galaxy.vflat * galaxy.vflat / (0.028 * Math.sqrt(galaxy.vflat))).toFixed(0)} between them for this galaxy. On the 122-galaxy SPARC loader (explorer 2026-11-13,
-            {' '}<code style={{ fontSize: '0.76rem' }}>explorer/findings/scripts/knee_crossing_at_each_calibration.py</code>): at 0.029&middot;V&sup2; no galaxy has a point above the knee (max x = 0.018);
-            at 0.028&middot;V<sup>0.5</sup>, 45 of 122 do (12.2% of points); at the Jeans-consistent 4.6&times;10<sup>&minus;5</sup>&middot;V&sup2;, 22 of 122. The density law is excluded at every
-            one of these by fitting (&Delta;BIC +2,843 with one global knee; +8,404 at the archive&apos;s form), not by a &ldquo;no disc reaches the knee&rdquo; argument. Much of the
-            explanatory text below was written for the hybrid; where it says C<sub>&rho;</sub> &lt; 0.01 on every disc, that holds for the hybrid setting only.
-          </details>
-        </details>
-
-        <div id="chart" className="card" style={{ marginBottom: '1.5rem', scrollMarginTop: '5rem' }}>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '0.5rem', flexWrap: 'wrap', gap: '0.5rem' }}>
-            <span style={{ color: 'var(--color-text-primary)', fontWeight: 'bold' }}>{galaxy.name}</span>
-            <span style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
-              {galaxy.type}
-            </span>
-          </div>
-          <div style={{ background: 'rgba(245,158,11,0.08)', borderRadius: '4px', padding: '0.4rem 0.6rem', marginBottom: '0.75rem', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-            <strong style={{ color: '#f59e0b' }}>V<sub>flat</sub> = {galaxy.vflat} km/s (observed input)</strong>
-            {' '}&mdash; taken from SPARC for this galaxy and fed <em>into</em> the curves, not predicted by them. <strong>In plain words:</strong> both violet lines use this galaxy&apos;s measured speed to set themselves up (the green MOND line no longer does, since 2026-11-10), so where they land at large radius is partly the answer fed back in; the green line is also 7% low by its normalisation.
-            <details style={{ marginTop: '0.3rem' }}><summary style={{ cursor: 'pointer' }}>Detail for physicists (how V<sub>flat</sub> enters each curve, units, the 47 vs 62.8)</summary>
-            It enters both violet curves through &#x03C1;<sub>crit</sub> (0.028&middot;V<sub>flat</sub><sup>0.5</sup> by default, here {(0.028 * Math.sqrt(galaxy.vflat)).toFixed(2)} M<sub>&#x2609;</sub>/pc&sup3;; or the units-hybrid 0.029&middot;V<sub>flat</sub>&sup2;,
-            here {(0.029 * galaxy.vflat * galaxy.vflat).toFixed(0)} M<sub>&#x2609;</sub>/pc&sup3;), through the toy disc density that fed C<sub>&#x03C1;</sub> until 2026-11-17 (M<sub>b</sub> = 47&middot;V<sub>flat</sub>&#x2074;; now SPARC surface densities, which do not use V<sub>flat</sub>),
-            and the dashed quadrature curve a third time through its V<sub>flat</sub>&middot;C boost term. The gray baryon line no longer uses it (since 2026-11-10). <strong>A curve built from V<sub>flat</sub> cannot be a prediction of
-            V<sub>flat</sub>.</strong> Units: the code compares &#x03C1;<sub>crit</sub> with a disk density in
-            M<sub>&#x2609;</sub>/pc&sup3; with V<sub>flat</sub> in km/s, so the 0.029 carries units of
-            M<sub>&#x2609;</sub>&nbsp;pc<sup>&minus;3</sup>&nbsp;(km/s)<sup>&minus;2</sup>; the archive ledger states units
-            only for the V<sup>0.5</sup> law that coefficient was originally derived under, not for the V&sup2; law drawn
-            here. The green MOND curve no longer uses V<sub>flat</sub> at all: since 2026-11-10 its baryons are SPARC&apos;s measured components, so its outer
-            level is a prediction from one global a&#x2080; = 1.2&times;10<sup>&minus;10</sup> m/s&sup2; and the measured gas and stars, with
-            &Upsilon;<sub>disk</sub> the only knob, shared across galaxies. (Until then it ran on the BTFR mass 47&middot;V<sub>flat</sub><sup>4</sup>, which set
-            its flat level to 0.93&middot;V<sub>flat</sub> by construction: 47 corresponds to a&#x2080; &asymp; 1.6&times;10<sup>&minus;10</sup> while the
-            curve uses 1.2&times;10<sup>&minus;10</sup>, 1/(G&middot;a&#x2080;) &asymp; 63, and (47/63)<sup>1/4</sup> &asymp; 0.93. That circularity is gone.) See{' '}
-            <a href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</a>.</details>
-          </div>
-
-          {/* 2026-12-01: folded. A casual simulated-visitor persona found Beginner step 3 (labelled ~6 min) to be one of the longest pages on the route; nothing was deleted. */}
-          <details style={{ margin: '0 0 1rem' }}>
-            <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)', fontSize: '0.9rem', marginBottom: '0.5rem' }}>For physicists: which wiring each violet line draws, and the two different C&apos;s behind &ldquo;max C&rdquo; and &ldquo;the floor&rdquo;</summary>
-          <p style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', margin: '0 0 0.6rem' }}>
-            <strong style={{ color: '#a78bfa' }}>Which wiring each violet line draws (2026-09-15; rewritten 2026-10-12, it still described the
-            pre-10-08 chart):</strong> the <strong>solid</strong> line is the <em>division</em> reading, g = g<sub>bar</sub>/C<sub>f</sub> with
-            C<sub>f</sub> = &Omega;<sub>m</sub> + (1&minus;&Omega;<sub>m</sub>)&middot;C<sub>&#x03C1;</sub>, so C<sub>&#x03C1;</sub> &rarr; 0 means the
-            maximal boost 1/&Omega;<sub>m</sub> = 3.17&times;. The <strong>dashed</strong> line is the <em>quadrature</em> reading,
-            v&sup2; = v<sub>b</sub>&sup2; + [V<sub>flat</sub>&middot;C<sub>&#x03C1;</sub>]&sup2;, so C<sub>&#x03C1;</sub> &rarr; 0 means no boost.
-            The ledger&apos;s kills (<Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>TEST-09/TEST-10</Link>)
-            use the division wiring too &mdash; but with a{' '}
-            <strong>different C</strong>, the acceleration-keyed C<sub>a</sub> (see the box below), not this chart&apos;s C<sub>&#x03C1;</sub> held at a floor.
-            On <em>this</em> chart&apos;s C<sub>&#x03C1;</sub> the division boost is 1/C &asymp; {maxC > 0 ? (1 / maxC).toFixed(0) : '∞'}&times;
-            unfloored at the densest point, or up to 3.17&times; drawn, floored. Under the units-hybrid setting, for DDO&nbsp;154 (needs &asymp; 10&times;)
-            that is quadrature &asymp; 1&times; (under), floored division &asymp; 3&times; (under), unfloored division &asymp; 1000&times;
-            (over) &mdash; every wiring fails; the fork box above has the detail. Radius is in kpc (kiloparsecs):
-            1 kpc = 1,000 parsecs &asymp; 3,260 light-years.
-          </p>
-
-          <div style={{ margin: '0 0 0.9rem', padding: '0.7rem 0.9rem', background: 'rgba(56,189,248,0.08)', border: '1px solid rgba(56,189,248,0.35)', borderRadius: '0.375rem', fontSize: '0.82rem', color: 'var(--color-text-secondary)' }}>
-            <strong style={{ color: '#38bdf8' }}>&ldquo;max C = {maxC.toFixed(3)}&rdquo; and &ldquo;the floor at
-            &#x03A9;<sub>m</sub>&rdquo; are two different C&apos;s. Measured and corrected 2026-09-18.</strong>{' '}
-            A leading-edge simulated-visitor persona put the two numbers side by side on 2026-09-18 and concluded that the floor
-            (0.315) must bind everywhere, since the computed C never exceeded 0.001 at the knee the chart then drew &mdash; so that the galaxy sector
-            applies the <em>constant</em> 3.17, the tanh does no work, and TEST-09/TEST-10 are algebra rather than
-            data. The persona flagged the inference as unverified and asked for a source check before publishing. It
-            was run, on 123 real SPARC discs rather than this page&apos;s five-galaxy toy, and{' '}
-            <strong>the inference does not hold &mdash; because the two numbers describe different functions.</strong>
-            <br /><br />
-            &bull; <strong>C<sub>&#x03C1;</sub> = tanh(&#x03B3;&middot;ln(1+&#x03C1;/&#x03C1;<sub>crit</sub>))</strong>,
-            keyed on <em>density</em> &mdash; what this chart draws, and what &ldquo;max C = {maxC.toFixed(3)}&rdquo;
-            reports. It carries no floor. How high it gets depends entirely on the knee. At the units-hybrid knee
-            0.029&middot;V<sub>flat</sub>&sup2; (this chart&apos;s only curve until 2026-11-14, and the knee of the
-            2026-09-18 survey) the per-disc maximum over 123 SPARC discs has median 1.2&times;10<sup>&minus;3</sup> at
-            &#x03B3; = 2 and 0 of 123 reach &#x03A9;<sub>m</sub>. <strong>At the archive knee this chart now draws by
-            default (0.028&middot;V<sub>flat</sub><sup>0.5</sup>) the median is 0.84 at &#x03B3; = 2, and 111 of 123
-            discs exceed &#x03A9;<sub>m</sub> somewhere</strong> (57 of 123 at &#x03B3; = 0.489, median 0.29). DDO 154&apos;s
-            0.244 is among the lowest; UGC 6667 is lowest at 0.135. Rerun 2026-11-24 after a graduate simulated-visitor
-            persona noticed the old survey sitting beside the new default (predictions committed before running, 2 of 4
-            held; both Σ estimators agree;{' '}
-            <code>maintainer/scripts/plotter_survey_at_archive_knee.py</code>). The conclusion below does not depend on
-            it, because the floor lives on a different function.
-            <br />
-            &bull; <strong>C<sub>a</sub> = &#x03A9;<sub>m</sub> + (1&minus;&#x03A9;<sub>m</sub>)&middot;x/(1+x)</strong>,
-            x = (g<sub>bar</sub>/a&#x2080;)<sup>1/&#x03C6;</sup>, keyed on <em>acceleration</em> &mdash; what the
-            TEST-09 and TEST-10 scripts evaluate. Its floor is part of the functional form, not a clip. Over the 2,856 measured radii of the same
-            123 discs, C<sub>a</sub> itself runs <strong>0.329 to 0.954</strong> (per-radius median 0.515, IQR 0.235), and{' '}
-            <strong>0.00%</strong> of the 2,856 radii sit within 1% of the floor. The applied boost spans
-            1.05&times;&ndash;3.04&times;, and never reaches the 3.17 ceiling.
-            <br /><br />
-            So the two corollaries the persona drew are refuted on the framework&apos;s own data: the predicted
-            f<sub>DM</sub> is <em>not</em> a delta function at 0.685 (one value per disc at its outermost radius, N = 123: median 0.585, s.d. 0.062 &mdash; a different sample from the per-radius C<sub>a</sub> median above, which is why 1 &minus; 0.515 &ne; 0.585; stated 2026-10-10 &mdash; and <em>no</em> galaxy
-            within 0.01 of the cap), and TEST-09&apos;s slope is <em>not</em> ceiling-independent &mdash; it moves 0.62
-            across B<sub>max</sub> &isin; [2, 100]. <strong>What the sweep did find, and it is adverse:</strong>{' '}
-            TEST-09&apos;s kill is <Link href="/tier-1-existing" style={{ color: '#38bdf8' }}>convention-dependent</Link>,
-            firing only under the site&apos;s own undefended ceiling. Pre-registered at site commit{' '}
-            <code style={{ fontSize: '0.76rem' }}>89e0467</code>; script{' '}
-            <code style={{ fontSize: '0.76rem' }}>maintainer/scripts/which_C_carries_the_floor.py</code> (+{' '}
-            <code style={{ fontSize: '0.76rem' }}>_output.txt</code>), identity control reproduces TEST-09&apos;s
-            published n = 3.35 &plusmn; 0.07 exactly.
-            <br /><br />
-            <strong>The misreading is this page&apos;s defect, not the reader&apos;s.</strong> Both functions were
-            written &ldquo;C&rdquo; and the sentence above this box put one function&apos;s output range next to the
-            other function&apos;s floor. There are now <em>three</em> live objects behind the one symbol &mdash;
-            C<sub>&#x03C1;</sub>, C<sub>a</sub>, and the quadrature-vs-division wiring fork &mdash; and only the third
-            was labelled.
-          </div>
-          </details>
-          {/* 2026-10-06: visitor found five overlaid curves with no step-by-step reading guide */}
-          <div style={{ margin: '0 0 0.75rem', padding: '0.6rem 0.9rem', background: 'rgba(56,189,248,0.06)', border: '1px solid var(--color-border)', borderRadius: '0.375rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
-            <p style={{ margin: '0 0 0.4rem' }}>
-              <strong>Start here:</strong> compare the gray line (Newton, visible matter only) with the dots (observed), then the green (MOND) line.
-            </p>
-            <strong>How to read this chart, in three steps</strong>
-            <ol style={{ margin: '0.35rem 0 0', paddingLeft: '1.3rem' }}>
-              <li><strong style={{ color: '#38bdf8' }}>Blue dots</strong> are what telescopes measure: how fast stars and gas orbit at each distance from the centre.
-                The <strong style={{ color: '#9ca3af' }}>dashed gray line</strong> is what the visible matter alone should produce under ordinary (Newtonian) gravity.</li>
-              <li><strong>The gap</strong> between the gray line and the blue dots, growing toward the edge, is the missing gravity &mdash; the
-                dark-matter puzzle. The <strong style={{ color: '#22c55e' }}>green dashed line</strong> (MOND) closes it with no per-galaxy tuning.</li>
-              <li>The <strong style={{ color: '#8b5cf6' }}>solid violet line</strong> is Synchronism&apos;s density equation wired the way its
-                tests wire it (gravity divided by C). <em>At the archive&apos;s calibration (default since 2026-11-14) what you see depends on the galaxy: on bright discs (NGC 2403, NGC 3198, NGC 7331) the switch turns on inside the disc, so the line is near the gray one where the disc is dense and
-                reaches the ceiling where it is thin; on faint ones (DDO 154, UGC 128) it never turns on, so the line is boosted everywhere, least at the centre. {maxC >= 0.5 ? 'The galaxy shown now is the first kind.' : 'The galaxy shown now is the second kind.'} The readout above the chart gives the numbers. The rest of this step describes the units-hybrid setting.</em> There the disk is far too thin to reach the equation&apos;s switch, so C sits on its floor and
-                the boost in gravity is the same 3.17&times; at every radius, so in speed the curve is the gray line scaled up by &radic;3.17 &asymp; 1.78&times;. It overshoots the inner points and
-                still falls at the edge, where the dots stay flat &mdash; that is the failure. This holds on every galaxy in the menu:
-                with &#x03C1;<sub>crit</sub> = 0.029&middot;V<sub>flat</sub>&sup2;, C<sub>&#x03C1;</sub> stays below 0.01 everywhere on
-                every shipped disc (below 0.004 on SPARC surface densities since 2026-11-17; 0.0004&ndash;0.008 on the toy disc before that, and &ldquo;about 0.001&rdquo; before the 2026-10-26 switch to real SPARC rows), so the violet curve is the floor&apos;s constant boost, never the tanh&apos;s S-shape. In plain terms: on these discs the violet curve is the gray line times 1/&radic;&Omega;<sub>m</sub>, and &gamma; has no effect on it at all. What keeps the knee out of the discs is the calibration A = 0.029 in &#x03C1;<sub>crit</sub> = A&middot;V<sub>flat</sub>&sup2;. That A is about 600&times; larger than its own Jeans formula gives (4.6&times;10&#x207B;&#x2075;; <a href="/parameter-derivations" style={{ color: '#c4b5fd' }}>Parameter Derivations</a>). With the formula&apos;s value, &#x03C1;<sub>crit</sub> &asymp; 0.8 M&#x2609;/pc&sup3; at 130 km/s, disc midplanes sit at about a tenth of the knee, and the curve&apos;s shape would start to matter (added 2026-11-02, graduate-physics simulated-visitor persona; the archive&apos;s own 0.028&middot;V<sup>0.5</sup> knee is drawn by default since 2026-11-14). The tool never
-                exercises the curve&apos;s shape on a real galaxy, and that is the actual reason it fails. The <strong style={{ color: '#c4b5fd' }}>light violet
-                dashed line</strong> (off by default; checkbox below) is the same C wired the other way (added on top). Under the units-hybrid setting it does nothing; at the default knee it jumps to about V<sub>flat</sub> in bright centres, where C is near 1 (on this galaxy, at this setting, up to {maxQuadGap.toFixed(0)}&nbsp;km/s above the gray line). The two wirings fail in
-                opposite places; without the floor, the division wiring would run up to {maxRawRatio.toFixed(0)}&times; above the gray line, far off the chart.</li>
-            </ol>
-            <p style={{ margin: '0.4rem 0 0', fontSize: '0.82rem' }}>
-              <em>Why should the gray line fall at all?</em> Under ordinary gravity, stars far from a galaxy&apos;s centre should orbit more
-              slowly, the way Neptune orbits the Sun more slowly than Earth, because almost all the visible mass is inside their orbit. A
-              &ldquo;rotation curve&rdquo; is just orbital speed plotted against distance from the centre.
-            </p>
-            <details style={{ marginTop: '0.4rem', fontSize: '0.82rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Advanced: two optional lines, and what ticking them shows</summary>
-            <p style={{ margin: '0.3rem 0 0' }}>
-              The framework never fixed how C enters gravity: divided into it (solid violet) or added on top (light violet). The
-              second wiring is shown so you can check for yourself that it does not rescue the curve, rather than take the page&apos;s word that
-              the choice of wiring is not hiding a success. The amber stand-in is the hand-drawn curve this page used to show. What you learn by ticking them: amber shows the shape a
-              working curve would need, so you can see how far violet is from it; light violet shows that the other wiring fails
-              too, in a different place (it overshoots bright centres at the default knee and does nothing under the units-hybrid one), so the failure is not an artefact of how C was plugged in.
-              (Until 2026-11-30 this said the other wiring &ldquo;changes nothing&rdquo;. That was true only at the units-hybrid knee.)
-            </p>
-            <label style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', marginTop: '0.4rem', fontSize: '0.82rem', cursor: 'pointer' }}>
-              <input type="checkbox" checked={showStandIn} onChange={e => setShowStandIn(e.target.checked)} />
-              Show the old hand-drawn stand-in (amber dotted; <strong>not</strong> the theory, kept for the record)
-            </label>
-            <br />
-            <label style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', marginTop: '0.2rem', fontSize: '0.82rem', cursor: 'pointer' }}>
-              <input type="checkbox" checked={showQuad} onChange={e => setShowQuad(e.target.checked)} />
-              Show an alternative way of plugging C in (light violet dashed; {maxQuadGap < 1
-                ? 'at this setting it lies on the gray line'
-                : `at this setting it runs up to ${maxQuadGap.toFixed(0)} km/s above the gray line on this galaxy`})
-            </label>
-            </details>
-          </div>
-          <svg viewBox={`0 0 ${svgW} ${svgH}`} style={{ width: '100%', height: 'auto', display: 'block' }}>
-            {/* Grid */}
-            {[0, 0.25, 0.5, 0.75, 1.0].map(frac => {
-              const y = pad.top + (1 - frac) * plotH;
-              const v = (frac * yMax).toFixed(0);
-              return (
-                <g key={frac}>
-                  <line x1={pad.left} y1={y} x2={pad.left + plotW} y2={y} stroke="rgba(255,255,255,0.06)" />
-                  <text x={pad.left - 8} y={y + 4} textAnchor="end" fill="#6b7280" fontSize="9">{v}</text>
-                </g>
-              );
-            })}
-
-            {/* x ticks (kpc). Added 2026-12-05: only the y axis had numbers, so a reader could not tell how far out the dots are
-                or compare galaxies (visitor enthusiast persona). Step chosen so there are at most ~7 ticks. */}
-            {(() => {
-              const step = [0.5, 1, 2, 5, 10, 20, 50].find(s => xMax / s <= 7) ?? 100;
-              const ticks: number[] = [];
-              for (let r = 0; r <= xMax + 1e-9; r += step) ticks.push(Number(r.toFixed(2)));
-              return ticks.map(r => (
-                <g key={`xt-${r}`}>
-                  <line x1={toX(r)} y1={pad.top + plotH} x2={toX(r)} y2={pad.top + plotH + 4} stroke="#6b7280" />
-                  <text x={toX(r)} y={pad.top + plotH + 16} textAnchor="middle" fill="#6b7280" fontSize="9">{r}</text>
-                </g>
-              ));
-            })()}
-
-            {/* Axes */}
-            <line x1={pad.left} y1={pad.top} x2={pad.left} y2={pad.top + plotH} stroke="#6b7280" />
-            <line x1={pad.left} y1={pad.top + plotH} x2={pad.left + plotW} y2={pad.top + plotH} stroke="#6b7280" />
-            <text x={pad.left + plotW / 2} y={svgH - 8} textAnchor="middle" fill="#9ca3af" fontSize="11">Radius (kpc; 1 kpc ≈ 3,260 light-years)</text>
-            <text x={14} y={pad.top + plotH / 2} textAnchor="middle" fill="#9ca3af" fontSize="11" transform={`rotate(-90,14,${pad.top + plotH / 2})`}>V (km/s)</text>
-
-            {/* Newtonian curve (dashed gray) */}
-            <path
-              d={modelPoints.map((p, i) => `${i === 0 ? 'M' : 'L'}${toX(p.r).toFixed(1)},${toY(p.vNew).toFixed(1)}`).join(' ')}
-              fill="none" stroke="#6b7280" strokeWidth="1.5" strokeDasharray="5 3"
-            />
-
-            {/* MOND curve (green dashed) — real simple-ν interpolating function */}
-            <path
-              d={modelPoints.map((p, i) => `${i === 0 ? 'M' : 'L'}${toX(p.r).toFixed(1)},${toY(p.vMond).toFixed(1)}`).join(' ')}
-              fill="none" stroke="#22c55e" strokeWidth="1.5" strokeDasharray="6 3"
-            />
-
-            {/* Hand-tuned stand-in (amber dotted — recolored 2026-07-23; hidden by default 2026-10-08 so skimmers can't take it for the theory) */}
-            {showStandIn && <path
-              d={modelPoints.map((p, i) => `${i === 0 ? 'M' : 'L'}${toX(p.r).toFixed(1)},${toY(p.vSyn).toFixed(1)}`).join(' ')}
-              fill="none" stroke="#f59e0b" strokeWidth="1.5" strokeDasharray="2 4" opacity="0.75"
-            />}
-
-            {/* C(ρ), quadrature display wiring (light violet, dashed) — hugs the baryon line only at the units-hybrid knee; at the archive knee it overshoots bright centres (2026-11-30); hidden by default 2026-10-22 */}
-            {showQuad && <path
-              d={modelPoints.map((p, i) => `${i === 0 ? 'M' : 'L'}${toX(p.r).toFixed(1)},${toY(p.vSynReal).toFixed(1)}`).join(' ')}
-              fill="none" stroke="#c4b5fd" strokeWidth="1.5" strokeDasharray="3 3"
-            />}
-
-            {/* C(ρ), division wiring g = g_bar/C floored at Ω_m (violet solid) — the form the ledger tests */}
-            <path
-              d={modelPoints.map((p, i) => `${i === 0 ? 'M' : 'L'}${toX(p.r).toFixed(1)},${toY(p.vSynDiv).toFixed(1)}`).join(' ')}
-              fill="none" stroke="#8b5cf6" strokeWidth="2.5"
-            />
-
-            {/* Observed data points (blue dots) */}
-            {galaxy.points.map(([r, v, e], i) => (
-              <g key={i}>
-                <line x1={toX(r)} x2={toX(r)} y1={toY(Math.max(v - e, 0))} y2={toY(v + e)} stroke="#38bdf8" strokeWidth="1" opacity="0.6" />
-                <circle cx={toX(r)} cy={toY(v)} r="4" fill="#38bdf8" />
-              </g>
-            ))}
-
-            {/* Legend */}
-            <circle cx={pad.left + 20} cy={pad.top + 15} r="4" fill="#38bdf8" />
-            <text x={pad.left + 30} y={pad.top + 19} fill="#38bdf8" fontSize="10">Observed (what telescopes measure)</text>
-            <line x1={pad.left + 20 - 8} y1={pad.top + 30} x2={pad.left + 20 + 8} y2={pad.top + 30} stroke="#8b5cf6" strokeWidth="2.5" />
-            <text x={pad.left + 30} y={pad.top + 34} fill="#8b5cf6" fontSize="10">This framework&apos;s equation (tested reading, failed)</text>
-            <line x1={pad.left + 20 - 8} y1={pad.top + 45} x2={pad.left + 20 + 8} y2={pad.top + 45} stroke="#22c55e" strokeWidth="1.5" strokeDasharray="4 2" />
-            <text x={pad.left + 30} y={pad.top + 49} fill="#22c55e" fontSize="10">MOND, the rival theory (gravity changes in weak fields)</text>
-            <line x1={pad.left + 20 - 8} y1={pad.top + 60} x2={pad.left + 20 + 8} y2={pad.top + 60} stroke="#6b7280" strokeWidth="1.5" strokeDasharray="3 2" />
-            <text x={pad.left + 30} y={pad.top + 64} fill="#6b7280" fontSize="10">Newton, visible matter only (no dark matter, no change to gravity)</text>
-            {showQuad && <>
-              <line x1={pad.left + 20 - 8} y1={pad.top + 75} x2={pad.left + 20 + 8} y2={pad.top + 75} stroke="#c4b5fd" strokeWidth="1.5" strokeDasharray="3 3" />
-              <text x={pad.left + 30} y={pad.top + 79} fill="#c4b5fd" fontSize="10">Same equation, untested second wiring (no visible effect)</text>
-            </>}
-            {showStandIn && <>
-              <line x1={pad.left + 20 - 8} y1={pad.top + (showQuad ? 90 : 75)} x2={pad.left + 20 + 8} y2={pad.top + (showQuad ? 90 : 75)} stroke="#f59e0b" strokeWidth="1.5" strokeDasharray="2 4" opacity="0.75" />
-              <text x={pad.left + 30} y={pad.top + (showQuad ? 94 : 79)} fill="#f59e0b" fontSize="10" opacity="0.9">NOT the theory — illustration stand-in: hand-drawn to show what a working boost would look like</text>
-            </>}
-          </svg>
-          <p style={{ fontSize: '0.78rem', color: 'var(--color-text-muted)', margin: '0.4rem 0 0' }}>
-            Legend in plain words (shortened 2026-10-14 after a beginner simulated-visitor pass could not tell which line was the theory, and again 2026-10-22).
-            {calib === 'archive'
-              ? <>The violet line is Newton&apos;s shape boosted by at most &times;{Math.sqrt(1/0.315).toFixed(2)} in speed (= &radic;{(1/0.315).toFixed(2)}, the floored boost in gravity). On this galaxy it is about &times;{(1 / Math.sqrt(0.315 + 0.685 * maxC)).toFixed(2)} where the disc is densest, rising toward &times;{Math.sqrt(1/0.315).toFixed(2)} where it thins out{maxC >= 0.5 ? ' (near the gray line at the centre)' : ' (this disc is too faint for the switch to turn on, so it is boosted everywhere)'}.</>
-              : <>The violet line is Newton&apos;s shape &times;{Math.sqrt(1/0.315).toFixed(2)} in speed at every radius (= &radic;{(1/0.315).toFixed(2)}, the floored boost in gravity): under this units-hybrid setting C never leaves its floor.</>}
-            The technical definition of each curve (division vs quadrature reading, the &#x03A9;<sub>m</sub> floor, max C<sub>&#x03C1;</sub> on this disk = {maxC.toFixed(3)},
-            the simple-&#x03BD; MOND function and its BTFR mass) is in the &ldquo;Reading this plot&rdquo; list and the formula box on this page.
-          </p>
-        </div>
-
         <div className="card" style={{ marginBottom: '1.5rem' }}>
           <h3>What You&apos;re Seeing</h3>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
@@ -1027,9 +1031,9 @@ export default function GalaxyPlotter() {
             <strong> gets the shape wrong</strong>: at the default (archive) knee, on bright discs it sits near the gray line where the disc is dense and rises toward the
             3.17&times; ceiling where it is thin, and on faint discs (DDO 154, UGC 128) it is boosted everywhere, least at the centre; either way it still falls where the dots stay flat (this galaxy&apos;s maximum C(&#x03C1;) is {maxC.toFixed(3)}).
             Under the units-hybrid setting C never moves off its floor, the boost is the same everywhere, and the curve is the gray line scaled up. The{' '}
-            <span style={{ color: '#c4b5fd' }}>light-violet dashed curve</span> (behind a checkbox above the chart since 2026-10-22) wires the same C the other way. It overshoots where the solid curve does not: up to {maxQuadGap.toFixed(0)}&nbsp;km/s above the gray line on this galaxy at this setting, because wherever C is near 1 it hands back the observed V<sub>flat</sub> (under the units-hybrid setting it does nothing).
+            <span style={{ color: '#c4b5fd' }}>light-violet dashed curve</span> (behind a checkbox under the chart) wires the same C the other way. It overshoots where the solid curve does not: up to {maxQuadGap.toFixed(0)}&nbsp;km/s above the gray line on this galaxy at this setting, because wherever C is near 1 it hands back the observed V<sub>flat</sub> (under the units-hybrid setting it does nothing).
             The hand-tuned tanh(radius) stand-in this page displayed before 2026-07-08 (it fit because it was drawn to fit) is behind
-            the checkbox above the chart. Full disclosure of the formulas below the plot.
+            the checkbox under the chart. Full disclosure of the formulas below the plot.
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '0.5rem' }}>
             The <span style={{ color: '#22c55e' }}>green dashed curve</span> is MOND (Modified

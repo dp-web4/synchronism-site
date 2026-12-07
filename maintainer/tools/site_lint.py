@@ -24,6 +24,18 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    # Added 2026-12-07 (visitor Passes 1-4, 2026-12-07 log; explorer 2026-12-06 entity criterion).
+    (r"ontology underneath is\s+untested rather than refuted", "2026-12-07",
+     "the local substrate is excluded by loophole-free Bell data (2015); only non-local, retrocausal or superdeterministic forms are untested", True),
+    (r"g<sub>obs</sub> = g<sub>bar</sub>/C, C evaluated at g<sub>bar</sub></td>", "2026-12-07",
+     "row mixed two laws: C_a is evaluated at g_bar (TEST-09/10, not MOND); C_g is solved on g_obs (simple mu at gamma=1/2). At g_bar, gamma=1/2 gives g_bar + 2a0'", True),
+    (r"watch the S flatten into a gentle ramp", "2026-12-07",
+     "gamma 2 -> 0.5 moves the midpoint ~0.8 dex right and widens 1.3 -> 1.9 dex; it does not flatten into a ramp", True),
+    (r"Decisive Tests \(none currently running\)", "2026-12-07", "a learning path should not end on an empty shortlist", True),
+    (r"10\.5&ndash;14\.5 km/s while MOND", "2026-12-07",
+     "TDG intervals untraced and above the isolated deep-MOND 9.4 km/s; card withdrawn to /changelog", True),
+    (r"across scales\? Nobody has tested it yet", "2026-12-07",
+     "a first toy run exists (explorer 2026-12-06, entity criterion on the lattice); it tests nothing Synchronism-specific", True),
     # Added 2026-12-06 (explorer 12-05: GC under L3 with the Galactic field; visitor Passes 1-4: stale count, EFE rule, tool headers).
     (r"at about 3\.6(σ|&sigma;) on the\s+(data-facing )?refit", "2026-12-06",
      "GC point under L3: 3.6 sigma (King, post hoc) was the isolated-cluster limit; with the Galactic field every cluster fits worse than Newton (explorer 2026-12-05, PREREG 4c8395c)", True),

@@ -411,13 +411,7 @@ export default function Tier1Existing() {
             <Link href="/honest-assessment#status-lifecycle-verbs" style={{ color: 'var(--color-accent-blue)' }}>the lifecycle verbs on Honest Assessment</Link>.
           </span>
         </div>
-        <details style={{ margin: '-0.5rem 0 1rem', fontSize: '0.78rem', color: 'var(--color-text-muted)' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
-          <em style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>(Count corrected from &ldquo;10&rdquo;
-          2026-08-08 — a hand-maintained number that drifted when the Cassini squeeze was added. Flagged by a
-          visitor documentation persona, along with the observation that every hand-typed count on this site has
-          drifted at least once.)</em>
-        </details>
+
         <div style={{ background: 'rgba(239, 68, 68, 0.06)', border: '1px solid rgba(239, 68, 68, 0.3)', borderRadius: '0.375rem', padding: '0.8rem 1rem', fontSize: '0.85rem', marginBottom: '1rem' }}>
           <strong style={{ color: '#ef4444' }}>TEST-ID collision resolved 2026-08-10 — the Cassini/SPARC squeeze
           was renumbered TEST-11 &rarr; TEST-25.</strong>{' '}
@@ -436,12 +430,7 @@ export default function Tier1Existing() {
             anchor <code>/tier-1-existing#TEST-25</code> is the stable target. This defect made every TEST-ID
             on the site non-citable for 13 days and was not caught by any internal audit.
           </span>
-          <details style={{ color: 'var(--color-text-muted)', fontSize: '0.78rem', marginTop: '0.4rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
-            The namespace sentence read &ldquo;… TEST-25&rdquo; for two days (until 2026-08-12) while TEST-26, the proposed
-            DESI DR3 dark-energy no-go, already existed on Top Decisive Tests &mdash; the namespace claim was stale on
-            arrival, which is the exact defect this box documents.
-          </details>
+
         </div>
 
         <div className="card" style={{ borderLeft: '3px solid #ef4444', marginBottom: '1.5rem', padding: '0.75rem 1rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
@@ -482,18 +471,7 @@ export default function Tier1Existing() {
             decision. Pre-registered at commit <code style={{ fontSize: '0.76rem' }}>89e0467</code>;{' '}
             <code style={{ fontSize: '0.76rem' }}>maintainer/scripts/which_C_carries_the_floor.py</code>.
           </p>
-          <details style={{ margin: '0 0 0.5rem 0', fontSize: '0.78rem', color: 'var(--color-text-muted)' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
-            <ul style={{ margin: '0.3rem 0 0', paddingLeft: '1.1rem' }}>
-              <li><em>This caveat was previously stated only where it was found, not where the tests are counted.</em></li>
-              <li><em>The honest-accounting sentence read
-              &ldquo;3&ndash;4, not 6&rdquo; until 2026-09-06, one day after the reconciliation &mdash; the same drift
-              it complains about.</em></li>
-              <li><em>&ldquo;Convention-dependent&rdquo; was asserted here on 2026-08-07 and measured for TEST-09 only on
-              2026-09-18. TEST-09&apos;s half was the unrun half of the same registered sweep, and this sentence carried it as a
-              claim for six weeks.</em></li>
-            </ul>
-          </details>
+
           <p style={{ margin: 0 }}>
             <strong>2. EFE = 0 is missing from this ledger, and that absence is not an oversight &mdash; it has
             no live carrier (reworded 2026-09-05; see revision notes).</strong> A vanishing{' '}
@@ -531,19 +509,7 @@ export default function Tier1Existing() {
             reading rather than adding a refutation, and the count stays 6. Numbers are in item 8 on{' '}
             <Link href="/parameter-derivations" style={{ color: '#ef4444' }}>Parameter Derivations</Link>.
           </p>
-          <details style={{ margin: '0.5rem 0 0', fontSize: '0.78rem', color: 'var(--color-text-muted)' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes for items 2 and 3 (history; not the current claim)</summary>
-            <ul style={{ margin: '0.3rem 0 0', paddingLeft: '1.1rem' }}>
-              <li>Item 2&apos;s heading read &ldquo;blocked on a theory decision&rdquo; until 2026-09-05, while{' '}
-              <Link href="/mond-unification" style={{ color: 'var(--color-accent-blue)' }}>Relation to MOND</Link> said &ldquo;EFE = 0
-              exactly&rdquo; &mdash; both true of different C conventions, neither saying so.</li>
-              <li>Item 2&apos;s &ldquo;0 of 24 tests&rdquo; framing read &ldquo;could select&rdquo; until 2026-09-14.</li>
-              <li>Item 3 said the evolving boost ceiling &ldquo;closes without data&rdquo; until 2026-09-14. That
-              2026-08-08 closure (&ldquo;an internal contradiction&rdquo;) rested on a&#x2080;(z) = cH(z)/2&#x03C0;, which{' '}
-              <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link> had already
-              marked disfavored on 2026-08-01.</li>
-            </ul>
-          </details>
+
         </div>
 
         <div className="card" id="inherited-mond-exposures" style={{ borderLeft: '3px dashed #94a3b8', marginBottom: '1.5rem', padding: '0.75rem 1rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
@@ -657,13 +623,7 @@ export default function Tier1Existing() {
             reads badge &ldquo;Untested&rdquo; (until 2026-11-19 &ldquo;Untested at the registered power&rdquo;, a tenth badge string), state &ldquo;Underpowered as registered&rdquo; (until 2026-10-24 its badge said Failed; this example lagged it until 2026-11-04). <strong>Read them in that order: badge (what the evidence
             says) &rarr; operational state (what happened to the test) &rarr; lifecycle verb (where the test now sits).</strong>
           </p>
-          <details style={{ fontSize: '0.78rem', color: 'var(--color-text-muted)', marginTop: '0.3rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>{' '}
-            (<em>the three-way split was added 2026-09-10:
-            this line pointed only at the badge anchor, so a reader looking up &ldquo;Underpowered as registered,&rdquo;
-            &ldquo;Demoted to Tier-2&rdquo; or &ldquo;Closed&rdquo; &mdash; all used on this page, none in the legend
-            above &mdash; landed on a section that provably does not contain them</em>)
-          </details>
+
         </details>
 
         <div className="card" style={{ marginBottom: '1.5rem' }}>
@@ -745,7 +705,7 @@ export default function Tier1Existing() {
                 </details>
               )}
               {t.revisionNotes && t.revisionNotes.length > 0 && (
-                <details style={{ marginTop: '0.4rem', fontSize: '0.78rem', color: 'var(--color-text-muted)' }}>
+              <details style={{ marginTop: '0.4rem', fontSize: '0.78rem', color: 'var(--color-text-muted)' }}>
                   <summary style={{ cursor: 'pointer' }}>Revision notes, {t.revisionNotes.length} (history; not the current claim)</summary>
                   <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
                     {t.revisionNotes.map((n, i) => <li key={i} style={{ marginBottom: '0.3rem' }}>{n}</li>)}
@@ -818,13 +778,7 @@ export default function Tier1Existing() {
             density branch predicts an identically null ratio (γ<sub>g</sub> ≡ 1; see its card), not a small amplitude below reach.
             (Until 2026-10-23 this sentence said the amplitude was ~80× below Gaia DR3 single-bin reach, a knee-conditional figure.)
           </p>
-          <details style={{ color: 'var(--color-text-muted)', fontSize: '0.78rem', marginTop: '0.4rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
-            <ul style={{ margin: '0.3rem 0 0', paddingLeft: '1.1rem' }}>
-              <li>Until 2026-09-14 the environment sentence said TEST-01, 03s and 05 ran &ldquo;on different samples&rdquo;.</li>
-              <li>Until 2026-09-08 TEST-02 was described as &ldquo;pending&rdquo;, which read as if the site were waiting on its own run.</li>
-            </ul>
-          </details>
+
         </div>
 
         <div style={{ marginTop: '2rem', display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>

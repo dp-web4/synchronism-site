@@ -156,15 +156,8 @@ export default function Home() {
           same one and not its opposite: it measures how collectively a system&apos;s parts behave as density rises,
           while quantum coherence measures whether a system keeps a shared quantum phase. The two are separate
           axes, so a superconductor can be as quantum-coherent as matter gets and still score low C here (
-          <Link href="/coherence-explorer" style={{ color: 'var(--color-accent-blue)' }}>terminology note</Link>).
-          {/* 2026-12-05: folded; it put γ = 2/√N_corr in the beginner zone above the divider (casual persona). */}
-          <details style={{ marginTop: '0.35rem' }}><summary style={{ cursor: 'pointer' }}>Why a superconductor scores low here (uses the γ formula)</summary>
-          <strong>In plain words:</strong> the formula γ&nbsp;=&nbsp;2/√N<sub>corr</sub> gives a system
-          with <em>more</em> parts moving together a <em>flatter</em> curve, so at any ordinary density it scores low. Real
-          superconductors switch on sharply, in temperature. C(ρ) has no temperature in it, and a metal has the same electron density above and below its transition, so this formula cannot describe that transition at all. The low score comes only from a hand-assigned N<sub>corr</sub>, which has no measurement protocol. It is the
-          framework&apos;s audited failure showing through, not a calculation about superconductors (
-          <Link href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>γ Calculator</Link>).
-          </details>
+          <Link href="/coherence-explorer" style={{ color: 'var(--color-accent-blue)' }}>terminology note</Link>;{' '}
+          <Link href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>why it scores low</Link>).
         </div>
       </section>
 
@@ -183,10 +176,7 @@ export default function Home() {
           <strong>News:</strong> a new star catalogue from the European Space Agency (<Link href="/wide-binaries#dr4-at-a-glance" style={{ color: 'var(--color-accent-blue)' }}>Gaia DR4, {DR4_STATUS}</Link>). It is a catalogue, not a result: nothing here changed on the day, and analyses of its widely separated star pairs will likely take months. Those can help settle a question about MOND, but no outcome can confirm anything new here (<a href="/for-researchers#can-only-lose" style={{ color: 'var(--color-accent-blue)' }}>why</a>); a reading key was written before the data, and <Link href="/wide-binaries#dr4-at-a-glance" style={{ color: 'var(--color-accent-blue)' }}>one box</Link> says what was released, what cannot be concluded, and where any outcome is posted.{' '}
           <strong>Experts:</strong> &ldquo;the framework&rdquo; is still a family of versions, not one committed theory (<a href="#family-not-one-theory" style={{ color: 'var(--color-accent-blue)' }}>what that means</a>).
         </p>
-        <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginTop: '0.35rem' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
-          <em>Corrected 2026-09-10:</em> the Beginner Path time read &ldquo;~30 min&rdquo; while step 5 was a ~18,000-word page (then; about 30,000 words today) &mdash; well over an hour on its own.
-        </details>
+
       </div>
 
       {/* The Equation */}
@@ -282,14 +272,7 @@ export default function Home() {
             See <Link href="/galaxy-rotation" style={{ color: 'var(--color-accent-blue)' }}>Galaxy Rotation</Link> for which field equation each test used.
           </p>
           </details>
-          <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginBottom: '0.25rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
-            The &ldquo;Which C the galaxy numbers used&rdquo; paragraph was added 2026-09-14. On 2026-11-02 it moved into a
-            collapsed &ldquo;for physicists&rdquo; block, with the C<sub>&rho;</sub>/C<sub>a</sub>/C<sub>g</sub> pointer, because two
-            simulated-visitor personas met its terms before the abbreviation key that defines them. Until 2026-11-20 it said &ldquo;three
-            functions sharing one shape&rdquo;; C<sub>a</sub> is not of that shape. On 2026-11-21 it became a four-row table, adding the floored
-            density form C<sub>f</sub>, which the plotter, the LLR item and Key Claims use but the list had left out.
-          </details>
+
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>
             The tanh shape is <em>motivated</em> by the sigmoid/compander family (&mu;-law, Hill, logistic) &mdash; a phenomenological choice, not derived. See /parameter-derivations for why &ldquo;mean-field theory&rdquo; is the wrong category: there is no self-consistency loop, no free energy, no critical exponents. The log argument ln(1 + &rho;/&rho;<sub>crit</sub>) is chosen too, with no derivation (the +1 keeps C finite at zero density). Three parameters are fitted to data.{' '}
             <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>See derivations &rarr;</Link>
@@ -365,11 +348,7 @@ export default function Home() {
           </Link>
         </section>
       </div>
-      <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', margin: '-2.5rem 0 3rem' }}>
-        <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
-        One row per claim, same verdict as the Key Claims page &mdash; aligned 2026-09-14 after a visitor found this
-        teaser listing a different set of three.
-      </details>
+
 
       {/* 2026-11-14 (casual simulated-visitor persona): a scrolling beginner hit the status tables with no exit sign. */}
       <div style={{ margin: '0 0 2rem', padding: '0.8rem 1rem', background: 'rgba(16,185,129,0.08)', border: '1px solid rgba(16,185,129,0.4)', borderRadius: '0.375rem', maxWidth: '65ch', fontSize: '0.92rem', color: 'var(--color-text-secondary)' }}>
@@ -421,11 +400,7 @@ export default function Home() {
               amount of internal argument removes. Details in the methodology note below and on{' '}
               <Link href="/research-philosophy" style={{ color: 'var(--color-accent-blue)' }}>Research Philosophy</Link>.
             </p>
-            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', margin: '0 0 0.6rem' }}>
-              <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
-              These two points were moved up here 2026-09-18 &mdash; a first-time visitor reached
-              both only on their eleventh page, and said they changed the meaning of everything before them.
-            </details>
+
             <div style={{
               background: 'rgba(245,158,11,0.07)',
               border: '1px solid rgba(245,158,11,0.25)',
@@ -476,8 +451,10 @@ export default function Home() {
               <strong>the discriminating tests that borrowed data could run were run, and lost</strong> (the
               refutations below), and <strong>confirming anything new needs instruments this program does not
               have</strong> &mdash; every test here is a reanalysis of data collected for other questions. So the
-              quantitative probes are refuted where they were testable, while the ontology underneath is
-              untested rather than refuted; that second part is the invitation. And on a
+              quantitative probes are refuted where they were testable. The ontology underneath is partly tested: as a
+              local grid it is excluded by loophole-free Bell experiments, so it survives only in a non-local (Bohm-class),
+              retrocausal or superdeterministic form, and none of those has been built or tested here
+              (<a href="#bell-and-clock" style={{ color: 'var(--color-accent-blue)' }}>details</a>). That untested remainder is the invitation. And on a
               different axis the framework is already load-bearing:{' '}
               <Link href="/where-its-useful" style={{ color: 'var(--color-accent-blue)' }}>where it&apos;s already useful &rarr;</Link>
             </p>
@@ -643,36 +620,7 @@ export default function Home() {
                     archive&apos;s own audit says &le;5).
                   </p>
                 </details>
-                <details style={{ marginTop: '0.3rem' }}>
-                  <summary style={{ cursor: 'pointer' }}>Revision notes for this cell (history kept verbatim)</summary>
-                  <p style={{ margin: '0.4rem 0 0' }}>
-                    2026-09-17: the TEST-25 row read &ldquo;tanh-log compander in μ-form (as TEST-09&apos;s RAR row)&rdquo; and &ldquo;SPARC-allowed γ
-                    fails Cassini at +17.95σ.&rdquo; TEST-09 keys C explicitly on g<sub>bar</sub> with no implicit solve, so the comparison now points at
-                    the Galaxy Rotation RAR-shape fit, which is the implicit μ-form one; and the row now leads with the marginalized, published 8.7σ, as
-                    Honest Assessment does, with this site&apos;s unmarginalized +17.95σ second.
-                  </p>
-                  <p style={{ margin: '0.4rem 0 0' }}>
-                    2026-09-15: state separated from history after a technical-writer visitor found the cell unscannable, and a realization
-                    column added after a graduate-physics visitor could not tell which equation each refutation hit. &ldquo;Registered kill fired
-                    3.3σ&rdquo; restated: 3.3σ is the prediction–data separation, not the margin on the registered criterion. &ldquo;Refuted&hellip; at
-                    the solar Oort limit&rdquo; removed from the density-law sentence: the 2026-09-09 joint window found the Sun and the clusters do
-                    not close that sector on a smoothed-density reading. The cell as it read before today:
-                  </p>
-                  <div style={{ marginTop: '0.3rem', opacity: 0.85 }}>
-              <span>Refutations executed <em style={{ color: 'var(--color-text-muted)' }}>(tests that could have killed the idea &mdash; and the idea failed them)</em>: <strong style={{ color: '#ef4444' }}>6</strong> (5 on external data + 1 Bell/CHSH construction check){' '}
-              <strong style={{ color: '#f59e0b' }}>— 6 executed tests collapse to 5 independent roots: 2 framework-specific mechanism roots + 1 unmeetable registration + 1 inherited from MOND + 1 Bell/CHSH construction check</strong>{' '}
-              (<em>&ldquo;5 roots&rdquo; wording added 2026-09-10</em>: the four parts sum to five, not six, because TEST-09 and TEST-10 share the boost-ceiling root &mdash; stated below but not in the sum, and a graduate-physics reader took the mismatch as the headline over-advertising its own breadth. It does over-advertise breadth; the honest reading is <strong>six executed tests, five roots, two of them framework-specific</strong>. See also the open classification question on <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>: whether TEST-25 is really &ldquo;inherited,&rdquo; which if resolved against us makes it three framework-specific roots, not two.)&nbsp;
-              (roots added to this lead 2026-08-10, split made explicit 2026-09-05 when three personas found 2 / 3&ndash;4 / 6 on different pages; the subtraction was already published on{' '}
-              <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>{' '}
-              and had never reached the scoreboard). TEST-09 and TEST-10 share one root (the boost
-              ceiling); TEST-25 is inherited from Desmond, Hees &amp; Famaey 2024 and this site labels it
-              non-discriminating; the CHSH local arm illustrates Bell&apos;s theorem and its two nonlocal arms are construction nulls, not a theorem about the substrate class (relabelled 2026-09-14); the
-              environment null refuted a registered amplitude the framework&apos;s own mechanism puts
-              ~10<sup>&minus;3</sup> dex below the kill bar. What survives as framework-specific: the
-              boost ceiling and the γ=2 pin &mdash; and the second refutes a parameter that was never
-              derived. Full list — BTFR slope (TEST-09, registered kill fired 2026-07-14: prediction 3.3σ from the data, kill line crossed by about 1σ), dwarf DM fractions (TEST-10, SPARC&apos;s maximum observed f<sub>DM</sub> = 0.927 demands a boost of 13.7 at face value (about 7.5 survives at 3σ once distance, inclination, M/L and gas are propagated) that no candidate cosmic ratio supplies, 2026-07-15 &mdash; lead corrected 2026-08-10 from &ldquo;69% of SPARC above the 68.5% ceiling,&rdquo; which holds only under the underived convention B<sub>max</sub> = 1/Ω<sub>m</sub>; under Ω<sub>m</sub>/Ω<sub>b</sub> ≈ 6.40 the SPARC median passes), environment null (registered run r²=0.0001 vs &gt;20% claim), RAR shape (γ=2, ΔBIC=+184 at frozen Υ, by point; conservative ≥+33; free-γ→MOND (Modified Newtonian Dynamics) &mdash; <em>target corrected 2026-09-08</em>: this kills the γ=2 pin in the <strong>acceleration-keyed</strong> realization the fit actually ran (C used as an implicit μ on g<sub>obs</sub>); the framework&apos;s stated <strong>density-keyed</strong> law C(ρ) is refuted separately &mdash; head-to-head on SPARC at ΔBIC +2843 with free γ, by the boost ceiling, and at the solar Oort limit &mdash; and its one registered per-object test (globular clusters, γ=2) came back a <em>fork</em>, not a kill; see <Link href="/honest-assessment#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>), Cassini/SPARC joint squeeze (TEST-25, 13.8σ fiducial on the calibrated footing, empty intersection between the SPARC-preferred γ and the Solar System bound), Bell/CHSH substrate test (Bet B1, refuted on both no-signaling arms) &mdash; the last two added 2026-07-30 after two simulated-visitor personas independently found them executed and badged Failed elsewhere on the site but missing from this count, with no stated reason</span>
-                  </div>
-                </details>
+
               </div>
               <span>Post-hoc retrodictions attempted <em style={{ color: 'var(--color-text-muted)' }}>(checking the idea against data that already existed)</em>: <strong style={{ color: '#f59e0b' }}>1 — underpowered</strong> (DESI (Dark Energy Spectroscopic Instrument) fσ₈ — on a mechanism withdrawn 2026-08-11, so no live growth reading differs from ΛCDM; as registered, disfavored 2.4σ on σ₈, but the fσ₈ criterion fell short of its own &gt;3σ bar and is not counted as a refutation; see <Link href="/honest-assessment#test04a" style={{ color: 'var(--color-accent-blue)' }}>TEST-04a</Link>)</span>
               <span>Withdrawn: <strong style={{ color: '#f59e0b' }}>1</strong> (BAO (Baryon Acoustic Oscillation) modulation)</span>
@@ -682,8 +630,7 @@ export default function Home() {
                 novelty judgment, the step being calibrated, does all the discriminating. Under the first rule the audit has no
                 power; under the second its power is assumed, not shown. The six executed refutations carry the
                 verdict; this line does not add to it.
-                <details><summary style={{ cursor: 'pointer' }}>Revision notes</summary>2026-09-23: the &ldquo;So this count is not evidence against the claims&rdquo; clause added after graduate-physics and researcher visitor
-                personas both made the point. 2026-09-15: auditor named and the calibration statement corrected after a researcher visitor found /research-philosophy saying &ldquo;external domain-expert audit&rdquo; and &ldquo;the control was run&rdquo; while /for-researchers said it never was; the archive record shows LLM auditors and one self-scored in-distribution arm. The cell as it read before: &ldquo;Validated&rdquo; claims surviving audit: <strong style={{ color: 'var(--color-text-secondary)' }}>0 of 6</strong> — all demoted (current ledger: 5 reparametrizations; the sixth, the BTFR slope, moved to the refutation column 2026-07-14). Across <em>all</em> audited claims the canonical count is <strong>0 of 9</strong> (6 demoted claims, of which only 2 are confirmed to have carried a &ldquo;Validated&rdquo; badge, plus 3 swept later &mdash; see the <Link href="/honest-assessment#research-outputs" style={{ color: 'var(--color-accent-blue)' }}>Research Outputs</Link> section; this cell quoted only the 6-claim subtotal until 2026-09-08). Instrument-limited: the same audit false-flags 6/6 genuine discoveries as reparametrizations — kept in a separate cell from the data-driven refutations for that reason</details></span>
+                </span>
               <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)', marginLeft: 'auto', whiteSpace: 'nowrap' }}>Full ledger &rarr;</Link>
             </div>
             <p id="why-keep-reading" style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', margin: '0.6rem 0 0', scrollMarginTop: '5rem' }}>
@@ -712,11 +659,7 @@ export default function Home() {
               cavity bounds ≲10<sup>&minus;18</sup> and comagnetometer bounds ≲10<sup>&minus;29</sup>&ndash;10<sup>&minus;30</sup>. See{' '}
               <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>.
             </p>
-            <details style={{ fontSize: '0.75rem', color: 'var(--color-text-muted)', margin: '0.3rem 0 0' }}>
-              <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
-              The &ldquo;6 refutations&rdquo; count read &ldquo;4&rdquo; until 2026-08-09 &mdash; the pre-recount number, stale here while the footer said 6.{' '}
-              The preferred-frame range was corrected 2026-08-09 from &ldquo;11 to 28&rdquo; to 16&ndash;28 (the &ldquo;11&rdquo; had no derivation behind it), and on 2026-10-30 to 15&ndash;27 (α/π = 2.3&times;10<sup>&minus;3</sup>). A leftover sentence calling 16&ndash;28 &ldquo;the range the computation actually yields&rdquo; was removed 2026-11-06 (graduate simulated-visitor persona).
-            </details>
+
             </details>
           </section>
 
@@ -750,17 +693,7 @@ export default function Home() {
                 <div style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginTop: '0.2rem' }}>
                   175 SPARC + 14,435 ALFALFA&ndash;SDSS (the sample actually <em>run</em>)
                 </div>
-                <details style={{ color: 'var(--color-text-muted)', fontSize: '0.7rem', marginTop: '0.3rem', lineHeight: 1.5, textAlign: 'left' }}>
-                  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
-                  Corrected 2026-08-10 from &ldquo;14,760 (175 + 14,585).&rdquo; 14,585 is the{' '}
-                  <em>registered</em> cross-match for TEST-03 &mdash; a test this site&apos;s own ledger
-                  marks <strong>never run as registered</strong>. The definitive session analysed
-                  N&nbsp;=&nbsp;14,435. The headline had been quoting the sample that wasn&apos;t
-                  measured. Both figures were already flagged on{' '}
-                  <Link href="/cdm-discrimination" style={{ color: 'var(--color-accent-blue)' }}>CDM Discrimination</Link>{' '}
-                  and <Link href="/dark-matter" style={{ color: 'var(--color-accent-blue)' }}>Dark Matter</Link>;
-                  the correction had not reached this tile.
-                </details>
+
               </div>
             </div>
           </section>

@@ -133,12 +133,7 @@ export default function MondUnification() {
               The open question this leaves: is there <em>any</em> construction in the framework that fixes the prefactor
               before looking at Milgrom&apos;s number? None is known.
             </p>
-            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-              <summary style={{ cursor: 'pointer' }}>Revision notes</summary>
-              2026-09-19: a graduate-student reader carried out the computation the old Step 2 described and got
-              cH&#x2080;/2. Checked by hand and confirmed. The three cards had been formatted as a derivation since the page
-              was written, while the page badge and Parameter Derivations already said &ldquo;dimensional analysis&rdquo;.
-            </details>
+
           </div>
 
           <div className="card">
@@ -256,7 +251,7 @@ export default function MondUnification() {
           (&ge; 4&sigma;, including Leo I at 9&ndash;15&sigma;, which RG keeps in equilibrium; explorer 2026-10-21). The effect belongs to the
           field-equation class, so it is RG&apos;s prediction (prior art). This framework&apos;s own permittivity is already excluded on SPARC and by lunar
           laser ranging, so testing it here could add a second root to that refutation but could not move the confirmed count (<Link href="/test-catalog#what-excluded-covers" style={{ color: 'var(--color-accent-blue)' }}>what &ldquo;excluded&rdquo; covers</Link>).
-         
+
           <br />&bull; <strong>Floored vs unfloored C.</strong> &ldquo;The knee never enters a disc, so none of this touches the framework&apos;s
           parameters&rdquo; holds for the floored form, where C &asymp; Ω<sub>m</sub> below the knee. For the unfloored form
           C = γρ/ρ<sub>c</sub> below the knee, &nabla;ln C = &nabla;ln ρ exactly, whatever the knee and γ. The equation then
@@ -298,46 +293,12 @@ export default function MondUnification() {
           discriminator); the resolution is that it was never uncatalogued, the cross-reference from this page
           just never pointed to it.
         </p>
-        <div className="card" style={{ marginTop: '1rem', borderLeft: '3px solid #38bdf8' }}>
-          <h3 style={{ color: '#38bdf8' }}>Tidal Dwarf Galaxy Test</h3>
-          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-            For a 10<sup>7</sup> M&#x2609; TDG at g<sub>ext</sub> = 1.0 a&#x2080;,
-            Synchronism predicts &#x03C3; ~ 10.5&ndash;14.5 km/s while MOND predicts &#x03C3; ~
-            10.9&ndash;40.9 km/s. Observable with the NGC 5291 system (Bournaud et al. 2007, Lelli et al. 2015).
-            {' '}<strong>These two intervals are untraced (flagged 2026-11-11):</strong> no mass range or estimator is recorded for them, and both lie above the isolated deep-MOND value for 10<sup>7</sup> M&#x2609;, &#x03C3; = (4GMa&#x2080;/81)<sup>1/4</sup> &asymp; 9.4 km/s, although an external field can only lower &#x03C3;. Do not use them.
-          </p>
-          <ValidationBadge status="untested" label="Nested inside MOND's interval — see caveat" />
-          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', marginTop: '0.5rem' }}>
-            <strong>Correction (2026-08-01):</strong> this is not an independent novel prediction. Three
-            problems, on the site&apos;s own numbers elsewhere: (1) <strong>the intervals are nested</strong> &mdash;
-            [10.5, 14.5] sits almost entirely inside MOND&apos;s [10.9, 40.9]. Only &#x03C3; &gt; 14.5 discriminates,
-            and that outcome falsifies Synchronism while leaving MOND untouched &mdash; this is the site&apos;s own
-            <Link href="/for-researchers" style={{ color: 'var(--color-accent-blue)' }}> nested-submodel argument</Link>{' '}
-            showing up as a concrete interval. (2) <strong>The lever generating it is already dead:</strong> the
-            weaker EFE is a consequence of the bounded boost B &#8804; 1/&#x03A9;<sub>m</sub> &#8776; 3.17, and that
-            boost ceiling is exactly what TEST-09 and TEST-10 fire on in{' '}
-            <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1</Link>. (3) The
-            0.3&ndash;0.4&times; factor is read off the same RAR fit that converges to MOND&apos;s simple-&#x03BC;
-            function (see <Link href="/galaxy-rotation" style={{ color: 'var(--color-accent-blue)' }}>Galaxy
-            Rotation</Link>), so it is not independent of that fit. This card is kept for the record; it should
-            not be read as a standing discriminating prediction, consistent with{' '}
-            <Link href="/for-researchers" style={{ color: 'var(--color-accent-blue)' }}>For Researchers</Link>{' '}
-            and <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1</Link> both
-            stating zero discriminating tests remain.
-          </p>
-          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', marginTop: '0.5rem' }}>
-            <strong>Further correction (2026-08-02):</strong> the mechanism this card&apos;s numbers were built
-            on (the &ldquo;nonlinear Poisson equation&rdquo;) has been retracted above &mdash; the structural
-            prediction is EFE&nbsp;=&nbsp;0, not a weakened MOND EFE, so the quoted 10.5&ndash;14.5 km/s interval
-            does not follow from anything currently on the site. Independently, an isolated-deep-MOND check for a
-            10<sup>7</sup>&nbsp;M&#x2609; system gives &#x03C3;&nbsp;=&nbsp;(4GMa&#x2080;/81)<sup>1/4</sup>&nbsp;&asymp;&nbsp;9.4&nbsp;km/s (with the observed a&#x2080; = 1.2&times;10⁻¹⁰; the framework&apos;s cH&#x2080;/2&pi; gives 9.1&nbsp;km/s),
-            radius-independent &mdash; below both quoted intervals, which the EFE (in MOND) can only lower further, not
-            raise. No radius is stated for either interval and MOND&apos;s 40.9&nbsp;km/s upper bound does not
-            reconstruct from the stated mass. The nested-interval, non-discriminating conclusion above still
-            stands independent of this arithmetic; the specific numbers in this card do not and should not be
-            cited.
-          </p>
-        </div>
+        <p id="tdg-withdrawn" style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '1rem' }}>
+          <strong>Tidal dwarf galaxies: no prediction (withdrawn).</strong> An earlier card here gave velocity-dispersion intervals for a
+          10<sup>7</sup>&nbsp;M&#x2609; tidal dwarf. They traced to no mass range or estimator, both sat above the isolated deep-MOND value
+          &#x03C3; = (4GMa&#x2080;/81)<sup>1/4</sup> &asymp; 9.4&nbsp;km/s that an external field can only lower, and the mechanism behind them
+          was retracted. The card is kept on the <Link href="/changelog#from-mond-unification" style={{ color: 'var(--color-accent-blue)' }}>changelog</Link>.
+        </p>
 
         <h2>Sessions and History</h2>
         <p style={{ color: 'var(--color-text-secondary)' }}>
@@ -370,17 +331,7 @@ export default function MondUnification() {
       </section>
 
       <RelatedConcepts currentPath="/mond-unification" />
-      <details id="corrections-log" style={{ margin: '2rem 0', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-        <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim). Dated corrections moved here from the running text on 2026-11-08, verbatim, in page order.</summary>
-        <ul style={{ paddingLeft: '1.1rem' }}>
-          <li>Revised 2026-10-12: this sentence read &ldquo;has not been run&rdquo; after both runs.</li>
-          <li>Corrected 2026-07-22: the 1.08 / &ldquo;~10%&rdquo; previously shown here belongs to H&#x2080; = 70, not the 67.4 stated in this very step.</li>
-          <li>the direction the site&apos;s own f<sub>DM</sub>&nbsp;=&nbsp;1&minus;C identity implies &mdash; corrected 2026-08-04, this previously read &ldquo;C(ρ)&middot;g,&rdquo; the opposite direction</li>
-          <li>rewritten 2026-08-12; this sentence previously ended &ldquo;already in tension with Chae et al. 2020&rdquo;, a claim the research ledger withdrew on 2026-08-05</li>
-          <li>Until 2026-10-21 this sentence called it &ldquo;the one genuinely distinct external-field prediction of this family&rdquo; with no scope.</li>
-          <li>Corrected 2026-11-12: the a&#x2080;(z) paragraph labelled the 2.15 row (1.20&nbsp;&times;&nbsp;E(1), McGaugh&apos;s anchor) &ldquo;cH(z)/2&#x03C0; on the same anchor&rdquo;, which read as the framework&apos;s own number (1.86, ~9.8&#x03C3; on the measurement error).</li>
-        </ul>
-      </details>
+
     </>
   );
 }

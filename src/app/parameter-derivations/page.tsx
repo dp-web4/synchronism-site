@@ -219,7 +219,7 @@ export default function ParameterDerivations() {
               (Milgrom instance) seen on the velocity axis: <em>a knee keyed on local volumetric density must
               fall as V<sup>&minus;2</sup> to track an a&#x2080; acceleration threshold; the framework makes it
               rise as V<sup>+2</sup></em>. Finding: <code>rho-crit-velocity-exponent-mond-requires-minus2.md</code>.
-            
+
               <details style={{ marginTop: '0.5rem' }}>
                 <summary style={{ cursor: 'pointer' }}>History: the 2026-07-02 framing, whose magnitude was withdrawn 2026-08-28 (moved below the verdict 2026-11-30)</summary>
                 <p style={{ margin: '0.4rem 0 0' }}>The audit below catches A&apos;s provenance, but the more decisive failure is the exponent itself.
@@ -897,17 +897,7 @@ export default function ParameterDerivations() {
       </section>
 
       <RelatedConcepts currentPath="/parameter-derivations" />
-      <details id="corrections-log" style={{ margin: '2rem 0', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-        <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim). Dated corrections moved here from the running text on 2026-11-08, verbatim, in page order.</summary>
-        <ul style={{ paddingLeft: '1.1rem' }}>
-          <li>mechanism restated 2026-10-16; this used to say &ldquo;fluctuations stop self-averaging near criticality&rdquo;, which is a different phenomenon</li>
-          <li>Disambiguated 2026-10-14; the sentence used to read &ldquo;MOND&apos;s required V<sup>&minus;2</sup> at ~10&sigma; too&rdquo;, which a simulated-visitor researcher persona read as a 10&sigma; anti-MOND result.</li>
-          <li>until 2026-10-16 this sentence said it did; flagged by a simulated-visitor graduate persona</li>
-          <li>Corrected 2026-10-12: Ciocan&apos;s errors are 95% CIs; earlier &#x03C3;&apos;s divided them as 1&#x03C3;. This sentence read 12&#x03C3; / 4.2&#x03C3; and 2.3&#x03C3; / 0.5&#x03C3;.</li>
-          <li>corrected 2026-10-12: read as 1.0&#x03C3; until today, dividing the 95% CI as 1&#x03C3;</li>
-          <li>the value implicit in the a&#x2080; &#8776; 1.08&times;10<sup>&minus;10</sup> m/s&sup2; this page quoted until 2026-07-22</li>
-        </ul>
-      </details>
+
     </>
   );
 }

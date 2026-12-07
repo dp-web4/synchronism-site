@@ -460,6 +460,13 @@ export const navigationTree: NavigationTree = {
       related: ['/handling-failure', '/falsifiability', '/honest-assessment', '/where-its-useful'],
     },
     {
+      title: 'Changelog',
+      href: '/changelog',
+      desc: 'How the claims changed: dated corrections moved off the reading pages',
+      keywords: ['changelog', 'history', 'corrections', 'revision notes', 'revisions'],
+      related: ['/honest-assessment', '/research-philosophy'],
+    },
+    {
       title: 'Where It\'s Already Useful',
       href: '/where-its-useful',
       desc: 'Zero confirmed physics — but load-bearing as an applied design ontology (Web4, SAGE, hestia, the fleet)',

@@ -91,23 +91,7 @@ export default function ResearchPhilosophy() {
           <Link href="/glossary#label-map" style={{ color: 'var(--color-accent-blue)' }}>Glossary label map</Link>; this page keeps only the
           rationale for having two badge families.
         </p>
-        <details style={{ fontSize: '0.78rem', color: 'var(--color-text-muted)', marginBottom: '1rem' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
-          <strong style={{ color: '#f87171' }}>Single-sourced 2026-08-08 &mdash; this page was a second copy, and
-          it had already drifted.</strong> Until today the chips below carried their own definition text while this
-          same paragraph named Honest Assessment canonical. The copies disagreed: <em>Failed</em> read
-          &ldquo;Prediction tested and wrong. Kept visible as permanent record&rdquo; here and &ldquo;Prediction
-          contradicted by data (with specific error)&rdquo; there &mdash; one badge, two definitions, two pages.
-          The definitions now live in exactly one place; this page keeps only the <em>rationale</em> for having two
-          families, which is what it is for. A visitor documentation persona found the drift as part of a larger
-          finding: the site&apos;s status vocabulary has grown from the 10 badges documented at the time (nine today) to <strong>40+ ad-hoc
-          strings</strong> across five pages, several of them (&ldquo;Empty Intersection,&rdquo; &ldquo;Adjudicable
-          Now,&rdquo; &ldquo;Untestable&rdquo; &mdash; one keystroke from <em>Untested</em>, which means something
-          else) used but nowhere defined. Freezing that vocabulary to a machine-readable list is queued as a
-          maintainer task; this is the first installment.
-          (2026-12-03: the &ldquo;queued&rdquo; registry now exists as the site&apos;s single label registry; the chips below showed only a
-          &ldquo;see canonical legend&rdquo; link until today, when a technical-writer pass found nine names with no definitions.)
-        </details>
+
 
         <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '0.5rem' }}>
           <strong>MRH-relationship tags</strong> (MRH = <em>Markov Relevancy Horizon</em>, the framework&apos;s

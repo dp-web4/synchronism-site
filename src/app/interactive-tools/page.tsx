@@ -126,16 +126,7 @@ export default function InteractiveTools() {
         deliberately to demonstrate a documented failure (a sign inversion, a geometric convergence)
         rather than to teach a working relation. It now sits in its own State slot (called &ldquo;Status&rdquo; until 2026-11-16).
       </p>
-      <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginBottom: '1rem', maxWidth: '60ch' }}>
-        <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
-        Until 2026-09-23 two Kind names were badge names,
-        &ldquo;Reparametrization&rdquo; and &ldquo;Speculative&rdquo;.{' '}
-        Scale unified 2026-07-23; a &ldquo;Conceptual&rdquo; tag previously mixed levels.{' '}
-        <strong>Fixed 2026-09-18:</strong> until that day &ldquo;Artifact Lesson&rdquo; was rendered in the Level slot
-        next to &ldquo;Beginner&rdquo; and &ldquo;Advanced&rdquo;, and two simulated-visitor personas misread it from opposite
-        directions on the same day &mdash; one as a difficulty, one as a vocabulary collision. Three tools that had
-        no level at all now carry one.
-      </details>
+
       <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap', marginBottom: '2rem', fontSize: '0.8rem' }}>
         {Object.entries(statusStyle).map(([key, s]) => (
           <span key={key} style={{ padding: '0.15rem 0.6rem', borderRadius: '9999px', background: s.bg, color: s.color }}>

@@ -73,8 +73,9 @@ export default function CoherenceExplorer() {
       <p style={{ color: 'var(--color-text-secondary)', marginTop: '0.5rem', maxWidth: '60ch' }}>
         <strong>What this toy is for:</strong> seeing the shape of the S-curve and what &#x03B3; does to it. It does
         not model any real material, and the density axis has no units. It opens at &#x03B3; = 1, a middle value picked for display, not a fitted number. <strong>One thing to try first:</strong> drag &#x03B3; up to 2 (the framework&apos;s original guess), then
-        down to 0.5 and watch the S flatten into a gentle ramp. That flattening is what happens when the curve is fitted
-        to galaxies, and at &#x03B3; = &frac12; the ramp has exactly the shape of MOND&apos;s formula (when it is fed acceleration instead of density), which is why the galaxy fit is not a new prediction.
+        down to 0.5 and watch the S slide to the right and widen a little (its midpoint moves about sixfold in density; its rise
+        widens from 1.3 to 1.9 dex). That is what happens when the curve is fitted
+        to galaxies, and at &#x03B3; = &frac12; the curve has exactly the shape of MOND&apos;s formula (when it is fed acceleration instead of density), which is why the galaxy fit is not a new prediction.
       </p>
 
       {/* Badge moved below the intro 2026-11-21 (casual visitor: jargon before touching anything); label in plain words */}
@@ -397,7 +398,7 @@ export default function CoherenceExplorer() {
             for the full sign-inversion accounting.
           </p>
           <p style={{ color: 'var(--color-accent-warm)', fontSize: '0.85rem' }}>
-            <strong>What to notice:</strong> Move &#x03B3; from 2.0 downward and watch the curve flatten.
+            <strong>What to notice:</strong> Move &#x03B3; from 2.0 downward and watch the curve slide right and widen.
             Nothing special happens to the curve at &#x03B3; &#x2248; 1: it is
             not a steepness extremum, and the old label placing chemistry and biology at a &#x03B3; &#x2248; 1 boundary was
             retracted on <a href="/gamma-boundary" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Boundary</a> (chemistry

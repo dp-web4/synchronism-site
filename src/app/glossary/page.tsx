@@ -50,21 +50,8 @@ export default function Glossary() {
         after the Latin alphabet; the nine formal status badges are marked &ldquo;(badge)&rdquo;). Some pages
         highlight terms with a dotted underline; hover them to see these definitions inline. Most pages link here instead.
       </p>
-      <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '2rem' }}>
-        <strong>Status badges</strong> (none of them certifies a result) come in two families.{' '}
-        <em>MRH-relationship</em> badges (Active-MRH, Parallel-Paths, Sidelined, Superseded, Audited-Negative)
-        describe where a claim sits in the research inventory.{' '}
-        <em>Descriptive</em> badges (Untested, Speculative, Reparametrization, Failed) describe the empirical status.
-        Both families are defined below and at the{' '}
-        <Link href="/honest-assessment#validation-badge-definitions" style={{ color: 'var(--color-accent-blue)' }}>
-          canonical reference in Honest Assessment
-        </Link>.
-        Retired labels (Validated, Strongly Supported, MOND-shared) are no longer assigned; their entries stay so old text still reads (the label map below lists them).
-        The label map below separates the four labels that are verdicts from the metadata you can skim.
-      </p>
-
       <div id="start-with-ten" style={{ marginBottom: '1.5rem', fontSize: '0.88rem', color: 'var(--color-text-secondary)', scrollMarginTop: '5rem' }}>
-        <strong>New here? Start with these ten.</strong> One line each; the name links to the full entry. (Definitions printed here 2026-12-01; this box used to be ten links into the long list.)
+        <strong>New here? Start with these ten.</strong> One line each; the name links to the full entry.
         <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.2rem', display: 'flex', flexDirection: 'column', gap: '0.2rem' }}>
           {([
             ['Coherence', 'a score from 0 (parts act independently) to 1 (parts act together). On this site read it as a crowdedness score; it is not the “quantum coherence” of popular science.'],
@@ -85,6 +72,19 @@ export default function Glossary() {
           That is all a newcomer needs. The label tables below are for checking the work; skip them unless a badge puzzles you.
         </p>
       </div>
+
+      <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '2rem' }}>
+        <strong>Status badges</strong> (none of them certifies a result) come in two families.{' '}
+        <em>MRH-relationship</em> badges (Active-MRH, Parallel-Paths, Sidelined, Superseded, Audited-Negative)
+        describe where a claim sits in the research inventory.{' '}
+        <em>Descriptive</em> badges (Untested, Speculative, Reparametrization, Failed) describe the empirical status.
+        Both families are defined below and at the{' '}
+        <Link href="/honest-assessment#validation-badge-definitions" style={{ color: 'var(--color-accent-blue)' }}>
+          canonical reference in Honest Assessment
+        </Link>.
+        Retired labels (Validated, Strongly Supported, MOND-shared) are no longer assigned; their entries stay so old text still reads (the label map below lists them).
+        The label map below separates the four labels that are verdicts from the metadata you can skim.
+      </p>
 
       <LabelMap />
 

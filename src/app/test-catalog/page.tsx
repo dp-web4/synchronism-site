@@ -510,14 +510,7 @@ export default function TestCatalog() {
       </section>
 
       <RelatedConcepts currentPath="/test-catalog" />
-      <details id="corrections-log" style={{ margin: '2rem 0', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-        <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim). Dated corrections moved here from the running text on 2026-11-08, verbatim, in page order.</summary>
-        <ul style={{ paddingLeft: '1.1rem' }}>
-          <li>Until 2026-10-26 this said &ldquo;requires that crossing&rdquo;, narrower than the sign lock&apos;s forbidden region, which also excludes thawing; researcher simulated-visitor persona.</li>
-          <li>explorer, 2026-10-22; until then this sentence said the covariant status was unchecked</li>
-          <li>Until 2026-10-22 this paragraph said only &ldquo;already excluded twice&rdquo;, without saying which reading or which permittivity; researcher simulated-visitor persona.</li>
-        </ul>
-      </details>
+
     </>
   );
 }

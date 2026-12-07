@@ -31,8 +31,8 @@ export interface LearningPath {
 export const learningPaths: LearningPath[] = [
   {
     name: 'Beginner',
-    timeEstimate: '~37 min on the short route (step 5\'s summary box); ~2 h reading every page in full',
-    desc: 'No physics background needed. Plain language, core concepts only. Keep the Glossary open alongside for any word you trip on. Step 5 (Honest Assessment) is the site\'s long audit page — on this path, read its "If you read nothing else" box and stop there; the full read (about 30,000 words, roughly 2 hours) is for when you want the evidence rather than the verdict. (2026-10-08: The Core Idea moved to Intermediate, where its Ising/Hill-function material belongs, and the Galaxy Curve Plotter took its place; the Glossary is now a companion, not the last step.)',
+    timeEstimate: '~37 min on the short route (step 5\'s summary box); 3 hours or more reading every page in full',
+    desc: 'No physics background needed. Plain language, core concepts only. Keep the Glossary open alongside for any word you trip on. Step 5 (Honest Assessment) is the site\'s long audit page — on this path, read its "If you read nothing else" box and stop there; the full read (over 30,000 words, about 2 hours on its own) is for when you want the evidence rather than the verdict.',
     color: '#10b981',
     kind: 'difficulty',
     steps: [
@@ -40,7 +40,7 @@ export const learningPaths: LearningPath[] = [
       { title: 'First Encounter', href: '/first-encounter', time: '~10 min' },
       { title: 'Galaxy Curve Plotter', href: '/galaxy-plotter', time: '~6 min: read the green "three things" box at the top, then pick a galaxy' },
       { title: 'What Synchronism Is Not', href: '/what-synchronism-is-not', time: '~9 min' },
-      { title: 'Honest Assessment', href: '/honest-assessment', anchor: 'if-you-read-nothing-else', time: '~4 min: the "If you read nothing else" box (the stop on this path); full page about 30,000 words, about 2 hours, optional' },
+      { title: 'Honest Assessment', href: '/honest-assessment', anchor: 'if-you-read-nothing-else', time: '~4 min: the "If you read nothing else" box (the stop on this path); full page over 30,000 words, about 2 hours, optional' },
     ],
   },
   {
@@ -58,7 +58,6 @@ export const learningPaths: LearningPath[] = [
       { title: 'The γ ≈ 1 Band (boundary reading retracted)', href: '/gamma-boundary' },
       { title: 'The Hard Problem: A Proposed Reframing', href: '/hard-problem' },
       { title: 'How We Handle Failure', href: '/handling-failure' },
-      { title: 'Decisive Tests (none currently running)', href: '/top-5-tests' },
     ],
   },
   {

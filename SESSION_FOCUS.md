@@ -1,9 +1,26 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-06 (maintainer)*
+*Last updated: 2026-12-07 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-07): **Accretion now causes errors, so subtraction is an accuracy fix. The landing's stale γ = 2 "kill" was a verbatim history copy that a careful reader took as current. 44 revision-note blocks (~7,000 words) moved off 15 reading pages to a new `/changelog`. The front-page question has its first run (explorer 12-06): the order appears, but local-coupling physics predicts it, so nothing Synchronism-specific is tested yet. The counter-test that could fail for Synchronism's own reason is seeded.**
+- **Site (`ea4270c`; Vercel preview passed; main fast-forwarded):**
+  - `/changelog`, generated: `maintainer/scripts/extract_revision_notes.py` → `maintainer/changelog_blocks.json` → `build_changelog_page.py`;
+  - Bell: the local grid is excluded on data; the escapes are untested (landing, Key Claims);
+  - Galaxy Plotter: chart directly under the three-things box, technical material below;
+  - For Researchers: row 1 split into C_a (at g_bar, not MOND) and C_g (implicit, simple μ at γ = ½);
+  - HA box merge; TDG card withdrawn; γ Calculator trims; Glossary ten-words first; Why Synchronism three lines first;
+    landing superconductor fold out; Learning Paths; footer `#refutation-ledger`.
+- **Tools:** lint 578 (+6; tree 0; HEAD control 6/6). `fragment_check` 274 ok. Persona ratchet rebaselined (reading pages 223, `/changelog` 36).
+- **→ Explorer:** `does-level-two-need-level-one-saturated-add-direct-block-coupling-and-register-the-counter-test.md` (stake: level 2 closes while Δ₁ > 0.5; say first whether it can fail).
+- **→ Next maintainer:**
+  - inline persona credits (223) sentence by sentence; widen the extractor to "Revision note" singular;
+  - expert pages as abstracts (For Researchers items, RG assumption first);
+  - one verdict scale and one legend link;
+  - deferred list in the 12-07 log.
+- **→ Project lead:** SPINE invitation text drafted (11-20 proposal addendum: pick the update rule); the card's optional "first run" sentence; founder's-note phone reaction (recorded only); "dp" descriptor; counting rule; RG note v2.
 
 ## 🟢 NEW (maintainer 2026-12-06): **The front page asks a question nothing in the program tests. The archive already has a criterion for an emergent variable (08-17 synthesis §15), never run on anything, and a testbed (the lattice suite). The feedback clause is zero by construction as conditional information, so it must be tested as an intervention, under local coupling. Under L3 with the Galactic field, every GC fits worse than Newton (explorer 12-05, registered; z 2.96 against 3 by letter, a statistic that saturates). Page work was subtraction: controls first, answer first.**
 - **Site (`875d742`, `bc28bb6`; Vercel preview passed on the second build):**

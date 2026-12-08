@@ -2,8 +2,7 @@
 
 import Link from 'next/link';
 import ValidationBadge from '@/components/ValidationBadge';
-import { Fragment } from 'react';
-import { BADGES, BADGE_FAMILIES, OPERATIONAL_STATES, LIFECYCLE_VERBS, RETIRED_LABELS } from '@/lib/statusLabels';
+import { BADGES } from '@/lib/statusLabels';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import PathNav from '@/components/PathNav';
 import RelatedConcepts from '@/components/RelatedConcepts';
@@ -70,11 +69,7 @@ export default function TestCatalog() {
         refutation):</strong> TEST-04a. <strong>Reparametrization:</strong> TEST-08. <strong>Withdrawn:</strong> TEST-04.
         The rest have not been run, or cannot be run as stated (details on each tier page).
       </p>
-      <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.35rem' }}>
-        <summary style={{ cursor: 'pointer' }}>Revision note</summary>
-        This page used to carry a page-level badge reading &ldquo;Untested &mdash; 26 tests&rdquo;. A single Untested verdict
-        misdescribed a page that reports executed Failed results, so it was replaced by the count summary above.
-      </details>
+      
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         <div style={{
@@ -86,25 +81,17 @@ export default function TestCatalog() {
           fontSize: '0.8rem',
           color: 'var(--color-text-muted)',
         }}>
-          <strong style={{ color: 'var(--color-text-secondary)' }}>Status Badge Guide — MRH-relationship</strong>{' '}({BADGE_FAMILIES.mrh.gloss}):{' '}
-          {BADGES.filter((x) => x.family === 'mrh').map((x, i, arr) => (
-            <Fragment key={x.name}><span style={{ color: x.color }}>■ {x.name}</span> — {x.oneLiner}{i < arr.length - 1 ? ' | ' : '. '}</Fragment>
-          ))}
-          <strong style={{ color: 'var(--color-text-secondary)' }}>Descriptive:</strong>{' '}
-          {BADGES.filter((x) => x.family === 'descriptive').map((x, i, arr) => (
-            <Fragment key={x.name}><span style={{ color: x.color }}>■ {x.name}</span> — {x.oneLiner}{i < arr.length - 1 ? ' | ' : '. '}</Fragment>
-          ))}
-          <strong style={{ color: 'var(--color-text-secondary)' }}>Operational states (not badges):</strong>{' '}
-          {OPERATIONAL_STATES.join(' | ')} &mdash; what a test <em>can</em> do or what happened to it.{' '}
-          <strong style={{ color: 'var(--color-text-secondary)' }}>Lifecycle verbs (not badges):</strong>{' '}
-          {LIFECYCLE_VERBS.join(' | ')} &mdash; the provenance of a row.
-          Both lists are complete and rendered from one source (Tier 1&apos;s card legend draws from both lists, from the same file); neither is a verdict on the claim. Retired, no longer
-          assigned: {RETIRED_LABELS.map(r => r.name).join(', ')}.{' '}
-          <Link href="/glossary#test-card-states" style={{ color: 'var(--color-text-muted)' }}>Values that appear in a card&apos;s State slot, one line each →</Link>{' '}
-          <Link href="/glossary" style={{ color: 'var(--color-text-muted)' }}>Definitions (Glossary) →</Link>{' '}
-          <Link href="/honest-assessment#validation-badge-definitions" style={{ color: 'var(--color-text-muted)' }}>
-            Canonical definitions (Honest Assessment) →
-          </Link>
+          {/* 2026-12-08: was one ~400-word paragraph listing badges, operational states, lifecycle verbs and retired labels
+              (technical-writer visitor). Readers need the nine badges; the rest is one link away. */}
+          <strong style={{ color: 'var(--color-text-secondary)' }}>The nine status badges</strong>
+          <ul style={{ margin: '0.35rem 0 0.35rem', paddingLeft: '1.1rem' }}>
+            {BADGES.filter((x) => x.family === 'mrh' || x.family === 'descriptive').map((x) => (
+              <li key={x.name}><span style={{ color: x.color }}>■ {x.name}</span> — {x.oneLiner}</li>
+            ))}
+          </ul>
+          Cards also show a <em>state</em> (what the test can still do), which is not a verdict.{' '}
+          <Link href="/glossary#test-card-states" style={{ color: 'var(--color-accent-blue)' }}>States, one line each →</Link>{' '}
+          <Link href="/honest-assessment#validation-badge-definitions" style={{ color: 'var(--color-accent-blue)' }}>Full badge definitions →</Link>
         </div>
         <div style={{
           background: 'rgba(239, 68, 68, 0.07)',
@@ -165,14 +152,7 @@ export default function TestCatalog() {
           <Link href="/tier-1-existing" style={{ color: '#f59e0b' }}>
             See Tier 1 for per-test verdicts →
           </Link>
-          <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.5rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note</summary>
-            This box once said &ldquo;0 discriminate&rdquo;, which was false: TEST-09 and TEST-10 discriminated and
-            selected MOND. It later said &ldquo;0 could select Synchronism&rdquo;, which was also false for those two
-            tests. The current wording (&ldquo;0 selected; 2 discriminated, both selected MOND&rdquo;) replaced both.
-            Until 2026-09-22 it also said &ldquo;none still unrun can&rdquo; without the qualifier &ldquo;select the
-            framework as postulated&rdquo;; TEST-26 (outside the 24) can select the mean-density dark-energy reading.
-          </details>
+          
         </div>
         <div style={{
           background: 'rgba(239, 68, 68, 0.07)',
@@ -253,11 +233,7 @@ export default function TestCatalog() {
           </p>
           <ul style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', margin: '0 0 0.5rem', paddingLeft: '1.25rem' }}>
             <li><strong>RAR transition shape</strong> (2807 SPARC points, 2026-05-21): γ=2 compander at ΔBIC=+184 by point with Υ frozen, +46 with each law&apos;s own Υ (ΔBIC: difference in Bayesian Information Criterion; positive disfavours the first model): disfavoured at about 2σ; free-γ=0.49=MOND — <span style={{ color: '#ef4444' }}>FAILED (γ=2); collapses to MOND at fitted γ (curve-equivalence only — the field equation is postulated in the archive, not derived, and the version stated there is eliminated a priori — corrected 2026-08-09 from &ldquo;no action, no Lagrangian, no dynamics&rdquo;). Galaxy tests that selected Synchronism over MOND: 0 (2 discriminated, TEST-09 and TEST-10, and both selected MOND).</span>{' '}
-              <details style={{ display: 'inline', color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>
-                <summary style={{ cursor: 'pointer', display: 'inline' }}>Revision note</summary>{' '}
-                This line used to end &ldquo;Net discriminating galaxy tests vs MOND: 0&rdquo;, which read as the retracted
-                &ldquo;0 discriminate&rdquo; claim.
-              </details></li>
+              </li>
             <li><strong>Galaxy rotation</strong> (14,610 galaxies run: 175 SPARC + 14,435 ALFALFA-SDSS after the quality cut; 14,760 = 175 + 14,585 before it &mdash; the site quotes the sample actually run): qualitative curve match — <span style={{ color: '#f59e0b' }}>MOND reparametrization</span>, not novel</li>
             <li><strong>TEST-03 TFR scatter</strong>: <span style={{ color: '#f59e0b' }}>NEVER RUN AS REGISTERED</span> — the R&sup2; = 0.14 figure previously reported here was a metric conflation (morphology statistic on N &asymp; 171, not the registered test on N = 14,585; corrected 2026-07-09). The environment claim was later executed 2026-07-14 (research repo): r&sup2; = 0.0001, ~900&times; under the kill bar (r&sup2; &lt; 0.09) and ~1,400&times; under the framework&apos;s &gt;20% claim (r = 0.012) — <span style={{ color: '#ef4444' }}>environment prediction REFUTED by execution</span>. <strong>But not as registered</strong> (declared 2026-07-27): that run used N = 141 SPARC galaxies vs Cosmicflows-4 ambient density, not the registered N = 14,585 ALFALFA-SDSS cluster/field/void classification — different dataset, different proxy, ~100&times; smaller sample. It is designated <strong>TEST-03s</strong> and the registered TEST-03 remains unrun and runnable. Read the census as <strong>3 registered kills + 1 substituted-protocol kill</strong>, not 4 identical ones</li>
             <li><strong>DESI fσ₈ (TEST-04a)</strong>: <span style={{ color: '#f59e0b' }}>UNDERPOWERED AS REGISTERED; not counted as a refutation, not Failed &mdash; ~0.9σ on the registered fσ₈(z=0.51) against a 3σ bar; the 2.4σ disfavor is on σ₈, a GR-conditioned statistic; post-hoc either way</span> <span style={{ color: 'var(--color-text-muted)' }}>(prediction 0.418 sits ~1.5σ from the DESI DR1 LRG1 value 0.516 +0.057/−0.066; the registered fσ₈(z=0.51) &gt; 0.46 threshold is crossed on the point estimate but only by ~0.9σ, short of the &gt;3σ it was registered to deliver; that &gt;3σ presumed σ &asymp; 0.014, and DR1 delivers ~0.066, 4.7&times; larger; corrected 2026-07-14, restated in this three-number form 2026-09-15, numbers corrected 2026-10-10 when the 1.16 ± 0.13 ratio used since May turned out to be Table 9&apos;s QSO row; the widely-quoted 2.4σ disfavor is on σ₈, a GR-conditioned statistic that cannot falsify modified growth; DESI&apos;s own MG analysis gives μ₀ within 1σ of zero. Not counted in the refutation census. DR2 both-outcome pre-commitment registered 2026-07-17 — the program&apos;s first prospective registration; as adopted, its kill branch fires with under 1% probability if &Lambda;CDM is true, found 2026-09-21, and re-registering gates on the project lead)</span></li>

@@ -66,7 +66,7 @@ export default function ParameterDerivations() {
               enters, so a correlation of +1 is automatic. With one free global knee, &#x03B3; and &#x03C1;<sub>c</sub> are separately identified on the
               same discs (correlation +0.89, explorer 2026-11-02), and at the archive&apos;s 0.028&middot;V<sup>0.5</sup> 45 of 122 SPARC galaxies have points
               above the knee. Read &ldquo;neither is identifiable&rdquo; as a property of the slipped calibration; the scan at 0.028&middot;V<sup>0.5</sup> has not
-              been run (untested, not refuted; a graduate simulated-visitor persona). Finding: <code>explorer/findings/the-parameter-ledger-is-unfalsifiable-and-the-knee-is-misplaced-by-25000x.md</code>.
+              been run (untested, not refuted). Finding: <code>explorer/findings/the-parameter-ledger-is-unfalsifiable-and-the-knee-is-misplaced-by-25000x.md</code>.
             </p>
             <p style={{ color: 'var(--color-text-secondary)' }}>
               The 1/&#x221A;N<sub>corr</sub> scaling borrows from central-limit-theorem (CLT) statistics.
@@ -163,7 +163,7 @@ export default function ParameterDerivations() {
               field-equation solver) was described as swapping <em>only</em> the function. It changed three things at once: the
               function, the knee (0.32 a₀, where the γ&nbsp;=&nbsp;&frac12; identity needs 0.5 a₀), and the <em>form</em> of the
               floor (MOND&apos;s &micro; was clipped, max(&micro;, 0.089); the compander used 0.089 + 0.911·tanh(&hellip;), which
-              removes boost at every radius). Two simulated-visitor personas objected on 2026-09-16 that at γ&nbsp;=&nbsp;&frac12; the swap
+              removes boost at every radius). At γ&nbsp;=&nbsp;&frac12; the swap
               is a factor-2 rescaling of a₀ and cannot lose 2×. The maintainer pre-registered controls (committed before running)
               and re-ran the same solver:
               <br />&nbsp;&nbsp;R0 MOND &micro;, clip floor: <strong>51.45</strong> (reproduces the source) &middot; R1 compander at
@@ -189,7 +189,7 @@ export default function ParameterDerivations() {
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>Sessions #53, #66 — decisive test run 2026-06-07; badge split 2026-09-05</p>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', background: 'rgba(239,68,68,0.07)', border: '1px solid rgba(239,68,68,0.3)', borderRadius: '0.375rem', padding: '0.5rem 0.75rem' }}>
               <strong style={{ color: '#f87171' }}>Lead with the large error, not the small one (explorer 2026-09-03).</strong>{' '}
-              The &ldquo;600&times;&rdquo; below is a ratio of two coefficients in different units (M<sub>&#x2609;</sub> pc<sup>&minus;3</sup> (km/s)<sup>&minus;2</sup> for the V&sup2; law, (km/s)<sup>&minus;&frac12;</sup> for V<sup>0.5</sup>). It changes by 10<sup>4.5</sup> if km/s becomes m/s, and it equals (8 kpc / 0.315 kpc)&sup2;, the two length scales squared. <strong>Compared as densities at the same V</strong>, the Jeans formula (&#x03B2;<sub>J</sub> = 1, R&#x2080; = 8 kpc: 4.6&times;10<sup>&minus;5</sup>&middot;V&sup2;) and the archive&apos;s 0.028&middot;V<sup>0.5</sup> <strong>cross at V &asymp; 72 km/s</strong>; the Jeans value is 0.27&times; the archive&apos;s at 30 km/s, 3.0&times; at 150 and 8.5&times; at 300. The 600&times; is real only against the units-hybrid 0.029&middot;V&sup2;, which no fit uses (a graduate simulated-visitor persona, 2026-11-24; recomputed). The decisive number is the exponent: the measured knee has no velocity exponent (&minus;0.16 &plusmn; 0.19). The rest of this box is about the units-hybrid law. <strong>Under the archive&apos;s stated law 0.028&middot;V<sup>0.5</sup></strong> the knee is
+              The &ldquo;600&times;&rdquo; below is a ratio of two coefficients in different units (M<sub>&#x2609;</sub> pc<sup>&minus;3</sup> (km/s)<sup>&minus;2</sup> for the V&sup2; law, (km/s)<sup>&minus;&frac12;</sup> for V<sup>0.5</sup>). It changes by 10<sup>4.5</sup> if km/s becomes m/s, and it equals (8 kpc / 0.315 kpc)&sup2;, the two length scales squared. <strong>Compared as densities at the same V</strong>, the Jeans formula (&#x03B2;<sub>J</sub> = 1, R&#x2080; = 8 kpc: 4.6&times;10<sup>&minus;5</sup>&middot;V&sup2;) and the archive&apos;s 0.028&middot;V<sup>0.5</sup> <strong>cross at V &asymp; 72 km/s</strong>; the Jeans value is 0.27&times; the archive&apos;s at 30 km/s, 3.0&times; at 150 and 8.5&times; at 300. The 600&times; is real only against the units-hybrid 0.029&middot;V&sup2;, which no fit uses (recomputed). The decisive number is the exponent: the measured knee has no velocity exponent (&minus;0.16 &plusmn; 0.19). The rest of this box is about the units-hybrid law. <strong>Under the archive&apos;s stated law 0.028&middot;V<sup>0.5</sup></strong> the knee is
               0.34 M<sub>&#x2609;</sub>/pc&sup3; at V = 150 km/s, about 13&times; the SPARC median midplane density, and the bright centres of three
               plotter discs cross it (corrected 2026-11-20; until then this lead used only the number below). Pure density arithmetic, no fit, at the
               units-hybrid A = 0.029 that this item calls a slip further down: it puts
@@ -198,7 +198,7 @@ export default function ParameterDerivations() {
               &mdash; the knee sits <strong>2.5&times;10<sup>4</sup></strong> above every density the data sample. (Refracted Gravity, whose
               field equation this sector coincides with, puts its knee within 1.8&times; of the data.) <strong>Units, which this
               card never stated:</strong> A is in M<sub>&#x2609;</sub> pc<sup>&minus;3</sup> (km/s)<sup>&minus;2</sup>; the &ldquo;600&times;&rdquo;
-              reproduces only in those units (a simulated-visitor grad-student persona recomputed 635&times;). <strong>Why the
+              reproduces only in those units (recomputed: 635&times;). <strong>Why the
               normalization row is unrunnable, not merely negative:</strong> the hybrid&apos;s 600&times; is repairable for free with
               N<sub>corr</sub> = 6.7&times;10<sup>6</sup>, inside the 1&ndash;10<sup>7</sup> range the{' '}
               <Link href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Calculator</Link> admits &mdash;
@@ -255,7 +255,7 @@ export default function ParameterDerivations() {
                 <strong> The 644× is not a unit conversion — and it was already decomposed, on 2026-06-07.</strong>{' '}
                 A depends only on the <em>product</em> β<sub>J</sub>·R₀, and <code>Session687</code> §1.2 records
                 Session 66&apos;s own factorization β<sub>J</sub> = 4.5, R₀ = 0.07 kpc — product 0.315 kpc, within
-                0.8% of the &ldquo;317 pc&rdquo; that setting β<sub>J</sub> = 1 produces. (Holding R₀ = 8 kpc fixed, A &prop; β<sub>J</sub><sup>&minus;2</sup> would need β<sub>J</sub> &asymp; 0.04 to reach 0.029; Session 66 moved R₀ instead, and only the product enters A. Added 2026-10-13 after a simulated-visitor graduate persona, reading the formula with R₀ = 8 kpc, could not reproduce 4.5.) The R₀ = 0.07 half of that
+                0.8% of the &ldquo;317 pc&rdquo; that setting β<sub>J</sub> = 1 produces. (Holding R₀ = 8 kpc fixed, A &prop; β<sub>J</sub><sup>&minus;2</sup> would need β<sub>J</sub> &asymp; 0.04 to reach 0.029; Session 66 moved R₀ instead, and only the product enters A.) The R₀ = 0.07 half of that
                 decomposition is stated in item 1 <em>directly above</em>. The residual questions are therefore
                 (a) why β<sub>J</sub> = 4.5 when <Link href="/critical-density" style={{ color: 'var(--color-accent-blue)' }}>Critical Density</Link>&apos;s
                 own calibration gives 1.1 ± 0.2 (read here until 2026-12-01 as a 17-sigma gap) and (b) why this site&apos;s rendering carries a 4π that Session 53&apos;s does not (12.57 of the 635). <strong>Both are now answered</strong> (explorer 2026-11-30, archive script read and re-run; the two lines checked in the file by the maintainer 2026-12-01). β<sub>J</sub> = 4.5 is a hard-coded print string in <code>simulations/session53_rho_crit_derivation.py</code> (line 505), three lines after the same run computes and prints α = 1.1 ± 0.2 (line 502; circular in any case, since α is computed from A). No physics is in tension: one number is computed and the other is typed. Session 66&apos;s 12× &ldquo;A gap&rdquo; (0.028 / 0.00234 = 11.95) is that substitution: (4.5/1.07)²·(0.07/0.088)² = 11.2 of it. And the 4π is what lets the typed 4.5 and the rounded 0.07 reproduce 0.0294. This is the third archive constant that turned out to be prose (after R₀ = 8 kpc and the 644× &ldquo;unit conversion&rdquo;).
@@ -299,8 +299,7 @@ export default function ParameterDerivations() {
             </p>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', background: 'rgba(239,68,68,0.07)', border: '1px solid rgba(239,68,68,0.3)', borderRadius: '0.375rem', padding: '0.5rem 0.75rem' }}>
               <strong style={{ color: '#f87171' }}>The tightest constraint on this knee is the solar
-              neighbourhood, and until 2026-09-18 this page did not mention it.</strong> A researcher visitor
-              persona noted that the canonical &#x03C1;<sub>crit</sub> page &mdash; the one that tabulates every
+              neighbourhood, and until 2026-09-18 this page did not mention it.</strong> The canonical &#x03C1;<sub>crit</sub> page &mdash; the one that tabulates every
               sector&apos;s knee &mdash; named neither the Oort limit nor the local stellar density, while the
               single sharpest zero-cost exclusion on the site sat inside a card marked &ldquo;unrun&rdquo;. The
               exclusion, propagated here from{' '}
@@ -341,8 +340,7 @@ export default function ParameterDerivations() {
               (<a href="https://github.com/dp-web4/synchronism-site/blob/main/explorer/findings/shared-scale-rho-lambda-a0-the-level-is-free-and-the-slope-is-the-bet.md" style={{ color: 'var(--color-accent-blue)' }}>explorer, 2026-10-14</a>).
               The testable part is the slope of a&#x2080;(z), not the level.
               Milgrom&apos;s observed: 1.20&times;10<sup>&minus;10</sup> m/s&sup2; &mdash; the formula sits
-              13% below it. <strong>H&#x2080; bookkeeping corrected 2026-07-22</strong> (caught by a visitor
-              physics persona): this card previously quoted a&#x2080; &#x2248; 1.08&times;10<sup>&minus;10</sup>{' '}
+              13% below it. <strong>H&#x2080; bookkeeping corrected 2026-07-22</strong>: this card previously quoted a&#x2080; &#x2248; 1.08&times;10<sup>&minus;10</sup>{' '}
               (&ldquo;within 10%&rdquo;), which is the H&#x2080; = 70 value &mdash; algebraically incompatible
               with item 5&apos;s &#x03A3;&#x2080; = 119 at H&#x2080; = 67.4, since &#x03A3;&#x2080; = a&#x2080;/(2&#x03C0;G)
               exactly (one number, not two). At the site-standard H&#x2080; = 67.4: a&#x2080; = 1.04&times;10<sup>&minus;10</sup>{' '}
@@ -412,8 +410,7 @@ export default function ParameterDerivations() {
               slope (table after this one), and the anchor does not enter the slope.</em> Ciocan&apos;s z~1 value is
               2.38 (+0.12/&minus;0.10), a 95% CI (1&#x03C3; &asymp; 0.06). <strong>Which z?</strong> The paper&apos;s 2.38 is one fit to the whole
               sample, 0.33 &lt; z &lt; 1.44, labelled &ldquo;z &sim; 1&rdquo;, with no median z given; its own line, a&#x2080;(z) = 1.00 + 1.59z, reaches 2.38 at
-              z &asymp; 0.87, where E = 1.66 rather than E(1) = 1.79. The table gives both (a simulated-visitor graduate persona raised it 2026-11-28;
-              checked against the paper and recomputed, <code>maintainer/scripts/ciocan_a0_effective_z_rows.py</code>). Neither verdict moves:
+              z &asymp; 0.87, where E = 1.66 rather than E(1) = 1.79. The table gives both (checked against the paper and recomputed, <code>maintainer/scripts/ciocan_a0_effective_z_rows.py</code>). Neither verdict moves:
             </p>
             <div style={{ overflowX: 'auto', margin: '0.5rem 0' }}>
               <table style={{ fontSize: '0.8rem', color: 'var(--color-text-secondary)', borderCollapse: 'collapse' }}>
@@ -428,7 +425,7 @@ export default function ParameterDerivations() {
                 <tbody>
                   <tr><td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>Ciocan&apos;s own fitted intercept</td><td style={{ padding: '0.25rem 0.75rem' }}>1.00 &plusmn; 0.02 (1&#x03C3;) = &plusmn; 0.04 (95%)</td><td style={{ padding: '0.25rem 0.75rem' }}>1.79</td><td style={{ padding: '0.25rem 0' }}>~9.4&#x03C3; low (z &asymp; 0.87: ~11.9&#x03C3;)</td></tr>
                   <tr><td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>framework&apos;s own, cH&#x2080;/2&#x03C0;</td><td style={{ padding: '0.25rem 0.75rem' }}>1.04 &plusmn; 0.008 (from H&#x2080; = 67.4 &plusmn; 0.5; without it the row would read ~10.2&#x03C3;)</td><td style={{ padding: '0.25rem 0.75rem' }}>1.86</td><td style={{ padding: '0.25rem 0' }}>~9.8&#x03C3; low (z &asymp; 0.87: ~12.5&#x03C3;)</td></tr>
-                  <tr><td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>McGaugh+2016 SPARC (canonical)</td><td style={{ padding: '0.25rem 0.75rem' }}>1.20 &plusmn; 0.26</td><td style={{ padding: '0.25rem 0.75rem' }}>2.15</td><td style={{ padding: '0.25rem 0', color: '#38bdf8' }}>+0.5&#x03C3; &mdash; CONSISTENT (z &asymp; 0.87: +0.9&#x03C3;)</td></tr>
+                  <tr><td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>McGaugh+2016 SPARC (canonical)</td><td style={{ padding: '0.25rem 0.75rem' }}>1.20 &plusmn; 0.24 (&plusmn;0.02 random, &plusmn;0.24 systematic, in quadrature)</td><td style={{ padding: '0.25rem 0.75rem' }}>2.15</td><td style={{ padding: '0.25rem 0', color: '#38bdf8' }}>+0.5&#x03C3; &mdash; CONSISTENT (z &asymp; 0.87: +1.0&#x03C3;)</td></tr>
                   <tr><td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>V&#x103;r&#x103;&#x15F;teanu+2025 MIGHTEE-HI</td><td style={{ padding: '0.25rem 0.75rem' }}>1.69 &plusmn; 0.13 (at z &asymp; 0.08)</td><td style={{ padding: '0.25rem 0.75rem' }}>2.91 (= 1.69 &times; E(1)/E(0.08))</td><td style={{ padding: '0.25rem 0', color: '#38bdf8' }}>&minus;2.3&#x03C3; &mdash; branch (A) HIGH (z &asymp; 0.87: &minus;1.4&#x03C3;)</td></tr>
                 </tbody>
               </table>
@@ -444,7 +441,7 @@ export default function ParameterDerivations() {
               1&#x03C3;. That was true of the sentences below; it was not true of this table, which the explorer&apos;s script had
               already computed with 1&#x03C3; = 0.051 (low side) / 0.061 (high side). The 10-12 edit doubled the first two rows to
               &ldquo;~19&#x03C3;&rdquo; and &ldquo;~18&#x03C3;&rdquo;, converting twice; restored 2026-10-19 to 9.4&#x03C3; (anchor &plusmn;0.02
-              carried) and 9.8&#x03C3;, after a simulated-visitor graduate persona recomputed them. The rows&apos; branch (A) column
+              carried) and 9.8&#x03C3;. The rows&apos; branch (A) column
               de-evolves each anchor from its own sample redshift before multiplying by E(1) = 1.79, which is why the
               MIGHTEE-HI row reads 2.91, not 1.69 &times; 1.79 = 3.03. The anchor-carried rows (+0.5&#x03C3;, &minus;2.3&#x03C3;)
               barely move. The signal/systematic sentence is a level statement; on the slope, below, the limit is
@@ -504,12 +501,11 @@ export default function ParameterDerivations() {
               cH&#x2080; &#8776; c&sup2;(&#x039B;/3)<sup>1/2</sup> &mdash; the site has cited only the H&#x2080; half. The
               &#x039B; half predicts <em>zero</em> epoch evolution, since &#x039B; is constant, and fares worse
               against Ciocan than branch (A): at the Milgrom-local normalization, a constant a&#x2080; = 1.20
-              against the observed 2.38 (+0.12/&minus;0.10, 95% CI) is <strong>4.4&#x03C3;</strong> away carrying the anchor&apos;s
-              &plusmn;0.26, the same convention the table above uses for branch (A), against branch (A)&apos;s 0.5&#x03C3; (its ~4&#x03C3; is the measurement-only figure). That is the comparison
+              against the observed 2.38 (+0.12/&minus;0.10, 95% CI) is <strong>4.8&#x03C3;</strong> away carrying the anchor&apos;s
+              &plusmn;0.24, the same convention the table above uses for branch (A), against branch (A)&apos;s 0.5&#x03C3; (its ~4&#x03C3; is the measurement-only figure). That is the comparison
               to read, because the anchor spread is what made the level &ldquo;untestable&rdquo; for branch (A), and it cannot be dropped for one side only.
               (Until 2026-11-22 this sentence led with &ldquo;roughly 23&#x03C3;&rdquo;, 21&#x03C3; and 19.7&#x03C3; on the measurement error alone, the paper&apos;s
-              own figure being 19&#x03C3;; on that convention branch (A) sits at 0.5&#x03C3;. A graduate-student simulated-visitor persona pointed out that
-              the level was treated as a statistic for one side and not the other.) Like for like, the evolving a&#x2080; is the closer of the
+              own figure being 19&#x03C3;; on that convention branch (A) sits at 0.5&#x03C3;. That treated the level as a statistic for one side and not the other.) Like for like, the evolving a&#x2080; is the closer of the
               two on this sample (stated plainly 2026-10-10, with the RC100 counter-sample on Relation to MOND), and the
               level-free slope says the same thing without an anchor: constant a&#x2080; is n = 0, excluded by
               Ciocan&apos;s bins at 5&#x03C3;. If the paper&apos;s global slope (n = 1.15) holds, an a&#x2080; evolving
@@ -551,8 +547,7 @@ export default function ParameterDerivations() {
             </div>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>Session #89</p>
             <p style={{ color: 'var(--color-text-secondary)' }}>
-              <strong>Arithmetic corrected 2026-07-09</strong> (independently caught by two visitor
-              personas the same day): using the a&#x2080; &#x2248; 1.08&times;10<sup>&minus;10</sup> m/s&sup2; item 4
+              <strong>Arithmetic corrected 2026-07-09</strong>: using the a&#x2080; &#x2248; 1.08&times;10<sup>&minus;10</sup> m/s&sup2; item 4
               quoted at the time (the H&#x2080; = 70 value; corrected to 1.04 at H&#x2080; = 67.4 on 2026-07-22,
               since &#x03A3;&#x2080; = a&#x2080;/(2&#x03C0;G) algebraically), &#x03A3;&#x2080; &#x2248; 123.3 M&#x2609;/pc&sup2;
               &mdash; a 4% miss at the site-standard H&#x2080; = 67.4 (119.0 vs Freeman&apos;s observed 124 M&#x2609;/pc&sup2;, Freeman 1970; the often-quoted &ldquo;0.5% match&rdquo; needs H&#x2080; &asymp; 70, and the target itself is uncertain by ~2&times; through M/L, so no percentage is meaningful),
@@ -575,13 +570,11 @@ export default function ParameterDerivations() {
               The comparison to Freeman&apos;s 124 is itself convention-laden: that figure is a B-band central surface
               brightness converted with an assumed mass-to-light ratio &Upsilon;, so a different band or &Upsilon; moves it (see
               the caveat below). With the a&#x2080;/G normalization the same comparison would be off by 2&#x03C0;.
-              (Definition note added 2026-10-06, graduate-physics simulated-visitor persona.)
               Re-badged from &ldquo;Validated&rdquo; (2026-04-28): a tight numeric match is not sufficient to claim
               derivation of what is, in origin, an observational law.
             </p>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginTop: '0.5rem' }}>
-              <strong>H&#x2080; inconsistency RESOLVED (2026-07-17</strong>, root cause identified by a visitor
-              physics persona 2026-07-17): the 119-vs-123.3 split across pages was exactly an undisclosed
+              <strong>H&#x2080; inconsistency RESOLVED (2026-07-17):</strong> the 119-vs-123.3 split across pages was exactly an undisclosed
               Hubble-constant switch &mdash; &#x03A3;&#x2080; = cH&#x2080;/(4&#x03C0;&sup2;G) gives 119.0 M&#x2609;/pc&sup2;
               at H&#x2080; = 67.4 km/s/Mpc (Planck 2018) and 123.6 at H&#x2080; = 70. <strong>Site standard is
               now H&#x2080; = 67.4 km/s/Mpc</strong> (matching /freemans-law and Honest Assessment), giving
@@ -604,8 +597,7 @@ export default function ParameterDerivations() {
               result</em> (the observation that disc galaxies cluster near the MOND transition surface density).
               So this row re-derives &#x03A3;<sub>M</sub> and rediscovers Milgrom&apos;s explanation of Freeman&apos;s
               law &mdash; same demotion, correct lineage. The a&#x2080; row above already credits
-              McCulloch/Verlinde/Smolin for exactly this reason; the same standard now applies one row down. Caught
-              by a visitor physics persona, 2026-08-08.
+              McCulloch/Verlinde/Smolin for exactly this reason; the same standard now applies one row down.
             </p>
           </div>
 
@@ -620,8 +612,7 @@ export default function ParameterDerivations() {
               the factor 3 is <em>fitted</em>, not derived, and the archive&apos;s &ldquo;97% accuracy&rdquo; was quoted against
               a comparison set the session does not state &mdash; so the 3% is a one-parameter fit&apos;s residual, not a
               validation of anything. <em style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>(Label
-              rewritten 2026-09-06: it still carried the word &ldquo;Validated&rdquo; inside a parenthetical, and a
-              graduate-physics persona read it as current.)</em>
+              rewritten 2026-09-06: it still carried the word &ldquo;Validated&rdquo; inside a parenthetical.)</em>
             </p>
           </div>
 
@@ -702,7 +693,6 @@ export default function ParameterDerivations() {
               the argument of C is the disease. See{' '}
               <Link href="/honest-assessment#gc-fork" style={{ color: '#f59e0b' }}>Honest Assessment</Link> for the table.
             </p>
-            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>Added 2026-07-28 &mdash; flagged missing from this page by a simulated-visitor persona (grad student + researcher)</p>
             <p style={{ color: 'var(--color-text-secondary)' }}>
               <a href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</a> calls
               the bounded acceleration boost B &#8804; 1/&#x03A9;<sub>m</sub> &#8776; 3.17 the framework&apos;s
@@ -844,7 +834,7 @@ export default function ParameterDerivations() {
               <em>velocity</em> is bounded by V<sub>flat</sub> but the boost B = 1 + (V<sub>flat</sub>&middot;C/v<sub>b</sub>)&sup2; is unbounded as v<sub>b</sub> &rarr; 0 in the
               outskirts. The 3.17 cap exists only in floored division, C<sub>f</sub> = &Omega;<sub>m</sub> + (1&minus;&Omega;<sub>m</sub>)C; quadrature&apos;s failure is
               circularity (V<sub>flat</sub> in, V<sub>flat</sub> out), not a ceiling. (Corrected 2026-11-20: until then this sentence said the ceiling is consistent only with
-              quadrature, &ldquo;where the extra term is bounded by V<sub>flat</sub> irrespective of C&rdquo;; a graduate simulated-visitor persona showed the ratio is unbounded
+              quadrature, &ldquo;where the extra term is bounded by V<sub>flat</sub> irrespective of C&rdquo;; the ratio is unbounded
               there.) No physical density floor rescues the unfloored division
               reading: capping B at 3.17 there requires ρ &#8805; 0.177 ρ<sub>crit</sub>, a floor
               10²&ndash;10⁴× the densest point of the model disk. See the C-convention note on{' '}

@@ -148,12 +148,7 @@ export default function DarkMatter() {
             derives the proposed amplitude, and that amplitude is 600&times; smaller than the environment-dependent
             BAO shifts standard cosmology already measures.</li>
         </ul>
-        <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginBottom: '1rem' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision note</summary>
-          This paragraph used to say &ldquo;This is testable: Synchronism makes different predictions than particle dark
-          matter for wide binary stars, RAR scatter, and BAO modulation.&rdquo; That was stale: one of the three had been
-          refuted, one withdrawn, and the third depends on a knee the framework never fixed.
-        </details>
+        
 
         <div id="screening" className="card" style={{ scrollMarginTop: '5rem', borderLeft: '3px solid var(--color-accent-blue)', marginBottom: '1.5rem' }}>
           <h3 style={{ marginTop: 0 }}>Relation to screened modified gravity, and the vacuum-chamber question</h3>

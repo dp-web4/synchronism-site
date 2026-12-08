@@ -21,7 +21,7 @@ export default function WhySynchronism() {
           <ul style={{ margin: 0, paddingLeft: '1.25rem', color: 'var(--color-text-secondary)', fontSize: '0.95rem' }}>
             <li>The proposal: one equation for how &ldquo;crowding&rdquo; makes the parts of a system act as one, from atoms to galaxies.</li>
             <li>It was tested against real data, mostly galaxies. Where it could be told apart from existing physics, it lost: 0 confirmed predictions, 6 refutations (<Link href="/honest-assessment#count-rule" style={{ color: 'var(--color-accent-blue)' }}>how we count</Link>).</li>
-            <li>What remains open is the question on the front page: how does coherence enable emergence across scales? One toy test has run (an oscillator lattice, 2026-12-06): small groups locked together before larger groups did, as proposed, but ordinary physics predicts the same order, so nothing specific to this project has been tested yet. This site shows the whole attempt, failures included.</li>
+            <li>What remains open is the question on the front page: how does coherence enable emergence across scales? Two small computer tests have run so far, and ordinary physics predicts what both found, so nothing specific to this project has been tested yet (<Link href="/for-researchers#front-page-question" style={{ color: 'var(--color-accent-blue)' }}>what they found</Link>). This site shows the whole attempt, failures included.</li>
           </ul>
           <p style={{ margin: '0.75rem 0 0 0', fontSize: '0.9rem', color: 'var(--color-text-secondary)' }}>
             <strong>Why does matching an existing theory count as losing?</strong> Where the equation fits galaxies, it turns into

@@ -71,9 +71,11 @@ export default function Changelog() {{
       <section className="section content-width">
         <p>
           Each page on this site shows its current claim. This page keeps how the claims got there: the dated corrections
-          and earlier wordings that used to sit in collapsed &ldquo;Revision notes&rdquo; boxes on the pages themselves. They
-          were moved here unedited on 2026-12-07. Each note links back to where it sat. Nothing here is the current claim;
-          where a note and a page differ, the page is current. The complete history is in the{' '}
+          and earlier wordings that used to sit in collapsed &ldquo;Revision note&rdquo; boxes on the pages themselves. Those
+          boxes were moved here unedited on 2026-12-07 and 2026-12-08. Shorter dated remarks inside running text
+          (&ldquo;corrected 2026-…&rdquo;) are still on some pages and are being moved as they are found. Each note links back
+          to where it sat. Nothing here is the current claim; where a note and a page differ, the page is current. The
+          complete history is in the{{' '}}
           <a href="https://github.com/dp-web4/synchronism-site/commits/main" style={{{{ color: 'var(--color-accent-blue)' }}}}>site&apos;s git log</a>.
         </p>
         <ul>

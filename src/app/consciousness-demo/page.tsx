@@ -167,13 +167,7 @@ export default function ConsciousnessDemo() {
             the site refuting itself with false algebra. Over-refuting costs the same credibility as overclaiming.
             Raised by a simulated-visitor researcher persona, 2026-09-07.
           </p>
-          <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0.35rem 0 0' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note</summary>
-            This sentence used to call C = 0.50 &ldquo;the one value in [0,1) that is dynamically distinguished&rdquo;,
-            without naming the measure. That is true only for sensitivity to log-density. A researcher visitor
-            checked C* = 1/(2&#x03B3;u*) (0.500 at &#x03B3; = &frac12;, 0.498 at 0.489, 0.60 at 2) and noted the
-            linear-&#x03C1; maximum is at C = 0.
-          </details>
+          
           <p style={{ margin: '0.75rem 0 0 0' }}>
             <strong style={{ color: '#f59e0b' }}>Sharper (added 2026-08-08): the scatter is not just
             uninformative &mdash; it is too small to be honest.</strong> If the 7 approaches really were

@@ -168,11 +168,7 @@ export default function MeasurementWithoutObservers() {
           enough. It does <em>not</em> by itself select which outcome occurs; irreversibility is decoherence, and
           (table above) decoherence does not give definite outcomes.
         </p>
-        <details style={{ color: 'var(--color-text-muted)', fontSize: '0.82rem' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision note (2026-10-19)</summary>
-          This paragraph said irreversibility &ldquo;is why measurements produce definite outcomes&rdquo;, contradicting
-          the comparison table two sections up.
-        </details>
+        
 
         <div style={{ marginTop: '1.5rem', padding: '0.75rem 1rem', background: 'rgba(239,68,68,0.07)', borderRadius: '6px', borderLeft: '3px solid #ef4444' }}>
           <h3 style={{ color: '#ef4444', marginTop: 0, fontSize: '0.95rem' }}>Open Gap: The Born Rule</h3>

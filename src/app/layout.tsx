@@ -28,8 +28,10 @@ export default function RootLayout({
       <body>
         <header className="navbar">
           <Link href="/" className="nav-logo">Synchronism</Link>
+          {/* Search sits outside the link row so the row can scroll sideways on a phone
+              without clipping the search dropdown. */}
+          <div className="nav-search"><SiteSearch /></div>
           <nav className="nav-links" aria-label="Main navigation">
-            <SiteSearch />
             <Link
               href="/why-synchronism"
               style={{ color: 'var(--color-accent-blue)', textDecoration: 'none', fontSize: '0.9rem', fontWeight: 600 }}

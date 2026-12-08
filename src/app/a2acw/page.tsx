@@ -342,24 +342,7 @@ export default function A2ACW() {
             synthetic curves, not the rows; the premise that the properties are monotonic in Z is false across the periodic table. Corrected 2026-10-31.)</li>
         </ul>
 
-        <details style={{ marginBottom: '1.5rem', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision note: what this section said before 2026-09-17</summary>
-          <p>
-            Until 2026-09-17 this page gave an older version of the result. It said:
-          </p>
-          <ul>
-            <li>&ldquo;6 externally-audited claims&rdquo; and &ldquo;all 6 tested claims demoted on human audit&rdquo;. The audits were by LLM agents.</li>
-            <li>&ldquo;Sensitivity 6/6 … combined three-axis protocol&rdquo;. That figure is circular, because the ground truth came from the audit class being evaluated.</li>
-            <li>&ldquo;Specificity 0/6&rdquo;, with &ldquo;enlarging this set cannot move J off zero&rdquo;. Under the steelmanned rule J = 1.0.</li>
-            <li>&ldquo;This is a citable null result about the limits of in-distribution AI self-play for science.&rdquo; It is not citable as a null.</li>
-            <li>The 2026-05-18 temporal-asymmetry &ldquo;0/6&rdquo; card was shown as a run. It was a desk counterfactual.</li>
-          </ul>
-          <p>
-            The protocol-page header called the result a &ldquo;program-level null result with retrospective controls (N=6)&rdquo;.
-            For Researchers had carried the corrected state since 2026-09-15. A researcher simulated-visitor persona found this page still
-            stating the superseded version.
-          </p>
-        </details>
+        
 
         <div style={{ marginTop: '2rem' }}>
           <Link href="/autonomous-research" className="btn-primary">

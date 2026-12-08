@@ -71,11 +71,9 @@ export default function CoherenceExplorer() {
       <Breadcrumbs currentPath="/coherence-explorer" />
       <h1>Coherence Explorer</h1>
       <p style={{ color: 'var(--color-text-secondary)', marginTop: '0.5rem', maxWidth: '60ch' }}>
-        <strong>What this toy is for:</strong> seeing the shape of the S-curve and what &#x03B3; does to it. It does
-        not model any real material, and the density axis has no units. It opens at &#x03B3; = 1, a middle value picked for display, not a fitted number. <strong>One thing to try first:</strong> drag &#x03B3; up to 2 (the framework&apos;s original guess), then
-        down to 0.5 and watch the S slide to the right and widen a little (its midpoint moves about sixfold in density; its rise
-        widens from 1.3 to 1.9 dex). That is what happens when the curve is fitted
-        to galaxies, and at &#x03B3; = &frac12; the curve has exactly the shape of MOND&apos;s formula (when it is fed acceleration instead of density), which is why the galaxy fit is not a new prediction.
+        <strong>What this toy is for:</strong> seeing the S-curve and what &#x03B3; does to it. It models no real material, and the
+        density axis has no units. <strong>Try this:</strong> drag &#x03B3; from 2 (the framework&apos;s original guess) down to 0.5 and watch
+        the S slide to the right and widen a little.
       </p>
 
       {/* Badge moved below the intro 2026-11-21 (casual visitor: jargon before touching anything); label in plain words */}
@@ -141,12 +139,11 @@ export default function CoherenceExplorer() {
 
         {/* Orientation line above the sliders (visitor 2026-09-23: beginners met the γ default with no frame). */}
         <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '1rem' }}>
-          <strong>Before you drag:</strong> &#x03B3; is a shape dial. Drag it and watch the S change; that is all this toy shows.
-          No setting here is one the framework predicts. The buttons are values the site discusses; what each one was fitted to is in the
-          note below the sliders. All the &#x03B3; values in use, with their variables: <Link href="/glossary#which-c-which-gamma" style={{ color: 'var(--color-accent-blue)' }}>Which C? Which &#x03B3;?</Link>
+          &#x03B3; is a shape dial, and no setting here is one the framework predicts. The buttons are values the site discusses; what each
+          was fitted to is in the note below the sliders. All the &#x03B3; values in use: <Link href="/glossary#which-c-which-gamma" style={{ color: 'var(--color-accent-blue)' }}>Which C? Which &#x03B3;?</Link>
         </p>
 
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', marginBottom: '1.5rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1rem', marginBottom: '1.5rem' }}>
           <div className="card">
             <label style={{ display: 'block', marginBottom: '0.5rem', fontSize: '0.9rem' }}>
               <strong>&#x03B3;, how wide the switch is</strong> = <span style={{ fontFamily: 'monospace', color: 'var(--color-accent-violet)' }}>{gamma < 0.1 ? gamma.toFixed(3) : gamma.toFixed(2)}</span>
@@ -221,10 +218,7 @@ export default function CoherenceExplorer() {
               <Link href="/coherence-function" style={{ color: 'var(--color-accent-blue)' }}>The Coherence Function</Link>{' '}
               (density-keyed loses at &#x0394;BIC +2843).
             </p>
-            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.72rem', margin: '0.2rem 0 0 0.5rem' }}>
-              <summary style={{ cursor: 'pointer' }}>Revision note</summary>
-              The caption above led with &ldquo;fails the Cassini Solar-System bound at ~18&#x03C3;&rdquo;; it then led with the published 8.7&#x03C3; as &ldquo;the figure to quote&rdquo;, saying the in-house number was larger only because 2,807 points were treated as independent. Until 2026-11-27 it also credited the 8.7&#x03C3; to &#x03B3; &#x2248; 0.49 directly; DHF tested MOND&apos;s functions, and the in-house spread is an M/L-prior effect (researcher simulated-visitor persona, 2026-11-27). This box wrote the acceleration-keyed branch as x = g<sub>bar</sub>/a<sub>0</sub>; the SPARC fit that gives &#x03B3; &#x2248; 0.49 keys on g<sub>obs</sub> implicitly (explicit g<sub>bar</sub> keying is the floored TEST-09/10 form).
-            </details>
+            
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.75rem', marginTop: '0.35rem', borderLeft: '2px solid rgba(139,92,246,0.6)', paddingLeft: '0.5rem' }}>
               <strong style={{ color: '#a78bfa' }}>What &#x03B3; = &frac12; shows:
               MOND.</strong> Set &#x03B3; = 1/2 exactly and the compander collapses algebraically to
@@ -373,10 +367,7 @@ export default function CoherenceExplorer() {
           </p>
           <div style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginBottom: '0.5rem', padding: '0.5rem 0.75rem', background: 'rgba(239,68,68,0.06)', borderRadius: '0.375rem', borderLeft: '2px solid rgba(239,68,68,0.4)' }}>
             <strong>&#x26A0; Terminology note for physicists:</strong> &ldquo;Coherence&rdquo; here means <em>density-driven collective ordering</em> (C&nbsp;&#x2248;&nbsp;0 = sparse/independent; C&nbsp;&#x2248;&nbsp;1 = dense/collective). It is a <em>different quantity</em> from <strong>quantum phase coherence</strong> as used in condensed-matter physics (off-diagonal long-range order), not its opposite: the two axes are orthogonal. Macroscopic quantum states show why &mdash; BEC/BCS condensates are simultaneously quantum-coherent <em>and</em> collective. That this equation nonetheless places them at low C (their large N<sub>corr</sub> flattens the curve through &#x03B3; = 2/&#x221A;N<sub>corr</sub>) is a property of that audited-negative, sign-inverted &#x03B3; map, not a sign that the two quantities run against each other.
-            <details style={{ marginTop: '0.35rem' }}>
-              <summary style={{ cursor: 'pointer' }}>Revision note</summary>
-              This note previously called site coherence &ldquo;<em>anti-correlated</em> with quantum phase coherence&rdquo; and, two sentences later, &ldquo;orthogonal&rdquo;; this note and the paragraph above it also labelled C&nbsp;&#x2248;&nbsp;0 &ldquo;quantum-like&rdquo; and C&nbsp;&#x2248;&nbsp;1 &ldquo;classical-like.&rdquo; Only &ldquo;orthogonal&rdquo; is defensible (condensates are both quantum-coherent and collective), so the anti-correlation wording and the quantum/classical labels were removed.
-            </details>
+            
           </div>
           <p style={{ color: 'var(--color-text-secondary)', marginBottom: '0.5rem' }}>
             <strong>&#x03B3;</strong> = 2/&#x221A;N<sub>corr</sub> was proposed as the transition sharpness. What it actually sets is the

@@ -98,16 +98,7 @@ export default function EquationWalkthrough() {
               <tr><td style={{ padding: '0.2rem 0.5rem 0.2rem 0', fontFamily: 'monospace', color: 'var(--color-accent-violet)', whiteSpace: 'nowrap' }}>tanh</td><td>Hyperbolic tangent — an S-shaped saturation function mapping any real number to (−1, +1); with this equation&apos;s argument (always ≥ 0) the output C stays in [0, 1). Like a dimmer switch: input near 0 → output near 0; input very large → output near 1.</td></tr>
             </tbody>
           </table>
-          <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.4rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note</summary>
-            This legend used to define &#x03C1; as &ldquo;Presence &mdash; the density of compatible elements within the
-            system&apos;s relevancy boundary&rdquo;, which disagreed with Step 1 directly below it. It also called
-            &#x03C1;<sub>crit</sub> &ldquo;a characteristic scale parameter&rdquo;. Both rows now use the definitions from
-            Step 1 and the Glossary. Step 1 itself: until 2026-10-04 it said &ldquo;every executed test&rdquo; is density-keyed; until
-            2026-11-30 it said a number density of particles stood in for &#x03C1; in the chemistry fits (the curated rows use T/&#x03B8;<sub>D</sub> and
-            13.6&nbsp;eV / ionization energy); until 2026-12-03 it called the input &ldquo;the same starting point everywhere&rdquo;.
-            These notes moved out of the step text on 2026-12-04.
-          </details>
+          
         </div>
 
         {/* Progress bar */}

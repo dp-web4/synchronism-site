@@ -479,10 +479,17 @@ export default function GalaxyPlotter() {
               <text x={pad.left + 30} y={pad.top + (showQuad ? 94 : 79)} fill="#f59e0b" fontSize="10" opacity="0.9">NOT the theory — illustration stand-in: hand-drawn to show what a working boost would look like</text>
             </>}
           </svg>
+          {/* The SVG legend is ~5 px tall on a phone (visitor 2026-12-08); this key is ordinary text. */}
+          <p style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', margin: '0.4rem 0 0' }}>
+            <span style={{ color: '#38bdf8' }}>&#9679; dots: measured</span>{' \u00B7 '}
+            <span style={{ color: '#8b5cf6' }}>violet: this framework&apos;s equation (failed)</span>{' \u00B7 '}
+            <span style={{ color: '#22c55e' }}>green dashed: MOND</span>{' \u00B7 '}
+            <span style={{ color: '#9ca3af' }}>gray dashed: Newton, visible matter only</span>
+          </p>
           <p style={{ fontSize: '0.78rem', color: 'var(--color-text-muted)', margin: '0.4rem 0 0' }}>
             {calib === 'archive'
-              ? <>The violet line is Newton&apos;s shape boosted by at most &times;{Math.sqrt(1/0.315).toFixed(2)} in speed (= &radic;{(1/0.315).toFixed(2)}, the floored boost in gravity). On this galaxy it is about &times;{(1 / Math.sqrt(0.315 + 0.685 * maxC)).toFixed(2)} where the disc is densest, rising toward &times;{Math.sqrt(1/0.315).toFixed(2)} where it thins out{maxC >= 0.5 ? ' (near the gray line at the centre)' : ' (this disc is too faint for the switch to turn on, so it is boosted everywhere)'}.</>
-              : <>The violet line is Newton&apos;s shape &times;{Math.sqrt(1/0.315).toFixed(2)} in speed at every radius (= &radic;{(1/0.315).toFixed(2)}, the floored boost in gravity): under this units-hybrid setting C never leaves its floor.</>}
+              ? <>The violet line is Newton&apos;s shape boosted by at most &times;{Math.sqrt(1/0.315).toFixed(2)} in speed (= &radic;{(1/0.315).toFixed(2)}, the floored boost in gravity). On this galaxy it is about &times;{(1 / Math.sqrt(0.315 + 0.685 * maxC)).toFixed(2)} where the disc is densest, rising toward &times;{Math.sqrt(1/0.315).toFixed(2)} where it thins out{maxC >= 0.5 ? ' (near the gray line at the centre)' : ' (this disc is too faint for the switch to turn the boost off anywhere, so it is boosted everywhere)'}.</>
+              : <>The violet line is Newton&apos;s shape &times;{Math.sqrt(1/0.315).toFixed(2)} in speed at every radius (= &radic;{(1/0.315).toFixed(2)}, the floored boost in gravity): under this units-hybrid setting C never leaves its floor.</>}{' '}
             The technical definition of each curve (division vs quadrature reading, the &#x03A9;<sub>m</sub> floor, max C<sub>&#x03C1;</sub> on this disk = {maxC.toFixed(3)},
             the simple-&#x03BD; MOND function and its BTFR mass) is in the &ldquo;Reading this plot&rdquo; list and the formula box on this page.
           </p>
@@ -719,12 +726,6 @@ export default function GalaxyPlotter() {
           <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)', fontSize: '0.9rem', marginBottom: '0.5rem' }}>
             For physicists: the calibration, the two wirings, parsimony and the full audit trail (beginners can skip this)
           </summary>
-          <p style={{ fontSize: '0.78rem', color: 'var(--color-text-muted)' }}>
-            Revision note: until 2026-09-15 the paragraph above said &ldquo;all three fit the observations&rdquo; and described
-            the violet curve as refitting &#x03C1;<sub>crit</sub>; the chart shows neither. On 2026-10-20 the technical notes
-            below were folded into this block after a casual simulated-visitor persona found Beginner Path step 3 showed
-            &ldquo;the expert&apos;s notebook&rdquo;.
-          </p>
         <div style={{ background: 'rgba(239,68,68,0.07)', border: '1px solid rgba(239,68,68,0.35)', borderRadius: '0.375rem', padding: '0.75rem 1rem', marginBottom: '1rem', fontSize: '0.88rem', color: 'var(--color-text-secondary)' }}>
           <strong style={{ color: '#f87171' }}>Read &ldquo;real&rdquo; on this page as &ldquo;as published&rdquo; &mdash;
           the violet curve is the framework&apos;s equation at a calibration this site argues against on three separate
@@ -899,12 +900,7 @@ export default function GalaxyPlotter() {
             Run through{' '}
             <Link href="/tier-1-existing#TEST-25" style={{ color: 'var(--color-accent-blue)' }}>TEST-25</Link>&apos;s own instrument,
             MOND&apos;s RAR fit fails Cassini at 13.3&sigma; and the framework&apos;s compander at 13.8&sigma; (fiducial M/L, footing calibrated against the published analyses, 2026-11-28). Published: 8.7&sigma; (Desmond, Hees &amp; Famaey 2024, against the 2014 Cassini value) and 3&ndash;15&sigma; (Park et al. 2026, arXiv:2602.17884, against the DE440 value). The +15&sigma; to +21&sigma; figures printed here until 2026-12-01 came from an in-house likelihood with M/L pinned and no distance or inclination freedom; they are superseded.
-            <details style={{ marginTop: '0.35rem' }}>
-              <summary style={{ cursor: 'pointer' }}>Revision note</summary>
-              This note used to call McGaugh&apos;s exponential-return function &ldquo;Cassini-safe&rdquo; and say only the simple
-              function fails. That reasoning used the high-acceleration tail at Saturn, but Cassini constrains the quadrupole
-              set in the transition region. A simulated-visitor persona (graduate physics) caught it. The exclusion of McGaugh&apos;s function was first found in a pre-registered run (the numbers above are from the later calibration): <code>maintainer/scripts/cassini_q2_mond_interpolating_functions.py</code>.
-            </details>
+            
           </div>
         </div>
 
@@ -982,13 +978,7 @@ export default function GalaxyPlotter() {
             built from V<sub>flat</sub>. Every curve built on it (violet, dashed violet, green) inherits it, so the green MOND line is now a real
             prediction with one global constant, and the violet line boosts real baryons rather than a BTFR disc. The toy
             exponential disc survives only as the density profile fed to C<sub>&#x03C1;</sub> (its own problem; see the V<sub>flat</sub> box).
-            <details style={{ marginTop: '0.3rem' }}>
-              <summary style={{ cursor: 'pointer' }}>Revision note</summary>
-              Until 2026-11-10 the gray curve was a toy exponential disc whose whole mass came from the BTFR, M<sub>b</sub> = 47&middot;V<sub>flat</sub>&#x2074;, with no gas component, so on the gas-dominated default galaxy the &ldquo;visible matter&rdquo; line was MOND&apos;s own mass&ndash;velocity relation fed in as the baryons (a leading-edge reader, 2026-11-10; the fix had been &ldquo;queued&rdquo; on this page). Before that, until 2026-10-29, the gray curve used spherical enclosed mass, &radic;(G&middot;M(&lt;r)/r). That ran 14&ndash;16% low
-              between 2 and 3 R<sub>d</sub> (0.542 against 0.622 &radic;(GM/R<sub>d</sub>) at 2.2 R<sub>d</sub>), so the
-              visual gap near the peak was exaggerated; the two agree to under 3% beyond 10 R<sub>d</sub>, where the
-              discrepancy lives. An expert reader flagged it on 2026-07-17 and a graduate-physics reader again on 2026-10-29.
-            </details>
+            
           </div>
         </div>
 
@@ -1044,13 +1034,7 @@ export default function GalaxyPlotter() {
             are compared like for like. MOND does not fit every galaxy here exactly: on DDO 154 at the default &Upsilon;<sub>disk</sub> = 0.5 it runs 2&ndash;8&nbsp;km/s above every point (about 15% on average; &chi;&sup2; &asymp; 1,080 on SPARC&apos;s errors), and 2&ndash;4&nbsp;km/s at 0.2, since the galaxy is mostly gas. Published MOND fits that let distance and inclination float within their errors do better; this page holds both fixed (recomputed from this page&apos;s arrays 2026-11-25; no specific published fit checked). The stand-in the framework needed to look like MOND is what the site labels a <em>reparametrization</em>; the
             density-keyed equation, given the same inputs, stops at its ceiling where the dots keep rising.
           </p>
-          <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0.3rem 0 0' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note (history; not the current setup)</summary>
-            Until 2026-11-10 the green curve ran on a mass fixed by the baryonic Tully&ndash;Fisher relation, M<sub>b</sub> = 47&middot;V<sub>flat</sub>&#x2074;,
-            with no gas component, so part of its agreement with V<sub>flat</sub> was built in and it levelled off at (47/62.8)<sup>&frac14;</sup> &asymp; 0.93 V<sub>flat</sub>{' '}
-            (circularity disclosed 2026-10-08 after a researcher visitor checked it). The wiring changed on 2026-11-10 but this paragraph kept describing
-            the old one until 2026-11-22, when a graduate-student simulated-visitor persona compared it with the deployed code.
-          </details>
+          
         </div>
 
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>

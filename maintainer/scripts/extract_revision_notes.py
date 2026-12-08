@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Move collapsed "Revision notes" <details> blocks from site pages into /changelog.
+"""Move collapsed "Revision note(s)" <details> blocks from site pages into /changelog.
 
 Usage:
   extract_revision_notes.py list FILE...         # per file: blocks, words, nearest anchor
+  extract_revision_notes.py list ALL             # every src/app page except /changelog
   extract_revision_notes.py cut  FILE...         # cut the blocks, append them to maintainer/changelog_blocks.json (then run build_changelog_page.py)
 
 Why (maintainer 2026-12-07): all four visitor personas on 2026-12-07 named in-page revision history as the main
@@ -22,7 +23,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 STORE = ROOT / 'maintainer' / 'changelog_blocks.json'
 OPEN = re.compile(r'<details\b')
 CLOSE = re.compile(r'</details>')
-SUMMARY = re.compile(r'<summary[^>]*>\s*Revision notes')
+SUMMARY = re.compile(r'<summary[^>]*>\s*Revision notes?\b')
 
 
 def find_blocks(text):
@@ -46,7 +47,10 @@ def find_blocks(text):
                 if depth == 0:
                     end = pos
                     break
-        if end is not None:
+        # A block that is the body of a JSX conditional (`{x && (<details>…)}`) renders data, not text in the
+        # page; cutting it would leave `{x && ()}`. Those are handled at the data source, not here.
+        conditional = re.search(r'&&\s*\(\s*$', text[:start]) is not None
+        if end is not None and not conditional:
             blocks.append((start, end))
     out = []
     for s, e in sorted(blocks):
@@ -67,7 +71,11 @@ def nearest_anchor(text, pos):
 
 
 def main():
-    mode, files = sys.argv[1], [pathlib.Path(f) for f in sys.argv[2:]]
+    mode, args = sys.argv[1], sys.argv[2:]
+    if args == ['ALL']:  # every page except the changelog itself (the shell gate refuses $(...) globs)
+        files = sorted(p for p in (ROOT / 'src' / 'app').rglob('page.tsx') if 'changelog' not in p.parts)
+    else:
+        files = [pathlib.Path(f) for f in args]
     store = json.loads(STORE.read_text()) if STORE.exists() else []
     for path in files:
         text = path.read_text(encoding='utf-8')

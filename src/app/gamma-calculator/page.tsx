@@ -277,13 +277,7 @@ export default function GammaCalculator() {
               flipped map needs N<sub>corr</sub> = (0.489/2)&sup2; &#x2248; 0.06 to give the SPARC &#x03B3; = 0.489. That is
               less than one correlated unit, which no count of correlated units can reach. And &#x03B3; = 8.25 is not sharp either: its 10&ndash;90% width is 1.2 dex (dex = a factor of 10, so about a factor of 16 in density), against 1.17 dex at any larger &#x03B3;.
           </p>
-          <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.5rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note</summary>
-            This block was added 2026-07-27 as a fourth numbered caveat, headed &ldquo;Four caveats&rdquo;, and began
-            &ldquo;Until today this page never applied its map&hellip;&rdquo;. It is a finding about the framework&apos;s
-            parameters rather than a caveat on using the tool, so it now stands on its own. Its last sentence said the flip
-            &ldquo;moves &#x03B3; by a factor ~8&rdquo;. The factor is N<sub>corr</sub> = 17.
-          </details>
+          
         </div>
 
         <div className="card" style={{ marginBottom: '1.5rem', borderLeft: '3px solid var(--color-accent-blue)' }}>

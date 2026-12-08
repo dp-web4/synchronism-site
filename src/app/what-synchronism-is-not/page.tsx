@@ -7,7 +7,7 @@ import RelatedConcepts from '@/components/RelatedConcepts';
 import type { ReactNode } from 'react';
 
 // `plain`: one plain-language first line per card, for the Beginner Path reader; `reality` is the detail.
-const notItems: { claim: string; plain: ReactNode; reality: ReactNode; note?: ReactNode }[] = [
+const notItems: { claim: string; plain: ReactNode; reality: ReactNode }[] = [
   {
     claim: 'A Theory of Everything',
     plain: 'It does not replace today\'s theories of particles or gravity; it offers a different picture of what might sit underneath them.',
@@ -32,7 +32,6 @@ const notItems: { claim: string; plain: ReactNode; reality: ReactNode; note?: Re
     claim: 'A replacement for ΛCDM or MOND',
     plain: 'The two leading explanations of galaxy and cosmic data (ΛCDM: invisible dark matter plus a cosmological constant; MOND: gravity gets slightly stronger than Newton predicts where it is very weak) are not displaced; where this framework matches data, it mostly restates them.',
     reality: 'MOND has 40 years of empirical success. ΛCDM explains the CMB, Bullet Cluster, and large-scale structure. Session #616 (sessions are the numbered research sessions in the Synchronism research archive, github.com/dp-web4/Synchronism) confirmed Synchronism\'s cosmological tracks are reparametrizations of known physics — same mechanics, different notation. Of the claims meant to be new, environment-dependent RAR scatter has been run and refuted (r² = 0.0001 against a registered effect of more than 20%). Density-dependent wide binaries depend on a density knee the framework never fixed: at its published calibration the density law is already excluded in the solar neighbourhood.',
-    note: 'This card used to end: "The genuinely new claims (environment-dependent RAR scatter, density-dependent wide binaries) are untested." The 2026-07-14 environment run refuted the first. The second turned out to depend on the knee.',
   },
   {
     claim: 'Journal-reviewed science',
@@ -74,7 +73,6 @@ const notItems: { claim: string; plain: ReactNode; reality: ReactNode; note?: Re
         Claims).
       </>
     ),
-    note: 'This card used to say "Site-wide audit total: 6 reparametrizations (4 quantum + Born rule + entity criterion)", a different list from the Honest Assessment scoreboard\'s 5, which does not include the entity criterion (Honest Assessment badges that criterion Reparametrization in its own card). It also said the wide-binary and resynchronization predictions "have not been tested", without noting that the first depends on an unfixed knee and the second is dynamical decoupling as stated.',
   },
   {
     claim: 'Only notation (though where it fits data, it is)',
@@ -85,7 +83,6 @@ const notItems: { claim: string; plain: ReactNode; reality: ReactNode; note?: Re
     claim: 'A Lorentz-invariant theory',
     plain: 'Its universal clock would naturally break a basic rule of relativity by far more than existing experiments allow. In plain words: Lorentz invariance is the rule that the laws of physics look the same to every observer moving at a steady speed. A single universal clock ("absolute time") picks out one special observer, which breaks that rule, and the simplest version of the framework breaks it by an amount existing experiments already rule out. That applies to the minimal framework at its natural value: it is a gap the framework would need a mechanism to close (other absolute-time theories have proposed such mechanisms; this one has none yet), not a refutation of the whole idea. What it does and does not kill: it excludes any version of the universal clock whose preferred frame shows up in ordinary matter at its natural, unsuppressed size, which is exactly what the precision lab tests (light in resonant cavities, spinning atomic nuclei) look for. A version with a suppression mechanism would survive, but none is exhibited here; a version where the clock is simply unobservable survives only by making no prediction there. It does not touch the galaxy results, and it leaves a separate test (whether light of different energies travels at slightly different speeds) unaffected (details on Honest Assessment).',
     reality: 'A discrete absolute-time substrate singles out a preferred frame, and a preferred frame leaks into the matter sector: the one-loop estimate (Collins, Perez, Sudarsky, Urrutia & Vucetich 2004, PRL 93, 191301 — that reference is the argument) gives Lorentz-violating coefficients c_μν ~ α/π ≈ 2×10⁻³, against cavity bounds ≲10⁻¹⁸ and comagnetometer bounds ≲10⁻²⁹–10⁻³⁰. That is a gap of 15 to 27 orders of magnitude. In other words: the absolute-time reading, as written, is already excluded by existing precision experiments unless something suppresses the effect, and nothing in the framework does yet. It is excluded at face value by experiments that already exist — no new instrument required. Custodial / protection mechanisms that would suppress the leak exist in the literature, but NONE is exhibited anywhere in this framework, so the gap is unaddressed rather than answered. One precision, in the framework\'s favour and stated because it is true: the scheme-independence of that one-loop estimate is itself disputed in the literature, so this is a NATURALNESS problem, not a theorem — an unprotected preferred frame is wildly unnatural, which is a different and weaker claim than "mathematically impossible." It is still the largest single number standing against the ontology, and it is larger than anything in the galaxy sector. Status in the prediction ledger: the minimal framework is refuted at its natural value (conditional on its unspecified interactions); for Synchronism specifically this is an open custodial-mechanism gap, not a decisive refutation. The escape that works for other absolute-time theories (a hierarchy of scales, shown for Hořava–Lifshitz gravity) is obstructed here by the framework\'s single-substrate assumption, so the mechanism is owed, not supplied.',
-    note: 'Card added 2026-09-10: this page, whose job is listing what the framework is not, was missing its single largest fine-tuning problem, which a reader had to find on /honest-assessment instead.',
   },
   {
     claim: 'Only philosophy (though its consciousness sector is untested)',
@@ -173,12 +170,6 @@ export default function WhatSynchronismIsNot() {
                   <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
                     {item.reality}
                   </p>
-                  {item.note && (
-                    <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.35rem' }}>
-                      <summary style={{ cursor: 'pointer' }}>Revision note</summary>
-                      {item.note}
-                    </details>
-                  )}
                 </div>
               </div>
             </div>
@@ -206,13 +197,7 @@ export default function WhatSynchronismIsNot() {
             at a knee nothing else in the framework uses; at the published calibration the density law is already
             excluded in the solar neighbourhood (<Link href="/tier-1-existing#TEST-02" style={{ color: 'var(--color-accent-blue)' }}>Tier 1 TEST-02</Link>).
           </p>
-          <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.5rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note</summary>
-            This box used to read &ldquo;6 reparametrizations, 0 galaxy-scale discriminators vs MOND&rdquo; and
-            &ldquo;amplitude is ~80× below reach&rdquo;. The reparametrization count now matches the Honest Assessment
-            scoreboard. &ldquo;0 discriminators&rdquo; read as the retracted claim that no test separated the two models,
-            and the ~80× figure holds only at one choice of knee.
-          </details>
+          
         </div>
 
         <div className="card card-highlight" style={{ marginBottom: '1.5rem' }}>
@@ -228,8 +213,8 @@ export default function WhatSynchronismIsNot() {
               No component of this triple-conditional stack is currently resolved. The self-consistency loop gap (C(ρ) has no fixed-point equation) is the deepest structural question.</li>
             <li>A <strong>demonstration of radical honesty</strong>: failures documented, reparametrizations acknowledged,
               kill criteria defined, 0 unique confirmed predictions. The honest-assessment page lists every
-              executed refutation with its execution date and mechanism root, and keeps superseded wordings visible in
-              revision notes.</li>
+              executed refutation with its execution date and mechanism root, and superseded wordings stay visible on
+              the <Link href="/changelog" style={{ color: 'var(--color-accent-blue)' }}>changelog</Link>.</li>
             <li>A <strong>public record</strong>: every session, failure, and derivation at{' '}
               <a href="https://github.com/dp-web4/Synchronism" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-accent-blue)' }}>github.com/dp-web4/Synchronism</a>
             </li>
@@ -264,13 +249,7 @@ export default function WhatSynchronismIsNot() {
         </div>
       </section>
 
-      <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '1.5rem' }}>
-        <summary style={{ cursor: 'pointer' }}>Revision note</summary>
-        This page used to carry the badge &ldquo;Active-MRH &mdash; Scope Boundaries &mdash; Not a Claim&rdquo;. Before
-        2026-07-09 it carried the deprecated &ldquo;Validated&rdquo;. Active-MRH means a claim in active research focus,
-        which does not describe a scope page, and the badge text carried its own revision history. The verdict badge was
-        removed.
-      </details>
+      
       <RelatedConcepts currentPath="/what-synchronism-is-not" />
     </>
   );

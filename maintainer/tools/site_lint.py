@@ -24,6 +24,17 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    # Added 2026-12-08 (visitor Passes 2-4, 2026-12-08 log).
+    (r"Milgrom&apos;s non-locality obstruction\)?; cite the original", "2026-12-08",
+     "Milgrom's theorem is temporal non-locality for modified inertia; the spatial (acceleration, not density) organisation is the RAR literature (McGaugh 2004; Lelli et al. 2016/2017)", True),
+    (r"high r can come from monotonicity alone", "2026-12-08",
+     "the page's own Z-null rules monotonicity out; the high r comes from a proxy that contains the target", True),
+    (r"anchor&apos;s own &plusmn;0\.26|1\.20 &plusmn; 0\.26", "2026-12-08",
+     "McGaugh+2016 is 1.20 +/- 0.02 (random) +/- 0.24 (syst) = 0.24 in quadrature; 0.26 was the linear sum (constant a0 vs Ciocan: 4.8 sigma, not 4.4)", True),
+    (r"&chi;&sup2;/N = 188 and 240", "2026-12-08",
+     "RG chi2/N on transplanted DiskMass parameters: not printed until the authors' DiskMass fits are reproduced (positive control first)", True),
+    (r"moved here unedited on 2026-12-07\. Each", "2026-12-08",
+     "the changelog intro claimed a complete migration while 21+ revision-note boxes were still live", True),
     # Added 2026-12-07 (visitor Passes 1-4, 2026-12-07 log; explorer 2026-12-06 entity criterion).
     (r"ontology underneath is\s+untested rather than refuted", "2026-12-07",
      "the local substrate is excluded by loophole-free Bell data (2015); only non-local, retrocausal or superdeterministic forms are untested", True),

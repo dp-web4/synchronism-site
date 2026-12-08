@@ -364,33 +364,36 @@ export default function GalaxyRotation() {
             </table>
           </div>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem' }}>
-            <strong>Kill criterion triggered &mdash; under point independence and frozen &Upsilon;.</strong> {GAMMA2_OWN_UPSILON_SENTENCE}{' '} ΔBIC = +184 ≫ 10 refutes the γ=2 compander
-            as the galaxy mechanism if the 2,807 points are independent. They are not: they come from 166 rotation curves, and
-            the mass-to-light, distance and inclination errors move a whole curve together. <strong>With the galaxy as the
+            <strong>Verdict: the γ = 2 pin is disfavoured at about 2σ, not refuted.</strong> {GAMMA2_OWN_UPSILON_SENTENCE}{' '} The +184 in the
+            table (&Upsilon; frozen at 0.5) would refute it only if the 2,807 points were independent. They are not: they come from 166 rotation curves, and
+            the mass-to-light, distance and inclination errors move a whole curve together.
+          </p>
+          <details style={{ marginBottom: '1rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
+            <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)' }}>How +184 (frozen &Upsilon;) becomes about 2σ: the galaxy-level tests, the formula, and the published-method refit</summary>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', marginTop: '0.5rem' }}>
+            <strong>With the galaxy as the
             replication unit (run 2026-09-29, pre-registered):</strong> γ = 2 is worse than the free fit in 94 of 166 galaxies
             (57%; exact sign test p = 0.051 one-sided, 0.10 two-sided; the one-sided test asks whether γ = 2 is worse, which is the registered direction); a 10-fold galaxy-level cross-validation prefers free γ by 1.6σ; a galaxy-block bootstrap
             puts the full-N ΔBIC at 179 with 95% interval [23, 351], a spread that implies an effective N of about 150; and
             ΔBIC recomputed with N = 166 is +10.9, at the threshold.{' '}
-            <span id="dbic-formula" style={{ scrollMarginTop: '5rem' }}><strong>How +184 becomes +10.9, both at frozen &Upsilon; (formula added 2026-10-24, after two simulated-visitor personas could not reconstruct it):</strong>{' '}
+            <span id="dbic-formula" style={{ scrollMarginTop: '5rem' }}><strong>How +184 becomes +10.9, both at frozen &Upsilon;:</strong>{' '}
             the comparison is &#x03B3; = 2 against McGaugh&apos;s ν, each with one fitted acceleration scale, so the parameter counts are equal
             and the BIC has no penalty term. With Gaussian residuals and a fitted variance, ΔBIC = N&nbsp;ln(RSS<sub>&#x03B3;=2</sub>/RSS<sub>McGaugh</sub>)
             = 2807&nbsp;&times;&nbsp;ln(0.1485²/0.1437²) = +184. The galaxy-level figure keeps the per-point likelihood ratio and replaces N with
-            N<sub>gal</sub> = 166: 166&nbsp;&times;&nbsp;0.0656 = +10.9 (= 184&nbsp;&times;&nbsp;166/2807). A persona reconstruction that treated it as
-            pinned-versus-free &#x03B3; (&Delta;k = 1) and re-applied a ln&nbsp;N penalty got +6.2; that applies to a comparison this number is not.
+            N<sub>gal</sub> = 166: 166&nbsp;&times;&nbsp;0.0656 = +10.9 (= 184&nbsp;&times;&nbsp;166/2807). Treating it as
+            pinned-versus-free &#x03B3; (&Delta;k = 1) with a ln&nbsp;N penalty gives +6.2, but that is a different comparison.
             The bootstrap [23, 351] is the sampling spread of the full-N statistic, not of the galaxy-level one; scaled by the same 166/2807 it is
             [1.4, 20.8], which straddles 10. That is why both read &ldquo;at the threshold&rdquo;.</span>{' '}
             (On the Kass&ndash;Raftery scale +11 would read &ldquo;very strong&rdquo;; that scale assumes the BIC approximation holds, and the bootstrap spread of &plusmn;82 on the full-N value is why this page reads it as 1.6&ndash;2.2σ instead.) Seven galaxies carry 98% of the net excess, five pull the
-            other way. So the pin is <em>disfavoured at the threshold</em>, not decisively refuted; the previously quoted
-            &ldquo;effective N ≈ 500–1000, ΔBIC ≈ 33, still decisive&rdquo; was a guessed discount (retired 2026-09-29), and the
-            &ldquo;~8σ per bin&rdquo; also assumed independent points. Script:{' '}
+            other way. So the pin is <em>disfavoured at the threshold</em>, not decisively refuted. Script:{' '}
             <code style={{ fontSize: '0.78rem' }}>maintainer/scripts/gamma2_pin_galaxy_level.py</code> (+ PREREG, output). <strong>Refit with the published method (explorer 2026-09-29, pre-registered):</strong> with &Upsilon;, D and i
             profiled per galaxy under Li+2018 priors and a velocity &chi;² (Desmond, Hees &amp; Famaey 2024&apos;s treatment), the pin sits at
             z = 1.9 galaxy-level, 2.2&ndash;2.3 with their intrinsic scatter, worse than free &#x03B3; in 52&ndash;56% of galaxies:
             disfavoured, not refuted. Marginalizing the nuisances does not narrow the galaxy-level interval (its width stays 3&ndash;8&times;
             the point-level width), and the free fit moves to &#x03B3;&#x0302; &asymp; 0.6 [0.43, 0.95] (a 95% galaxy-block bootstrap interval on the best-fit &#x03B3;, with &Upsilon;, D and i profiled per galaxy). Script:{' '}
-            <code style={{ fontSize: '0.78rem' }}>explorer/findings/scripts/gamma2_pin_nuisance_refit.py</code>. (This sentence read
-            &ldquo;Not done: refitting per-galaxy nuisances&rdquo; until 2026-10-04.)
+            <code style={{ fontSize: '0.78rem' }}>explorer/findings/scripts/gamma2_pin_nuisance_refit.py</code>.
           </p>
+          </details>
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', fontStyle: 'italic' }}>
             <strong>Note on γ=2:</strong> γ=2 follows from N<sub>corr</sub>=1 (individual stars taken as uncorrelated),
             but N<sub>corr</sub> is asserted, not independently counted. The SPARC-preferred γ≈0.49 back-implies
@@ -524,22 +527,7 @@ export default function GalaxyRotation() {
             quadrupole channel only. (
             <a href="https://github.com/dp-web4/synchronism-site/blob/main/explorer/findings/direct-tail-planetary-precession-floor-gamma-087-closes-point-level-not-galaxy-level.md" style={{ color: 'var(--color-accent-blue)' }}>finding</a>;
             supplementary precessions fitted without the tail in the dynamical model, the standard Iorio-style test.)
-            <details style={{ marginTop: '0.5rem', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-              <summary style={{ cursor: 'pointer' }}>Revision note</summary>
-              Until 2026-10-16 this box said the literature result &ldquo;has not been re-executed on this site, and the size of the
-              exclusion for the compander specifically is not yet computed.&rdquo; The explorer computed it on 2026-10-15.{' '}
-              This box used to explain the empty intersection as a tail-shape mismatch, with the exponential tail
-              &ldquo;indistinguishable from zero at any precision.&rdquo; It concluded that the compander sits in the simple-μ branch
-              the Solar System had closed while McGaugh&apos;s branch survives. That compared the direct anomaly at Saturn, but
-              Cassini bounds the external-field quadrupole set near 7,000&nbsp;AU, and there McGaugh&apos;s function fails too.
-              A simulated-visitor persona (graduate physics) raised it, and a pre-registered run on TEST-25&apos;s instrument confirmed it.
-              An earlier correction on this box had already fixed the naming (simple μ returns as a power law; the
-              exponential return belongs to McGaugh&apos;s RAR ν). Until 2026-09-22 the box then called the direct tail
-              &ldquo;a separate, smaller effect&rdquo; that did not bear on the Solar System verdict. That compared fractions, not
-              accelerations; in acceleration it is about 10⁵ times the Cassini Q₂ effect at Saturn (visitor graduate-physics and
-              researcher personas, 2026-09-22). The Hill-fit sentence above also previously called the n = 0.975 fit an
-              independent cross-validation; it uses the same SPARC data.
-            </details>
+            
           </div>
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: 0 }}>
             Galaxy tests that selected Synchronism over MOND: <strong style={{ color: '#ef4444' }}>0, by execution</strong> (this RAR-shape test cannot separate them at free γ).

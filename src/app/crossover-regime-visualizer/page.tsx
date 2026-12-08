@@ -14,7 +14,7 @@ const regions = [
     label: `${GAMMA_BANDS.collective.range} — ${GAMMA_BANDS.collective.name} · ${GAMMA_BANDS.collective.ncorr}`,
     color: '#10b981',
     range: [0, 0.6],
-    systems: ['Superconductors', 'BEC', 'Superfluids', 'Cooper pairs', 'Quantum computers'],
+    systems: ['Superconductors', 'BEC', 'Superfluids', 'Cooper pairs'],
     physics: 'Many correlated particles (large N_corr, small γ) — the strongly correlated regime. BEC, BCS superconductors, and superfluids sit here because they have enormous N_corr, giving them very small γ (BCS: N_corr = 10⁷, the γ Calculator preset, giving γ = 2/√10⁷ ≈ 6×10⁻⁴). Important: "collective" in the C-axis sense (C→1) is separate from "large N_corr" here — small γ gives a nearly flat tanh curve, so C stays near 0 at physically accessible densities despite large N_corr.',
     realityCheck: 'Reality check: these transitions happen in temperature, and C(ρ) has no temperature axis, so it cannot represent them at all. Even granting the comparison, the sign is backwards: conventional (BCS) superconductors in this bin have one of the SHARPEST transitions in nature (critical fluctuations are confined to a tiny window around T_c), and the formula just told you they are the flattest. Superfluid helium-4 is the counter-case: its lambda transition has a broad critical region, with fluctuations measured over many decades of temperature. Dilute atomic BECs sit with BCS on the narrow side (critical window Gi ∼ a·n^⅓, small for weak interactions). Transition width tracks interaction strength and how many particles share one coherence volume, not how "collective" a system is, so N_corr is the wrong variable either way.',
   },
@@ -33,8 +33,8 @@ const regions = [
     color: '#8b5cf6',
     range: [1.4, 4.0],
     systems: ['Ideal gases', 'Single atoms', 'Few-particle systems', 'Uncorrelated matter'],
-    physics: 'Few correlated particles (small N_corr, large γ) — the single-particle / uncorrelated regime. Individual behavior dominates; rapid decoherence. γ = 2 (N_corr = 1) is the value the framework asserts for galaxies — but on the SPARC RAR ensemble γ = 2 is ' + GAMMA2_VERDICT_SHORT + '; the free fit gives γ ≈ 0.49, which back-implies N_corr ≈ 17 and contradicts the N_corr = 1 premise. The galaxy marker below is shown at the asserted value with that verdict flagged.',
-    realityCheck: 'Reality check: an ideal classical gas has no phase transition at all (an ideal Bose gas does: it condenses, sharply, which this family cannot draw at any γ) — yet the formula assigns it the sharpest curve on the map: maximal sharpness with nothing to be sharp about. And the galaxies the framework pins here at γ = 2 are disfavoured on SPARC data (ΔBIC = +184, Υ frozen; +46 with Υ free per law).',
+    physics: 'Few correlated particles (small N_corr, large γ) — the single-particle / uncorrelated regime. Individual behavior dominates; the parts act independently. γ = 2 (N_corr = 1) is the value the framework asserts for galaxies — but on the SPARC RAR ensemble γ = 2 is ' + GAMMA2_VERDICT_SHORT + '; the free fit gives γ ≈ 0.49, which back-implies N_corr ≈ 17 and contradicts the N_corr = 1 premise. The galaxy marker below is shown at the asserted value with that verdict flagged.',
+    realityCheck: 'Reality check: an ideal classical gas has no phase transition at all (an ideal Bose gas does: it condenses, sharply, which this family cannot draw at any γ) — yet the formula assigns it the sharpest curve on the map: maximal sharpness with nothing to be sharp about. And the galaxies the framework pins here at γ = 2 are disfavoured on SPARC data at about 2σ, a close call (ΔBIC +2.7 by galaxy and +46 by point with each law’s own Υ; the often-quoted +184 needs Υ frozen and the points treated as independent).',
   },
 ];
 
@@ -152,29 +152,9 @@ export default function PhaseBoundaryVisualizer() {
             (&#x03B3; &#x2248; 6&#xD7;10<sup>&#x2212;4</sup>) is on-scale, at the left edge of the linear 0&ndash;4 range, but
             indistinguishable from 0 there (it is ~3 orders of magnitude smaller than the axis&apos;s first band edge, 0.6).
           </p>
-          <details style={{ marginTop: '0.35rem', fontSize: '0.8rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note (2026-11-28)</summary>
-            This box used to be headed &ldquo;Sharpness direction is inverted&rdquo; and called the sign &ldquo;the
-            decisive point&rdquo;, holding for any exponent. A researcher simulated-visitor persona pointed out that the
-            site&apos;s own landing and Parameter Derivations name the variable mismatch (temperature vs density) as the
-            decisive defect, and that the box said &ldquo;BCS superconductors and BECs&rdquo; are among the sharpest
-            while the regime card files BEC/&#x2074;He as the counter-case. The box now leads with the variable mismatch,
-            demotes the sign to a secondary note, and splits dilute BECs (narrow) from &#x2074;He (broad).
-          </details>
-          <details style={{ marginTop: '0.35rem', fontSize: '0.8rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note (2026-09-21)</summary>
-            The axis note previously said the BCS value was &ldquo;three orders of magnitude off the left edge&rdquo;; a
-            linear axis starting at 0 cannot place a positive value beyond its left edge.
-          </details>
-          <details style={{ marginTop: '0.35rem', fontSize: '0.8rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note (2026-10-06)</summary>
-            The Ginzburg benchmark used to say the critical-region width &ldquo;scales roughly as
-            N<sub>&#x03BE;</sub><sup>&#x2212;2</sup> &#x221D; &#x03BE;<sub>0</sub><sup>&#x2212;6</sup>&rdquo; and that the formula had
-            &ldquo;the wrong sign <em>and</em> the wrong exponent&rdquo;. That scaling holds only at fixed &#x0394;C; for BCS,
-            the system the page names, Gi ~ (T<sub>c</sub>/E<sub>F</sub>)<sup>4</sup> &#x221D; N<sub>&#x03BE;</sub><sup>&#x2212;4/3</sup>.
-            The exponent comparison now uses the BCS value; the sign argument is unchanged. Caught by the graduate-physics
-            simulated-visitor persona, 2026-10-06.
-          </details>
+          
+          
+          
         </div>
 
         <div className="card" style={{ marginBottom: '1.5rem' }}>
@@ -305,13 +285,7 @@ export default function PhaseBoundaryVisualizer() {
           Summary index only &mdash; move the slider above to read each regime&apos;s full physics in the
           highlight card (duplicated text removed 2026-07-17).
         </p>
-        <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginBottom: '0.75rem' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision note</summary>
-          The &#x03B3; &#x2248; 1 band used to list &ldquo;Phase transitions&rdquo; and &ldquo;Consciousness threshold&rdquo;
-          among its systems. C(&#x03C1;) has no phase transition, and the consciousness threshold is a value of C, not a
-          system with an N<sub>corr</sub>, so both were removed from the list. The band labels now also show their
-          N<sub>corr</sub> ranges.
-        </details>
+        
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
           {regions.map(r => (
             <div key={r.id} className="card" style={{ borderLeft: `3px solid ${r.color}` }}>

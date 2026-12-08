@@ -415,14 +415,7 @@ export default function CoreIdea() {
             entered that fit, and{' '}
             <Link href="/for-researchers" style={{ color: 'var(--color-accent-blue)' }}>For Researchers</Link>).
           </p>
-          <details style={{ marginTop: '0.5rem', fontSize: '0.78rem', color: 'var(--color-text-muted)' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note</summary>
-            This passage said the SPARC fit &#x03B3;&nbsp;&#x2248;&nbsp;0.489 (Hill index &#x2248;&nbsp;1) meant
-            &ldquo;its own best fit sets cooperativity to zero&rdquo; for the claim that <em>density</em> drives a collective
-            transition. That fit was run in the acceleration-keyed, implicit &#x03BC;-form law, so it cannot speak for the
-            density-keyed law; the density-keyed law&apos;s own head-to-head result (&#x0394;BIC +2843, best-fit
-            &#x03B3; &rarr; 0.046) now carries the conclusion.
-          </details>
+          
         </div>
       </section>
 

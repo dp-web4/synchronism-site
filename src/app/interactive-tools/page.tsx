@@ -100,33 +100,12 @@ export default function InteractiveTools() {
     <>
       <Breadcrumbs currentPath="/interactive-tools" />
       <h1>Interactive Tools</h1>
-      <p style={{ color: 'var(--color-text-secondary)', marginBottom: '0.75rem', maxWidth: '60ch' }}>
-        All of Synchronism&apos;s interactive tools in one place. Each card carries <strong>three
-        separately-labelled slots</strong>, so you know what you&apos;re looking at before you click in:
-        a <strong>Kind</strong> (top right &mdash; what sort of thing the tool is),
-        a <strong>Level</strong> (the difficulty scale: Beginner / Intermediate / Advanced), and,
-        where it applies, a <strong>State</strong> (an operational state, square-cornered and amber,
-        deliberately styled so it cannot be mistaken for a difficulty). Each card also repeats the verdict badge from the
-        tool&apos;s own page (&ldquo;Badge on its page&rdquo;), which is a claim status, not a fourth label about the tool. Every label system on the site is mapped side by side in{' '}
-        <Link href="/glossary#label-map" style={{ color: 'var(--color-accent-blue)' }}>one table on the Glossary</Link>.
+      {/* 2026-12-08: a ~300-word legend for four label slots cut to two sentences (technical-writer visitor). */}
+      <p style={{ color: 'var(--color-text-secondary)', marginBottom: '1rem', maxWidth: '60ch' }}>
+        Each card shows the tool&apos;s topic, its level (Beginner / Intermediate / Advanced) and the verdict badge from the
+        tool&apos;s own page; no tool here is certified correct. Most of these tools now show <em>how the idea failed</em>,
+        which is what the amber &ldquo;Artifact Lesson&rdquo; state means (<Link href="/glossary#label-map" style={{ color: 'var(--color-accent-blue)' }}>all labels</Link>).
       </p>
-      <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginBottom: '1rem', maxWidth: '60ch' }}>
-        <strong>Before the legend:</strong> this is a <em>content grouping</em>, not the site&apos;s status
-        badge taxonomy. &ldquo;Model Explainer&rdquo; means &ldquo;shows how the equation works,&rdquo; not a
-        verdict on whether the equation is correct. &ldquo;Chemistry Data&rdquo; and &ldquo;Consciousness&rdquo;
-        name the topic, nothing more. The verdict lives in a separate slot: where a tool&apos;s own page
-        carries a{' '}
-        <Link href="/honest-assessment#validation-badge-definitions" style={{ color: 'var(--color-accent-blue)' }}>
-          status badge
-        </Link>, its card shows that same badge under &ldquo;Badge on its page&rdquo;
-        — no tool here is certified correct. Level uses one scale and one scale only: Beginner /
-        Intermediate / Advanced. <strong>Artifact Lesson</strong> is <em>not</em> a level — it is an
-        operational state (the site&apos;s own term, per{' '}
-        <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1</Link>) marking a tool kept
-        deliberately to demonstrate a documented failure (a sign inversion, a geometric convergence)
-        rather than to teach a working relation. It now sits in its own State slot (called &ldquo;Status&rdquo; until 2026-11-16).
-      </p>
-
       <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap', marginBottom: '2rem', fontSize: '0.8rem' }}>
         {Object.entries(statusStyle).map(([key, s]) => (
           <span key={key} style={{ padding: '0.15rem 0.6rem', borderRadius: '9999px', background: s.bg, color: s.color }}>
@@ -135,9 +114,6 @@ export default function InteractiveTools() {
         ))}
       </div>
 
-      <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '0.75rem', maxWidth: '60ch' }}>
-        Most of these tools now show <em>how the idea failed</em>; that is what the &ldquo;Artifact Lesson&rdquo; state means.
-      </p>
       <div style={{ display: 'grid', gap: '1rem', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))' }}>
         {coreTools.map(tool => {
           const ep = statusStyle[tool.epistemic];

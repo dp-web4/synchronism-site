@@ -16,9 +16,11 @@ export default function Changelog() {
       <section className="section content-width">
         <p>
           Each page on this site shows its current claim. This page keeps how the claims got there: the dated corrections
-          and earlier wordings that used to sit in collapsed &ldquo;Revision notes&rdquo; boxes on the pages themselves. They
-          were moved here unedited on 2026-12-07. Each note links back to where it sat. Nothing here is the current claim;
-          where a note and a page differ, the page is current. The complete history is in the 
+          and earlier wordings that used to sit in collapsed &ldquo;Revision note&rdquo; boxes on the pages themselves. Those
+          boxes were moved here unedited on 2026-12-07 and 2026-12-08. Shorter dated remarks inside running text
+          (&ldquo;corrected 2026-…&rdquo;) are still on some pages and are being moved as they are found. Each note links back
+          to where it sat. Nothing here is the current claim; where a note and a page differ, the page is current. The
+          complete history is in the{' '}
           <a href="https://github.com/dp-web4/synchronism-site/commits/main" style={{ color: 'var(--color-accent-blue)' }}>site&apos;s git log</a>.
         </p>
         <ul>
@@ -37,6 +39,17 @@ export default function Changelog() {
           <li><a href="#from-research-philosophy" style={{ color: 'var(--color-accent-blue)' }}>Research Philosophy</a></li>
           <li><a href="#from-test-catalog" style={{ color: 'var(--color-accent-blue)' }}>Test Roadmap</a></li>
           <li><a href="#from-interactive-tools" style={{ color: 'var(--color-accent-blue)' }}>Interactive Tools</a></li>
+          <li><a href="#from-a2acw" style={{ color: 'var(--color-accent-blue)' }}>A2ACW Protocol</a></li>
+          <li><a href="#from-coherence-explorer" style={{ color: 'var(--color-accent-blue)' }}>Coherence Explorer</a></li>
+          <li><a href="#from-consciousness-demo" style={{ color: 'var(--color-accent-blue)' }}>Consciousness Threshold Demo</a></li>
+          <li><a href="#from-core-idea" style={{ color: 'var(--color-accent-blue)' }}>The Core Idea</a></li>
+          <li><a href="#from-crossover-regime-visualizer" style={{ color: 'var(--color-accent-blue)' }}>Crossover Regime Visualizer</a></li>
+          <li><a href="#from-equation-walkthrough" style={{ color: 'var(--color-accent-blue)' }}>Equation Anatomy</a></li>
+          <li><a href="#from-galaxy-plotter" style={{ color: 'var(--color-accent-blue)' }}>Galaxy Curve Plotter</a></li>
+          <li><a href="#from-gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>\u03B3 Calculator</a></li>
+          <li><a href="#from-measurement-without-observers" style={{ color: 'var(--color-accent-blue)' }}>Measurement Without Observers</a></li>
+          <li><a href="#from-what-synchronism-is-not" style={{ color: 'var(--color-accent-blue)' }}>What Synchronism Is Not</a></li>
+          <li><a href="#from-wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>Wide Binaries</a></li>
         </ul>
         <section id="from-home" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/" style={{ color: 'inherit' }}>Home (landing page)</Link></h2>
@@ -218,6 +231,29 @@ export default function Changelog() {
           <li>This paragraph previously read, until 2026-09-25, as an older one saying the framework&apos;s &ldquo;best results come from cosmology&rdquo;; the ledger now has the cosmology sector as &Lambda;CDM where it lives and excluded where it differs.</li>
         </ul>
       </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#gc-fork</Link></p>
+            <details style={{ marginTop: '0.35rem' }}>
+                <summary style={{ cursor: 'pointer' }}>Revision note: what this bullet said on 2026-10-30, and why it was wrong</summary>
+                The 2026-10-30 version scored paired per-cluster differences of residuals between two laws. For two laws A and B the
+                difference is (s<sub>obs</sub> − s<sub>A</sub>) − (s<sub>obs</sub> − s<sub>B</sub>) = s<sub>B</sub> − s<sub>A</sub>: the observed slope cancels
+                exactly. Shuffling the observed slopes across clusters reproduces every difference and its bootstrap width to the last
+                printed digit. So its numbers (Newton ahead of MOND+EFE at 8σ, of γ&nbsp;=&nbsp;2 at 4.4σ, the external-field-free corner
+                10.6σ behind MOND+EFE, and the rows separated at 6.6σ or more) measured how far apart the models are, cluster by
+                cluster, not which one the data prefer. Caught independently by the explorer (2026-10-30) and a researcher
+                simulated-visitor persona (2026-10-31). The arithmetic in{' '}
+                <code style={{ fontSize: '0.75rem' }}>maintainer/scripts/gc_row_differences_cluster_bootstrap.py</code> is right; the statistic was the error.
+              </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+  <p>&ldquo;construction nulls&rdquo; read &ldquo;theorem&rdquo; until 2026-09-14. Until 2026-09-05
+          this line said &ldquo;6 on external data&rdquo; while the table below classified one of the six as a theorem.
+          The heading read &ldquo;Updated July 2026&rdquo; until 2026-09-22, over September revisions.</p>
+</details>
           </div>
         </section>
         <section id="from-for-researchers" style={{ scrollMarginTop: '5rem' }}>
@@ -594,6 +630,129 @@ export default function Changelog() {
             </ul>
           </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#TEST-01" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#TEST-01</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision notes, TEST-01 SPARC Environment Dependence (2)</summary>
+  <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
+    <li>{"Until 2026-09-14 this card read as an open $0 / 6-week proposal."}</li>
+    <li>{"The scope note previously assigned the ALFALFA-SDSS sample to TEST-05, whose data line is SPARC."}</li>
+  </ul>
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#TEST-02" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#TEST-02</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision notes, TEST-02 Wide Binary Density Dependence (8)</summary>
+  <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
+    <li>{"MOVED FROM THE STATUS NOTE TO HISTORY 2026-10-06 (the current-status note supersedes its conclusions where they conflict) — EACH OUTCOME SPARES ONE BRANCH: the framework has two galaxy-fitting wirings, and they predict opposite wide-binary results. A Chae-type ~1.4× boost refutes the density-keyed C(ρ), which predicts a Newtonian null, but it is what the acceleration-keyed γ ≈ 0.49 branch predicts, because that branch is MOND. A Banik-type Newtonian null refutes the acceleration branch, as it does MOND, and leaves C(ρ) standing, degenerate with Newton. So whichever way the data fall, one realization of the framework survives, and until the framework names one wiring, this test cannot refute \"the framework\". Why \"adjudicable now\" below is still pending: the literature adjudication was queued to the explorer track in June and has not been run. The published DR3 analyses are not evenly split (Banik+2024, Pittordis & Sutherland 2023 on the Newtonian side; Chae and Hernandez on the boost side), so the likely outcome is non-discriminating."}</li>
+    <li>{"MOVED FROM THE STATUS NOTE TO HISTORY 2026-10-06 (the current-status note supersedes its conclusions where they conflict) — KILL BRANCH ADJUDICABLE NOW (2026-06-12): the refutation branch does not wait on future Gaia data — it waits on the published Gaia DR3 adjudication already in the literature: Chae (2023–2025) claims a MOND-like ~1.4× boost at low internal accelerations; Banik et al. (2024) claims Newtonian behavior excludes that boost at high significance, from the same data with different cuts. If the Chae side prevails, C(ρ) is refuted with existing data; if Banik holds, C(ρ) survives degenerately with Newton. Adjudication queued to the explorer track (proposal: test02_kill_branch_adjudicable_now.md)."}</li>
+    <li>{"MOVED FROM THE STATUS NOTE TO HISTORY 2026-10-06 (the current-status note supersedes its conclusions where they conflict) — SELF-ELIMINATING-OR-TIE (2026-06-07): This test has no outcome that favors Synchronism. If Gaia confirms the null (Banik 2024 / Pittordis & Sutherland 2023): that confirms Newton — Synchronism merely reproduces Newton here. If Gaia confirms ~18% anomaly (Chae 2023): that confirms MOND and refutes Synchronism-C(ρ) — Newton and Synchronism are refuted together. No measurement selects Synchronism over the standard alternatives. Additionally, 0.05–0.4% (C(ρ) prediction) is below current Gaia DR3 wide-binary systematics — practically untestable, not just difficult."}</li>
+    <li>{"MOVED FROM THE STATUS NOTE TO HISTORY 2026-10-06 (the current-status note supersedes its conclusions where they conflict) — SIGN CORRECTION (2026-06-06; see revision notes): The correct direction is lower density → stronger deviation (g_eff = g_N/C(ρ) gives low ρ → low C → larger boost). Both MOND+EFE and C(ρ) agree on this direction — direction is not a discriminator. The amplitude IS structurally distinct: C(ρ)-density form predicts ~0.05–0.4% velocity deviation (Newtonian null level) vs MOND ~18%; Gaia DR3 reach is ~80× insufficient [SUPERSEDED: the 0.05–0.4% is knee-conditional and the ratio is identically null, γ_g ≡ 1; see the current note above]. Substrate contingency: the anomaly's existence is actively disputed (Chae 2023 detects it; Banik 2024, Pittordis & Sutherland 2023 do not; a third entry, \"Saurabh 2024\", is WITHDRAWN 2026-11-21 as unsourceable, likely a recall error, and struck here 2026-11-24). This is the third C(a)→C(ρ) fork: C(a) predicts the anomaly but is MOND-degenerate (refuted by SPARC RAR at ΔBIC=+184) [correction 2026-10-14: +184 belongs to the γ = 2 pin only; the free-γ acceleration-keyed fit is MOND and fits at ΔBIC +7.1 against McGaugh, and +184 is ≈ +11 scored by galaxy]; C(ρ) is structurally distinct but predicts the Newtonian null."}</li>
+    <li>{"MOVED FROM THE STATUS NOTE TO HISTORY 2026-10-06 (the current-status note supersedes its conclusions where they conflict) — AMPLITUDE IS KNEE-CONDITIONAL, AND THE QUOTED BAND COMES FROM A KNEE NOTHING ELSE ON THIS SITE USES (maintainer 2026-09-10, arithmetic shown): the 0.05-0.4% figure that generates the '~80x below Gaia reach / practically untestable' verdict is not a property of the coupling g_eff = g_N/C(rho) - it is a property of an unstated rho_crit. At the local disc density rho = 0.09 M_sun/pc^3, C = tanh(gamma ln(rho/rho_crit + 1)) gives a velocity excess of: +1.8x10^4 % at the framework's PUBLISHED calibration rho_crit = 0.029*V_flat^2 (= 1.52x10^3 M_sun/pc^3 for the Milky Way at V_flat = 229 km/s, gamma = 0.489); +116% at the measured velocity-blind knee 0.161; +9.4% at Refracted Gravity's 0.0083; +0.005% at that same 0.0083 with gamma = 2. The band that reproduces 0.05-0.4% requires rho_crit in [3.8x10^-5, 3.2x10^-4] M_sun/pc^3 at gamma = 0.489, or [0.016, 0.030] at gamma = 2 - windows DISJOINT from every knee the galaxy sector uses, seven orders below the published calibration. (The gamma = 0.489 window's upper edge, 3.2x10^-4, is exactly the bottom edge of the rho_c grid the research ledger records as killed on SPARC by placement.) So at the framework's own published calibration the solar-neighbourhood prediction is a factor ~3.5x10^4 boost in g, excluded by the Oort limit and Solar-System ephemerides by orders of magnitude. This is NOT a new refutation and the count stays at 6: it is the same statement /key-claims already publishes as 'rotation curves under this reading do not fail to flatten - they blow up' and as the AQUAL-1984 vacuum-singularity attribution, evaluated at a radius where rho is well measured and not small, so the vacuum limit is not needed to reach it. What it changes is the reading of THIS card: 'practically untestable' is true only at a knee the rest of the framework excludes. Whether the density branch now converts from non-discriminating to executed-and-locally-excluded is a ledger question and GATES ON THE PROJECT LEAD - proposal test02_amplitude_is_knee_conditional_and_a2acw_positive_control_20260910.md (maintainer recommends scoping TEST-02 into 02rho / 02a with the count unchanged, explicitly NOT a seventh refutation, because over-refutation is this program's live failure mode). Script: maintainer/scripts/test02_amplitude_is_knee_conditional.py (+ _output.txt)."}</li>
+    <li>{"Prediction line until 2026-06-06: \"higher-density → stronger deviation\". That was backwards; the prediction direction was reversed on this page from 2026-05-05 to 2026-06-06."}</li>
+    <li>{"Kill criterion rewritten 2026-06-12: the previous criterion predated the C(a)→C(ρ) fork and was inverted — it would have killed the framework for its own prediction coming true."}</li>
+    <li>{"The kill line's \"which model makes the 0.05–0.4%\" note used to say the knee \"sits above any stellar-neighbourhood density, so C = γx and the boost never turns on\". With g_eff = g_N/C, C ≈ γx ≪ 1 is the maximal boost, not zero. Caught by a researcher simulated-visitor persona, 2026-09-17."}</li>
+  </ul>
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#TEST-03" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#TEST-03</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision notes, TEST-03 ALFALFA-SDSS TFR Scatter (4)</summary>
+  <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
+    <li>{"The 2026-07-09 correction closed a \"presumptively failed\" note on this card, after independent citation-walks by the explorer track 2026-07-08 and two simulated-visitor personas 2026-07-09 converged on the same five errors."}</li>
+    <li>{"From 2026-04 until 2026-07-09 this card conflated the 51% TFR-residual/BTFR result (an in-sample MOND-TFR fit, not a framework prediction) with the failing 14% figure."}</li>
+    <li>{"Until the 2026-07-27 protocol-deviation declaration this card carried both statuses (registered test never run; substitute run executed) in one entry without saying which applied to what."}</li>
+    <li>{"The 2026-09-11 reconciliation was prompted by a simulated-visitor graduate-physics persona who found Honest Assessment saying \"run as registered\" and this card saying \"never run\"."}</li>
+  </ul>
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#TEST-04a" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#TEST-04a</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision notes, TEST-04a DESI RSD fσ₈ (8)</summary>
+  <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
+    <li>{"Until 2026-10-24 the card badge read \"Failed — on σ₈ only (GR-conditioned); registered criterion not met; not counted\" and the status note opened \"Current verdict: FAILED\". The page-level badge had already said TEST-04a is not Failed (2026-10-19), and the Test Roadmap gives it no badge, only the state Underpowered as registered. Technical-writer and graduate simulated-visitor personas (2026-10-24) saw the badge word Failed contradict both. The σ₈ miss is unchanged and now sits in the status note, not the badge word."}</li>
+    <li>{"CORRECTED 2026-10-10: the LRG1 ratio this card used since 2026-05-26, 1.16 ± 0.13, is DESI DR1 Table 9's QSO row (z_eff = 1.49, 1.16 ± 0.12). The LRG1 row reads 1.09 +0.12/−0.14 (identical in the ShapeFit-only and ShapeFit+BAO variants; Table 11 fiducial 0.4733), so LRG1 fσ₈ = 0.516 +0.057/−0.066. Before: prediction 2.1σ from data, threshold cleared by ~1.5σ, Δχ² ≈ 3.1. After: ~1.5σ, ~0.9σ, ≈ 1.8. The explorer's own 2026-07 transcription of Table 9 listed both LRG1 and QSO at 1.16; the duplicate was the tell. Found when a researcher simulated-visitor persona asked for the table value to be quoted directly (it had asked whether correct error propagation would fire the kill; the sourced number moves the other way)."}</li>
+    <li>{"Pre-registration status line until 2026-09-15 read: Status (corrected 2026-07-14): disfavored 2.4σ on σ₈ (a different, GR-conditioned statistic); on the REGISTERED fσ₈ statistic the disfavor is only ~1.5σ against the >3σ the kill criterion demands — the criterion was not met as registered. (Changed because \"disfavor is only ~1.5σ\" named the margin over the 0.46 threshold, not the prediction-to-data separation, which is 2.1σ; simulated-visitor researcher persona 2026-09-15.)"}</li>
+    <li>{"Status note until 2026-09-15 opened: CORRECTED 2026-07-14: the kill criterion below is registered on fσ₈(z=0.51) > 0.46 for a >3σ ruling-out. Computed directly: LRG1 fσ₈ = (fσ₈)_fid × 1.16 ± 0.13 = 0.474 × 1.16 ± 0.062 = 0.550 ± 0.062 — exceeds 0.46 by only ~1.5σ, well short of the >3σ the criterion demands (it does clear the weaker >2σ \"disfavors\" clause at 0.45)."}</li>
+    <li>{"Cosmology-sector parenthesis in the status note: CORRECTED 2026-08-09 from \"no field equation sources a growth suppression\" (the parenthesis now states only the corrected reading)."}</li>
+    <li>{"PRIOR REFRAME (2026-07-02, superseded by the statistic correction above but the amplitude-vs-direction point still stands): post-hoc retrodiction — disfavored 2.4σ on σ₈ AMPLITUDE. [The amplitude-vs-direction detail that followed now sits in the status note.] (Independently converged: 2026-06-24 explorer, 2026-07-01 explorer re-execution, 2026-07-02 + 2026-07-03 simulated-visitor Pass 4 researcher reads.)"}</li>
+    <li>{"HISTORY — CORRECTED 2026-05-26 (previous 2026-05-25 \"correction\" was itself an error): LIKE-FOR-LIKE single-bin fσ₈ comparison: predicted fσ₈ ≈ 0.418; LRG1 observed fσ₈ ≈ 1.16 × 0.474 ≈ 0.55 — gap ~2σ (single-bin, qualified — see current verdict). SEPARATE σ₈ comparison: 2.4σ (ensemble, robust). These are two different observables — do not compare the 0.418 fσ₈ prediction to the 0.841 σ₈ observation directly. The 0.4497 ± 0.0548 figure cited in the 2026-05-25 edit belongs to arXiv:2512.03230 (DESI Peculiar Velocity Survey, z≈0.07) — a different survey misattributed to the z=0.51 full-shape slot. Note: the \"mechanism-class sign reversal / transferable contribution\" characterization is NOT restored — that was an overstatement; this is a post-hoc test."}</li>
+    <li>{"RE-OPEN POLICY (2026-06-12): the verdict would unfreeze only if DR2 full-shape reported fσ₈(z≈0.5) ≤ 0.46 (back under the kill threshold). A DR2 value at or above DR1's would not change the verdict, only deepen it; no DR2 outcome can convert a post-hoc retrodiction into a prospective success."}</li>
+  </ul>
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#TEST-05" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#TEST-05</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision notes, TEST-05 RAR Environment Partition (2)</summary>
+  <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
+    <li>{"Prediction field until 2026-09-14 read \"(p = 5×10⁻⁶)\". That is a result, not a prediction, and it belongs to the Hubble-type R² = 0.14 term, not to environment."}</li>
+    <li>{"HISTORY (2026-07-09): TEST-05's registered criterion is a null-independence test (\"RAR scatter independent of Hubble type / environment\"), and the p = 5×10⁻⁶ / R² = 0.14 result (N ≈ 130–175, SPARC scale — see the corrected TEST-03 note above) rejects that null on its own terms; the 07-09 pass reclassified it MOND-shared on the grounds that MOND+EFE predicts the same qualitative dependence — an argument that compared directions while neither side's amplitude had been computed."}</li>
+  </ul>
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#TEST-07" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#TEST-07</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision notes, TEST-07 Cosmic Interference Patterns (Tier 1 by cost; exploratory, not falsifiable as stated) (1)</summary>
+  <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
+    <li>{"The status note read \"DEMOTED TO TIER-2\" until 2026-09-11, when the glossary separated the two meanings of Tier."}</li>
+  </ul>
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#TEST-08" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#TEST-08</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision notes, TEST-08 Freeman Law Derivation Test (1)</summary>
+  <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
+    <li>{"Corrected 2026-07-09 from a prior arithmetic error stating 110/12%."}</li>
+  </ul>
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#TEST-09" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#TEST-09</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision notes, TEST-09 BTFR Slope (2)</summary>
+  <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
+    <li>{"Status note until 2026-09-15 read \"Synchronism n = 3.35 ± 0.07 (fails, 3.3σ; deviation 0.41 > 0.3).\" (Changed because 3.3σ is the prediction-to-data separation, not the margin by which the registered |Δn| > 0.3 criterion is exceeded; simulated-visitor researcher persona 2026-09-15.)"}</li>
+    <li>{"OPEN ROBUSTNESS ITEM (flagged by two simulated-visitor personas, both AI passes, 2026-07-18): the observed BTFR slope is velocity-definition dependent (Lelli 2019: V_flat vs W_P20 vs V_max spans roughly 3.0–4.1 — the same systematic this page cites on TEST-06), and the kill margin (0.41 vs 0.3) sits inside that range. The execution's defense is that the SAME V_flat estimator was applied to observation, MOND, and Synchronism — the adjudicated quantity is a differential under one consistent definition — but whether the differential stays above 0.3 under W_P20 and V_max has NOT been executed. [Superseded the same day by the definition-robustness run in the status note.]"}</li>
+  </ul>
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#TEST-10" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#TEST-10</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision notes, TEST-10 Dwarf Galaxy DM Dominance (3)</summary>
+  <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
+    <li>{"Kill line: This card previously argued the threshold needed no registration date because it was structural rather than tuned; a simulated-visitor graduate-physics persona pointed out that a choosable normalization is a tuning freedom, and it is."}</li>
+    <li>{"LEAD REWRITTEN 2026-08-10 — this card previously led with the \"69% exceed the ceiling\" percentage while its own text, further down, said the surviving kill was \"not the median-based percentage this card leads with.\" The page stated its lead was wrong and left the lead standing; a simulated-visitor Pass 4 then re-reported the convention-dependence as a new P0."}</li>
+    <li>{"Last sentence of the ceiling-convention paragraph (stale since the 2026-08-10 lead rewrite: the card no longer leads with the percentage): The kill that survives regardless of convention is narrower and lives in the tail: SPARC's maximum observed f_DM = 0.927 requires B ≥ 13.7, which no ratio built from Ω_m (1/Ω_b = 20.3 clears it on SPARC and is excluded by the weak-lensing RAR at 10⁻¹⁵ m/s², 2026-09-25) supplies — a class exclusion (previously stated as B_max ≲ 14 excluded by SPARC dwarfs; that 14 is a sample maximum), not the median-based percentage this card leads with."}</li>
+  </ul>
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#TEST-25" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#TEST-25</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision notes, TEST-25 Solar System / SPARC Joint Squeeze (3)</summary>
+  <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
+    <li>{"When propagated on 2026-07-28 the status note read \"not yet on this site until today, though flagged independently by a 2026-07-28 simulated-visitor persona who thought it unregistered\"."}</li>
+    <li>{"Before 2026-08-09 this row cited only the two older papers (Blanchet & Novak 2011; Hees et al. 2016) and never stated the consequence of the Desmond, Hees & Famaey (2024) prior art."}</li>
+    <li>{"Until 2026-10-04 the card name read \"FAILED, Empty Intersection (Executed 2026-07-23, propagated to site 2026-07-28)\" and the alert opened \"FAILED — ROBUST EMPTY INTERSECTION\". The in-house intersection is empty only with points as independent (galaxy-level interval γ = 0.3–1.7, 2026-09-29), so the card now leads with the published 8.7σ and says which keying the squeeze applies to."}</li>
+  </ul>
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#TEST-26" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#TEST-26</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision notes, TEST-26 Cluster Scale (Not a Tier 1 Test) (1)</summary>
+  <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
+    <li>{"Superseded framing, before the 2026-05-28 execution: \"if [a bridge] exists in the archive, it is the last open door\"."}</li>
+  </ul>
+</details>
+          </div>
         </section>
         <section id="from-key-claims" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/key-claims" style={{ color: 'inherit' }}>Key Claims</Link></h2>
@@ -618,6 +777,46 @@ export default function Changelog() {
           <li>Until 2026-10-21 this sentence said TEST-05 &ldquo;in fact met its own registered criterion&rdquo;, without the split.</li>
         </ul>
       </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/key-claims" style={{ color: 'var(--color-accent-blue)' }}>/key-claims</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0 0 0.75rem' }}>
+            <summary style={{ cursor: 'pointer' }}>Revision note (2026-10-06)</summary>
+            This paragraph used to read: &ldquo;Every QM interpretation &mdash; Copenhagen, Many-Worlds, QBism,
+            relational &mdash; is an epicycle patching the same observer-privilege error. Remove the observer from the
+            center and the interpretive machinery becomes unnecessary.&rdquo; As a description of the literature that
+            was false: Many-Worlds, relational QM, Bohmian mechanics, GRW/CSL and the decoherence program do not
+            privilege observers. It is now stated as what it is &mdash; the framework&apos;s motivating wager. In the same
+            pass, the Kochen&ndash;Specker &ldquo;0 of 512&rdquo; line in the caveat below now says that 512 is every
+            assignment (so the result is the theorem itself), and acronyms (MRH, CRT, PRL, CHSH, ALFALFA&ndash;SDSS,
+            EEG/fMRI, AQUAL) are expanded at first use. Flagged by simulated-visitor personas, 2026-10-06.
+          </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/key-claims" style={{ color: 'var(--color-accent-blue)' }}>/key-claims</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0.35rem 0' }}>
+                <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+                This page used to write the formula as &#x0393; = &#x03B3;&sup2;(1 &minus; c), as the archive does, with a
+                note that this &#x03B3; is not the regime parameter. The coupling rate is now written &#x03BA; so that one
+                symbol does not name two quantities on the same page.
+              </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/key-claims#mixture-objection" style={{ color: 'var(--color-accent-blue)' }}>/key-claims#mixture-objection</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0 0 0.5rem' }}>
+              <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+              The count sentence above used to read &ldquo;the site-wide count as of 2026-07-17 is 4 executed refutations on
+              external data&rdquo;. The count is now read from the site ledger.
+            </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/key-claims#mixture-objection" style={{ color: 'var(--color-accent-blue)' }}>/key-claims#mixture-objection</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0.35rem 0 0' }}>
+              <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+              This paragraph used to call TEST-09 &ldquo;the framework&apos;s one genuinely discriminating test&rdquo; and to say
+              the observed slope &ldquo;fired the registered kill criterion at 3.3&sigma;&rdquo;. TEST-10 also discriminated, and
+              3.3&sigma; is the separation between prediction and data, not the kill margin.
+            </details>
           </div>
         </section>
         <section id="from-parameter-derivations" style={{ scrollMarginTop: '5rem' }}>
@@ -654,6 +853,32 @@ export default function Changelog() {
           <li>read 1.16&nbsp;±&nbsp;0.13, the QSO row, until 2026-10-10</li>
         </ul>
       </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-rotation#dbic-formula" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-rotation#dbic-formula</Link></p>
+            <details style={{ marginTop: '0.5rem', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+              <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+              Until 2026-10-16 this box said the literature result &ldquo;has not been re-executed on this site, and the size of the
+              exclusion for the compander specifically is not yet computed.&rdquo; The explorer computed it on 2026-10-15.{' '}
+              This box used to explain the empty intersection as a tail-shape mismatch, with the exponential tail
+              &ldquo;indistinguishable from zero at any precision.&rdquo; It concluded that the compander sits in the simple-μ branch
+              the Solar System had closed while McGaugh&apos;s branch survives. That compared the direct anomaly at Saturn, but
+              Cassini bounds the external-field quadrupole set near 7,000&nbsp;AU, and there McGaugh&apos;s function fails too.
+              A simulated-visitor persona (graduate physics) raised it, and a pre-registered run on TEST-25&apos;s instrument confirmed it.
+              An earlier correction on this box had already fixed the naming (simple μ returns as a power law; the
+              exponential return belongs to McGaugh&apos;s RAR ν). Until 2026-09-22 the box then called the direct tail
+              &ldquo;a separate, smaller effect&rdquo; that did not bear on the Solar System verdict. That compared fractions, not
+              accelerations; in acceleration it is about 10⁵ times the Cassini Q₂ effect at Saturn (visitor graduate-physics and
+              researcher personas, 2026-09-22). The Hill-fit sentence above also previously called the n = 0.975 fit an
+              independent cross-validation; it uses the same SPARC data.
+            </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-rotation#dbic-formula" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-rotation#dbic-formula</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+  <p>The γ = 2 paragraph previously quoted &ldquo;effective N ≈ 500–1000, ΔBIC ≈ 33, still decisive&rdquo;: a guessed discount, retired 2026-09-29. The &ldquo;~8σ per bin&rdquo; it also quoted assumed independent points. Until 2026-10-04 it read &ldquo;Not done: refitting per-galaxy nuisances&rdquo;. The +184 → +10.9 formula was added 2026-10-24.</p>
+</details>
           </div>
         </section>
         <section id="from-mond-unification" style={{ scrollMarginTop: '5rem' }}>
@@ -727,6 +952,26 @@ export default function Changelog() {
         </div>
           </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/mond-unification#field-equation" style={{ color: 'var(--color-accent-blue)' }}>/mond-unification#field-equation</Link></p>
+            <details style={{ marginTop: '0.5rem', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+            <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+            From 2026-08-04 this box was titled &ldquo;EFE = 0 survives the obvious momentum-conservation objection&rdquo;. It said the
+            completion &ldquo;conserves momentum&rdquo; and that, being linear in Φ, &ldquo;EFE = 0 is preserved exactly.&rdquo; The first is true
+            only in spherical symmetry or with striction included. The second confuses superposition with the absence of
+            refraction. The research archive recorded the momentum point on 2026-08-26 and the refraction point on 2026-09-16;
+            a researcher simulated-visitor persona found the box still asserting both on 2026-09-17.
+          </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/mond-unification#tdg-withdrawn" style={{ color: 'var(--color-accent-blue)' }}>/mond-unification#tdg-withdrawn</Link></p>
+            <details style={{ marginTop: '0.4rem', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+            <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+            Until 2026-10-15 this paragraph read &ldquo;Derived in Sessions #87&ndash;88 &hellip; independently stress-tested
+            in Session #91 &hellip; Both derivations agree, providing internal consistency.&rdquo; A simulated-visitor
+            graduate-physics persona pointed out that it contradicted Step 2 and /parameter-derivations.
+          </details>
+          </div>
         </section>
         <section id="from-gamma-regimes" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/gamma-regimes" style={{ color: 'inherit' }}>γ Regimes: Crossovers, Not Phase Transitions</Link></h2>
@@ -781,6 +1026,15 @@ export default function Changelog() {
           simulated-visitor graduate-physics persona, 2026-10-16.
         </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/dark-matter" style={{ color: 'var(--color-accent-blue)' }}>/dark-matter</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginBottom: '1rem' }}>
+          <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+          This paragraph used to say &ldquo;This is testable: Synchronism makes different predictions than particle dark
+          matter for wide binary stars, RAR scatter, and BAO modulation.&rdquo; That was stale: one of the three had been
+          refuted, one withdrawn, and the third depends on a knee the framework never fixed.
+        </details>
+          </div>
         </section>
         <section id="from-born-rule" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/born-rule" style={{ color: 'inherit' }}>Born Rule Derivation</Link></h2>
@@ -833,6 +1087,33 @@ export default function Changelog() {
         </ul>
       </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/test-catalog" style={{ color: 'var(--color-accent-blue)' }}>/test-catalog</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.35rem' }}>
+        <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+        This page used to carry a page-level badge reading &ldquo;Untested &mdash; 26 tests&rdquo;. A single Untested verdict
+        misdescribed a page that reports executed Failed results, so it was replaced by the count summary above.
+      </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/test-catalog" style={{ color: 'var(--color-accent-blue)' }}>/test-catalog</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.5rem' }}>
+            <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+            This box once said &ldquo;0 discriminate&rdquo;, which was false: TEST-09 and TEST-10 discriminated and
+            selected MOND. It later said &ldquo;0 could select Synchronism&rdquo;, which was also false for those two
+            tests. The current wording (&ldquo;0 selected; 2 discriminated, both selected MOND&rdquo;) replaced both.
+            Until 2026-09-22 it also said &ldquo;none still unrun can&rdquo; without the qualifier &ldquo;select the
+            framework as postulated&rdquo;; TEST-26 (outside the 24) can select the mean-density dark-energy reading.
+          </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/test-catalog" style={{ color: 'var(--color-accent-blue)' }}>/test-catalog</Link></p>
+            <details style={{ display: 'inline', color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>
+                <summary style={{ cursor: 'pointer', display: 'inline' }}>Revision note</summary>{' '}
+                This line used to end &ldquo;Net discriminating galaxy tests vs MOND: 0&rdquo;, which read as the retracted
+                &ldquo;0 discriminate&rdquo; claim.
+              </details>
+          </div>
         </section>
         <section id="from-interactive-tools" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/interactive-tools" style={{ color: 'inherit' }}>Interactive Tools</Link></h2>
@@ -848,6 +1129,266 @@ export default function Changelog() {
         directions on the same day &mdash; one as a difficulty, one as a vocabulary collision. Three tools that had
         no level at all now carry one.
       </details>
+          </div>
+        </section>
+        <section id="from-a2acw" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/a2acw" style={{ color: 'inherit' }}>A2ACW Protocol</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/a2acw#oracle-thesis" style={{ color: 'var(--color-accent-blue)' }}>/a2acw#oracle-thesis</Link></p>
+            <details style={{ marginBottom: '1.5rem', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>Revision note: what this section said before 2026-09-17</summary>
+          <p>
+            Until 2026-09-17 this page gave an older version of the result. It said:
+          </p>
+          <ul>
+            <li>&ldquo;6 externally-audited claims&rdquo; and &ldquo;all 6 tested claims demoted on human audit&rdquo;. The audits were by LLM agents.</li>
+            <li>&ldquo;Sensitivity 6/6 … combined three-axis protocol&rdquo;. That figure is circular, because the ground truth came from the audit class being evaluated.</li>
+            <li>&ldquo;Specificity 0/6&rdquo;, with &ldquo;enlarging this set cannot move J off zero&rdquo;. Under the steelmanned rule J = 1.0.</li>
+            <li>&ldquo;This is a citable null result about the limits of in-distribution AI self-play for science.&rdquo; It is not citable as a null.</li>
+            <li>The 2026-05-18 temporal-asymmetry &ldquo;0/6&rdquo; card was shown as a run. It was a desk counterfactual.</li>
+          </ul>
+          <p>
+            The protocol-page header called the result a &ldquo;program-level null result with retrospective controls (N=6)&rdquo;.
+            For Researchers had carried the corrected state since 2026-09-15. A researcher simulated-visitor persona found this page still
+            stating the superseded version.
+          </p>
+        </details>
+          </div>
+        </section>
+        <section id="from-coherence-explorer" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/coherence-explorer" style={{ color: 'inherit' }}>Coherence Explorer</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/coherence-explorer" style={{ color: 'var(--color-accent-blue)' }}>/coherence-explorer</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.72rem', margin: '0.2rem 0 0 0.5rem' }}>
+              <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+              The caption above led with &ldquo;fails the Cassini Solar-System bound at ~18&#x03C3;&rdquo;; it then led with the published 8.7&#x03C3; as &ldquo;the figure to quote&rdquo;, saying the in-house number was larger only because 2,807 points were treated as independent. Until 2026-11-27 it also credited the 8.7&#x03C3; to &#x03B3; &#x2248; 0.49 directly; DHF tested MOND&apos;s functions, and the in-house spread is an M/L-prior effect (researcher simulated-visitor persona, 2026-11-27). This box wrote the acceleration-keyed branch as x = g<sub>bar</sub>/a<sub>0</sub>; the SPARC fit that gives &#x03B3; &#x2248; 0.49 keys on g<sub>obs</sub> implicitly (explicit g<sub>bar</sub> keying is the floored TEST-09/10 form).
+            </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/coherence-explorer" style={{ color: 'var(--color-accent-blue)' }}>/coherence-explorer</Link></p>
+            <details style={{ marginTop: '0.35rem' }}>
+              <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+              This note previously called site coherence &ldquo;<em>anti-correlated</em> with quantum phase coherence&rdquo; and, two sentences later, &ldquo;orthogonal&rdquo;; this note and the paragraph above it also labelled C&nbsp;&#x2248;&nbsp;0 &ldquo;quantum-like&rdquo; and C&nbsp;&#x2248;&nbsp;1 &ldquo;classical-like.&rdquo; Only &ldquo;orthogonal&rdquo; is defensible (condensates are both quantum-coherent and collective), so the anti-correlation wording and the quantum/classical labels were removed.
+            </details>
+          </div>
+        </section>
+        <section id="from-consciousness-demo" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/consciousness-demo" style={{ color: 'inherit' }}>Consciousness Threshold Demo</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/consciousness-demo" style={{ color: 'var(--color-accent-blue)' }}>/consciousness-demo</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0.35rem 0 0' }}>
+            <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+            This sentence used to call C = 0.50 &ldquo;the one value in [0,1) that is dynamically distinguished&rdquo;,
+            without naming the measure. That is true only for sensitivity to log-density. A researcher visitor
+            checked C* = 1/(2&#x03B3;u*) (0.500 at &#x03B3; = &frac12;, 0.498 at 0.489, 0.60 at 2) and noted the
+            linear-&#x03C1; maximum is at C = 0.
+          </details>
+          </div>
+        </section>
+        <section id="from-core-idea" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/core-idea" style={{ color: 'inherit' }}>The Core Idea</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/core-idea#density-fit" style={{ color: 'var(--color-accent-blue)' }}>/core-idea#density-fit</Link></p>
+            <details style={{ marginTop: '0.5rem', fontSize: '0.78rem', color: 'var(--color-text-muted)' }}>
+            <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+            This passage said the SPARC fit &#x03B3;&nbsp;&#x2248;&nbsp;0.489 (Hill index &#x2248;&nbsp;1) meant
+            &ldquo;its own best fit sets cooperativity to zero&rdquo; for the claim that <em>density</em> drives a collective
+            transition. That fit was run in the acceleration-keyed, implicit &#x03BC;-form law, so it cannot speak for the
+            density-keyed law; the density-keyed law&apos;s own head-to-head result (&#x0394;BIC +2843, best-fit
+            &#x03B3; &rarr; 0.046) now carries the conclusion.
+          </details>
+          </div>
+        </section>
+        <section id="from-crossover-regime-visualizer" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/crossover-regime-visualizer" style={{ color: 'inherit' }}>Crossover Regime Visualizer</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/crossover-regime-visualizer" style={{ color: 'var(--color-accent-blue)' }}>/crossover-regime-visualizer</Link></p>
+            <details style={{ marginTop: '0.35rem', fontSize: '0.8rem' }}>
+            <summary style={{ cursor: 'pointer' }}>Revision note (2026-11-28)</summary>
+            This box used to be headed &ldquo;Sharpness direction is inverted&rdquo; and called the sign &ldquo;the
+            decisive point&rdquo;, holding for any exponent. A researcher simulated-visitor persona pointed out that the
+            site&apos;s own landing and Parameter Derivations name the variable mismatch (temperature vs density) as the
+            decisive defect, and that the box said &ldquo;BCS superconductors and BECs&rdquo; are among the sharpest
+            while the regime card files BEC/&#x2074;He as the counter-case. The box now leads with the variable mismatch,
+            demotes the sign to a secondary note, and splits dilute BECs (narrow) from &#x2074;He (broad).
+          </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/crossover-regime-visualizer" style={{ color: 'var(--color-accent-blue)' }}>/crossover-regime-visualizer</Link></p>
+            <details style={{ marginTop: '0.35rem', fontSize: '0.8rem' }}>
+            <summary style={{ cursor: 'pointer' }}>Revision note (2026-09-21)</summary>
+            The axis note previously said the BCS value was &ldquo;three orders of magnitude off the left edge&rdquo;; a
+            linear axis starting at 0 cannot place a positive value beyond its left edge.
+          </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/crossover-regime-visualizer" style={{ color: 'var(--color-accent-blue)' }}>/crossover-regime-visualizer</Link></p>
+            <details style={{ marginTop: '0.35rem', fontSize: '0.8rem' }}>
+            <summary style={{ cursor: 'pointer' }}>Revision note (2026-10-06)</summary>
+            The Ginzburg benchmark used to say the critical-region width &ldquo;scales roughly as
+            N<sub>&#x03BE;</sub><sup>&#x2212;2</sup> &#x221D; &#x03BE;<sub>0</sub><sup>&#x2212;6</sup>&rdquo; and that the formula had
+            &ldquo;the wrong sign <em>and</em> the wrong exponent&rdquo;. That scaling holds only at fixed &#x0394;C; for BCS,
+            the system the page names, Gi ~ (T<sub>c</sub>/E<sub>F</sub>)<sup>4</sup> &#x221D; N<sub>&#x03BE;</sub><sup>&#x2212;4/3</sup>.
+            The exponent comparison now uses the BCS value; the sign argument is unchanged. Caught by the graduate-physics
+            simulated-visitor persona, 2026-10-06.
+          </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/crossover-regime-visualizer" style={{ color: 'var(--color-accent-blue)' }}>/crossover-regime-visualizer</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginBottom: '0.75rem' }}>
+          <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+          The &#x03B3; &#x2248; 1 band used to list &ldquo;Phase transitions&rdquo; and &ldquo;Consciousness threshold&rdquo;
+          among its systems. C(&#x03C1;) has no phase transition, and the consciousness threshold is a value of C, not a
+          system with an N<sub>corr</sub>, so both were removed from the list. The band labels now also show their
+          N<sub>corr</sub> ranges.
+        </details>
+          </div>
+        </section>
+        <section id="from-equation-walkthrough" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/equation-walkthrough" style={{ color: 'inherit' }}>Equation Anatomy</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/equation-walkthrough" style={{ color: 'var(--color-accent-blue)' }}>/equation-walkthrough</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.4rem' }}>
+            <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+            This legend used to define &#x03C1; as &ldquo;Presence &mdash; the density of compatible elements within the
+            system&apos;s relevancy boundary&rdquo;, which disagreed with Step 1 directly below it. It also called
+            &#x03C1;<sub>crit</sub> &ldquo;a characteristic scale parameter&rdquo;. Both rows now use the definitions from
+            Step 1 and the Glossary. Step 1 itself: until 2026-10-04 it said &ldquo;every executed test&rdquo; is density-keyed; until
+            2026-11-30 it said a number density of particles stood in for &#x03C1; in the chemistry fits (the curated rows use T/&#x03B8;<sub>D</sub> and
+            13.6&nbsp;eV / ionization energy); until 2026-12-03 it called the input &ldquo;the same starting point everywhere&rdquo;.
+            These notes moved out of the step text on 2026-12-04.
+          </details>
+          </div>
+        </section>
+        <section id="from-galaxy-plotter" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/galaxy-plotter" style={{ color: 'inherit' }}>Galaxy Curve Plotter</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-plotter#calibration" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-plotter#calibration</Link></p>
+            <details style={{ marginTop: '0.35rem' }}>
+              <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+              This note used to call McGaugh&apos;s exponential-return function &ldquo;Cassini-safe&rdquo; and say only the simple
+              function fails. That reasoning used the high-acceleration tail at Saturn, but Cassini constrains the quadrupole
+              set in the transition region. A simulated-visitor persona (graduate physics) caught it. The exclusion of McGaugh&apos;s function was first found in a pre-registered run (the numbers above are from the later calibration): <code>maintainer/scripts/cassini_q2_mond_interpolating_functions.py</code>.
+            </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-plotter#calibration" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-plotter#calibration</Link></p>
+            <details style={{ marginTop: '0.3rem' }}>
+              <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+              Until 2026-11-10 the gray curve was a toy exponential disc whose whole mass came from the BTFR, M<sub>b</sub> = 47&middot;V<sub>flat</sub>&#x2074;, with no gas component, so on the gas-dominated default galaxy the &ldquo;visible matter&rdquo; line was MOND&apos;s own mass&ndash;velocity relation fed in as the baryons (a leading-edge reader, 2026-11-10; the fix had been &ldquo;queued&rdquo; on this page). Before that, until 2026-10-29, the gray curve used spherical enclosed mass, &radic;(G&middot;M(&lt;r)/r). That ran 14&ndash;16% low
+              between 2 and 3 R<sub>d</sub> (0.542 against 0.622 &radic;(GM/R<sub>d</sub>) at 2.2 R<sub>d</sub>), so the
+              visual gap near the peak was exaggerated; the two agree to under 3% beyond 10 R<sub>d</sub>, where the
+              discrepancy lives. An expert reader flagged it on 2026-07-17 and a graduate-physics reader again on 2026-10-29.
+            </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-plotter#calibration" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-plotter#calibration</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0.3rem 0 0' }}>
+            <summary style={{ cursor: 'pointer' }}>Revision note (history; not the current setup)</summary>
+            Until 2026-11-10 the green curve ran on a mass fixed by the baryonic Tully&ndash;Fisher relation, M<sub>b</sub> = 47&middot;V<sub>flat</sub>&#x2074;,
+            with no gas component, so part of its agreement with V<sub>flat</sub> was built in and it levelled off at (47/62.8)<sup>&frac14;</sup> &asymp; 0.93 V<sub>flat</sub>{' '}
+            (circularity disclosed 2026-10-08 after a researcher visitor checked it). The wiring changed on 2026-11-10 but this paragraph kept describing
+            the old one until 2026-11-22, when a graduate-student simulated-visitor persona compared it with the deployed code.
+          </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-plotter#calibration" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-plotter#calibration</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+  <p>until 2026-09-15 the paragraph above said &ldquo;all three fit the observations&rdquo; and described
+            the violet curve as refitting &#x03C1;<sub>crit</sub>; the chart shows neither. On 2026-10-20 the technical notes
+            below were folded into this block after a casual simulated-visitor persona found Beginner Path step 3 showed
+            &ldquo;the expert&apos;s notebook&rdquo;.</p>
+</details>
+          </div>
+        </section>
+        <section id="from-gamma-calculator" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/gamma-calculator" style={{ color: 'inherit' }}>\u03B3 Calculator</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>/gamma-calculator</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.5rem' }}>
+            <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+            This block was added 2026-07-27 as a fourth numbered caveat, headed &ldquo;Four caveats&rdquo;, and began
+            &ldquo;Until today this page never applied its map&hellip;&rdquo;. It is a finding about the framework&apos;s
+            parameters rather than a caveat on using the tool, so it now stands on its own. Its last sentence said the flip
+            &ldquo;moves &#x03B3; by a factor ~8&rdquo;. The factor is N<sub>corr</sub> = 17.
+          </details>
+          </div>
+        </section>
+        <section id="from-measurement-without-observers" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/measurement-without-observers" style={{ color: 'inherit' }}>Measurement Without Observers</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/measurement-without-observers#door3-basis" style={{ color: 'var(--color-accent-blue)' }}>/measurement-without-observers#door3-basis</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.82rem' }}>
+          <summary style={{ cursor: 'pointer' }}>Revision note (2026-10-19)</summary>
+          This paragraph said irreversibility &ldquo;is why measurements produce definite outcomes&rdquo;, contradicting
+          the comparison table two sections up.
+        </details>
+          </div>
+        </section>
+        <section id="from-what-synchronism-is-not" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/what-synchronism-is-not" style={{ color: 'inherit' }}>What Synchronism Is Not</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/what-synchronism-is-not" style={{ color: 'var(--color-accent-blue)' }}>/what-synchronism-is-not</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.5rem' }}>
+            <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+            This box used to read &ldquo;6 reparametrizations, 0 galaxy-scale discriminators vs MOND&rdquo; and
+            &ldquo;amplitude is ~80× below reach&rdquo;. The reparametrization count now matches the Honest Assessment
+            scoreboard. &ldquo;0 discriminators&rdquo; read as the retracted claim that no test separated the two models,
+            and the ~80× figure holds only at one choice of knee.
+          </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/what-synchronism-is-not" style={{ color: 'var(--color-accent-blue)' }}>/what-synchronism-is-not</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '1.5rem' }}>
+        <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+        This page used to carry the badge &ldquo;Active-MRH &mdash; Scope Boundaries &mdash; Not a Claim&rdquo;. Before
+        2026-07-09 it carried the deprecated &ldquo;Validated&rdquo;. Active-MRH means a claim in active research focus,
+        which does not describe a scope page, and the badge text carried its own revision history. The verdict badge was
+        removed.
+      </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/what-synchronism-is-not" style={{ color: 'var(--color-accent-blue)' }}>/what-synchronism-is-not</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision note, &ldquo;A replacement for ΛCDM or MOND&rdquo;</summary>
+  <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
+    <li>{"This card used to end: \"The genuinely new claims (environment-dependent RAR scatter, density-dependent wide binaries) are untested.\" The 2026-07-14 environment run refuted the first. The second turned out to depend on the knee."}</li>
+  </ul>
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/what-synchronism-is-not" style={{ color: 'var(--color-accent-blue)' }}>/what-synchronism-is-not</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision note, &ldquo;Proven&rdquo;</summary>
+  <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
+    <li>{"This card used to say \"Site-wide audit total: 6 reparametrizations (4 quantum + Born rule + entity criterion)\", a different list from the Honest Assessment scoreboard's 5, which does not include the entity criterion (Honest Assessment badges that criterion Reparametrization in its own card). It also said the wide-binary and resynchronization predictions \"have not been tested\", without noting that the first depends on an unfixed knee and the second is dynamical decoupling as stated."}</li>
+  </ul>
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/what-synchronism-is-not" style={{ color: 'var(--color-accent-blue)' }}>/what-synchronism-is-not</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision note, &ldquo;A Lorentz-invariant theory&rdquo;</summary>
+  <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
+    <li>{"Card added 2026-09-10: this page, whose job is listing what the framework is not, was missing its single largest fine-tuning problem, which a reader had to find on /honest-assessment instead."}</li>
+  </ul>
+</details>
+          </div>
+        </section>
+        <section id="from-wide-binaries" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/wide-binaries" style={{ color: 'inherit' }}>Wide Binaries</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/wide-binaries#bbn-absolute-boost" style={{ color: 'var(--color-accent-blue)' }}>/wide-binaries#bbn-absolute-boost</Link></p>
+            <details style={{ marginTop: '0.5rem', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+            <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+            This box was titled &ldquo;Feasibility Kill &mdash; Signal Below Gaia Systematics&rdquo;. It said solar-neighbourhood
+            density sits above &#x03C1;<sub>crit</sub>, giving C&nbsp;&asymp;&nbsp;1, a 0.05&ndash;0.4% Newtonian null, and a signal ~80&times;
+            below Gaia&apos;s reach. At the units-hybrid calibration (0.029&middot;V&sup2;, then called &ldquo;published&rdquo;) the density sits far below the knee, so C&nbsp;&asymp;&nbsp;3&times;10&#x207B;&#x2075;
+            and the boost is maximal (3.17&times; in g with the floor). At the archive&apos;s 0.028&middot;V<sup>0.5</sup> it is the factor 1.8&ndash;2.6 (floored) quoted above. The page also said &ldquo;Standard MOND predicts the same anomaly regardless of where the
+            binary system is located&rdquo;, which ignores the External Field Effect. Tier 1 carried the knee-conditional
+            correction from 2026-09-10. It reached this page on 2026-09-17, after a researcher simulated-visitor persona found both errors.
+          </details>
           </div>
         </section>
       </section>

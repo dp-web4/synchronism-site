@@ -32,12 +32,14 @@ export default function PathNav({ currentPath }: { currentPath: string }) {
               marginBottom: '0.35rem',
             }}
           >
-            <Link href="/learning-paths" style={{ color: path.color, fontWeight: 600, textDecoration: 'none' }}>
-              {path.name}
-              {path.kind === 'difficulty' ? ' Path' : ''}
-            </Link>
+            {/* "Part of", because the bar shows on every visit, not only to readers who came via the path (visitor 2026-12-08). */}
             <span>
-              Step {stepIndex + 1} of {path.steps.length}
+              Part of the{' '}
+              <Link href="/learning-paths" style={{ color: path.color, fontWeight: 600, textDecoration: 'none' }}>
+                {path.name}
+                {path.kind === 'difficulty' ? ' Path' : ' path'}
+              </Link>
+              , step {stepIndex + 1} of {path.steps.length}
             </span>
             {prev && (
               <Link href={prev.href} style={{ color: 'var(--color-text-secondary)', textDecoration: 'none' }}>
@@ -49,7 +51,7 @@ export default function PathNav({ currentPath }: { currentPath: string }) {
                 Next: {next.title} &rarr;
               </Link>
             ) : (
-              <span>Final step</span>
+              <span>last step</span>
             )}
           </div>
         );

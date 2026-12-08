@@ -192,15 +192,7 @@ export default function WideBinaries() {
             2026-11-12, pre-registered). The &ldquo;~11&sigma;&rdquo; often quoted here is for a V&sup2; exponent, which is the site&apos;s reading, not the archive&apos;s. The site counts executed tests grouped by root. Whether this becomes its own booked result is
             ledger governance and gates on the project lead.
           </p>
-          <details style={{ marginTop: '0.5rem', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note</summary>
-            This box was titled &ldquo;Feasibility Kill &mdash; Signal Below Gaia Systematics&rdquo;. It said solar-neighbourhood
-            density sits above &#x03C1;<sub>crit</sub>, giving C&nbsp;&asymp;&nbsp;1, a 0.05&ndash;0.4% Newtonian null, and a signal ~80&times;
-            below Gaia&apos;s reach. At the units-hybrid calibration (0.029&middot;V&sup2;, then called &ldquo;published&rdquo;) the density sits far below the knee, so C&nbsp;&asymp;&nbsp;3&times;10&#x207B;&#x2075;
-            and the boost is maximal (3.17&times; in g with the floor). At the archive&apos;s 0.028&middot;V<sup>0.5</sup> it is the factor 1.8&ndash;2.6 (floored) quoted above. The page also said &ldquo;Standard MOND predicts the same anomaly regardless of where the
-            binary system is located&rdquo;, which ignores the External Field Effect. Tier 1 carried the knee-conditional
-            correction from 2026-09-10. It reached this page on 2026-09-17, after a researcher simulated-visitor persona found both errors.
-          </details>
+          
         </div>
 
         <h2 id="dr4">Gaia DR4: released 2 December 2026</h2>

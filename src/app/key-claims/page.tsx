@@ -150,17 +150,7 @@ export default function KeyClaims() {
             only in tiny, still-unobserved collapse-noise effects.) Removing the observer is therefore not by
             itself new; what Synchronism would have to add is a prediction those interpretations do not make.
           </p>
-          <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0 0 0.75rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note (2026-10-06)</summary>
-            This paragraph used to read: &ldquo;Every QM interpretation &mdash; Copenhagen, Many-Worlds, QBism,
-            relational &mdash; is an epicycle patching the same observer-privilege error. Remove the observer from the
-            center and the interpretive machinery becomes unnecessary.&rdquo; As a description of the literature that
-            was false: Many-Worlds, relational QM, Bohmian mechanics, GRW/CSL and the decoherence program do not
-            privilege observers. It is now stated as what it is &mdash; the framework&apos;s motivating wager. In the same
-            pass, the Kochen&ndash;Specker &ldquo;0 of 512&rdquo; line in the caveat below now says that 512 is every
-            assignment (so the result is the theorem itself), and acronyms (MRH, CRT, PRL, CHSH, ALFALFA&ndash;SDSS,
-            EEG/fMRI, AQUAL) are expanded at first use. Flagged by simulated-visitor personas, 2026-10-06.
-          </details>
+          
 
           <h3 style={{ fontSize: '0.9rem', color: 'var(--color-accent-violet)', marginBottom: '0.25rem', marginTop: '1rem' }}>Could the reframe generate different predictions?</h3>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
@@ -197,12 +187,7 @@ export default function KeyClaims() {
                 <em> consistent with, not predicted by</em> this framework — no advance prediction about
                 that experiment was ever registered; the external citation lends no support to the reframe.
               </p>
-              <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0.35rem 0' }}>
-                <summary style={{ cursor: 'pointer' }}>Revision note</summary>
-                This page used to write the formula as &#x0393; = &#x03B3;&sup2;(1 &minus; c), as the archive does, with a
-                note that this &#x03B3; is not the regime parameter. The coupling rate is now written &#x03BA; so that one
-                symbol does not name two quantities on the same page.
-              </details>
+              
             </div>
             <div className="card" style={{ padding: '0.75rem 1rem', margin: 0, borderLeft: '2px solid #f59e0b' }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', flexWrap: 'wrap', gap: '0.5rem' }}>
@@ -294,11 +279,7 @@ export default function KeyClaims() {
               <strong>Status of the two readings:</strong> the literal sequential scan is excluded by single-photon interference; the
               interpretation that keeps the phases is untested (the Speculative badge above scores this reading only).
             </p>
-            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0 0 0.5rem' }}>
-              <summary style={{ cursor: 'pointer' }}>Revision note</summary>
-              The count sentence above used to read &ldquo;the site-wide count as of 2026-07-17 is 4 executed refutations on
-              external data&rdquo;. The count is now read from the site ledger.
-            </details>
+            
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', margin: 0 }}>
               <strong>Prior art:</strong> observer-free/no-special-frame interpretations of QM are an active
               literature. Cramer&apos;s <em>transactional interpretation</em> (1986) removes observer privilege via
@@ -855,12 +836,7 @@ export default function KeyClaims() {
               <Link href="/tier-1-existing#TEST-09" style={{ color: 'var(--color-accent-blue)' }}>TEST-09</Link>; the other,
               TEST-10, tests the same boost ceiling.
             </p>
-            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0.35rem 0 0' }}>
-              <summary style={{ cursor: 'pointer' }}>Revision note</summary>
-              This paragraph used to call TEST-09 &ldquo;the framework&apos;s one genuinely discriminating test&rdquo; and to say
-              the observed slope &ldquo;fired the registered kill criterion at 3.3&sigma;&rdquo;. TEST-10 also discriminated, and
-              3.3&sigma; is the separation between prediction and data, not the kill margin.
-            </details>
+            
           </div>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', margin: 0 }}>
             Also absent: the <Link href="/a2acw" style={{ color: 'var(--color-accent-blue)' }}>A2ACW methodology</Link>,

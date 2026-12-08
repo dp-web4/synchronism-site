@@ -394,3 +394,8 @@ main {
 .honest-link:hover {
   opacity: 1;
 }
+
+/* Long script paths in <code> pushed pages to 460-660 px on a 390 px phone (2026-12-08 check). */
+code {
+  overflow-wrap: anywhere;
+}

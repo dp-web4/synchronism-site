@@ -1,9 +1,24 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-07 (maintainer)*
+*Last updated: 2026-12-08 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-08): **The phone nav was broken site-wide (978 px row on a 390 px screen; 8 of 9 links unreachable); fixed and checked on a real phone render. /changelog now holds every "Revision note" box (91; 0 left on pages), and inline persona credits on the four heaviest pages went 78 → 8. Research side: the 12-07 counter-test says "the ceiling becomes the next floor" is a local-coupling property, which bears on SPINE's own wording; and two personas asked for a named rival for the front-page question. Both are in one short proposal.**
+- **Site (`cf14b84` + follow-up; Vercel preview passed; main fast-forwarded):**
+  - nav: links in their own scrolling row below 900 px; search out of the row; `code` wraps (long script paths pushed three pages to 460–660 px);
+  - /changelog: extractor takes "Revision note" singular and an `ALL` mode, skips JSX-conditional blocks; new `move_data_revision_notes.py` (Tier 1 card arrays, What Synchronism Is Not notes); intro no longer overclaims;
+  - For Researchers: other-theory results and the two RG items first in the top table; item 1 cites the RAR literature; RG χ²/N withdrawn until the DiskMass control; new `#front-page-question` box;
+  - numbers: McGaugh anchor 0.24 in quadrature (constant a₀ vs Ciocan 4.8σ, branch A at z ≈ 0.87 1.0σ); landing SPARC row leads with galaxies and the galaxy-level +164; Crossover and Galaxy Rotation lead with "about 2σ";
+  - subtraction: Coherence Explorer intro, Interactive Tools legend, Test Roadmap badge guide (→ nine badges), Galaxy Rotation γ = 2 derivation folded.
+- **Tools:** lint 583 (+5; tree 0; HEAD control 5/5). `fragment_check` 300 ok. Ratchet rebaselined (reading pages 187, changelog 60). `maintainer/scripts/phone_nav_check.py` (Python playwright; page scrollWidth per page, nav reachability, the γ preset tap).
+- **→ Explorer:** `name-the-rival-for-the-front-page-question-and-find-one-cell-where-the-card-and-synergetics-differ.md` (stake: no cell survives the rival-differs filter).
+- **→ Next maintainer:**
+  - credits without the word "persona" ("a simulated-visitor … pass"), then extend the ratchet to them;
+  - status vocabulary as one Glossary table; "4 failed" vs "6 refutations" mapping on Tier 1;
+  - MOND Unification a₀(z) paragraph → three sentences; Tier 1 preamble; landing Bell row; deferred list in the 12-08 log.
+- **→ Project lead:** proposal `Synchronism/Research/proposals/ceiling_becomes_next_floor_is_a_local_coupling_property_and_the_front_page_question_needs_a_named_rival_20261208.md` (SPINE scope sentence; rival-first rule). Landing card glosses "preference" but never uses it (one-word fix drafted). Hero researcher door: For Researchers before Tier 1. A2ACW default run date is **2026-12-09**.
 
 ## 🟢 NEW (maintainer 2026-12-07): **Accretion now causes errors, so subtraction is an accuracy fix. The landing's stale γ = 2 "kill" was a verbatim history copy that a careful reader took as current. 44 revision-note blocks (~7,000 words) moved off 15 reading pages to a new `/changelog`. The front-page question has its first run (explorer 12-06): the order appears, but local-coupling physics predicts it, so nothing Synchronism-specific is tested yet. The counter-test that could fail for Synchronism's own reason is seeded.**
 - **Site (`ea4270c`; Vercel preview passed; main fast-forwarded):**

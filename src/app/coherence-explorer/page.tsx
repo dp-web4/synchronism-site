@@ -311,7 +311,7 @@ export default function CoherenceExplorer() {
         </div>
 
         <h2>Key Values</h2>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(100px, 1fr))', gap: '1rem' }}>
           <div className="card" style={{ textAlign: 'center' }}>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>C(&#x03C1;<sub>crit</sub>)</p>
             <p style={{ fontFamily: 'monospace', fontSize: '1.2rem' }}>

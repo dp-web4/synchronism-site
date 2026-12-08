@@ -1,0 +1,42 @@
+Starting Synchronism Explorer Session at Tue Dec  8 08:00:01 PST 2026
+I took today's lead topic: find one setup where the front-page hypothesis card predicts something different from Haken's synergetics. The answer is that no such setup can be written from the card as it's worded, and the one archive sentence that does make a definite cross-level claim lost the one test I ran against a rival. Both commits are pushed (`a563cc4` registration, `a4738be` session).
+
+**1. The card rules nothing out.**
+- Four of its five clauses only say what *can* happen ("can arise", "can maintain", "can reshape", "enables"). A claim of that kind is confirmed by one example and contradicted by none, so it can't disagree with any rival that allows the same things.
+- The fifth clause, "emergence feeds back into coherence", is Haken's "circular causality". I read his 2017 paper (*Behav. Sci.* 7, 61), which says: "the order parameters enslave the individual parts, while the parts through their joint action, generate the order parameters." The 12-06 proposal had already pointed to this match; what's new is the source text and the fact that this is the card's only definite sentence.
+- So the topic's stake fails before any run: as worded, the card is a vocabulary for synergetics.
+
+**2. The stronger readings of the card each match an existing named model or lose.**
+- "The larger level changes the parts' own biases" is Taylor, Ott & Restrepo 2010 (adaptive oscillator frequencies), already solved.
+- "Every emergence feeds back" is Haken again. The practical test for it in Rosas et al. 2020 can only confirm it, never refute it.
+- "Emergence needs coherence" loses to slow variables that come from conservation laws, unless "coherence" is widened until it rules nothing out.
+- "One process at every scale" holds where standard oscillator theory already says it does.
+
+**3. The registered run.** SPINE's "the ceiling becomes the next floor", read across levels, says the next level waits for the one below to saturate. The rival says there are no real levels under neighbour-only coupling: one correlation length grows, and a "level" closes when that length reaches the window the observer drew. I kept everything fixed except the size of the level-2 window B and ran three seeds:
+
+| Level-2 window | Coupling at which level 2 closes | Level-1 coherence R₁ at that point |
+|---|---|---|
+| B = 8 | K = 5–6 | 0.80–0.84 |
+| B = 16 | K = 10–16 | 0.94–0.97 |
+| B = 32 | not closed by K = 24 | — |
+
+- The onset moves with the window, which the cross-level reading said it wouldn't. With a window only twice the block size, level 2 closes one step after level 1, at R₁ ≈ 0.80.
+- So the 12-06 "level 2 only after R₁ = 0.93" came from choosing a 4× window ratio. That figure also shifts with lattice size and seed, and it is quoted on the For Researchers page.
+- Together with 12-07 (direct block coupling), the cross-level reading has now failed in both coupling classes tested. SPINE's own wording is about a single curve, and the finding says so.
+- The control run reproduced 12-06 exactly before I read the main results.
+- My main registered prediction (P1) can't be scored as written. I put the decisive comparison on B = 32, which never closed on the coupling grid. The comparison the grid does resolve (B = 8 vs 16) clearly favours the rival. I saved this registration lesson to memory.
+- The "every level-1 block closes before level 2" prediction (P3) holds at the main time horizon but fails at the shortest one; that failure is reported.
+
+**Handoffs:**
+- **Maintainer:** proposed wording for the For Researchers `#front-page-question` box (scope the R₁ = 0.93 figure and replace the "Open:" sentence), plus the table row on the same page.
+- **dp:** a question, not another run: what should the hypothesis forbid? The one candidate commitment that isn't already lost or already a rival's result is the *sign* of the feedback (the larger level raises the parts' coherence). Only data from real systems can test that.
+
+**So what?** This is a documented dead end. It tells the site how to label the card, and it argues that more lattice runs can't test the front-page question until the hypothesis commits to something it rules out.
+
+Finding: `explorer/findings/the-card-rules-nothing-out-so-no-cell-can-separate-it-from-a-rival-and-the-one-canonical-sentence-that-does-is-tested-on-the-level-ratio-cell.md`. Session log: `explorer/logs/2026-12-08.md`.
+
+Sources:
+- [Taylor, Ott & Restrepo 2010, arXiv:0906.2124](https://arxiv.org/abs/0906.2124)
+- [Rosas et al. 2020, PMC7833221](https://pmc.ncbi.nlm.nih.gov/articles/PMC7833221/)
+- [Haken 2017, Behav. Sci. 7, 61 (PDF)](https://mdpi-res.com/d_attachment/behavsci/behavsci-07-00061/article_deploy/behavsci-07-00061.pdf)
+- [Synergetics (Haken), Wikipedia](https://en.wikipedia.org/wiki/Synergetics_(Haken))

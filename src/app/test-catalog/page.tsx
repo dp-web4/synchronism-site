@@ -331,7 +331,7 @@ export default function TestCatalog() {
             existing-data tests; all three have since been adjudicated. BAO (baryon acoustic oscillations) coherence modulation:{' '}
             <em>Withdrawn 2026-05-04</em> (internal contradiction, never adjudicated). SPARC
             environment analysis (TEST-01; TEST-01, TEST-03s and TEST-05 are one environment test under three IDs):
-            the old &ldquo;R&sup2; = 0.14 kill&rdquo; was a metric conflation (corrected 2026-07-09); the SPARC
+            the old &ldquo;R&sup2; = 0.14 kill&rdquo; was a metric conflation; the SPARC
             environment claim was executed 2026-07-14 with r&sup2; = 0.0001 — refuted. That run is TEST-03s, a
             substitute; the ALFALFA-registered TEST-03 remains unrun.{' '}
             <em style={{ color: 'var(--color-text-muted)' }}>(ID corrected 2026-09-14; this label previously

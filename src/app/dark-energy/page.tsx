@@ -45,12 +45,6 @@ export default function DarkEnergy() {
           family. This page shows the construction, what it predicts, how
           the covariant check sharpened the verdict, and exactly what evidence would change it.
         </p>
-        <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
-          (This URL returned 404 until 2026-08-12, while the sector lived in prose inside the{' '}
-          <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>{' '}
-          &mdash; two expert simulated-visitor passes independently hit the gap. The fragmentation was the friction;
-          this page is the fix.)
-        </p>
       </section>
 
       <section className="section content-width">
@@ -72,7 +66,7 @@ export default function DarkEnergy() {
           sector-dependent constants, stated here where the sector is introduced.
         </p>
         <p>
-          <strong>Two things the construction is, stated plainly (added 2026-09-14).</strong> First, inverting the
+          <strong>Two things the construction is, stated plainly.</strong> First, inverting the
           definition gives C&nbsp;=&nbsp;&rho;<sub>m</sub>/(&rho;<sub>m</sub>&nbsp;+&nbsp;&rho;<sub>DE</sub>):{' '}
           <strong>cosmological &ldquo;coherence&rdquo; is the model&apos;s matter fraction &Omega;<sub>m</sub>(a)</strong>,
           identically, at every epoch and every &gamma;. That is why C&#x2080;&nbsp;=&nbsp;&Omega;<sub>m</sub> is forced
@@ -138,7 +132,7 @@ export default function DarkEnergy() {
             dark energy are one fluid and the pressure acts on the matter perturbation itself. The explorer&apos;s run shows both sides: at
             &gamma; = 0.4999 the matter power at k = 0.1 h/Mpc is 6&times; &Lambda;CDM&apos;s (blow-up), and at &gamma; = 0.5005 it is
             0.007&times; (Jeans suppression). That is the Sandvik et&nbsp;al. pair, one failure on each side.{' '}<strong>Which reading this bound belongs to:</strong> the fluid one. Under the modified-G reading of the same substitution there is no pressure term at all; its growth number (+21&nbsp;% in f&sigma;&#x2088;(0.51)) is at <a href="#growth-readings" style={{ color: 'var(--color-accent-blue)' }}>growth readings</a> and is excluded by the ISW sign and lensing (explorer 2026-10-07). Labelled 2026-10-10.{' '}
-            <strong>Which sound speed (added 2026-09-23):</strong> the pin uses the <em>adiabatic</em> c<sub>s</sub>&sup2; =
+            <strong>Which sound speed:</strong> the pin uses the <em>adiabatic</em> c<sub>s</sub>&sup2; =
             dP/d&rho; that a barotropic &rho;<sub>DE</sub> = f(&rho;<sub>m</sub>) forces. It does not hold under the other two
             conventions an EFT-of-dark-energy reader will ask about. With c<sub>s</sub>&sup2; = 0 there is no pressure term and
             the pin disappears (the 2026-08-18 no-Jeans analysis is that case). With a rest-frame c<sub>s</sub>&sup2; = 1 the
@@ -475,7 +469,7 @@ export default function DarkEnergy() {
             three written predictions failed: the enhancement is late-time-limited, so smaller than expected).
           </p>
           <p id="modified-g-llr" style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', marginTop: '0.6rem', background: 'rgba(239,68,68,0.06)', border: '1px solid rgba(239,68,68,0.3)', borderRadius: '0.375rem', padding: '0.6rem 0.8rem' }}>
-            <strong>The modified-G reading also fails locally, with no growth model needed (added 2026-11-05).</strong> If
+            <strong>The modified-G reading also fails locally, with no growth model needed.</strong> If
             G<sub>eff</sub> = G/C(&rho;&#772;<sub>m</sub>) is the G that binds the Earth and the Moon, it drifts as the mean density
             falls: &#x0120;/G = 3H<sub>0</sub> &middot; d ln C/d ln &rho;. With C<sub>0</sub> = &Omega;<sub>m</sub>, at &gamma; = &frac12; this is
             exactly 3(1 &minus; &Omega;<sub>m</sub>)H<sub>0</sub> = <strong>1.4&times;10<sup>&minus;10</sup> per year</strong>. Lunar laser ranging

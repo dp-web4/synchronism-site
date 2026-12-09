@@ -75,7 +75,7 @@ export default function CoherenceFunction() {
 
         <div style={{ background: 'rgba(56,189,248,0.09)', border: '1px solid rgba(56,189,248,0.35)', borderRadius: '0.375rem', padding: '0.75rem 1rem', marginBottom: '1rem', fontSize: '0.88rem', color: 'var(--color-text-secondary)' }}>
           <strong style={{ color: '#38bdf8' }}>The identity the Hill form above was one substitution short of
-          (added 2026-08-02):</strong>{' '}
+         :</strong>{' '}
           set &#x03B3;&nbsp;=&nbsp;1/2 in the identity above. Then 2&#x03B3;&nbsp;=&nbsp;1 and it collapses to
           C&nbsp;=&nbsp;[(1+x)&minus;1]/[(1+x)+1]&nbsp;=&nbsp;x/(x+2)&nbsp;=&nbsp;&#x03BC;<sub>simple</sub>(x/2)
           &mdash; MOND&apos;s simple interpolating function &#x03BC;<sub>simple</sub>(u) = u/(1+u), <strong>identically,
@@ -109,7 +109,7 @@ export default function CoherenceFunction() {
         </div>
 
         <div id="how-c-enters-dynamics" style={{ background: 'rgba(56,189,248,0.07)', border: '1px solid rgba(56,189,248,0.3)', borderRadius: '0.375rem', padding: '0.75rem 1rem', marginBottom: '1rem', fontSize: '0.88rem', color: 'var(--color-text-secondary)' }}>
-          <strong style={{ color: '#38bdf8' }}>How C enters dynamics &mdash; in one place (added 2026-09-11).</strong>{' '}
+          <strong style={{ color: '#38bdf8' }}>How C enters dynamics &mdash; in one place.</strong>{' '}
           C(&#x03C1;) on its own predicts nothing; it has to be coupled to gravity. A simulated-visitor graduate-physics persona
           found that no equation page said how, so two of the six refutations could not be reconstructed from them.
           Four things differ from the headline equation above:
@@ -165,7 +165,7 @@ export default function CoherenceFunction() {
               40&ndash;110 of 153 discs. These verdicts therefore hold at fixed disc thickness. A self-consistent vertical equilibrium has not been
               solved (explorer 2026-11-14).</li>
           </ol>
-          <p style={{ margin: '0.75rem 0 0.35rem', fontWeight: 600 }}>Which C, in one table (added 2026-09-23)</p>
+          <p style={{ margin: '0.75rem 0 0.35rem', fontWeight: 600 }}>Which C, in one table</p>
           <div style={{ overflowX: 'auto' }}>
             <table style={{ borderCollapse: 'collapse', fontSize: '0.82rem', width: '100%' }}>
               <thead>
@@ -259,7 +259,7 @@ export default function CoherenceFunction() {
 
         <div style={{ background: 'rgba(239,68,68,0.06)', border: '1px solid rgba(239,68,68,0.28)', borderRadius: '0.375rem', padding: '0.75rem 1rem', marginBottom: '1rem', fontSize: '0.88rem', color: 'var(--color-text-secondary)' }}>
           <strong style={{ color: '#ef4444' }}>The first question a physicist asks, answered where the equation
-          is defined (moved here 2026-07-18):</strong>{' '}
+          is defined:</strong>{' '}
           &#x03C1; has no stated units and no measurement protocol, and <strong>no protocol maps any laboratory
           or astronomical observable to the coherence value C, in any domain</strong>. N<sub>corr</sub> (inside
           &#x03B3;) is asserted rather than counted on every scale where it is used. C is therefore doubly
@@ -348,7 +348,7 @@ export default function CoherenceFunction() {
           mentions. Among the survivors (tanh, erf-log, Hill, exponential-&#x03BD;) the data cannot
           distinguish (mutual &#x0394;BIC &le; 8.9). tanh with &#x03B3; free finishes last of the four, but the same curve at
           &#x03B3; = &frac12; <em>is</em> the table&apos;s &ldquo;Hill n = 1 pinned&rdquo; row, second best: the shape is not disfavoured, and
-          freeing &#x03B3; adds a parameter the data do not use. <strong>Effective-N caveat (added 2026-09-24):</strong> every
+          freeing &#x03B3; adds a parameter the data do not use. <strong>Effective-N caveat:</strong> every
           &#x0394;BIC in this table treats the 2,807 points as independent. Elsewhere the site discounts the same SPARC points for
           correlation along each curve, by about 5.6&times; (/galaxy-rotation, +184 &rarr; 33) or 20&times; (/core-idea,
           +2843 &rarr; +142). Divided by either factor, all three &ldquo;refuted&rdquo; forms (+23.8, +46.7, +58.0) fall near or below
@@ -426,7 +426,7 @@ export default function CoherenceFunction() {
               <tr><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>tanh-log, &#x03B3;=2 pinned (the framework&apos;s asserted value)</td><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>pinned</td><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>0.1485</td><td style={{ padding: '0.2rem 0' }}><strong style={{ color: '#ef4444' }}>+184.0</strong> <span style={{ fontSize: '0.8em' }}>(points independent; +10.9 at N_eff &asymp; 150, at the decisive line)</span></td></tr>
             </tbody>
           </table>
-          <strong>A consistency check the table passes without saying so (added 2026-09-06):</strong> free-&#x03B3;
+          <strong>A consistency check the table passes without saying so:</strong> free-&#x03B3;
           tanh-log (+7.1) and Hill n=1 (&minus;0.7) are the same curve at &#x03B3; &asymp; &frac12;, so their BIC gap
           should be exactly the one-parameter penalty ln&nbsp;N = ln&nbsp;2807 = 7.94. The gap is 7.8. That is the
           cleanest single demonstration on this page that &#x03B3; adds nothing to MOND&apos;s &#x03BC;.{' '}

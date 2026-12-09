@@ -17,7 +17,7 @@ export default function MeasurementWithoutObservers() {
       <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginTop: '0.5rem' }}>
         <strong>In plain words:</strong> this page is a way of <em>describing</em> decoherence, not a new test. Standard
         quantum mechanics already says no conscious observer is needed: contact with a large environment is enough.{' '}
-        <strong>Status in one line (added 2026-10-10):</strong> an interpretation with no rate equation. There is no decoherence
+        <strong>Status in one line:</strong> an interpretation with no rate equation. There is no decoherence
         rate, no Lindblad form, and no apparatus calibrated to N<sub>corr</sub>; the one quantitative item on the site&apos;s quantum
         side is a Planck-scale diffusion heating bound that kills the one rate considered. The title promises a measurement
         theory; the page delivers a reading of one.

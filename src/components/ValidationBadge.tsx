@@ -42,30 +42,35 @@ export default function ValidationBadge({ status, label }: ValidationBadgeProps)
   // Contract (2026-07-08): every badge displays its formal status name, even when a
   // free-text finding label is supplied — labels describe the specific result, they
   // are not additional badge types. Skip the prefix if the label already contains it.
-  const text = !label
-    ? config.defaultLabel
-    : label.toLowerCase().includes(config.defaultLabel.toLowerCase())
-      ? label
-      : `${config.defaultLabel} — ${label}`;
+  // 2026-12-09: the pill holds the status name only; a free-text label renders beside it in normal case.
+  // Upper-casing 30-50 word labels turned γ into Γ and σ into Σ (a different symbol on this site), and three
+  // simulated readers skipped everything after the first word.
+  const name = config.defaultLabel;
+  let note = label ?? '';
+  if (note.toLowerCase().startsWith(name.toLowerCase())) note = note.slice(name.length);
+  note = note.replace(/^[\s—–:|-]+/, '');
   // 2026-09-05: every badge instance now links to the canonical definitions anchor. Rendered as a
   // span with a click handler (not <a>) because badges frequently sit inside card <Link>s, where a
   // nested anchor is invalid HTML; stopPropagation keeps the card link from firing too.
   const definitionsHref = '/honest-assessment#validation-badge-definitions';
   return (
-    <span
-      className={config.className}
-      title={`${config.defaultLabel}: ${config.definition} — click for all badge definitions`}
-      role="link"
-      tabIndex={0}
-      aria-label={`${config.defaultLabel}: ${config.definition}. Opens badge definitions.`}
-      style={{ cursor: 'help' }}
-      onClick={(e) => { e.preventDefault(); e.stopPropagation(); window.location.assign(definitionsHref); }}
-      onKeyDown={(e) => { if (e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); window.location.assign(definitionsHref); } }}
-    >
-      {text}
-      {/* 2026-11-02: visible affordance. A technical-writer persona read the chips as hover-only; they were clickable,
-          but nothing on screen said so (and touch screens have no hover). */}
-      <span aria-hidden="true" style={{ marginLeft: '0.35em', opacity: 0.7, fontSize: '0.85em' }}>&#x24D8;</span>
+    <span>
+      <span
+        className={config.className}
+        title={`${name}: ${config.definition} — click for all badge definitions`}
+        role="link"
+        tabIndex={0}
+        aria-label={`${name}: ${config.definition}. Opens badge definitions.`}
+        style={{ cursor: 'help' }}
+        onClick={(e) => { e.preventDefault(); e.stopPropagation(); window.location.assign(definitionsHref); }}
+        onKeyDown={(e) => { if (e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); window.location.assign(definitionsHref); } }}
+      >
+        {name}
+        <span aria-hidden="true" style={{ marginLeft: '0.35em', opacity: 0.7, fontSize: '0.85em' }}>&#x24D8;</span>
+      </span>
+      {note && (
+        <span style={{ marginLeft: '0.45em', fontSize: '0.8rem', color: 'var(--color-text-secondary)', lineHeight: 1.5 }}>{note}</span>
+      )}
     </span>
   );
 }

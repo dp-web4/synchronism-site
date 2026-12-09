@@ -87,7 +87,7 @@ const speculativeTools = [
   {
     title: 'Consciousness Threshold Demo',
     href: '/consciousness-demo',
-    desc: 'A static chart with hover notes, not an interactive tool: no controls. Watch 7 "independent" approaches converge on C ≈ 0.50 — because they share one assumption. The convergence is geometric, not empirical: any approach keyed to the midpoint of a [0,1)-bounded range lands near 0.50 by construction. The threshold is untestable as stated (no calibration to EEG/fMRI/IIT/PCI* exists; the one cited test measured a different variable). An artifact lesson, not a finding about consciousness. Static chart with hover tooltips, no controls (labelled 2026-10-10).',
+    desc: 'A static chart with hover notes, not an interactive tool: no controls. Watch 7 "independent" approaches converge on C ≈ 0.50 — because they share one assumption. The convergence is geometric, not empirical: any approach keyed to the midpoint of a [0,1)-bounded range lands near 0.50 by construction. The threshold is untestable as stated (no calibration to EEG/fMRI/IIT/PCI* exists; the one cited test measured a different variable). An artifact lesson, not a finding about consciousness. Static chart with hover tooltips, no controls.',
     level: 'Intermediate',
     state: 'Artifact Lesson',
     epistemic: 'consciousness' as EpistemicStatus,
@@ -179,8 +179,7 @@ export default function InteractiveTools() {
 
       <div style={{ marginTop: '2rem', padding: '1rem', borderRadius: '8px', background: 'rgba(56, 189, 248, 0.05)', border: '1px solid rgba(56, 189, 248, 0.15)', marginBottom: '2rem' }}>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', margin: 0 }}>
-          <strong>Where to start:</strong> Coherence Explorer (Model Explainer) → Galaxy Plotter (Model Explainer) → Honest Assessment.
-          <span style={{ color: 'var(--color-text-muted)' }}> &ldquo;Model Explainer&rdquo; is a content grouping (tools that show how the equation works), not a status badge — no tool here certifies the model as correct; see the badge definitions on the Honest Assessment. Each tool page repeats its card label next to its own claim badges, with a one-line &ldquo;tool type / claim status&rdquo; caption (the Galaxy Plotter, for example, is a Model Explainer whose drawn equation is badged Failed and whose MOND-matching stand-in is badged Reparametrization).</span>
+          <strong>Where to start:</strong> Coherence Explorer → Galaxy Plotter → Honest Assessment. No tool here certifies the model as correct.
           The tools above illustrate the framework&apos;s core equation and its known reparametrizations, including the parts that failed.
         </p>
       </div>

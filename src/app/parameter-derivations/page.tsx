@@ -61,7 +61,7 @@ export default function ParameterDerivations() {
               (item 8) at fixed (&#x03B3;, A) changes it by up to 6.35&times;10<sup>4</sup>. The Fisher correlation of (ln &#x03B3;, ln A) is
               +1.000000 (&#x03BA; = 3.6&times;10<sup>8</sup>): the two are one parameter in the galaxy sector, and neither is
               identifiable there. The CLT point below stands, but the practical verdict on &#x03B3; is not &ldquo;wrong sign&rdquo;
-              so much as <em>unmeasurable where it was fitted</em>. <strong>Scope (added 2026-11-20):</strong> this scan used A&middot;V&sup2; with
+              so much as <em>unmeasurable where it was fitted</em>. <strong>Scope:</strong> this scan used A&middot;V&sup2; with
               A = 0.029, the units slip of item 3, where every disc sits in the linear regime C &asymp; &#x03B3;&#x03C1;/(A&middot;V&sup2;) and only &#x03B3;/A
               enters, so a correlation of +1 is automatic. With one free global knee, &#x03B3; and &#x03C1;<sub>c</sub> are separately identified on the
               same discs (correlation +0.89, explorer 2026-11-02), and at the archive&apos;s 0.028&middot;V<sup>0.5</sup> 45 of 122 SPARC galaxies have points
@@ -741,7 +741,7 @@ export default function ParameterDerivations() {
               <br />&bull; B<sub>max</sub> = 3.175 (1/&#x03A9;<sub>m</sub>): n = 3.347, |&#x0394;n| = 0.406 &mdash; <strong>fires</strong>
               <br />&bull; B<sub>max</sub> = 5.389 ((&#x03A9;<sub>m</sub>&minus;&#x03A9;<sub>b</sub>)/&#x03A9;<sub>b</sub>): n = 3.456, |&#x0394;n| = 0.297 &mdash; <strong>does not fire</strong> (the registered threshold is a strict &gt; 0.3; this misses it by 0.003, about 0.03&sigma; of the slope error, so the verdict is decided at the third decimal)
               <br />&bull; B<sub>max</sub> = 6.389 (&#x03A9;<sub>m</sub>/&#x03A9;<sub>b</sub>): n = 3.492, |&#x0394;n| = 0.260 &mdash; <strong>does not fire</strong> (data slope n<sub>obs</sub> = 3.753 &plusmn; 0.100 throughout; the |&#x0394;n| = 0.300 edge falls at B<sub>max</sub> &asymp; 5.31, re-run 2026-10-30)
-              <br />What each ceiling presupposes (added 2026-10-27): 1/&#x03A9;<sub>m</sub> is the framework as written (C floored at the cosmic C<sub>0</sub> = &#x03A9;<sub>m</sub>, which contains cold dark matter); &#x03A9;<sub>m</sub>/&#x03A9;<sub>b</sub> is a galaxy sector that replaces dark matter, a premise the dark-energy sector cannot carry (2026-09-22). The non-firing branch is a variant whose cosmology fails.
+              <br />What each ceiling presupposes: 1/&#x03A9;<sub>m</sub> is the framework as written (C floored at the cosmic C<sub>0</sub> = &#x03A9;<sub>m</sub>, which contains cold dark matter); &#x03A9;<sub>m</sub>/&#x03A9;<sub>b</sub> is a galaxy sector that replaces dark matter, a premise the dark-energy sector cannot carry (2026-09-22). The non-firing branch is a variant whose cosmology fails.
               <br />
               Pre-fixed rule: the kill stands iff it fires under every candidate. It does not. <strong>Both
               discriminating galaxy-sector kills now rest on the same undefended choice of cosmic ratio</strong>, and

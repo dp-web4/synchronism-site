@@ -183,7 +183,7 @@ export default function CoreIdea() {
               A &times; V<sub>flat</sub>&sup2;: saturation knee (not a critical point)
               <span style={{ color: '#ef4444', display: 'block', marginTop: '0.35rem', fontSize: '0.95em' }}>
                 ⚠ <strong>This scaling is refuted, and had been sitting here uncaveated
-                (added 2026-07-27).</strong> The{' '}
+               .</strong> The{' '}
                 <Link href="/glossary#BTFR" style={{ color: 'var(--color-accent-blue)' }}>BTFR</Link> (Baryonic Tully&ndash;Fisher Relation: a
                 galaxy&apos;s visible mass grows roughly as its rotation speed to the fourth power) forces &#x03C1;<sub>crit</sub> &#x221D; V<sup>&minus;2</sup>,
                 the opposite sign to the V<sup>+2</sup> written above: at the knee GM/r² = a₀ gives
@@ -383,7 +383,7 @@ export default function CoreIdea() {
           analytic function vanishing at the origin, not a measurement.) That is the diagnostic result
           that rules out C(&#x03C1;) as a Landau-theory continuum
           order parameter &mdash; a category error, not a near miss. <strong>The cost of this dismissal,
-          stated where it is made (added 2026-07-23):</strong> abandoning criticality means abandoning
+          stated where it is made:</strong> abandoning criticality means abandoning
           universality classes entirely &mdash; so every &ldquo;phase transition&rdquo; phrasing elsewhere
           on this site is decorative vocabulary, not physics. The compander reframing absorbs this
           honestly, but the trade should be visible: no critical point &rArr; no universality &rArr; no

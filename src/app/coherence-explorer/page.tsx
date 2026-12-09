@@ -150,7 +150,7 @@ export default function CoherenceExplorer() {
               {gamma > 0 && <span title="Width of the rise from C = 0.1 to C = 0.9, in decades of density (1 dex = a factor of 10). Above γ ≈ 1 it barely shrinks; more γ mostly moves the rise to lower density." style={{ color: 'var(--color-text-muted)', fontSize: '0.8em' }}> &middot; width {Math.log10((Math.exp(Math.atanh(0.9) / gamma) - 1) / (Math.exp(Math.atanh(0.1) / gamma) - 1)).toFixed(2)} dex <span style={{ color: 'var(--color-text-muted)' }}>(the rise from 10% to 90% takes a {(() => { const w = Math.log10((Math.exp(Math.atanh(0.9) / gamma) - 1) / (Math.exp(Math.atanh(0.1) / gamma) - 1)); return w < 3 ? `${Math.round(Math.pow(10, w))}×` : `10^${w.toFixed(0)}×`; })()} increase in density)</span></span>}
             </label>
             <input
-              type="range" min="0.01" max="4.0" step="0.01" value={gamma}
+              type="range" min="0.05" max="4.0" step="0.01" value={gamma}
               onChange={e => setGamma(parseFloat(e.target.value))}
               style={{ width: '100%' }}
             />
@@ -207,7 +207,7 @@ export default function CoherenceExplorer() {
               read the straight-line statement from the numbers, not the chart (explorer measurement 2026-09-03). The free density fit puts the knee elsewhere: at 4.4&times;10<sup>&minus;6</sup> M<sub>&#x2609;</sub>/pc&sup3;, below every disc, so its discs sit at x ~ 10&sup3;&ndash;10&#x2075; in the log regime, not the linear one, where C runs about 0.31&ndash;0.49 and &#x03B3; and &#x03C1;<sub>c</sub> are separately identified. (The page opened at &#x03B3; = 0.49 until 2026-11-16; it now opens at a display value of 1.)
             </p>
             <p style={{ color: '#fbbf24', fontSize: '0.75rem', marginTop: '0.35rem', borderLeft: '2px solid rgba(245,158,11,0.6)', paddingLeft: '0.5rem' }}>
-              <strong>Two models, one curve (added 2026-09-06).</strong> &ldquo;&#x03B3; &#x2248; 0.49 fits SPARC and fails
+              <strong>Two models, one curve.</strong> &ldquo;&#x03B3; &#x2248; 0.49 fits SPARC and fails
               Cassini&rdquo; is a fact about the <em>acceleration-keyed</em> branch, x = g<sub>obs</sub>/a<sub>0</sub>&prime;
               (the compander used as an implicit interpolating function and solved for g<sub>obs</sub>; see{' '}
               <Link href="/galaxy-rotation" style={{ color: '#fbbf24' }}>Galaxy Rotation</Link>).
@@ -249,12 +249,12 @@ export default function CoherenceExplorer() {
             <summary style={{ cursor: 'pointer', fontSize: '0.78rem', color: 'var(--color-text-secondary)' }}>For physicists: why this slider carries no shape information, and where C = 0.5 sits</summary>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.75rem', marginTop: '0.25rem', borderLeft: '2px solid rgba(139,92,246,0.6)', paddingLeft: '0.5rem' }}>
               <strong style={{ color: '#a78bfa' }}>This slider carries no shape information &mdash; and that is the
-              point (added 2026-08-08).</strong> C depends on &#x03C1; and &#x03C1;<sub>crit</sub> only through the
+              point.</strong> C depends on &#x03C1; and &#x03C1;<sub>crit</sub> only through the
               single ratio x = &#x03C1;/&#x03C1;<sub>crit</sub>, <em>exactly</em>, not just asymptotically. On the
               log axis this slider therefore performs a rigid horizontal translation by
               &minus;log<sub>10</sub>&#x03C1;<sub>crit</sub> and changes nothing about the curve&apos;s shape:
               the tool is a <strong>one-parameter family plus a pan control</strong>, presented as two parameters.
-              That is not a UI nit, but it is not a &#x03B3;&#x2194;&#x03C1;<sub>crit</sub> degeneracy either (corrected 2026-09-29): a pan and a shape parameter are separately identifiable once data cross the knee, and
+              That is not a UI nit, but it is not a &#x03B3;&#x2194;&#x03C1;<sub>crit</sub> degeneracy either: a pan and a shape parameter are separately identifiable once data cross the knee, and
               SPARC does identify the shape (&#x03B3; = 2 and &#x03B3; = 0.489 differ by ΔBIC 184 with a&#x2080;&prime; profiled in both).
               What the galaxy fit cannot do is tell its shape from MOND&apos;s: the identified shape near &#x03B3; = &frac12; <em>is</em> the
               simple &#x03BC;, and in the deep regime only the combination &#x03B3;/a&#x2080;&prime; is measured. Read the abscissa as

@@ -10,8 +10,6 @@ import { learningPaths } from '@/lib/paths';
 // Physics/Chemistry/Philosophy journeys).
 const difficultyPaths = learningPaths.filter(p => p.kind === 'difficulty');
 // Computed, not hand-written: a 2026-10-12 visitor found "none of the paths include a tool" while Beginner step 3 was the Plotter.
-const TOOL_HREFS = new Set(['/chemistry-correlation-explorer', '/coherence-explorer', '/consciousness-demo', '/equation-walkthrough', '/galaxy-plotter', '/gamma-calculator', '/crossover-regime-visualizer']);
-const pathsWithTools = learningPaths.filter(p => p.steps.some(s => TOOL_HREFS.has(s.href)));
 const domainPaths = learningPaths.filter(p => p.kind === 'domain');
 
 type PathEntry = (typeof learningPaths)[number];
@@ -109,13 +107,8 @@ export default function LearningPaths() {
         Choose by difficulty level or by topic. Each path builds concepts sequentially.
       </p>
       <p style={{ color: 'var(--color-text-muted)', marginBottom: '2rem', maxWidth: '65ch', fontSize: '0.85rem' }}>
-        Topic tracks are entry points; only the Advanced path covers the derivation chain. Separately,{' '}
-        {pathsWithTools.length === 0 ? `none of the ${learningPaths.length} paths` : `${pathsWithTools.length} of the ${learningPaths.length} paths (${pathsWithTools.map(p => p.name).join(', ')})`}{' '}
-        {pathsWithTools.length === 1 ? 'includes' : 'include'} an{' '}
-        <Link href="/interactive-tools" style={{ color: 'var(--color-accent-blue)' }}>interactive tool</Link> as a step &mdash;
-        if you want the equation explained rather than stated, try{' '}
-        <Link href="/equation-walkthrough" style={{ color: 'var(--color-accent-blue)' }}>Equation Anatomy</Link>{' '}
-        (a tool with its own step-by-step tour, not a step on any path).
+        Topic tracks are entry points; only the Advanced path covers the derivation chain. Want the equation explained step by step? Try{' '}
+        <Link href="/equation-walkthrough" style={{ color: 'var(--color-accent-blue)' }}>Equation Anatomy</Link>.
       </p>
 
       <h2 style={{ fontSize: '1.1rem', marginBottom: '1rem' }}>By Difficulty</h2>

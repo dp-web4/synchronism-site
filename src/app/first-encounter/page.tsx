@@ -9,7 +9,11 @@ import RelatedConcepts from '@/components/RelatedConcepts';
 const steps = [
   {
     title: 'Start with Density',
-    content: `A single electron floating in a vacuum — almost nothing around it to interact with. Now: the core of a neutron star, where matter is packed 10¹⁴× denser than lead and everything is interacting with everything. That difference is density (ρ): how much stuff is packed into a given space. Every number on this site that feeds the equation is a density. (The framework's philosophy uses a broader word, "presence", for the same symbol; that broader reading has never been turned into a measurement, so this page sticks to density.) But which stuff counts? Only the neighbors close enough to actually influence the system — everything beyond some horizon might as well not exist. Synchronism calls that horizon the MRH (Markov Relevancy Horizon — the name borrows from a "Markov blanket", a statistician's term for the set of neighbours that, once you know them, make everything further away irrelevant): the bubble of nearest neighbors that matter. Everything outside the bubble can be ignored. (The formal version, if you want it: the minimal set of degrees of freedom whose transitions materially influence coherence — same idea, stated precisely.) A single atom doesn’t “feel” the Andromeda galaxy — it only responds to what’s immediately around it; Andromeda is outside its MRH. See the Glossary for the full definition. Synchronism starts here: density, measured within that bubble, is the universal input.`,
+    content: `A single electron floating in a vacuum: almost nothing around it to interact with. The core of a neutron star: matter packed 10¹⁴× denser than lead, everything interacting with everything. That difference is density (ρ): how much stuff is packed into a given space.
+
+But which stuff counts? Only the neighbours close enough to matter. A single atom doesn’t “feel” the Andromeda galaxy; it responds to what is immediately around it.
+
+Synchronism calls that bubble of neighbours the MRH (Markov Relevancy Horizon; the Glossary has the full definition). Density, measured inside that bubble, is the equation’s one input.`,
     highlight: '\u03C1 (density)',
   },
   {
@@ -18,7 +22,7 @@ const steps = [
     The symbol γ (gamma) is a dial for how wide the switch is; the next section is about it, and you can read this one without it. ρ_crit is the reference density where the switch is partway on.
     What tanh does, in plain words: it is an S-shaped curve, like a dimmer switch — flat at first, then rising,
     then levelling off near 1. Feed it a small number and it outputs nearly 0; feed it a large number and it outputs nearly 1, with no abrupt jump.
-    What ln does, in plain words: it squashes huge ranges, so 10×, 100× and 1000× the reference density become evenly spaced steps (about 2.4, 4.6 and 6.9: ln of 11, 101 and 1001, because of the +1). That lets one dimmer switch cover densities that differ by many factors of ten.
+    What ln does, in plain words: it squashes huge ranges, so 10×, 100× and 1000× the reference density become evenly spaced steps. That lets one dimmer switch cover densities that differ by many factors of ten.
     Out comes a number between 0 and 1. Zero means sparse and independent — few neighbors, each element acting on its own.
     One means dense and collective — everything interacting, behavior dominated by the crowd.
     Why a superconductor, everything marching in step, does not score high: C here depends only on how densely matter is packed, and a metal is no denser once it becomes superconducting. The quantum order that makes it special is something this formula cannot see. That mismatch with the marching-band picture is part of what went wrong.`,
@@ -26,33 +30,25 @@ const steps = [
   },
   {
     title: 'The γ Parameter — the original idea, and what happened to it',
-    content: `C is the dial. γ is a setting on it: how wide the dial's turn is. Small γ: the change from 0 to 1 is slow, spread over many powers of ten in density. Large γ: it comes sooner and narrower, but never as a sudden switch (it never gets narrower than about a factor of 15 in density). It was meant to make the turn sharp, and no γ does. The original idea was γ = 2/√N_corr, where N_corr is how many
-    particles move together as a unit: one electron alone gives γ = 2, a crystal of 10²⁴ atoms gives γ ≈ 10⁻¹².
-    That formula did not survive testing. Where it made a checkable prediction, the sign came out backwards.
-    In plain words: the formula said galaxies with fewer stars moving
-    together should sit further above the standard galaxy rotation relation, and the real galaxies did the reverse. N_corr also had to be defined differently in every field to make
-    it work. When γ is simply fitted to galaxy data it comes out near 0.5 — the value at which the equation turns
-    into MOND's (MOND: a 40-year-old rival idea that says gravity itself gets stronger than Newton predicts in very weak
-    fields, instead of adding dark matter, a proposed invisible substance that has never been directly detected and is inferred only from its gravitational pull; section E says more). So read γ = 2/√N_corr as the starting hypothesis, not as how things work.
-    γ in three lines, since the page meets it three times: (1) proposed γ = 2/√N_corr: failed. (2) Galaxies, with stars
-    as uncorrelated units, γ = 2 (the framework's own original choice): loses to MOND on real rotation curves (only just, once whole galaxies rather than
-    individual data points are counted). (3) γ fitted freely ≈ 0.5: this is exactly MOND's own formula, so it matches MOND
-    by construction. That is neither a win nor a loss; it means nothing new survives.
-    In everyday terms: "predicted" means the number was fixed before looking at the data; "fitted" means a knob was
-    turned until the curve matched. A fitted match is not evidence, and here the tuned knob simply lands on an older,
-    already-known theory (MOND). Matching MOND tells you the idea can reproduce MOND, not that it adds anything. MOND wrote this
-    shape down in 1983, so matching it after tuning adds nothing new.`,
+    content: `γ is a setting on the dial C: how wide its turn is. Small γ: the change from 0 to 1 is spread over many powers of ten in density. Large γ: narrower, but never a sudden switch.
+
+γ in three lines:
+(1) The proposed formula, γ = 2/√N_corr (N_corr: how many particles move together as a unit): failed. Where it made a checkable prediction, the sign came out backwards.
+(2) γ = 2, the framework's own choice for galaxies: loses to MOND on real rotation curves.
+(3) γ fitted freely ≈ 0.5: exactly MOND's own formula, so nothing new survives.
+
+MOND is a 40-year-old rival idea: gravity itself gets stronger than Newton predicts in very weak fields, so no dark matter is needed. Section E says more.`,
+    more: `"Predicted" means the number was fixed before looking at the data; "fitted" means a knob was turned until the curve matched. A fitted match is not evidence, and here the tuned knob lands on an older, already-known theory.
+
+The backwards sign, in plain words: the formula said galaxies with fewer stars moving together should sit further above the standard galaxy rotation relation, and the real galaxies did the reverse. N_corr also had to be defined differently in every field to make it work.
+
+Two details: the turn never gets narrower than about a factor of 15 in density, at any γ; and γ = 2 loses to MOND only just, once whole galaxies rather than individual data points are counted.`,
     numbers: `Predicted correlation +0.55, measured −0.55: the same size, opposite sign. The 0.55 is the correlation between the formula's γ and how far each galaxy sits from the standard galaxy rotation relation.`,
     highlight: 'In short: the formula for γ failed. The γ the framework chose loses to MOND, an older rival theory. When we tuned γ until it matched galaxies, the equation turned into MOND, so it added nothing new there.',
   },
   {
     title: 'Where γ ≈ 1',
-    content: `Roughly the quantum-classical boundary: a crossover zone where the dial turns
-    gradually, not a phase transition (tanh is smooth, so nothing snaps here). When γ was fitted
-    material by material in ~1,700 chemistry sessions (a session counter, not a count of distinct phenomena), most fitted values landed near this band.
-    Those γ values were fitted, not predicted — the formula above failed — so the clustering is an
-    observation about where fits landed, with a template-bias caveat and no mechanism. Neither this
-    placement nor the old consciousness-threshold placement follows from the equation.`,
+    content: `When γ was fitted material by material in chemistry, most fitted values landed near 1. Nobody knows why. They were fitted, not predicted, so the clustering is an observation about where fits landed, not evidence. Nothing snaps at γ ≈ 1: the curve is smooth there.`,
     highlight: 'γ ≈ 1: a crossover band where fitted values cluster (Reparametrization)',
   },
   {
@@ -79,16 +75,10 @@ const steps = [
     from the background. The proposal is that a quantum correlation fades the same way — it is not destroyed,
     it just drops below what the surroundings can tell apart from noise.)
     (See "Two Reframes" for the old tube-TV (CRT) analogy that makes this intuitive.)
-    Status, in one line: an interpretation, not a failed or a winning prediction. Read as "looking doesn't disturb
-    anything", it is contradicted by experiment (the quantum Zeno effect: watching a system very frequently can freeze it in
-    place, a real measured effect, Itano et al. 1990); read as "measuring resets the system", it
-    gives exactly standard quantum mechanics. Read as a literal one-mode-at-a-time scan, it cannot produce the interference
-    fringes single photons show, so the version that survives is standard quantum mechanics described differently.
-    Is this the same "coherence" as quantum coherence? No. This section borrows the word. The C in the S-curve
-    above is a number computed from density alone, and it is not the quantum coherence (fixed phase relations in a
-    wavefunction) you may have heard of. The BEC (Bose–Einstein condensate, atoms cooled until they share one quantum state) and superconductor presets in the tools are there because they are
-    famous collective systems, not because C measures their quantum state; C has no temperature in it, so it cannot see a
-    superconductor switch on.`,
+    Status, in one line: an interpretation; it predicts the same as standard quantum mechanics.`,
+    more: `Why "the same as standard quantum mechanics": read as "looking doesn't disturb anything", the idea is contradicted by experiment (the quantum Zeno effect: watching a system very frequently can freeze it in place, Itano et al. 1990). Read as "measuring resets the system", it gives exactly standard quantum mechanics. Read as a literal one-mode-at-a-time scan, it cannot produce the interference fringes single photons show. So the version that survives is standard quantum mechanics described differently.
+
+Is this the same "coherence" as quantum coherence? No. This section borrows the word. The C in the S-curve is a number computed from density alone. It has no temperature in it, so it cannot see a superconductor switch on. The BEC (Bose–Einstein condensate) and superconductor presets in the tools are there because they are famous collective systems, not because C measures their quantum state.`,
     highlight: 'Measurement = MRH crossing (an interpretation; same predictions as standard QM)',
   },
   {
@@ -138,13 +128,8 @@ export default function FirstEncounter() {
         </p>
       </div>
 
-      <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '0.75rem' }}>
+      <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '2rem' }}>
         7 short sections, about 10 minutes in all.
-      </p>
-      <p style={{ color: 'var(--color-text-muted)', fontSize: '0.82rem', marginBottom: '2rem' }}>
-        <strong>New here?</strong> This ~10-minute intro is the fastest path to understanding the framework.
-        Want a more structured journey? <a href="/learning-paths" style={{ color: 'var(--color-accent-blue)' }}>Learning Paths</a> offers
-        Beginner / Intermediate / Advanced routes with 5–9 steps each.
       </p>
 
       {/* All parts are in the server HTML (crawlers and no-JS readers get A–G); the stepper only
@@ -219,6 +204,14 @@ export default function FirstEncounter() {
             <summary style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', cursor: 'pointer' }}>For physicists: the numbers</summary>
             <span style={{ display: 'block', marginTop: '0.35rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)', lineHeight: 1.7, whiteSpace: 'pre-line' }}>
               {part.numbers}
+            </span>
+          </details>
+        )}
+        {'more' in part && part.more && (
+          <details style={{ marginTop: '0.75rem' }}>
+            <summary style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', cursor: 'pointer' }}>More detail (optional)</summary>
+            <span style={{ display: 'block', marginTop: '0.35rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)', lineHeight: 1.7, whiteSpace: 'pre-line' }}>
+              {part.more}
             </span>
           </details>
         )}

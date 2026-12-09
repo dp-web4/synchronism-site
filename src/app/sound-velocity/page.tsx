@@ -40,7 +40,7 @@ export default function SoundVelocity() {
         </p>
 
         <div className="card" style={{ borderLeft: '3px solid #ef4444', marginTop: '1.5rem' }}>
-          <h3 style={{ color: '#ef4444' }}>Two independent problems with this claim (added 2026-08-03)</h3>
+          <h3 style={{ color: '#ef4444' }}>Two independent problems with this claim</h3>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
             <strong>1. Circularity (explorer finding, 2026-05-06):</strong> the site&apos;s own documented
             N&#x2093;&#x2091;&#x1D63; measurement methodology (Session #26) computes correlation length via the phonon

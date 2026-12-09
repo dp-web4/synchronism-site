@@ -281,9 +281,9 @@ export default function Falsifiability() {
           </p>
           <p style={{ color: 'var(--color-text-secondary)', marginTop: '0.5rem' }}>
             <strong>The two &ldquo;survivors&rdquo; this page used to name did not survive
-            (corrected 2026-07-27).</strong> The &ldquo;51% TFR scatter improvement&rdquo; was retracted
+           .</strong> The &ldquo;51% TFR scatter improvement&rdquo; was retracted
             as a metric conflation — a morphology statistic on N ≈ 171 reported as the registered
-            environment test on N = 14,585 (corrected 2026-07-09). The
+            environment test on N = 14,585. The
             &ldquo;density-dependent wide binary signal&rdquo; is the ~80×-below-reach signal closed as
             self-eliminating above. The third survivor claimed here — &ldquo;the same γ across 80 orders
             of magnitude&rdquo; — was retired 2026-07-10 when the Hill identity showed

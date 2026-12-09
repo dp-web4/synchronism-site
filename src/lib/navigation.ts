@@ -40,7 +40,7 @@ export const navigationTree: NavigationTree = {
     {
       title: 'The Core Idea',
       href: '/core-idea',
-      desc: 'One equation, every scale',
+      desc: 'The one-equation attempt, and where it failed',
       keywords: ['overview', 'summary', 'equation', 'core', 'idea'],
       related: ['/fundamentals', '/coherence-function', '/gamma-parameter', '/scale-invariance'],
     },

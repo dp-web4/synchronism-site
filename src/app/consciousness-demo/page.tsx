@@ -76,7 +76,7 @@ export default function ConsciousnessDemo() {
           &gamma; &ge; 0.046 on file (reaching 0.50 would need &gamma; &asymp; 0.01). More basically, anesthesia and falling asleep happen at fixed tissue
           density. The landing page&apos;s superconductor objection applies word for word: a metal has the same electron density above and below its
           transition, so a density-keyed formula cannot describe that transition. These rows would need a non-density input the framework has not
-          defined (added 2026-12-04). See the glossary&apos;s{' '}
+          defined. See the glossary&apos;s{' '}
           <Link href="/glossary#which-c-which-gamma" style={{ color: 'var(--color-accent-blue)' }}>Which C? Which &gamma;?</Link> entry. This demo asks
           <em> where on that one axis consciousness might sit</em>, and its honest answer is: nobody can currently
           say, because <strong>no calibration procedure maps EEG, fMRI, or IIT-&Phi; onto the C axis at all.</strong>
@@ -169,7 +169,7 @@ export default function ConsciousnessDemo() {
           </p>
           
           <p style={{ margin: '0.75rem 0 0 0' }}>
-            <strong style={{ color: '#f59e0b' }}>Sharper (added 2026-08-08): the scatter is not just
+            <strong style={{ color: '#f59e0b' }}>Sharper: the scatter is not just
             uninformative &mdash; it is too small to be honest.</strong> If the 7 approaches really were
             independent estimators of a psychological threshold, a spread of about 0.01 (the seven values listed above; this page no longer quotes it as a result, see the note under the chart) would be an{' '}
             <em>implausibly</em> tight agreement &mdash; a Millikan-style clustering signature, which is
@@ -314,7 +314,7 @@ export default function ConsciousnessDemo() {
           <li>A calibration protocol mapping IIT-Φ or EEG phase to the C-axis (does not exist yet)</li>
         </ul>
         <div style={{ background: 'rgba(56, 189, 248, 0.07)', border: '1px solid rgba(56, 189, 248, 0.25)', borderRadius: '0.375rem', padding: '0.75rem 1rem', fontSize: '0.9rem', color: 'var(--color-text-secondary)', marginTop: '1rem' }}>
-          <strong style={{ color: '#38bdf8' }}>The calibration target that already exists (added 2026-07-22):</strong>{' '}
+          <strong style={{ color: '#38bdf8' }}>The calibration target that already exists:</strong>{' '}
           &ldquo;no calibration procedure exists&rdquo; is true of the C-axis &mdash; but neuroscience
           does have an empirically validated consciousness-threshold measurement this page should name:
           the <strong>Perturbational Complexity Index</strong> (PCI, Casali et al. 2013), whose cutoff

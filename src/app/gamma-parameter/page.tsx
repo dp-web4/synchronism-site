@@ -16,7 +16,7 @@ export default function GammaParameter() {
       <h1>The &#x03B3; Parameter</h1>
       <ValidationBadge status="audited-negative" label="γ = 2/√N_corr refuted (wrong-sign correlation); N_corr as a variable survives" />
       <div className="card" style={{ borderLeft: '3px solid #ef4444', marginTop: '1rem', fontSize: '0.9rem', color: 'var(--color-text-secondary)' }}>
-        <strong>Status first (added 2026-09-24).</strong> This page describes the proposed law and the arguments offered for it.
+        <strong>Status first.</strong> This page describes the proposed law and the arguments offered for it.
         The law did not survive testing. Applied to galaxies, it predicted a correlation of r = +0.55 between the γ it assigns
         and each galaxy&apos;s offset from the radial-acceleration relation. The measured correlation was r = &minus;0.55, the
         opposite sign (Sessions 430/437; research ledger, Bucket 2). The &ldquo;why 2&rdquo; and &ldquo;why &radic;N&rdquo; arguments below are

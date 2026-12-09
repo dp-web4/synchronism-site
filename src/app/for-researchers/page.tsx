@@ -30,7 +30,7 @@ export default function ForResearchers() {
               <thead><tr><th style={{ textAlign: 'left', padding: '0.3rem 0.6rem 0.3rem 0' }}>Result</th><th style={{ textAlign: 'left', padding: '0.3rem 0' }}>In one line</th></tr></thead>
               <tbody>
               <tr><td colSpan={2} style={{ padding: '0.6rem 0 0.2rem', fontSize: '0.78rem', textTransform: 'uppercase', letterSpacing: '0.04em', color: 'var(--color-text-muted)' }}>The front-page question</td></tr>
-              <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#front-page-question" style={{ color: 'var(--color-accent-blue)' }}>Coherence and emergence across scales</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Two pre-registered toy runs; both orders found are standard synchronization physics, so nothing specific to this project is tested yet</td></tr>
+              <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#front-page-question" style={{ color: 'var(--color-accent-blue)' }}>Coherence and emergence across scales</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Three pre-registered toy runs; every result is standard synchronization physics. The hypothesis as worded says what can happen, so no test can separate it from a rival yet</td></tr>
               <tr><td colSpan={2} style={{ padding: '0.6rem 0 0.2rem', fontSize: '0.78rem', textTransform: 'uppercase', letterSpacing: '0.04em', color: 'var(--color-text-muted)' }}>About other people&apos;s theories</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#ot-wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>Wide binaries: the companion rate</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Newton needs 0.45&ndash;0.5 hidden companions per star: the field value for solar-type stars, 3&ndash;5&times; what Chae&apos;s eccentricity prior implies</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#ot-cassini" style={{ color: 'var(--color-accent-blue)' }}>Cassini vs the tanh-log interpolating family</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Excluded at SPARC&apos;s a&#x2080;: 11&ndash;14&sigma; with bulges, 7&sigma; at &gamma; = 2 on the most lenient footing; only the &gamma; &rarr; &infin; limit escapes (2.2&sigma;)</td></tr>
@@ -62,17 +62,22 @@ export default function ForResearchers() {
             so its failures say little about the hypothesis.
           </p>
           <p style={{ margin: '0 0 0.4rem' }}>
-            Two pre-registered toy runs aim at the question itself, on a two-level lattice of coupled oscillators (blocks of 16). With
-            neighbour coupling only, the block level closed only once the blocks were almost fully locked (R&#x2081; = 0.93). With direct
+            Three pre-registered toy runs aim at the question itself, on a two-level lattice of coupled oscillators (blocks of 16). With
+            neighbour coupling only, the block level closed only once the blocks were almost fully locked (R&#x2081; = 0.93). That number
+            depends on how far apart the two levels are drawn: with level-2 windows twice, not four times, the block size, the block level
+            closed one coupling step after the blocks themselves, at R&#x2081; &asymp; 0.80 (three seeds). With direct
             coupling between blocks it closed while they were still mostly disordered (R&#x2081; &asymp; 0.33&ndash;0.54), but never while they were pure
             noise. That is the registration&apos;s co-primary reading; by its letter the stake failed, because the level-1 measure also
             counted the block phase that the coupling locks from above. Both orders are what standard synchronization physics gives (Haken&apos;s slaving principle; coupled-population Kuramoto
             models), so neither tests anything specific to this project.
           </p>
           <p style={{ margin: 0 }}>
-            <strong>Open:</strong> a configuration where the hypothesis and synergetics predict different things. None has been written down;
-            failing to find one would mean the hypothesis is, for now, a vocabulary for synergetics. Runs and registrations:{' '}
-            <a href="https://github.com/dp-web4/synchronism-site/tree/main/explorer/findings" style={{ color: 'var(--color-accent-blue)' }}>explorer findings</a> (2026-12-06, 2026-12-07).
+            <strong>Checked (2026-12-08):</strong> the landing card&apos;s sentences say what <em>can</em> happen, so they rule out nothing a
+            rival allows, and no separating configuration can be written from them. Its one definite sentence, that emergence feeds back
+            on the parts, is Haken&apos;s &ldquo;circular causality&rdquo;. A cross-level reading of &ldquo;the ceiling becomes the next floor&rdquo; was
+            tested and lost to the standard picture (one correlation length). So the hypothesis is, for now, a vocabulary for synergetics.
+            For the question to have a test, the hypothesis has to forbid something; what it should forbid is with the project lead. Runs and registrations:{' '}
+            <a href="https://github.com/dp-web4/synchronism-site/tree/main/explorer/findings" style={{ color: 'var(--color-accent-blue)' }}>explorer findings</a> (2026-12-06 to 2026-12-08).
           </p>
         </div>
         <h2 style={{ fontSize: '1.2rem', margin: '0 0 0.75rem' }}>The answer in full: what can still move, and which dynamics</h2>
@@ -280,7 +285,7 @@ export default function ForResearchers() {
             &#x03BC; at x/2) and &#x03C1;<sub>DE</sub> = 2&#x03C1;<sub>crit</sub> (exactly &#x039B;). On the local-density fluid reading
             of the cosmology, P(k) pins &#x03B3; to &frac12; within ~10&#x207B;&#x2075;. The SPARC value carries &plusmn;0.11
             statistical and a 0.27&ndash;0.96 band from mass-to-light alone; the 0.011 is SPARC&apos;s fitted offset from &frac12;,
-            not a gap between the models (corrected 2026-09-23).
+            not a gap between the models.
           </details>
 
         </div>
@@ -347,7 +352,7 @@ export default function ForResearchers() {
         <h2 style={{ fontSize: '1.2rem', margin: '1.5rem 0 0.75rem' }}>Results about other people&apos;s theories</h2>
         <div id="other-theories" style={{ fontSize: '0.88rem', color: 'var(--color-text-secondary)', borderLeft: '3px solid #10b981', paddingLeft: '0.75rem', margin: '0 0 1.25rem', scrollMarginTop: '5rem' }}>
           <p style={{ margin: '0 0 0.4rem' }}>
-            <strong>Results about other people&apos;s theories (added 2026-11-17).</strong> The six artifacts below concern this framework&apos;s own branches.
+            <strong>Results about other people&apos;s theories.</strong> The six artifacts below concern this framework&apos;s own branches.
             The five results here do not depend on it at all, and they are the ones a MOND, wide-binary or modified-gravity researcher is most likely to use.
             Each comes from one AI session. None is peer reviewed, and the authors whose work each bears on have not been contacted.
           </p>
@@ -424,7 +429,7 @@ export default function ForResearchers() {
             <strong>The one experiment on this page whose outcome is unknown either way needs no outside data:</strong> the{' '}
             <a href="#a2acw-open-question" style={{ color: 'var(--color-accent-blue)' }}>A2ACW post-cutoff arm</a> (can adversarial AI review recognise a genuinely
             new result, or only flag what it has memorised?). About 41 items per arm reach J &ge; 0.3 at 80%/80%; it is cheaper than any physics row below. It has been
-            routed to the project lead since 2026-09-10, and an in-family version is proposed for 2026-12-09 if nobody decides. (Placed here 2026-11-30: the marginal hour belongs here rather than on another re-audit of a closed branch.)
+            routed to the project lead since 2026-09-10. An in-family version was proposed as the default from 2026-12-09 if nobody decided; it has not been run.
           </span>
           <div style={{ overflowX: 'auto' }}>
           <table style={{ width: '100%', borderCollapse: 'collapse', marginTop: '0.4rem', color: 'var(--color-text-secondary)' }}>
@@ -474,7 +479,7 @@ export default function ForResearchers() {
             <li>
               <a href="#locality-no-go" style={{ color: 'var(--color-accent-blue)' }}>1. Local-density no-go</a>: a knee keyed
               on local volumetric density must fall as V<sup>&minus;2</sup> (BTFR-forced); the framework asserts &#x03C1;<sub>crit</sub> &prop;
-              V<sup>+2</sup>, and <strong>the measured knee has no velocity exponent: &minus;0.16 &plusmn; 0.19, consistent with zero (0.8&sigma;)</strong>. Neither the framework&apos;s V<sup>+2</sup> nor the BTFR-forced V<sup>&minus;2</sup> is seen; each sits about 10&ndash;11&sigma; from the measured value (one point per galaxy, N&nbsp;=&nbsp;129, galaxy bootstrap), so the number that excludes V<sup>+2</sup> excludes the rival scaling <em>for this knee estimator</em> in the same breath, and the result is a statement about the estimator, not a kill of one scaling (until 2026-11-10 this item led with &ldquo;V<sup>+2</sup> excluded at ~11&sigma;&rdquo;; a researcher reader pointed out that a number which kills both is measuring something else). MOND&apos;s own transition density is a different object and is not tested by it. Provenance (stated 2026-10-27): the exponent is Session 53&apos;s Jeans-construction knee &#x03C1;<sub>crit</sub> &prop; V<sup>s&minus;2</sup>, with s = 1.84 &plusmn; 0.19 the forward-regression slope of SPARC Table 1 central disc surface density on V<sub>flat</sub>; neither A nor &#x03B3; is fitted, so item 4&apos;s &#x03B3;/A degeneracy does not enter &mdash; quantified 2026-10-10, restated 2026-10-14). Algebraic-coupling class only; gradient (symmetron-class) schemes escape. Refracted Gravity (item 5&apos;s comparison, not excluded) is outside this class for the same reason: its permittivity &epsilon;(&rho;) enters the Poisson equation under the divergence, &nabla;&middot;(&epsilon;&nabla;&Phi;) = 4&pi;G&rho;, not as a multiplier on g, so its knee is identifiable where an algebraic one is not (added 2026-09-29).
+              V<sup>+2</sup>, and <strong>the measured knee has no velocity exponent: &minus;0.16 &plusmn; 0.19, consistent with zero (0.8&sigma;)</strong>. Neither the framework&apos;s V<sup>+2</sup> nor the BTFR-forced V<sup>&minus;2</sup> is seen; each sits about 10&ndash;11&sigma; from the measured value (one point per galaxy, N&nbsp;=&nbsp;129, galaxy bootstrap), so the number that excludes V<sup>+2</sup> excludes the rival scaling <em>for this knee estimator</em> in the same breath, and the result is a statement about the estimator, not a kill of one scaling (until 2026-11-10 this item led with &ldquo;V<sup>+2</sup> excluded at ~11&sigma;&rdquo;; a researcher reader pointed out that a number which kills both is measuring something else). MOND&apos;s own transition density is a different object and is not tested by it. Provenance (stated 2026-10-27): the exponent is Session 53&apos;s Jeans-construction knee &#x03C1;<sub>crit</sub> &prop; V<sup>s&minus;2</sup>, with s = 1.84 &plusmn; 0.19 the forward-regression slope of SPARC Table 1 central disc surface density on V<sub>flat</sub>; neither A nor &#x03B3; is fitted, so item 4&apos;s &#x03B3;/A degeneracy does not enter &mdash; quantified 2026-10-10, restated 2026-10-14). Algebraic-coupling class only; gradient (symmetron-class) schemes escape. Refracted Gravity (item 5&apos;s comparison, not excluded) is outside this class for the same reason: its permittivity &epsilon;(&rho;) enters the Poisson equation under the divergence, &nabla;&middot;(&epsilon;&nabla;&Phi;) = 4&pi;G&rho;, not as a multiplier on g, so its knee is identifiable where an algebraic one is not.
             </li>
             <li>
               <a href="#gc-window" style={{ color: 'var(--color-accent-blue)' }}>5. Globular-cluster exclusion window</a>: 42
@@ -514,7 +519,7 @@ export default function ForResearchers() {
           </p>
         </div>
         <p style={{ color: 'var(--color-text-secondary)' }}>
-          <strong>What nesting settles and what it does not (corrected 2026-09-14):</strong>{' '}
+          <strong>What nesting settles and what it does not:</strong>{' '}
           <a href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest
           Assessment</a> names the bounded boost B &#8804; 1/&#x03A9;<sub>m</sub> &#8776; 3.17 as
           the framework&apos;s structural difference from MOND in the low-acceleration regime (its 0.618 exponent is a second one,
@@ -686,7 +691,7 @@ export default function ForResearchers() {
             This sorts proposals before fitting.
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-            <strong>Positioning against the relativistic completions (added 2026-07-03):</strong> the
+            <strong>Positioning against the relativistic completions:</strong> the
             non-local escape route this no-go identifies is not hypothetical — it is the one the
             published relativistic MOND completions already take. AeST (Aether-Scalar-Tensor;
             Skordis &amp; Z&#x0142;o&#x015B;nik, PRL 127, 161302 (2021)) reproduces MOND phenomenology
@@ -698,7 +703,7 @@ export default function ForResearchers() {
             use the triage above to decide which side of that line it falls on before fitting anything.
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-            <strong>Known escapes from this no-go (added 2026-07-10):</strong> AeST is not the only
+            <strong>Known escapes from this no-go:</strong> AeST is not the only
             published escape, and the second one is the more instructive because it <em>keeps a local
             density criterion</em>. Superfluid dark matter (Berezhiani &amp; Khoury, PRD 92, 103510
             (2015)) has dark matter Bose-condense in galaxies above a local density/temperature
@@ -740,7 +745,7 @@ export default function ForResearchers() {
             dies to one existence proof of the thing it forbids.
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-            <strong>The live discriminator context — the External Field Effect (added 2026-07-24):</strong>{' '}
+            <strong>The live discriminator context — the External Field Effect:</strong>{' '}
             the sharpest currently-contested MOND-vs-&Lambda;CDM discriminator is the claimed detection of
             MOND&apos;s External Field Effect in SPARC (Chae et al. 2020, ApJ 904, 51; 2021 — ~4&sigma;,
             contested: Paranjape &amp; Sheth 2022 show an EFE-like signal is generically expected in &Lambda;CDM;
@@ -1081,7 +1086,7 @@ export default function ForResearchers() {
             (E0) calibration</strong>, Cesare et al. 2022 (arXiv:2102.12499), not the disc one. RG&apos;s DiskMass disc calibrations
             are ρ<sub>c</sub> = 7.4×10⁻⁴ (mean; ε₀ = 0.56, Q = 0.92) and 4.3×10⁻³ M<sub>☉</sub>/pc³ (joint fit; ε₀ = 0.661, Q = 1.79).
             Both also sit below the excluded window, so no verdict changes.
-            <em> Two open caveats on the window itself (added 2026-09-16):</em> (i) the clusters were treated as isolated. Under the
+            <em> Two open caveats on the window itself:</em> (i) the clusters were treated as isolated. Under the
             field equation ∇·[C∇Φ] = 4πGρ a cluster whose knee lies inside it refracts the Milky Way&apos;s field, a term these rows do
             not contain (see the next paragraph); (ii) the window assumes density is read pointwise or smoothed over ≲ 10 pc, and
             at that smoothing the same equation makes halo clusters orbit at ~0.6 of the field acceleration felt by diffuse tracers,
@@ -1115,7 +1120,7 @@ export default function ForResearchers() {
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
             <strong>Why globular clusters, and why the EFE is the discriminating variable:</strong> read algebraically
             (g = g<sub>N</sub>/C(ρ), exact for an isolated spherical cluster), a density-keyed law has no external field to appeal
-            to. <em>Scope (added 2026-09-16):</em> under the field equation that is no longer true. The law is linear in Φ, so the
+            to. <em>Scope:</em> under the field equation that is no longer true. The law is linear in Φ, so the
             Galactic field enters by superposition, refracted by the cluster&apos;s own C profile: a linear external-field
             dependence, not MOND&apos;s nonlinear one. Its size inside real clusters has not been computed on this data (the
             maintainer&apos;s order-of-magnitude check is in <code>maintainer/scripts/gc_external_field_refraction_estimate.py</code>). MOND with its EFE switched off scores −0.245 on the same statistic, statistically

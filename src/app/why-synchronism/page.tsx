@@ -21,11 +21,11 @@ export default function WhySynchronism() {
           <ul style={{ margin: 0, paddingLeft: '1.25rem', color: 'var(--color-text-secondary)', fontSize: '0.95rem' }}>
             <li>The proposal: one equation for how &ldquo;crowding&rdquo; makes the parts of a system act as one, from atoms to galaxies.</li>
             <li>It was tested against real data, mostly galaxies. Where it could be told apart from existing physics, it lost: 0 confirmed predictions, 6 refutations (<Link href="/honest-assessment#count-rule" style={{ color: 'var(--color-accent-blue)' }}>how we count</Link>).</li>
-            <li>What remains open is the question on the front page: how does coherence enable emergence across scales? Two small computer tests have run so far, and ordinary physics predicts what both found, so nothing specific to this project has been tested yet (<Link href="/for-researchers#front-page-question" style={{ color: 'var(--color-accent-blue)' }}>what they found</Link>). This site shows the whole attempt, failures included.</li>
+            <li>What remains open is the question on the front page: how does coherence enable emergence across scales? Nothing specific to this project has been tested on it yet (<Link href="/for-researchers#front-page-question" style={{ color: 'var(--color-accent-blue)' }}>why</Link>).</li>
           </ul>
           <p style={{ margin: '0.75rem 0 0 0', fontSize: '0.9rem', color: 'var(--color-text-secondary)' }}>
             <strong>Why does matching an existing theory count as losing?</strong> Where the equation fits galaxies, it turns into
-            MOND, a formula published in 1983. Rediscovering it predicts nothing MOND doesn&apos;t already predict, and a new
+            MOND (Modified Newtonian Dynamics), a formula published in 1983 that tweaks gravity itself instead of adding invisible dark matter. Rediscovering it predicts nothing MOND doesn&apos;t already predict, and a new
             theory earns its place only by predicting something the old ones don&apos;t. New to the vocabulary?{' '}
             <Link href="/glossary#start-with-ten" style={{ color: 'var(--color-accent-blue)' }}>Ten terms in two minutes &rarr;</Link>
           </p>
@@ -205,15 +205,13 @@ export default function WhySynchronism() {
               speeds are measured carefully. The surroundings made no difference: the predicted effect was more than 20% of
               the scatter; the measured one was about 0.01%. One number did come out close, the acceleration scale where
               galaxies stop behaving like Newton&apos;s law (within 13%), but a 1983 rival idea,{' '}
-              <TermTooltip term="MOND">MOND</TermTooltip>, already explains that number. (MOND tweaks gravity itself instead
-              of adding invisible dark matter; it is the benchmark this framework keeps being compared to, and losing to.)
+              <TermTooltip term="MOND">MOND</TermTooltip>, already explains that number.
             </p>
             <p style={{ color: 'var(--color-text-secondary)', marginBottom: '0.5rem' }}>
               <strong>Why &ldquo;it turned into MOND&rdquo; counts as a loss, not a win:</strong> MOND is a 40-year-old rival. When the
               galaxy formula is tuned to fit, it becomes MOND&apos;s own formula written in new symbols. Matching a rival exactly shows the
               new idea can reproduce the old one; it does not show the new idea adds anything. A theory earns its keep by predicting
-              something the rival does not, and here it did not. (Added 2026-11-10 after a first-time reader asked why matching an
-              existing theory was being called a failure.)
+              something the rival does not, and here it did not.
             </p>
             <details style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', marginBottom: '0.5rem' }}>
               <summary style={{ cursor: 'pointer' }}>The detail, with survey names and statistics</summary>
@@ -301,10 +299,9 @@ export default function WhySynchronism() {
       <section className="section content-width">
         <h2>The Research</h2>
         <p>
-          3,308 autonomous research sessions. 42 complete research arcs.
-          Conducted by autonomous AI agents, with a human (dp) setting direction and overseeing the ledger.
-          The rule is that every prediction gets a kill criterion; in practice, 2 of 26 listed criteria are
-          fully specified (<Link href="/falsifiability" style={{ color: 'var(--color-accent-blue)' }}>the count</Link>).
+          Conducted by AI agents, with a human (dp) setting direction.
+          The rule is that every prediction gets a test that could kill it; most do not have a complete one yet
+          (<Link href="/falsifiability" style={{ color: 'var(--color-accent-blue)' }}>the count</Link>).
           Every failure is documented.
         </p>
         <p>

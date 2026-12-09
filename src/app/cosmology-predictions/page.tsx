@@ -24,7 +24,7 @@ export default function CosmologyPredictions() {
         }}>
           <h2 style={{ color: '#ef4444', marginTop: 0, marginBottom: '0.5rem' }}>
             TEST-04a: DESI DR1 fσ₈ — Post-hoc Retrodiction, Disfavored 2.4σ on σ₈ Amplitude;
-            the Registered fσ₈ Kill Was NOT Met (corrected 2026-07-14)
+            the Registered fσ₈ Kill Was NOT Met
           </h2>
           <p style={{ color: 'var(--color-text-secondary)', marginBottom: '0.75rem' }}>
             The framework&apos;s primary cosmological test compared against DESI DR1 full-shape (arXiv:2411.12021).

@@ -259,7 +259,7 @@ export default function TwoReframes() {
           <li>A third variant let the shared variable back-react on both probes (the &ldquo;global clock&rdquo;
             construction) and reached S&nbsp;up&nbsp;to&nbsp;2.67 &mdash; but only by also introducing
             signaling (Alice&apos;s outcome statistics came to depend on Bob&apos;s setting). None of the three
-            constructions reached the Tsirelson bound (2.83) without it. <strong>Scope (added 2026-09-11):</strong> that
+            constructions reached the Tsirelson bound (2.83) without it. <strong>Scope:</strong> that
             covers the three constructions built, not every substrate. Toner &amp; Bacon (Phys. Rev. Lett. 91, 187904, 2003)
             showed that local hidden variables plus <em>one hidden bit</em> of communication per trial reproduce the singlet
             correlations exactly, with no signaling visible in anyone&apos;s statistics. That is an existence proof: the

@@ -265,7 +265,7 @@ export default function KeyClaims() {
               <Link href="/two-reframes" style={{ color: 'var(--color-accent-blue)' }}>Two Reframes</Link>.
             </p>
             <p id="mixture-objection" style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', margin: '0 0 0.5rem' }}>
-              <strong>The objection that comes before any scan period (added 2026-11-22).</strong> A system that visits its modes one after
+              <strong>The objection that comes before any scan period.</strong> A system that visits its modes one after
               another is, averaged over any window longer than the scan, a classical <em>mixture</em>: probabilities for each mode and no
               relative phase between them (in density-matrix terms, zero off-diagonal elements). A mixture gives no interference fringes, and
               single particles do interfere. For the fringes to appear, the scan has to carry a definite relative phase between modes, and a
@@ -564,7 +564,7 @@ export default function KeyClaims() {
             </em>
           </p>
           <div style={{ background: 'rgba(245, 158, 11, 0.06)', border: '1px solid rgba(245, 158, 11, 0.25)', borderRadius: '0.375rem', padding: '0.7rem 1rem', fontSize: '0.82rem', color: 'var(--color-text-secondary)', marginBottom: '1rem' }}>
-            <strong>&ldquo;~13%&rdquo; needs an error bar to mean anything (added 2026-07-27).</strong> A bare
+            <strong>&ldquo;~13%&rdquo; needs an error bar to mean anything.</strong> A bare
             percentage is the one soft overclaim an external reviewer found on this page, because 13% reads
             very differently against three different denominators:
             <ul style={{ marginTop: '0.4rem', marginBottom: '0.4rem', paddingLeft: '1.1rem', lineHeight: 1.7 }}>
@@ -579,7 +579,7 @@ export default function KeyClaims() {
             McCulloch; it is not the framework&apos;s to score either way.
           </div>
           <div style={{ background: 'rgba(239, 68, 68, 0.06)', border: '1px solid rgba(239, 68, 68, 0.25)', borderRadius: '0.375rem', padding: '0.7rem 1rem', fontSize: '0.82rem', color: 'var(--color-text-secondary)', marginBottom: '1rem' }}>
-            <strong>The framework does make an H&#x2080; statement — an unflattering one (added 2026-07-27).</strong>{' '}
+            <strong>The framework does make an H&#x2080; statement — an unflattering one.</strong>{' '}
             <a href="/honest-assessment#h0-tension" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</a>{' '}
             said &ldquo;Synchronism makes no statement on H&#x2080;&rdquo; until 2026-10-16 while this claim carries
             a&#x2080; = cH&#x2080;/(2&#x03C0;); its H&#x2080; card now says the relation ties a&#x2080; to H&#x2080; but offers no

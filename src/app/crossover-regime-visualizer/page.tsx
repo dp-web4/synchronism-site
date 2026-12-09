@@ -31,7 +31,7 @@ const regions = [
     id: 'quantum',
     label: `${GAMMA_BANDS.single.range} — ${GAMMA_BANDS.single.name} · ${GAMMA_BANDS.single.ncorr} (γ = 2 or ≈ 1.41)`,
     color: '#8b5cf6',
-    range: [1.4, 4.0],
+    range: [1.4, 2.0],
     systems: ['Ideal gases', 'Single atoms', 'Few-particle systems', 'Uncorrelated matter'],
     physics: 'Few correlated particles (small N_corr, large γ) — the single-particle / uncorrelated regime. Individual behavior dominates; the parts act independently. γ = 2 (N_corr = 1) is the value the framework asserts for galaxies — but on the SPARC RAR ensemble γ = 2 is ' + GAMMA2_VERDICT_SHORT + '; the free fit gives γ ≈ 0.49, which back-implies N_corr ≈ 17 and contradicts the N_corr = 1 premise. The galaxy marker below is shown at the asserted value with that verdict flagged.',
     realityCheck: 'Reality check: an ideal classical gas has no phase transition at all (an ideal Bose gas does: it condenses, sharply, which this family cannot draw at any γ) — yet the formula assigns it the sharpest curve on the map: maximal sharpness with nothing to be sharp about. And the galaxies the framework pins here at γ = 2 are disfavoured on SPARC data at about 2σ, a close call (ΔBIC +2.7 by galaxy and +46 by point with each law’s own Υ; the often-quoted +184 needs Υ frozen and the points treated as independent).',
@@ -63,13 +63,13 @@ export default function PhaseBoundaryVisualizer() {
         &#x03B3;, not phases (full naming note below).
       </p>
       <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '0.5rem' }}>
-        <strong>What is plotted:</strong> not a curve. The bar is a &#x03B3; axis from 0 to 4, split into three bands by the archive&apos;s rule
+        <strong>What is plotted:</strong> not a curve. The bar is a &#x03B3; axis from 0 to 2 (the largest value the rule can give, at N<sub>corr</sub> = 1), split into three bands by the archive&apos;s rule
         &#x03B3; = 2/&radic;N<sub>corr</sub> (N<sub>corr</sub> is the number of correlated parts). &#x03B3; is the setting in
         C(&#x03C1;) = tanh(&#x03B3;&middot;ln(&#x03C1;/&#x03C1;<sub>crit</sub> + 1)), the framework&apos;s proposed measure of how
         collectively a system behaves (0 to 1) as a function of its density &#x03C1; (see{' '}
         <Link href="/equation-walkthrough" style={{ color: 'var(--color-accent-blue)' }}>Equation Anatomy</Link>). To see the C(&#x03C1;) curve itself, use the{' '}
         <Link href="/coherence-explorer" style={{ color: 'var(--color-accent-blue)' }}>Coherence Explorer</Link>.{' '}
-        <strong>How to use it:</strong> one slider, labelled &#x03B3; (it sets how wide the S-curve&apos;s rise is, down to a floor; it was first proposed as a sharpness, and no value makes the curve sharp), runs from 0 to 4 in steps
+        <strong>How to use it:</strong> one slider, labelled &#x03B3; (it sets how wide the S-curve&apos;s rise is, down to a floor; it was first proposed as a sharpness, and no value makes the curve sharp), runs from 0 to 2 in steps
         of 0.01 and starts at 1.0. Drag it and the marker moves across three &#x03B3; ranges (below 0.6, 0.6&ndash;1.4, above
         1.4); the card under the bar describes the range you are in and says where the formula gets real physics backwards.
       </p>
@@ -149,7 +149,7 @@ export default function PhaseBoundaryVisualizer() {
           </p>
           <p style={{ marginTop: '0.5rem', marginBottom: 0 }}>
             Also note the axis itself: the quoted BCS value
-            (&#x03B3; &#x2248; 6&#xD7;10<sup>&#x2212;4</sup>) is on-scale, at the left edge of the linear 0&ndash;4 range, but
+            (&#x03B3; &#x2248; 6&#xD7;10<sup>&#x2212;4</sup>) is on-scale, at the left edge of the linear 0&ndash;2 range, but
             indistinguishable from 0 there (it is ~3 orders of magnitude smaller than the axis&apos;s first band edge, 0.6).
           </p>
           
@@ -160,36 +160,36 @@ export default function PhaseBoundaryVisualizer() {
         <div className="card" style={{ marginBottom: '1.5rem' }}>
           <svg viewBox={`0 0 ${svgW} ${svgH}`} style={{ width: '100%', height: 'auto' }}>
             {/* Three regions */}
-            <rect x="30" y={barY} width={(0.6 / 4.0) * 540} height={barH} fill="#10b981" opacity="0.3" rx="4" />
-            <rect x={30 + (0.6 / 4.0) * 540} y={barY} width={((1.4 - 0.6) / 4.0) * 540} height={barH} fill="#f59e0b" opacity="0.3" />
-            <rect x={30 + (1.4 / 4.0) * 540} y={barY} width={((4.0 - 1.4) / 4.0) * 540} height={barH} fill="#8b5cf6" opacity="0.3" rx="4" />
+            <rect x="30" y={barY} width={(0.6 / 2.0) * 540} height={barH} fill="#10b981" opacity="0.3" rx="4" />
+            <rect x={30 + (0.6 / 2.0) * 540} y={barY} width={((1.4 - 0.6) / 2.0) * 540} height={barH} fill="#f59e0b" opacity="0.3" />
+            <rect x={30 + (1.4 / 2.0) * 540} y={barY} width={((2.0 - 1.4) / 2.0) * 540} height={barH} fill="#8b5cf6" opacity="0.3" rx="4" />
 
             {/* Boundary lines */}
-            <line x1={30 + (0.6 / 4.0) * 540} y1={barY - 5} x2={30 + (0.6 / 4.0) * 540} y2={barY + barH + 5} stroke="#f59e0b" strokeDasharray="3 3" />
-            <line x1={30 + (1.4 / 4.0) * 540} y1={barY - 5} x2={30 + (1.4 / 4.0) * 540} y2={barY + barH + 5} stroke="#f59e0b" strokeDasharray="3 3" />
+            <line x1={30 + (0.6 / 2.0) * 540} y1={barY - 5} x2={30 + (0.6 / 2.0) * 540} y2={barY + barH + 5} stroke="#f59e0b" strokeDasharray="3 3" />
+            <line x1={30 + (1.4 / 2.0) * 540} y1={barY - 5} x2={30 + (1.4 / 2.0) * 540} y2={barY + barH + 5} stroke="#f59e0b" strokeDasharray="3 3" />
 
             {/* N_corr at each band edge (N = 4/γ²) */}
-            <text x={30 + (0.6 / 4.0) * 540} y={barY - 26} textAnchor="middle" fill="#9ca3af" fontSize="9">N&#x2248;11.1</text>
-            <text x={30 + (1.4 / 4.0) * 540} y={barY - 26} textAnchor="middle" fill="#9ca3af" fontSize="9">N&#x2248;2.04</text>
+            <text x={30 + (0.6 / 2.0) * 540} y={barY - 26} textAnchor="middle" fill="#9ca3af" fontSize="9">N&#x2248;11.1</text>
+            <text x={30 + (1.4 / 2.0) * 540} y={barY - 26} textAnchor="middle" fill="#9ca3af" fontSize="9">N&#x2248;2.04</text>
 
             {/* Labels */}
-            <text x={30 + (0.3 / 4.0) * 540} y={barY - 10} textAnchor="middle" fill="#10b981" fontSize="11">{GAMMA_BANDS.collective.name}</text>
-            <text x={30 + (1.0 / 4.0) * 540} y={barY - 10} textAnchor="middle" fill="#f59e0b" fontSize="11">{GAMMA_BANDS.crossover.name}</text>
-            <text x={30 + (2.7 / 4.0) * 540} y={barY - 10} textAnchor="middle" fill="#8b5cf6" fontSize="11">{GAMMA_BANDS.single.name}</text>
+            <text x={30 + (0.3 / 2.0) * 540} y={barY - 10} textAnchor="middle" fill="#10b981" fontSize="11">{GAMMA_BANDS.collective.name}</text>
+            <text x={30 + (1.0 / 2.0) * 540} y={barY - 10} textAnchor="middle" fill="#f59e0b" fontSize="11">{GAMMA_BANDS.crossover.name}</text>
+            <text x={30 + (1.7 / 2.0) * 540} y={barY - 10} textAnchor="middle" fill="#8b5cf6" fontSize="11">{GAMMA_BANDS.single.name}</text>
 
             {/* Anchored example markers */}
             <line x1={32} y1={barY + barH + 5} x2={32} y2={barY + barH + 25} stroke="#10b981" strokeWidth="1" />
             <text x={36} y={barY + barH + 36} textAnchor="start" fill="#10b981" fontSize="8">BEC/SC (γ≈6×10⁻⁴, at the left edge, indistinguishable from 0)</text>
-            <line x1={30 + (0.85 / 4.0) * 540} y1={barY + barH + 5} x2={30 + (0.85 / 4.0) * 540} y2={barY + barH + 25} stroke="#f59e0b" strokeWidth="1" />
-            <text x={30 + (0.85 / 4.0) * 540} y={barY + barH + 36} textAnchor="middle" fill="#f59e0b" fontSize="8">water/enzymes</text>
-            <line x1={30 + (0.49 / 4.0) * 540} y1={barY + barH + 5} x2={30 + (0.49 / 4.0) * 540} y2={barY + barH + 25} stroke="#ef4444" strokeWidth="1" />
-            <text x={30 + (0.49 / 4.0) * 540} y={barY + barH + 46} textAnchor="middle" fill="#ef4444" fontSize="8">γ=0.49 (SPARC fit of the acceleration-keyed law, a different variable; density-keyed fit: γ→0.046)</text>
-            <line x1={30 + (2.0 / 4.0) * 540} y1={barY + barH + 5} x2={30 + (2.0 / 4.0) * 540} y2={barY + barH + 25} stroke="#38bdf8" strokeWidth="1" />
-            <text x={30 + (2.0 / 4.0) * 540} y={barY + barH + 36} textAnchor="middle" fill="#38bdf8" fontSize="8">γ=2 (ideal gas; registered galaxy value — disfavoured, ~2σ)</text>
+            <line x1={30 + (0.85 / 2.0) * 540} y1={barY + barH + 5} x2={30 + (0.85 / 2.0) * 540} y2={barY + barH + 25} stroke="#f59e0b" strokeWidth="1" />
+            <text x={30 + (0.85 / 2.0) * 540} y={barY + barH + 36} textAnchor="middle" fill="#f59e0b" fontSize="8">water/enzymes</text>
+            <line x1={30 + (0.49 / 2.0) * 540} y1={barY + barH + 5} x2={30 + (0.49 / 2.0) * 540} y2={barY + barH + 25} stroke="#ef4444" strokeWidth="1" />
+            <text x={30 + (0.49 / 2.0) * 540} y={barY + barH + 46} textAnchor="middle" fill="#ef4444" fontSize="8">γ=0.49 (SPARC fit of the acceleration-keyed law, a different variable; density-keyed fit: γ→0.046)</text>
+            <line x1={30 + (2.0 / 2.0) * 540} y1={barY + barH + 5} x2={30 + (2.0 / 2.0) * 540} y2={barY + barH + 25} stroke="#38bdf8" strokeWidth="1" />
+            <text x={30 + (2.0 / 2.0) * 540} y={barY + barH + 36} textAnchor="end" fill="#38bdf8" fontSize="8">γ=2 (ideal gas; registered galaxy value — disfavoured, ~2σ)</text>
 
             {/* Current position marker */}
             <circle
-              cx={30 + (gamma / 4.0) * 540}
+              cx={30 + (gamma / 2.0) * 540}
               cy={barY + barH / 2}
               r="10"
               fill={activeRegion.color}
@@ -197,28 +197,28 @@ export default function PhaseBoundaryVisualizer() {
               strokeWidth="2"
             />
             <text
-              x={30 + (gamma / 4.0) * 540}
+              x={30 + (gamma / 2.0) * 540}
               y={barY + barH + 55}
               textAnchor="middle"
               fill={activeRegion.color}
               fontSize="12"
               fontWeight="bold"
             >
-              γ = {gamma.toFixed(2)}
+              γ = {gamma.toFixed(2)} · N_corr = {gamma > 0 ? (4 / (gamma * gamma)).toFixed(gamma < 0.2 ? 0 : 1) : '∞'}
             </text>
 
             {/* Axis ticks */}
-            {[0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0].map(v => (
+            {[0, 0.5, 1.0, 1.5, 2.0].map(v => (
               <g key={v}>
-                <line x1={30 + (v / 4.0) * 540} y1={barY + barH} x2={30 + (v / 4.0) * 540} y2={barY + barH + 5} stroke="#6b7280" />
-                <text x={30 + (v / 4.0) * 540} y={barY + barH + 16} textAnchor="middle" fill="#6b7280" fontSize="9">{v}</text>
+                <line x1={30 + (v / 2.0) * 540} y1={barY + barH} x2={30 + (v / 2.0) * 540} y2={barY + barH + 5} stroke="#6b7280" />
+                <text x={30 + (v / 2.0) * 540} y={barY + barH + 16} textAnchor="middle" fill="#6b7280" fontSize="9">{v}</text>
               </g>
             ))}
           </svg>
         </div>
 
         <input
-          type="range" min="0" max="4.0" step="0.01" value={gamma}
+          type="range" min="0" max="2.0" step="0.01" value={gamma}
           onChange={e => setGamma(parseFloat(e.target.value))}
           style={{ width: '100%', marginBottom: '0.4rem' }}
         />
@@ -227,8 +227,7 @@ export default function PhaseBoundaryVisualizer() {
           end &mdash; yet a BCS superconductor&apos;s real transition is among the sharpest in nature &mdash; while an ideal classical gas, which has no
           phase transition at all, lands at the early-rise end (&#x03B3; = 2). (An ideal <em>Bose</em> gas does have one, sharp in density at fixed
           temperature, 0.95 dex wide; no &#x03B3; in this family is that narrow: see{' '}
-          <a href="/coherence-function#what-the-template-forbids" style={{ color: 'var(--color-accent-blue)' }}>What the Template Forbids</a>.) That inversion is the lesson. (Until 2026-11-22 this said BECs and superfluids are among the sharpest too;
-          a researcher simulated-visitor persona pointed out that helium-4&apos;s critical region is broad. The inversion holds for BCS.)
+          <a href="/coherence-function#what-the-template-forbids" style={{ color: 'var(--color-accent-blue)' }}>What the Template Forbids</a>.) That inversion is the lesson.
         </p>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.82rem', marginBottom: '1.5rem' }}>
           <strong>Band edges in N<sub>corr</sub>:</strong> inverting &#x03B3; = 2/&#x221A;N<sub>corr</sub> gives
@@ -272,7 +271,7 @@ export default function PhaseBoundaryVisualizer() {
             Until a scale-invariant N<sub>corr</sub> recipe is established, every cross-scale &#x03B3; comparison is method-dependent.
             BCS superconductor placement uses N<sub>corr</sub> = 10<sup>7</sup> (&#x03B3; = 2/&#x221A;10<sup>7</sup> &#x2248; 6&#xD7;10<sup>&#x2212;4</sup>, matching the &#x03B3; Calculator preset); physical Cooper-pair volumes contain ~10<sup>6</sup>–10<sup>9</sup> pairs depending on material.
             <strong>Galaxy placement (2026-06-11):</strong> the asserted &#x03B3; = 2 (N<sub>corr</sub> = 1) is {GAMMA2_VERDICT_SHORT} on the SPARC RAR ensemble; the free fit gives &#x03B3; &#x2248; 0.49 &#x2192; N<sub>corr</sub> &#x2248; 17, contradicting the independent-stars premise. Both markers are shown so the verdict is visible, not hidden.
-            <strong> Which law (added 2026-09-24):</strong> the +184 (Υ frozen at 0.5; +46 by point and +2.7 by galaxy with each law&apos;s own Υ) and the 0.49 both come from the formula keyed on
+            <strong> Which law:</strong> the +184 (Υ frozen at 0.5; +46 by point and +2.7 by galaxy with each law&apos;s own Υ) and the 0.49 both come from the formula keyed on
             <em> acceleration</em> (MOND&apos;s variable), while this axis is the density-keyed law&apos;s &#x03B3; = 2/&radic;N<sub>corr</sub>.
             Fitted in density, the galaxy law goes to &#x03B3; &rarr; 0.046 (N<sub>corr</sub> &asymp; 1.9&times;10&sup3;) and is refuted at
             &Delta;BIC +2843. So the 0.49 marker is placed on an axis it was not measured on.

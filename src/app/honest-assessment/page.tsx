@@ -233,32 +233,37 @@ export default function HonestAssessment() {
       </p>
       <RefutationLedger />
 
-      <details id="validation-badge-definitions" style={{ marginBottom: '2rem', maxWidth: '65ch' }}>
-        <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)', fontSize: '0.9rem' }}>
-          Status badge definitions (canonical reference; called &ldquo;validation badges&rdquo; until 2026-11-16, though none of them is a validation)
-        </summary>
-
-        <div id="badge-table" style={{ marginTop: '0.75rem', scrollMarginTop: '5rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
-          <strong>The nine badges in one table</strong> (Everything below this table is the long form. Operational states and lifecycle verbs
-          are <em>not</em> badges; the refutation table&apos;s Root column is a third axis and is explained at the table.)
-          <br /><strong>Which label answers which question:</strong> a <em>status badge</em> describes one page&apos;s claim; a <em>scoreboard word</em> (Excluded, Is MOND, Is &Lambda;, Survives&hellip;) describes how a whole piece of the framework fared against data; a <em>ledger class</em> (framework-specific, inherited from MOND, construction check&hellip;) says what kind of refutation a counted row is; <em>operational states</em> and <em>lifecycle verbs</em> track where a test is in its life. To ask &ldquo;did this part of the theory survive contact with data?&rdquo;, read the scoreboard word.
+      {/* 2026-12-09: every badge on the site links here. The nine-badge table used to sit inside a closed fold, so a reader arriving by
+          the anchor landed on one blue line. The table is now always visible; only the long form is folded. */}
+      <div id="validation-badge-definitions" style={{ marginBottom: '0.75rem', maxWidth: '65ch', scrollMarginTop: '5rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
+        <div id="badge-table" style={{ scrollMarginTop: '5rem' }}>
+          <strong>The nine badges</strong> (the canonical list). A badge is the coloured word on a claim; any text beside it describes that one result and is not another badge.
           <div style={{ display: 'grid', gridTemplateColumns: 'auto 1fr', gap: '0.2rem 0.75rem', marginTop: '0.4rem' }}>
             {BADGES.map((b) => (
               <Fragment key={b.name}><strong>{b.name}</strong><span>{b.oneLiner}{b.name === 'Active-MRH' ? ' (MRH-relationship family)' : b.name === 'Untested' ? ' (descriptive family)' : ''}</span></Fragment>
             ))}
           </div>
-          <span style={{ color: 'var(--color-text-muted)' }}>Retired, still met on a few older pages: {RETIRED_LABELS.map(r => r.name).join(', ')} (rendered from the same list as the glossary and Test Roadmap since 2026-10-23).</span>
+          <span style={{ color: 'var(--color-text-muted)' }}>Retired, still met on a few older pages: {RETIRED_LABELS.map(r => r.name).join(', ')}.</span>
         </div>
+      </div>
+      <details style={{ marginBottom: '2rem', maxWidth: '65ch' }}>
+        <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)', fontSize: '0.9rem' }}>
+          Badges, the long form: families, other label types, and how the counts relate
+        </summary>
+        <p style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', marginTop: '0.75rem' }}>
+          Operational states and lifecycle verbs are <em>not</em> badges; the refutation table&apos;s Root column is a third axis and is explained at the table.
+          <br /><strong>Which label answers which question:</strong> a <em>status badge</em> describes one page&apos;s claim; a <em>scoreboard word</em> (Excluded, Is MOND, Is &Lambda;, Survives&hellip;) describes how a whole piece of the framework fared against data; a <em>ledger class</em> (framework-specific, inherited from MOND, construction check&hellip;) says what kind of refutation a counted row is; <em>operational states</em> and <em>lifecycle verbs</em> track where a test is in its life. To ask &ldquo;did this part of the theory survive contact with data?&rdquo;, read the scoreboard word.
+        </p>
 
         <p style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', marginTop: '0.75rem' }}>
           <strong>How to read a badge (contract, 2026-07-08):</strong> every badge has two parts. The color
           and leading word(s) are the <em>formal status</em>, drawn only from the two families above (plus
-          deprecated back-compat tags). Any text after the dash is a <em>free-text finding descriptor</em>{' '}
+          deprecated back-compat tags). Any text beside the badge is a <em>free-text finding descriptor</em>{' '}
           specific to that result — e.g. &ldquo;Wrong Category,&rdquo; &ldquo;Wrong Direction,&rdquo;
           &ldquo;Dimensional Identity,&rdquo; &ldquo;Naturalness Gap,&rdquo; &ldquo;Refuted by Execution,&rdquo;
           &ldquo;Ontological Reframe.&rdquo; Descriptors are not additional badge
           types; the epistemic verdict is always the formal status. <strong>Three negative-outcome words, one
-          relationship (added 2026-07-18):</strong> a <em>Failed</em> badge is the formal status of any
+          relationship:</strong> a <em>Failed</em> badge is the formal status of any
           data-contradicted prediction; a <em>refutation</em> (the footer count) is the narrower subset of
           Failed results where a test with a stated failure condition was actually run and the claim failed it: five
           ran on outside data, and one (Bell/CHSH) is a construction check on the framework&apos;s own substrate, which is why the
@@ -405,9 +410,9 @@ export default function HonestAssessment() {
           face-value exclusion sits in the lowest-acceleration bins the data paper flags for satellite contamination. The framework&apos;s registered environment effect was also run (2026-07-14): no trace
           (r² = 0.0001 against a &gt;20% claim). The earlier cosmology test (DESI growth suppression) is{' '}
           <em>disfavored but not counted as a refutation</em> — the test as registered lacked the power to
-          discriminate (corrected 2026-07-14). The galaxy transition-shape
+          discriminate. The galaxy transition-shape
           test — run on 2,807 SPARC data
-          points (175 galaxies) in May 2026 — collapsed the framework onto MOND (ΔBIC=+184 against the γ=2 version;
+          points (175 galaxies) in May 2026 — collapsed the framework onto MOND (ΔBIC=+184 against the γ=2 version with Υ held at 0.5 for both laws; with each law&apos;s own Υ, +46 by point and +2.7 by galaxy;
           free-γ = MOND). The predictions we thought were novel turned out to already exist in physics under
           different names. Zero predictions have been independently confirmed.
           Zero parameters have an independent first-principles derivation — the last surviving candidate (A-from-Jeans) was closed as audited-negative on 2026-06-07: the Session 66 script produces A ≈ 4.6×10⁻⁵ (600× off the stated 0.029) under the framework&apos;s own ρ<sub>crit</sub> ∝ V² scaling.
@@ -488,7 +493,7 @@ export default function HonestAssessment() {
           galaxies carry less than ~2&ndash;3× their stars plus cold gas out to ~0.3&ndash;1 Mpc, and the face-value exclusion
           (observed boost ≈ 300 on the lowest published bin, g<sub>bar</sub> ≈ 1.4×10⁻¹⁵ m/s²; MOND&apos;s √(a₀/g) there is ≈ 295 at a₀ = 1.2×10⁻¹⁰) sits in bins the data paper flags for satellite contamination. The dwarfs were expected to close that cap instead, and at plausible stellar M/L they do not (until 2026-12-03 this sentence said they do): the classical dwarf spheroidals (Draco, Ursa Minor, Sextans) have dynamical
           M/L<sub>V</sub> ≈ 100–300 (Mateo 1998; Walker et al. 2009), boosts of 30–100 at typical stellar M/L (an estimate that used Wolf&apos;s projected coefficient on a 3D radius; Draco ≈ 76–85 at M/L = 2 once corrected), above every Ω<sub>m</sub>-based cap (at the heaviest plausible stars, M/L = 4, Draco still excludes caps up to about 11&ndash;23 after a six-system trials correction under Wolf et al. 2010&apos;s mass estimator, on its modern dispersion with every error source carried, so 1/Ω<sub>b</sub> = 20.3 is open (1.5&ndash;4.3&sigma;, limited by Draco&apos;s luminosity and its provenance, explorer 2026-11-24; &ldquo;excluded at fiducial M/L&rdquo; until 2026-11-20, withdrawn by the explorer on 2026-11-19); maintainer 2026-11-15, corrected 2026-11-19 from 18.5 / 14.7, which applied Wolf&apos;s projected-radius coefficient to the 3D radius); MOND has its own
-          dSph problems (external field, tides), so cite this against the ceiling, not as a discriminator against MOND (added 2026-09-29). Stated as a class: <strong>no boost ceiling built from &Omega;<sub>m</sub> survives SPARC&apos;s most dark-dominated dwarfs</strong> (the no-dark-matter ratio 1/&Omega;<sub>b</sub> = 20.3 is the exception, open as above), because those dwarfs are baryon-poor
+          dSph problems (external field, tides), so cite this against the ceiling, not as a discriminator against MOND. Stated as a class: <strong>no boost ceiling built from &Omega;<sub>m</sub> survives SPARC&apos;s most dark-dominated dwarfs</strong> (the no-dark-matter ratio 1/&Omega;<sub>b</sub> = 20.3 is the exception, open as above), because those dwarfs are baryon-poor
           relative to the cosmic mean and the largest such ratio, &Omega;<sub>m</sub>/&Omega;<sub>b</sub> &asymp; 6.4, falls short of what Draco and Crater II need at any plausible stellar M/L
           under Wolf et al. 2010&apos;s estimator (the SPARC disc maximum of 13.7 is a sample maximum, not the requirement). The class statement belongs to TEST-10 only; the BTFR-slope limb (TEST-09) does <em>not</em>{' '}
           generalise this way, since it stops firing at ceilings of about 5.3 and above. The
@@ -555,7 +560,7 @@ export default function HonestAssessment() {
           a different number, the same conclusion. The fit record should state which.)
         </p>
         <p style={{ color: 'var(--color-text-secondary)' }}>
-          <strong>Discrimination, stated precisely (corrected 2026-07-27).</strong> This page previously
+          <strong>Discrimination, stated precisely.</strong> This page previously
           read &ldquo;net discriminating galaxy tests vs MOND: 0, by execution.&rdquo; That sentence was
           written on 2026-05-21, before TEST-09 and TEST-10 executed, and it is <em>false as written</em> —
           it also contradicted{' '}
@@ -617,7 +622,7 @@ export default function HonestAssessment() {
           substrate was tested directly against Bell&apos;s inequality and refuted on both no-signaling
           arms &mdash; see{' '}
           <Link href="#a2acw-self-audit" style={{ color: 'var(--color-accent-blue)' }}>below</Link> for
-          detail. A simulation run (a construction check), not laboratory data; none of the six refutations uses laboratory data (corrected 2026-10-16).
+          detail. A simulation run (a construction check), not laboratory data; none of the six refutations uses laboratory data.
         </p>
         <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem' }}>
           <strong>Added 2026-07-30:</strong> (3) and (4) were both executed and badged Failed/Refuted
@@ -685,7 +690,7 @@ export default function HonestAssessment() {
           site &mdash; a scope word that happens to filter out only failures understates the audit rather than
           strengthening it, which is the opposite of this page&apos;s purpose. DESI TEST-04a is still
           deliberately <em>not</em> counted &mdash; the test as registered lacked the power to discriminate
-          (corrected 2026-07-14). Note what the count is not: none of these tests is <em>prospective</em> &mdash;
+         . Note what the count is not: none of these tests is <em>prospective</em> &mdash;
           every adjudication used data that existed before the criterion. The program&apos;s
           prospective-registration count remains 0.
         </p>
@@ -756,7 +761,7 @@ export default function HonestAssessment() {
               <ValidationBadge status="untested" label="TEST-03 Never Run As Registered" />
             </div>
             <p style={{ color: 'var(--color-text-secondary)' }}>
-              &#x03C3;<sub>int</sub> = 0.086 &plusmn; 0.003 dex is <strong>not a BTFR scatter: it is independent of V (shuffling V across galaxies gives 0.0870 vs 0.0864; explorer 2026-10-23), the residual of an in-sample photometric mass model</strong>, so the CDM question below has no object (corrected 2026-10-24). The earlier reading: <strong>equal to the source session&apos;s own CDM figure</strong> (0.085; z&nbsp;=&nbsp;+0.5 in the definitive run), not below CDM. Whether it is consistent with <em>published</em> &Lambda;CDM predictions is unsettled: the first external benchmark checked (Desmond 2017, abundance matching, ~0.25 dex in baryonic mass for SPARC-like samples) is about 3&times; larger, so the CDM-consistency verdict was suspended on 2026-10-09 and withdrawn on 2026-10-24 (see <Link href="/cdm-discrimination" style={{ color: 'var(--color-accent-blue)' }}>CDM Discrimination</Link>).
+              &#x03C3;<sub>int</sub> = 0.086 &plusmn; 0.003 dex is <strong>not a BTFR scatter: it is independent of V (shuffling V across galaxies gives 0.0870 vs 0.0864; explorer 2026-10-23), the residual of an in-sample photometric mass model</strong>, so the CDM question below has no object. The earlier reading: <strong>equal to the source session&apos;s own CDM figure</strong> (0.085; z&nbsp;=&nbsp;+0.5 in the definitive run), not below CDM. Whether it is consistent with <em>published</em> &Lambda;CDM predictions is unsettled: the first external benchmark checked (Desmond 2017, abundance matching, ~0.25 dex in baryonic mass for SPARC-like samples) is about 3&times; larger, so the CDM-consistency verdict was suspended on 2026-10-09 and withdrawn on 2026-10-24 (see <Link href="/cdm-discrimination" style={{ color: 'var(--color-accent-blue)' }}>CDM Discrimination</Link>).
               <strong> Sample correction (2026-07-10):</strong> the 0.086 figure belongs to the source session&apos;s{' '}
               <em>optimal quality cut, N&nbsp;=&nbsp;677</em> (SNR&nbsp;&gt;&nbsp;15, e<sub>W50</sub>&nbsp;&lt;&nbsp;10, b/a&nbsp;&lt;&nbsp;0.65, V&nbsp;&gt;&nbsp;80&nbsp;km/s),
               not to the full ALFALFA&ndash;SDSS cross-match &mdash; the full sample (N&nbsp;=&nbsp;14,435 in the definitive session) gives
@@ -879,7 +884,7 @@ export default function HonestAssessment() {
         <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
           <div className="card" style={{ borderLeft: '3px solid var(--color-failed)' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '0.5rem' }}>
-              <h3>Critical Exponents — Category Error (Corrected 2026-05-25)</h3>
+              <h3>Critical Exponents — Category Error</h3>
               <ValidationBadge status="failed" label="Wrong Category — Not a Critical Phenomenon" />
             </div>
             <p style={{ color: 'var(--color-text-secondary)' }}>
@@ -1037,7 +1042,7 @@ export default function HonestAssessment() {
               reproduces the data&apos;s density slope to 0.2%. So the fitted density law&apos;s weak response is g<sub>bar</sub>{' '}
               seen through a proxy (their correlation is +0.84). This is the same root as the density-keyed rows above, not a new
               refutation. It sat in the explorer&apos;s findings for three months without reaching this site; a visitor never
-              asked for it, because nothing on the site said it existed (added 2026-11-05).
+              asked for it, because nothing on the site said it existed.
             </p>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
               The residual is a coherent S-shaped ≈0.05–0.10 dex signature at the RAR transition
@@ -1050,7 +1055,7 @@ export default function HonestAssessment() {
             </p>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', background: 'rgba(139,92,246,0.08)', border: '1px solid rgba(139,92,246,0.35)', borderRadius: '0.375rem', padding: '0.6rem 0.85rem' }}>
               <strong style={{ color: '#a78bfa' }}>&ldquo;Converges to MOND&rdquo; is not a coincidence &mdash;
-              it is an identity, and here it is (added 2026-08-08).</strong> The free fit could not have landed
+              it is an identity, and here it is.</strong> The free fit could not have landed
               anywhere else. Using this page&apos;s own Hill form,
               tanh(&#x03B3;&nbsp;ln(1+x))&nbsp;=&nbsp;[(1+x)<sup>2&#x03B3;</sup>&minus;1]/[(1+x)<sup>2&#x03B3;</sup>+1],
               set <strong>&#x03B3;&nbsp;=&nbsp;1/2</strong> exactly. Then 2&#x03B3;&nbsp;=&nbsp;1 and it collapses to
@@ -1127,7 +1132,7 @@ export default function HonestAssessment() {
                   <tr><td style={{ padding: '0.35rem' }}>Density-keyed, <strong>γ = 0.489</strong> (galaxy sector&apos;s value), knee 0.161 M<sub>☉</sub>/pc³ (measured 2026-08-27), floored</td><td style={{ padding: '0.35rem' }}><strong>−0.211</strong></td><td style={{ padding: '0.35rem' }}>3.7</td><td style={{ padding: '0.35rem', color: '#f87171' }}><strong>excluded</strong></td></tr>
                   <tr><td style={{ padding: '0.35rem' }}>Density-keyed, <strong>γ = 2 (as registered)</strong>, same knee, floored</td><td style={{ padding: '0.35rem' }}><strong>−0.111</strong></td><td style={{ padding: '0.35rem' }}>2.0</td><td style={{ padding: '0.35rem', color: '#fbbf24' }}><strong>marginal</strong> (MOND+EFE level)</td></tr>
                   <tr><td style={{ padding: '0.35rem' }}><em>This framework&apos;s</em> density-keyed function, γ = 2, placed at Refracted Gravity&apos;s fitted knee 0.0083 M<sub>☉</sub>/pc³ (its elliptical-galaxy calibration, Cesare+2022; its disc calibrations, 7.4×10⁻⁴ and 4.3×10⁻³, sit lower still). This row is <strong>not RG</strong>: RG fitted that knee with its own permittivity shape and Q = 0.47.</td><td style={{ padding: '0.35rem' }}>−0.058</td><td style={{ padding: '0.35rem' }}>1.0</td><td style={{ padding: '0.35rem', color: '#22c55e' }}>passes</td></tr>
-                  <tr><td style={{ padding: '0.35rem' }}><strong>Refracted Gravity with its own permittivity</strong> (ε₀ = 0.089, Q = 0.47, ρ<sub>c</sub> = 0.0083; Cesare+2022 E0 mean), three readings of the published Eq. 4.1 (added 2026-10-14)</td><td style={{ padding: '0.35rem' }}>−0.070 (log/Q, the explorer&apos;s 09-07 form) · −0.083 (Q·ln) · −0.114 (Q·log₁₀)</td><td style={{ padding: '0.35rem' }}>1.2–2.0</td><td style={{ padding: '0.35rem', color: '#fbbf24' }}>ok, ok, marginal: never excluded; &ldquo;passes&rdquo; depends on the log base</td></tr>
+                  <tr><td style={{ padding: '0.35rem' }}><strong>Refracted Gravity with its own permittivity</strong> (ε₀ = 0.089, Q = 0.47, ρ<sub>c</sub> = 0.0083; Cesare+2022 E0 mean), three readings of the published Eq. 4.1</td><td style={{ padding: '0.35rem' }}>−0.070 (log/Q, the explorer&apos;s 09-07 form) · −0.083 (Q·ln) · −0.114 (Q·log₁₀)</td><td style={{ padding: '0.35rem' }}>1.2–2.0</td><td style={{ padding: '0.35rem', color: '#fbbf24' }}>ok, ok, marginal: never excluded; &ldquo;passes&rdquo; depends on the log base</td></tr>
                   <tr><td style={{ padding: '0.35rem' }}>Density-keyed, <em>unfloored</em> (the form in this site&apos;s <code style={{ fontSize: '0.75rem' }}>equations.ts</code>), γ = 0.489</td><td style={{ padding: '0.35rem' }}>−0.428</td><td style={{ padding: '0.35rem' }}>7.5</td><td style={{ padding: '0.35rem', color: '#f87171' }}>excluded (diverges as ρ → 0)</td></tr>
                 </tbody>
               </table>
@@ -1145,7 +1150,7 @@ export default function HonestAssessment() {
               (Webb+2013 eq. 8, a Newtonian formula), and swapping in Harris&apos;s photometric King r<sub>t</sub> moves Newton to
               +0.015 ± 0.031 on the 28 non-core-collapsed clusters (explorer 2026-10-30). The rule is relative to MOND+EFE for that reason.
               The &ldquo;× Newtonian&rdquo; column is a display, not the rule.
-              <br />&bull; <strong>The fork is a ranking, scored on data-facing statistics (corrected 2026-10-31).</strong>{' '}
+              <br />&bull; <strong>The fork is a ranking, scored on data-facing statistics.</strong>{' '}
               The pass bar is MOND+EFE&apos;s own residual, so MOND+EFE passes by
               construction. Scored instead with a per-law refit (tidal radius, anisotropy β and mass free, 0.25 dex prior on the
               photometric r<sub>t</sub>; 28 clusters; cluster bootstrap; explorer 2026-10-30, pre-registered at site{' '}
@@ -1246,7 +1251,7 @@ export default function HonestAssessment() {
               call the bottom of the solar window <em>ok</em> and its top <em>marginal</em>. The joint local window is
               ρ<sub>c</sub> ∈ 0.0039–0.0079 M<sub>☉</sub>/pc³ at γ = 0.489 and 0.0735–0.078 at γ = 2, sliding as
               e<sup>1/γ</sup> between them. <strong>The Sun and the clusters do not close this sector &mdash; there is a place
-              for the knee at every γ.</strong> <em>Scope condition (added 2026-09-15):</em> that holds only if &ldquo;density&rdquo; means a <strong>smoothed</strong> density, and no
+              for the knee at every γ.</strong> <em>Scope condition:</em> that holds only if &ldquo;density&rdquo; means a <strong>smoothed</strong> density, and no
               archive document says over what length. Read pointwise, the Sun&apos;s own neighbourhood is the solar wind (&asymp;0.14
               M<sub>&#x2609;</sub>/pc³ at Earth, falling as 1/r²), which crosses every knee in this window between Earth and Saturn; the field
               equation then makes the Sun&apos;s mass inferred from Earth&apos;s orbit and from Saturn&apos;s disagree by order unity (all 240 points
@@ -1407,7 +1412,7 @@ export default function HonestAssessment() {
 
           <div className="card" id="test04a" style={{ borderLeft: '3px solid var(--color-failed)' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '0.5rem' }}>
-              <h3>TEST-04a: DESI RSD fσ₈ — Post-hoc Retrodiction, Disfavored on σ₈ but Underpowered on the Registered Statistic (Corrected 2026-07-14)</h3>
+              <h3>TEST-04a: DESI RSD fσ₈ — Post-hoc Retrodiction, Disfavored on σ₈ but Underpowered on the Registered Statistic</h3>
               <ValidationBadge status={TEST04A_BADGE} label={TEST04A_BADGE_LABEL} />
             </div>
             <PlainTerms>
@@ -1790,7 +1795,7 @@ export default function HonestAssessment() {
 
           <div className="card" style={{ borderLeft: '3px solid var(--color-failed)' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '0.5rem' }}>
-              <h3>Lorentz Invariance: Preferred-Frame + Dim-4 Naturalness Gap (Added 2026-07-02)</h3>
+              <h3>Lorentz Invariance: Preferred-Frame + Dim-4 Naturalness Gap</h3>
               <ValidationBadge status="audited-negative" label="Naturalness Gap: the audit (15–27 OOM) is closed; whether a custodial escape exists is open" />
             </div>
             <PlainTerms>
@@ -2019,7 +2024,7 @@ export default function HonestAssessment() {
         </p>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginBottom: '1rem', fontSize: '0.88rem' }}>
           {[
-            { name: 'Refracted Gravity (Matsakos & Diaferio 2016)', desc: 'The nearest neighbour, listed first for that reason. Its field equation ∇·[ε(ρ)∇Φ] = 4πGρ, with a density-keyed permittivity, IS the L2 equation this site\'s galaxy tests use — published a decade before this sector rediscovered it. Calibrated on DiskMass discs (Cesare et al. 2020) and on ellipticals (Cesare et al. 2022); its published covariant completion (Sanna, Matsakos & Diaferio 2023) was checked here on 2026-10-22 and, on that check, is not a usable dynamics: its scalar equation is exactly linear (ω = −1 Brans–Dicke with a 2.2 Gpc range, so nothing screens it), giving PPN γ = 0 against Cassini (~4×10⁴σ), Nordtvedt η = 1 against lunar ranging (~2×10³σ), and |Ġ/G| ≥ 0.99 H₀ from its own cosmology (≥ 900σ). Provenance (added 2026-11-10): this is a site computation by the explorer track, not a published PPN analysis, and it contradicts the authors, who present the theory as viable in the Solar System; the weak-field reduction is in the finding (explorer/findings/covariant-refracted-gravity-is-omega-minus-one-brans-dicke-fails-cassini-llr-and-never-reproduces-rg.md in the site repository) and has not been checked by anyone outside this project. Its weak field varies the scalar by ≤ 10⁻⁴ across a galaxy, so it does not reproduce RG\'s permittivity either (explorer 2026-10-22). Until that date this row said the completion was "exactly what this framework lacks"; adopting RG\'s dynamics would import that record. RG\'s elliptical-calibrated knee (0.0083 M☉/pc³) passes the globular-cluster slope test that this framework\'s knees fail. It shares the smoothing-length problem: Matsakos & Diaferio themselves say a density-keyed ε needs a smoothing scale D and postpone it. (Row added 2026-09-19; the table had omitted the one theory the site elsewhere says it rediscovered.)' },
+            { name: 'Refracted Gravity (Matsakos & Diaferio 2016)', desc: 'The nearest neighbour, listed first for that reason. Its field equation ∇·[ε(ρ)∇Φ] = 4πGρ, with a density-keyed permittivity, IS the L2 equation this site\'s galaxy tests use — published a decade before this sector rediscovered it. Calibrated on DiskMass discs (Cesare et al. 2020) and on ellipticals (Cesare et al. 2022); its published covariant completion (Sanna, Matsakos & Diaferio 2023) was checked here on 2026-10-22 and, on that check, is not a usable dynamics: its scalar equation is exactly linear (ω = −1 Brans–Dicke with a 2.2 Gpc range, so nothing screens it), giving PPN γ = 0 against Cassini (~4×10⁴σ), Nordtvedt η = 1 against lunar ranging (~2×10³σ), and |Ġ/G| ≥ 0.99 H₀ from its own cosmology (≥ 900σ). Provenance: this is a site computation by the explorer track, not a published PPN analysis, and it contradicts the authors, who present the theory as viable in the Solar System; the weak-field reduction is in the finding (explorer/findings/covariant-refracted-gravity-is-omega-minus-one-brans-dicke-fails-cassini-llr-and-never-reproduces-rg.md in the site repository) and has not been checked by anyone outside this project. Its weak field varies the scalar by ≤ 10⁻⁴ across a galaxy, so it does not reproduce RG\'s permittivity either (explorer 2026-10-22). Until that date this row said the completion was "exactly what this framework lacks"; adopting RG\'s dynamics would import that record. RG\'s elliptical-calibrated knee (0.0083 M☉/pc³) passes the globular-cluster slope test that this framework\'s knees fail. It shares the smoothing-length problem: Matsakos & Diaferio themselves say a density-keyed ε needs a smoothing scale D and postpone it. (Row added 2026-09-19; the table had omitted the one theory the site elsewhere says it rediscovered.)' },
             { name: 'MOND (Milgrom 1983)', desc: 'Began as an empirical μ-function; has had governing equations since AQUAL (Bekenstein & Milgrom 1984, a Lagrangian modified-Poisson theory) and QUMOND (Milgrom 2010). Synchronism\'s compander collapses onto MOND\'s simple μ at free-γ (SPARC RAR, ΔBIC=+7 vs ΔBIC=+184 for γ=2). (Corrected 2026-09-19: this row said "No dynamics, no governing equation" — false for forty years, and contradicted by the correction paragraph directly beneath this table, which cites AQUAL and QUMOND.)' },
             { name: 'Verlinde Emergent Gravity (2016)', desc: 'Derives MOND-like rotation curves from entropy gradients in the Hubble volume. First lensing test: Brouwer et al. (2017), KiDS+GAMA — consistent. Superseded by Brouwer et al. (2021, KiDS-1000 lensing RAR, A&A 650, A113), which extends the RAR to much lower accelerations and finds a dependence on galaxy type that neither EG nor MOND predicts as formulated. Does C(ρ) reduce to Verlinde in the low-acceleration limit? No, by construction: EG keys on enclosed baryonic mass, a non-local variable, and the locality no-go (earlier on this page) rules out a local-density law reproducing it. The open comparison is only between curves: for a point mass EG gives g = g_B + √(a_M g_B) with a_M = cH₀/6 (form from recall, not re-read), a different interpolating function from the compander at γ = ½ (MOND\'s simple μ); they agree only in the deep limit.' },
             { name: 'Superfluid dark matter (Berezhiani & Khoury 2015)', desc: 'The other major program that reproduces MOND phenomenology: dark matter that condenses into a superfluid inside galaxies, whose phonons mediate a MOND-like force, while behaving as ordinary CDM on cluster and cosmological scales. A hybrid, not a modified-gravity theory — and so an existence proof that "MOND in galaxies, ΛCDM in cosmology" (which is where this framework\'s fitted γ = ½ lands in both sectors) can come from one physical mechanism. No comparison with the compander exists. (Added 2026-09-19.)' },

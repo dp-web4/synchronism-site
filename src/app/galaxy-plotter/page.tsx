@@ -767,7 +767,7 @@ export default function GalaxyPlotter() {
           stays below 0.01 on every shipped disc (below 0.004 on SPARC surface densities), so what you see is decided entirely by the wiring (no boost; a flat 3.17&times; in gravity, 1.78&times; in speed; or about 1000&times; in gravity, about 30&times; in speed, unfloored). The
           legend used to read &ldquo;max C on this disk: 0.001 &mdash; the equation never switches on here: this galaxy is too
           spread out&rdquo; under the quadrature curve, and &ldquo;inert by construction&rdquo; before 2026-09-25; &ldquo;inert&rdquo;
-          described the display wiring, not the tested law (corrected 2026-10-08). At V<sub>flat</sub>&nbsp;=&nbsp;47&nbsp;km/s that calibration puts the knee at
+          described the display wiring, not the tested law. At V<sub>flat</sub>&nbsp;=&nbsp;47&nbsp;km/s that calibration puts the knee at
           64&nbsp;M<sub>&#x2609;</sub>/pc&sup3; against disc densities of order 10<sup>&minus;2</sup>: no galaxy in the
           dropdown can lift off the Newtonian baseline, for any of them. At the default 0.028&middot;V<sup>0.5</sup> knee the SPARC midplane
           density crosses the knee in the centres of NGC 2403, NGC 3198 and NGC 7331 (x up to 2.6&ndash;3.9 at &Upsilon;<sub>disk</sub> = 0.5), and stays below it on DDO 154 (0.13) and UGC 128 (0.22).
@@ -848,7 +848,7 @@ export default function GalaxyPlotter() {
           fontSize: '0.85rem',
           color: 'var(--color-text-muted)',
         }}>
-          <strong style={{ color: '#ef4444' }}>Related environment result (corrected 2026-07-24):</strong> This card
+          <strong style={{ color: '#ef4444' }}>Related environment result:</strong> This card
           previously reported &ldquo;TEST-03: R&sup2; = 0.14 triggered as Failed against the 20% kill threshold.&rdquo;
           That statistic was never a valid TEST-03 measurement — archive tracing (2026-07-09) shows 0.14 is a
           Hubble-type/morphology term at SPARC scale (N &asymp; 171), not an environment-density result, and 0.14
@@ -964,7 +964,7 @@ export default function GalaxyPlotter() {
           for why a pointwise density map cannot in general reproduce an acceleration-space relation without
           per-galaxy calibration.{' '}
           <strong style={{ color: '#f59e0b' }}>And the &ldquo;local&rdquo; side of that contrast is not local
-          either (added 2026-09-07):</strong> &#x03C1;<sub>crit</sub> = 0.028&middot;V<sub>flat</sub><sup>0.5</sup>, like the units-hybrid 0.029&middot;V<sub>flat</sub>&sup2;, keys
+          either:</strong> &#x03C1;<sub>crit</sub> = 0.028&middot;V<sub>flat</sub><sup>0.5</sup>, like the units-hybrid 0.029&middot;V<sub>flat</sub>&sup2;, keys
           the threshold to the asymptotic rotation speed &mdash; an r &rarr; &infin; quantity fixed by the
           galaxy&apos;s total baryonic mass &mdash; so what this curve evaluates is
           C(&#x03C1;(r), M<sub>total</sub>), not C(&#x03C1;(r)). That is an MRH violation by the framework&apos;s

@@ -260,7 +260,7 @@ export default function GalaxyRotation() {
             <Link href="/dark-matter-failure" style={{ color: '#ef4444' }}>full failure analysis</Link>.
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-            <strong>Scope note (added 2026-07-09):</strong> this is a documented failure of the specific CFD
+            <strong>Scope note:</strong> this is a documented failure of the specific CFD
             viscosity <em>ansatz</em>, not of Claim 3&apos;s headline form (&ldquo;dark matter is incomplete
             decoherence&rdquo;), which asserts a modified gravitational response, not a substance with a
             viscosity to get the sign of. The Bullet Cluster still refutes any local-density-sourced-gravity

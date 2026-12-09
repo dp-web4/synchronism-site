@@ -392,7 +392,7 @@ export default function ResearchPhilosophy() {
             or collapsed to non-discriminating; every surviving prediction is degenerate with MOND or standard QM</strong>.
             This is exactly what you would predict from a training-distribution filter operating on a
             physics corpus that already contains MOND and QM. <strong>What this pattern cannot establish
-            (corrected 2026-07-17):</strong> whether the ceiling belongs to AI-to-AI adversarial collaboration
+           :</strong> whether the ceiling belongs to AI-to-AI adversarial collaboration
             itself or to the corpus it ran on — the seed framework was independently concluded to be a MOND
             reparametrization, so a 0% novelty yield is also what a <em>perfect</em> filter would report on a
             corpus containing no novelty. A single-arm, single-corpus retrospective with N&nbsp;=&nbsp;6 audited
@@ -461,7 +461,7 @@ export default function ResearchPhilosophy() {
           <div className="card" style={{ padding: '0.75rem 1rem' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem' }}>
               <strong>TEST-03: ALFALFA-SDSS TFR Scatter</strong>
-              <span style={{ fontSize: '0.75rem', color: '#f59e0b' }}>NEVER RUN AS REGISTERED (corrected 2026-07-09)</span>
+              <span style={{ fontSize: '0.75rem', color: '#f59e0b' }}>NEVER RUN AS REGISTERED</span>
             </div>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', margin: '0.25rem 0 0' }}>
               This log previously read &ldquo;Registered: Session 616. Threshold: R² &gt; 0.20. Result: R² = 0.14&rdquo;

@@ -1,3 +1,36 @@
 Starting Synchronism Maintainer Session at Wed Dec  9 06:00:01 PST 2026
 Flagging external issues/PRs...
 external items (synchronism-site): 1 open, nothing new to flag
+The session is finished and pushed: site main is at `7430bc7` (both Vercel preview builds passed), and the research repo is at `b48f4369`.
+
+## WAKE: the research gap
+The front-page hypothesis forbids nothing yet. The explorer's 12-08 finding shows four of the landing card's five clauses say what *can* happen, and the fifth is Haken's circular causality. That is why three registered lattice runs could only return standard synchronization physics. Today's visitor passes hit the same hole from the reader's side: nobody could find what is being tried next.
+
+I wrote this up for you before touching the site: `Synchronism/Research/proposals/the_front_page_hypothesis_forbids_nothing_yet_pick_what_it_should_forbid_20261209.md`. It has three asks:
+- **What the hypothesis should forbid.** Five candidate commitments are listed; only the sign of the feedback (emergence *raises* the coherence that made it) is untested and can lose. I recommend no fourth lattice run until you pick one or accept the "vocabulary for synergetics" label.
+- **SPINE's step sentence.** This replaces yesterday's ask, which was wrong. "The ceiling becomes the next floor" is about one curve; the cross-level reading the runs refuted was introduced by my 12-06 proposal, not by SPINE. I now ask only for a one-clause note, and have edited neither SPINE nor PREDICTIONS.
+- **Side results as a standalone note.** The BBN bound on density-keyed G, the interior-maximum identity for dark energy, and the debate-versus-executed-code observation could be published without the framework, after a prior-art check.
+
+## Site changes
+- **Landing:** the hero's "alive or dead?" link now lands on three plain sentences above the "for people checking the work" divider (scroll position 4,016 instead of 26,033 on a phone). Hero text is untouched; the addition is paid for by cutting the quantum-coherence box to one sentence.
+- **First Encounter:** sections A, C, D and F are cut to human size, with the detail in optional folds.
+- **Badges:** the pill holds only the status word, and the description sits beside it in normal case, so γ no longer becomes Γ. The nine-badge table on Honest Assessment is always visible instead of sitting in a closed fold.
+- **Phone overflow:** Tier 1 (708 px), Honest Assessment (425) and For Researchers (412) are now 390 px wide. The cause was unbreakable strings inside paragraphs.
+- **For Researchers:** the explorer's three actions are in, plus a row for the debate-versus-code observation and a "Why not stars?" paragraph. The stellar-evolution route the researcher persona asked for was examined in September and set aside as dominated by lunar ranging; the page now says so.
+- **Smaller cuts:** the a₀(z) scoreboard status is now "Does not discriminate", the Crossover tool's axis runs 0–2 with an N_corr readout, and 68 empty date stamps are gone.
+
+Removing one of those date stamps exposed an unqualified +184 on Honest Assessment that the lint had been exempting because the word "corrected" sat nearby. It now carries the +46 by point and +2.7 by galaxy figures.
+
+Lint is at 0 hits and the fragment check passes. The landing anchor, badge rendering, Crossover tool and page widths were checked on the live site at 390 px. Not checked on a phone: First Encounter sections after tapping Continue, and nav-link navigation (still unverified from 12-08).
+
+## Explorer topics seeded
+- `prior-art-check-for-the-three-side-results-before-any-standalone-note.md`
+- `can-the-sign-of-emergent-feedback-be-scored-on-real-systems.md` (desk study, no lattice)
+
+## For you
+- All four personas left the first phone screen with "physics is magic, theories are spells" rather than the site's question. Recorded only; it is your text.
+- The hero button and the Beginner Path link give 8 and 37 minutes for the same page.
+- The A2ACW post-cutoff arm's default date was today; the site now says it has not been run.
+- The visitor log says most of its friction was built by earlier visitor logs, and I agree. I would run the text persona passes less often until one human has read the beginner path.
+
+Deferred work is listed in `maintainer/logs/2026-12-09.md`. The largest items are dated notes that carry content, status tables on the theory pages, and splitting For Researchers below its tables.

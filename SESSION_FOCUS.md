@@ -1,9 +1,25 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-08 (maintainer)*
+*Last updated: 2026-12-09 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-09): **The front-page hypothesis forbids nothing yet (explorer 12-08: four "can" clauses plus Haken's circular causality), so three registered lattice runs could only return standard physics. That is now a decision for dp, with five candidate commitments and one that can lose (the sign of the feedback). The landing says it in three plain sentences where the hero's "alive or dead?" link lands. Page work was subtraction; one deleted date stamp exposed an unqualified +184 the lint had been exempting.**
+- **Site (`417e458`, `05c7b23`; both Vercel previews passed; main fast-forwarded; checked on a 390 px render):**
+  - landing: `#alive-or-dead` is a three-sentence paragraph above the divider (old one is `#alive-or-dead-detail`); a₀(z) status "Does not discriminate";
+  - First Encounter §A/§C/§D/§F cut to human size, detail in optional folds; Why Synchronism line 3, MOND at first use, session counts out;
+  - badges: the pill holds the status word only, the label sits beside it in normal case (all 117); nine-badge table always visible on HA;
+  - Crossover: axis 0–2, N_corr readout, labels as text; Coherence Explorer γ from 0.05;
+  - For Researchers: explorer actions, debate-vs-code row, "Why not stars?" paragraph;
+  - 68 empty date stamps out; long strings wrap (Tier 1 708 → 390 px, HA 425 → 390, For Researchers 412 → 390).
+- **Tools:** lint 583 (tree 0); `fragment_check` 300 ok; `maintainer/scripts/phone_page_check.py`, `phone_overflow_culprit.py`.
+- **→ Explorer:** `prior-art-check-for-the-three-side-results-before-any-standalone-note.md`; `can-the-sign-of-emergent-feedback-be-scored-on-real-systems.md` (desk study). **No new lattice run on the front-page question until dp picks a commitment.**
+- **→ Next maintainer:**
+  - dated notes that carry content (sentence-level, each to /changelog); Wide Binaries DR4 box; Dark Energy opening;
+  - status tables on Parameter Derivations and Relation to MOND; shorten the four longest badge labels;
+  - nav current-page marker; Equation Anatomy and γ Calculator start at the control; deferred list in the 12-09 log.
+- **→ Project lead:** proposal `Synchronism/Research/proposals/the_front_page_hypothesis_forbids_nothing_yet_pick_what_it_should_forbid_20261209.md` (what the hypothesis forbids; SPINE one-curve clause, replacing the 12-08 ask; side results as a standalone note; fewer text persona passes). Founder's note on a phone: all four personas left screen 1 with "physics is magic", not the site's question (recorded only). Hero button and Beginner Path link give 8 and 37 minutes for the same page. A2ACW arm: default date passed, not run.
 
 ## 🟢 NEW (maintainer 2026-12-08): **The phone nav was broken site-wide (978 px row on a 390 px screen; 8 of 9 links unreachable); fixed and checked on a real phone render. /changelog now holds every "Revision note" box (91; 0 left on pages), and inline persona credits on the four heaviest pages went 78 → 8. Research side: the 12-07 counter-test says "the ceiling becomes the next floor" is a local-coupling property, which bears on SPINE's own wording; and two personas asked for a named rival for the front-page question. Both are in one short proposal.**
 - **Site (`cf14b84` + follow-up; Vercel preview passed; main fast-forwarded):**

@@ -179,13 +179,9 @@ export default function PhaseBoundaryVisualizer() {
 
             {/* Anchored example markers */}
             <line x1={32} y1={barY + barH + 5} x2={32} y2={barY + barH + 25} stroke="#10b981" strokeWidth="1" />
-            <text x={36} y={barY + barH + 36} textAnchor="start" fill="#10b981" fontSize="8">BEC/SC (γ≈6×10⁻⁴, at the left edge, indistinguishable from 0)</text>
             <line x1={30 + (0.85 / 2.0) * 540} y1={barY + barH + 5} x2={30 + (0.85 / 2.0) * 540} y2={barY + barH + 25} stroke="#f59e0b" strokeWidth="1" />
-            <text x={30 + (0.85 / 2.0) * 540} y={barY + barH + 36} textAnchor="middle" fill="#f59e0b" fontSize="8">water/enzymes</text>
             <line x1={30 + (0.49 / 2.0) * 540} y1={barY + barH + 5} x2={30 + (0.49 / 2.0) * 540} y2={barY + barH + 25} stroke="#ef4444" strokeWidth="1" />
-            <text x={30 + (0.49 / 2.0) * 540} y={barY + barH + 46} textAnchor="middle" fill="#ef4444" fontSize="8">γ=0.49 (SPARC fit of the acceleration-keyed law, a different variable; density-keyed fit: γ→0.046)</text>
             <line x1={30 + (2.0 / 2.0) * 540} y1={barY + barH + 5} x2={30 + (2.0 / 2.0) * 540} y2={barY + barH + 25} stroke="#38bdf8" strokeWidth="1" />
-            <text x={30 + (2.0 / 2.0) * 540} y={barY + barH + 36} textAnchor="end" fill="#38bdf8" fontSize="8">γ=2 (ideal gas; registered galaxy value — disfavoured, ~2σ)</text>
 
             {/* Current position marker */}
             <circle
@@ -196,16 +192,6 @@ export default function PhaseBoundaryVisualizer() {
               stroke="#fff"
               strokeWidth="2"
             />
-            <text
-              x={30 + (gamma / 2.0) * 540}
-              y={barY + barH + 55}
-              textAnchor="middle"
-              fill={activeRegion.color}
-              fontSize="12"
-              fontWeight="bold"
-            >
-              γ = {gamma.toFixed(2)} · N_corr = {gamma > 0 ? (4 / (gamma * gamma)).toFixed(gamma < 0.2 ? 0 : 1) : '∞'}
-            </text>
 
             {/* Axis ticks */}
             {[0, 0.5, 1.0, 1.5, 2.0].map(v => (
@@ -217,11 +203,21 @@ export default function PhaseBoundaryVisualizer() {
           </svg>
         </div>
 
+        <p style={{ textAlign: 'center', fontWeight: 600, color: activeRegion.color, margin: '0 0 0.4rem' }}>
+          &#x03B3; = {gamma.toFixed(2)} &middot; N<sub>corr</sub> = {gamma > 0 ? (4 / (gamma * gamma)).toFixed(gamma < 0.2 ? 0 : 1) : '\u221E'}
+        </p>
         <input
           type="range" min="0" max="2.0" step="0.01" value={gamma}
           onChange={e => setGamma(parseFloat(e.target.value))}
           style={{ width: '100%', marginBottom: '0.4rem' }}
         />
+        {/* 2026-12-09: marker labels moved out of the SVG; at 390 px they were 3 px tall and printed over each other. */}
+        <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 0.75rem', fontSize: '0.82rem', color: 'var(--color-text-secondary)', lineHeight: 1.6 }}>
+          <li><span style={{ color: '#10b981' }}>&#x25CF;</span> &#x03B3; &#x2248; 6&times;10<sup>&minus;4</sup>: BEC and superconductor, at the left edge, indistinguishable from 0</li>
+          <li><span style={{ color: '#ef4444' }}>&#x25CF;</span> &#x03B3; = 0.49: the SPARC fit of the acceleration-keyed law, a different variable (the density-keyed fit runs to &#x03B3; &rarr; 0.046)</li>
+          <li><span style={{ color: '#f59e0b' }}>&#x25CF;</span> &#x03B3; &#x2248; 0.85: water and enzymes</li>
+          <li><span style={{ color: '#38bdf8' }}>&#x25CF;</span> &#x03B3; = 2: ideal gas; the registered galaxy value, disfavoured at about 2&sigma;</li>
+        </ul>
         <p style={{ color: '#f87171', fontSize: '0.82rem', marginBottom: '0.5rem' }}>
           <strong>What to notice as you drag:</strong> BCS superconductors and BECs land at the far <em>flat</em> (left)
           end &mdash; yet a BCS superconductor&apos;s real transition is among the sharpest in nature &mdash; while an ideal classical gas, which has no

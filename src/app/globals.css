@@ -30,6 +30,9 @@ body {
   background: var(--color-dark-bg);
   color: var(--color-text-primary);
   line-height: 1.6;
+  /* 2026-12-09: long unbreakable strings (no-break-space runs, script names) pushed paragraphs past a 390 px
+     screen on Tier 1 (502 px), Honest Assessment (425) and For Researchers (412). Break them only when needed. */
+  overflow-wrap: break-word;
 }
 
 a {

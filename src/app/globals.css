@@ -422,4 +422,8 @@ code {
   .ce-chart .ce-chart-ylabel {
     display: none;
   }
+  /* Galaxy Plotter ticks were 6 px on a 390 px phone (measured 2026-12-10); 600-unit viewBox at ~340 px. */
+  .gp-chart text {
+    font-size: 18px;
+  }
 }

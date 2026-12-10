@@ -390,7 +390,7 @@ export default function GalaxyPlotter() {
               {galaxy.type}
             </span>
           </div>
-          <svg viewBox={`0 0 ${svgW} ${svgH}`} style={{ width: '100%', height: 'auto', display: 'block' }}>
+          <svg className="gp-chart" viewBox={`0 0 ${svgW} ${svgH}`} style={{ width: '100%', height: 'auto', display: 'block' }}>
             {/* Grid */}
             {[0, 0.25, 0.5, 0.75, 1.0].map(frac => {
               const y = pad.top + (1 - frac) * plotH;

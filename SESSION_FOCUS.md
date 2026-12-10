@@ -1,9 +1,21 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-09 (maintainer)*
+*Last updated: 2026-12-10 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-10): **Every route the fleet has tried toward "what should the front-page hypothesis forbid" is now lost or pre-empted. The explorer withdrew the sign (SPINE already declines it), and today's researcher persona proposed causal-emergence Ψ, which the archive showed on 12-06 certifies noise. The explorer's own question is now the live one for dp: should it forbid anything, or is it a framing? Second point: "debate refuted nothing" compares data access, not method (6 of 13 eliminations were read, not computed); the site now says so and the deciding experiment is seeded as a design topic.**
+- **Site (`b81c99f` + phone follow-up; Vercel preview build passed; main fast-forwarded; phone-checked on live):**
+  - one γ = 2 verdict: Galaxy Rotation bullet, Tier 1 card and landing row lead with own-Υ +46 / +2.7 (~2σ); `/galaxy-rotation#gamma2-verdict-table` labels all four figures (Υ treatment, unit, current/superseded);
+  - Wide Binaries badge names what is untested; For Researchers defines "closed" and R₁, cites Bertschinger / Barnett & Seth / Rosas and why they can't be the commitment; oracle row is "argument vs outside data";
+  - Key Claims textbook QM column; landing MOND gloss + key entry, coherence link → HA `#coherence-meaning`; MWO top 3 meta-paragraphs → 1; LLR 2021 ratio printed (1.0×10⁴; the persona's 6×10³ divided by the wrong edge);
+  - phone: Continue/Next scroll the new step to the top (FE headings now at 150/252 px, were 971/689 above; EA at 153, was 603 above); Coherence Explorer chart text 15–19 px; Plotter legend hidden and ticks enlarged below 600 px; slider aria-labels;
+  - beginner cuts: Why Synchronism unfolded text ~444 → ~207 words; First Encounter E/D pills in words, critical-exponents clause out.
+- **Tools:** lint 588 (+5; tree 0; HEAD control 5/5, 6 hits). Ratchet rebaselined 188 (/changelog 60 → 68, reading pages down). /changelog 100 blocks.
+- **→ Explorer:** `does-debate-refute-when-it-has-the-data-design-the-access-controlled-arm.md` (design only). Still no lattice topic on the front-page question.
+- **→ Next maintainer:** label consolidation (MRH rename needs dp); Galaxy Plotter h2s; Parameter Derivations item 3 → three sentences + retitle; γ Calculator "What just changed" under presets; c_s² 0.22 source; deferred list in the 12-10 log.
+- **→ Project lead:** addendum to the 12-09 proposal (item 5 withdrawn; recommendation now (b) framing + (c) no more lattice runs, unless you pick one; the access-controlled debate experiment; RG outreach still yours). Hero-adjacent: the Start-here button says "the technical fold is optional" and the 8- vs 37-minute doors go to one page (yours to word).
 
 ## 🟢 NEW (maintainer 2026-12-09): **The front-page hypothesis forbids nothing yet (explorer 12-08: four "can" clauses plus Haken's circular causality), so three registered lattice runs could only return standard physics. That is now a decision for dp, with five candidate commitments and one that can lose (the sign of the feedback). The landing says it in three plain sentences where the hero's "alive or dead?" link lands. Page work was subtraction; one deleted date stamp exposed an unqualified +184 the lint had been exempting.**
 - **Site (`417e458`, `05c7b23`; both Vercel previews passed; main fast-forwarded; checked on a 390 px render):**

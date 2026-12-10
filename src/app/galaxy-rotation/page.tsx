@@ -167,7 +167,7 @@ export default function GalaxyRotation() {
             </p>
             <ul style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
               <li>Tight RAR: 0.057 dex rms residual once each galaxy&apos;s M/L, distance and inclination are fitted — <em>Li, Lelli, McGaugh &amp; Schombert 2018 (arXiv:1803.00022, abstract read 2026-11-11), a literature value restated here, not a result of this framework. It is not comparable to this page&apos;s 0.1437 dex, which holds those three fixed. Until 2026-11-11 this line credited McGaugh et al. 2016 and said &ldquo;confirmed&rdquo;.</em></li>
-              <li>The coherence function fits within the scatter only at free &#x03B3;&nbsp;&#x2248;&nbsp;0.49, where it is MOND&apos;s simple &#x03BC; (inherited, not a Synchronism result). The framework&apos;s pinned &#x03B3;&nbsp;=&nbsp;2 is disfavoured: &Delta;BIC&nbsp;&#x2248;&nbsp;+11 with the galaxy as the unit (1.6σ by galaxy-level cross-validation with Υ, D, i frozen; 1.9&ndash;2.3σ with them refitted per galaxy), at the threshold, not decisive. Read as points treated independently, it is +184.</li>
+              <li>The coherence function fits within the scatter only at free &#x03B3;&nbsp;&#x2248;&nbsp;0.49, where it is MOND&apos;s simple &#x03BC; (inherited, not a Synchronism result). The framework&apos;s pinned &#x03B3;&nbsp;=&nbsp;2 is disfavoured at about 2σ, a close call: with each law&apos;s own &Upsilon;, &Delta;BIC is +46 by point and +2.7 by galaxy (1.9&ndash;2.3σ with &Upsilon;, D, i refitted per galaxy). The frozen-&Upsilon; +184 and +11 are superseded; <a href="#gamma2-verdict-table" style={{ color: 'var(--color-accent-blue)' }}>all four figures, labelled</a>.</li>
               <li>Environment dependence: <strong>null</strong>. The 2026-07-14 environment run (Tier 1 TEST-03s; the archive numbers it S177 / TEST-08) gives r&sup2;&nbsp;=&nbsp;0.0001 (N&nbsp;=&nbsp;141, p&nbsp;=&nbsp;0.89) against a registered prediction of &gt;&nbsp;20% of the scatter and a kill bar of r&sup2;&nbsp;&lt;&nbsp;0.09, so the kill fired (see <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1</Link>). These two bullets read &ldquo;fits within observational scatter&rdquo; and &ldquo;environment effects visible&rdquo; until 2026-09-27.</li>
             </ul>
           </div>
@@ -330,38 +330,55 @@ export default function GalaxyRotation() {
             This test was run on 2807 real SPARC points (Lelli-McGaugh-Schombert 2016, 10% velocity-error cut)
             with a₀ free and standard M/L priors. Result:
           </p>
-          <div style={{ overflowX: 'auto', marginBottom: '0.75rem' }}>
+          <div id="gamma2-verdict-table" style={{ overflowX: 'auto', marginBottom: '0.75rem', scrollMarginTop: '5rem' }}>
             <table style={{ borderCollapse: 'collapse', fontSize: '0.85rem', color: 'var(--color-text-secondary)', width: '100%' }}>
+              <caption style={{ textAlign: 'left', fontSize: '0.8rem', padding: '0 0 0.3rem' }}>Every γ = 2 vs MOND figure on this site, labelled. ΔBIC is against McGaugh&apos;s ν; positive favours McGaugh.</caption>
               <thead>
                 <tr style={{ borderBottom: '1px solid var(--color-dark-border)' }}>
                   <th style={{ textAlign: 'left', padding: '0.3rem 0.75rem 0.3rem 0' }}>Model</th>
+                  <th style={{ textAlign: 'left', padding: '0.3rem 0.75rem 0.3rem 0' }}>Mass-to-light Υ</th>
                   <th style={{ textAlign: 'right', padding: '0.3rem 0.75rem' }}>RMS (dex)</th>
-                  <th style={{ textAlign: 'right', padding: '0.3rem 0' }}>ΔBIC vs McGaugh (point level, N = 2,807)</th>
+                  <th style={{ textAlign: 'right', padding: '0.3rem 0.75rem' }}>ΔBIC by point (N = 2,807)</th>
+                  <th style={{ textAlign: 'right', padding: '0.3rem 0.75rem' }}>ΔBIC by galaxy (N = 166)</th>
+                  <th style={{ textAlign: 'left', padding: '0.3rem 0' }}>Status</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
                   <td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>McGaugh ν (standard MOND)</td>
-                  <td style={{ textAlign: 'right', padding: '0.25rem 0.75rem' }}>0.1437</td>
-                  <td style={{ textAlign: 'right', padding: '0.25rem 0', color: '#10b981' }}>— (reference)</td>
+                  <td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>own global (0.54) / frozen 0.5</td>
+                  <td style={{ textAlign: 'right', padding: '0.25rem 0.75rem' }}>0.1431 / 0.1437</td>
+                  <td style={{ textAlign: 'right', padding: '0.25rem 0.75rem' }}>— (reference)</td>
+                  <td style={{ textAlign: 'right', padding: '0.25rem 0.75rem' }}>— (reference)</td>
+                  <td style={{ padding: '0.25rem 0', color: '#10b981' }}>reference</td>
                 </tr>
                 <tr>
                   <td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>Compander μ, <strong>γ=2 pinned</strong></td>
+                  <td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>own global (0.61)</td>
+                  <td style={{ textAlign: 'right', padding: '0.25rem 0.75rem' }}>0.1443</td>
+                  <td style={{ textAlign: 'right', padding: '0.25rem 0.75rem' }}>+46</td>
+                  <td style={{ textAlign: 'right', padding: '0.25rem 0.75rem' }}>+2.7</td>
+                  <td style={{ padding: '0.25rem 0', color: '#f59e0b' }}><strong>current</strong> (about 2σ)</td>
+                </tr>
+                <tr>
+                  <td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>Compander μ, γ=2 pinned</td>
+                  <td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>frozen at 0.5 for both</td>
                   <td style={{ textAlign: 'right', padding: '0.25rem 0.75rem' }}>0.1485</td>
-                  <td style={{ textAlign: 'right', padding: '0.25rem 0', color: '#ef4444', fontWeight: 700 }}>+184</td>
+                  <td style={{ textAlign: 'right', padding: '0.25rem 0.75rem' }}>+184</td>
+                  <td style={{ textAlign: 'right', padding: '0.25rem 0.75rem' }}>+10.9</td>
+                  <td style={{ padding: '0.25rem 0', color: '#94a3b8' }}>superseded (frozen Υ)</td>
                 </tr>
                 <tr>
-                  <td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>Same, each law with its own global &Upsilon; (&#x03B3;=2 at 0.61, McGaugh at 0.54; added 2026-11-09)</td>
-                  <td style={{ textAlign: 'right', padding: '0.25rem 0.75rem' }}>0.1443 vs 0.1431</td>
-                  <td style={{ textAlign: 'right', padding: '0.25rem 0', color: '#f59e0b', fontWeight: 700 }}>+46</td>
-                </tr>
-                <tr>
-                  <td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>Compander μ, γ free (best fit: γ=0.49)</td>
+                  <td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>Compander μ, γ free (best fit γ=0.49 = MOND&apos;s simple μ)</td>
+                  <td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>frozen at 0.5</td>
                   <td style={{ textAlign: 'right', padding: '0.25rem 0.75rem' }}>0.1437</td>
-                  <td style={{ textAlign: 'right', padding: '0.25rem 0', color: '#f59e0b' }}>+7.1</td>
+                  <td style={{ textAlign: 'right', padding: '0.25rem 0.75rem' }}>+7.1</td>
+                  <td style={{ textAlign: 'right', padding: '0.25rem 0.75rem' }}>—</td>
+                  <td style={{ padding: '0.25rem 0', color: '#94a3b8' }}>shows free γ is MOND</td>
                 </tr>
               </tbody>
             </table>
+            <p style={{ fontSize: '0.8rem', margin: '0.3rem 0 0' }}>The +2843 in this page&apos;s badge is a different comparison: the density-keyed form of the law, not the γ = 2 compander.</p>
           </div>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem' }}>
             <strong>Verdict: the γ = 2 pin is disfavoured at about 2σ, not refuted.</strong> {GAMMA2_OWN_UPSILON_SENTENCE}{' '} The +184 in the

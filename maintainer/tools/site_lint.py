@@ -24,6 +24,17 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    # Added 2026-12-10 (visitor Passes 1-4, 2026-12-10 log).
+    (r"Collapse = mysterious transition triggered by observation|Entanglement = &ldquo;spooky action at a distance&rdquo;", "2026-12-10",
+     "pop-science incumbent; the textbook statement is entanglement + decoherence + Born rule, and non-separable states with no signalling", True),
+    (r"pinned &#x03B3;&nbsp;=&nbsp;2 is disfavoured: &Delta;BIC&nbsp;&#x2248;&nbsp;\+11|γ=2 disfavoured at ΔBIC=\+184", "2026-12-10",
+     "the current gamma=2 figures are own-Upsilon +46 by point / +2.7 by galaxy (about 2 sigma); frozen-Upsilon +184 / +11 are superseded", True),
+    (r"by about 10<sup>4</sup>&times; the 2021 limit|out by about 10<sup>4</sup>&times;", "2026-12-10",
+     "computed: 1.42e-10 / 1.42e-14 = 1.0e4 against Biskupek 2021's upper 2-sigma edge; print the number", True),
+    (r"Self-Eliminating-or-Tie — density branch identically null", "2026-12-10",
+     "Wide Binaries badge said Untested while its caption listed three exclusions; the label now names what is untested", True),
+    (r"href=\"/coherence-explorer\"[^>]*>terminology note<", "2026-12-10",
+     "the 'terminology note' link landed at the top of a slider tool; it points to /honest-assessment#coherence-meaning", True),
     # Added 2026-12-08 (visitor Passes 2-4, 2026-12-08 log).
     (r"Milgrom&apos;s non-locality obstruction\)?; cite the original", "2026-12-08",
      "Milgrom's theorem is temporal non-locality for modified inertia; the spatial (acceleration, not density) organisation is the RAR literature (McGaugh 2004; Lelli et al. 2016/2017)", True),

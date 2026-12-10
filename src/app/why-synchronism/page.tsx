@@ -37,6 +37,11 @@ export default function WhySynchronism() {
         </div>
       </section>
 
+      <details className="content-width" style={{ margin: '0 auto 1.5rem auto', border: '1px solid var(--color-border)', borderRadius: '0.5rem', padding: '0.75rem 1rem' }}>
+        <summary style={{ cursor: 'pointer', fontWeight: 600 }}>
+          More detail (optional): the problem and the approach in plain words, with the crowd-vs-marching-band picture, then what was tested and what failed (gets technical toward the end; jargon is glossed where it first appears)
+        </summary>
+
       <section className="section content-width">
         <p>
           <strong>The larger hypothesis:</strong> local elements have differently favored
@@ -57,17 +62,12 @@ export default function WhySynchronism() {
       <section className="section content-width">
         <div style={{ background: 'rgba(139,92,246,0.07)', border: '1px solid rgba(139,92,246,0.2)', borderRadius: '0.5rem', padding: '1rem 1.25rem', marginBottom: '1.5rem' }}>
           <p style={{ margin: 0, color: 'var(--color-text-secondary)', fontSize: '0.95rem' }}>
-            <strong>What changes if this works?</strong> If one density function really spans quantum to galactic scales, two things become possible that aren&apos;t now: (1) a single measurable quantity (density) predicts behavior in domains currently requiring separate frameworks — fewer free parameters (knobs tuned to make a model fit), more cross-domain predictions; (2) the boundary between &ldquo;quantum&rdquo; and &ldquo;classical&rdquo; becomes a calculable density threshold, not a philosophical category. Neither has been demonstrated yet. The site&apos;s self-audit has found zero confirmed predictions and the decisive galaxy test collapses to <TermTooltip term="MOND">MOND</TermTooltip> (Modified Newtonian Dynamics: a 1983 rival idea that gravity gets slightly stronger than Newton predicts where it is very weak, instead of adding invisible dark matter). As one density function spanning every scale, it did not hold; the broader question of the frame is still open.
+            <strong>What was the original hope?</strong> If one density function spanned quantum to galactic scales, two things would become possible that aren&apos;t now: (1) a single measurable quantity (density) predicts behavior in domains currently requiring separate frameworks — fewer free parameters (knobs tuned to make a model fit), more cross-domain predictions; (2) the boundary between &ldquo;quantum&rdquo; and &ldquo;classical&rdquo; becomes a calculable density threshold, not a philosophical category. Neither has been demonstrated yet. The site&apos;s self-audit has found zero confirmed predictions and the decisive galaxy test collapses to <TermTooltip term="MOND">MOND</TermTooltip> (Modified Newtonian Dynamics: a 1983 rival idea that gravity gets slightly stronger than Newton predicts where it is very weak, instead of adding invisible dark matter). As one density function spanning every scale, it did not hold; the broader question of the frame is still open.
           </p>
         </div>
 
 
       </section>
-
-      <details className="content-width" style={{ margin: '0 auto 1.5rem auto', border: '1px solid var(--color-border)', borderRadius: '0.5rem', padding: '0.75rem 1rem' }}>
-        <summary style={{ cursor: 'pointer', fontWeight: 600 }}>
-          More detail (optional): the problem and the approach in plain words, with the crowd-vs-marching-band picture, then what was tested and what failed (gets technical toward the end; jargon is glossed where it first appears)
-        </summary>
 
       <section className="section content-width">
         <h2>The Problem</h2>

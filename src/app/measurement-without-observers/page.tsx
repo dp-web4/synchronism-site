@@ -22,31 +22,13 @@ export default function MeasurementWithoutObservers() {
         side is a Planck-scale diffusion heating bound that kills the one rate considered. The title promises a measurement
         theory; the page delivers a reading of one.
       </p>
-      <p style={{ background: 'rgba(245,158,11,0.07)', border: '1px solid rgba(245,158,11,0.25)', borderRadius: '0.375rem', padding: '0.6rem 0.9rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)', marginTop: '0.75rem' }}>
-        <strong style={{ color: '#f59e0b' }}>Badge caveat (2026-07-24, from a simulated-visitor persona, an AI pass):</strong> this page&apos;s
-        badge previously read &ldquo;6 Testable Protocols&rdquo; unqualified — but the framework-wide finding on{' '}
-        <Link href="/for-researchers" style={{ color: 'var(--color-accent-blue)' }}>For Researchers</Link> is that no
-        calibration procedure maps any real apparatus to &#x03B3; or N<sub>corr</sub>. A protocol that cannot specify
-        its parameters for an actual device may be <em>unrunnable as stated</em> — the same gap that re-badged the
-        consciousness-threshold claims. A protocol-by-protocol audit against the calibration gap is queued; until it
-        completes, read &ldquo;testable&rdquo; as &ldquo;testable in form, calibration unanchored.&rdquo;
-      </p>
-      <p style={{ background: 'rgba(239,68,68,0.07)', border: '1px solid rgba(239,68,68,0.28)', borderRadius: '0.375rem', padding: '0.6rem 0.9rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)', marginTop: '0.6rem' }}>
-        <strong style={{ color: '#ef4444' }}>Dependency status (2026-08-07): this page&apos;s badge is weaker than
-        its own mechanism warrants.</strong> Every protocol below runs on
-        &#x03B3;&nbsp;=&nbsp;2/&#x221A;N<sub>corr</sub>, and that relation is badged{' '}
-        <strong>audited-negative</strong> elsewhere on this site, for two independent reasons: the
-        N<sub>corr</sub>&nbsp;&rarr;&nbsp;&#x03B3; ladder has <em>zero anchored rungs</em> (it absorbs values, it
-        has never predicted one), and the relation <em>inverts the sign</em> of the correlation-to-sharpness
-        mapping &mdash; the galaxy-sector pin requires N<sub>corr</sub>&nbsp;=&nbsp;1 while the SPARC fit requires
-        N<sub>corr</sub>&nbsp;&#x2248;&nbsp;17. A page whose mechanism is audited-negative is not
-        &ldquo;untested&rdquo; (this page once carried that badge; it read Speculative until 2026-10-19, and
-        read Reparametrization from 2026-10-19 to 2026-10-22, and is Speculative again because &ldquo;Reparametrization&rdquo; means
-        equivalent to existing physics in different notation, and a mechanism with no rate cannot be equivalent to decoherence theory,
-        which has rates (graduate-physics simulated-visitor persona); it adds no differing prediction either way);
-        it is <strong>downstream of a negative audit</strong>. Read the protocols
-        below as illustrating what the framework would predict <em>if</em> the ladder were anchored. See{' '}
-        <Link href="/parameter-derivations" style={{ color: '#ef4444' }}>Parameter Derivations</Link>.
+      <p style={{ background: 'rgba(239,68,68,0.07)', border: '1px solid rgba(239,68,68,0.28)', borderRadius: '0.375rem', padding: '0.6rem 0.9rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)', marginTop: '0.75rem' }}>
+        <strong style={{ color: '#ef4444' }}>Why the protocols below cannot be run yet.</strong> Each one runs on
+        &#x03B3;&nbsp;=&nbsp;2/&#x221A;N<sub>corr</sub>, which is <strong>audited-negative</strong>: the N<sub>corr</sub>&nbsp;&rarr;&nbsp;&#x03B3;
+        ladder has no anchored rung, the relation inverts the sign of the correlation-to-sharpness mapping, and no calibration maps a
+        real apparatus to &#x03B3; or N<sub>corr</sub>. Read them as what the framework would predict <em>if</em> the ladder were anchored
+        (<Link href="/parameter-derivations" style={{ color: '#ef4444' }}>Parameter Derivations</Link>). The badge is Speculative, not
+        Reparametrization, because a mechanism with no rate cannot be equivalent to decoherence theory, which has rates.
       </p>
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
@@ -99,7 +81,7 @@ export default function MeasurementWithoutObservers() {
           that has survived its own audit; the next paragraph asks whether the direction survives the sign correction.
         </p>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
-          <strong>Does the direction survive the sign correction? (added 2026-10-18, simulated-visitor researcher persona)</strong>{' '}
+          <strong>Does the direction survive the sign correction?</strong>{' '}
           No, not on its own. The chain has two steps, and neither is derived: N<sub>corr</sub>&nbsp;&rarr;&nbsp;&#x03B3; (audited as
           sign-inverted: real correlated systems get <em>sharper</em> transitions as N<sub>corr</sub> grows) and
           &#x03B3;&nbsp;&rarr;&nbsp;MRH size (asserted here, written nowhere as an equation). Correct the first step and keep the

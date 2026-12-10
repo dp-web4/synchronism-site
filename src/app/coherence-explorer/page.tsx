@@ -12,12 +12,14 @@ function coherence(rho: number, gamma: number, rhoCrit: number): number {
   return Math.tanh(gamma * Math.log(rho / rhoCrit + 1));
 }
 
-const PRESET_CAPTIONS: { g: number; short: string; label: string }[] = [
-  { g: 0.046, short: 'γ = 0.05 · density fit (loses to MOND)', label: 'γ = 0.046 — the density version’s free fit to galaxies (its fitted knee is off this axis, so the drawn curve is not that fit; it lost, ΔBIC +2843). At this γ the rise spans about 13 powers of ten of density, more than this chart shows, so at the default ρ_crit the curve stops short of the C = 0.5 line.' },
-  { g: 0.49, short: 'γ = 0.49 · galaxy fit', label: 'γ = 0.49 — the galaxy fit of the acceleration version (MOND there); drawn here for its shape only' },
-  { g: 0.5, short: 'γ = ½ · MOND’s μ (if fed acceleration)', label: 'γ = ½ exactly — the same curve as MOND’s formula (MOND’s simple μ function; see note below)' },
-  { g: 1.0, short: 'γ = 1 · start', label: 'γ = 1 — the starting value (display only)' },
-  { g: 2.0, short: 'γ = 2 · original guess', label: 'γ = 2 — steep: the framework’s original guess (disfavoured on SPARC at about 2σ once each law gets its own M/L; not excluded)' },
+// `plain` is the live caption a beginner sees after clicking; `label` (the full verdict) is listed in the
+// "For physicists: which γ belongs to which curve" fold and kept as the button tooltip (phone visitor 2026-12-10).
+const PRESET_CAPTIONS: { g: number; short: string; plain: string; label: string }[] = [
+  { g: 0.046, short: 'γ = 0.05 · density fit (loses to MOND)', plain: 'γ = 0.046: this density curve fitted to galaxies (it lost to MOND). Its rise is wider than this chart.', label: 'γ = 0.046 — the density version’s free fit to galaxies (its fitted knee is off this axis, so the drawn curve is not that fit; it lost, ΔBIC +2843). At this γ the rise spans about 13 powers of ten of density, more than this chart shows, so at the default ρ_crit the curve stops short of the C = 0.5 line.' },
+  { g: 0.49, short: 'γ = 0.49 · galaxy fit', plain: 'γ = 0.49: the value fitted to galaxies when the curve is fed acceleration (shape only here)', label: 'γ = 0.49 — the galaxy fit of the acceleration version (MOND there); drawn here for its shape only' },
+  { g: 0.5, short: 'γ = ½ · MOND’s μ (if fed acceleration)', plain: 'γ = ½: the same curve as MOND’s formula', label: 'γ = ½ exactly — the same curve as MOND’s formula (MOND’s simple μ function; see note below)' },
+  { g: 1.0, short: 'γ = 1 · start', plain: 'γ = 1: the starting value (display only)', label: 'γ = 1 — the starting value (display only)' },
+  { g: 2.0, short: 'γ = 2 · original guess', plain: 'γ = 2: the framework’s original guess', label: 'γ = 2 — steep: the framework’s original guess (disfavoured on SPARC at about 2σ once each law gets its own M/L; not excluded)' },
 ];
 
 export default function CoherenceExplorer() {
@@ -63,7 +65,10 @@ export default function CoherenceExplorer() {
   }, [points, logScale, xMin, xMax, plotW, plotH, pad.left, pad.top]);
 
   const band = gammaBand(gamma);
-  const regime = band.id === 'collective' ? `${gammaBandLabel(gamma)}: many-body by γ = 2/√N_corr, yet C is lower here, the formula’s sign inversion` : gammaBandLabel(gamma);
+  // Live readout is a plain label; the sign-inversion fine print is in the "which γ" fold (phone visitor 2026-12-10).
+  const regime = `${band.range}: what the formula calls the “${band.name.charAt(0).toLowerCase()}${band.name.slice(1)}”`;
+  const kneeX = pad.left + ((Math.log10(rhoCrit) - xMin) / (xMax - xMin)) * plotW;
+  const kneeOnChart = logScale && kneeX > pad.left && kneeX < pad.left + plotW;
   const regimeColor = band.color;
 
   return (
@@ -79,8 +84,8 @@ export default function CoherenceExplorer() {
       {/* Badge moved below the intro 2026-11-21 (casual visitor: jargon before touching anything); label in plain words */}
       <ValidationBadge status="reparametrization" label="At one dial setting (γ = ½) this curve is a formula physics already had (MOND's, when fed acceleration; and, in the dark-energy sector, standard cosmology's Λ, the cosmological constant), so it is not new" />
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
-        <div className="card" style={{ marginBottom: '1.5rem' }}>
-          <svg viewBox={`0 0 ${svgW} ${svgH}`} style={{ width: '100%', height: 'auto', display: 'block' }}>
+        <div className="card ce-chart-card" style={{ marginBottom: '1.5rem' }}>
+          <svg className="ce-chart" viewBox={`0 0 ${svgW} ${svgH}`} style={{ width: '100%', height: 'auto', display: 'block' }}>
             {/* Grid lines */}
             {[0, 0.25, 0.5, 0.75, 1.0].map(v => {
               const y = pad.top + (1 - v) * plotH;
@@ -97,7 +102,7 @@ export default function CoherenceExplorer() {
               x2={pad.left + plotW} y2={pad.top + 0.5 * plotH}
               stroke="#f59e0b" strokeDasharray="4 4" strokeWidth="1"
             />
-            <text x={pad.left + plotW + 4} y={pad.top + 0.5 * plotH + 4} fill="#f59e0b" fontSize="9">C=0.50</text>
+            <text x={pad.left + plotW - 4} y={pad.top + 0.5 * plotH - 5} textAnchor="end" fill="#f59e0b" fontSize="9">C=0.50</text>
             {/* Axes */}
             <line x1={pad.left} y1={pad.top} x2={pad.left} y2={pad.top + plotH} stroke="#6b7280" />
             <line x1={pad.left} y1={pad.top + plotH} x2={pad.left + plotW} y2={pad.top + plotH} stroke="#6b7280" />
@@ -105,36 +110,39 @@ export default function CoherenceExplorer() {
             <text x={pad.left + plotW / 2} y={svgH - 4} textAnchor="middle" fill="#9ca3af" fontSize="11">
               {logScale ? 'log₁₀(ρ)' : 'ρ'}
             </text>
-            {/* Axis anchors (visitor 2026-10-10, casual persona: "I can't tell where a galaxy, a gas or a solid would sit").
-                The axis has no units, so the honest anchors are relative to the knee. */}
-            {logScale && (() => {
-              const kneeX = pad.left + ((Math.log10(rhoCrit) - xMin) / (xMax - xMin)) * plotW;
-              return (
-                <>
-                  <text x={pad.left + 4} y={pad.top + plotH - 6} fill="#9ca3af" fontSize="8.5">&larr; sparse: far below the knee (at the archive knee a typical disc point sits ~10× below it; some bright centres cross it)</text>
-                  <text x={pad.left + plotW - 4} y={pad.top + 12} textAnchor="end" fill="#9ca3af" fontSize="8.5">far above the knee: dense, parts act together &rarr;</text>
-                  {kneeX > pad.left && kneeX < pad.left + plotW && (
-                    <>
-                      <line x1={kneeX} y1={pad.top} x2={kneeX} y2={pad.top + plotH} stroke="#9ca3af" strokeDasharray="2 3" strokeWidth="1" />
-                      <text x={kneeX + 3} y={pad.top + plotH - 18} fill="#9ca3af" fontSize="8.5">&rho; = &rho;<tspan baselineShift="sub" fontSize="6.5">crit</tspan> (reference scale); C = {Math.tanh(gamma * Math.LN2).toFixed(2)} at this &#x03B3;</text>
-                    </>
-                  )}
-                </>
-              );
-            })()}
+            {/* Knee marker. The axis-anchor captions (visitor 2026-10-10) moved under the chart 2026-12-10:
+                at 390 px they rendered ~5 px tall. */}
+            {kneeOnChart && (
+              <>
+                <line x1={kneeX} y1={pad.top} x2={kneeX} y2={pad.top + plotH} stroke="#9ca3af" strokeDasharray="2 3" strokeWidth="1" />
+                <text x={kneeX + 3} y={pad.top + plotH - 18} fill="#9ca3af" fontSize="8.5">&rho; = &rho;<tspan baselineShift="sub" fontSize="6.5">crit</tspan></text>
+              </>
+            )}
             {/* Y axis label */}
-            <text x={12} y={pad.top + plotH / 2} textAnchor="middle" fill="#9ca3af" fontSize="11" transform={`rotate(-90,12,${pad.top + plotH / 2})`}>
+            <text className="ce-chart-ylabel" x={12} y={pad.top + plotH / 2} textAnchor="middle" fill="#9ca3af" fontSize="11" transform={`rotate(-90,12,${pad.top + plotH / 2})`}>
               C(ρ)
             </text>
             {/* Curve */}
             <path d={pathD} fill="none" stroke="#8b5cf6" strokeWidth="2.5" />
           </svg>
+          <p style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', margin: '0.5rem 0 0', lineHeight: 1.6 }}>
+            Up: C(&#x03C1;), from 0 to 1.{' '}
+            {logScale ? (
+              <>
+                <span style={{ display: 'block' }}>&larr; Left: sparse, far below the knee (at the archive knee a typical disc point sits ~10× below it; some bright centres cross it).</span>
+                <span style={{ display: 'block' }}>Right: far above the knee: dense, parts act together &rarr;</span>
+                {kneeOnChart && (
+                  <span style={{ display: 'block' }}>Dotted line: &rho; = &rho;<sub>crit</sub> (reference scale); C = {Math.tanh(gamma * Math.LN2).toFixed(2)} at this &#x03B3;.</span>
+                )}
+              </>
+            ) : 'Across: density, linear scale.'}
+          </p>
         </div>
 
         <p style={{ marginBottom: '1rem' }}>
           Adjust &#x03B3; and &#x03C1;<sub>crit</sub> to see how the coherence function
           C(&#x03C1;) = tanh(&#x03B3; &middot; ln(&#x03C1;/&#x03C1;<sub>crit</sub> + 1)) responds.
-          The dashed amber line marks C = 0.50; the dotted knee marker (&#x03C1; = &#x03C1;<sub>crit</sub>) is <em>not</em> where C = 0.5 &mdash; the curve&apos;s value there depends on &#x03B3; (its label shows it).
+          The dashed amber line marks C = 0.50; the dotted knee marker (&#x03C1; = &#x03C1;<sub>crit</sub>) is <em>not</em> where C = 0.5 &mdash; the curve&apos;s value there depends on &#x03B3; (the caption under the chart shows it).
         </p>
 
         {/* Orientation line above the sliders (visitor 2026-09-23: beginners met the γ default with no frame). */}
@@ -151,6 +159,7 @@ export default function CoherenceExplorer() {
             </label>
             <input
               type="range" min="0.05" max="4.0" step="0.01" value={gamma}
+              aria-label="γ (gamma): how wide the switch is"
               onChange={e => setGamma(parseFloat(e.target.value))}
               style={{ width: '100%' }}
             />
@@ -167,7 +176,7 @@ export default function CoherenceExplorer() {
             </div>
             {/* 2026-11-24: short button labels, long explanation as a caption after clicking (casual simulated-visitor persona). */}
             {(() => { const sel = PRESET_CAPTIONS.find(p => Math.abs(gamma - p.g) < 0.005); return sel ? (
-              <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.75rem', marginTop: '0.3rem' }}>{sel.label}</p>
+              <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.75rem', marginTop: '0.3rem' }}>{sel.plain}</p>
             ) : null; })()}
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.75rem', marginTop: '0.3rem' }}>
               <strong>Why two galaxy buttons?</strong> 0.05 is what you get when this density curve is fitted to galaxies, and it lost.
@@ -178,12 +187,23 @@ export default function CoherenceExplorer() {
               preset puts you &ldquo;at&rdquo; a galaxy, a metal, or a brain. For named systems via N<sub>corr</sub>, use the{' '}
               <Link href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Calculator</Link>.
             </p>
-            <p style={{ color: regimeColor, fontSize: '0.8rem', marginTop: '0.25rem' }}>{regime} <span style={{ color: 'var(--color-text-muted)' }}>(label from the audited-negative N<sub>corr</sub> map, whose sign is inverted; see the caveat above)</span></p>
+            <p style={{ color: regimeColor, fontSize: '0.8rem', marginTop: '0.25rem' }}>{regime}</p>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginTop: '0.15rem' }}>
               Higher &#x03B3; = the rise starts earlier (at lower density) and narrows a little: the 10&ndash;90% width goes from 1.93 dex at &#x03B3; = 0.49 to 1.33 dex at &#x03B3; = 2 and 1.20 dex at &#x03B3; = 10, approaching 1.17 dex as &#x03B3; grows without bound, so no setting makes it abrupt. Lower &#x03B3; = a slower fade spread over more factors of ten. (The framework also wrote &#x03B3; = 2/&#x221A;N<sub>corr</sub>, which would make <em>more</em> correlated systems <em>gentler</em>. That runs backwards against real condensed-matter physics and is audited-negative; see the <a href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Calculator</a>. Treat &#x03B3; here as a shape dial only.)
             </p>
             <details style={{ marginTop: '0.4rem' }}>
             <summary style={{ cursor: 'pointer', fontSize: '0.78rem', color: 'var(--color-text-secondary)' }}>For physicists: which &#x03B3; belongs to which curve (the button values, their fits, and why they fail)</summary>
+            {/* Moved here from the live readouts 2026-12-10 (phone visitor: verdict jargon in the line a beginner watches while sliding). */}
+            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginTop: '0.15rem', marginBottom: 0 }}>The preset buttons in full:</p>
+            <ul style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', margin: '0.15rem 0 0', paddingLeft: '1.1rem' }}>
+              {PRESET_CAPTIONS.map(p => <li key={p.g}>{p.label}</li>)}
+            </ul>
+            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginTop: '0.35rem' }}>
+              The band name under the slider ({gammaBandLabel(gamma)} at this &#x03B3;) is a label from the audited-negative
+              N<sub>corr</sub> map, &#x03B3; = 2/&#x221A;N<sub>corr</sub>, whose sign is inverted. In the collective band that map
+              says many-body, yet C is lower there: the formula&apos;s sign inversion (see the sign-inversion caveat under
+              &ldquo;What the curve means&rdquo;).
+            </p>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginTop: '0.15rem' }}>
               The 0.49 button is the value SPARC galaxy data prefer when the <em>acceleration-keyed</em> version
               is fit freely (0.489). The <em>density-keyed</em> version &mdash; the one this tool&apos;s &#x03C1;/&#x03C1;<sub>crit</sub> axis
@@ -239,6 +259,7 @@ export default function CoherenceExplorer() {
             </label>
             <input
               type="range" min="0.01" max="10.0" step="0.01" value={rhoCrit}
+              aria-label="ρ_crit: reference density (saturation knee)"
               onChange={e => setRhoCrit(parseFloat(e.target.value))}
               style={{ width: '100%' }}
             />

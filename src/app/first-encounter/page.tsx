@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import PathNav from '@/components/PathNav';
@@ -34,7 +34,7 @@ Synchronism calls that bubble of neighbours the MRH (Markov Relevancy Horizon; t
 
 γ in three lines:
 (1) The proposed formula, γ = 2/√N_corr (N_corr: how many particles move together as a unit): failed. Where it made a checkable prediction, the sign came out backwards.
-(2) γ = 2, the framework's own choice for galaxies: loses to MOND on real rotation curves.
+(2) γ = 2, the framework's own choice for galaxies: does slightly worse than MOND (a close call) on real rotation curves.
 (3) γ fitted freely ≈ 0.5: exactly MOND's own formula, so nothing new survives.
 
 MOND is a 40-year-old rival idea: gravity itself gets stronger than Newton predicts in very weak fields, so no dark matter is needed. Section E says more.`,
@@ -42,19 +42,19 @@ MOND is a 40-year-old rival idea: gravity itself gets stronger than Newton predi
 
 The backwards sign, in plain words: the formula said galaxies with fewer stars moving together should sit further above the standard galaxy rotation relation, and the real galaxies did the reverse. N_corr also had to be defined differently in every field to make it work.
 
-Two details: the turn never gets narrower than about a factor of 15 in density, at any γ; and γ = 2 loses to MOND only just, once whole galaxies rather than individual data points are counted.`,
+Two details: the turn never gets narrower than about a factor of 15 in density, at any γ; and γ = 2 does slightly worse than MOND (a close call), once whole galaxies rather than individual data points are counted.`,
     numbers: `Predicted correlation +0.55, measured −0.55: the same size, opposite sign. The 0.55 is the correlation between the formula's γ and how far each galaxy sits from the standard galaxy rotation relation.`,
-    highlight: 'In short: the formula for γ failed. The γ the framework chose loses to MOND, an older rival theory. When we tuned γ until it matched galaxies, the equation turned into MOND, so it added nothing new there.',
+    highlight: 'In short: the formula for γ failed. The γ the framework chose does slightly worse than MOND, an older rival theory (a close call). When we tuned γ until it matched galaxies, the equation turned into MOND, so it added nothing new there.',
   },
   {
     title: 'Where γ ≈ 1',
-    content: `When γ was fitted material by material in chemistry, most fitted values landed near 1. Nobody knows why. They were fitted, not predicted, so the clustering is an observation about where fits landed, not evidence. Nothing snaps at γ ≈ 1: the curve is smooth there.`,
-    highlight: 'γ ≈ 1: a crossover band where fitted values cluster (Reparametrization)',
+    content: `Reparametrization: when γ was fitted material by material in chemistry, most fitted values landed near 1. Nobody knows why. They were fitted, not predicted, so the clustering is an observation about where fits landed, not evidence. Nothing snaps at γ ≈ 1: the curve is smooth there.`,
+    highlight: 'γ ≈ 1: a crossover band where fitted values cluster',
   },
   {
     title: 'Scale Up: Galaxies',
     content: `Apply the same equation to galaxies. Stars in a galaxy are individual uncorrelated
-    classical particles (N_corr = 1, γ = 2: the framework's original guess, which loses to MOND, not the fitted γ ≈ 0.5; see the γ status above). The switch-over density is tied to how fast the galaxy spins, with a fitted constant. This is the default on the Galaxy Curve Plotter, the next step. MOND — Modified Newtonian Dynamics, the long-standing rival proposal that gravity itself changes below a threshold acceleration, rather than invoking dark matter — has an acceleration constant a₀. Its value happens to match a combination
+    classical particles (N_corr = 1, γ = 2: the framework's original guess, which does slightly worse than MOND (a close call), not the fitted γ ≈ 0.5; see the γ status above). The switch-over density is tied to how fast the galaxy spins, with a fitted constant. This is the default on the Galaxy Curve Plotter, the next step. MOND — Modified Newtonian Dynamics, the long-standing rival proposal that gravity itself changes below a threshold acceleration, rather than invoking dark matter — has an acceleration constant a₀. Its value happens to match a combination
     of the speed of light and the universe's expansion rate. That may be luck; nobody has derived it.`,
     numbers: `The archive writes the switch-over density as ρ_crit = 0.028 × V_flat^0.5 (V_flat is the steady top speed of stars far from a galaxy's centre; 0.028 is a calibrated constant: it comes out of a rough estimate whose length scale was fitted, so it is not derived from first principles).`,
     // Visitor 2026-09-27: the dimensional-analysis detail was pitched above the rest of the page;
@@ -64,7 +64,7 @@ Two details: the turn never gets narrower than about a factor of 15 in density, 
     land near MOND's a₀ for some number. Here the number is 1/(2π), which nothing derives; with it the match is off by
     ~13%. Is 13% close? For a number built this way, not impressively: some simple multiple of cH₀ will always land
     about this near, so the closeness by itself carries little weight. Milgrom noticed that a₀ is close to cH₀ in 1983, so the closeness was known before this framework. See Honest Assessment.`,
-    highlight: 'a₀ ≈ cH₀/2π: a coincidence?',
+    highlight: 'A coincidence in galaxy physics?',
   },
   {
     title: 'Scale Down: Quantum Measurement',
@@ -83,9 +83,7 @@ Is this the same "coherence" as quantum coherence? No. This section borrows the 
   },
   {
     title: 'Where It Fails',
-    content: `Melting points: 53% error. Critical exponents (the numbers that describe how sharply a property changes
-    near a phase transition): listed as 2× off, though the function as written has none, so that entry records a failed
-    framing rather than a measured number. Superconductor Tc (the temperature below which a material superconducts):
+    content: `Melting points: 53% error. Superconductor Tc (the temperature below which a material superconducts):
     6.5× wrong (607 K predicted for YBCO, a copper-oxide high-temperature superconductor; 93 K actual).
     The takeaway: even where an S-curve like C(ρ) can be fitted to data, it does not replace domain-specific physics
     (crystal structure and the details of how atoms are arranged and interact: spin-orbit coupling, many-body effects), and in galaxies, where it was tested hardest, the
@@ -96,6 +94,22 @@ Is this the same "coherence" as quantum coherence? No. This section borrows the 
 
 export default function FirstEncounter() {
   const [step, setStep] = useState(0);
+  // Scroll only after a user-triggered change, never on first load. Without this the reader stays
+  // where the Continue button was, i.e. at the bottom of the newly shown section (phone visitor
+  // 2026-12-10: Section B's top was 971 px above the screen), and a second tap skips a section.
+  const scrollPending = useRef(false);
+  const goTo = (n: number) => {
+    scrollPending.current = true;
+    setStep(n);
+  };
+  useEffect(() => {
+    if (!scrollPending.current) return;
+    scrollPending.current = false;
+    const el = document.getElementById(`part-${String.fromCharCode(97 + step)}`);
+    if (!el) return;
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    el.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' });
+  }, [step]);
 
   return (
     <>
@@ -150,7 +164,7 @@ export default function FirstEncounter() {
             key={i}
             aria-label={`Section ${String.fromCharCode(65 + i)}: ${part.title}`}
             title={`Section ${String.fromCharCode(65 + i)}: ${part.title}`}
-            onClick={() => setStep(i)}
+            onClick={() => goTo(i)}
             style={{
               flex: 1,
               height: '4px',
@@ -171,7 +185,7 @@ export default function FirstEncounter() {
         id={`part-${String.fromCharCode(97 + i)}`}
         aria-label={`Section ${String.fromCharCode(65 + i)}: ${part.title}`}
         className="card card-highlight fe-part"
-        style={{ marginBottom: '2rem', minHeight: '200px', display: i === step ? undefined : 'none' }}
+        style={{ marginBottom: '2rem', minHeight: '200px', scrollMarginTop: '5rem', display: i === step ? undefined : 'none' }}
       >
         <div style={{
           display: 'flex',
@@ -253,7 +267,7 @@ export default function FirstEncounter() {
         {step > 0 ? (
           <button
             className="btn-secondary"
-            onClick={() => setStep(s => s - 1)}
+            onClick={() => goTo(step - 1)}
           >
             &larr; Previous: Section {String.fromCharCode(64 + step)}
           </button>
@@ -263,7 +277,7 @@ export default function FirstEncounter() {
         {step < steps.length - 1 ? (
           <button
             className="btn-primary"
-            onClick={() => setStep(s => s + 1)}
+            onClick={() => goTo(step + 1)}
           >
             Continue &darr; Section {String.fromCharCode(66 + step)}
           </button>

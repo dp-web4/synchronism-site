@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import RelatedConcepts from '@/components/RelatedConcepts';
@@ -62,6 +62,23 @@ const steps = [
 export default function EquationWalkthrough() {
   const [step, setStep] = useState(0);
   const current = steps[step];
+  // Bring the new step's card to the top after a user-triggered change (never on first load).
+  // Without this, tapping Next on a phone left the new heading ~600 px above the screen
+  // (phone visitor 2026-12-10).
+  const cardRef = useRef<HTMLDivElement>(null);
+  const scrollPending = useRef(false);
+  const goTo = (n: number) => {
+    scrollPending.current = true;
+    setStep(n);
+  };
+  useEffect(() => {
+    if (!scrollPending.current) return;
+    scrollPending.current = false;
+    const el = cardRef.current;
+    if (!el) return;
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    el.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' });
+  }, [step]);
 
   return (
     <>
@@ -113,12 +130,12 @@ export default function EquationWalkthrough() {
                 backgroundColor: i <= step ? 'var(--color-accent-violet)' : 'var(--color-dark-border)',
                 cursor: 'pointer',
               }}
-              onClick={() => setStep(i)}
+              onClick={() => goTo(i)}
             />
           ))}
         </div>
 
-        <div className="card card-highlight" style={{ marginBottom: '1.5rem', minHeight: '250px' }}>
+        <div ref={cardRef} className="card card-highlight" style={{ marginBottom: '1.5rem', minHeight: '250px', scrollMarginTop: '5rem' }}>
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginBottom: '0.5rem' }}>
             Step {step + 1} of {steps.length} (this tool&apos;s own tour &mdash; not a learning-path step)
           </p>
@@ -149,7 +166,7 @@ export default function EquationWalkthrough() {
 
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.5rem' }}>
           <button
-            onClick={() => setStep(Math.max(0, step - 1))}
+            onClick={() => goTo(Math.max(0, step - 1))}
             disabled={step === 0}
             style={{
               background: step > 0 ? 'var(--color-dark-surface)' : 'transparent',
@@ -167,7 +184,7 @@ export default function EquationWalkthrough() {
             {step + 1} / {steps.length}
           </span>
           <button
-            onClick={() => setStep(Math.min(steps.length - 1, step + 1))}
+            onClick={() => goTo(Math.min(steps.length - 1, step + 1))}
             disabled={step === steps.length - 1}
             style={{
               background: step < steps.length - 1 ? 'var(--color-accent-violet)' : 'transparent',

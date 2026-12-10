@@ -461,7 +461,9 @@ export default function GalaxyPlotter() {
               </g>
             ))}
 
-            {/* Legend */}
+            {/* Legend (hidden below 600 px, where it rendered ~6 px tall and overprinted the MOND curve,
+                phone visitor 2026-12-10; the HTML key under the chart carries every entry) */}
+            <g className="svg-legend-wide">
             <circle cx={pad.left + 20} cy={pad.top + 15} r="4" fill="#38bdf8" />
             <text x={pad.left + 30} y={pad.top + 19} fill="#38bdf8" fontSize="10">Observed (what telescopes measure)</text>
             <line x1={pad.left + 20 - 8} y1={pad.top + 30} x2={pad.left + 20 + 8} y2={pad.top + 30} stroke="#8b5cf6" strokeWidth="2.5" />
@@ -478,6 +480,7 @@ export default function GalaxyPlotter() {
               <line x1={pad.left + 20 - 8} y1={pad.top + (showQuad ? 90 : 75)} x2={pad.left + 20 + 8} y2={pad.top + (showQuad ? 90 : 75)} stroke="#f59e0b" strokeWidth="1.5" strokeDasharray="2 4" opacity="0.75" />
               <text x={pad.left + 30} y={pad.top + (showQuad ? 94 : 79)} fill="#f59e0b" fontSize="10" opacity="0.9">NOT the theory — illustration stand-in: hand-drawn to show what a working boost would look like</text>
             </>}
+            </g>
           </svg>
           {/* The SVG legend is ~5 px tall on a phone (visitor 2026-12-08); this key is ordinary text. */}
           <p style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', margin: '0.4rem 0 0' }}>
@@ -485,6 +488,8 @@ export default function GalaxyPlotter() {
             <span style={{ color: '#8b5cf6' }}>violet: this framework&apos;s equation (failed)</span>{' \u00B7 '}
             <span style={{ color: '#22c55e' }}>green dashed: MOND</span>{' \u00B7 '}
             <span style={{ color: '#9ca3af' }}>gray dashed: Newton, visible matter only</span>
+            {showQuad && <>{' \u00B7 '}<span style={{ color: '#c4b5fd' }}>light violet dashed: same equation, untested second wiring</span></>}
+            {showStandIn && <>{' \u00B7 '}<span style={{ color: '#f59e0b' }}>amber dotted: NOT the theory, a hand-drawn stand-in</span></>}
           </p>
           <p style={{ fontSize: '0.78rem', color: 'var(--color-text-muted)', margin: '0.4rem 0 0' }}>
             {calib === 'archive'

@@ -208,6 +208,7 @@ export default function PhaseBoundaryVisualizer() {
         </p>
         <input
           type="range" min="0" max="2.0" step="0.01" value={gamma}
+          aria-label="γ (gamma)"
           onChange={e => setGamma(parseFloat(e.target.value))}
           style={{ width: '100%', marginBottom: '0.4rem' }}
         />

@@ -147,6 +147,20 @@ export default function Changelog() {
                   the correction had not reached this tile.
                 </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/" style={{ color: 'var(--color-accent-blue)' }}>/</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>
+  <p>Landing, the four-C&apos;s paragraph: moved here from the opening paragraph 2026-11-24 (a casual simulated-visitor persona met four C&apos;s before understanding one; the hero keeps a one-line pointer).</p>
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/" style={{ color: 'var(--color-accent-blue)' }}>/</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>
+  <p>Landing, Bell row: until 2026-11-22 this row said the Bohm class was the only escape (explorer 2026-11-21). Row relabelled 2026-11-20 from &ldquo;Inside Bell&apos;s limit&rdquo; (researcher simulated-visitor persona). Abstracts read 2026-11-20.</p>
+</details>
+          </div>
         </section>
         <section id="from-honest-assessment" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/honest-assessment" style={{ color: 'inherit' }}>Honest Assessment</Link></h2>
@@ -818,6 +832,20 @@ export default function Changelog() {
               3.3&sigma; is the separation between prediction and data, not the kill margin.
             </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/key-claims" style={{ color: 'var(--color-accent-blue)' }}>/key-claims</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>
+  <p>Key Claims, decoherence row: until 2026-12-03 this said T₂* is the recoverable part, but T₂* is the total free-decay time.</p>
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/key-claims" style={{ color: 'var(--color-accent-blue)' }}>/key-claims</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>
+  <p>Key Claims, QM reframe: until 2026-12-10 the incumbent column read &ldquo;Collapse = mysterious transition triggered by observation&rdquo; and &ldquo;Entanglement = ‘spooky action at a distance’&rdquo;; it now states the textbook versions (graduate simulated-visitor persona, 2026-12-10).</p>
+</details>
+          </div>
         </section>
         <section id="from-parameter-derivations" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/parameter-derivations" style={{ color: 'inherit' }}>Parameter Derivations</Link></h2>
@@ -878,6 +906,13 @@ export default function Changelog() {
             <details>
   <summary style={{ cursor: 'pointer' }}>Revision note</summary>
   <p>The γ = 2 paragraph previously quoted &ldquo;effective N ≈ 500–1000, ΔBIC ≈ 33, still decisive&rdquo;: a guessed discount, retired 2026-09-29. The &ldquo;~8σ per bin&rdquo; it also quoted assumed independent points. Until 2026-10-04 it read &ldquo;Not done: refitting per-galaxy nuisances&rdquo;. The +184 → +10.9 formula was added 2026-10-24.</p>
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-rotation#gamma2-verdict-table" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-rotation#gamma2-verdict-table</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>
+  <p>Galaxy Rotation and Tier 1: until 2026-12-10 the SPARC dataset bullet and the Tier 1 RAR card led with the frozen-Υ ΔBIC +11 (galaxy) / +184 (point) for γ = 2, after the badge had retired them; both now lead with the own-Υ +46 / +2.7, and the RAR-shape table carries unit and status columns (graduate simulated-visitor persona, 2026-12-10).</p>
 </details>
           </div>
         </section>
@@ -1012,6 +1047,13 @@ export default function Changelog() {
           <li>worded &ldquo;requires the crossing&rdquo; until 2026-10-26; a thawing-only result would have killed the family without firing that text</li>
         </ul>
       </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/dark-energy#modified-g-llr" style={{ color: 'var(--color-accent-blue)' }}>/dark-energy#modified-g-llr</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>
+  <p>Dark Energy, LLR box: this line printed &ldquo;about 2,000×&rdquo; until 2026-12-02, which divided by the 2018 central value, a measurement 0.9σ from zero and not a limit; two reader passes asked for it to go.</p>
+</details>
           </div>
         </section>
         <section id="from-dark-matter" style={{ scrollMarginTop: '5rem' }}>
@@ -1325,6 +1367,20 @@ export default function Changelog() {
           the comparison table two sections up.
         </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/measurement-without-observers" style={{ color: 'var(--color-accent-blue)' }}>/measurement-without-observers</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>
+  <p>Measurement Without Observers, badge caveat (2026-07-24, simulated-visitor persona): the badge previously read &ldquo;6 Testable Protocols&rdquo; unqualified, though no calibration procedure maps any real apparatus to &#x03B3; or N<sub>corr</sub>; a protocol-by-protocol audit against the calibration gap was queued.</p>
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/measurement-without-observers" style={{ color: 'var(--color-accent-blue)' }}>/measurement-without-observers</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>
+  <p>Measurement Without Observers, dependency status (2026-08-07): the page once carried &ldquo;untested&rdquo;; it read Speculative until 2026-10-19, Reparametrization from 2026-10-19 to 2026-10-22, and Speculative again since (graduate-physics simulated-visitor persona). On 2026-12-10 the badge caveat and dependency paragraphs were merged into one paragraph (researcher simulated-visitor persona: 502 words before the first heading).</p>
+</details>
+          </div>
         </section>
         <section id="from-what-synchronism-is-not" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/what-synchronism-is-not" style={{ color: 'inherit' }}>What Synchronism Is Not</Link></h2>
@@ -1389,6 +1445,13 @@ export default function Changelog() {
             binary system is located&rdquo;, which ignores the External Field Effect. Tier 1 carried the knee-conditional
             correction from 2026-09-10. It reached this page on 2026-09-17, after a researcher simulated-visitor persona found both errors.
           </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>/wide-binaries</Link></p>
+            <details>
+  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>
+  <p>Wide Binaries badge: until 2026-12-10 the badge read &ldquo;Untested&rdquo; with a ~45-word sub-label listing exclusions elsewhere; the label now says what is untested (the wide-binary read) and the exclusions sit in a paragraph under it (researcher simulated-visitor persona, 2026-12-10).</p>
+</details>
           </div>
         </section>
       </section>

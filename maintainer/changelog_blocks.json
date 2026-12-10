@@ -453,5 +453,50 @@
   "route": "/galaxy-rotation",
   "anchor": "dbic-formula",
   "jsx": "<details>\n  <summary style={{ cursor: 'pointer' }}>Revision note</summary>\n  <p>The γ = 2 paragraph previously quoted &ldquo;effective N ≈ 500–1000, ΔBIC ≈ 33, still decisive&rdquo;: a guessed discount, retired 2026-09-29. The &ldquo;~8σ per bin&rdquo; it also quoted assumed independent points. Until 2026-10-04 it read &ldquo;Not done: refitting per-galaxy nuisances&rdquo;. The +184 → +10.9 formula was added 2026-10-24.</p>\n</details>"
+ },
+ {
+  "route": "/",
+  "anchor": "",
+  "jsx": "<details>\n  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>\n  <p>Landing, the four-C&apos;s paragraph: moved here from the opening paragraph 2026-11-24 (a casual simulated-visitor persona met four C&apos;s before understanding one; the hero keeps a one-line pointer).</p>\n</details>"
+ },
+ {
+  "route": "/",
+  "anchor": "",
+  "jsx": "<details>\n  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>\n  <p>Landing, Bell row: until 2026-11-22 this row said the Bohm class was the only escape (explorer 2026-11-21). Row relabelled 2026-11-20 from &ldquo;Inside Bell&apos;s limit&rdquo; (researcher simulated-visitor persona). Abstracts read 2026-11-20.</p>\n</details>"
+ },
+ {
+  "route": "/dark-energy",
+  "anchor": "modified-g-llr",
+  "jsx": "<details>\n  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>\n  <p>Dark Energy, LLR box: this line printed &ldquo;about 2,000×&rdquo; until 2026-12-02, which divided by the 2018 central value, a measurement 0.9σ from zero and not a limit; two reader passes asked for it to go.</p>\n</details>"
+ },
+ {
+  "route": "/key-claims",
+  "anchor": "",
+  "jsx": "<details>\n  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>\n  <p>Key Claims, decoherence row: until 2026-12-03 this said T₂* is the recoverable part, but T₂* is the total free-decay time.</p>\n</details>"
+ },
+ {
+  "route": "/galaxy-rotation",
+  "anchor": "gamma2-verdict-table",
+  "jsx": "<details>\n  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>\n  <p>Galaxy Rotation and Tier 1: until 2026-12-10 the SPARC dataset bullet and the Tier 1 RAR card led with the frozen-Υ ΔBIC +11 (galaxy) / +184 (point) for γ = 2, after the badge had retired them; both now lead with the own-Υ +46 / +2.7, and the RAR-shape table carries unit and status columns (graduate simulated-visitor persona, 2026-12-10).</p>\n</details>"
+ },
+ {
+  "route": "/wide-binaries",
+  "anchor": "",
+  "jsx": "<details>\n  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>\n  <p>Wide Binaries badge: until 2026-12-10 the badge read &ldquo;Untested&rdquo; with a ~45-word sub-label listing exclusions elsewhere; the label now says what is untested (the wide-binary read) and the exclusions sit in a paragraph under it (researcher simulated-visitor persona, 2026-12-10).</p>\n</details>"
+ },
+ {
+  "route": "/key-claims",
+  "anchor": "",
+  "jsx": "<details>\n  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>\n  <p>Key Claims, QM reframe: until 2026-12-10 the incumbent column read &ldquo;Collapse = mysterious transition triggered by observation&rdquo; and &ldquo;Entanglement = ‘spooky action at a distance’&rdquo;; it now states the textbook versions (graduate simulated-visitor persona, 2026-12-10).</p>\n</details>"
+ },
+ {
+  "route": "/measurement-without-observers",
+  "anchor": "",
+  "jsx": "<details>\n  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>\n  <p>Measurement Without Observers, badge caveat (2026-07-24, simulated-visitor persona): the badge previously read &ldquo;6 Testable Protocols&rdquo; unqualified, though no calibration procedure maps any real apparatus to &#x03B3; or N<sub>corr</sub>; a protocol-by-protocol audit against the calibration gap was queued.</p>\n</details>"
+ },
+ {
+  "route": "/measurement-without-observers",
+  "anchor": "",
+  "jsx": "<details>\n  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>\n  <p>Measurement Without Observers, dependency status (2026-08-07): the page once carried &ldquo;untested&rdquo;; it read Speculative until 2026-10-19, Reparametrization from 2026-10-19 to 2026-10-22, and Speculative again since (graduate-physics simulated-visitor persona). On 2026-12-10 the badge caveat and dependency paragraphs were merged into one paragraph (researcher simulated-visitor persona: 502 words before the first heading).</p>\n</details>"
  }
 ]

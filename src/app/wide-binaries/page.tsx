@@ -14,7 +14,13 @@ export default function WideBinaries() {
     <>
       <Breadcrumbs currentPath="/wide-binaries" />
       <h1>Wide Binaries</h1>
-      <ValidationBadge status="untested" label="Self-Eliminating-or-Tie — density branch identically null in the ratio but not in absolute dynamics (excluded at the archive knee by the vertical Oort/K_z gradient, and by SPARC and LLR), acceleration branch already failed at the SPARC γ via TEST-25; DR3 dispute unresolved" />
+      <ValidationBadge status="untested" label="the wide-binary read itself is not done; both branches already fail on other data" />
+      <p className="content-width" style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', margin: '0.4rem 0 0' }}>
+        &ldquo;Untested&rdquo; is about wide binaries only. The acceleration branch already failed on Cassini at the SPARC γ (TEST-25).
+        The density branch predicts no wide-binary signal in the velocity ratio, and is excluded on other data at the archive knee (the
+        vertical Oort/K<sub>z</sub> gradient, SPARC, lunar ranging). So no wide-binary outcome would select the framework; the DR3 dispute
+        between Chae and Banik et al. is unresolved and matters for MOND, not for this framework.
+      </p>
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         <p>

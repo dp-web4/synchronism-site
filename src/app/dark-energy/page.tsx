@@ -34,7 +34,7 @@ export default function DarkEnergy() {
           but the family contains &Lambda;CDM at &gamma;&nbsp;=&nbsp;&frac12;, so it can only be killed by data that kill
           &Lambda;CDM too. <strong>Status: Reparametrization.</strong> It nests &Lambda;CDM, so no data can refute it without
           refuting &Lambda;CDM, and it has no win branch <em>for this framework</em>: its one non-&Lambda; branch (freezing) is already won by Cardassian-class prior art, Freese &amp; Lewis 2002 (below). It is not a discriminating position. <strong>Only the dark-energy-fluid reading survives:</strong> read as modified gravity, G<sub>eff</sub> =
-          G/C(&rho;&#772;) drifts as the cosmic density falls, and lunar laser ranging excludes that by 635&times; its 2018 2&sigma; limit, and by about 10<sup>4</sup>&times; the 2021 limit
+          G/C(&rho;&#772;) drifts as the cosmic density falls, and lunar laser ranging excludes that by 635&times; its 2018 2&sigma; limit, and by 1.0&times;10<sup>4</sup>&times; the 2021 limit (both against the upper 2&sigma; edge, at &gamma; = &frac12;)
           (<a href="#modified-g-llr" style={{ color: 'var(--color-accent-blue)' }}>box below</a>). Read at the local density (the framework&apos;s own postulate), existing galaxy clustering data already pin
           &gamma; to &frac12; (box below), so there is nothing left for DR3 to decide. On the mean-density reading: at DESI DR3 it is killed if DR3 excludes &Lambda; in the thawing or crossing direction (w&#x2080; &gt; &minus;1 with w<sub>a</sub> &lt; 0, whether or not w = &minus;1 is crossed) and tied if the data sit at &Lambda;CDM (&gamma;&nbsp;=&nbsp;&frac12;). <strong>It has no
           win branch at DR3 either</strong> (executed 2026-10-08, pre-registered <code>f3e045e</code>): if the data move into the
@@ -475,9 +475,9 @@ export default function DarkEnergy() {
             exactly 3(1 &minus; &Omega;<sub>m</sub>)H<sub>0</sub> = <strong>1.4&times;10<sup>&minus;10</sup> per year</strong>. Lunar laser ranging
             measures (7.1 &plusmn; 7.6)&times;10<sup>&minus;14</sup> per year (Hofmann &amp; M&uuml;ller 2018). The prediction is positive (G rises as the density falls), so the limit that applies is the upper 2&sigma; edge,
             2.2&times;10<sup>&minus;13</sup>: the reading is out by 635&times; at &gamma; = &frac12;. The current edition, Biskupek et al. 2021, measures (&minus;5.0 &plusmn; 9.6)&times;10<sup>&minus;15</sup>; its upper
-            2&sigma; edge is 1.4&times;10<sup>&minus;14</sup>, 16&times; tighter on the predicted side, which puts the reading out by about 10<sup>4</sup>&times;. (The &ldquo;9.2&times; tighter&rdquo; quoted on other pages
+            2&sigma; edge is 1.4&times;10<sup>&minus;14</sup>, 16&times; tighter on the predicted side, which puts the reading out by 1.0&times;10<sup>4</sup>&times; (1.42&times;10<sup>&minus;10</sup> against 1.42&times;10<sup>&minus;14</sup>). (The &ldquo;9.2&times; tighter&rdquo; quoted on other pages
             compares the largest |&#x0120;/G| either edition allows, 2.2&times;10<sup>&minus;13</sup> against 2.4&times;10<sup>&minus;14</sup>; that is the right ratio where the sign is not predicted, as for the Sun&apos;s motion through local density, and
-            the wrong one here. This line also printed &ldquo;about 2,000&times;&rdquo; until 2026-12-02, which divided by the 2018 central value, a measurement 0.9&sigma; from zero and not a limit; two reader passes asked for it to go.)
+            the wrong one here: dividing by it gives the 6&times;10<sup>3</sup> a reader may compute.)
             On the 2018 edge the factor is at least 527&times; (the smallest value, at &gamma; = 0.3, where d ln C/d ln &rho; is lowest) for every &gamma; from 0.3 to 3 (<code>maintainer/scripts/de_modified_g_reading_vs_llr.py</code>). The same
             G<sub>eff</sub> is what the uniform growth row applies, so that row is now excluded twice, once by ISW and once by the Moon. The
             dark-energy-fluid reading, with gravity unmodified, has &#x0120; = 0 and is untouched; it is ordinary Cardassian-class dark

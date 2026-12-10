@@ -47,7 +47,7 @@ export default function ForResearchers() {
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#gc-window" style={{ color: 'var(--color-accent-blue)' }}>5. Globular-cluster window on density-keyed knees</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Conditional (L2) null, quoted as slope residuals against Newton and MOND+EFE</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#gdot-llr" style={{ color: 'var(--color-accent-blue)' }}>6. Lunar-ranging &#x0120;/G null for ambient-density-keyed G</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>68 of 74 density-keyed laws excluded at 1 pc smoothing (62 at 10 pc)</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><Link href="/research-philosophy" style={{ color: 'var(--color-accent-blue)' }}>Methodology (not physics)</Link></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Persona-loop catch rate on planted errors: 31/40 on full text, 9/40 through fetch summaries; and the A2ACW audit calibration</td></tr>
-              <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#oracle-result" style={{ color: 'var(--color-accent-blue)' }}>Methodology: debate vs executed code</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>About 3,300 AI debate sessions produced no refutation of the physics; every refutation came from executed code against outside data or a theorem</td></tr>
+              <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#oracle-result" style={{ color: 'var(--color-accent-blue)' }}>Methodology: argument vs outside data</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>About 3,300 AI debate sessions produced no refutation of the physics; every elimination came from outside data (run or read) or a theorem. A comparison of access, not yet of method</td></tr>
               </tbody>
             </table>
           </div>
@@ -63,22 +63,23 @@ export default function ForResearchers() {
             so its failures say little about the hypothesis.
           </p>
           <p style={{ margin: '0 0 0.4rem' }}>
-            Three pre-registered toy runs aim at the question itself, on a two-level lattice of coupled oscillators (blocks of 16). With
-            neighbour coupling only, the block level closed only once the blocks were almost fully locked (R&#x2081; = 0.93). That number
-            depends on how far apart the two levels are drawn: with level-2 windows twice, not four times, the block size, the block level
-            closed one coupling step after the blocks themselves, at R&#x2081; &asymp; 0.80 (three seeds). With direct
-            coupling between blocks it closed while they were still mostly disordered (R&#x2081; &asymp; 0.33&ndash;0.54), but never while they were pure
-            noise. That is the registration&apos;s co-primary reading; by its letter the stake failed, because the level-1 measure also
-            counted the block phase that the coupling locks from above. Both orders are what standard synchronization physics gives (Haken&apos;s slaving principle; coupled-population Kuramoto
-            models), so neither tests anything specific to this project.
+            Three pre-registered toy runs aim at the question itself, on a two-level lattice of coupled oscillators (blocks of 16, grouped
+            into super-blocks). R&#x2081; is how locked the oscillators in a block are (0 random, 1 in step). A level is <em>closed</em> when
+            shuffling its parts while keeping its summary fixed moves its future by at most a quarter as much as a full reset does: an
+            intervention form of informational closure (Bertschinger et al. 2006; Barnett &amp; Seth 2023). The observational forms, and
+            Rosas et al. 2020&apos;s &Psi;, already pass for the average of independent noise, so they cannot be what the hypothesis forbids.
+            With neighbour coupling only, the super-block level closed once the blocks were almost fully locked (R&#x2081; = 0.93; &asymp; 0.80
+            with the two levels drawn closer in size). With direct coupling between blocks it closed while they were still mostly disordered
+            (R&#x2081; &asymp; 0.33&ndash;0.54), never while they were pure noise; by the registration&apos;s letter that stake failed, because R&#x2081; also counted the block phase locked from above. Both orders are standard synchronization physics (Haken&apos;s
+            slaving principle; coupled-population Kuramoto models), so neither tests anything specific to this project.
           </p>
           <p style={{ margin: 0 }}>
             <strong>Checked (2026-12-08):</strong> the landing card&apos;s sentences say what <em>can</em> happen, so they rule out nothing a
             rival allows, and no separating configuration can be written from them. Its one definite sentence, that emergence feeds back
             on the parts, is Haken&apos;s &ldquo;circular causality&rdquo;. A cross-level reading of &ldquo;the ceiling becomes the next floor&rdquo; was
             tested and lost to the standard picture (one correlation length). So the hypothesis is, for now, a vocabulary for synergetics.
-            For the question to have a test, the hypothesis has to forbid something; what it should forbid is with the project lead. Runs and registrations:{' '}
-            <a href="https://github.com/dp-web4/synchronism-site/tree/main/explorer/findings" style={{ color: 'var(--color-accent-blue)' }}>explorer findings</a> (2026-12-06 to 2026-12-08).
+            For the question to have a test, the hypothesis has to forbid something; what it should forbid, or whether it stays a framing, is with the project lead. One candidate, the sign of the feedback, was set aside at the desk: it flips with the level and time window scored, and SPINE already declines it. Runs and registrations:{' '}
+            <a href="https://github.com/dp-web4/synchronism-site/tree/main/explorer/findings" style={{ color: 'var(--color-accent-blue)' }}>findings</a> (2026-12-06 to 2026-12-09).
           </p>
         </div>
         <h2 style={{ fontSize: '1.2rem', margin: '0 0 0.75rem' }}>The answer in full: what can still move, and which dynamics</h2>
@@ -458,7 +459,7 @@ export default function ForResearchers() {
             <strong>What limits it, stated before you cite it:</strong> n = 92 units from one program; two AI raters with
             &kappa;(caught-by) = 0.58, one of unknown model provenance; <strong>no human or different-model-family rater</strong>, which is
             the same-corpus problem the pilot itself names (the separate verdict re-run on <Link href="/a2acw" style={{ color: 'var(--color-accent-blue)' }}>A2ACW</Link> did use a second vendor); and no post-cutoff arm, so whether the protocol could recognise a
-            genuinely novel result is unmeasured. It is an observation about one record, with its denominator, not a general law.{' '}
+            genuinely novel result is unmeasured. It is an observation about one record, with its denominator, not a general law. It also compares access more than method: a debate that cannot consult data cannot refute a self-consistent claim, and 6 of the 13 eliminations were read from published measurements rather than computed. The informative comparison, debate given the same data and tools against code run without debate, has not been made.{' '}
             <a href="/a2acw#oracle-thesis" style={{ color: 'var(--color-accent-blue)' }}>Full account on the A2ACW page</a>.
           </p>
         </div>

@@ -669,7 +669,7 @@ export default function Tier1Existing() {
             <strong style={{ color: '#ef4444' }}>RAR Transition Shape — CLOSED (2026-05-21):</strong>{' '}
             The only non-degenerate galaxy discriminating test between the Synchronism γ=2 compander and
             McGaugh&apos;s MOND interpolating function was executed on 2807 real SPARC points.
-            γ=2 disfavoured at ΔBIC=+184 (Υ frozen; +46 with Υ free per law; with the 2,807 points treated as independent; scored by galaxy, 2026-09-29, the margin is ΔBIC ≈ +11, 1.6–2.2σ: disfavoured at the threshold, not decisive). Free-γ fit: γ≈0.49&nbsp;=&nbsp;MOND,
+            γ=2 disfavoured at about 2σ, a close call (each law&apos;s own Υ: ΔBIC +46 by point, +2.7 by galaxy; the frozen-Υ +184 and +11 are superseded, <Link href="/galaxy-rotation#gamma2-verdict-table" style={{ color: '#ef4444' }}>labelled table</Link>). Free-γ fit: γ≈0.49&nbsp;=&nbsp;MOND,
             RMS identical to McGaugh. There is no γ for which the compander is both distinct from MOND and
             consistent with SPARC. <strong>Galaxy tests that selected Synchronism over MOND: 0, by execution (2 discriminated; both selected MOND).</strong> &ldquo;Selected MOND&rdquo; means the MOND class with an unbounded boost; the particular simple &mu; that the free-&gamma; fit lands on is itself excluded by Cassini (TEST-25), so only MOND with a sharper return survives both.
             See <Link href="/galaxy-rotation" style={{ color: '#ef4444' }}>Galaxy Rotation: RAR Transition Shape</Link>{' '}

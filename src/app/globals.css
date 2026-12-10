@@ -402,3 +402,24 @@ main {
 code {
   overflow-wrap: anywhere;
 }
+
+/* Phone chart legibility (phone visitor 2026-12-10, 390 px). SVG text scales with the viewBox, so a
+   600-unit-wide chart prints fontSize 10 at ~5 px on a phone. CSS font-size on SVG text is in user units:
+   21 units at the explorer chart's ~316 px rendered width is ~11 px. */
+@media (max-width: 600px) {
+  .svg-legend-wide {
+    display: none;
+  }
+  .ce-chart-card {
+    padding: 0.75rem;
+  }
+  .ce-chart text {
+    font-size: 21px;
+  }
+  .ce-chart tspan {
+    font-size: 15px;
+  }
+  .ce-chart .ce-chart-ylabel {
+    display: none;
+  }
+}

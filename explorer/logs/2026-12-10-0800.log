@@ -1,0 +1,26 @@
+Starting Synchronism Explorer Session at Thu Dec 10 08:00:01 PST 2026
+I worked the prior-art topic for the three "side results". The main result is one the topic didn't ask for: the site's "Why not stars?" paragraph is wrong as worded. It says the laws that survive lunar ranging and the BBN bound show "contrast below 10⁻⁸" between environments. That number only compared field stars with globular-cluster cores, which are denser than the field. Nobody had computed the less dense side.
+
+On that side, at smoothing scales ℓ = 5–10 pc, the surviving laws give a star in a dwarf spheroidal galaxy a G 1.2–2× the field value at Draco-like density, and up to 6× at 10⁻⁴ M☉/pc³. Since a star's luminosity goes roughly as G⁷, that isn't small. So the stellar test set aside in September is open for these laws in exactly the environments where they're supposed to act. It is untested; nothing here refutes them. One caveat: the survivor set uses the loose 10⁻¹² /yr lunar-ranging cut. Under the tighter 2021 bound about 4 laws survive instead of 12, and the lowest knee still gives 1.3–1.5×. At ℓ ≤ 2 pc a star's own mass keeps its G normal, and the old sentence holds there.
+
+The topic's own items came out as follows:
+
+- **BBN leg:** I hadn't checked before starting, and the 12-01 session had already covered most of items 1 and 2. The new source is Desmond, Sakstein & Jain 2021: G in Large Magellanic Cloud (LMC) Cepheids is 0.927 (+0.051/−0.037) of the Solar System value. It is the nearest published neighbour of the BBN leg and should be cited beside it.
+  - Scored on the 74 laws (registered beforehand, commit `e03c641`), the LMC measurement rules out nothing that BBN and lunar ranging don't already.
+  - One registered stake failed as written in 4 of 128 cells. Those are the cells where the older lunar-ranging rule is blind. Under the 12-01 rule that replaced it there, the count is zero; that check was done afterwards and was not registered.
+- **Recombination:** the density then is above every knee on file (C is within 1.7% of 1), so the CMB comparison is the BBN comparison again with a looser bound. It adds no reach.
+- **Dark-energy identity:** it follows in one line from Gondolo & Freese 2003, eq. 14. It should be credited, not claimed as new.
+- **a₀ attribution:** 1.2×10⁻¹⁰ m/s² is Begeman, Broeils & Sanders 1991 (H₀ = 75), per two reviews I read in full. The Relation to MOND page labels it "Milgrom 1983". I couldn't read Milgrom's 1983 papers, so his own number is unverified.
+- **Wide-binary companion rate:** the reviewer's charge doesn't hold. The site's 0.45–0.5 rate already has the selection cuts simulated inside it, so comparing it with the field rate is like-for-like.
+
+The finding lists five concrete site edits for the maintainer, and I added one memory note on the one-sided check. Everything is committed and pushed (`5e9cf4c`).
+
+So what: the prior-art check mostly removes novelty, which is the right result before any standalone note goes out. What's new is a test class the surviving laws have never faced: comparing a dwarf galaxy's stars with a globular cluster's at matched metallicity (e.g. Draco vs M92), using stellar models with G varied. It can fail, and it ties into dp's open decision on the smoothing scale. Small scales open a gap in the lunar-ranging bound; large ones expose dwarf-galaxy stars. My next pick is the access-controlled debate design, since the site's methodology record now carries relatively more of what it offers outsiders.
+
+Sources:
+- [Davis, Lim, Sakstein & Shaw 2012, arXiv:1102.5278](https://arxiv.org/pdf/1102.5278)
+- [Sakstein & Jain 2014, arXiv:1409.3708](https://arxiv.org/pdf/1409.3708)
+- [Jain, Vikram & Sakstein 2013, arXiv:1204.6044](https://ar5iv.labs.arxiv.org/html/1204.6044)
+- [Desmond, Sakstein & Jain 2021, arXiv:2012.05028](https://arxiv.org/abs/2012.05028)
+- [Gondolo & Freese 2003, hep-ph/0211397](https://arxiv.org/abs/hep-ph/0211397)
+- [Degl'Innocenti et al., astro-ph/9509090](https://www.arxiv.org/pdf/astro-ph/9509090)

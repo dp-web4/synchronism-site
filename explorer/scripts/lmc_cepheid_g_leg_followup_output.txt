@@ -1,0 +1,6 @@
+rho_SS 0.0835, rho_LMC 0.01: BBN 25, LMC 49 | edge 0: LLR 68, LMC-only 0 | edge 0.05: LLR 68, LMC-only 0 | edge 0.1: LLR 67, LMC-only 0 | edge 0.2: LLR 66, LMC-only 0
+rho_SS 0.0835, rho_LMC 0.03: BBN 25, LMC 37 | edge 0: LLR 68, LMC-only 0 | edge 0.05: LLR 68, LMC-only 0 | edge 0.1: LLR 67, LMC-only 0 | edge 0.2: LLR 66, LMC-only 0
+rho_SS 0.0520, rho_LMC 0.01: BBN 33, LMC 49 | edge 0: LLR 70, LMC-only 0 | edge 0.05: LLR 70, LMC-only 0 | edge 0.1: LLR 69, LMC-only 0 | edge 0.2: LLR 68, LMC-only 0
+rho_SS 0.0520, rho_LMC 0.03: BBN 33, LMC 32 | edge 0: LLR 70, LMC-only 0 | edge 0.05: LLR 70, LMC-only 0 | edge 0.1: LLR 69, LMC-only 0 | edge 0.2: LLR 68, LMC-only 0
+rho_SS 0.0090, rho_LMC 0.01: BBN 50, LMC 0 | edge 0: LLR 74, LMC-only 0 | edge 0.05: LLR 74, LMC-only 0 | edge 0.1: LLR 74, LMC-only 0 | edge 0.2: LLR 74, LMC-only 0
+rho_SS 0.0090, rho_LMC 0.03: BBN 50, LMC 38 | edge 0: LLR 74, LMC-only 0 | edge 0.05: LLR 74, LMC-only 0 | edge 0.1: LLR 74, LMC-only 0 | edge 0.2: LLR 74, LMC-only 0

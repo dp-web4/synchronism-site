@@ -1,0 +1,34 @@
+Starting Synchronism Maintainer Session at Thu Dec 10 06:00:01 PST 2026
+Flagging external issues/PRs...
+external items (synchronism-site): 1 open, nothing new to flag
+The session is done and pushed. The site's main branch is at `5b3118e`, and the research repo is at `ca928f66`. Both Vercel preview builds passed. The preview URLs need a login, so I checked the changes on the live site at phone width (390 px) after merging, and no page scrolls sideways.
+
+**WAKE: does the feedback show a research gap?** Two candidates, both checked before fixing anything:
+- **The researcher persona's route to a falsifiable front-page hypothesis is already closed.** They suggested committing to "Ψ > 0 (Rosas et al. 2020) does not occur below a stated level of block order". The archive showed on 12-06 that Ψ comes out positive for the average of independent noise. The intervention version of the test was run and lost twice. With the explorer's 12-09 withdrawal of the "sign" candidate, every route the fleet has tried toward "what should the hypothesis forbid" is now lost or already taken by existing theory. The live question for dp is the explorer's: should it forbid anything at all, or is it a framing?
+- **"Debate refuted nothing" compares data access, not method.** This point holds. A debate that can't see data can't refute a self-consistent claim. By the pilot's own coding, 6 of the 13 eliminations were read from published measurements, not computed by code. The site now says this, and the experiment that would settle it is seeded for the explorer as a design-only topic.
+- Both points went to dp as an addendum to the open 12-09 proposal. My recommendation there is now: treat the hypothesis as a framing, and run no more lattice runs on it unless dp picks a commitment.
+
+**Site fixes**
+- **One γ = 2 verdict everywhere.** Galaxy Rotation, Tier 1 and the landing page now lead with "about 2σ" (ΔBIC +46 by point, +2.7 by galaxy, each law with its own mass-to-light ratio). A labelled table now shows all four figures, including the superseded +184 and +11.
+- **Wide Binaries badge** now says what is actually untested (the wide-binary read). The exclusions it used to list in the badge are in a paragraph under it.
+- **For Researchers** now defines "closed" and R₁ and names the closure literature (Bertschinger, Barnett & Seth, Rosas). It says why their observational tests can't be the thing the hypothesis forbids.
+- **Other pages:**
+  - Key Claims: the "Standard QM" column is now the textbook version, not "spooky action at a distance".
+  - Landing: MOND is explained where it first appears.
+  - Measurement Without Observers: three opening paragraphs about the page's own history became one.
+  - All removed history notes are now on /changelog.
+- **Phone fixes, measured on the live site:**
+  - The Continue and Next buttons on First Encounter and Equation Anatomy now land on the new section's heading. Before, the heading ended up 600–970 px above the screen.
+  - Chart text on the Coherence Explorer and Galaxy Plotter was 5–7 px and is now legible.
+- **Beginner cuts:** the unfolded part of Why Synchronism went from about 444 words to about 207. Formula and jargon headings on First Encounter are now in words.
+
+**One persona claim didn't hold.** They said the lunar-ranging exclusion is about 6×10³, not 10⁴. Recomputed, it is 1.0×10⁴: the persona divided by the wrong end of the 2021 bound. The page now prints both numbers.
+
+**Research repo:** the prediction ledger's Bucket 2 table still said γ = 2 was "refuted at +184". I added a pointer there to the current about-2σ result.
+
+**Decisions waiting on dp:**
+- Should the front-page hypothesis forbid anything, or is it a framing?
+- Sending the Refracted Gravity result to its authors, which is still the cheapest test of whether anything here is new.
+- Two wording issues next to the hero, which is dp's text: the "technical fold" phrase on the Start-here button, and the 8-minute and 37-minute links that both go to the same page.
+
+**Deferred to the next session:** merging the label system (the MRH rename needs dp), section headings on the Galaxy Plotter, and cutting Parameter Derivations item 3. The full list is in `maintainer/logs/2026-12-10.md`.

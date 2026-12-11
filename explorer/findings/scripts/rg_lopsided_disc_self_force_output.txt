@@ -1,0 +1,43 @@
+=== Controls ===
+Newton eps=1, grid dR=0.1 dz=0.025 (726x348): T1=6.8895e+13 T2=-6.8877e+13 direct sum=1.770e+10  (2.57e-04 of T1)
+Newton eps=1, grid dR=0.05 dz=0.0125 (1340x525): T1=6.8877e+13 T2=-6.8873e+13 direct sum=4.459e+09  (6.47e-05 of T1)
+
+=== RG runs (per A1 = 0.1; x axis toward the heavy side) ===
+DMS mean  model A w_a: M=4.000e+10  a_dir=-2.905e-14 m/s2 (-2.42e-04 a0)  a_id=-3.034e-14 (id/dir 1.044)  |T1|/|F|=193.4  g(2h)=1.50e-10  R_tr=21.2 g(R_tr)=2.59e-11  vc(6,15,30)=[166. 152. 105.]
+DMS mean  model A w_b: M=4.000e+10  a_dir=-8.943e-14 m/s2 (-7.45e-04 a0)  a_id=-9.004e-14 (id/dir 1.007)  |T1|/|F|=60.4  g(2h)=1.50e-10  R_tr=21.2 g(R_tr)=2.59e-11  vc(6,15,30)=[166. 152. 105.]
+DMS mean  model B w_a: M=5.000e+10  a_dir=-2.077e-14 m/s2 (-1.73e-04 a0)  a_id=-2.199e-14 (id/dir 1.059)  |T1|/|F|=285.5  g(2h)=1.65e-10  R_tr=32.0 g(R_tr)=1.34e-11  vc(6,15,30)=[174. 166. 119.]
+DMS mean  model B w_b: M=5.000e+10  a_dir=-8.204e-14 m/s2 (-6.84e-04 a0)  a_id=-8.261e-14 (id/dir 1.007)  |T1|/|F|=72.9  g(2h)=1.65e-10  R_tr=32.0 g(R_tr)=1.34e-11  vc(6,15,30)=[174. 166. 119.]
+DMS mean  model C w_a: M=5.000e+10  a_dir=-5.635e-14 m/s2 (-4.70e-04 a0)  a_id=-5.757e-14 (id/dir 1.022)  |T1|/|F|=104.5  g(2h)=1.65e-10  R_tr=23.7 g(R_tr)=2.54e-11  vc(6,15,30)=[174. 164. 120.]
+DMS mean  model C w_b: M=5.000e+10  a_dir=-1.302e-13 m/s2 (-1.09e-03 a0)  a_id=-1.308e-13 (id/dir 1.004)  |T1|/|F|=45.5  g(2h)=1.65e-10  R_tr=23.7 g(R_tr)=2.54e-11  vc(6,15,30)=[174. 164. 120.]
+DMS joint model B w_a: M=5.000e+10  a_dir=-1.808e-14 m/s2 (-1.51e-04 a0)  a_id=-1.929e-14 (id/dir 1.067)  |T1|/|F|=314.0  g(2h)=1.58e-10  R_tr=22.1 g(R_tr)=2.48e-11  vc(6,15,30)=[171. 157. 109.]
+E0 mean   model B w_a: M=5.000e+10  a_dir=-6.974e-13 m/s2 (-5.81e-03 a0)  a_id=-6.989e-13 (id/dir 1.002)  |T1|/|F|=22.9  g(2h)=4.28e-10  R_tr=18.6 g(R_tr)=2.57e-10  vc(6,15,30)=[282. 385. 311.]
+
+=== Convergence, registered row (DMS mean, B, w_a) ===
+coarse a=-2.0766e-14  fine a=-2.1646e-14  ratio 1.0423;  identity fine/direct fine 1.0142
+
+=== Splits, registered row ===
+  R<6 kpc : share of F -112.796, mass share 0.528, a_part +4.436e-12 m/s2
+  R>6 kpc : share of F +113.796, mass share 0.472, a_part -5.007e-12 m/s2
+  stars   : share of F -21.908, mass share 0.800, a_part +5.687e-13 m/s2
+  gas     : share of F +22.908, mass share 0.200, a_part -2.379e-12 m/s2
+
+=== CM kinematics, registered row, A1 = 0.1 ===
+  fixed pattern t=  0.1 Gyr: v=    0.07 km/s  d=    0.003 kpc
+  fixed pattern t=  1.0 Gyr: v=    0.66 km/s  d=    0.335 kpc
+  fixed pattern t= 10.0 Gyr: v=    6.55 km/s  d=   33.511 kpc
+  rotating pattern (slow mode 5/Gyr): bounded excursion 2a/Op^2 = 0.054 kpc, abrupt-switch-on drift a/Op = 0.13 km/s = 0.13 kpc/Gyr
+  rotating pattern (kinematic |Om-kappa| at 2h = 12.3/Gyr): bounded excursion 2a/Op^2 = 0.009 kpc, abrupt-switch-on drift a/Op = 0.05 km/s = 0.05 kpc/Gyr
+
+STAKE (1/2 a t^2 > 3 kpc at 1 Gyr, A1=0.1, fixed pattern): d = 0.34 kpc -> FAILS
+
+=== Appendix (added after the registered run, same session): model R = Cesare+2020 as fitted ===
+    exponential vertical stars, h_z from their Eq. A.12; razor-thin gas (mass only, never sets eps)
+DMS mean model R w_a grid (0.1, 0.025): a_dir=-2.070e-14 m/s2 (-1.73e-04 a0) id/dir=1.052 |T1|/|F|=256 R_tr=21.2
+DMS mean model R w_a grid (0.05, 0.0125): a_dir=-2.148e-14 m/s2 (-1.79e-04 a0) id/dir=1.013 |T1|/|F|=246 R_tr=21.3
+DMS mean model R w_b grid (0.1, 0.025): a_dir=-1.024e-13 m/s2 (-8.53e-04 a0) id/dir=1.005 |T1|/|F|=52 R_tr=21.2
+DMS mean model R w_b grid (0.05, 0.0125): a_dir=-1.027e-13 m/s2 (-8.56e-04 a0) id/dir=1.001 |T1|/|F|=52 R_tr=21.3
+DMS joint model R w_a grid (0.1, 0.025): a_dir=-2.053e-14 m/s2 (-1.71e-04 a0) id/dir=1.053 |T1|/|F|=255 R_tr=15.9
+DMS joint model R w_a grid (0.05, 0.0125): a_dir=-2.130e-14 m/s2 (-1.77e-04 a0) id/dir=1.013 |T1|/|F|=246 R_tr=16.0
+DMS joint model R w_b grid (0.1, 0.025): a_dir=-8.512e-14 m/s2 (-7.09e-04 a0) id/dir=1.006 |T1|/|F|=62 R_tr=15.9
+DMS joint model R w_b grid (0.05, 0.0125): a_dir=-8.548e-14 m/s2 (-7.12e-04 a0) id/dir=1.001 |T1|/|F|=62 R_tr=16.0
+Newton control model R, direct/T1 = 2.43e-04

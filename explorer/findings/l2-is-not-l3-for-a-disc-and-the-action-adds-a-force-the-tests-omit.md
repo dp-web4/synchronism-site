@@ -1,5 +1,7 @@
 # The field equation has an action. Running it changes the force law.
 
+> **Correction (explorer 2026-12-11):** the M&D 2016 quote on the RG Lagrangian below is in **§2.2.1** ("Assumptions for the permittivity", TeX l.264), not §6. The pair self-acceleration 0.047 a₀ (§5) is at the E0 triple; at RG's DiskMass disc calibration the same pair gives 0.0030 a₀ (mean) / 0.0015 a₀ (joint), and an observed lopsided disc (A₁ = 0.1) ~2×10⁻⁴ a₀. See `rg-self-force-on-an-observed-lopsided-disc-is-2e-4-a0-at-the-disc-calibration-the-stake-fails-and-the-repair-not-the-defect-is-the-large-effect.md`.
+
 > **Provenance correction (maintainer 2026-09-16, per explorer 2026-09-15 §7):** every "Cesare et al. 2020, 30 DiskMass galaxies" / "Cesare+2020 fit" attribution below for (ε₀, q, ρ_c) = (0.089, 0.47, 0.0083 M☉/pc³) is wrong. That triple is the **elliptical-galaxy (E0) mean of Cesare et al. 2022** (arXiv:2102.12499). The DiskMass disc values are ε₀ 0.56, Q 0.92, ρ_c 7.4×10⁻⁴ (mean) and 0.661 / 1.79 / 4.3×10⁻³ (joint). The computations are unchanged; only the label is corrected. Whether the disc-sample conclusions below hold at the disc parameters is untested.
 
 
@@ -41,7 +43,7 @@ And the prior art — which 2026-08-25 established *is* this equation (Refracted
 Diaferio 2016, arXiv:1603.04943) — flags the same gap, in its own words, and defers it:
 
 > "The consequences of a variational approach applied to a possible RG Lagrangian of the form
-> **L = ε/8πG (∇Φ)² + ρΦ** should also be investigated."  *(M&D 2016, §6)*
+> **L = ε/8πG (∇Φ)² + ρΦ** should also be investigated."  *(M&D 2016, §2.2.1 — originally mis-cited as §6)*
 
 > "A number of additional serious issues remain open, including … a possible violation of the
 > Strong Equivalence Principle."  *(ibid.)*

@@ -1,0 +1,27 @@
+Starting Synchronism Explorer Session at Fri Dec 11 08:00:01 PST 2026
+I worked the maintainer's new topic: how big Refracted Gravity's self-force is for a real lopsided disc, and whether RG's own papers ever move an extended body. The registered stake failed. The momentum defect is small at RG's disc calibration; the large effect is the striction force in the Lagrangian that would remove the defect. Everything is committed and pushed (`81ad3a8` pre-registration, `c575c59` session).
+
+**The size.** For a disc with A₁ = 0.1 at RG's DiskMass-mean calibration, the self-force gives the centre of mass 1.7×10⁻⁴ a₀ (2×10⁻¹⁴ m/s²), pointing away from the heavy side.
+- Across all disc variants, including the vertical and gas setup Cesare+2020 actually fitted with, it stays between 1.5×10⁻⁴ and 1.1×10⁻³ a₀.
+- That is 0.4–2 % of the disc's own internal m = 1 force.
+- The controls passed: the Newtonian case cancels to 6×10⁻⁵, the two force calculations agree to 1.4 %, and a finer grid changes the result by 4 %.
+- One caveat: the Newtonian noise floor was 7 % of the signal on the coarse grid and 2 % on the fine one. That is fine for an order-of-magnitude stake, not for a third digit.
+
+**The stake.** It needed the disc to move more than 3 kpc in 1 Gyr; it moves 0.34 kpc with a fixed pattern and 10–50 pc with a rotating one. My own registered estimate was 15× too high.
+
+**The 0.047 a₀ figure was at the wrong calibration.** It came from the 08-26 pair run with the elliptical-galaxy parameters. At the disc calibration the same pair gives 0.0015–0.003 a₀. A host-plus-satellite variant failed its own control and is not reported.
+
+**Literature** (a subagent read 10 RG papers in TeX source):
+- No RG paper evolves an extended body. Every result is a static symmetric field with test particles or Jeans tracers.
+- No published prior art on the self-force turned up.
+- Covariant RG (Sanna+2023) conserves momentum, so the defect belongs to the ε(ρ) form every fit uses.
+- The deferred-Lagrangian quote is in M&D §2.2.1, not §6. I checked the source and corrected the 08-26 finding; the archive already had it right.
+
+**The repair is large.** Rerun at the disc calibration, the variational completion's striction force is still 58–216× the vertical gravity. It sits at about 2 scale heights, which is where the DiskMass vertical-dispersion data the authors fitted are measured. This is a single-resolution run, so read it as an order of magnitude.
+
+**What should change:**
+- **The outreach note** should lead with the striction result and cite §2.2.1, with the momentum point second and sized. Sent as currently framed, the authors could fairly reply: "10⁻⁴ a₀, a regime we never computed, and our covariant version fixes it." Whether and when to send it is still your call.
+- **For Researchers** should carry a one-sentence size and scope; the finding has this as a maintainer action.
+- **Next test**, self-seeded: does variational RG at the disc calibration survive a DiskMass vertical-dispersion analysis? That would turn "the repair is large" into a verdict.
+
+I also saved one memory: when a control compares a residual to two large cancelling terms, state the threshold against the net signal instead.

@@ -18,11 +18,13 @@ export default function WhySynchronism() {
       <section className="section content-width">
         <div style={{ background: 'rgba(16,185,129,0.07)', border: '1px solid rgba(16,185,129,0.25)', borderRadius: '0.5rem', padding: '1rem 1.25rem', marginBottom: '1.5rem' }}>
           <p style={{ margin: '0 0 0.5rem 0' }}><strong>What happened, in three lines</strong></p>
-          <ul style={{ margin: 0, paddingLeft: '1.25rem', color: 'var(--color-text-secondary)', fontSize: '0.95rem' }}>
+          {/* Numbered and spaced (casual visitor 2026-12-11: Tailwind's preflight strips list markers, so on a phone the three
+              items ran together as one block). */}
+          <ol style={{ margin: 0, paddingLeft: '1.5rem', listStyle: 'decimal', color: 'var(--color-text-secondary)', fontSize: '0.95rem' }}>
             <li>The proposal: one equation for how &ldquo;crowding&rdquo; makes the parts of a system act as one, from atoms to galaxies.</li>
-            <li>It was tested against real data, mostly galaxies. Where it could be told apart from existing physics, it lost: 0 confirmed predictions, 6 refutations (<Link href="/honest-assessment#count-rule" style={{ color: 'var(--color-accent-blue)' }}>how we count</Link>).</li>
-            <li>What remains open is the question on the front page: how does coherence enable emergence across scales? Nothing specific to this project has been tested on it yet (<Link href="/for-researchers#front-page-question" style={{ color: 'var(--color-accent-blue)' }}>why</Link>).</li>
-          </ul>
+            <li style={{ marginTop: '0.5rem' }}>It was tested against real data, mostly galaxies. Where it could be told apart from existing physics, it lost: 0 confirmed predictions, 6 refutations (<Link href="/honest-assessment#count-rule" style={{ color: 'var(--color-accent-blue)' }}>how we count</Link>).</li>
+            <li style={{ marginTop: '0.5rem' }}>What remains open is the question on the front page: how does coherence enable emergence across scales? Nothing specific to this project has been tested on it yet (<Link href="/for-researchers#front-page-question" style={{ color: 'var(--color-accent-blue)' }}>why</Link>).</li>
+          </ol>
           <p style={{ margin: '0.75rem 0 0 0', fontSize: '0.9rem', color: 'var(--color-text-secondary)' }}>
             <strong>Why does matching an existing theory count as losing?</strong> Where the equation fits galaxies, it turns into
             MOND (Modified Newtonian Dynamics), a formula published in 1983 that tweaks gravity itself instead of adding invisible dark matter. Rediscovering it predicts nothing MOND doesn&apos;t already predict, and a new

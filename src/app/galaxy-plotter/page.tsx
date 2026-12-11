@@ -318,18 +318,6 @@ export default function GalaxyPlotter() {
           <Link href="/what-synchronism-is-not" style={{ color: 'var(--color-accent-blue)' }}>What Synchronism Is Not &rarr;</Link>{' '}
           Everything else on this page is for people checking the work, and most of it is folded.
         </p>
-        <details style={{ margin: '0.5rem 0 0' }}>
-          <summary style={{ cursor: 'pointer' }}>Two things beginners ask (optional)</summary>
-        <p style={{ margin: '0.4rem 0 0' }}><strong>&ldquo;But First Encounter says the fitted &gamma; &asymp; 0.5 reproduces MOND?&rdquo;</strong> It does, and that is not a win. The fit that gives &gamma; &asymp; 0.5 feeds the equation acceleration, which is MOND&apos;s own input, instead of the density the framework names; with that swap the equation becomes MOND&apos;s formula and you get the green line back. That is why the site calls it a reparametrization. The violet line is the equation as written, keyed on density, and it fails. Why matching MOND still counts as <em>Failed</em>: fitting the same curves as an existing theory with a renamed formula adds nothing new. A match would only be news if the equation also predicted something MOND does not and that prediction held. Its two claims of its own (a cap on how much gravity can be boosted, and a switch keyed on density, registered with a knee that grows with rotation speed) failed when tested; a third registered test, an effect of a galaxy&apos;s surroundings, also failed, but the equation itself turned out not to imply it.</p>
-        <p style={{ margin: '0.4rem 0 0' }}>
-          <strong>Green is MOND with nothing adjusted</strong> (stellar M/L 0.5, catalogue distance): misses of 10&ndash;15% on average are expected at this setting (DDO 154, NGC 3198 and NGC 7331 run high by about that much), and most of it is in the centres: DDO 154 is 5&ndash;11% high beyond 2&nbsp;kpc and up to 54% high at its innermost point. On UGC 128 the miss is in shape, not level: green runs about 19% low at 6&ndash;9&nbsp;kpc and 5&ndash;13% high beyond 26&nbsp;kpc (fixed distance and inclination; published fits that float them do better; added 2026-12-05, reproduced from the shipped arrays). The slider shows how much M/L moves it.{' '}
-          <strong>&ldquo;So is MOND right?&rdquo;</strong> Green matching these galaxies does not make MOND right everywhere: the simple formula drawn here fails a Solar-System test
-          (the Cassini spacecraft&apos;s tracking; sharper MOND formulas pass it), and MOND has other open problems. Most physicists prefer dark matter; MOND is a minority position that fits galaxy rotation well and struggles elsewhere. The point here is only that the violet curve does not match.
-        </p>
-        <p style={{ margin: '0.4rem 0 0' }}>
-          <strong>About the lines.</strong> (Since 2026-11-10 the gray line is built from each galaxy&apos;s measured gas and stars, SPARC&apos;s own mass model, at a stellar mass-to-light ratio you can move with the slider below the galaxy buttons. Until then it was a stand-in built from the galaxy&apos;s speed.) Two extra lines (an old hand-drawn stand-in and a second violet variant) stay hidden unless you tick them below the chart.
-        </p>
-        </details>
       </div>
 
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap', marginTop: '0.8rem' }}>
@@ -345,8 +333,7 @@ export default function GalaxyPlotter() {
           the only curve before 2026-11-14) C<sub>&rho;</sub> &asymp; 10<sup>&minus;3</sup> sits under the floor everywhere, so that setting plots G &rarr; G/&Omega;<sub>m</sub>: the
           ceiling failing, not the shape of the density law. The quadrature wiring (dashed) is inert only under that units-hybrid setting; at the default knee it
           hands back about V<sub>flat</sub> in bright centres and overshoots them. <strong>Reparametrization:</strong> what matched MOND, the
-          hand-drawn stand-in and the fitted &gamma; &asymp; 0.49 law (acceleration-keyed). Badges made plain 2026-11-05 after a beginner
-          visitor met this spec as the first thing on step 3 of the Beginner Path.
+          hand-drawn stand-in and the fitted &gamma; &asymp; 0.49 law (acceleration-keyed).
         </p>
       </details>
 
@@ -374,11 +361,7 @@ export default function GalaxyPlotter() {
 
         <div style={{ margin: '0 0 1rem', padding: '0.6rem 0.9rem', background: 'rgba(156,163,175,0.08)', border: '1px solid var(--color-border)', borderRadius: '0.375rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
           <label htmlFor="upsd" style={{ display: 'block', marginBottom: '0.3rem' }}>
-            <strong>How heavy are the stars? &Upsilon;<sub>disk</sub> = {upsD.toFixed(2)}</strong> (mass per unit of 3.6&nbsp;&mu;m light; the one knob the gray
-            baryon line has. SPARC&apos;s convention is 0.5, with the bulge at 1.4&times; that. Drag it and watch every curve move together: the gray line
-            is built from each galaxy&apos;s measured gas, stellar disc and bulge, and the green, violet and light-violet lines are built on the gray.
-            Fair comparison: judge each curve at its own best &Upsilon;. At one shared &Upsilon; either can look better on a single galaxy (at 0.7 on NGC&nbsp;3198 violet beats green),
-            but with each law at its own best value MOND fits all five galaxies better.)
+            <strong>How heavy are the stars? &Upsilon;<sub>disk</sub> = {upsD.toFixed(2)}</strong>
           </label>
           <input id="upsd" type="range" min="0.2" max="1.0" step="0.05" value={upsD} onChange={e => setUpsD(parseFloat(e.target.value))} style={{ width: '100%' }} />
         </div>
@@ -498,6 +481,29 @@ export default function GalaxyPlotter() {
             The technical definition of each curve (division vs quadrature reading, the &#x03A9;<sub>m</sub> floor, max C<sub>&#x03C1;</sub> on this disk = {maxC.toFixed(3)},
             the simple-&#x03BD; MOND function and its BTFR mass) is in the &ldquo;Reading this plot&rdquo; list and the formula box on this page.
           </p>
+          <details style={{ margin: '0.6rem 0 0', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+            <summary style={{ cursor: 'pointer' }}>For physicists: the &Upsilon;<sub>disk</sub> slider</summary>
+            <p style={{ margin: '0.3rem 0 0' }}>
+              &Upsilon;<sub>disk</sub> is stellar mass per unit of 3.6&nbsp;&mu;m light, the one knob the gray baryon line has. SPARC&apos;s convention is 0.5,
+              with the bulge at 1.4&times; that. The gray line is built from each galaxy&apos;s measured gas, stellar disc and bulge, and the green, violet and
+              light-violet lines are built on the gray, so every curve moves together. Fair comparison: judge each curve at its own best &Upsilon;. At one
+              shared &Upsilon; either can look better on a single galaxy (at 0.7 on NGC&nbsp;3198 violet beats green), but with each law at its own best value
+              MOND fits all five galaxies better.
+            </p>
+          </details>
+          {/* Moved below the chart 2026-12-11 (casual visitor: the chart was ~2.4 phone screens down). */}
+          <details style={{ margin: '0.6rem 0 0', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
+          <summary style={{ cursor: 'pointer' }}>Two things beginners ask (optional)</summary>
+          <p style={{ margin: '0.4rem 0 0' }}><strong>&ldquo;But First Encounter says the fitted &gamma; &asymp; 0.5 reproduces MOND?&rdquo;</strong> It does, and that is not a win. The fit that gives &gamma; &asymp; 0.5 feeds the equation acceleration, which is MOND&apos;s own input, instead of the density the framework names; with that swap the equation becomes MOND&apos;s formula and you get the green line back. That is why the site calls it a reparametrization. The violet line is the equation as written, keyed on density, and it fails. Why matching MOND still counts as <em>Failed</em>: fitting the same curves as an existing theory with a renamed formula adds nothing new. A match would only be news if the equation also predicted something MOND does not and that prediction held. Its two claims of its own (a cap on how much gravity can be boosted, and a switch keyed on density, registered with a knee that grows with rotation speed) failed when tested; a third registered test, an effect of a galaxy&apos;s surroundings, also failed, but the equation itself turned out not to imply it.</p>
+          <p style={{ margin: '0.4rem 0 0' }}>
+          <strong>Green is MOND with nothing adjusted</strong> (stellar M/L 0.5, catalogue distance): misses of 10&ndash;15% on average are expected at this setting (DDO 154, NGC 3198 and NGC 7331 run high by about that much), and most of it is in the centres: DDO 154 is 5&ndash;11% high beyond 2&nbsp;kpc and up to 54% high at its innermost point. On UGC 128 the miss is in shape, not level: green runs about 19% low at 6&ndash;9&nbsp;kpc and 5&ndash;13% high beyond 26&nbsp;kpc (fixed distance and inclination; published fits that float them do better). The slider shows how much M/L moves it.{' '}
+          <strong>&ldquo;So is MOND right?&rdquo;</strong> Green matching these galaxies does not make MOND right everywhere: the simple formula drawn here fails a Solar-System test
+          (the Cassini spacecraft&apos;s tracking; sharper MOND formulas pass it), and MOND has other open problems. Most physicists prefer dark matter; MOND is a minority position that fits galaxy rotation well and struggles elsewhere. The point here is only that the violet curve does not match.
+        </p>
+          <p style={{ margin: '0.4rem 0 0' }}>
+          <strong>About the lines.</strong> The gray line is built from each galaxy&apos;s measured gas and stars (SPARC&apos;s own mass model), at a stellar mass-to-light ratio you can move with the slider above the chart. Two extra lines (an old hand-drawn stand-in and a second violet variant) stay hidden unless you tick them below the chart.
+        </p>
+          </details>
           <div style={{ margin: '0.6rem 0 0.9rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
             <p style={{ margin: '0.4rem 0 0', fontSize: '0.82rem' }}>
               <em>Why should the gray line fall at all?</em> Under ordinary gravity, stars far from a galaxy&apos;s centre should orbit more
@@ -563,7 +569,7 @@ export default function GalaxyPlotter() {
                 the boost in gravity is the same 3.17&times; at every radius, so in speed the curve is the gray line scaled up by &radic;3.17 &asymp; 1.78&times;. It overshoots the inner points and
                 still falls at the edge, where the dots stay flat &mdash; that is the failure. This holds on every galaxy in the menu:
                 with &#x03C1;<sub>crit</sub> = 0.029&middot;V<sub>flat</sub>&sup2;, C<sub>&#x03C1;</sub> stays below 0.01 everywhere on
-                every shipped disc (below 0.004 on SPARC surface densities since 2026-11-17; 0.0004&ndash;0.008 on the toy disc before that, and &ldquo;about 0.001&rdquo; before the 2026-10-26 switch to real SPARC rows), so the violet curve is the floor&apos;s constant boost, never the tanh&apos;s S-shape. In plain terms: on these discs the violet curve is the gray line times 1/&radic;&Omega;<sub>m</sub>, and &gamma; has no effect on it at all. What keeps the knee out of the discs is the calibration A = 0.029 in &#x03C1;<sub>crit</sub> = A&middot;V<sub>flat</sub>&sup2;. That A is about 600&times; larger than its own Jeans formula gives (4.6&times;10&#x207B;&#x2075;; <a href="/parameter-derivations" style={{ color: '#c4b5fd' }}>Parameter Derivations</a>). With the formula&apos;s value, &#x03C1;<sub>crit</sub> &asymp; 0.8 M&#x2609;/pc&sup3; at 130 km/s, disc midplanes sit at about a tenth of the knee, and the curve&apos;s shape would start to matter (added 2026-11-02, graduate-physics simulated-visitor persona; the archive&apos;s own 0.028&middot;V<sup>0.5</sup> knee is drawn by default since 2026-11-14). The tool never
+                every shipped disc (below 0.004 on SPARC surface densities since 2026-11-17; 0.0004&ndash;0.008 on the toy disc before that, and &ldquo;about 0.001&rdquo; before the 2026-10-26 switch to real SPARC rows), so the violet curve is the floor&apos;s constant boost, never the tanh&apos;s S-shape. In plain terms: on these discs the violet curve is the gray line times 1/&radic;&Omega;<sub>m</sub>, and &gamma; has no effect on it at all. What keeps the knee out of the discs is the calibration A = 0.029 in &#x03C1;<sub>crit</sub> = A&middot;V<sub>flat</sub>&sup2;. That A is about 600&times; larger than its own Jeans formula gives (4.6&times;10&#x207B;&#x2075;; <a href="/parameter-derivations" style={{ color: '#c4b5fd' }}>Parameter Derivations</a>). With the formula&apos;s value, &#x03C1;<sub>crit</sub> &asymp; 0.8 M&#x2609;/pc&sup3; at 130 km/s, disc midplanes sit at about a tenth of the knee, and the curve&apos;s shape would start to matter (the archive&apos;s own 0.028&middot;V<sup>0.5</sup> knee is what the chart draws by default). The tool never
                 exercises the curve&apos;s shape on a real galaxy, and that is the actual reason it fails. The <strong style={{ color: '#c4b5fd' }}>light violet
                 dashed line</strong> (off by default; checkbox below) is the same C wired the other way (added on top). Under the units-hybrid setting it does nothing; at the default knee it jumps to about V<sub>flat</sub> in bright centres, where C is near 1 (on this galaxy, at this setting, up to {maxQuadGap.toFixed(0)}&nbsp;km/s above the gray line). The two wirings fail in
                 opposite places; without the floor, the division wiring would run up to {maxRawRatio.toFixed(0)}&times; above the gray line, far off the chart.</li>
@@ -592,11 +598,10 @@ export default function GalaxyPlotter() {
           <div style={{ margin: '0 0 0.9rem', padding: '0.7rem 0.9rem', background: 'rgba(56,189,248,0.08)', border: '1px solid rgba(56,189,248,0.35)', borderRadius: '0.375rem', fontSize: '0.82rem', color: 'var(--color-text-secondary)' }}>
             <strong style={{ color: '#38bdf8' }}>&ldquo;max C = {maxC.toFixed(3)}&rdquo; and &ldquo;the floor at
             &#x03A9;<sub>m</sub>&rdquo; are two different C&apos;s. Measured and corrected 2026-09-18.</strong>{' '}
-            A leading-edge simulated-visitor persona put the two numbers side by side on 2026-09-18 and concluded that the floor
-            (0.315) must bind everywhere, since the computed C never exceeded 0.001 at the knee the chart then drew &mdash; so that the galaxy sector
+            Side by side, the two numbers invite an inference: the floor
+            (0.315) must bind everywhere, since the computed C never exceeded 0.001 at the units-hybrid knee &mdash; so the galaxy sector
             applies the <em>constant</em> 3.17, the tanh does no work, and TEST-09/TEST-10 are algebra rather than
-            data. The persona flagged the inference as unverified and asked for a source check before publishing. It
-            was run, on 123 real SPARC discs rather than this page&apos;s five-galaxy toy, and{' '}
+            data. Checked on 123 real SPARC discs rather than this page&apos;s five-galaxy toy,{' '}
             <strong>the inference does not hold &mdash; because the two numbers describe different functions.</strong>
             <br /><br />
             &bull; <strong>C<sub>&#x03C1;</sub> = tanh(&#x03B3;&middot;ln(1+&#x03C1;/&#x03C1;<sub>crit</sub>))</strong>,
@@ -607,8 +612,7 @@ export default function GalaxyPlotter() {
             &#x03B3; = 2 and 0 of 123 reach &#x03A9;<sub>m</sub>. <strong>At the archive knee this chart now draws by
             default (0.028&middot;V<sub>flat</sub><sup>0.5</sup>) the median is 0.84 at &#x03B3; = 2, and 111 of 123
             discs exceed &#x03A9;<sub>m</sub> somewhere</strong> (57 of 123 at &#x03B3; = 0.489, median 0.29). DDO 154&apos;s
-            0.244 is among the lowest; UGC 6667 is lowest at 0.135. Rerun 2026-11-24 after a graduate simulated-visitor
-            persona noticed the old survey sitting beside the new default (predictions committed before running, 2 of 4
+            0.244 is among the lowest; UGC 6667 is lowest at 0.135. (Predictions committed before running, 2 of 4
             held; both Σ estimators agree;{' '}
             <code>maintainer/scripts/plotter_survey_at_archive_knee.py</code>). The conclusion below does not depend on
             it, because the floor lives on a different function.
@@ -620,7 +624,7 @@ export default function GalaxyPlotter() {
             <strong>0.00%</strong> of the 2,856 radii sit within 1% of the floor. The applied boost spans
             1.05&times;&ndash;3.04&times;, and never reaches the 3.17 ceiling.
             <br /><br />
-            So the two corollaries the persona drew are refuted on the framework&apos;s own data: the predicted
+            So the two corollaries of that inference are refuted on the framework&apos;s own data: the predicted
             f<sub>DM</sub> is <em>not</em> a delta function at 0.685 (one value per disc at its outermost radius, N = 123: median 0.585, s.d. 0.062 &mdash; a different sample from the per-radius C<sub>a</sub> median above, which is why 1 &minus; 0.515 &ne; 0.585; stated 2026-10-10 &mdash; and <em>no</em> galaxy
             within 0.01 of the cap), and TEST-09&apos;s slope is <em>not</em> ceiling-independent &mdash; it moves 0.62
             across B<sub>max</sub> &isin; [2, 100]. <strong>What the sweep did find, and it is adverse:</strong>{' '}
@@ -760,7 +764,7 @@ export default function GalaxyPlotter() {
           UGC 128 / DDO 154; <code style={{ fontSize: '0.76rem' }}>maintainer/scripts/plotter_quadrature_wiring_at_archive_knee.py</code>, 2026-11-30;
           until then this note said it does nothing at every setting).
           That overshoot is the circularity made visible: wherever C approaches 1, the &ldquo;prediction&rdquo; hands back the observed V<sub>flat</sub>,
-          even at radii where the disc is still rising (extended 2026-09-25 after a graduate-physics visitor flagged it). The ledger&apos;s tests use the division wiring, g = g<sub>bar</sub>/C, which
+          even at radii where the disc is still rising. The ledger&apos;s tests use the division wiring, g = g<sub>bar</sub>/C, which
           at the same C fails the <em>other</em> way: about 10&sup3;&times; too much gravity, roughly 30&times; in velocity, far off the
           top of this plot. The solid violet curve now draws the division wiring <em>with</em> the &Omega;<sub>m</sub> floor the
           ledger&apos;s density-law tests used, which caps the over-boost at 3.17&times; in gravity (1.78&times; in speed). Without the
@@ -777,7 +781,7 @@ export default function GalaxyPlotter() {
           dropdown can lift off the Newtonian baseline, for any of them. At the default 0.028&middot;V<sup>0.5</sup> knee the SPARC midplane
           density crosses the knee in the centres of NGC 2403, NGC 3198 and NGC 7331 (x up to 2.6&ndash;3.9 at &Upsilon;<sub>disk</sub> = 0.5), and stays below it on DDO 154 (0.13) and UGC 128 (0.22).
           These x values assume one disc thickness for every galaxy, &rho; = &Sigma;/2h with h = 0.3 kpc (the SPARC fits&apos; convention); x scales as 1/h, so a thinner
-          disc crosses further and a thicker one less (h stated here 2026-11-20, after a researcher simulated-visitor persona recomputed the crossings from this page&apos;s code).
+          disc crosses further and a thicker one less.
           <br /><strong>One more cross-link the plot owes you:</strong> the green MOND reference uses the simple-&nu;
           function of Famaey &amp; Binney (2005) &mdash; not the RAR fit function the &Delta;BIC table on Galaxy Rotation uses (McGaugh&apos;s &nu;); the two are different functions and are not interchangeable toward the Solar System (corrected 2026-10-10; this note previously called the simple function &ldquo;the RAR-preferred choice&rdquo;) &mdash; and <em>also</em> a function TEST-25&apos;s instrument finds Cassini
           excluding (the compander family that contains it at &#x03B3; = &frac12; sits at 13.8&sigma; at its best &#x03B3;, on the calibrated footing; see below). The benchmark drawn here is a function this site refutes in the Solar System;
@@ -832,7 +836,7 @@ export default function GalaxyPlotter() {
           <strong style={{ color: '#f59e0b' }}>Parsimony note:</strong> MOND fits all 175 SPARC galaxies with a <em>single global</em> constant (a&#x2080;) and no per-galaxy input. The default knee here, &#x03C1;<sub>crit</sub> = 0.028&middot;V<sub>flat</sub><sup>0.5</sup>, refits nothing, but it feeds in each galaxy&apos;s measured flat rotation speed, so the predicted curve is partly given its own answer: the defect is <strong>circularity</strong>, not an extra free parameter (see the <Link href="/critical-density#knee-laws-in-use" style={{ color: 'var(--color-accent-blue)' }}>three knee laws</Link>). The other written form, &#x03C1;<sub>crit</sub> = A&middot;V<sub>flat</sub>&sup2;, has a scale A that is itself{' '}
           <a href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Audited-Negative</a>{' '}
           (chain-of-custody failure: stated derivation gives A ≈ 4.6×10⁻⁵, 600× off the claimed 0.029 &mdash; the number outlived its computation). <strong>Is the formula-consistent A ≈ 4.6×10⁻⁵ an untested branch?</strong>{' '}
-          No, not on SPARC (answered 2026-09-23 for a researcher persona who asked). The explorer&apos;s head-to-head fit left A{' '}
+          No, not on SPARC. The explorer&apos;s head-to-head fit left A{' '}
           <em>and</em> &gamma; free in &#x03C1;<sub>crit</sub> = A&middot;V<sub>flat</sub>&sup2; (division wiring
           g<sub>obs</sub> = g<sub>bar</sub>/C, no floor) on 2,438 points in 122 galaxies,
           and still lost to the acceleration-keyed compander by &Delta;BIC +3309 (+2843 with one global &#x03C1;<sub>crit</sub>).
@@ -946,7 +950,6 @@ export default function GalaxyPlotter() {
             B&nbsp;=&nbsp;1/C&nbsp;&#8776;&nbsp;1000 &mdash; a factor ~100 <em>over</em>. <strong>Both branches are
             refuted by the same galaxy, from opposite sides.</strong> Registering a canonical coupling is still
             required for the EFE and cluster sectors; it is not required to conclude that the galaxy sector fails.
-            (Raised independently by two expert simulated-visitor passes, 2026-08-08.)
           </div>
           The light-violet dashed (quadrature) curve and the amber dotted one differ in exactly one ingredient: the coherence factor.
           The stand-in used tanh(<em>radius</em>) with hand-tuned constants; the real curve uses
@@ -1001,7 +1004,7 @@ export default function GalaxyPlotter() {
               <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link> records that A = 0.029 in &#x03C1;<sub>crit</sub> = A&middot;V&sup2;
               does not follow from its own stated formula, which gives
               A &asymp; 4.6&times;10<sup>&minus;5</sup> M<sub>&#x2609;</sub>&nbsp;pc<sup>&minus;3</sup>&nbsp;(km/s)<sup>&minus;2</sup>; at that value the knee sits inside dwarf-disc densities
-              (a visitor&apos;s estimate puts C &asymp; 0.5 near the DDO&nbsp;154 midplane, not a computation this page performs). The chart draws the archive knee and the
+              (a rough estimate, not computed on this page, puts C &asymp; 0.5 near the DDO&nbsp;154 midplane). The chart draws the archive knee and the
               hybrid, not the formula&apos;s A.</li>
             <li>The dashed quadrature law, v&sup2; = v<sub>b</sub>&sup2; + [V<sub>flat</sub>&middot;C<sub>&#x03C1;</sub>]&sup2;, takes the observed
               V<sub>flat</sub> as an input, so even a match would not count as evidence. The solid division curve uses the

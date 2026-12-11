@@ -71,6 +71,14 @@ main {
   padding: 2rem 1.5rem 3rem;
 }
 
+/* Tailwind's preflight strips list markers, so every <ul>/<ol> in page text rendered as run-together lines
+   (visitor 2026-12-11: Why Synchronism's "three lines" read as one paragraph on a phone). Inline listStyle
+   ('none' on breadcrumbs and layout lists) still wins over this. */
+main ul, main ol { padding-left: 1.25rem; }
+main ul { list-style: disc; }
+main ol { list-style: decimal; }
+main ul ul { list-style: circle; }
+
 /* Navbar */
 .navbar {
   max-width: 1200px;

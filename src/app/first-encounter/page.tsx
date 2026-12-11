@@ -6,6 +6,11 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import PathNav from '@/components/PathNav';
 import RelatedConcepts from '@/components/RelatedConcepts';
 
+// The step strings render with white-space: pre-line so blank lines and column-0 newlines break as written. A newline
+// followed by indentation is only a source-line continuation inside the template literal; prose() joins it, so the text
+// wraps normally (phone visitor 2026-12-11: mid-sentence breaks such as "uncorrelated / classical particles").
+const prose = (t: string) => t.replace(/\n[ \t]+/g, ' ');
+
 const steps = [
   {
     title: 'Start with Density',
@@ -19,13 +24,12 @@ Synchronism calls that bubble of neighbours the MRH (Markov Relevancy Horizon; t
   {
     title: 'The Coherence Function',
     content: `Feed that density into: C(ρ) = tanh(γ · ln(ρ/ρ_crit + 1)).
-    The symbol γ (gamma) is a dial for how wide the switch is; the next section is about it, and you can read this one without it. ρ_crit is the reference density where the switch is partway on.
-    What tanh does, in plain words: it is an S-shaped curve, like a dimmer switch — flat at first, then rising,
-    then levelling off near 1. Feed it a small number and it outputs nearly 0; feed it a large number and it outputs nearly 1, with no abrupt jump.
-    What ln does, in plain words: it squashes huge ranges, so 10×, 100× and 1000× the reference density become evenly spaced steps. That lets one dimmer switch cover densities that differ by many factors of ten.
-    Out comes a number between 0 and 1. Zero means sparse and independent — few neighbors, each element acting on its own.
-    One means dense and collective — everything interacting, behavior dominated by the crowd.
-    Why a superconductor, everything marching in step, does not score high: C here depends only on how densely matter is packed, and a metal is no denser once it becomes superconducting. The quantum order that makes it special is something this formula cannot see. That mismatch with the marching-band picture is part of what went wrong.`,
+The symbol γ (gamma) is a dial for how wide the switch is; the next section is about it, and you can read this one without it. ρ_crit is the reference density where the switch is partway on.
+What tanh does, in plain words: it is an S-shaped curve, like a dimmer switch — flat at first, then rising, then levelling off near 1. Feed it a small number and it outputs nearly 0; feed it a large number and it outputs nearly 1, with no abrupt jump.
+What ln does, in plain words: it squashes huge ranges, so 10×, 100× and 1000× the reference density become evenly spaced steps. That lets one dimmer switch cover densities that differ by many factors of ten.
+Out comes a number between 0 and 1. Zero means sparse and independent — few neighbors, each element acting on its own.
+One means dense and collective — everything interacting, behavior dominated by the crowd.
+This formula only sees crowding, not marching: C depends only on how densely matter is packed. So a superconductor, everything in step, scores low, because a metal is no denser once it superconducts. That mismatch is part of what went wrong.`,
     highlight: 'C = 0 (sparse) → C = 1 (collective)',
   },
   {
@@ -37,25 +41,20 @@ Synchronism calls that bubble of neighbours the MRH (Markov Relevancy Horizon; t
 (2) γ = 2, the framework's own choice for galaxies: does slightly worse than MOND (a close call) on real rotation curves.
 (3) γ fitted freely ≈ 0.5: exactly MOND's own formula, so nothing new survives.
 
-MOND is a 40-year-old rival idea: gravity itself gets stronger than Newton predicts in very weak fields, so no dark matter is needed. Section E says more.`,
+MOND is a 40-year-old rival idea: gravity itself gets stronger than Newton predicts in very weak fields, so no dark matter is needed. Section D says more.`,
     more: `"Predicted" means the number was fixed before looking at the data; "fitted" means a knob was turned until the curve matched. A fitted match is not evidence, and here the tuned knob lands on an older, already-known theory.
 
 The backwards sign, in plain words: the formula said galaxies with fewer stars moving together should sit further above the standard galaxy rotation relation, and the real galaxies did the reverse. N_corr also had to be defined differently in every field to make it work.
 
-Two details: the turn never gets narrower than about a factor of 15 in density, at any γ; and γ = 2 does slightly worse than MOND (a close call), once whole galaxies rather than individual data points are counted.`,
+Two details: the turn never gets narrower than about a factor of 15 in density, at any γ; and γ = 2 does slightly worse than MOND (a close call), once whole galaxies rather than individual data points are counted.
+
+When γ was fitted material by material in chemistry, most values landed near 1. They were fitted, not predicted, and nothing in the curve singles out γ ≈ 1.`,
     numbers: `Predicted correlation +0.55, measured −0.55: the same size, opposite sign. The 0.55 is the correlation between the formula's γ and how far each galaxy sits from the standard galaxy rotation relation.`,
     highlight: 'In short: the formula for γ failed. The γ the framework chose does slightly worse than MOND, an older rival theory (a close call). When we tuned γ until it matched galaxies, the equation turned into MOND, so it added nothing new there.',
   },
   {
-    title: 'Where γ ≈ 1',
-    content: `Reparametrization: when γ was fitted material by material in chemistry, most fitted values landed near 1. Nobody knows why. They were fitted, not predicted, so the clustering is an observation about where fits landed, not evidence. Nothing snaps at γ ≈ 1: the curve is smooth there.`,
-    highlight: 'γ ≈ 1: a crossover band where fitted values cluster',
-  },
-  {
     title: 'Scale Up: Galaxies',
-    content: `Apply the same equation to galaxies. Stars in a galaxy are individual uncorrelated
-    classical particles (N_corr = 1, γ = 2: the framework's original guess, which does slightly worse than MOND (a close call), not the fitted γ ≈ 0.5; see the γ status above). The switch-over density is tied to how fast the galaxy spins, with a fitted constant. This is the default on the Galaxy Curve Plotter, the next step. MOND — Modified Newtonian Dynamics, the long-standing rival proposal that gravity itself changes below a threshold acceleration, rather than invoking dark matter — has an acceleration constant a₀. Its value happens to match a combination
-    of the speed of light and the universe's expansion rate. That may be luck; nobody has derived it.`,
+    content: `Apply the same equation to galaxies. Stars in a galaxy are treated as individual, uncorrelated particles (N_corr = 1, so γ = 2). The switch-over density is tied to how fast the galaxy spins, with a fitted constant. This is the default on the Galaxy Curve Plotter, the next step. MOND (see above) has an acceleration constant a₀. Its value happens to match a combination of the speed of light and the universe's expansion rate. That may be luck; nobody has derived it.`,
     numbers: `The archive writes the switch-over density as ρ_crit = 0.028 × V_flat^0.5 (V_flat is the steady top speed of stars far from a galaxy's centre; 0.028 is a calibrated constant: it comes out of a rough estimate whose length scale was fitted, so it is not derived from first principles).`,
     // Visitor 2026-09-27: the dimensional-analysis detail was pitched above the rest of the page;
     // it now sits behind a "For the curious" fold rendered below the section text.
@@ -75,7 +74,7 @@ Two details: the turn never gets narrower than about a factor of 15 in density, 
     from the background. The proposal is that a quantum correlation fades the same way — it is not destroyed,
     it just drops below what the surroundings can tell apart from noise.)
     (See "Two Reframes" for the old tube-TV (CRT) analogy that makes this intuitive.)
-    Status, in one line: an interpretation; it predicts the same as standard quantum mechanics.`,
+Status, in one line: an interpretation; it predicts the same as standard quantum mechanics.`,
     more: `Why "the same as standard quantum mechanics": read as "looking doesn't disturb anything", the idea is contradicted by experiment (the quantum Zeno effect: watching a system very frequently can freeze it in place, Itano et al. 1990). Read as "measuring resets the system", it gives exactly standard quantum mechanics. Read as a literal one-mode-at-a-time scan, it cannot produce the interference fringes single photons show. So the version that survives is standard quantum mechanics described differently.
 
 Is this the same "coherence" as quantum coherence? No. This section borrows the word. The C in the S-curve is a number computed from density alone. It has no temperature in it, so it cannot see a superconductor switch on. The BEC (Bose–Einstein condensate) and superconductor presets in the tools are there because they are famous collective systems, not because C measures their quantum state.`,
@@ -85,7 +84,7 @@ Is this the same "coherence" as quantum coherence? No. This section borrows the 
     title: 'Where It Fails',
     content: `Melting points: 53% error. Superconductor Tc (the temperature below which a material superconducts):
     6.5× wrong (607 K predicted for YBCO, a copper-oxide high-temperature superconductor; 93 K actual).
-    The takeaway: even where an S-curve like C(ρ) can be fitted to data, it does not replace domain-specific physics
+The takeaway: even where an S-curve like C(ρ) can be fitted to data, it does not replace domain-specific physics
     (crystal structure and the details of how atoms are arranged and interact: spin-orbit coupling, many-body effects), and in galaxies, where it was tested hardest, the
     density version loses (see the Galaxy Curve Plotter, next).`,
     highlight: 'Honest about limits',
@@ -143,10 +142,10 @@ export default function FirstEncounter() {
       </div>
 
       <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '2rem' }}>
-        7 short sections, about 10 minutes in all.
+        6 short sections, about 10 minutes in all.
       </p>
 
-      {/* All parts are in the server HTML (crawlers and no-JS readers get A–G); the stepper only
+      {/* All parts are in the server HTML (crawlers and no-JS readers get A–F); the stepper only
           toggles which one is displayed. Without JS, the noscript rule shows every part and hides the
           stepper controls, which would do nothing. */}
       <noscript>
@@ -211,13 +210,13 @@ export default function FirstEncounter() {
 
         <h2>{part.title}</h2>
         <p style={{ color: 'var(--color-text-secondary)', lineHeight: 1.8, whiteSpace: 'pre-line' }}>
-          {part.content}
+          {prose(part.content)}
         </p>
         {'numbers' in part && part.numbers && (
           <details style={{ marginTop: '0.75rem' }}>
             <summary style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', cursor: 'pointer' }}>For physicists: the numbers</summary>
             <span style={{ display: 'block', marginTop: '0.35rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)', lineHeight: 1.7, whiteSpace: 'pre-line' }}>
-              {part.numbers}
+              {prose(part.numbers)}
             </span>
           </details>
         )}
@@ -225,7 +224,7 @@ export default function FirstEncounter() {
           <details style={{ marginTop: '0.75rem' }}>
             <summary style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', cursor: 'pointer' }}>More detail (optional)</summary>
             <span style={{ display: 'block', marginTop: '0.35rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)', lineHeight: 1.7, whiteSpace: 'pre-line' }}>
-              {part.more}
+              {prose(part.more)}
             </span>
           </details>
         )}
@@ -233,7 +232,7 @@ export default function FirstEncounter() {
           <details style={{ marginTop: '0.75rem' }}>
             <summary style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', cursor: 'pointer' }}>For the curious: where a₀ &asymp; cH₀/(2&pi;) comes from</summary>
             <span style={{ display: 'block', marginTop: '0.35rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)', lineHeight: 1.7, whiteSpace: 'pre-line' }}>
-              {part.curious}
+              {prose(part.curious)}
             </span>
           </details>
         )}

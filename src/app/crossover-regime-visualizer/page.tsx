@@ -44,7 +44,7 @@ export default function PhaseBoundaryVisualizer() {
   const activeRegion = regions.find(r => r.id === ({ collective: 'classical', crossover: 'boundary', single: 'quantum' } as const)[gammaBand(gamma).id]) || regions[2];
 
   const svgW = 600;
-  const svgH = 200;
+  const svgH = 160;
   const barY = 60;
   const barH = 40;
 
@@ -56,33 +56,121 @@ export default function PhaseBoundaryVisualizer() {
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap', marginTop: '0.35rem' }}>
         <ValidationBadge status="audited-negative" label={`γ = 2/√N_corr — ${NCORR_FORMULA_BADGE_LABEL}`} />
       </div>
-      <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginTop: '0.25rem' }}>
-        Formerly &ldquo;Phase Boundary Visualizer&rdquo;; the URL carried that name until 2026-10-23, when a technical-writer
-        simulated-visitor persona pointed out that it still asserted the retracted claim in every link. C(&#x03C1;) is analytic everywhere &mdash;
-        a smooth <em>crossover</em>, not a thermodynamic phase transition &mdash; so the regimes below are ranges of
-        &#x03B3;, not phases (full naming note below).
+      {/* 2026-12-11 (technical-writer visitor): one sentence, then the bar and slider; the caveats follow the controls. */}
+      <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.95rem', marginTop: '0.5rem' }}>
+        This animates a refuted formula; watch it be wrong at each stop.
       </p>
-      <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '0.5rem' }}>
+
+      <section className="section content-width" style={{ marginTop: '1.5rem' }}>
+        <div className="card" style={{ marginBottom: '1.5rem' }}>
+          <svg viewBox={`0 0 ${svgW} ${svgH}`} style={{ width: '100%', height: 'auto' }}>
+            {/* Three regions */}
+            <rect x="30" y={barY} width={(0.6 / 2.0) * 540} height={barH} fill="#10b981" opacity="0.3" rx="4" />
+            <rect x={30 + (0.6 / 2.0) * 540} y={barY} width={((1.4 - 0.6) / 2.0) * 540} height={barH} fill="#f59e0b" opacity="0.3" />
+            <rect x={30 + (1.4 / 2.0) * 540} y={barY} width={((2.0 - 1.4) / 2.0) * 540} height={barH} fill="#8b5cf6" opacity="0.3" rx="4" />
+
+            {/* Boundary lines */}
+            <line x1={30 + (0.6 / 2.0) * 540} y1={barY - 5} x2={30 + (0.6 / 2.0) * 540} y2={barY + barH + 5} stroke="#f59e0b" strokeDasharray="3 3" />
+            <line x1={30 + (1.4 / 2.0) * 540} y1={barY - 5} x2={30 + (1.4 / 2.0) * 540} y2={barY + barH + 5} stroke="#f59e0b" strokeDasharray="3 3" />
+
+            {/* N_corr at each band edge (N = 4/γ²). Font sizes raised 2026-12-11: at 390 px the 9–11 unit text rendered ~5–6 px tall. */}
+            <text x={30 + (0.6 / 2.0) * 540} y={barY - 34} textAnchor="middle" fill="#9ca3af" fontSize="14">N&#x2248;11.1</text>
+            <text x={30 + (1.4 / 2.0) * 540} y={barY - 34} textAnchor="middle" fill="#9ca3af" fontSize="14">N&#x2248;2.04</text>
+
+            {/* Labels (short names, so they fit their band at the larger size) */}
+            <text x={30 + (0.3 / 2.0) * 540} y={barY - 10} textAnchor="middle" fill="#10b981" fontSize="17">{GAMMA_BANDS.collective.name.replace(/ band$/, '')}</text>
+            <text x={30 + (1.0 / 2.0) * 540} y={barY - 10} textAnchor="middle" fill="#f59e0b" fontSize="17">{GAMMA_BANDS.crossover.name.replace(/ band$/, '')}</text>
+            <text x={30 + (1.7 / 2.0) * 540} y={barY - 10} textAnchor="middle" fill="#8b5cf6" fontSize="17">{GAMMA_BANDS.single.name.replace(/ band$/, '')}</text>
+
+            {/* Anchored example markers */}
+            <line x1={32} y1={barY + barH + 5} x2={32} y2={barY + barH + 25} stroke="#10b981" strokeWidth="1" />
+            <line x1={30 + (0.85 / 2.0) * 540} y1={barY + barH + 5} x2={30 + (0.85 / 2.0) * 540} y2={barY + barH + 25} stroke="#f59e0b" strokeWidth="1" />
+            <line x1={30 + (0.49 / 2.0) * 540} y1={barY + barH + 5} x2={30 + (0.49 / 2.0) * 540} y2={barY + barH + 25} stroke="#ef4444" strokeWidth="1" />
+            <line x1={30 + (2.0 / 2.0) * 540} y1={barY + barH + 5} x2={30 + (2.0 / 2.0) * 540} y2={barY + barH + 25} stroke="#38bdf8" strokeWidth="1" />
+
+            {/* Current position marker */}
+            <circle
+              cx={30 + (gamma / 2.0) * 540}
+              cy={barY + barH / 2}
+              r="10"
+              fill={activeRegion.color}
+              stroke="#fff"
+              strokeWidth="2"
+            />
+
+            {/* Axis ticks */}
+            {[0, 0.5, 1.0, 1.5, 2.0].map(v => (
+              <g key={v}>
+                <line x1={30 + (v / 2.0) * 540} y1={barY + barH} x2={30 + (v / 2.0) * 540} y2={barY + barH + 5} stroke="#6b7280" />
+                <text x={30 + (v / 2.0) * 540} y={barY + barH + 44} textAnchor="middle" fill="#6b7280" fontSize="14">{v}</text>
+              </g>
+            ))}
+          </svg>
+        </div>
+
+        <p style={{ textAlign: 'center', fontWeight: 600, color: activeRegion.color, margin: '0 0 0.4rem' }}>
+          &#x03B3; = {gamma.toFixed(2)} &middot; N<sub>corr</sub> = {gamma > 0 ? (4 / (gamma * gamma)).toFixed(gamma < 0.2 ? 0 : 1) : '\u221E'}
+        </p>
+        <input
+          type="range" min="0" max="2.0" step="0.01" value={gamma}
+          aria-label="γ (gamma)"
+          onChange={e => setGamma(parseFloat(e.target.value))}
+          style={{ width: '100%', marginBottom: '0.4rem' }}
+        />
+        {/* 2026-12-09: marker labels moved out of the SVG; at 390 px they were 3 px tall and printed over each other. */}
+        <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 0.75rem', fontSize: '0.82rem', color: 'var(--color-text-secondary)', lineHeight: 1.6 }}>
+          <li><span style={{ color: '#10b981' }}>&#x25CF;</span> &#x03B3; &#x2248; 6&times;10<sup>&minus;4</sup>: BEC and superconductor, at the left edge, indistinguishable from 0</li>
+          <li><span style={{ color: '#ef4444' }}>&#x25CF;</span> &#x03B3; = 0.49: the SPARC fit of the acceleration-keyed law, a different variable (the density-keyed fit runs to &#x03B3; &rarr; 0.046)</li>
+          <li><span style={{ color: '#f59e0b' }}>&#x25CF;</span> &#x03B3; &#x2248; 0.85: water and enzymes</li>
+          <li><span style={{ color: '#38bdf8' }}>&#x25CF;</span> &#x03B3; = 2: ideal gas; the registered galaxy value, disfavoured at about 2&sigma;</li>
+        </ul>
+        <p style={{ color: '#f87171', fontSize: '0.82rem', marginBottom: '0.5rem' }}>
+          <strong>What to notice as you drag:</strong> BCS superconductors and BECs land at the far <em>flat</em> (left)
+          end &mdash; yet a BCS superconductor&apos;s real transition is among the sharpest in nature &mdash; while an ideal classical gas, which has no
+          phase transition at all, lands at the early-rise end (&#x03B3; = 2). (An ideal <em>Bose</em> gas does have one, sharp in density at fixed
+          temperature, 0.95 dex wide; no &#x03B3; in this family is that narrow: see{' '}
+          <a href="/coherence-function#what-the-template-forbids" style={{ color: 'var(--color-accent-blue)' }}>What the Template Forbids</a>.) That inversion is the lesson.
+        </p>
+
+        <div className="card card-highlight" style={{ marginBottom: '1.5rem', borderLeft: `3px solid ${activeRegion.color}` }}>
+          <h3 style={{ color: activeRegion.color }}>{activeRegion.label}</h3>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '0.5rem' }}>
+            {activeRegion.physics}
+          </p>
+          <p style={{ color: '#ef4444', fontSize: '0.9rem', fontWeight: 600, marginBottom: '0.5rem', padding: '0.5rem 0.75rem', background: 'rgba(239,68,68,0.08)', borderRadius: '4px' }}>
+            {activeRegion.realityCheck}
+          </p>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem' }}>
+            {activeRegion.systems.map(s => (
+              <span key={s} style={{
+                background: 'rgba(255,255,255,0.05)',
+                border: `1px solid ${activeRegion.color}`,
+                borderRadius: '12px',
+                padding: '0.15rem 0.5rem',
+                fontSize: '0.8rem',
+                color: activeRegion.color,
+              }}>
+                {s}
+              </span>
+            ))}
+          </div>
+        </div>
+
+        <h2>What the bar is, and why the formula is wrong</h2>
+        <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '0.5rem' }}>
         <strong>What is plotted:</strong> not a curve. The bar is a &#x03B3; axis from 0 to 2 (the largest value the rule can give, at N<sub>corr</sub> = 1), split into three bands by the archive&apos;s rule
         &#x03B3; = 2/&radic;N<sub>corr</sub> (N<sub>corr</sub> is the number of correlated parts). &#x03B3; is the setting in
         C(&#x03C1;) = tanh(&#x03B3;&middot;ln(&#x03C1;/&#x03C1;<sub>crit</sub> + 1)), the framework&apos;s proposed measure of how
         collectively a system behaves (0 to 1) as a function of its density &#x03C1; (see{' '}
         <Link href="/equation-walkthrough" style={{ color: 'var(--color-accent-blue)' }}>Equation Anatomy</Link>). To see the C(&#x03C1;) curve itself, use the{' '}
-        <Link href="/coherence-explorer" style={{ color: 'var(--color-accent-blue)' }}>Coherence Explorer</Link>.{' '}
-        <strong>How to use it:</strong> one slider, labelled &#x03B3; (it sets how wide the S-curve&apos;s rise is, down to a floor; it was first proposed as a sharpness, and no value makes the curve sharp), runs from 0 to 2 in steps
-        of 0.01 and starts at 1.0. Drag it and the marker moves across three &#x03B3; ranges (below 0.6, 0.6&ndash;1.4, above
-        1.4); the card under the bar describes the range you are in and says where the formula gets real physics backwards.
-      </p>
-
-      <section className="section content-width" style={{ marginTop: '1.5rem' }}>
+        <Link href="/coherence-explorer" style={{ color: 'var(--color-accent-blue)' }}>Coherence Explorer</Link>.
+        </p>
         <div style={{ background: 'rgba(239,68,68,0.08)', border: '1px solid rgba(239,68,68,0.35)', borderRadius: '0.375rem', padding: '0.75rem 1rem', marginBottom: '1rem', fontSize: '0.95rem', color: 'var(--color-text-secondary)' }}>
           <strong style={{ color: '#ef4444' }}>This tool animates a refuted relation — on purpose.</strong>{' '}
-          The &#x03B3; = 2/&#x221A;N<sub>corr</sub> map you are about to drag is audited-negative: it
+          The &#x03B3; = 2/&#x221A;N<sub>corr</sub> map on the slider is audited-negative: it
           predicts the <em>opposite</em> of real condensed-matter behavior. The lesson is the inversion
           itself. As you move the slider, each regime card carries a <strong>reality check</strong> line —
           your task is to catch the formula being wrong at every stop, not to learn its placements.
-          (Reframed 2026-07-23: an earlier version presented the map first and the inversion as a caveat;
-          reviewers kept reporting that the animation out-taught the caveat.)
         </div>
         <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
           <strong style={{ color: 'var(--color-accent-blue)' }}>What this tool is for:</strong> drag
@@ -92,7 +180,7 @@ export default function PhaseBoundaryVisualizer() {
           the formula files them at the flat end. Superfluid helium-4, by contrast, has a famously broad critical region, so &ldquo;collective&rdquo; is not what orders transition width either; the number of particles per coherence volume is).
         </p>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
-          <strong>One more thing to know before reading the map:</strong> the N<sub>corr</sub> values
+          <strong>One more thing to know about the map:</strong> the N<sub>corr</sub> values
           driving every placement (10&#x2077; for BCS; for galaxies, 17 is the value implied by the fitted &#x03B3; &asymp; 0.49 and 1 is the framework&apos;s registered value, &#x03B3; = 2, disfavoured at about 2&sigma;; &#x2026;) are <em>asserted, not
           counted</em> &mdash; no independent counting procedure exists on any of the 17 scales (the{' '}
           <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>derivations page</Link>{' '}
@@ -105,9 +193,10 @@ export default function PhaseBoundaryVisualizer() {
           N<sub>corr</sub> values are asserted, not counted).
         </p>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
-          <strong>Naming note:</strong> despite the historical name, C(&#x03C1;) is a smooth compander
-          (&#x03BC;-law/Hill/logistic family) with no critical point &mdash; &ldquo;boundary&rdquo; on this
-          page means a regime boundary along the &#x03B3; axis, not a phase transition.
+          <strong>Naming note:</strong> this page was formerly the &ldquo;Phase Boundary Visualizer&rdquo; (the old URL redirects here).
+          C(&#x03C1;) is analytic everywhere: a smooth compander (&#x03BC;-law/Hill/logistic family) with no critical point, so it
+          describes a smooth <em>crossover</em>, not a thermodynamic phase transition. The regimes on this page are ranges of
+          &#x03B3;, not phases, and &ldquo;boundary&rdquo; means a regime boundary along the &#x03B3; axis.
         </p>
         <div style={{ background: 'rgba(239, 68, 68, 0.06)', border: '1px solid rgba(239, 68, 68, 0.2)', borderRadius: '0.375rem', padding: '0.6rem 0.9rem', fontSize: '0.85rem', color: 'var(--color-text-muted)', marginBottom: '1rem' }}>
           <strong style={{ color: '#ef4444' }}>What γ actually classifies:</strong>{' '}
@@ -157,75 +246,6 @@ export default function PhaseBoundaryVisualizer() {
           
         </div>
 
-        <div className="card" style={{ marginBottom: '1.5rem' }}>
-          <svg viewBox={`0 0 ${svgW} ${svgH}`} style={{ width: '100%', height: 'auto' }}>
-            {/* Three regions */}
-            <rect x="30" y={barY} width={(0.6 / 2.0) * 540} height={barH} fill="#10b981" opacity="0.3" rx="4" />
-            <rect x={30 + (0.6 / 2.0) * 540} y={barY} width={((1.4 - 0.6) / 2.0) * 540} height={barH} fill="#f59e0b" opacity="0.3" />
-            <rect x={30 + (1.4 / 2.0) * 540} y={barY} width={((2.0 - 1.4) / 2.0) * 540} height={barH} fill="#8b5cf6" opacity="0.3" rx="4" />
-
-            {/* Boundary lines */}
-            <line x1={30 + (0.6 / 2.0) * 540} y1={barY - 5} x2={30 + (0.6 / 2.0) * 540} y2={barY + barH + 5} stroke="#f59e0b" strokeDasharray="3 3" />
-            <line x1={30 + (1.4 / 2.0) * 540} y1={barY - 5} x2={30 + (1.4 / 2.0) * 540} y2={barY + barH + 5} stroke="#f59e0b" strokeDasharray="3 3" />
-
-            {/* N_corr at each band edge (N = 4/γ²) */}
-            <text x={30 + (0.6 / 2.0) * 540} y={barY - 26} textAnchor="middle" fill="#9ca3af" fontSize="9">N&#x2248;11.1</text>
-            <text x={30 + (1.4 / 2.0) * 540} y={barY - 26} textAnchor="middle" fill="#9ca3af" fontSize="9">N&#x2248;2.04</text>
-
-            {/* Labels */}
-            <text x={30 + (0.3 / 2.0) * 540} y={barY - 10} textAnchor="middle" fill="#10b981" fontSize="11">{GAMMA_BANDS.collective.name}</text>
-            <text x={30 + (1.0 / 2.0) * 540} y={barY - 10} textAnchor="middle" fill="#f59e0b" fontSize="11">{GAMMA_BANDS.crossover.name}</text>
-            <text x={30 + (1.7 / 2.0) * 540} y={barY - 10} textAnchor="middle" fill="#8b5cf6" fontSize="11">{GAMMA_BANDS.single.name}</text>
-
-            {/* Anchored example markers */}
-            <line x1={32} y1={barY + barH + 5} x2={32} y2={barY + barH + 25} stroke="#10b981" strokeWidth="1" />
-            <line x1={30 + (0.85 / 2.0) * 540} y1={barY + barH + 5} x2={30 + (0.85 / 2.0) * 540} y2={barY + barH + 25} stroke="#f59e0b" strokeWidth="1" />
-            <line x1={30 + (0.49 / 2.0) * 540} y1={barY + barH + 5} x2={30 + (0.49 / 2.0) * 540} y2={barY + barH + 25} stroke="#ef4444" strokeWidth="1" />
-            <line x1={30 + (2.0 / 2.0) * 540} y1={barY + barH + 5} x2={30 + (2.0 / 2.0) * 540} y2={barY + barH + 25} stroke="#38bdf8" strokeWidth="1" />
-
-            {/* Current position marker */}
-            <circle
-              cx={30 + (gamma / 2.0) * 540}
-              cy={barY + barH / 2}
-              r="10"
-              fill={activeRegion.color}
-              stroke="#fff"
-              strokeWidth="2"
-            />
-
-            {/* Axis ticks */}
-            {[0, 0.5, 1.0, 1.5, 2.0].map(v => (
-              <g key={v}>
-                <line x1={30 + (v / 2.0) * 540} y1={barY + barH} x2={30 + (v / 2.0) * 540} y2={barY + barH + 5} stroke="#6b7280" />
-                <text x={30 + (v / 2.0) * 540} y={barY + barH + 16} textAnchor="middle" fill="#6b7280" fontSize="9">{v}</text>
-              </g>
-            ))}
-          </svg>
-        </div>
-
-        <p style={{ textAlign: 'center', fontWeight: 600, color: activeRegion.color, margin: '0 0 0.4rem' }}>
-          &#x03B3; = {gamma.toFixed(2)} &middot; N<sub>corr</sub> = {gamma > 0 ? (4 / (gamma * gamma)).toFixed(gamma < 0.2 ? 0 : 1) : '\u221E'}
-        </p>
-        <input
-          type="range" min="0" max="2.0" step="0.01" value={gamma}
-          aria-label="γ (gamma)"
-          onChange={e => setGamma(parseFloat(e.target.value))}
-          style={{ width: '100%', marginBottom: '0.4rem' }}
-        />
-        {/* 2026-12-09: marker labels moved out of the SVG; at 390 px they were 3 px tall and printed over each other. */}
-        <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 0.75rem', fontSize: '0.82rem', color: 'var(--color-text-secondary)', lineHeight: 1.6 }}>
-          <li><span style={{ color: '#10b981' }}>&#x25CF;</span> &#x03B3; &#x2248; 6&times;10<sup>&minus;4</sup>: BEC and superconductor, at the left edge, indistinguishable from 0</li>
-          <li><span style={{ color: '#ef4444' }}>&#x25CF;</span> &#x03B3; = 0.49: the SPARC fit of the acceleration-keyed law, a different variable (the density-keyed fit runs to &#x03B3; &rarr; 0.046)</li>
-          <li><span style={{ color: '#f59e0b' }}>&#x25CF;</span> &#x03B3; &#x2248; 0.85: water and enzymes</li>
-          <li><span style={{ color: '#38bdf8' }}>&#x25CF;</span> &#x03B3; = 2: ideal gas; the registered galaxy value, disfavoured at about 2&sigma;</li>
-        </ul>
-        <p style={{ color: '#f87171', fontSize: '0.82rem', marginBottom: '0.5rem' }}>
-          <strong>What to notice as you drag:</strong> BCS superconductors and BECs land at the far <em>flat</em> (left)
-          end &mdash; yet a BCS superconductor&apos;s real transition is among the sharpest in nature &mdash; while an ideal classical gas, which has no
-          phase transition at all, lands at the early-rise end (&#x03B3; = 2). (An ideal <em>Bose</em> gas does have one, sharp in density at fixed
-          temperature, 0.95 dex wide; no &#x03B3; in this family is that narrow: see{' '}
-          <a href="/coherence-function#what-the-template-forbids" style={{ color: 'var(--color-accent-blue)' }}>What the Template Forbids</a>.) That inversion is the lesson.
-        </p>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.82rem', marginBottom: '1.5rem' }}>
           <strong>Band edges in N<sub>corr</sub>:</strong> inverting &#x03B3; = 2/&#x221A;N<sub>corr</sub> gives
           N<sub>corr</sub> = 4/&#x03B3;&sup2;, so &#x03B3; = 1.4 &#x21D4; N<sub>corr</sub> &#x2248; 2.04 and
@@ -236,37 +256,13 @@ export default function PhaseBoundaryVisualizer() {
           placement near &#x03B3; &#x2248; 0.85 implies N<sub>corr</sub> &#x2248; 5.5, a different estimate.
         </p>
 
-        <div className="card card-highlight" style={{ marginBottom: '1.5rem', borderLeft: `3px solid ${activeRegion.color}` }}>
-          <h3 style={{ color: activeRegion.color }}>{activeRegion.label}</h3>
-          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '0.5rem' }}>
-            {activeRegion.physics}
-          </p>
-          <p style={{ color: '#ef4444', fontSize: '0.9rem', fontWeight: 600, marginBottom: '0.5rem', padding: '0.5rem 0.75rem', background: 'rgba(239,68,68,0.08)', borderRadius: '4px' }}>
-            {activeRegion.realityCheck}
-          </p>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem' }}>
-            {activeRegion.systems.map(s => (
-              <span key={s} style={{
-                background: 'rgba(255,255,255,0.05)',
-                border: `1px solid ${activeRegion.color}`,
-                borderRadius: '12px',
-                padding: '0.15rem 0.5rem',
-                fontSize: '0.8rem',
-                color: activeRegion.color,
-              }}>
-                {s}
-              </span>
-            ))}
-          </div>
-        </div>
-
         <div style={{ marginBottom: '1.5rem', padding: '0.75rem 1rem', background: 'rgba(245,158,11,0.07)', borderRadius: '6px', borderLeft: '3px solid #f59e0b' }}>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', margin: 0 }}>
             <strong>⚠ N<sub>corr</sub>-method caveat (important):</strong> Under the framework&apos;s original galaxy assignment (&#x03B3; = 2, now disfavoured; see below), ideal gases and galaxies both mapped to &#x03B3; = 2.0 (N<sub>corr</sub> = 1), despite completely different microphysics.
             This is not a universality result &mdash; it is an artifact of how N<sub>corr</sub> is counted: both systems were assigned &ldquo;1 correlated particle&rdquo; under that counting convention.
             When two physically unrelated systems produce the same &#x03B3;, &#x03B3; is classifying the <em>counting method</em>, not the system.
             Until a scale-invariant N<sub>corr</sub> recipe is established, every cross-scale &#x03B3; comparison is method-dependent.
-            BCS superconductor placement uses N<sub>corr</sub> = 10<sup>7</sup> (&#x03B3; = 2/&#x221A;10<sup>7</sup> &#x2248; 6&#xD7;10<sup>&#x2212;4</sup>, matching the &#x03B3; Calculator preset); physical Cooper-pair volumes contain ~10<sup>6</sup>–10<sup>9</sup> pairs depending on material.
+            BCS superconductor placement uses N<sub>corr</sub> = 10<sup>7</sup> (&#x03B3; = 2/&#x221A;10<sup>7</sup> &#x2248; 6&#xD7;10<sup>&#x2212;4</sup>, matching the &#x03B3; Calculator preset); physical counts run from about 10<sup>3</sup> to 10<sup>12</sup>, depending on the counting convention and the metal.
             <strong>Galaxy placement (2026-06-11):</strong> the asserted &#x03B3; = 2 (N<sub>corr</sub> = 1) is {GAMMA2_VERDICT_SHORT} on the SPARC RAR ensemble; the free fit gives &#x03B3; &#x2248; 0.49 &#x2192; N<sub>corr</sub> &#x2248; 17, contradicting the independent-stars premise. Both markers are shown so the verdict is visible, not hidden.
             <strong> Which law:</strong> the +184 (Υ frozen at 0.5; +46 by point and +2.7 by galaxy with each law&apos;s own Υ) and the 0.49 both come from the formula keyed on
             <em> acceleration</em> (MOND&apos;s variable), while this axis is the density-keyed law&apos;s &#x03B3; = 2/&radic;N<sub>corr</sub>.
@@ -279,7 +275,7 @@ export default function PhaseBoundaryVisualizer() {
         <h2>The Three Regimes</h2>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginBottom: '0.75rem' }}>
           Summary index only &mdash; move the slider above to read each regime&apos;s full physics in the
-          highlight card (duplicated text removed 2026-07-17).
+          highlight card.
         </p>
         
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>

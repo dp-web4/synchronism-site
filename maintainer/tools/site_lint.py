@@ -1143,6 +1143,44 @@ def persona_ratchet(files):
     return over
 
 
+CREDIT_RE = re.compile(
+    r"\b(a|an|the|two|three)\s+(researcher|graduate[- ]physics|graduate[- ]student|grad[- ]student|technical[- ]writer|physicist|enthusiast)"
+    r"\s+(reader|visitor|reviewer)s?\b", re.IGNORECASE)
+OUTSIDE_RE = re.compile(r"\b(an?|by|from)\s+(outside|external)\s+(reader|reviewer|referee|expert)s?\b", re.IGNORECASE)
+
+
+def reader_credit_check(files):
+    """Added 2026-12-11. The persona ratchet (above) counts the word "persona", so credits drifted to "a researcher reader",
+    which a real researcher reads as outside human review (visitor Pass 4, 2026-12-11: 7 such credits on 4 pages, on a site
+    whose hero says no outside physicist has reviewed it). Key Claims even said "Caught by an outside reader" for a
+    simulated pass (maintainer log 2026-08-05). Rendered text only (comments skipped). A credit passes only if
+    "simulated" or "AI" sits within 40 characters before it; an outside/external phrase passes only if negated
+    ("not an outside expert", "No record of an outside physicist") or names a real person (LV)."""
+    bad = 0
+    for p in files:
+        if "changelog" in str(p):
+            continue
+        text = p.read_text(encoding="utf-8")
+        text = re.sub(r"\{/\*.*?\*/\}", lambda m: " " * len(m.group(0)), text, flags=re.DOTALL)
+        text = re.sub(r"/\*.*?\*/", lambda m: " " * len(m.group(0)), text, flags=re.DOTALL)
+        for ln_no, ln in enumerate(text.split("\n"), 1):
+            if ln.lstrip().startswith("//"):
+                continue
+            for m in CREDIT_RE.finditer(ln):
+                if re.search(r"simulated|\bAI\b|(&ldquo;|\u201c|\\u201C)$", ln[max(0, m.start() - 40):m.start()]):
+                    continue
+                print(f"{p.relative_to(ROOT.parent)}:{ln_no}: reader credit {m.group(0)!r}\n    -> simulated personas read as outside review; state the fact, put the credit in /changelog")
+                bad += 1
+            for m in OUTSIDE_RE.finditer(ln):
+                pre = ln[max(0, m.start() - 60):m.start()]
+                if re.search(r"\b(not|no|none|never|without)\b|\b(to|for)\s*$", pre, re.IGNORECASE) or ln[m.end():m.end() + 6].startswith(", LV"):
+                    continue
+                print(f"{p.relative_to(ROOT.parent)}:{ln_no}: outside-review claim {m.group(0)!r}\n    -> only for a named human; simulated passes are AI")
+                bad += 1
+    print(f"reader credits: {bad} rendered")
+    return bad
+
+
 def main():
     hits = 0
     files = sorted(p for p in ROOT.rglob("*") if p.suffix in (".ts", ".tsx"))
@@ -1196,6 +1234,7 @@ def main():
                     print(f"{path.relative_to(ROOT.parent)}:{lineno}: entity not decoded by JSX: {m.group(0)!r}\n    -> use the character or a numeric &#x....; reference")
                     hits += 1
     hits += persona_ratchet(files)
+    hits += reader_credit_check(files)
     print(f"\n{hits} live retired phrase(s) across {len(files)} files, {len(RETIRED) + len(REQUIRES)} rules.")
     return 1 if hits else 0
 

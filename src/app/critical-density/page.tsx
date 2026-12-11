@@ -102,7 +102,7 @@ export default function CriticalDensity() {
             <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>parameter derivations</Link>{' '}
             has marked <strong>audited-negative</strong> since 2026-06-07, and 635&times; smaller than the 0.029
             used in every galaxy computation on this site. This page was a fossil contradicting its own linked
-            prerequisite; it was caught by an outside reader recomputing the integral, not by the badge system.
+            prerequisite; it was caught by a simulated-reader pass (an AI, not an outside reviewer) recomputing the integral, not by the badge system.
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', margin: 0 }}>
             <strong>What the 644&times; actually is (2026-08-05, revised same day).</strong> The archive bridges

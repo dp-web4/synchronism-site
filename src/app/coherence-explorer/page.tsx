@@ -77,12 +77,10 @@ export default function CoherenceExplorer() {
       <h1>Coherence Explorer</h1>
       <p style={{ color: 'var(--color-text-secondary)', marginTop: '0.5rem', maxWidth: '60ch' }}>
         <strong>What this toy is for:</strong> seeing the S-curve and what &#x03B3; does to it. It models no real material, and the
-        density axis has no units. <strong>Try this:</strong> drag &#x03B3; from 2 (the framework&apos;s original guess) down to 0.5 and watch
+        density axis has no units. <strong>Try this:</strong> tap &#x03B3; = 2 (the framework&apos;s original guess), then drag &#x03B3; down to 0.5 and watch
         the S slide to the right and widen a little.
       </p>
 
-      {/* Badge moved below the intro 2026-11-21 (casual visitor: jargon before touching anything); label in plain words */}
-      <ValidationBadge status="reparametrization" label="At one dial setting (γ = ½) this curve is a formula physics already had (MOND's, when fed acceleration; and, in the dark-energy sector, standard cosmology's Λ, the cosmological constant), so it is not new" />
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         <div className="card ce-chart-card" style={{ marginBottom: '1.5rem' }}>
           <svg className="ce-chart" viewBox={`0 0 ${svgW} ${svgH}`} style={{ width: '100%', height: 'auto', display: 'block' }}>
@@ -139,18 +137,7 @@ export default function CoherenceExplorer() {
           </p>
         </div>
 
-        <p style={{ marginBottom: '1rem' }}>
-          Adjust &#x03B3; and &#x03C1;<sub>crit</sub> to see how the coherence function
-          C(&#x03C1;) = tanh(&#x03B3; &middot; ln(&#x03C1;/&#x03C1;<sub>crit</sub> + 1)) responds.
-          The dashed amber line marks C = 0.50; the dotted knee marker (&#x03C1; = &#x03C1;<sub>crit</sub>) is <em>not</em> where C = 0.5 &mdash; the curve&apos;s value there depends on &#x03B3; (the caption under the chart shows it).
-        </p>
-
-        {/* Orientation line above the sliders (visitor 2026-09-23: beginners met the γ default with no frame). */}
-        <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '1rem' }}>
-          &#x03B3; is a shape dial, and no setting here is one the framework predicts. The buttons are values the site discusses; what each
-          was fitted to is in the note below the sliders. All the &#x03B3; values in use: <Link href="/glossary#which-c-which-gamma" style={{ color: 'var(--color-accent-blue)' }}>Which C? Which &#x03B3;?</Link>
-        </p>
-
+        {/* Controls sit directly under the chart (phone visitor 2026-12-11: the γ slider was ~640 px below the curve). */}
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1rem', marginBottom: '1.5rem' }}>
           <div className="card">
             <label style={{ display: 'block', marginBottom: '0.5rem', fontSize: '0.9rem' }}>
@@ -178,75 +165,7 @@ export default function CoherenceExplorer() {
             {(() => { const sel = PRESET_CAPTIONS.find(p => Math.abs(gamma - p.g) < 0.005); return sel ? (
               <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.75rem', marginTop: '0.3rem' }}>{sel.plain}</p>
             ) : null; })()}
-            <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.75rem', marginTop: '0.3rem' }}>
-              <strong>Why two galaxy buttons?</strong> 0.05 is what you get when this density curve is fitted to galaxies, and it lost.
-              0.49 is the fit when the same curve is fed acceleration instead of density, and then it is MOND&apos;s curve.
-            </p>
-            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.72rem', marginTop: '0.3rem' }}>
-              Presets are values of &#x03B3; the site discusses, not physical systems: the density axis has no units, so no
-              preset puts you &ldquo;at&rdquo; a galaxy, a metal, or a brain. For named systems via N<sub>corr</sub>, use the{' '}
-              <Link href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Calculator</Link>.
-            </p>
             <p style={{ color: regimeColor, fontSize: '0.8rem', marginTop: '0.25rem' }}>{regime}</p>
-            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginTop: '0.15rem' }}>
-              Higher &#x03B3; = the rise starts earlier (at lower density) and narrows a little: the 10&ndash;90% width goes from 1.93 dex at &#x03B3; = 0.49 to 1.33 dex at &#x03B3; = 2 and 1.20 dex at &#x03B3; = 10, approaching 1.17 dex as &#x03B3; grows without bound, so no setting makes it abrupt. Lower &#x03B3; = a slower fade spread over more factors of ten. (The framework also wrote &#x03B3; = 2/&#x221A;N<sub>corr</sub>, which would make <em>more</em> correlated systems <em>gentler</em>. That runs backwards against real condensed-matter physics and is audited-negative; see the <a href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Calculator</a>. Treat &#x03B3; here as a shape dial only.)
-            </p>
-            <details style={{ marginTop: '0.4rem' }}>
-            <summary style={{ cursor: 'pointer', fontSize: '0.78rem', color: 'var(--color-text-secondary)' }}>For physicists: which &#x03B3; belongs to which curve (the button values, their fits, and why they fail)</summary>
-            {/* Moved here from the live readouts 2026-12-10 (phone visitor: verdict jargon in the line a beginner watches while sliding). */}
-            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginTop: '0.15rem', marginBottom: 0 }}>The preset buttons in full:</p>
-            <ul style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', margin: '0.15rem 0 0', paddingLeft: '1.1rem' }}>
-              {PRESET_CAPTIONS.map(p => <li key={p.g}>{p.label}</li>)}
-            </ul>
-            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginTop: '0.35rem' }}>
-              The band name under the slider ({gammaBandLabel(gamma)} at this &#x03B3;) is a label from the audited-negative
-              N<sub>corr</sub> map, &#x03B3; = 2/&#x221A;N<sub>corr</sub>, whose sign is inverted. In the collective band that map
-              says many-body, yet C is lower there: the formula&apos;s sign inversion (see the sign-inversion caveat under
-              &ldquo;What the curve means&rdquo;).
-            </p>
-            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginTop: '0.15rem' }}>
-              The 0.49 button is the value SPARC galaxy data prefer when the <em>acceleration-keyed</em> version
-              is fit freely (0.489). The <em>density-keyed</em> version &mdash; the one this tool&apos;s &#x03C1;/&#x03C1;<sub>crit</sub> axis
-              draws &mdash; fit freely to SPARC runs to &#x03B3; = 0.046 instead: the fit keeps only a weak density response (boost &prop; &#x03C1;<sup>&minus;0.10</sup>, with its knee fitted at 4.4&times;10<sup>&minus;6</sup> M<sub>&#x2609;</sub>/pc&sup3;, below every disc; it beats a constant boost by &Delta;BIC +945, so the fit&apos;s response is weak, not off; that response is g<sub>bar</sub>&apos;s, not density&apos;s: at fixed g<sub>bar</sub>, local density adds nothing (partial slope +0.003, 95% CI &minus;0.022 to +0.027), and a model that never sees &#x03C1; reproduces the data&apos;s density slope to 0.2%, explorer 2026-11-04)
-              (see <Link href="/core-idea#density-fit" style={{ color: 'var(--color-accent-blue)' }}>Core Idea</Link>).
-              &#x03B3; = 2 was the framework&apos;s original galaxy guess &mdash; refuted (drag the slider up to see it).
-              <strong style={{ color: '#f87171' }}> The 0.49 value is dead on two fronts, not one:</strong>{' '}
-              &#x03B3; &#x2248; 0.49 reproduces MOND on SPARC <em>and</em> fails the Cassini Solar-System bound. Desmond, Hees &amp;
-              Famaey 2024 (MNRAS 530, 1781) exclude MOND&apos;s simple &#x03BC; at 8.7&#x03C3; fiducial (1.9&#x03C3; with M/L freedom and bulge
-              galaxies removed). They tested MOND&apos;s functions, not this compander: the simple &#x03BC; is this curve at &#x03B3; = &frac12; exactly,
-              with a<sub>0</sub>&prime; rescaled, and 0.49 sits inside SPARC&apos;s error (&plusmn;0.11) of &frac12;, so the transfer to 0.49 is this site&apos;s, not
-              theirs (TEST-25 on <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1</Link>). This site&apos;s own run on the compander, calibrated against both published
-              analyses (2026-11-28), gives 11&ndash;14&#x03C3; with bulges kept, and 7&#x03C3; at &#x03B3; = 2 and 5.5&#x03C3; at &#x03B3; = 3 with bulges removed and M/L free.
-              The family has a sharpness ceiling (&mu; = tanh as &#x03B3; &rarr; &infin;, still 2.2&#x03C3;), which MOND&apos;s sharper members do not share.
-              (Until 2026-11-30 this said 14.5&ndash;19.3&#x03C3; with M/L pinned, and that passing needs a disc M/L more than twice stellar values; both came from an
-              older likelihood without distance or inclination nuisances.)
-              At the &#x03B3; galaxies prefer the bound fails; and once a<sub>0</sub> is taken from SPARC at each &#x03B3;, no &#x03B3; up to 3 passes Cassini (an earlier scan with a<sub>0</sub> held fixed had &#x03B3; &#x2273; 1.5 passing; corrected 2026-11-06). And the S-shape you see is a property of the log axis: with the density-keyed
-              knee at &#x03C1;<sub>crit</sub> = 0.029&middot;V&sup2; (the units hybrid, not the archive&apos;s 0.028&middot;V<sup>0.5</sup>, at which the median is 0.0975 and 45 of 122 galaxies have points above the knee; explorer 2026-11-13), SPARC samples x = &#x03C1;/&#x03C1;<sub>crit</sub> at a median of ~7&times;10<sup>&minus;5</sup>,
-              where C = &#x03B3;x to 1.8% at worst (0.22&times; the data&apos;s precision on C) &mdash; a straight line. This tool
-              cannot show that regime: its log axis stops at x = 10<sup>&minus;3</sup> and on the linear axis x &lt; 10<sup>&minus;3</sup> is 1/20,000 of the width, so
-              read the straight-line statement from the numbers, not the chart (explorer measurement 2026-09-03). The free density fit puts the knee elsewhere: at 4.4&times;10<sup>&minus;6</sup> M<sub>&#x2609;</sub>/pc&sup3;, below every disc, so its discs sit at x ~ 10&sup3;&ndash;10&#x2075; in the log regime, not the linear one, where C runs about 0.31&ndash;0.49 and &#x03B3; and &#x03C1;<sub>c</sub> are separately identified. (The page opened at &#x03B3; = 0.49 until 2026-11-16; it now opens at a display value of 1.)
-            </p>
-            <p style={{ color: '#fbbf24', fontSize: '0.75rem', marginTop: '0.35rem', borderLeft: '2px solid rgba(245,158,11,0.6)', paddingLeft: '0.5rem' }}>
-              <strong>Two models, one curve.</strong> &ldquo;&#x03B3; &#x2248; 0.49 fits SPARC and fails
-              Cassini&rdquo; is a fact about the <em>acceleration-keyed</em> branch, x = g<sub>obs</sub>/a<sub>0</sub>&prime;
-              (the compander used as an implicit interpolating function and solved for g<sub>obs</sub>; see{' '}
-              <Link href="/galaxy-rotation" style={{ color: '#fbbf24' }}>Galaxy Rotation</Link>).
-              &ldquo;SPARC sits at x ~ 7&times;10<sup>&minus;5</sup> where C = &#x03B3;x&rdquo; is a fact about the units-hybrid knee of the{' '}
-              <em>density-keyed</em> branch, x = &#x03C1;/&#x03C1;<sub>crit</sub>. The slider draws one curve; the site&apos;s
-              galaxy numbers come from two different arguments of it, and no single model both fits the RAR and is linear
-              over all of SPARC. The two are compared head-to-head on{' '}
-              <Link href="/coherence-function" style={{ color: 'var(--color-accent-blue)' }}>The Coherence Function</Link>{' '}
-              (density-keyed loses at &#x0394;BIC +2843).
-            </p>
-            
-            <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.75rem', marginTop: '0.35rem', borderLeft: '2px solid rgba(139,92,246,0.6)', paddingLeft: '0.5rem' }}>
-              <strong style={{ color: '#a78bfa' }}>What &#x03B3; = &frac12; shows:
-              MOND.</strong> Set &#x03B3; = 1/2 exactly and the compander collapses algebraically to
-              C(x) = x/(x+2) = &#x03BC;<sub>simple</sub>(x/2) &mdash; MOND&apos;s simple interpolating function,
-              the factor of 2 absorbed by the fitted &#x03C1;<sub>crit</sub>. SPARC&apos;s fits (0.489 &plusmn; 0.11 with M/L frozen; centres 0.58&ndash;0.62 when M/L, distance and inclination are refit per galaxy, 95% ranges about 0.43&ndash;0.95) are consistent with that
-              point, and equally with McGaugh&apos;s empirical galaxy formula, which this template matches at &#x03B3; &#x2248; 0.595 (explorer 2026-11-15). So the fitted curve is a known MOND-family function, not an alternative to one.
-            </p>
-            </details>
             {gamma > 1.5 && (
               <p style={{ color: 'var(--color-accent-warm)', fontSize: '0.75rem', marginTop: '0.25rem' }}>
                 N<sub>corr</sub> = {(4 / (gamma * gamma)).toFixed(1)} &mdash; mean-field approximation weakens as N<sub>corr</sub> approaches 1
@@ -266,37 +185,6 @@ export default function CoherenceExplorer() {
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginTop: '0.25rem' }}>
               Lower &#x03C1;<sub>crit</sub> moves the whole curve left, and higher moves it right. It sets the scale, not the shape, and it does not mark a transition.
             </p>
-            <details style={{ marginTop: '0.4rem' }}>
-            <summary style={{ cursor: 'pointer', fontSize: '0.78rem', color: 'var(--color-text-secondary)' }}>For physicists: why this slider carries no shape information, and where C = 0.5 sits</summary>
-            <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.75rem', marginTop: '0.25rem', borderLeft: '2px solid rgba(139,92,246,0.6)', paddingLeft: '0.5rem' }}>
-              <strong style={{ color: '#a78bfa' }}>This slider carries no shape information &mdash; and that is the
-              point.</strong> C depends on &#x03C1; and &#x03C1;<sub>crit</sub> only through the
-              single ratio x = &#x03C1;/&#x03C1;<sub>crit</sub>, <em>exactly</em>, not just asymptotically. On the
-              log axis this slider therefore performs a rigid horizontal translation by
-              &minus;log<sub>10</sub>&#x03C1;<sub>crit</sub> and changes nothing about the curve&apos;s shape:
-              the tool is a <strong>one-parameter family plus a pan control</strong>, presented as two parameters.
-              That is not a UI nit, but it is not a &#x03B3;&#x2194;&#x03C1;<sub>crit</sub> degeneracy either: a pan and a shape parameter are separately identifiable once data cross the knee, and
-              SPARC does identify the shape (&#x03B3; = 2 and &#x03B3; = 0.489 differ by ΔBIC 184 with a&#x2080;&prime; profiled in both).
-              What the galaxy fit cannot do is tell its shape from MOND&apos;s: the identified shape near &#x03B3; = &frac12; <em>is</em> the
-              simple &#x03BC;, and in the deep regime only the combination &#x03B3;/a&#x2080;&prime; is measured. Read the abscissa as
-              log<sub>10</sub>(&#x03C1;/&#x03C1;<sub>crit</sub>) &mdash; dimensionless &mdash; and the pan is
-              the only thing this slider can express.
-            </p>
-            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginTop: '0.15rem' }}>
-              <strong>Note:</strong> &#x03C1;<sub>crit</sub> is a <em>saturation knee</em>, not a critical density
-              in the phase-transition sense. At &#x03C1; = &#x03C1;<sub>crit</sub> and the current
-              &#x03B3; = {gamma < 0.1 ? gamma.toFixed(3) : gamma.toFixed(2)}, C = tanh({gamma < 0.1 ? gamma.toFixed(3) : gamma.toFixed(2)}&middot;ln2) &#x2248;{' '}
-              {Math.tanh(gamma * Math.LN2).toFixed(3)} — the &ldquo;+1&rdquo; regulator inside the ln breaks
-              sigmoid symmetry, so &#x03C1;<sub>crit</sub> is not the curve&apos;s midpoint.
-              The C = 0.50 midpoint sits at &#x03C1; &#x2248;{' '}
-              <strong>{(Math.exp(Math.atanh(0.5) / gamma) - 1).toPrecision(3)}&middot;&#x03C1;<sub>crit</sub></strong>.
-              {' '}<em>This offset is &#x03B3;-dependent and moves as you drag the slider</em> (corrected
-              2026-07-27 — this note used to quote the &#x03B3;=2 value 0.32 as if it were a general
-              property, which goes wrong the moment the slider it accompanies is touched: at the
-              SPARC-preferred &#x03B3; = 0.49 the midpoint is at 2.07&middot;&#x03C1;<sub>crit</sub>,
-              i.e. <em>above</em> the knee).
-            </p>
-            </details>
           </div>
         </div>
 
@@ -329,6 +217,115 @@ export default function CoherenceExplorer() {
           >
             Linear scale
           </button>
+        </div>
+
+        {/* Badge moved below the controls 2026-12-11 (casual visitor: MOND μ / Λ before touching anything). */}
+        <ValidationBadge status="reparametrization" label="At one dial setting (γ = ½) this curve is a formula physics already had (MOND's, when fed acceleration; and, in the dark-energy sector, standard cosmology's Λ, the cosmological constant), so it is not new" />
+
+        <p style={{ marginBottom: '1rem' }}>
+          Adjust &#x03B3; and &#x03C1;<sub>crit</sub> to see how the coherence function
+          C(&#x03C1;) = tanh(&#x03B3; &middot; ln(&#x03C1;/&#x03C1;<sub>crit</sub> + 1)) responds.
+          The dashed amber line marks C = 0.50; the dotted knee marker (&#x03C1; = &#x03C1;<sub>crit</sub>) is <em>not</em> where C = 0.5 &mdash; the curve&apos;s value there depends on &#x03B3; (the caption under the chart shows it).
+        </p>
+
+        {/* Orientation line (visitor 2026-09-23: beginners met the γ default with no frame); below the sliders since 2026-12-11. */}
+        <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '1rem' }}>
+          &#x03B3; is a shape dial, and no setting here is one the framework predicts. The buttons are values the site discusses; what each
+          was fitted to is in the note below. All the &#x03B3; values in use: <Link href="/glossary#which-c-which-gamma" style={{ color: 'var(--color-accent-blue)' }}>Which C? Which &#x03B3;?</Link>
+        </p>
+
+        <div className="card" style={{ marginBottom: '1.5rem' }}>
+            <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.75rem', marginTop: '0.3rem' }}>
+              <strong>Why two galaxy buttons?</strong> 0.05 is what you get when this density curve is fitted to galaxies, and it lost.
+              0.49 is the fit when the same curve is fed acceleration instead of density, and then it is MOND&apos;s curve.
+            </p>
+            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.72rem', marginTop: '0.3rem' }}>
+              Presets are values of &#x03B3; the site discusses, not physical systems: the density axis has no units, so no
+              preset puts you &ldquo;at&rdquo; a galaxy, a metal, or a brain. For named systems via N<sub>corr</sub>, use the{' '}
+              <Link href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Calculator</Link>.
+            </p>
+            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginTop: '0.15rem' }}>
+              Higher &#x03B3; = the rise starts earlier (at lower density) and narrows a little: the 10&ndash;90% width goes from 1.93 dex at &#x03B3; = 0.49 to 1.33 dex at &#x03B3; = 2 and 1.20 dex at &#x03B3; = 10, approaching 1.17 dex as &#x03B3; grows without bound, so no setting makes it abrupt. Lower &#x03B3; = a slower fade spread over more factors of ten. (The framework also wrote &#x03B3; = 2/&#x221A;N<sub>corr</sub>, which would make <em>more</em> correlated systems <em>gentler</em>. That runs backwards against real condensed-matter physics and is audited-negative; see the <a href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Calculator</a>. Treat &#x03B3; here as a shape dial only.)
+            </p>
+            <details style={{ marginTop: '0.4rem' }}>
+            <summary style={{ cursor: 'pointer', fontSize: '0.78rem', color: 'var(--color-text-secondary)' }}>For physicists: which &#x03B3; belongs to which curve (the button values, their fits, and why they fail)</summary>
+            {/* Moved here from the live readouts 2026-12-10 (phone visitor: verdict jargon in the line a beginner watches while sliding). */}
+            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginTop: '0.15rem', marginBottom: 0 }}>The preset buttons in full:</p>
+            <ul style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', margin: '0.15rem 0 0', paddingLeft: '1.1rem' }}>
+              {PRESET_CAPTIONS.map(p => <li key={p.g}>{p.label}</li>)}
+            </ul>
+            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginTop: '0.35rem' }}>
+              The band name under the slider ({gammaBandLabel(gamma)} at this &#x03B3;) is a label from the audited-negative
+              N<sub>corr</sub> map, &#x03B3; = 2/&#x221A;N<sub>corr</sub>, whose sign is inverted. In the collective band that map
+              says many-body, yet C is lower there: the formula&apos;s sign inversion (see the sign-inversion caveat under
+              &ldquo;What the curve means&rdquo;).
+            </p>
+            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginTop: '0.15rem' }}>
+              The 0.49 button is the value SPARC galaxy data prefer when the <em>acceleration-keyed</em> version
+              is fit freely (0.489). The <em>density-keyed</em> version &mdash; the one this tool&apos;s &#x03C1;/&#x03C1;<sub>crit</sub> axis
+              draws &mdash; fit freely to SPARC runs to &#x03B3; = 0.046 instead: the fit keeps only a weak density response (boost &prop; &#x03C1;<sup>&minus;0.10</sup>, with its knee fitted at 4.4&times;10<sup>&minus;6</sup> M<sub>&#x2609;</sub>/pc&sup3;, below every disc; it beats a constant boost by &Delta;BIC +945, so the fit&apos;s response is weak, not off; that response is g<sub>bar</sub>&apos;s, not density&apos;s: at fixed g<sub>bar</sub>, local density adds nothing (partial slope +0.003, 95% CI &minus;0.022 to +0.027), and a model that never sees &#x03C1; reproduces the data&apos;s density slope to 0.2%, explorer 2026-11-04)
+              (see <Link href="/core-idea#density-fit" style={{ color: 'var(--color-accent-blue)' }}>Core Idea</Link>).
+              &#x03B3; = 2 was the framework&apos;s original galaxy guess &mdash; refuted (drag the slider up to see it).
+              <strong style={{ color: '#f87171' }}> &#x03B3; &#x2248; 0.49 is MOND&apos;s curve, and it inherits MOND&apos;s Cassini problem</strong>{' '}
+              (no &#x03B3; up to 3 passes the Solar-System bound; numbers on <Link href="/tier-1-existing#TEST-25" style={{ color: 'var(--color-accent-blue)' }}>TEST-25</Link>).
+              And the S-shape you see is a property of the log axis: with the density-keyed
+              knee at &#x03C1;<sub>crit</sub> = 0.029&middot;V&sup2; (the units hybrid, not the archive&apos;s 0.028&middot;V<sup>0.5</sup>, at which the median is 0.0975 and 45 of 122 galaxies have points above the knee; explorer 2026-11-13), SPARC samples x = &#x03C1;/&#x03C1;<sub>crit</sub> at a median of ~7&times;10<sup>&minus;5</sup>,
+              where C = &#x03B3;x to 1.8% at worst (0.22&times; the data&apos;s precision on C) &mdash; a straight line. This tool
+              cannot show that regime: its log axis stops at x = 10<sup>&minus;3</sup> and on the linear axis x &lt; 10<sup>&minus;3</sup> is 1/20,000 of the width, so
+              read the straight-line statement from the numbers, not the chart (explorer measurement 2026-09-03). The free density fit puts the knee elsewhere: at 4.4&times;10<sup>&minus;6</sup> M<sub>&#x2609;</sub>/pc&sup3;, below every disc, so its discs sit at x ~ 10&sup3;&ndash;10&#x2075; in the log regime, not the linear one, where C runs about 0.31&ndash;0.49 and &#x03B3; and &#x03C1;<sub>c</sub> are separately identified.
+            </p>
+            <p style={{ color: '#fbbf24', fontSize: '0.75rem', marginTop: '0.35rem', borderLeft: '2px solid rgba(245,158,11,0.6)', paddingLeft: '0.5rem' }}>
+              <strong>Two models, one curve.</strong> &ldquo;&#x03B3; &#x2248; 0.49 fits SPARC and fails
+              Cassini&rdquo; is a fact about the <em>acceleration-keyed</em> branch, x = g<sub>obs</sub>/a<sub>0</sub>&prime;
+              (the compander used as an implicit interpolating function and solved for g<sub>obs</sub>; see{' '}
+              <Link href="/galaxy-rotation" style={{ color: '#fbbf24' }}>Galaxy Rotation</Link>).
+              &ldquo;SPARC sits at x ~ 7&times;10<sup>&minus;5</sup> where C = &#x03B3;x&rdquo; is a fact about the units-hybrid knee of the{' '}
+              <em>density-keyed</em> branch, x = &#x03C1;/&#x03C1;<sub>crit</sub>. The slider draws one curve; the site&apos;s
+              galaxy numbers come from two different arguments of it, and no single model both fits the RAR and is linear
+              over all of SPARC. The two are compared head-to-head on{' '}
+              <Link href="/coherence-function" style={{ color: 'var(--color-accent-blue)' }}>The Coherence Function</Link>{' '}
+              (density-keyed loses at &#x0394;BIC +2843).
+            </p>
+            
+            <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.75rem', marginTop: '0.35rem', borderLeft: '2px solid rgba(139,92,246,0.6)', paddingLeft: '0.5rem' }}>
+              <strong style={{ color: '#a78bfa' }}>What &#x03B3; = &frac12; shows:
+              MOND.</strong> Set &#x03B3; = 1/2 exactly and the compander collapses algebraically to
+              C(x) = x/(x+2) = &#x03BC;<sub>simple</sub>(x/2) &mdash; MOND&apos;s simple interpolating function,
+              the factor of 2 absorbed by the fitted &#x03C1;<sub>crit</sub>. SPARC&apos;s fits (0.489 &plusmn; 0.11 with M/L frozen; centres 0.58&ndash;0.62 when M/L, distance and inclination are refit per galaxy, 95% ranges about 0.43&ndash;0.95) are consistent with that
+              point, and equally with McGaugh&apos;s empirical galaxy formula, which this template matches at &#x03B3; &#x2248; 0.595 (explorer 2026-11-15). So the fitted curve is a known MOND-family function, not an alternative to one.
+            </p>
+            </details>
+            <details style={{ marginTop: '0.4rem' }}>
+            <summary style={{ cursor: 'pointer', fontSize: '0.78rem', color: 'var(--color-text-secondary)' }}>For physicists: why this slider carries no shape information, and where C = 0.5 sits</summary>
+            <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.75rem', marginTop: '0.25rem', borderLeft: '2px solid rgba(139,92,246,0.6)', paddingLeft: '0.5rem' }}>
+              <strong style={{ color: '#a78bfa' }}>This slider carries no shape information &mdash; and that is the
+              point.</strong> C depends on &#x03C1; and &#x03C1;<sub>crit</sub> only through the
+              single ratio x = &#x03C1;/&#x03C1;<sub>crit</sub>, <em>exactly</em>, not just asymptotically. On the
+              log axis this slider therefore performs a rigid horizontal translation by
+              &minus;log<sub>10</sub>&#x03C1;<sub>crit</sub> and changes nothing about the curve&apos;s shape:
+              the tool is a <strong>one-parameter family plus a pan control</strong>, presented as two parameters.
+              That is not a UI nit, but it is not a &#x03B3;&#x2194;&#x03C1;<sub>crit</sub> degeneracy either: a pan and a shape parameter are separately identifiable once data cross the knee, and
+              SPARC does identify the shape (&#x03B3; = 2 and &#x03B3; = 0.489 differ by ΔBIC 184 with a&#x2080;&prime; profiled in both).
+              What the galaxy fit cannot do is tell its shape from MOND&apos;s: the identified shape near &#x03B3; = &frac12; <em>is</em> the
+              simple &#x03BC;, and in the deep regime only the combination &#x03B3;/a&#x2080;&prime; is measured. Read the abscissa as
+              log<sub>10</sub>(&#x03C1;/&#x03C1;<sub>crit</sub>) &mdash; dimensionless &mdash; and the pan is
+              the only thing this slider can express.
+            </p>
+            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginTop: '0.15rem' }}>
+              <strong>Note:</strong> &#x03C1;<sub>crit</sub> is a <em>saturation knee</em>, not a critical density
+              in the phase-transition sense. At &#x03C1; = &#x03C1;<sub>crit</sub> and the current
+              &#x03B3; = {gamma < 0.1 ? gamma.toFixed(3) : gamma.toFixed(2)}, C = tanh({gamma < 0.1 ? gamma.toFixed(3) : gamma.toFixed(2)}&middot;ln2) &#x2248;{' '}
+              {Math.tanh(gamma * Math.LN2).toFixed(3)} — the &ldquo;+1&rdquo; regulator inside the ln breaks
+              sigmoid symmetry, so &#x03C1;<sub>crit</sub> is not the curve&apos;s midpoint.
+              The C = 0.50 midpoint sits at &#x03C1; &#x2248;{' '}
+              <strong>{(Math.exp(Math.atanh(0.5) / gamma) - 1).toPrecision(3)}&middot;&#x03C1;<sub>crit</sub></strong>.
+              {' '}<em>This offset is &#x03B3;-dependent and moves as you drag the slider</em> (corrected
+              2026-07-27 — this note used to quote the &#x03B3;=2 value 0.32 as if it were a general
+              property, which goes wrong the moment the slider it accompanies is touched: at the
+              SPARC-preferred &#x03B3; = 0.49 the midpoint is at 2.07&middot;&#x03C1;<sub>crit</sub>,
+              i.e. <em>above</em> the knee).
+            </p>
+            </details>
         </div>
 
         <h2>Key Values</h2>

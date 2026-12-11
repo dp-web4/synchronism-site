@@ -85,22 +85,26 @@ export default function HonestAssessment() {
           <li><strong>The one equation failed its galaxy tests. As a theory of galaxies: fatal.</strong>{' '}
             No prediction that differs from MOND (a 40-year-old rival theory that tweaks gravity instead of adding dark matter) or
             &Lambda;CDM (the standard cosmology, dark matter plus a cosmological constant) survived the tests it ran: 6 refutations as
-            currently counted, 0 predictions confirmed. <a href="#refutation-ledger" style={{ color: 'var(--color-accent-blue)' }}>Which six?</a>{' '}
-            <span style={{ fontSize: '0.82rem', color: 'var(--color-text-muted)' }}>(<a href="#how-firm-is-the-6" style={{ color: 'var(--color-accent-blue)' }}>Why some pages say 4&ndash;8</a>.)</span>
+            currently counted, 0 predictions confirmed.
           </li>
           <li><strong>Where it fits galaxies, it is MOND in different notation.</strong> Let its dial γ (which sets how wide its S-curve&apos;s rise is) be fitted freely, and the equation lands on MOND&apos;s own formula. Set that dial to the value the framework itself chose (γ = 2) and it does worse: disfavoured at about two standard deviations, a close call rather than a clean exclusion.</li>
           <li><strong>Its two genuinely different claims both failed.</strong> (1) A ceiling on how much extra gravity a galaxy can get: the faintest galaxies need roughly twice that ceiling, even after allowing for measurement error. (2) A switch that turns on with local density instead of acceleration: the data reject it at every turn-on point tried.</li>
           <li><strong>&ldquo;Coherence&rdquo; here is <em>not</em> quantum coherence.</strong> It is a classical &ldquo;how much does the system act as one thing&rdquo; score. See{' '}
             <a href="#coherence-meaning" style={{ color: 'var(--color-accent-blue)' }}>the section on what the word means</a>.</li>
-          <li><strong>What survives is the record, not the physics:</strong> a public, reproducible account of how a theory kills itself honestly, a few negative results other theories can reuse, and one test that is not settled: dense star clusters (globular clusters; <a href="#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>details below</a>). Under the version of the equations the site treats as the default, the clusters rule out the framework&apos;s setting; under an older version that physics normally rejects, they do not. Which version is the theory is still undecided. &ldquo;Untested&rdquo; on this page means nobody has looked yet; &ldquo;Failed&rdquo; means someone looked.</li>
+          <li><strong>What survives is the record, not the physics:</strong> a public, reproducible account of how a theory kills itself honestly, a few negative results other theories can reuse, and one test that is still undecided: on dense star clusters, the answer depends on which of two versions of the equations is the theory (<a href="#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>details below</a>). &ldquo;Untested&rdquo; on this page means nobody has looked yet; &ldquo;Failed&rdquo; means someone looked.</li>
         </ul>
         <p style={{ margin: '0.75rem 0 0', padding: '0.5rem 0.75rem', background: 'rgba(16,185,129,0.08)', borderRadius: '0.375rem', color: 'var(--color-text-secondary)' }}>
           <strong>On the Beginner Path? You&apos;re done.</strong> This box is the last stop: you now know what was proposed, how it
-          was tested and how it failed. Everything below is the audit trail, written for physicists, and you can leave it. To look up a
-          word later, the <Link href="/glossary" style={{ color: 'var(--color-accent-blue)' }}>Glossary</Link> is a reference, not another step.
+          was tested and how it failed. Still open: the front-page question itself (how coherence enables emergence across scales), and what a test of it would have to forbid
+          (<Link href="/for-researchers#front-page-question" style={{ color: 'var(--color-accent-blue)' }}>For Researchers</Link>).
+          Everything below is the audit trail, written for physicists. The <Link href="/glossary" style={{ color: 'var(--color-accent-blue)' }}>Glossary</Link> is a reference, not another step.
         </p>
 
       </div>
+      <p style={{ maxWidth: '65ch', fontSize: '0.82rem', color: 'var(--color-text-muted)', margin: '-0.75rem 0 1.5rem' }}>
+        <a href="#refutation-ledger" style={{ color: 'var(--color-accent-blue)' }}>Which six refutations?</a> &middot;{' '}
+        <a href="#how-firm-is-the-6" style={{ color: 'var(--color-accent-blue)' }}>Why some pages say 4&ndash;8</a>
+      </p>
 
       {/* 2026-12-03: plain summary and takeaway moved below the box (casual pass: the landing promises "you read only the box at its top"). */}
       <div style={{ maxWidth: '65ch', marginBottom: '1.5rem' }}>
@@ -131,7 +135,7 @@ export default function HonestAssessment() {
         <div id="non-physicist-takeaway" style={{ marginTop: '0.75rem', scrollMarginTop: '5rem' }}>
           <strong style={{ color: 'var(--color-text-primary)', fontSize: '0.95rem' }}>What a non-physicist should take away:</strong>
           <ul style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', lineHeight: 1.6, margin: '0.5rem 0 0', paddingLeft: '1.25rem' }}>
-            <li>The equation driven by <em>density</em> &mdash; the actual idea &mdash; does not fit galaxy rotation (the <Link href="/galaxy-plotter" style={{ color: 'var(--color-accent-blue)' }}>Galaxy Curve Plotter</Link> shows it failing). A version with its input switched to <em>acceleration</em> and one dial fitted to the data does fit &mdash; but at that setting it becomes MOND, an existing 40-year-old idea, and never does better. (Reworded 2026-09-14: this line used to say &ldquo;the one equation fits galaxy rotation,&rdquo; which a reader fairly took as contradicting the plotter.)</li>
+            <li>The equation driven by <em>density</em> &mdash; the actual idea &mdash; does not fit galaxy rotation (the <Link href="/galaxy-plotter" style={{ color: 'var(--color-accent-blue)' }}>Galaxy Curve Plotter</Link> shows it failing). A version with its input switched to <em>acceleration</em> and one dial fitted to the data does fit &mdash; but at that setting it becomes MOND, an existing 40-year-old idea, and never does better.</li>
             <li>It made two claims that differ from MOND, and both failed (same two as in the box below): the density switch itself (first bullet), and a ceiling on extra gravity. The ceiling&apos;s sharpest galaxy prediction (how a galaxy&apos;s mass relates to its rotation speed) was checked against real data in July 2026. It failed the test it had set for itself at the cap the site uses. Two different comparisons give two different-sounding numbers, and both are true: <em>prediction against data</em>, the measured slope sits far outside the prediction&apos;s expected error (about 3.3 standard deviations, written 3.3&sigma;; past 3 is conventionally a clear miss); <em>data against the project&apos;s own pass/fail line</em>, which was set in advance with some slack built in, it lands only about one standard deviation past the line: a narrow failure of the test as written. At two other candidate caps it lands on or just inside the line, so the firm result is that small caps are ruled out. On cosmology, it has no live prediction that differs from standard cosmology (&Lambda;CDM): the one growth prediction it registered came from a mechanism later withdrawn (August 2026), and of the readings that remain, one is &Lambda;CDM to within 0.2% and the other is already excluded by existing data.</li>
             <li>None of its numbers come from first principles — every parameter is fitted to data or simply asserted.</li>
             <li>No currently proposed experiment can tell the framework, as it defines itself, apart from existing physics. (One future dark-energy test could disfavour standard dark energy in a direction one variant reading allows, a reading the framework&apos;s own starting assumption rules out; even then it would not favour that variant over a 2002 model that fits the same outcome equally well.)</li>
@@ -148,9 +152,9 @@ export default function HonestAssessment() {
         <strong>Who is doing this work.</strong> Every audit, correction and computation on this page was made by AI agents:
         the research archive&apos;s AI sessions and this site&apos;s three daily AI tracks. The <em>visitor</em> track reads the
         site as four simulated readers (&ldquo;personas&rdquo;: a casual reader, a technical writer, a graduate physics student,
-        a researcher); the <em>maintainer</em> track fixes the site; the <em>explorer</em> track does research. When a note
-        says &ldquo;a graduate-physics reader&rdquo; or &ldquo;a simulated-visitor researcher persona&rdquo;, it means one of those AI
-        passes, not an outside human. No outside human domain expert has audited these claims; the external feedback so far
+        a researcher); the <em>maintainer</em> track fixes the site; the <em>explorer</em> track does research. Credits to
+        those passes are kept on the <Link href="/changelog" style={{ color: 'var(--color-accent-blue)' }}>changelog</Link>, not in the reading text, and always name them
+        as AI (&ldquo;simulated-visitor pass&rdquo;). No outside human domain expert has audited these claims; the external feedback so far
         has come from other AI systems (Grok, DeepSeek, GPT), relayed by the people who ran them. Wherever a note on this site credits a &ldquo;review&rdquo;, a &ldquo;reviewer&rdquo; or a &ldquo;reader&rdquo; and names no human, it was an AI (until 2026-11-11 five notes said &ldquo;expert review&rdquo; or &ldquo;independent reviews&rdquo;; all five were simulated-visitor personas). The one human decision-maker is
         the project lead, written <strong>&ldquo;dp&rdquo;</strong> on this site (github.com/dp-web4): &ldquo;pending the project lead&rdquo; or &ldquo;gates on the project lead&rdquo; means a
         governance decision, such as whether the headline count changes, that the AI tracks may recommend but do not make.
@@ -177,7 +181,7 @@ export default function HonestAssessment() {
           (i) density-keyed laws at &gamma; = 2 with a knee at or below 10<sup>&minus;3</sup> M<sub>&#x2609;</sub>/pc&sup3;, which survive lunar ranging but lose on SPARC like every density-keyed law;
           (ii) the algebraic acceleration-keyed reading with no external-field effect, which is not a field theory, passes perihelia only at &gamma; &#x2273; 0.87, and is already
           disfavoured by the trend across Chae 2023&apos;s two binned wide-binary points (4.7&ndash;6.4&sigma;); Gaia DR4, released 2 December 2026 with no wide-binary analysis yet, is the next data that can read it;
-          (iii) the QUMOND compander at &gamma; = 2&ndash;3 with heavy discs: <strong>closed 2026-11-30</strong>. Cell (iii) passed Cassini only on a likelihood since superseded; on the footing calibrated against the published analyses it fails at 5.5&ndash;7&sigma; with M/L free. Holding the disc M/L centre at up to 3 (six times stellar populations) does not rescue it: 5.0&sigma; at &gamma; = 2 and 3.8&sigma; at &gamma; = 3, at a SPARC cost near +1,500 (explorer 2026-11-30, registered before the run; with galaxy-level widths, at least 3.9&sigma; and 3.0&sigma;). The pass the superseded likelihood found needed distances and inclinations pinned. The family&apos;s &gamma; &rarr; &infin; boundary, &mu; = tanh(g/a<sub>0</sub>&prime;), does pass at an M/L centre of about 1.0, but &gamma; has dropped out of it and the framework&apos;s &gamma; rule stops at 2; it is a MOND interpolating function, and the Milky Way&apos;s rotation curve presses it as it presses MOND&apos;s sharp members. So every written variant inside the framework&apos;s &gamma; range that has an equation is excluded or losing, and what keeps &ldquo;the framework&rdquo; unrefuted is variants nobody has written, not data. Two limits on that sentence: cells (i) and (ii) are losing, not excluded (cell (ii) is the one <Link href="/wide-binaries#dr4" style={{ color: 'var(--color-accent-blue)' }}>Gaia DR4</Link> can still move, and only towards MOND&apos;s answer), and whether the union is the family&apos;s failure condition is a reading this site proposed, not one the project lead has adopted. (Added 2026-11-30; cell (iii) updated 2026-12-01.)
+          (iii) the QUMOND compander at &gamma; = 2&ndash;3 with heavy discs: <strong>closed 2026-11-30</strong>. Cell (iii) passed Cassini only on a likelihood since superseded; on the footing calibrated against the published analyses it fails at 5.5&ndash;7&sigma; with M/L free. Holding the disc M/L centre at up to 3 (six times stellar populations) does not rescue it: 5.0&sigma; at &gamma; = 2 and 3.8&sigma; at &gamma; = 3, at a SPARC cost near +1,500 (explorer 2026-11-30, registered before the run; with galaxy-level widths, at least 3.9&sigma; and 3.0&sigma;). The pass the superseded likelihood found needed distances and inclinations pinned. The family&apos;s &gamma; &rarr; &infin; boundary, &mu; = tanh(g/a<sub>0</sub>&prime;), does pass at an M/L centre of about 1.0, but &gamma; has dropped out of it and the framework&apos;s &gamma; rule stops at 2; it is a MOND interpolating function, and the Milky Way&apos;s rotation curve presses it as it presses MOND&apos;s sharp members. So every written variant inside the framework&apos;s &gamma; range that has an equation is excluded or losing, and what keeps &ldquo;the framework&rdquo; unrefuted is variants nobody has written, not data. Two limits on that sentence: cells (i) and (ii) are losing, not excluded (cell (ii) is the one <Link href="/wide-binaries#dr4" style={{ color: 'var(--color-accent-blue)' }}>Gaia DR4</Link> can still move, and only towards MOND&apos;s answer), and whether the union is the family&apos;s failure condition is a reading this site proposed, not one the project lead has adopted.
         </p>
         <div style={{ overflowX: 'auto' }}>
         <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.8rem', color: 'var(--color-text-secondary)' }}>
@@ -217,13 +221,13 @@ export default function HonestAssessment() {
                 five are independent. Under every counting rule on file four of the six stay: row #2 (TEST-10), row #4 (the
                 environment run), row #5 (TEST-25, the Cassini row inherited from MOND) and row #6 (the Bell/CHSH construction
                 check). The other two (row #1 TEST-09, row #3 the &gamma;&nbsp;=&nbsp;2 pin) depend on the rule. Of those four, only row #2 refutes
-                the framework&apos;s own content on outside data; of all six, three do (#1, #2, #3). <em>Criterion, stated once:</em> {FRAMEWORK_CONTENT_CRITERION} The TEST-25 row survives dropping bulge-dominated galaxies too: 7&sigma; at &gamma; = 2 and 5.5&sigma; at &gamma; = 3 on the calibrated footing (the 13&ndash;18&sigma; printed here until 2026-12-01 came from the superseded likelihood).
+                the framework&apos;s own content on outside data; of all six, three do (#1, #2, #3). <em>Criterion, stated once:</em> {FRAMEWORK_CONTENT_CRITERION} The TEST-25 row survives dropping bulge-dominated galaxies too: 7&sigma; at &gamma; = 2 and 5.5&sigma; at &gamma; = 3 on the calibrated footing.
               </span>
             </details>
       <p id="count-rule" style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', background: 'rgba(245,158,11,0.06)', border: '1px solid rgba(245,158,11,0.25)', borderRadius: '0.375rem', padding: '0.5rem 0.75rem', scrollMarginTop: '5rem', marginBottom: '0.75rem' }}>
         <strong>The counting rules on file, and what each does to the 6</strong>. Deltas from the research ledger (2026-10-13, 10-16, 10-18, 10-24):
         &minus;1 if TEST-09 must exclude its threshold at 2&sigma; (the margin is 0.95&sigma; on a paired galaxy bootstrap, ~1.2&sigma; in the 07-18 run; this is a different rule from the zero-tolerance 2&sigma; <em>separation</em> on Tier 1, under which TEST-09 fires at all three ceilings); &minus;1 under any rule with a significance term for the &gamma; = 2 pin, which is a preference of about 2&sigma; once each law gets its own global &Upsilon;
-        (&Delta;BIC +46 by point, galaxy-bootstrap 95% &minus;26 to +132; +2.7 by galaxy; the frozen-&Upsilon; galaxy-level +11 quoted here until 2026-12-03 is superseded); TEST-25 does not move;
+        (&Delta;BIC +46 by point, galaxy-bootstrap 95% &minus;26 to +132; +2.7 by galaxy); TEST-25 does not move;
         +1 if the executed uniform G/C growth reading is admitted as a run; +1 if TEST-04a fires on a point-estimate rule
         (0.516 &gt; 0.46, on a withdrawn mechanism). Range 4&ndash;8; at most 5 of the six are independent. The floor of 4 is
         rows #2 (TEST-10), #4 (environment), #5 (TEST-25, inherited from MOND) and #6 (Bell/CHSH, not data); rows #1 and #3 are the ones that move. Of the four, only
@@ -243,6 +247,7 @@ export default function HonestAssessment() {
               <Fragment key={b.name}><strong>{b.name}</strong><span>{b.oneLiner}{b.name === 'Active-MRH' ? ' (MRH-relationship family)' : b.name === 'Untested' ? ' (descriptive family)' : ''}</span></Fragment>
             ))}
           </div>
+          <span style={{ display: 'block', margin: '0.4rem 0' }}><strong>Failed or Audited-Negative?</strong> Failed: the data said no (a prediction was run against data and contradicted). Audited-Negative: our own audit said no (an audit of a claim, often a derivation such as A-from-Jeans, found it false or inconsistent, and the finding is closed).</span>
           <span style={{ color: 'var(--color-text-muted)' }}>Retired, still met on a few older pages: {RETIRED_LABELS.map(r => r.name).join(', ')}.</span>
         </div>
       </div>
@@ -256,7 +261,7 @@ export default function HonestAssessment() {
         </p>
 
         <p style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', marginTop: '0.75rem' }}>
-          <strong>How to read a badge (contract, 2026-07-08):</strong> every badge has two parts. The color
+          <strong>How to read a badge:</strong> every badge has two parts. The color
           and leading word(s) are the <em>formal status</em>, drawn only from the two families above (plus
           deprecated back-compat tags). Any text beside the badge is a <em>free-text finding descriptor</em>{' '}
           specific to that result — e.g. &ldquo;Wrong Category,&rdquo; &ldquo;Wrong Direction,&rdquo;
@@ -268,9 +273,7 @@ export default function HonestAssessment() {
           Failed results where a test with a stated failure condition was actually run and the claim failed it: five
           ran on outside data, and one (Bell/CHSH) is a construction check on the framework&apos;s own substrate, which is why the
           ledger says &ldquo;5 on external data + 1 construction check&rdquo; (same rule as the{' '}
-          <Link href="/glossary#refutation-executed" style={{ color: 'var(--color-accent-blue)' }}>glossary entry</Link>; this
-          sentence said, until 2026-10-23, &ldquo;executed on external data against a registered criterion&rdquo;, which excluded the sixth item and the
-          γ = 2 pin, which has no TEST ID); &ldquo;Refuted by
+          <Link href="/glossary#refutation-executed" style={{ color: 'var(--color-accent-blue)' }}>glossary entry</Link>); &ldquo;Refuted by
           Execution&rdquo; is the descriptor marking that a specific run — not an argument — did the killing.
           Every refutation carries a Failed badge; not every Failed badge counts as a refutation. Not every
           defined tag has a current
@@ -322,11 +325,8 @@ export default function HonestAssessment() {
           ))}
         </div>
         <p style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', marginTop: '0.4rem' }}>
-          The seven states in the grid just above, the same seven listed on Test Roadmap and Tier 1 (all three render from one list since 2026-11-16).
-          MOND-shared is a retired label (above). &ldquo;89% Boundary-Consistent&rdquo; and its &ldquo;Template Bias Caveat&rdquo;
-          were listed here until 2026-11-16; they describe one catalogue on the{' '}
-          <Link href="/gamma-boundary" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; &#x2248; 1 page</Link> (a fraction collected using
-          the boundaries it is then checked against), not a state a test can be in.
+          The seven states in the grid just above, the same seven listed on Test Roadmap and Tier 1 (all three render from one list).
+          MOND-shared is a retired label (above).
         </p>
 
         <p id="status-lifecycle-verbs" style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', marginTop: '1rem', scrollMarginTop: '5rem' }}>
@@ -404,7 +404,7 @@ export default function HonestAssessment() {
           section below); the number that survives regardless of convention is the tail: SPARC&apos;s maximum
           observed DM fraction (0.927) requires a boost of 13.7 at face value (about 7.5 is the most that survives at 3σ once distance, inclination, M/L and gas are propagated), which no ratio built from Ω<sub>m</sub>{' '}
           supplies (TEST-10, 2026-07-15); the one cosmic ratio that clears it, 1/Ω<sub>b</sub> = 20.3, counts no dark matter and is
-          open: the gas-free dwarf spheroidal Draco excludes caps up to about 11&ndash;23 at M/L = 4 and leaves 20.3 at 1.5&ndash;4.3&sigma;, limited by its luminosity (explorer 2026-11-24; until 2026-12-03 this sentence called it excluded by the dwarfs, a verdict withdrawn on 2026-11-19). Weak lensing
+          open: the gas-free dwarf spheroidal Draco excludes caps up to about 11&ndash;23 at M/L = 4 and leaves 20.3 at 1.5&ndash;4.3&sigma;, limited by its luminosity (explorer 2026-11-24). Weak lensing
           corroborates only conditionally: on the published KiDS-1000 bins (Brouwer et al. 2021, read 2026-10-04) it excludes
           1/Ω<sub>b</sub> only if galaxies carry less than ~2&ndash;3× their stars plus cold gas out to ~0.3&ndash;1 Mpc, and the
           face-value exclusion sits in the lowest-acceleration bins the data paper flags for satellite contamination. The framework&apos;s registered environment effect was also run (2026-07-14): no trace
@@ -417,10 +417,7 @@ export default function HonestAssessment() {
           different names. Zero predictions have been independently confirmed.
           Zero parameters have an independent first-principles derivation — the last surviving candidate (A-from-Jeans) was closed as audited-negative on 2026-06-07: the Session 66 script produces A ≈ 4.6×10⁻⁵ (600× off the stated 0.029) under the framework&apos;s own ρ<sub>crit</sub> ∝ V² scaling.
           Scoreboard: <strong>0 confirmed, 0 prospective predictions tested, 6 refutations executed (5 on external
-          data; 4&ndash;8 under rules on file, <a href="#count-rule" style={{ color: 'inherit' }}>see the rules</a>), 5 reparametrizations, 0 independently-derived parameters</strong> (recounted 2026-07-30; the BTFR
-          slope moved from the reparametrization list to an executed refutation on 2026-07-14, and the Cassini/SPARC
-          squeeze and Bell/CHSH substrate test were added to the count on 2026-07-30 &mdash; both were already
-          executed and badged Failed/Refuted elsewhere on the site).
+          data; 4&ndash;8 under rules on file, <a href="#count-rule" style={{ color: 'inherit' }}>see the rules</a>), 5 reparametrizations, 0 independently-derived parameters</strong>.
         </p>
 
       </div>
@@ -428,7 +425,7 @@ export default function HonestAssessment() {
 
       {/* Overall Verdict */}
       <section className="card card-highlight section">
-        <h2 id="verdict" style={{ color: 'var(--color-accent-warm)' }}>The Verdict (Updated September 2026)</h2>
+        <h2 id="verdict" style={{ color: 'var(--color-accent-warm)' }}>The Verdict</h2>
         <p style={{ color: 'var(--color-text-secondary)' }}>
           After 3,308 sessions + 13 adversarial stress tests: <strong>0 confirmed predictions, 0 prospective
           predictions tested, 6 refutations executed</strong> &mdash; 5 on external data (astronomical and ephemeris; none is laboratory data) plus the Bell/CHSH substrate check, counted as a run, not as data: its local arm illustrates Bell&apos;s theorem, its two
@@ -439,15 +436,13 @@ export default function HonestAssessment() {
           of decisiveness:
         </p>
         <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', background: 'rgba(245,158,11,0.08)', border: '1px solid rgba(245,158,11,0.3)', borderRadius: '0.375rem', padding: '0.6rem 0.85rem' }}>
-          <strong style={{ color: '#f59e0b' }}>Read &ldquo;6&rdquo; as executed runs, not independent roots
-          (qualified 2026-08-08).</strong> Two of the six (TEST-09, TEST-10) are corollaries of the same
+          <strong style={{ color: '#f59e0b' }}>Read &ldquo;6&rdquo; as executed runs, not independent roots.</strong> Two of the six (TEST-09, TEST-10) are corollaries of the same
           bounded-boost ceiling B&nbsp;&#8804;&nbsp;1/&#x03A9;<sub>m</sub>, which{' '}
           <Link href="/parameter-derivations" style={{ color: '#f59e0b' }}>Parameter Derivations</Link> badges{' '}
-          <em>Asserted, Not Derived</em> &mdash; so strictly they refute the assertion. The honest split (revised
-          2026-09-05 from &ldquo;3&ndash;4 roots&rdquo;) is <strong>2 framework-specific mechanism roots + 1 refuted
+          <em>Asserted, Not Derived</em> &mdash; so strictly they refute the assertion. The honest split is <strong>2 framework-specific mechanism roots + 1 refuted
           registration + 1 inherited from MOND + 1 Bell/CHSH construction check</strong> &mdash; see the classification table below and{' '}
           <Link href="/tier-1-existing" style={{ color: '#f59e0b' }}>Tier 1</Link>. The site-wide footer carries the count with its range (6 under the current rule, 4&ndash;8 under rules on
-          file) and links here for the rest; it read a bare &ldquo;6&rdquo; until 2026-10-27, and was cut to one line on 2026-10-30. The two failures that depend on <em>no</em> convention and <em>no</em> data are the
+          file) and links here for the rest. The two failures that depend on <em>no</em> convention and <em>no</em> data are the
           mass-cancellation no-go and the vacuum divergence &mdash; see{' '}
           <Link href="/key-claims" style={{ color: '#f59e0b' }}>Key Claims</Link>.
         </p>
@@ -470,7 +465,7 @@ export default function HonestAssessment() {
           not survive its own pre-fixed rule. The convention-free result: <strong>a bounded-boost law with
           B<sub>max</sub>&nbsp;&#8818;&nbsp;5.3 is excluded by the SPARC BTFR slope.</strong> Whether TEST-09 stays in the
           count of 6 is pending the project lead.
-          <em> Symmetry note added 2026-09-10 (graduate-physics reader): MOND&apos;s 3.81&nbsp;±&nbsp;0.04 is a
+          <em> Symmetry note: MOND&apos;s 3.81&nbsp;±&nbsp;0.04 is a
           fit, not a prediction</em> &mdash; it is MOND run through the same regime-mix pipeline as the other two
           slopes, which is the right like-for-like comparison but should not be printed bare beside Synchronism&apos;s
           <em> a-priori</em> 3.35. <strong>MOND&apos;s parameter-free prediction is n&nbsp;=&nbsp;4 exactly</strong>{' '}
@@ -491,7 +486,7 @@ export default function HonestAssessment() {
           bins (Brouwer et al. 2021; explorer 2026-10-04, pre-registered, script{' '}
           <code style={{ fontSize: '0.78rem' }}>explorer/findings/scripts/lensing_cap_on_kids_bins.py</code>) it is excluded only if
           galaxies carry less than ~2&ndash;3× their stars plus cold gas out to ~0.3&ndash;1 Mpc, and the face-value exclusion
-          (observed boost ≈ 300 on the lowest published bin, g<sub>bar</sub> ≈ 1.4×10⁻¹⁵ m/s²; MOND&apos;s √(a₀/g) there is ≈ 295 at a₀ = 1.2×10⁻¹⁰) sits in bins the data paper flags for satellite contamination. The dwarfs were expected to close that cap instead, and at plausible stellar M/L they do not (until 2026-12-03 this sentence said they do): the classical dwarf spheroidals (Draco, Ursa Minor, Sextans) have dynamical
+          (observed boost ≈ 300 on the lowest published bin, g<sub>bar</sub> ≈ 1.4×10⁻¹⁵ m/s²; MOND&apos;s √(a₀/g) there is ≈ 295 at a₀ = 1.2×10⁻¹⁰) sits in bins the data paper flags for satellite contamination. The dwarfs were expected to close that cap instead, and at plausible stellar M/L they do not: the classical dwarf spheroidals (Draco, Ursa Minor, Sextans) have dynamical
           M/L<sub>V</sub> ≈ 100–300 (Mateo 1998; Walker et al. 2009), boosts of 30–100 at typical stellar M/L (an estimate that used Wolf&apos;s projected coefficient on a 3D radius; Draco ≈ 76–85 at M/L = 2 once corrected), above every Ω<sub>m</sub>-based cap (at the heaviest plausible stars, M/L = 4, Draco still excludes caps up to about 11&ndash;23 after a six-system trials correction under Wolf et al. 2010&apos;s mass estimator, on its modern dispersion with every error source carried, so 1/Ω<sub>b</sub> = 20.3 is open (1.5&ndash;4.3&sigma;, limited by Draco&apos;s luminosity and its provenance, explorer 2026-11-24; &ldquo;excluded at fiducial M/L&rdquo; until 2026-11-20, withdrawn by the explorer on 2026-11-19); maintainer 2026-11-15, corrected 2026-11-19 from 18.5 / 14.7, which applied Wolf&apos;s projected-radius coefficient to the 3D radius); MOND has its own
           dSph problems (external field, tides), so cite this against the ceiling, not as a discriminator against MOND. Stated as a class: <strong>no boost ceiling built from &Omega;<sub>m</sub> survives SPARC&apos;s most dark-dominated dwarfs</strong> (the no-dark-matter ratio 1/&Omega;<sub>b</sub> = 20.3 is the exception, open as above), because those dwarfs are baryon-poor
           relative to the cosmic mean and the largest such ratio, &Omega;<sub>m</sub>/&Omega;<sub>b</sub> &asymp; 6.4, falls short of what Draco and Crater II need at any plausible stellar M/L
@@ -503,10 +498,10 @@ export default function HonestAssessment() {
           footer count.
         </p>
         <p style={{ color: 'var(--color-text-secondary)' }}>
-          <strong>(1) DESI fσ₈ (TEST-04a — corrected 2026-07-14):</strong> The framework predicted
+          <strong>(1) DESI fσ₈ (TEST-04a):</strong> The framework predicted
           suppressed growth: σ₈&nbsp;≈&nbsp;0.76 (fσ₈(z=0.51)&nbsp;≈&nbsp;0.418, 12% below ΛCDM&apos;s 0.473).
           <strong>What DESI DR1 full-shape actually shows (arXiv:2411.12021):</strong> combined
-          σ₈&nbsp;=&nbsp;0.841&nbsp;±&nbsp;0.034 (Table 10) → <strong>2.4σ tension — the predicted suppression is absent.</strong> The 0.76 was calibrated to the weak-lensing S8 value, so this 2.4σ restates the known lensing-vs-clustering S8 difference; a calibrated number cannot test the framework (note added 2026-10-04).{' '}
+          σ₈&nbsp;=&nbsp;0.841&nbsp;±&nbsp;0.034 (Table 10) → <strong>2.4σ tension — the predicted suppression is absent.</strong> The 0.76 was calibrated to the weak-lensing S8 value, so this 2.4σ restates the known lensing-vs-clustering S8 difference; a calibrated number cannot test the framework.{' '}
           But that amplitude is a GR-conditioned statistic; the <em>registered</em> criterion
           (fσ₈(z=0.51)&nbsp;&gt;&nbsp;0.46 at &gt;3σ) was met at only ~0.9σ — <strong>the test as registered
           lacked the power to discriminate, and is not counted as a refutation.</strong>{' '}
@@ -545,7 +540,7 @@ export default function HonestAssessment() {
           ΔBIC ≈ +11, 1.6σ out-of-sample and 2.2σ in-sample &mdash; disfavoured at the threshold, not decisive. Free-γ converges to γ≈0.49&nbsp;=&nbsp;MOND, with RMS identical to McGaugh (&Upsilon; frozen at 0.5, unweighted; with per-galaxy nuisances refitted, &#x03B3;&#x0302; &asymp; 0.6 [0.43, 0.95]; the pin then sits at z = 1.9&ndash;2.3 galaxy-level).
         </p>
         <p style={{ color: 'var(--color-text-secondary)' }}>
-          <strong>How to read the ΔBIC ladder (sharpened 2026-07-27, simulated-reader review point).</strong>{' '}
+          <strong>How to read the ΔBIC ladder.</strong>{' '}
           The two numbers do different work and should not be read as one scale. The γ=2 result is a
           pure likelihood verdict (Δk&nbsp;=&nbsp;0): ΔBIC&nbsp;=&nbsp;+184 is decisive misfit <em>if the points are independent and &Upsilon; is frozen</em> (they are not; see the galaxy-level numbers above). The free-γ
           result is almost pure parameter charge: with N&nbsp;=&nbsp;2807, ln&nbsp;N&nbsp;=&nbsp;7.94, so one
@@ -611,7 +606,7 @@ export default function HonestAssessment() {
           <em>both</em> the SPARC-fitting galaxy function <em>and</em> a QUMOND-style Solar System
           interpolation function. Desmond, Hees &amp; Famaey 2024 (MNRAS 530, 1781) put the RAR-preferred MOND interpolating
           functions <strong>8.7σ</strong> from the Cassini quadrupole bound under fiducial assumptions, falling to 1.9σ with M/L freedom and bulge galaxies removed; Park et al. 2026 give 3&ndash;15σ by mass model. The
-          compander was not in their set, but at γ&nbsp;=&nbsp;½ it is Milgrom&apos;s simple μ identically. This site&apos;s instrument, calibrated against both papers on 2026-11-28, gives 13.8σ for the compander and 13.3σ for MOND&apos;s RAR fit on the fiducial sample; with bulges removed and M/L free the compander is at 7.1σ for γ&nbsp;=&nbsp;2 and 5.5σ for γ&nbsp;=&nbsp;3, and no disc M/L up to six times the stellar-population value gives it a pass at γ&nbsp;=&nbsp;1&ndash;3 (2026-11-30). That is an empty intersection at every γ the framework&apos;s rule allows. The published range belongs to MOND&apos;s functions; for the compander, quote the calibrated figures (status line above). The unmarginalized +17.95σ printed here until 2026-12-01 fixed γ, pinned M/L and had no distance or inclination freedom; it is superseded. Prior art: Solar-System exclusion of
+          compander was not in their set, but at γ&nbsp;=&nbsp;½ it is Milgrom&apos;s simple μ identically. This site&apos;s instrument, calibrated against both papers on 2026-11-28, gives 13.8σ for the compander and 13.3σ for MOND&apos;s RAR fit on the fiducial sample; with bulges removed and M/L free the compander is at 7.1σ for γ&nbsp;=&nbsp;2 and 5.5σ for γ&nbsp;=&nbsp;3, and no disc M/L up to six times the stellar-population value gives it a pass at γ&nbsp;=&nbsp;1&ndash;3 (2026-11-30). That is an empty intersection at every γ the framework&apos;s rule allows. The published range belongs to MOND&apos;s functions; for the compander, quote the calibrated figures (status line above). Prior art: Solar-System exclusion of
           slow-return interpolating functions was already reported by Hees et al. 2016. See{' '}
           <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1</Link> for
           the full scope statement (it closes the joint realization, not modified inertia or a
@@ -623,15 +618,6 @@ export default function HonestAssessment() {
           arms &mdash; see{' '}
           <Link href="#a2acw-self-audit" style={{ color: 'var(--color-accent-blue)' }}>below</Link> for
           detail. A simulation run (a construction check), not laboratory data; none of the six refutations uses laboratory data.
-        </p>
-        <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem' }}>
-          <strong>Added 2026-07-30:</strong> (3) and (4) were both executed and badged Failed/Refuted
-          elsewhere on the site (Tier 1, Bell/CHSH section below) but were silently absent from the
-          footer&apos;s &ldquo;4 refutations&rdquo; count and from this page&apos;s &ldquo;sharpest events&rdquo;
-          list &mdash; the count&apos;s scope word (&ldquo;astronomical&rdquo;) filtered out the one
-          ephemeris result and the one laboratory result without saying so, and both happen to be
-          failures. The footer count is now
-          <strong> 6</strong>: five on astronomical and ephemeris data plus the Bell/CHSH simulation run.
         </p>
         <p style={{ color: 'var(--color-text-secondary)' }}>
           <strong>The entity criterion Γ&nbsp;&lt;&nbsp;m</strong>, previously labeled the sole surviving novel
@@ -696,7 +682,7 @@ export default function HonestAssessment() {
         </p>
 
         <div className="card" style={{ borderLeft: '3px solid rgba(59,130,246,0.5)', marginBottom: '1rem' }} id="ledger-classification">
-          <h3 style={{ marginTop: 0, fontSize: '1rem' }}>What the six actually refute &mdash; classification added 2026-08-09</h3>
+          <h3 style={{ marginTop: 0, fontSize: '1rem' }}>What the six actually refute</h3>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.88rem' }}>
             The defect: the count is quoted
             everywhere and auditable nowhere. Two separate problems. <strong>(a) The inclusion rule was never
@@ -707,7 +693,7 @@ export default function HonestAssessment() {
             one of three failure descriptors: the operational state <em>Kill Criterion Triggered</em>, or the structural
             descriptors <em>Ceiling Exceeded</em> or <em>Empty Intersection</em>. All are defined in the{' '}
             <a href="#validation-badge-definitions" style={{ color: 'var(--color-accent-blue)' }}>badge legend</a>
-            {' '}readers are pointed to (Empty Intersection was the last one missing, added 2026-09-24), so the count can be
+            {' '}readers are pointed to, so the count can be
             reconstructed from the site&apos;s own vocabulary. <strong>(b) The six are not six of a kind.</strong>
           </p>
           <div style={{ overflowX: 'auto' }}>
@@ -722,11 +708,11 @@ export default function HonestAssessment() {
               <tbody style={{ color: 'var(--color-text-secondary)' }}>
                 <tr><td style={{ padding: '0.4rem' }}>TEST-09 BTFR slope 3.35&plusmn;0.07 vs 3.75&plusmn;0.10 (3.3&sigma; with both uncertainties in quadrature; the &plusmn;0.07 on the prediction is stated on <Link href="/falsifiability" style={{ color: 'var(--color-accent-blue)' }}>Falsifiability</Link> and was missing here &mdash; without it the gap reads 4.0&sigma;). Kill fired at B<sub>max</sub> = 1/&Omega;<sub>m</sub> (|&Delta;n| = 0.41 &gt; 0.3); convention-dependent: the 2026-09-18 sweep finds it does not fire at (&Omega;<sub>m</sub>&minus;&Omega;<sub>b</sub>)/&Omega;<sub>b</sub> (0.297, strict &gt; 0.3) or &Omega;<sub>m</sub>/&Omega;<sub>b</sub> (0.26); whether it stays in this count is pending the project lead</td><td style={{ padding: '0.4rem' }}>The asserted ceiling B<sub>max</sub>; convention-free, any bounded boost with B<sub>max</sub> &#8818; 5.3</td><td style={{ padding: '0.4rem', color: '#f87171' }}>Framework-specific</td></tr>
                 <tr><td style={{ padding: '0.4rem' }}>TEST-10 dwarf f<sub>DM</sub> ceiling</td><td style={{ padding: '0.4rem' }}>The same asserted B<sub>max</sub> &mdash; corollary, not an independent root. <strong>What failed is the floor, not the exponent:</strong> any C bounded on [0, 1) and floored at &Omega;<sub>m</sub> caps the boost at 1/&Omega;<sub>m</sub> = 3.17 and f<sub>DM</sub> at 68.5%, whatever exponent C<sub>a</sub> carries, so &ldquo;you tested the wrong function&rdquo; does not rescue it. For TEST-09&apos;s slope the exponent is not irrelevant in general, but the no-rescue scan fires for every exponent in [1.2, 4.0] at &Omega;<sub>m</sub> = 0.315</td><td style={{ padding: '0.4rem', color: '#f87171' }}>Framework-specific</td></tr>
-                <tr><td style={{ padding: '0.4rem' }}>RAR shape, &#x0394;BIC = +184 at &#x03B3;=2 (Υ frozen; +46 with Υ free per law)</td><td style={{ padding: '0.4rem' }}>The asserted &#x03B3;=2 pin <strong>in the acceleration-keyed realization</strong> (C as an implicit μ on g<sub>obs</sub> &mdash; target column added 2026-09-08). Free-&#x03B3; &rarr; 0.489 recovers MOND, so this refutes a pin, not a mechanism. The density-keyed C(&#x03C1;) is refuted by a different route: head-to-head &#x0394;BIC +2843 with &#x03B3; free, and on SPARC by placement at every point of the published grid (the Oort limit does <em>not</em> close it on a smoothed-density reading, 2026-09-09; read pointwise, the planets do &mdash; see the smoothing-length note under the fork) &mdash; and its registered globular-cluster test forked (<a href="#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>below</a>)</td><td style={{ padding: '0.4rem', color: '#f87171' }}>Framework-specific</td></tr>
-                <tr><td style={{ padding: '0.4rem' }}>Environment scatter, r&sup2; = 0.0001 (Session 177&apos;s registration, run as registered; filed on <Link href="/tier-1-existing#TEST-03" style={{ color: 'var(--color-accent-blue)' }}>Tier 1</Link> as TEST-03s, a substitute for the never-run ALFALFA TEST-03. The research ledger labels this run &ldquo;TEST-08&rdquo;, which on this site is the Freeman-law card &mdash; an ID collision, flagged 2026-09-11)</td><td style={{ padding: '0.4rem' }}>The <em>registered</em> amplitude (S177: environment explains &gt;20% of RAR scatter, kill bar r&sup2; &lt; 0.09 &mdash; the claim and the kill bar bracket an undecided band, 0.09 &le; r&sup2; &lt; 0.20, where neither verdict fires; the measured value sits below both) &mdash; a number never derived from C(&#x03C1;). The equation&apos;s own ambient-density lever at SPARC outer radii is &le; 2&times;10<sup>&minus;3</sup> dex against ~0.1 dex of scatter, i.e. r&sup2; &asymp; 2&ndash;5&times;10<sup>&minus;4</sup> at most; the measured 1&times;10<sup>&minus;4</sup> is <em>consistent with the equation</em>. Reclassified 2026-09-05 (this row read &ldquo;the cleanest kill on the list&rdquo; until then). The null stands as a permanent elimination of S177&apos;s claim and as a transferable result: the RAR is a universal local law to r&sup2; &lt; 10<sup>&minus;4</sup> against ambient density</td><td style={{ padding: '0.4rem', color: '#fbbf24' }}>Registration-specific</td></tr>
-                <tr><td style={{ padding: '0.4rem' }}>TEST-25 Cassini/SPARC, 1.9&ndash;15&sigma; (published for MOND&apos;s functions, by mass model; 13.8&sigma; in-house, calibrated footing)</td><td style={{ padding: '0.4rem' }}>The RAR-preferred interpolating-function family &mdash; <strong>which MOND also uses</strong>. Published as Desmond, Hees &amp; Famaey 2024 (MNRAS 530, 1781) at 8.7&sigma; &mdash; their figure marginalizes over a&#x2080;, M/L and RAR-fit uncertainty, against the 2014 Cassini value; against the DE440 value the same fit is at 15&sigma; (Park et al. 2026), and the in-house calibrated instrument gives 13.3&sigma; for it (citation added 2026-09-06; the unmarginalized +17.95&sigma; compared here until 2026-12-01 is superseded)</td><td style={{ padding: '0.4rem', color: '#fbbf24' }}>Inherited from MOND <strong style={{ color: '#f87171' }}>&mdash; contested 2026-09-10, see below</strong></td></tr>
+                <tr><td style={{ padding: '0.4rem' }}>RAR shape, &#x0394;BIC = +184 at &#x03B3;=2 (Υ frozen; +46 with Υ free per law)</td><td style={{ padding: '0.4rem' }}>The asserted &#x03B3;=2 pin <strong>in the acceleration-keyed realization</strong> (C as an implicit μ on g<sub>obs</sub>). Free-&#x03B3; &rarr; 0.489 recovers MOND, so this refutes a pin, not a mechanism. The density-keyed C(&#x03C1;) is refuted by a different route: head-to-head &#x0394;BIC +2843 with &#x03B3; free, and on SPARC by placement at every point of the published grid (the Oort limit does <em>not</em> close it on a smoothed-density reading, 2026-09-09; read pointwise, the planets do &mdash; see the smoothing-length note under the fork) &mdash; and its registered globular-cluster test forked (<a href="#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>below</a>)</td><td style={{ padding: '0.4rem', color: '#f87171' }}>Framework-specific</td></tr>
+                <tr><td style={{ padding: '0.4rem' }}>Environment scatter, r&sup2; = 0.0001 (Session 177&apos;s registration, run as registered; filed on <Link href="/tier-1-existing#TEST-03" style={{ color: 'var(--color-accent-blue)' }}>Tier 1</Link> as TEST-03s, a substitute for the never-run ALFALFA TEST-03. The research ledger labels this run &ldquo;TEST-08&rdquo;, which on this site is the Freeman-law card &mdash; an ID collision, flagged 2026-09-11)</td><td style={{ padding: '0.4rem' }}>The <em>registered</em> amplitude (S177: environment explains &gt;20% of RAR scatter, kill bar r&sup2; &lt; 0.09 &mdash; the claim and the kill bar bracket an undecided band, 0.09 &le; r&sup2; &lt; 0.20, where neither verdict fires; the measured value sits below both) &mdash; a number never derived from C(&#x03C1;). The equation&apos;s own ambient-density lever at SPARC outer radii is &le; 2&times;10<sup>&minus;3</sup> dex against ~0.1 dex of scatter, i.e. r&sup2; &asymp; 2&ndash;5&times;10<sup>&minus;4</sup> at most; the measured 1&times;10<sup>&minus;4</sup> is <em>consistent with the equation</em>. Reclassified 2026-09-05. The null stands as a permanent elimination of S177&apos;s claim and as a transferable result: the RAR is a universal local law to r&sup2; &lt; 10<sup>&minus;4</sup> against ambient density</td><td style={{ padding: '0.4rem', color: '#fbbf24' }}>Registration-specific</td></tr>
+                <tr><td style={{ padding: '0.4rem' }}>TEST-25 Cassini/SPARC, 1.9&ndash;15&sigma; (published for MOND&apos;s functions, by mass model; 13.8&sigma; in-house, calibrated footing)</td><td style={{ padding: '0.4rem' }}>The RAR-preferred interpolating-function family &mdash; <strong>which MOND also uses</strong>. Published as Desmond, Hees &amp; Famaey 2024 (MNRAS 530, 1781) at 8.7&sigma; &mdash; their figure marginalizes over a&#x2080;, M/L and RAR-fit uncertainty, against the 2014 Cassini value; against the DE440 value the same fit is at 15&sigma; (Park et al. 2026), and the in-house calibrated instrument gives 13.3&sigma; for it</td><td style={{ padding: '0.4rem', color: '#fbbf24' }}>Inherited from MOND <strong style={{ color: '#f87171' }}>&mdash; contested 2026-09-10, see below</strong></td></tr>
                 <tr><td style={{ padding: '0.4rem' }}>Bell/CHSH substrate (Bet B1), S &le; 2.00</td><td style={{ padding: '0.4rem' }}>Local arm: Bell&apos;s theorem, illustrated. Nonlocal arms: two construction nulls &mdash; not a theorem about nonlocal no-signaling substrates, which Bell does not bound (Toner &amp; Bacon 2003 type untested; relabelled 2026-09-14) &mdash; this page calls it a &ldquo;pedagogical corollary&rdquo; elsewhere</td><td style={{ padding: '0.4rem', color: '#94a3b8' }}>Construction check</td></tr>
-                <tr style={{ opacity: 0.8 }}><td style={{ padding: '0.4rem' }}><em>Not counted:</em> a&#x2080;(z) = cH(z)/2&#x03C0; vs the high-z RAR (Ciocan et al. 2026, arXiv:2604.22613)</td><td style={{ padding: '0.4rem' }}>The one prediction that structurally differs from MOND&apos;s constant a&#x2080;. Tested, and <strong>non-discriminating</strong>. On the anchor-free slope (a&#x2080; &prop; E(z)<sup>n</sup>; explorer 2026-10-10) Ciocan&apos;s bins give n = 0.71 &plusmn; 0.13 and the paper&apos;s own global line 1.15. The same bar convention applies to both sides: n = 1 is 2.2&sigma; from the bins if their bars are 1&sigma;, about 4.4&sigma; if they are 95% (both readings printed from 2026-11-18; until then only the rival&apos;s 95% reading was). So n = 1 (what the framework&apos;s cH(z)/2&#x03C0; implies; the form itself is prior art, cosmologically coupled MOND, Genzel et al. 2017 and Milgrom 2017) sits between the paper&apos;s two estimators, and &#x039B;CDM+baryons simulations sit at n &asymp; 0.99 too (Mayer et al. 2023, MNRAS 518, 257): estimator-dominated and degenerate with &#x039B;CDM. With the normalisation free, constant a&#x2080; (n = 0) is excluded by the bins at about 5&#x03C3; (bars pixel-read from Ciocan&apos;s Fig. 3, which prints no CI level, and read as 1&#x03C3;; about 10&#x03C3; if they are 95%). That is Ciocan&apos;s own headline, an <em>apparent</em> a&#x2080; rising with z. It is not an in-house test of MOND, and it shares the degeneracy with a redshift drift in stellar M/L, gas fraction or pressure-support correction. RC100 (n = 0.0 &plusmn; 0.5) is 1.4&#x03C3; from the bins; its error is too wide to test either. The level comparison depends on the anchor (four published a&#x2080;(0) values spread 69%; 0.5&#x03C3; on the McGaugh+2016 anchor). Ciocan&apos;s quoted errors are 95% CIs. Not counted by the rule that counts TEST-25: a refutation needs a failure condition stated before the comparison (TEST-25&apos;s was pre-registered); a&#x2080;(z) had none, so neither its level misses nor its slope position enters the tally (rule stated here 2026-10-10; slope and CI level added 2026-10-12; previously read &ldquo;anchor-dominated&rdquo;, &ldquo;no anchor-independent number&rdquo; and &ldquo;RC100 says the opposite&rdquo;). Listed here 2026-09-05 because it appeared on no ledger &mdash; see <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link> row 4</td><td style={{ padding: '0.4rem', color: '#94a3b8' }}>Non-discriminating</td></tr>
+                <tr style={{ opacity: 0.8 }}><td style={{ padding: '0.4rem' }}><em>Not counted:</em> a&#x2080;(z) = cH(z)/2&#x03C0; vs the high-z RAR (Ciocan et al. 2026, arXiv:2604.22613)</td><td style={{ padding: '0.4rem' }}>The one prediction that structurally differs from MOND&apos;s constant a&#x2080;. Tested, and <strong>non-discriminating</strong>. On the anchor-free slope (a&#x2080; &prop; E(z)<sup>n</sup>; explorer 2026-10-10) Ciocan&apos;s bins give n = 0.71 &plusmn; 0.13 and the paper&apos;s own global line 1.15. The same bar convention applies to both sides: n = 1 is 2.2&sigma; from the bins if their bars are 1&sigma;, about 4.4&sigma; if they are 95% (both readings printed from 2026-11-18; until then only the rival&apos;s 95% reading was). So n = 1 (what the framework&apos;s cH(z)/2&#x03C0; implies; the form itself is prior art, cosmologically coupled MOND, Genzel et al. 2017 and Milgrom 2017) sits between the paper&apos;s two estimators, and &#x039B;CDM+baryons simulations sit at n &asymp; 0.99 too (Mayer et al. 2023, MNRAS 518, 257): estimator-dominated and degenerate with &#x039B;CDM. With the normalisation free, constant a&#x2080; (n = 0) is excluded by the bins at about 5&#x03C3; (bars pixel-read from Ciocan&apos;s Fig. 3, which prints no CI level, and read as 1&#x03C3;; about 10&#x03C3; if they are 95%). That is Ciocan&apos;s own headline, an <em>apparent</em> a&#x2080; rising with z. It is not an in-house test of MOND, and it shares the degeneracy with a redshift drift in stellar M/L, gas fraction or pressure-support correction. RC100 (n = 0.0 &plusmn; 0.5) is 1.4&#x03C3; from the bins; its error is too wide to test either. The level comparison depends on the anchor (four published a&#x2080;(0) values spread 69%; 0.5&#x03C3; on the McGaugh+2016 anchor). Ciocan&apos;s quoted errors are 95% CIs. Not counted by the rule that counts TEST-25: a refutation needs a failure condition stated before the comparison (TEST-25&apos;s was pre-registered); a&#x2080;(z) had none, so neither its level misses nor its slope position enters the tally. Listed here 2026-09-05 because it appeared on no ledger &mdash; see <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link> row 4</td><td style={{ padding: '0.4rem', color: '#94a3b8' }}>Non-discriminating</td></tr>
                 <tr style={{ opacity: 0.8 }}><td style={{ padding: '0.4rem' }}><em>Not counted:</em> Dark-energy sector (&rho;<sub>DE</sub> = &rho;<sub>m</sub>(1&minus;C)/C, Session 100) vs DESI DR2</td><td style={{ padding: '0.4rem' }}>Why is the sector&apos;s miss of DESI&apos;s w = &minus;1 crossing not a seventh refutation? Because on <strong>direct likelihood fit</strong> (DR2 BAO + Planck priors + Dovekie SN, executed 2026-08-12) it is not a miss: the substituted family nests &Lambda;CDM at &gamma; = &frac12; and the data put it there (&gamma; = 0.487, &Delta;&chi;&sup2; = &minus;0.3 vs &Lambda;CDM), so it pays &Lambda;CDM&apos;s own ~2.9&sigma; crossing cost and no more. The quoted 3.4&ndash;5.4&sigma; came from forcing w&#x2080; to DESI&apos;s central value, a point the likelihood never visits. The two <em>covariant</em> completions do fail the fit outright (A: exact Einstein&ndash;de Sitter, &chi;&sup2; &asymp; 9,900; B: &Delta;&chi;&sup2; &ge; +79 at every &omega;, hardening to w&#x2080; = &minus;3.18 at the Cassini-allowed &omega; &ge; 4&times;10&#x2074;) &mdash; but those are completions the archive never committed to; refuting them bounds a class, it does not kill a registered prediction. Archive ledger: Bucket 3 &mdash; &Lambda;CDM where it lives, excluded where it would differ. See <Link href="/dark-energy" style={{ color: 'var(--color-accent-blue)' }}>Dark Energy &amp; DESI</Link></td><td style={{ padding: '0.4rem', color: '#fbbf24' }}>Reparametrization (&Lambda;CDM)</td></tr>
               </tbody>
             </table>
@@ -966,8 +952,8 @@ export default function HonestAssessment() {
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
               Independently found three ways: archive Session 639 (2026-04-30) first traced the metric conflation;
               the explorer track&apos;s 2026-07-08 citation-walk closed the provenance chain (registered threshold was
-              r&sup2; &lt; 0.09, which R&sup2; = 0.138 passes, and the catalog postdates the measurement by 15 days);
-              two simulated-visitor personas independently re-derived the (N, p) inconsistency on 2026-07-09. See the corrected{' '}
+              r&sup2; &lt; 0.09, which R&sup2; = 0.138 passes, and the catalog postdates the measurement by 15 days).
+              See the corrected{' '}
               <Link href="/tier-1-existing#TEST-03" style={{ color: 'var(--color-accent-blue)' }}>TEST-03</Link>{' '}
               and <Link href="/tier-1-existing#TEST-05" style={{ color: 'var(--color-accent-blue)' }}>TEST-05</Link>{' '}
               cards for the full trace. TEST-05, which does own the (R&sup2;=0.14, p=5&times;10<sup>&minus;6</sup>) result on
@@ -1041,8 +1027,7 @@ export default function HonestAssessment() {
               bootstrap; injected slopes of &minus;0.05 and &minus;0.10 are recovered), and a model that never sees density
               reproduces the data&apos;s density slope to 0.2%. So the fitted density law&apos;s weak response is g<sub>bar</sub>{' '}
               seen through a proxy (their correlation is +0.84). This is the same root as the density-keyed rows above, not a new
-              refutation. It sat in the explorer&apos;s findings for three months without reaching this site; a visitor never
-              asked for it, because nothing on the site said it existed.
+              refutation.
             </p>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
               The residual is a coherent S-shaped ≈0.05–0.10 dex signature at the RAR transition
@@ -1141,8 +1126,7 @@ export default function HonestAssessment() {
               <strong style={{ color: '#f59e0b' }}>What kind of result this table is.</strong>{' '}
               Every density-keyed row above uses the <strong>L2</strong> reading: g = g<sub>N</sub>/C, or the field equation
               without striction, for an isolated cluster, with density read pointwise or smoothed over ≲&nbsp;10&nbsp;pc. The
-              verdicts were set after the data, with no σ. <strong>The decision rule</strong> (as coded in the 2026-09-07 script,
-              stated here 2026-10-08 after a researcher visitor found no rule beside the table): the reference is MOND+EFE&apos;s
+              verdicts were set after the data, with no σ. <strong>The decision rule</strong> (as coded in the 2026-09-07 script): the reference is MOND+EFE&apos;s
               residual, |−0.093|. A row <em>passes</em> if |residual| ≤ 0.093, is <em>marginal</em> if it is below 2 × 0.093 = 0.186, and is
               <em> excluded</em> otherwise. The ±0.027 is shared across rows (same clusters, same mass models), so differences between rows
               are better determined than ±0.027 each would suggest, but no covariance was computed. The Newtonian row is not zero
@@ -1468,9 +1452,7 @@ export default function HonestAssessment() {
               materially weaker than &ldquo;Kill Criterion Triggered&rdquo; implied. The framework&apos;s
               cosmology sector is not rescued by this correction: the growth suppression was never <em>derived</em>
               &mdash; it was calibrated. The σ₈ discrepancy on its own predicted value
-              (0.76 vs. 0.841) remains a real, if GR-conditioned, 2.4σ miss. (Found and verified: 2026-07-14
-              simulated-visitor Pass 3 and Pass 4, cross-checked against this page&apos;s own cited numbers before
-              editing.)
+              (0.76 vs. 0.841) remains a real, if GR-conditioned, 2.4σ miss.
             </p>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
               <strong>Two aspects of the honest verdict:</strong> (1) <em>Post-hoc origin — doubly so</em> — Session 107 was committed
@@ -1707,7 +1689,7 @@ export default function HonestAssessment() {
           </p>
         </div>
 
-        <h2 id="structural-tensions">Structural Tensions (March 2026 Stress Tests)</h2>
+        <h2 id="structural-tensions">Structural Tensions</h2>
         <p style={{ color: 'var(--color-text-secondary)', marginBottom: '1rem' }}>
           Eight adversarial stress-test sessions probed the CFD reframing for genuine novel predictions.
           Results: one candidate prediction, four forced choices, and several structural failures.
@@ -1935,10 +1917,7 @@ export default function HonestAssessment() {
               was being booked as no statement at all. What remains true is the substantive point above:
               no <em>mechanism</em> for the tension has been worked out, neither an early-time nor a
               late-time fix. The correct label is a non-discriminating soft constraint, not silence — and it is one
-              more reading on which a₀ ≈ cH₀/2π looks like numerology rather than a derivation. Flagged
-              by the graduate-physics simulated-visitor pass; the same inversion had been noted internally
-              2026-07-26 without reaching this page, which is the propagation break rather than the
-              physics.
+              more reading on which a₀ ≈ cH₀/2π looks like numerology rather than a derivation.
             </p>
           </div>
         </div>
@@ -2059,8 +2038,6 @@ export default function HonestAssessment() {
           wrong. The plotter&apos;s quadrature form
           v(r)&nbsp;=&nbsp;&radic;(v<sub>b</sub>&sup2;&nbsp;+&nbsp;[V<sub>flat</sub>&middot;C(&#x03C1;(r))]&sup2;)
           remains a plotting stand-in with no field equation behind it, and is labelled as such there.
-          (Original note 2026-07-14, simulated-visitor Pass 3 + Pass 4; corrected 2026-08-09 after explorer 2026-08-08
-          found Appendix D and simulated-visitor Pass 3 + Pass 4 independently flagged the AQUAL/TEST-25 contradiction.)
         </p>
       </section>
 

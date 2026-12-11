@@ -59,9 +59,7 @@ export default function CoherenceFunction() {
           equation (moved here 2026-07-18 — it previously lived only on the walkthrough):</strong>{' '}
           the tanh&#x2218;ln composition is <em>exactly</em> a Hill-type rational function of (1+x)<sup>2&#x03B3;</sup>
           &mdash; a Hill function in x <em>itself</em> only at &#x03B3; = &frac12;, where it is x/(x+2). (That is why
-          the form-selection table below lists &ldquo;Hill n=1&rdquo; and &ldquo;tanh-log&rdquo; as separate rows;
-          wording corrected 2026-09-06 from &ldquo;a two-parameter Hill function,&rdquo; caught by a graduate-physics
-          persona.) With x = &#x03C1;/&#x03C1;<sub>crit</sub>,
+          the form-selection table below lists &ldquo;Hill n=1&rdquo; and &ldquo;tanh-log&rdquo; as separate rows.) With x = &#x03C1;/&#x03C1;<sub>crit</sub>,
           tanh(&#x03B3;&middot;ln(1+x)) = [(1+x)<sup>2&#x03B3;</sup> &minus; 1] / [(1+x)<sup>2&#x03B3;</sup> + 1]
           — an algebraic identity, verified numerically (the ln is not an independent ingredient, but it is load-bearing: it
           gives the power-law tail 1&minus;C &asymp; 2x<sup>&minus;2&#x03B3;</sup> that makes &#x03B3;&nbsp;=&nbsp;&frac12; equal MOND&apos;s simple &mu;; tanh(&#x03B3;x) would have an exponential tail. Until 2026-11-07 this said the composition was not load-bearing). Slope behavior follows directly: dC/dx = &#x03B3;(1&minus;C&sup2;)/(1+x) is maximal at
@@ -93,8 +91,7 @@ export default function CoherenceFunction() {
           the local-density no-go on{' '}
           <Link href="/for-researchers" style={{ color: '#38bdf8' }}>For Researchers</Link>.
           <span style={{ display: 'block', marginTop: '0.5rem', color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
-            <strong style={{ color: '#38bdf8' }}>Which variable the fit actually used (verified in the script 2026-09-08,
-            after two simulated-visitor personas showed the two readings give different force laws):</strong> the SPARC fit
+            <strong style={{ color: '#38bdf8' }}>Which variable the fit actually used (verified in the script 2026-09-08; the two readings give different force laws):</strong> the SPARC fit
             that returns γ = 0.489 and the form-selection table use C as an <em>implicit</em> μ keyed on{' '}
             <strong>g<sub>obs</sub></strong> &mdash; it solves g<sub>bar</sub> = g<sub>obs</sub>·tanh(γ ln(1 + g<sub>obs</sub>/a₀′))
             for g<sub>obs</sub> (<code style={{ fontSize: '0.8rem' }}>simulations/sparc_tanhlog_profile.py</code>, line 85, research repo), with
@@ -110,17 +107,14 @@ export default function CoherenceFunction() {
 
         <div id="how-c-enters-dynamics" style={{ background: 'rgba(56,189,248,0.07)', border: '1px solid rgba(56,189,248,0.3)', borderRadius: '0.375rem', padding: '0.75rem 1rem', marginBottom: '1rem', fontSize: '0.88rem', color: 'var(--color-text-secondary)' }}>
           <strong style={{ color: '#38bdf8' }}>How C enters dynamics &mdash; in one place.</strong>{' '}
-          C(&#x03C1;) on its own predicts nothing; it has to be coupled to gravity. A simulated-visitor graduate-physics persona
-          found that no equation page said how, so two of the six refutations could not be reconstructed from them.
+          C(&#x03C1;) on its own predicts nothing; it has to be coupled to gravity.
           Four things differ from the headline equation above:
           <ol style={{ margin: '0.5rem 0 0', paddingLeft: '1.2rem', display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
             <li><strong>The floor.</strong> Some galaxy tests use a <em>floored</em> C, with a minimum value
               f = &#x03A9;<sub>m</sub> = 0.315. The unfloored headline form goes to 0 as &#x03C1; &rarr; 0, which makes any
               1/C boost unbounded; the floor is what creates the boost ceiling B &le; 1/f = 3.17. It is asserted, not derived.
-              Which tests use which floored function is in the table below this list. (Until 2026-09-23 this item said
-              &ldquo;galaxy tests use&rdquo; the floored <em>density</em>-keyed form. The two ceiling kills did not: they
-              evaluated an acceleration-keyed C with no tanh and no &#x03C1;. A simulated-visitor graduate-physics persona caught the
-              contradiction with item 4.)</li>
+              Which tests use which floored function is in the table below this list. The two ceiling kills
+              evaluated an acceleration-keyed C with no tanh and no &#x03C1;.</li>
             <li><strong>The coupling: two live forms.</strong> (a) Algebraic g<sub>obs</sub> = g<sub>bar</sub>/C, the reading
               behind f<sub>DM</sub> = 1 &minus; C and the ledger. (b) The field equation
               &nabla;&middot;[C(&#x03C1;)&nabla;&Phi;] = 4&pi;G&#x03C1;, which reduces to (a) <em>only in spherical symmetry</em>.
@@ -133,15 +127,13 @@ export default function CoherenceFunction() {
               Refracted Gravity&apos;s floor &#x03B5;<sub>0</sub> is its answer to the same question.
               In a thin disc the &nabla;C&middot;&nabla;&Phi; term refracts field lines and the two differ by up to 5.9&times;
               (bounded by the ceiling) once the knee sits inside the disc. At the units-hybrid knee 0.029&middot;V², which never enters
-              a disc, they coincide; at the archive&apos;s own 0.028&middot;V<sup>0.5</sup>, 45 of 122 SPARC galaxies have points above the knee (bright centres; <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>, item 1), so there the two forms differ (until 2026-12-03 this sentence called the hybrid &ldquo;this framework&apos;s own knee&rdquo;). Form (b) is <strong>Refracted Gravity&apos;s field equation</strong> (Matsakos &amp; Diaferio
+              a disc, they coincide; at the archive&apos;s own 0.028&middot;V<sup>0.5</sup>, 45 of 122 SPARC galaxies have points above the knee (bright centres; <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>, item 1), so there the two forms differ. Form (b) is <strong>Refracted Gravity&apos;s field equation</strong> (Matsakos &amp; Diaferio
               2016). RG&apos;s permittivity is a floored Hill switch, &#x03B5; = &#x03B5;<sub>0</sub> + (1&minus;&#x03B5;<sub>0</sub>)&middot;y<sup>p</sup>/(1+y<sup>p</sup>)
               with y = &#x03C1;/&#x03C1;<sub>c</sub>. That is identical in closed form to the archive&apos;s floored Hill form C<sub>&#x03A9;</sub>, but{' '}
               <em>not</em> to the headline tanh(&#x03B3;&middot;ln(1+x)) on this page. The two coincide only at &#x03B3; = &frac12; (Hill p = 1,
               knee doubled, &#x03C1;<sub>c</sub> = 2&#x03C1;<sub>crit</sub>). At &#x03B3; = 2 and x = 1 the headline form gives 0.88 and RG&apos;s
               shape gives 0.06 (p = 4) or 0.5 (knee not doubled); at small x one is linear and the other goes as x<sup>p</sup>.
-              So &ldquo;same field equation&rdquo; holds, and &ldquo;same permittivity&rdquo; holds only at &#x03B3; = &frac12;. (Corrected 2026-10-14.
-              The sentence said &ldquo;identical to C<sub>&#x03A9;</sub> in closed form&rdquo; without saying C<sub>&#x03A9;</sub> is not the
-              headline form, and a simulated-visitor graduate persona checked it against the headline form.) The Galaxy Curve Plotter&apos;s
+              So &ldquo;same field equation&rdquo; holds, and &ldquo;same permittivity&rdquo; holds only at &#x03B3; = &frac12;. The Galaxy Curve Plotter&apos;s
               v&sup2; = v<sub>b</sub>&sup2; + (V<sub>flat</sub>&middot;C)&sup2; is a display branch with the opposite orientation
               (small C = no boost) and says so on its page.</li>
             <li><strong>The argument: two live forms.</strong> The stated law keys C on local density &#x03C1;. Several fits key
@@ -216,7 +208,6 @@ export default function CoherenceFunction() {
             M<sub>&#x2609;</sub>/pc&sup3;) sits at x = &#x03C1;/&#x03C1;<sub>crit</sub> ~ 10<sup>5</sup>&ndash;10<sup>7</sup>, where
             C &asymp; 1: under the division wiring (g<sub>bar</sub>/C, the one the cosmology uses) that is plain Newtonian gravity, no missing mass explained. So the two sectors share the function&apos;s form
             only, not its knee. Can one &#x03C1;<sub>crit</sub> serve both? On these numbers, no.
-            (Credit: a graduate-physics simulated-visitor persona, 2026-09-25.)
           </p>
           <p style={{ margin: '0.4rem 0 0', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
             The wiring (how C enters gravity: division g<sub>bar</sub>/C, the field equation, or the plotter&apos;s quadrature
@@ -227,8 +218,7 @@ export default function CoherenceFunction() {
 
         <div style={{ background: 'rgba(239,68,68,0.06)', border: '1px solid rgba(239,68,68,0.28)', borderRadius: '0.375rem', padding: '0.75rem 1rem', marginBottom: '1rem', fontSize: '0.88rem', color: 'var(--color-text-secondary)' }}>
           <strong style={{ color: '#ef4444' }}>Most galaxy numbers on this site do not use the substitution above.</strong>{' '}
-          <em>(This heading read &ldquo;has never itself been evaluated (2026-08-04)&rdquo; until 2026-10-08, when a graduate-physics
-          visitor noticed the page itself reports the result. The density-keyed form has since been run head-to-head on SPARC:
+          <em>(The density-keyed form has been run head-to-head on SPARC:
           free γ goes to 0.046 and it loses to the acceleration-keyed form by ΔBIC +2843.)</em>{' '}
           Every quantitative galaxy result on this site &mdash; γ = 0.489, the ΔBIC form-selection table, the
           Cassini/SPARC squeeze &mdash; was computed on acceleration (g<sub>obs</sub>, μ-form), not ρ (see the
@@ -251,9 +241,8 @@ export default function CoherenceFunction() {
           to first order depends on &#x03B3; and &#x03C1;<sub>crit</sub> only through their ratio. The next term,
           C&nbsp;=&nbsp;&#x03B3;x&nbsp;&minus;&nbsp;&#x03B3;x&sup2;/2&nbsp;+&nbsp;&hellip;, separates them in principle at <em>any</em> &#x03B3;, but only where
           the data reach x of order 0.1 or more; SPARC discs sit near x&nbsp;&asymp;&nbsp;10<sup>&minus;4</sup>, where only the ratio is
-          seen. (Until 2026-11-05 this sentence called &#x03B3;(2&#x03B3;&minus;1) the degeneracy-breaking term. It is not: &#x03B3;(2&#x03B3;&minus;1)x&sup2;/2
-          is how far the shape departs from &#x03B3;x/(1+&#x03B3;x), MOND&apos;s simple form, and it vanishes at &#x03B3;&nbsp;=&nbsp;&frac12;. A graduate
-          simulated-visitor persona caught it.) So &#x03B3;&nbsp;&asymp;&nbsp;0.489 is not a clean measurement of &#x03B3; alone without
+          seen. (&#x03B3;(2&#x03B3;&minus;1) is not the degeneracy-breaking term: &#x03B3;(2&#x03B3;&minus;1)x&sup2;/2
+          is how far the shape departs from &#x03B3;x/(1+&#x03B3;x), MOND&apos;s simple form, and it vanishes at &#x03B3;&nbsp;=&nbsp;&frac12;.) So &#x03B3;&nbsp;&asymp;&nbsp;0.489 is not a clean measurement of &#x03B3; alone without
           also stating the &#x03C1;<sub>crit</sub> (or, for the acceleration-keyed fit, a&#x2080;&prime;) it was fit with.
         </div>
 
@@ -353,7 +342,7 @@ export default function CoherenceFunction() {
           correlation along each curve, by about 5.6&times; (/galaxy-rotation, +184 &rarr; 33) or 20&times; (/core-idea,
           +2843 &rarr; +142). Divided by either factor, all three &ldquo;refuted&rdquo; forms (+23.8, +46.7, +58.0) fall near or below
           the decisive line of 10, and the survivors&apos; ranking is noise. So the claim that asymptotic rate selects among
-          forms is conditional on point independence. <strong>Measured 2026-09-29:</strong> a galaxy-block bootstrap of the +184 comparison has a spread 4.3&times; the point-independent expectation, i.e. an effective N of about 150, one per galaxy; at that N the +184 becomes +10.9 and this table&apos;s three &ldquo;refuted&rdquo; forms fall to +1.4, +2.8 and +3.4. The form-selection verdict does not survive the measured N_eff; only the +2843 density-vs-acceleration comparison does (+168).
+          forms is conditional on point independence. <strong>Measured 2026-09-29:</strong> a galaxy-block bootstrap of the +184 comparison has a spread 4.3&times; the point-independent expectation, i.e. an effective N of about 150, one per galaxy; at that N the +184 becomes +10.9 and this table&apos;s three &ldquo;refuted&rdquo; forms fall to +1.4, +2.8 and +3.4. The form-selection verdict does not survive the measured N_eff; only the +2843 density-vs-acceleration comparison does (+164).
           (&ldquo;Logistic&rdquo; is not a distinct member: the logistic sigmoid applied to the log-argument
           is identically tanh.) See the executed selection table below.
           tanh is the chosen form, motivated historically by its appearance in the Ising mean-field
@@ -364,7 +353,7 @@ export default function CoherenceFunction() {
           it is a phenomenological choice from the compander family, not the uniquely forced form — confirmed
           by execution: not uniquely forced, and not even the family&apos;s best member, though inside the
           indistinguishability band.
-          <strong>Empirical caveat:</strong> mean-field (Landau) critical exponents miss the measured 3D ones (&#x03B2; 0.5 vs 0.326, &#x03BD; 0.5 vs 0.630, &#x03B4; 3 vs 4.79: factors of 1.3&ndash;1.6; mean-field &#x03B1; and &#x03B7; are zero, so no ratio applies), and C(&#x03C1;) has no exponents at all (until 2026-11-24 this read &ldquo;off by ~2&times;&rdquo;; a graduate simulated-visitor persona) — the Landau analogy
+          <strong>Empirical caveat:</strong> mean-field (Landau) critical exponents miss the measured 3D ones (&#x03B2; 0.5 vs 0.326, &#x03BD; 0.5 vs 0.630, &#x03B4; 3 vs 4.79: factors of 1.3&ndash;1.6; mean-field &#x03B1; and &#x03B7; are zero, so no ratio applies), and C(&#x03C1;) has no exponents at all (until 2026-11-24 this read &ldquo;off by ~2&times;&rdquo;) — the Landau analogy
           is motivational, not an accurate prediction of universality class. See{' '}
           <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>. See{' '}
           <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>{' '}
@@ -393,7 +382,7 @@ export default function CoherenceFunction() {
           &gamma;&nbsp;=&nbsp;&frac12; gives g<sub>obs</sub>&nbsp;=&nbsp;g<sub>bar</sub>&nbsp;+&nbsp;2a<sub>0</sub> &mdash; a
           constant added acceleration with rising rotation curves, not MOND. The MOND equivalence below holds only in the
           g<sub>obs</sub> (&mu;-form) reading. (This box said x&nbsp;=&nbsp;g<sub>bar</sub>/a<sub>0</sub> from 2026-09-06 to
-          2026-09-15, contradicting the solver line on this page; a graduate-physics visitor caught it. Checked against{' '}
+          2026-09-15, contradicting the solver line on this page. Checked against{' '}
           <code>explorer/scripts/compander_family_aic_bic_real_sparc.py</code>, which inverts g<sub>bar</sub>&nbsp;=&nbsp;g<sub>obs</sub>&middot;&mu;(g<sub>obs</sub>/a<sub>0</sub>).
           The TEST-09/10 ceiling scripts are a different realization again: floored C keyed on g<sub>bar</sub>, with a
           1/&phi; exponent.)
@@ -403,8 +392,8 @@ export default function CoherenceFunction() {
           below every disc, so its discs sit in the log regime with C &asymp; 0.31&ndash;0.49 (see the{' '}
           <Link href="/coherence-explorer" style={{ color: 'var(--color-accent-blue)' }}>Coherence Explorer</Link> caption). Until 2026-11-30 this
           sentence said it &ldquo;never leaves its linear regime in any SPARC disk&rdquo;, which held only at the retired knee. Every number below is a statement about the acceleration-keyed
-          branch; two simulated-visitor personas read this table as the density law and could not reconcile it with the
-          straight line the Coherence Explorer shows &mdash; they were reading two models under one symbol.
+          branch, not the density law, so it need not match the straight line the Coherence Explorer shows: two models
+          share one symbol.
           <table style={{ width: '100%', marginTop: '0.6rem', marginBottom: '0.6rem', borderCollapse: 'collapse', fontSize: '0.84rem' }}>
             <thead>
               <tr style={{ borderBottom: '1px solid rgba(139,92,246,0.3)', textAlign: 'left' }}>
@@ -541,6 +530,11 @@ export default function CoherenceFunction() {
             </tbody>
           </table>
           </div>
+          <p style={{ margin: '0.5rem 0 0' }}>
+            The one textbook density-axis transition compared here (the ideal Bose gas, condensate fraction width 0.95 dex) is
+            sharper than the template&apos;s 1.17-dex floor allows at any &gamma;, if C is read as that fraction (C has no
+            condensed-matter definition, so this is conditional).
+          </p>
           <p style={{ margin: '0.5rem 0 0', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
             Source: site explorer 2026-11-13, pre-registered at commit <code>d5e38a3</code> before the run (not blind), all six predictions held;
             <code> explorer/findings/scripts/template_forbidden_shapes.py</code>. SPARC width W = 1.85 dex (galaxy bootstrap 95% 1.61&ndash;2.12) with &Upsilon; frozen,

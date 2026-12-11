@@ -78,8 +78,8 @@ export default function CdmDiscrimination() {
           <em>baryonic Tully&ndash;Fisher relation</em> (BTFR), one point per galaxy, built from ALFALFA&apos;s global HI
           line width W50 and SDSS stellar masses (Session 610 calls it &ldquo;BTFR scatter&rdquo;). It is <em>not</em> the
           scatter of the resolved Radial Acceleration Relation (RAR), which uses many radii per galaxy; the observed SPARC RAR
-          scatter is about 0.057 dex (Li et al. 2018) with intrinsic scatter consistent with zero. This page compared it to RAR
-          literature until a researcher simulated-visitor persona asked which relation it was. The two are not interchangeable, so the
+          scatter is about 0.057 dex (Li et al. 2018) with intrinsic scatter consistent with zero. Earlier versions of this page compared it to RAR
+          literature. The two are not interchangeable, so the
           comparison below is BTFR-to-BTFR where it can be.{' '}
           Cold Dark Matter (CDM) models predict a range of intrinsic scatter in these relations from halo-to-halo assembly
           diversity. The measured value,
@@ -91,13 +91,13 @@ export default function CdmDiscrimination() {
           source session&apos;s own internal figure (&#x2248;0.085 dex from halo-concentration scatter, Session 610; <strong>superseded</strong> by the published Desmond 2017 benchmark below, and kept here only as provenance)
           &mdash; no external published CDM scatter estimate (semi-analytic or hydrodynamic-simulation) has been
           cited or checked against, so the CDM-consistency verdict is internally coherent but not yet anchored
-          to the literature&apos;s range. <strong>External benchmark, first look (2026-10-09, after a researcher visitor
-          noted it had been queued for three months):</strong> Desmond 2017 (MNRAS 472, L35; arXiv:1706.01017) is a BTFR-to-BTFR
+          to the literature&apos;s range. <strong>External benchmark, first look (2026-10-09, after three months
+          queued):</strong> Desmond 2017 (MNRAS 472, L35; arXiv:1706.01017) is a BTFR-to-BTFR
           comparison in baryonic mass. Halo abundance matching gives SPARC-like mock samples with a typical BTFR scatter of
           &ldquo;&sim;0.25 dex&rdquo;, &ldquo;3.6&sigma; discrepant with the SPARC value of &sim;0.11 dex&rdquo; (quoted verbatim);
           the paper&apos;s table is in log V<sub>f</sub> (SPARC 0.029, abundance matching 0.064, and 0.061 with zero galaxy&ndash;halo scatter), so the &ldquo;0.061&rdquo; is a 5% change in log V, not a fall from 0.25 (corrected 2026-10-24: this sentence put 0.061 beside the log-M<sub>b</sub> &ldquo;0.25&rdquo; as if both were in one unit). The one external &Lambda;CDM figure checked, ~0.25 dex, is a scatter in log
           baryonic mass; the internal 0.085 is a residual on W50 velocity widths, so no ratio between the two means anything (until 2026-11-18 this
-          sentence called the first &ldquo;about 3&times;&rdquo; the second; a researcher persona pointed out the unit mismatch). The &ldquo;sits inside the CDM range&rdquo; verdict above is <strong>not supported by the
+          sentence called the first &ldquo;about 3&times;&rdquo; the second, across mismatched units). The &ldquo;sits inside the CDM range&rdquo; verdict above is <strong>not supported by the
           literature as it stands</strong>. It was suspended rather than reversed: the 0.086 (independent of V, as the box above shows) is on ALFALFA W50 widths after an
           in-sample TFR-residual mass-to-light correction, not on SPARC V<sub>flat</sub>. (A sentence here said Desmond&apos;s 0.061 (in log V)
           shows the prediction depends strongly on the galaxy&ndash;halo scatter. The paper says the opposite: the scatter &ldquo;cannot be
@@ -186,7 +186,7 @@ export default function CdmDiscrimination() {
             executed 2026-07-14 in the research repo gives r&sup2; = 0.0001: refuted by execution); see{' '}
             <Link href="/tier-1-existing#TEST-05" style={{ color: 'var(--color-accent-blue)' }}>Tier 1: TEST-05</Link>{' '}
             for the adjudication and the TEST-03 provenance error it had been conflated with.{' '}
-            <strong>Does that null constrain MOND&apos;s EFE? (added 2026-10-18, simulated-visitor researcher persona)</strong>{' '}
+            <strong>Does that null constrain MOND&apos;s EFE?</strong>{' '}
             Only weakly, and it was never scored that way. The density tracer is a poor proxy for the external field: on the same
             141 galaxies it correlates with Chae et al.&apos;s external-field estimate e<sub>env</sub> at r&nbsp;=&nbsp;+0.43
             (r&sup2;&nbsp;=&nbsp;0.19), so most of any EFE signal would not reach it. Regressing the same RAR offsets directly on
@@ -222,7 +222,7 @@ export default function CdmDiscrimination() {
           <p style={{ margin: '0.5rem 0 0' }}>
             So, as written, the framework is a MOND interpolating function in galaxies and &Lambda;CDM, cold dark matter included, in
             cosmology, side by side. That is a coherent position (hybrid dark-matter models sit near it), but it is not a unification, and
-            which dark-matter story the framework keeps is an open decision for the project lead. (Box added 2026-11-18 at a researcher persona&apos;s request.)
+            which dark-matter story the framework keeps is an open decision for the project lead.
           </p>
         </div>
 
@@ -234,8 +234,7 @@ export default function CdmDiscrimination() {
           Against the internal 0.085 dex it looked consistent; against Desmond 2017&apos;s abundance-matching ~0.25 dex it sits
           about 3&times; <em>below</em> CDM. (That ratio compared a log-mass scatter with a velocity-width residual and is withdrawn.) That would be the known BTFR-tightness problem for &Lambda;CDM, which MOND explains
           with near-zero intrinsic scatter, so even the restored reading would favour the MOND class, not this framework.
-          Neither reading is a win here (until 2026-10-16 this box still said &ldquo;consistent with CDM&rdquo;; flagged by a
-          simulated-visitor graduate persona). Also:
+          Neither reading is a win here (until 2026-10-16 this box still said &ldquo;consistent with CDM&rdquo;). Also:
           the framework&apos;s registered environment prediction was refuted when run as registered
           (r&sup2;&nbsp;=&nbsp;0.0001 vs a &gt;20% claim, 2026-07-14); and no reading of
           either result separates Synchronism from MOND, which remains the framework&apos;s actual

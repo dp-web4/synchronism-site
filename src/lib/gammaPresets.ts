@@ -77,7 +77,9 @@ export const GAMMA_PRESETS: GammaPreset[] = [
       'A million atoms share one quantum state in a BEC — maximal quantum coherence — yet this "coherence" function scores it nearly flat and low. That mismatch is why the site warns that C is not quantum coherence.',
   },
   {
-    label: 'BCS superconductor (10⁷ — mid of physical 10⁶–10⁹)',
+    // Range re-derived 2026-12-11 (graduate visitor): ξ³n gives 3×10⁶ (Nb) to 7×10¹¹ (Al); counting only
+    // pairs in the Δ/E_F shell gives ~10³ (Nb) to ~10⁷ (Al). The old "10⁶–10⁹" matched neither convention.
+    label: 'BCS superconductor (10⁷, within the physical 10³–10¹², which depends on how pairs are counted and on the metal)',
     ncorr: 10000000,
     story:
       'Ten million Cooper pairs overlap in a superconductor, so γ collapses to ~0.0006 — the flattest curve on this tool. That is the audited failure in one click: a real superconductor has one of the SHARPEST transitions in nature, and this formula gives it the flattest. The formula’s sharpness direction is inverted.',

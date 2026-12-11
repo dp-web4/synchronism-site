@@ -13,7 +13,9 @@ export default function KeyClaims() {
       <Breadcrumbs currentPath="/key-claims" />
       <h1>Key Claims</h1>
       <p className="hero-subtitle" style={{ marginBottom: '0.5rem' }}>
-        The framework&apos;s three claims, what is new in each, and how each fared.
+        The project&apos;s question is on the landing page: how does coherence enable emergence across scales? Below are the
+        framework&apos;s three physics claims, which come from its picture of reality (one substrate, with observers as patterns
+        inside it): what is new in each, and how each fared.
       </p>
 
       <section className="section content-width">
@@ -28,7 +30,7 @@ export default function KeyClaims() {
             <strong>How to read this page.</strong> Each claim is presented with what&apos;s genuinely new,
             the current evidence, an honest caveat, and the experiment that would kill it. The first claim
             is the foundational one &mdash; the others follow from it. That is the logical order, top-down; the evidence order runs
-            bottom-up (the most exciting-sounding claims are the least tested), which is why the landing page suggests reading the list from the bottom.
+            bottom-up: the most exciting-sounding claims are the least tested.
           </p>
           <p style={{ color: 'var(--color-text-muted)', margin: 0, fontSize: '0.8rem' }}>
             Status labels (Untested, Speculative, etc.) follow the site&apos;s{' '}
@@ -240,7 +242,7 @@ export default function KeyClaims() {
               ceiling belongs to one wiring: floored division, g<sub>obs</sub> = g<sub>bar</sub>/C<sub>f</sub> with C<sub>f</sub> &ge; &Omega;<sub>m</sub>, caps the boost at 3.17
               for any parameter choice. Under quadrature, v&sup2; = v<sub>b</sub>&sup2; + (V<sub>flat</sub>&middot;C)&sup2;, C &le; 1 bounds the added <em>velocity</em> by V<sub>flat</sub>,
               but the boost 1 + (V<sub>flat</sub>&middot;C/v<sub>b</sub>)&sup2; is unbounded as v<sub>b</sub> &rarr; 0; quadrature fails by circularity (V<sub>flat</sub> in, V<sub>flat</sub> out),
-              not by a ceiling. (Corrected 2026-11-20; until then this sentence said C &le; 1 bounds the quadrature boost, which a graduate simulated-visitor persona showed is false.) Count currency: the &ldquo;1 refutation&rdquo; is the
+              not by a ceiling. Count currency: the &ldquo;1 refutation&rdquo; is the
               quoted 2026-02 audit&apos;s count for the quantum arc; the site-wide count is{' '}
               {REFUTATIONS_EXECUTED} executed refutations ({REFUTATIONS_ON_EXTERNAL_DATA} on external data) &mdash; the boost ceiling quoted here was
               subsequently cashed out as two of them, TEST-09 and TEST-10.)
@@ -273,9 +275,7 @@ export default function KeyClaims() {
               every scan period (for slow scans this is now checked against data on{' '}
               <Link href="/two-reframes#t-scan-interference" style={{ color: 'var(--color-accent-blue)' }}>Two Reframes</Link>), and the version
               that keeps the phases is standard quantum mechanics in different words. That is why the badge stays Speculative rather than
-              becoming a prediction: what is left is a way of talking about QM, not a rival to it. (Raised by a graduate-student simulated-visitor
-              persona, 2026-11-22. Until then this card&apos;s caveat read &ldquo;untestable as stated without a scan period&rdquo;, which missed that the
-              objection applies first.){' '}
+              becoming a prediction: what is left is a way of talking about QM, not a rival to it. {' '}
               <strong>Status of the two readings:</strong> the literal sequential scan is excluded by single-photon interference; the
               interpretation that keeps the phases is untested (the Speculative badge above scores this reading only).
             </p>
@@ -565,7 +565,7 @@ export default function KeyClaims() {
           </p>
           <div style={{ background: 'rgba(245, 158, 11, 0.06)', border: '1px solid rgba(245, 158, 11, 0.25)', borderRadius: '0.375rem', padding: '0.7rem 1rem', fontSize: '0.82rem', color: 'var(--color-text-secondary)', marginBottom: '1rem' }}>
             <strong>&ldquo;~13%&rdquo; needs an error bar to mean anything.</strong> A bare
-            percentage is the one soft overclaim an external reviewer found on this page, because 13% reads
+            percentage is a soft overclaim, because 13% reads
             very differently against three different denominators:
             <ul style={{ marginTop: '0.4rem', marginBottom: '0.4rem', paddingLeft: '1.1rem', lineHeight: 1.7 }}>
               <li>Against SPARC&apos;s <em>random</em> error alone (&plusmn;0.02), the 0.158 offset is <strong>~7.9&#x03C3;</strong> &mdash; this is the number that used to be quoted bare, and it is the wrong denominator.</li>
@@ -592,10 +592,7 @@ export default function KeyClaims() {
             not failing, and becomes a constraint only when a&#x2080;&apos;s systematic budget shrinks ~5&times;.
             Read it as one more sign that a&#x2080; &#x2248; cH&#x2080;/2&#x03C0; is bookkeeping rather than a
             derivation — but not as &ldquo;no statement.&rdquo;{' '}
-            <em style={{ color: 'var(--color-text-muted)' }}>(Softened 2026-09-06: from 2026-07-27 this box read
-            &ldquo;above even SH0ES by several &#x03C3;&rdquo; &mdash; an error-bar deflation the explorer had
-            flagged on 2026-07-26 and a researcher persona flagged again. An over-refutation, for once in the
-            framework&apos;s disfavour.)</em>
+
           </div>
 
           <p style={{ fontWeight: 500, marginBottom: '0.75rem' }}>
@@ -628,7 +625,7 @@ export default function KeyClaims() {
             <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>). Under V<sup>0.5</sup> mass does not cancel
             (log max x rises with log V<sub>flat</sub> at slope +2.42). The verdict stood; the reason given for it depended on the slip. Milgrom&apos;s
             locality no-go (a local-density function cannot reproduce an acceleration-space law) remains the general argument.{' '}
-            <em>Scope narrowed 2026-09-08 (visitor graduate persona):</em> mass cancels from ρ/ρ<sub>crit</sub>;
+            Mass cancels from ρ/ρ<sub>crit</sub>;
             radius does not (ρ/ρ<sub>crit</sub> ∝ 1/(A·G·R²)), so &ldquo;no galaxy crosses&rdquo; is a statement about the
             calibration A = 0.029 (the units slip, which puts the knee 2.5×10⁴ above sampled disk densities; the archive&apos;s 0.028&middot;V<sup>0.5</sup> puts it about 13× above the median), not about all calibrations.
             Under the <em>measured</em> velocity-blind knee of 0.161 M<sub>☉</sub>/pc³ (2026-08-27) the densest 1% of SPARC
@@ -655,9 +652,7 @@ export default function KeyClaims() {
               bound system in any sector can, at any &#x2113;, because{' '}
               <Link href="/critical-density" style={{ color: 'var(--color-accent-blue)' }}>&#x03C1;/&#x03C1;<sub>crit</sub>
               &#x2272; 0.019&#x03B2;<sub>J</sub>&sup2;</Link> is a virial ratio. What is <em>not</em> true is the
-              unrestricted &ldquo;for any value of the calibration constant.&rdquo; Caught by an outside reader
-              recomputing the ratio; the erroneous quantifier came from an internal summary that dropped it while
-              carrying the formula that contradicts it.
+              unrestricted &ldquo;for any value of the calibration constant.&rdquo;
             </p>
           </div>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
@@ -725,9 +720,7 @@ export default function KeyClaims() {
               not new data. Standard MOND + M/L corrections explain the rotation-curve variance this framework was tested on. MOND&apos;s own open problems (galaxy-cluster residual mass, the Solar-System Cassini quadrupole) apply here unchanged.
             </p>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', margin: '0.5rem 0 0' }}>
-              <strong style={{ color: '#f59e0b' }}>Sharpened 2026-09-07 (simulated-visitor graduate-physics persona):
-              &ldquo;MOND-equivalent&rdquo; is an understatement, and this box used to end &ldquo;the mechanism is
-              novel; the predictions are not.&rdquo;</strong> The equivalence is not a fit outcome or a tail
+              <strong style={{ color: '#f59e0b' }}>&ldquo;MOND-equivalent&rdquo; is an understatement.</strong> The equivalence is not a fit outcome or a tail
               approximation &mdash; it is an algebraic identity. Since e<sup>&#x03B3;ln(1+x)</sup> = (1+x)<sup>&#x03B3;</sup>,
               C = tanh(&#x03B3;&thinsp;ln(1+x)) = [(1+x)<sup>2&#x03B3;</sup>&minus;1]/[(1+x)<sup>2&#x03B3;</sup>+1] exactly, and at{' '}
               <strong>&#x03B3; = &frac12;</strong> this is <strong>C = x/(x+2) = &#x03BC;<sub>simple</sub>(x/2)</strong>{' '}
@@ -769,8 +762,7 @@ export default function KeyClaims() {
             different radial acceleration relations. Synchronism predicts this; so does standard MOND via its
             External Field Effect (Chae et al. 2020/2021) &mdash; so a detection would not discriminate the two.
             <strong> Corrected 2026-07-09:</strong> the claim that this was &ldquo;run (Session #616), R&sup2; = 0.14,
-            kill criterion triggered&rdquo; conflated two different tests on two different samples (verified
-            independently by the explorer track 2026-07-08 and two simulated-visitor personas 2026-07-09). The registered
+            kill criterion triggered&rdquo; conflated two different tests on two different samples. The registered
             TEST-03 environment-density test on the 14,585-galaxy ALFALFA&ndash;SDSS (Arecibo Legacy Fast ALFA HI survey &times; Sloan Digital Sky Survey) sample has never actually been run.
           </p>
           <div style={{

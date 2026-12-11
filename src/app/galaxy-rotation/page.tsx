@@ -15,8 +15,9 @@ export default function GalaxyRotation() {
       <Breadcrumbs currentPath="/galaxy-rotation" />
       <PathNav currentPath="/galaxy-rotation" />
       <h1>Galaxy Rotation Curves</h1>
-      <ValidationBadge status="failed" label="Failed — density-keyed form ΔBIC +2843; γ = 2 compander disfavoured at about 2σ (each law's own Υ: ΔBIC +46 by point, galaxy-bootstrap 95% −26 to +132; ≈ 2σ from a γ = 2 twin world); the frozen-Υ +184 / +11 are history" />{' '}
-      <ValidationBadge status="reparametrization" label="Acceleration-keyed fit is a MOND μ at every γ; MOND's simple μ exactly at γ = ½ (algebraic wiring; the action form gives a different μ)" />
+      <ValidationBadge status="failed" label="the density-keyed law loses to the acceleration-keyed form (MOND's μ) on SPARC; the γ = 2 pin does slightly worse than MOND (about 2σ)" />{' '}
+      <ValidationBadge status="reparametrization" label="the acceleration-keyed fit is MOND's μ at every γ" />{' '}
+      <a href="#gamma2-verdict-table" style={{ color: 'var(--color-accent-blue)', fontSize: '0.8rem' }}>(the numbers)</a>
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         <p>
           Galaxy rotation curves are the most important empirical test for any theory of gravity at
@@ -52,9 +53,8 @@ export default function GalaxyRotation() {
         </div>
         <p style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', marginTop: '0.4rem' }}>
           Sub-note: the registered ALFALFA test, TEST-03, was never run as registered (see correction below), so that one
-          test is <em>untested</em>. Until 2026-09-19 that was this page&apos;s only badge, which undersold the page&apos;s own
-          opening verdict; the two badges above are the ones the{' '}
-          <Link href="/galaxy-plotter" style={{ color: 'var(--color-accent-blue)' }}>Galaxy Plotter</Link> already carried
+          test is <em>untested</em>. The two badges above match the{' '}
+          <Link href="/galaxy-plotter" style={{ color: 'var(--color-accent-blue)' }}>Galaxy Plotter</Link>&apos;s
           for the same content.
         </p>
 
@@ -116,33 +116,27 @@ export default function GalaxyRotation() {
         </div>
 
         <div id="vflat-twice" style={{ background: 'rgba(245,158,11,0.07)', border: '1px solid rgba(245,158,11,0.3)', borderRadius: '0.375rem', padding: '0.75rem 1rem', marginBottom: '1rem', fontSize: '0.9rem', color: 'var(--color-text-secondary)', scrollMarginTop: '5rem' }}>
-          <strong style={{ color: '#f59e0b' }}>The published density law is handed V<sub>flat</sub> twice, so it cannot predict a flat curve (stated in one place 2026-11-10).</strong>{' '}
-          The calibration &rho;<sub>crit</sub> = 0.028&middot;V<sub>flat</sub><sup>0.5</sup> (the archive&apos;s own sessions; the site used 0.029&middot;V<sub>flat</sub>&sup2;
-          until 2026-11-14, a units slip, and the objection is the same for both) sets the knee from the galaxy&apos;s asymptotic speed, and the
+          <strong style={{ color: '#f59e0b' }}>The published density law is handed V<sub>flat</sub> twice, so it cannot predict a flat curve.</strong>{' '}
+          The calibration &rho;<sub>crit</sub> = 0.028&middot;V<sub>flat</sub><sup>0.5</sup> (the archive&apos;s own sessions; the objection is the same for the retired units-hybrid
+          0.029&middot;V<sub>flat</sub>&sup2;) sets the knee from the galaxy&apos;s asymptotic speed, and the
           display wiring v&sup2; = v<sub>b</sub>&sup2; + (V<sub>flat</sub>&middot;C)&sup2; sets the boost&apos;s amplitude from the same speed. V<sub>flat</sub> is the
           quantity a rotation-curve law exists to predict. A law whose knee and amplitude are both set by it is handed the answer, so a match
           would not have counted, and the mismatch it actually produces (a tilt: 0.21 dex too high in bright inner discs and 0.21 dex too low in the deep regime, &Delta;BIC +8,404 at the archive&apos;s form; a boost at the Sun of
           2.7&ndash;10.5 under the unfloored division wiring, whose change with height the vertical Oort data exclude; the floored C<sub>f</sub> caps it at 3.17)
           is a separate failure. The Milky Way knee at the archive&apos;s form is about 0.42 M<sub>&#x2609;</sub>/pc&sup3;, so bright disc centres cross it
-          (45 of 122 SPARC galaxies have points above it). (Until 2026-11-20 this paragraph led with the units-slip numbers: C &asymp; 10<sup>&minus;5</sup>, a
-          3.5&times;10<sup>4</sup> boost, a Milky Way knee of 1.5&times;10&sup3; M<sub>&#x2609;</sub>/pc&sup3;, and &ldquo;every galaxy sits on the linear branch&rdquo;, which
-          held only at 0.029&middot;V&sup2;; a graduate simulated-visitor persona.) This was said in pieces on <Link href="/coherence-function" style={{ color: 'var(--color-accent-blue)' }}>Coherence Function</Link>,{' '}
+          (45 of 122 SPARC galaxies have points above it). The pieces are also on <Link href="/coherence-function" style={{ color: 'var(--color-accent-blue)' }}>Coherence Function</Link>,{' '}
           <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link> and the{' '}
-          <Link href="/galaxy-plotter" style={{ color: 'var(--color-accent-blue)' }}>Galaxy Curve Plotter</Link>; a graduate-physics reader asked for it as one sentence.
+          <Link href="/galaxy-plotter" style={{ color: 'var(--color-accent-blue)' }}>Galaxy Curve Plotter</Link>.
           It is also an MRH violation on the framework&apos;s own terms: C(&rho;(r), M<sub>total</sub>) is not C(&rho;(r)).
         </div>
 
         <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-          <strong>The literature already contains both this obstruction and its known escapes
-          (noted 2026-07-10; corrected 2026-07-27):</strong> density-dependent transitions are a mature
-          field (symmetron/chameleon screening). This paragraph previously claimed that &ldquo;the
-          &#x03C1;-vs-g<sub>bar</sub> variable mismatch is the standard reason screened scalars
-          don&apos;t reproduce MOND.&rdquo; <strong>That attribution was never sourced and is wrong</strong>:
-          the screening literature does not make it, and Burrage, Copeland &amp; Millington, PRD 95,
+          <strong>The literature already contains both this obstruction and its known escapes:</strong> density-dependent transitions are a mature
+          field (symmetron/chameleon screening). The screening literature does <strong>not</strong> say that the
+          &#x03C1;-vs-g<sub>bar</sub> variable mismatch is why screened scalars don&apos;t reproduce MOND, and Burrage, Copeland &amp; Millington, PRD 95,
           064050 (2017) reproduce the shape of the radial acceleration relation across 153 SPARC galaxies with a scalar
           keyed on local volumetric &#x03C1;(r) and universal Lagrangian parameters. That holds under their stated approximation of a
-          sample-constant effective density, with each galaxy following the relation only up to a systematic scaling (scoped 2026-11-30;
-          until then this sentence read as a full reproduction). Their extra force is
+          sample-constant effective density, with each galaxy following the relation only up to a systematic scaling. Their extra force is
           the <em>gradient</em> of a function of &#x03C1;, not a multiplier on g — which is what lets a
           density-keyed field track an acceleration-keyed relation, and is precisely what C(&#x03C1;)
           does not do. See the counterexample paragraph on{' '}
@@ -166,9 +160,9 @@ export default function GalaxyRotation() {
               {' '}<a href="http://astroweb.cwru.edu/SPARC/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-accent-blue)', fontSize: '0.8rem' }}>[Public data]</a>
             </p>
             <ul style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
-              <li>Tight RAR: 0.057 dex rms residual once each galaxy&apos;s M/L, distance and inclination are fitted — <em>Li, Lelli, McGaugh &amp; Schombert 2018 (arXiv:1803.00022, abstract read 2026-11-11), a literature value restated here, not a result of this framework. It is not comparable to this page&apos;s 0.1437 dex, which holds those three fixed. Until 2026-11-11 this line credited McGaugh et al. 2016 and said &ldquo;confirmed&rdquo;.</em></li>
+              <li>Tight RAR: 0.057 dex rms residual once each galaxy&apos;s M/L, distance and inclination are fitted — <em>Li, Lelli, McGaugh &amp; Schombert 2018 (arXiv:1803.00022, abstract read 2026-11-11), a literature value restated here, not a result of this framework. It is not comparable to this page&apos;s 0.1437 dex, which holds those three fixed.</em></li>
               <li>The coherence function fits within the scatter only at free &#x03B3;&nbsp;&#x2248;&nbsp;0.49, where it is MOND&apos;s simple &#x03BC; (inherited, not a Synchronism result). The framework&apos;s pinned &#x03B3;&nbsp;=&nbsp;2 is disfavoured at about 2σ, a close call: with each law&apos;s own &Upsilon;, &Delta;BIC is +46 by point and +2.7 by galaxy (1.9&ndash;2.3σ with &Upsilon;, D, i refitted per galaxy). The frozen-&Upsilon; +184 and +11 are superseded; <a href="#gamma2-verdict-table" style={{ color: 'var(--color-accent-blue)' }}>all four figures, labelled</a>.</li>
-              <li>Environment dependence: <strong>null</strong>. The 2026-07-14 environment run (Tier 1 TEST-03s; the archive numbers it S177 / TEST-08) gives r&sup2;&nbsp;=&nbsp;0.0001 (N&nbsp;=&nbsp;141, p&nbsp;=&nbsp;0.89) against a registered prediction of &gt;&nbsp;20% of the scatter and a kill bar of r&sup2;&nbsp;&lt;&nbsp;0.09, so the kill fired (see <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1</Link>). These two bullets read &ldquo;fits within observational scatter&rdquo; and &ldquo;environment effects visible&rdquo; until 2026-09-27.</li>
+              <li>Environment dependence: <strong>null</strong>. The 2026-07-14 environment run (Tier 1 TEST-03s; the archive numbers it S177 / TEST-08) gives r&sup2;&nbsp;=&nbsp;0.0001 (N&nbsp;=&nbsp;141, p&nbsp;=&nbsp;0.89) against a registered prediction of &gt;&nbsp;20% of the scatter and a kill bar of r&sup2;&nbsp;&lt;&nbsp;0.09, so the kill fired (see <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1</Link>).</li>
             </ul>
           </div>
           <div className="card card-highlight">
@@ -181,8 +175,8 @@ export default function GalaxyRotation() {
               {' '}<a href="https://www.sdss.org/dr17/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-accent-blue)', fontSize: '0.8rem' }}>[SDSS DR17]</a>
             </p>
             <ul style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
-              <li>No environment result exists for this sample: the registered TEST-03 environment-density test on it was never run. The p&nbsp;=&nbsp;5&nbsp;&times;&nbsp;10<sup>&minus;6</sup>, R&sup2;&nbsp;=&nbsp;0.14 figure this bullet used to show is a different measurement on a different sample (SPARC, N&nbsp;&asymp;&nbsp;130&ndash;175) of a different predictor: <strong>Hubble type</strong>, not environment (see the Honest Caveat below).</li>
-              <li>&#x03C3;<sub>int</sub> = 0.086 &plusmn; 0.003 dex is <strong>not a BTFR scatter: it is independent of V (shuffling V across galaxies gives 0.0870 vs 0.0864; explorer 2026-10-23), the residual of an in-sample photometric mass model</strong>, so it has no CDM or MOND verdict (corrected 2026-10-24; the like-for-like inverse BTFR on the same 677 galaxies is 0.073 dex in log V, against abundance matching&apos;s 0.064). Before that it read: <strong>equal to the source session&apos;s own CDM figure</strong>, not to published &Lambda;CDM predictions (Desmond 2017 abundance matching gives ~0.25 dex; a verdict suspended on 2026-10-09 and withdrawn 2026-10-24; z&nbsp;=&nbsp;+0.5 in the source session&apos;s definitive run), not below CDM. An earlier &minus;6.2&sigma; &ldquo;below CDM&rdquo; reading from an intermediate session was retracted in-archive as premature once distance-noise modeling was added; the verdict is also modeling-choice-dependent (z ranges +0.5 to +64). See{' '}
+              <li>No environment result exists for this sample: the registered TEST-03 environment-density test on it was never run. The p&nbsp;=&nbsp;5&nbsp;&times;&nbsp;10<sup>&minus;6</sup>, R&sup2;&nbsp;=&nbsp;0.14 figure sometimes attached to it is a different measurement on a different sample (SPARC, N&nbsp;&asymp;&nbsp;130&ndash;175) of a different predictor: <strong>Hubble type</strong>, not environment (see the Honest Caveat below).</li>
+              <li>&#x03C3;<sub>int</sub> = 0.086 &plusmn; 0.003 dex is <strong>not a BTFR scatter: it is independent of V (shuffling V across galaxies gives 0.0870 vs 0.0864; explorer 2026-10-23), the residual of an in-sample photometric mass model</strong>, so it has no CDM or MOND verdict (the like-for-like inverse BTFR on the same 677 galaxies is 0.073 dex in log V, against abundance matching&apos;s 0.064). See{' '}
                 <Link href="/cdm-discrimination" style={{ color: 'var(--color-accent-blue)' }}>CDM Discrimination</Link> for the full history.</li>
               <li>Cluster vs. field scatter: no executed comparison on this sample.</li>
             </ul>
@@ -225,7 +219,6 @@ export default function GalaxyRotation() {
             <div style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
               &#x03C3;<sub>int</sub> (dex), ALFALFA&ndash;SDSS: not a BTFR scatter: it is independent of V (shuffling V across galaxies gives 0.0870 vs 0.0864; explorer 2026-10-23), the residual of an in-sample photometric mass model; <em>not</em> the RAR scatter either (SPARC RAR &asymp; 0.057);{' '}
               <Link href="/cdm-discrimination" style={{ color: 'var(--color-accent-blue)' }}>which relation</Link>
-              <span style={{ display: 'block', fontSize: '0.75rem', color: 'var(--color-text-muted)' }}>(labelled 2026-10-23 as a BTFR scatter; relabelled 2026-10-24, explorer: it is not one)</span>
             </div>
           </div>
           <div className="card" style={{ textAlign: 'center' }}>
@@ -234,7 +227,7 @@ export default function GalaxyRotation() {
               environment effect on RAR scatter (null; kill fired)
             </div>
             <div style={{ fontSize: '0.75rem', color: '#f59e0b', marginTop: '0.25rem' }}>
-              SPARC &times; Cosmicflows-4, N&nbsp;=&nbsp;141, p&nbsp;=&nbsp;0.89 (TEST-03s). This tile showed &ldquo;5&nbsp;&times;&nbsp;10<sup>&minus;6</sup>: p-value for environment effect&rdquo; until 2026-10-21; that p belongs to Hubble type, not environment
+              SPARC &times; Cosmicflows-4, N&nbsp;=&nbsp;141, p&nbsp;=&nbsp;0.89 (TEST-03s). The p&nbsp;=&nbsp;5&nbsp;&times;&nbsp;10<sup>&minus;6</sup> sometimes quoted belongs to Hubble type, not environment
             </div>
           </div>
           <div className="card" style={{ textAlign: 'center' }}>
@@ -283,8 +276,8 @@ export default function GalaxyRotation() {
           <strong>Is there an environment effect in the RAR scatter? On the one run that measured environment, no.</strong>{' '}
           SPARC galaxies placed in the Cosmicflows-4 density field give r&sup2;&nbsp;=&nbsp;0.0001 (N&nbsp;=&nbsp;141, p&nbsp;=&nbsp;0.89),
           against a registered prediction of more than 20% of the scatter, so the kill fired. The p&nbsp;=&nbsp;5&times;10<sup>&minus;6</sup>,
-          R&sup2;&nbsp;=&nbsp;0.14 result that this paragraph called &ldquo;real and statistically significant&rdquo; environment dependence until
-          2026-10-21 measures something else: <strong>RAR scatter against Hubble type</strong> on SPARC (Sessions 376&ndash;378). Session 381
+          R&sup2;&nbsp;=&nbsp;0.14 result
+          measures something else: <strong>RAR scatter against Hubble type</strong> on SPARC (Sessions 376&ndash;378). Session 381
           then tested whether type stands in for environment. It does not: within each morphological type an isolation proxy predicts
           nothing (r&nbsp;=&nbsp;+0.003, p&nbsp;=&nbsp;0.97), and rotation-curve roughness accounts for the type signal (type becomes
           non-significant once roughness is controlled, p&nbsp;=&nbsp;0.61). So the significant number is a real morphology effect with a
@@ -295,14 +288,12 @@ export default function GalaxyRotation() {
         </p>
         <div className="card" style={{ borderLeft: '3px solid #f59e0b', marginBottom: '1rem', padding: '0.75rem 1rem' }}>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', margin: '0 0 0.5rem 0' }}>
-            <strong>Correction (2026-07-09) — TEST-03/TEST-05 provenance:</strong> This page previously said
-            R² = 0.14 was TEST-03&apos;s result on this 14,585-galaxy sample and that it tripped TEST-03&apos;s
-            kill criterion. It doesn&apos;t: at N = 14,585, R² = 0.14 implies p of order 10<sup>&minus;500</sup>, not
+            <strong>TEST-03/TEST-05 provenance:</strong> R² = 0.14 is not TEST-03&apos;s result on this 14,585-galaxy
+            sample and did not trip TEST-03&apos;s kill criterion: at N = 14,585, R² = 0.14 implies p of order 10<sup>&minus;500</sup>, not
             5&times;10<sup>&minus;6</sup> — the pair is self-consistent only at SPARC scale, TEST-05&apos;s sample.
             TEST-03&apos;s actual environment-density result on this sample was never computed as registered.
             TEST-05, which does own this statistic on its registered terms, met its own criterion (rejecting
-            independence) — briefly reclassified MOND-shared (2026-07-09), a tie dissolved on adjudication
-            2026-07-15: the two frameworks&apos; environment levers differ by ~50&times;&ndash;5,000&times; (local
+            independence), and the result is not MOND-shared: the two frameworks&apos; environment levers differ by ~50&times;&ndash;5,000&times; (local
             density vs external acceleration), so the axis discriminates; honest status is &ldquo;never run as
             registered.&rdquo; Full trace on{' '}
             <Link href="/tier-1-existing#TEST-03" style={{ color: 'var(--color-accent-blue)' }}>Tier 1: TEST-03</Link>{' '}
@@ -470,7 +461,7 @@ export default function GalaxyRotation() {
             &mdash; MOND&apos;s simple interpolating function <em>for all x</em>, not just in the tail, with
             a&#x2080; &rarr; 2a&#x2080;. (&ldquo;&#x03B3; = &frac12;&rdquo; is an L2 statement, the algebraic or plain field-equation wiring. Under the
             action-derived L3 wiring the effective μ is C + &frac12;xC&prime;, which at &#x03B3; = &frac12; is x(x+3)/(x+2)&sup2;, <em>not</em> &#x03BC;<sub>simple</sub>: its deep limit is 3x/4, so a&#x2080; = (4/3)a&#x2080;&prime; there, not 2a&#x2080;&prime;. The tanh-log family maps onto itself, and the same
-            fitted curve sits at &#x03B3; &asymp; 0.44 with identical RMS; explorer 2026-10-13. <strong>Which equation each test used</strong> (added 2026-11-15 after graduate and researcher simulated-visitor personas each asked): the SPARC fits and the Galaxy Plotter use the algebraic &#x03BC;-form g<sub>bar</sub> = g<sub>obs</sub>&middot;C; TEST-25&apos;s Cassini quadrupole uses the quasi-linear (QUMOND) field equation built from that same &#x03BC; = C (code: <code style={{ fontSize: '0.78rem' }}>TanhLogNu</code> in Synchronism/simulations/sparc_cassini_q2.py); TEST-09/10 use the floored g<sub>bar</sub>-keyed division. The L3 action has been refit to SPARC but never run against Cassini, so it is untested there. That L3 is the <em>acceleration-keyed</em>{' '}
+            fitted curve sits at &#x03B3; &asymp; 0.44 with identical RMS; explorer 2026-10-13. <strong>Which equation each test used:</strong> the SPARC fits and the Galaxy Plotter use the algebraic &#x03BC;-form g<sub>bar</sub> = g<sub>obs</sub>&middot;C; TEST-25&apos;s Cassini quadrupole uses the quasi-linear (QUMOND) field equation built from that same &#x03BC; = C (code: <code style={{ fontSize: '0.78rem' }}>TanhLogNu</code> in Synchronism/simulations/sparc_cassini_q2.py); TEST-09/10 use the floored g<sub>bar</sub>-keyed division. The L3 action has been refit to SPARC but never run against Cassini, so it is untested there. That L3 is the <em>acceleration-keyed</em>{' '}
             action, L = (1/8&pi;G)&thinsp;C(|&nabla;&Phi;|/a&#x2080;&prime;)&thinsp;|&nabla;&Phi;|&sup2;, an AQUAL-type Lagrangian; the density-keyed action
             gives a different equation, see the box under GW170817 below.) <strong>x is defined once, and it matters which:</strong> here x = g<sub>obs</sub>/a&#x2080;&prime;, and
             the fit solves g<sub>bar</sub> = g<sub>obs</sub>&middot;C(g<sub>obs</sub>/a&#x2080;&prime;) implicitly for g<sub>obs</sub>, the
@@ -500,18 +491,18 @@ export default function GalaxyRotation() {
             Q₂ = (3 ± 3)×10⁻²⁷&nbsp;s⁻² (Hees, Folkner, Jacobson &amp; Park 2014, PRD 89, 102002); an updated DE440 analysis gives
             (1.6 ± 1.8)×10⁻²⁷&nbsp;s⁻² and puts the galaxy tension at 3&ndash;15σ depending on mass modelling (Park et&nbsp;al. 2026,
             PRD 114, 024066). The in-house numbers below already use the 2026 value; the 3&ndash;15σ range is theirs. Our own pre-registered squeeze used the point-count SPARC interval
-            (ΔBIC ≤ 10 ⇒ γ = 0.425&ndash;0.600) and found an empty intersection there (13.8σ fiducial on the footing calibrated on 2026-11-28; until 2026-11-30 this was quoted as about 18σ, from a likelihood with M/L pinned).
+            (ΔBIC ≤ 10 ⇒ γ = 0.425&ndash;0.600) and found an empty intersection there (13.8σ fiducial on the footing calibrated on 2026-11-28).
             With the galaxy as the unit, the retained
-            interval widens to roughly γ ≈ 0.3&ndash;1.7 (the registered statistic: the ΔBIC ≤ 10 band against the best fit, N = 166, nuisances frozen as in the original run; not the same object as the 95% interval [0.43, 0.95] on the best-fit &#x03B3; above, which profiles the nuisances), and the intersection is <strong>still empty</strong>. On the footing calibrated against the two published analyses (per-galaxy distance and inclination floating; explorer 2026-11-28), Cassini fails at 13.8σ fiducial, and with the bulge-dominated galaxies dropped and M/L free at 7.1σ for γ = 2 and 5.5σ for γ = 3. No disc M/L up to six times the stellar-population value gives a pass at γ = 1&ndash;3 (explorer 2026-11-30). The figures printed here until 2026-12-01 (14.5&ndash;19σ; 13&ndash;18σ without bulges) came from a likelihood with M/L pinned and no distance or inclination freedom, and are superseded (2026-11-06 and 11-07; scripts <code style={{ fontSize: '0.78rem' }}>maintainer/scripts/cassini_q2_at_sparc_profiled_a0_high_gamma.py</code> and <code style={{ fontSize: '0.78rem' }}>compander_cassini_nobulge_profiled_a0.py</code>). So TEST-25&apos;s in-house kill does not depend on N<sub>eff</sub>, and it sits in the count&apos;s rule-independent floor on{' '}
+            interval widens to roughly γ ≈ 0.3&ndash;1.7 (the registered statistic: the ΔBIC ≤ 10 band against the best fit, N = 166, nuisances frozen as in the original run; not the same object as the 95% interval [0.43, 0.95] on the best-fit &#x03B3; above, which profiles the nuisances), and the intersection is <strong>still empty</strong>. On the footing calibrated against the two published analyses (per-galaxy distance and inclination floating; explorer 2026-11-28), Cassini fails at 13.8σ fiducial, and with the bulge-dominated galaxies dropped and M/L free at 7.1σ for γ = 2 and 5.5σ for γ = 3. No disc M/L up to six times the stellar-population value gives a pass at γ = 1&ndash;3 (explorer 2026-11-30). So TEST-25&apos;s in-house kill does not depend on N<sub>eff</sub>, and it sits in the count&apos;s rule-independent floor on{' '}
             <a href="/honest-assessment#count-rule" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment</a>. This holds for a modified-Poisson (QUMOND) reading of the law; an algebraic g = g<sub>bar</sub>/C law has no external-field quadrupole, and its Solar-System test is the direct tail below.
             <details style={{ marginTop: '0.4rem', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}><summary style={{ cursor: 'pointer' }}>History of this paragraph</summary>
-            From 2026-10-24 to 2026-11-06 this paragraph said the galaxy-level intersection was &ldquo;narrow, not empty&rdquo;, with a steep-return survivor near γ ≈ 1.5&ndash;1.7, so the in-house kill fired only with points as independent. That relied on a Cassini pass at γ ≳ 1.5 computed with a₀ held fixed at 1.03×10⁻¹⁰ for every γ; with SPARC&apos;s a₀ no γ up to 3 passes. The conclusion was left behind for a day after the pass was withdrawn (found by a graduate simulated-visitor persona, 2026-11-07).
+            From 2026-10-24 to 2026-11-06 this paragraph said the galaxy-level intersection was &ldquo;narrow, not empty&rdquo;, with a steep-return survivor near γ ≈ 1.5&ndash;1.7, so the in-house kill fired only with points as independent. That relied on a Cassini pass at γ ≳ 1.5 computed with a₀ held fixed at 1.03×10⁻¹⁰ for every γ; with SPARC&apos;s a₀ no γ up to 3 passes. The conclusion was left behind for a day after the pass was withdrawn (corrected 2026-11-07).
             </details>
             <br /><br />
             <strong>This failure is shared with MOND&apos;s own functions.</strong> On the same instrument, McGaugh&apos;s
             RAR function ν = 1/(1&minus;e<sup>&minus;√y</sup>), the one fitted on this page, fails at 13.3σ on the fiducial sample, against the compander&apos;s 13.8σ (footing calibrated against the published analyses, explorer 2026-11-28).
             Desmond, Hees &amp; Famaey (2024, MNRAS 530, 1781) report 8.7σ against the 2014 Cassini value, and Park et al. (2026, arXiv:2602.17884) 15σ against the DE440 value.
-            With bulge-dominated galaxies dropped and M/L free, the δ-family (which contains McGaugh&apos;s function at δ = 1) has a sharper member that passes: δ = 3 at 1.3σ, for a SPARC cost of Δ(&minus;2 ln L) = +8.4. That matches Desmond, Hees &amp; Famaey, whose 8.7σ falls to 1.9σ with extra M/L freedom and no bulges. The compander gains much less from the same cut (7.1σ at γ = 2, 5.5σ at γ = 3, 2.2σ only as γ → ∞): above γ ≈ 1 its γ mainly moves the knee rather than sharpening the transition, so it has no sharp member to reach for. (Earlier in-house figures for this paragraph, from a likelihood with M/L pinned, were retired on 2026-11-30.)
+            With bulge-dominated galaxies dropped and M/L free, the δ-family (which contains McGaugh&apos;s function at δ = 1) has a sharper member that passes: δ = 3 at 1.3σ, for a SPARC cost of Δ(&minus;2 ln L) = +8.4. That matches Desmond, Hees &amp; Famaey, whose 8.7σ falls to 1.9σ with extra M/L freedom and no bulges. The compander gains much less from the same cut (7.1σ at γ = 2, 5.5σ at γ = 3, 2.2σ only as γ → ∞): above γ ≈ 1 its γ mainly moves the knee rather than sharpening the transition, so it has no sharp member to reach for.
             So TEST-25 closes one scale-universal tanh-log QUMOND realization, and it closes the RAR-preferred MOND
             functions just as hard. See{' '}
             <Link href="/tier-1-existing#TEST-25" style={{ color: 'var(--color-accent-blue)' }}>TEST-25</Link>{' '}
@@ -539,8 +530,8 @@ export default function GalaxyRotation() {
             1 &minus; C &asymp; 2x<sup>&minus;2γ</sup>, and that tail is what the perihelion bound (γ &lt; 0.87 excluded) probes.
             McGaugh&apos;s ν returns exponentially (ν &minus; 1 &asymp; e<sup>&minus;&radic;y</sup>), so it is immune to this direct tail; it fails
             only through the external-field quadrupole Q₂ that{' '}
-            <Link href="/tier-1-existing#TEST-25" style={{ color: 'var(--color-accent-blue)' }}>TEST-25</Link> uses, where the
-            compander was thought to pass at γ &#x2273; 1.5; with a<sub>0</sub> taken from SPARC at each γ it passes at no γ up to 3 (2026-11-06). When McGaugh&apos;s ν and simple μ are listed together as failing TEST-25, that is the
+            <Link href="/tier-1-existing#TEST-25" style={{ color: 'var(--color-accent-blue)' }}>TEST-25</Link> uses, where, with
+            a<sub>0</sub> taken from SPARC at each γ, the compander passes at no γ up to 3. When McGaugh&apos;s ν and simple μ are listed together as failing TEST-25, that is the
             quadrupole channel only. (
             <a href="https://github.com/dp-web4/synchronism-site/blob/main/explorer/findings/direct-tail-planetary-precession-floor-gamma-087-closes-point-level-not-galaxy-level.md" style={{ color: 'var(--color-accent-blue)' }}>finding</a>;
             supplementary precessions fitted without the tail in the dynamical model, the standard Iorio-style test.)
@@ -603,17 +594,14 @@ export default function GalaxyRotation() {
           <strong>Synchronism&apos;s posture:</strong> The coherence function C(&#x03C1;) is not a tensor-vector-scalar
           theory and does not introduce new propagating tensor degrees of freedom.
           It does not modify the graviton kinetic term or introduce derivative couplings of a scalar
-          to the metric that would change gravitational wave speed. That is a description of what has not been written, not a prediction. GW170817 bounds |c<sub>T</sub>/c &minus; 1| below ~10<sup>&minus;15</sup>; the framework has no relativistic completion, and its one radiative model (scalar inflow) is already refuted for having no spin-2 waves, so c<sub>T</sub> = c is an unaddressed constraint, not a passed one. (Until 2026-11-11 this paragraph ended: the framework&apos;s
-          prediction is c<sub>GW</sub> = c by construction, and GW170817 does not apply. That was wrong; the Honest Assessment statement is the one kept.)
+          to the metric that would change gravitational wave speed. That is a description of what has not been written, not a prediction. GW170817 bounds |c<sub>T</sub>/c &minus; 1| below ~10<sup>&minus;15</sup>; the framework has no relativistic completion, and its one radiative model (scalar inflow) is already refuted for having no spin-2 waves, so c<sub>T</sub> = c is an unaddressed constraint, not a passed one.
         </p>
         <div style={{ background: 'rgba(245, 158, 11, 0.07)', border: '1px solid rgba(245, 158, 11, 0.25)', borderRadius: '0.375rem', padding: '0.7rem 1rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)', marginBottom: '1rem' }}>
           <strong style={{ color: '#f59e0b' }}>Open gap:</strong>{' '}
           This statement has not been formally derived from the framework&apos;s equations.
           The coherence field couples to density (ρ), not directly to the metric, and no <em>covariant</em> (relativistic)
           action containing C(ρ) has been written down, so the relationship between C(ρ) and GW propagation is undefined.
-          (Scope, added 2026-11-10 after a graduate-physics reader found this box contradicting the &ldquo;action-derived L3&rdquo;
-          wiring above. There are two non-relativistic actions, and an earlier version of this note mixed them; corrected
-          2026-11-13 after a graduate-physics reader worked the Euler&ndash;Lagrange equations.
+          (Scope: there are two non-relativistic actions, and the &ldquo;action-derived L3&rdquo; wiring above is the first.
           <span style={{ display: 'block', margin: '0.4rem 0 0.4rem 1rem' }}>
             <strong>Acceleration-keyed</strong>: L = (1/8&pi;G)&thinsp;C(|&nabla;&Phi;|/a&#x2080;&prime;)&thinsp;|&nabla;&Phi;|&sup2; + &rho;&Phi;. Varying &Phi; gives
             &nabla;&middot;[&mu;<sub>eff</sub>&nabla;&Phi;] = 4&pi;G&rho; with &mu;<sub>eff</sub> = C + &frac12;xC&prime;, the AQUAL form. This is where
@@ -634,11 +622,11 @@ export default function GalaxyRotation() {
         <div style={{ background: 'rgba(239, 68, 68, 0.07)', border: '1px solid rgba(239, 68, 68, 0.25)', borderRadius: '0.375rem', padding: '0.7rem 1rem', marginTop: '1.5rem', fontSize: '0.9rem', color: 'var(--color-text-secondary)' }}>
           <strong style={{ color: '#ef4444' }}>Cosmological extension — disfavored 2.4σ on σ₈ amplitude (reframed 2026-07-02):</strong>{' '}
           Session 107&apos;s prediction of suppressed growth (fσ₈&nbsp;≈&nbsp;0.418) was compared against DESI DR1.
-          Full-shape result (arXiv:2411.12021): combined σ₈&nbsp;=&nbsp;0.841&nbsp;±&nbsp;0.034 vs predicted 0.76 → 2.4σ tension on the σ₈ amplitude, a GR-conditioned statistic. The 0.76 was calibrated to the weak-lensing S8 value, so this 2.4σ restates the known lensing-vs-clustering S8 difference; a calibrated number cannot test the framework (note added 2026-10-04). The <em>registered</em> kill
+          Full-shape result (arXiv:2411.12021): combined σ₈&nbsp;=&nbsp;0.841&nbsp;±&nbsp;0.034 vs predicted 0.76 → 2.4σ tension on the σ₈ amplitude, a GR-conditioned statistic. The 0.76 was calibrated to the weak-lensing S8 value, so this 2.4σ restates the known lensing-vs-clustering S8 difference; a calibrated number cannot test the framework. The <em>registered</em> kill
           criterion (fσ₈(z&nbsp;=&nbsp;0.51)&nbsp;&gt;&nbsp;0.46 at &gt;3σ) was <strong>not met</strong>: ~1.5σ, underpowered as
           registered.
           The LRG1 fσ₈/(fσ₈)_fid&nbsp;=&nbsp;1.09 (+0.12/&minus;0.14) &ldquo;enhancement&rdquo; is a single ~0.6σ bin, not load-bearing.
-          Verdict: post-hoc retrodiction, disfavored 2.4σ on amplitude. (Prior 2026-05-25 &ldquo;correction&rdquo; was itself an error — misattributed z≈0.07 PV value.){' '}
+          Verdict: post-hoc retrodiction, disfavored 2.4σ on amplitude.{' '}
           <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment: TEST-04a &rarr;</Link>
         </div>
 

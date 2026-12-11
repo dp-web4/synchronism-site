@@ -89,8 +89,8 @@ export default function DarkMatter() {
         </div>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.82rem' }}>
           <em>(Revised 2026-10-19. The card used to call story 1 &ldquo;not missing matter, but matter in a different
-          coherence regime&rdquo; and set it against the standard view; a simulated-visitor graduate persona pointed out
-          that matter with gravity and no EM coupling <strong>is</strong> the standard view. The research ledger records
+          coherence regime&rdquo; and set it against the standard view, but matter with gravity and no EM coupling
+          <strong>is</strong> the standard view. The research ledger records
           the same fork from the cosmology side: the framework&apos;s dark-energy sector only works with cold dark matter
           put in by hand (2026-09-22), which suits story 1 and not story 2. Choosing between them is gated on the project
           lead.)</em>
@@ -182,13 +182,12 @@ export default function DarkMatter() {
               at least ~1&nbsp;pc. So the averaging length has no allowed value.</li>
           </ul>
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: 0 }}>
-            So the question does force the averaging scale to be specified, as the persona who asked it expected, but the
+            So the question does force the averaging scale to be specified, but the
             Solar System gets there before the tabletop does. A thin-shell (chameleon-like) escape would need C to be a field with
             its own equation, which the framework does not have. <ValidationBadge status="audited-negative" label="Audited-Negative — estimate, round inputs" />{' '}
             Script: <code>maintainer/scripts/density_keyed_law_in_a_vacuum_chamber.py</code> (predictions in the header before
             running: 3 of 4 held; the UHV excess at 10<sup>&minus;8</sup> Pa came out ~10&times; below the predicted 10<sup>&minus;5</sup>).
-            Planetary and lunar-ranging bounds: research ledger blocks of 2026-09-15 and 2026-09-24. Asked 2026-10-18 by a
-            simulated-visitor researcher persona.
+            Planetary and lunar-ranging bounds: research ledger blocks of 2026-09-15 and 2026-09-24.
           </p>
         </div>
 
@@ -208,8 +207,7 @@ export default function DarkMatter() {
             than baryons, not more. High viscosity predicts more interaction, which is the wrong direction.</li>
           <li><strong>Galaxy clusters:</strong> The Bullet Cluster shows a lensing-baryon offset that
             requires either dark matter or a gravity modification reproducing the same offset. MOND fails
-            here; Synchronism has no answer yet. <em>(Scale of the failure, added 2026-09-08 at a researcher
-            persona&apos;s request: these are MOND&apos;s failures too &mdash; MOND leaves a residual factor ~2 in cluster
+            here; Synchronism has no answer yet. <em>(Scale of the failure: these are MOND&apos;s failures too &mdash; MOND leaves a residual factor ~2 in cluster
             masses and needs extra mass for the Bullet Cluster, Clowe et al. 2006 / Angus et al. 2007. The
             density-keyed version fails by 10⁴–10⁶× on the cluster knee, so the finding is not &ldquo;Synchronism
             fails where MOND works&rdquo; but &ldquo;density keying fails four to six orders of magnitude harder than
@@ -221,7 +219,7 @@ export default function DarkMatter() {
             why its lensing tests are conditional (see{' '}
             <Link href="/tier-1-existing#bounded-boost-joint" style={{ color: 'var(--color-accent-blue)' }}>the cap family</Link>).
             That a MOND-class theory <em>can</em> fit the CMB peaks is shown by AeST (Skordis &amp; Złośnik 2021, Phys. Rev. Lett.
-            127, 161302); nothing comparable exists here. (Added 2026-11-15, researcher simulated-visitor persona.)</li>
+            127, 161302); nothing comparable exists here.</li>
           <li><strong>Large-scale structure:</strong> The matter power spectrum and BAO measurements
             tightly constrain the dark matter fraction. Synchronism has not been confronted with this data.</li>
           <li><strong>Gravitational lensing:</strong> Strong and weak lensing surveys map dark matter
@@ -235,7 +233,7 @@ export default function DarkMatter() {
           &#x0394;BIC=+184 with &#x03B3;=2 pinned (with the 2,807 points treated as independent; scored by galaxy, 2026-09-29, the margin is ΔBIC ≈ +11, 1.6–2.2σ: disfavoured at the threshold, not decisive) &mdash; <em>target
           corrected 2026-09-08:</em> that number refutes the <strong>acceleration-keyed</strong> realization the fit actually
           ran, not the density-keyed C(&#x03C1;) this page describes; the density-keyed law loses <em>harder</em>, head-to-head
-          on SPARC at &#x0394;BIC +2843 with &#x03B3; free (a point-count figure; with each galaxy as the unit it holds: galaxy-block bootstrap 95% [2178, 3590] with both laws refit, N<sub>eff</sub> ≈ 140, C(&#x03C1;) worse in 105 of 122 galaxies; ΔBIC scaled by the measured N<sub>eff</sub>/N is about +163 (scaled by the galaxy count instead, +142). Both are rescalings of the point-level ΔBIC, not a separately fitted galaxy-level ΔBIC; the galaxy-level evidence is the block-bootstrap interval and the 105-of-122 count (clarified 2026-10-26, researcher simulated-visitor persona). The formula: both laws fit the same number of parameters, so ΔBIC is the likelihood term alone and scales linearly with N; this comparison uses N = 2,438 points in 122 galaxies (not the 2,807 points of the +184 comparison), so 2843 &times; 140/2438 = 163 and 2843 &times; 122/2438 = 142. (Added 2026-10-24: a researcher simulated-visitor persona divided by 2,807 and read the labels as swapped.) Until 2026-10-18 this read &ldquo;discounted ~20×&rdquo; with no measurement behind it; the 20× turned out to be N/N<sub>gal</sub>, and the measured variance inflation N/N<sub>eff</sub> is 17×, so the +142 is the cruder of the two. Script: <code>maintainer/scripts/dbic2843_galaxy_level.py</code>, pre-registered, 6/6 predictions held), and its floored form is capped by the boost ceiling &mdash; the BTFR slope kill fires at 3.3&#x03C3;, and SPARC&apos;s most
+          on SPARC at &#x0394;BIC +2843 with &#x03B3; free (a point-count figure; with each galaxy as the unit it holds: galaxy-block bootstrap 95% [2178, 3590] with both laws refit, N<sub>eff</sub> ≈ 140, C(&#x03C1;) worse in 105 of 122 galaxies; ΔBIC scaled by the measured N<sub>eff</sub>/N is about +163 (scaled by the galaxy count instead, +142). Both are rescalings of the point-level ΔBIC, not a separately fitted galaxy-level ΔBIC; the galaxy-level evidence is the block-bootstrap interval and the 105-of-122 count. The formula: both laws fit the same number of parameters, so ΔBIC is the likelihood term alone and scales linearly with N; this comparison uses N = 2,438 points in 122 galaxies (not the 2,807 points of the +184 comparison), so 2843 &times; 140/2438 = 163 and 2843 &times; 122/2438 = 142. Until 2026-10-18 this read &ldquo;discounted ~20×&rdquo; with no measurement behind it; the 20× turned out to be N/N<sub>gal</sub>, and the measured variance inflation N/N<sub>eff</sub> is 17×, so the +142 is the cruder of the two. Script: <code>maintainer/scripts/dbic2843_galaxy_level.py</code>, pre-registered, 6/6 predictions held), and its floored form is capped by the boost ceiling &mdash; the BTFR slope kill fires at 3.3&#x03C3;, and SPARC&apos;s most
           dark-matter-dominated disc needs a boost of 13.7 against a ceiling of 3.17 (the often-quoted &ldquo;69% of
           galaxies exceed the ceiling&rdquo; holds only under the underived 1/&Omega;<sub>m</sub> normalization; under
           &Omega;<sub>m</sub>/&Omega;<sub>b</sub> &asymp; 6.4 the median passes and the tail exceedance becomes
@@ -251,8 +249,7 @@ export default function DarkMatter() {
           Tully&ndash;Fisher objects from a registered test (TEST-03) that never ran as registered. The site
           publishes <strong>14,610</strong> (175 + 14,435 after the quality cut); the pre-cut pooling is
           14,760 (175 + 14,585). <em>(This caveat quoted the pre-cut 14,760 as though it were the published
-          figure until 2026-09-07; the pooling warning was right, its arithmetic was one revision behind.
-          Flagged by two independent simulated-visitor personas.)</em> The warning stands either way: the large number
+          figure until 2026-09-07; the pooling warning was right, its arithmetic was one revision behind.)</em> The warning stands either way: the large number
           is dominated by a test that never ran as registered, so it should not be read as the sample on
           which the mechanism was evaluated. This page
           is not waiting on clusters, the CMB, or large-scale structure to reach a verdict at galaxy scale

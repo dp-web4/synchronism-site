@@ -82,8 +82,8 @@ export default function DarkEnergy() {
           density it tends to a constant &rho;<sub>DE</sub>&nbsp;=&nbsp;&rho;<sub>crit</sub>/&gamma; (a &Lambda;-like
           future, which the Cardassian family does not have unless n&nbsp;=&nbsp;0). At DR3 precision it is
           observationally indistinguishable from the original constant-w Cardassian (&Delta;&chi;&sup2;&nbsp;&le;&nbsp;0.42,
-          explorer 2026-10-08), which makes the prior-art claim stronger than &ldquo;same class&rdquo;. <strong>The &#x03B3; &gt; &frac12; branch is also emergent dark energy</strong> (density falling into the past, phantom throughout). At &#x03B3; = 1 the form is exact: C = tanh(ln(1+x)) gives &rho;<sub>DE</sub> &prop; 1/(x+2), the tanh-of-log form of Li &amp; Shafieloo&apos;s GEDE (2020) with &Delta; = (3/2) ln 10 and the transition at x = 2. The match is in the function, not the model: GEDE fixes its transition by &rho;<sub>DE</sub> = &rho;<sub>m</sub> (z &asymp; 0.24 in this family), and the form matches at z &asymp; 0.73. That literature&apos;s motive is the H₀ tension, and this page&apos;s fit (&#x03B3; = 0.487 &minus;0.021/+0.024) is about 20&sigma; from &#x03B3; = 1 at face value, so a phantom H₀ route is closed for this family (algebra rechecked 2026-11-09; the paper&apos;s equation was read by a simulated-visitor persona, not re-read here). Neither the archive nor this site
-          cited that literature before a simulated-reader review pass (researcher persona) pointed it out on 2026-09-14; it matters because
+          explorer 2026-10-08), which makes the prior-art claim stronger than &ldquo;same class&rdquo;. <strong>The &#x03B3; &gt; &frac12; branch is also emergent dark energy</strong> (density falling into the past, phantom throughout). At &#x03B3; = 1 the form is exact: C = tanh(ln(1+x)) gives &rho;<sub>DE</sub> &prop; 1/(x+2), the tanh-of-log form of Li &amp; Shafieloo&apos;s GEDE (2020) with &Delta; = (3/2) ln 10 and the transition at x = 2. The match is in the function, not the model: GEDE fixes its transition by &rho;<sub>DE</sub> = &rho;<sub>m</sub> (z &asymp; 0.24 in this family), and the form matches at z &asymp; 0.73. That literature&apos;s motive is the H₀ tension, and this page&apos;s fit (&#x03B3; = 0.487 &minus;0.021/+0.024) is about 20&sigma; from &#x03B3; = 1 at face value, so a phantom H₀ route is closed for this family (algebra rechecked 2026-11-09; the paper&apos;s equation itself has not been re-read here). Neither the archive nor this site
+          cited that literature before 2026-09-14; it matters because
           Cardassian models given fluctuations were already found to over-produce the late integrated Sachs&ndash;Wolfe
           effect everywhere except a small neighbourhood of &Lambda;CDM (Koivisto, Kurki-Suonio &amp; Ravndal 2005,
           PRD 71, 064027). Checks:{' '}
@@ -188,10 +188,10 @@ export default function DarkEnergy() {
           with it. The framework&apos;s dark-energy sector is a <em>superset</em> of &Lambda;CDM, so it cannot lose a test
           that &Lambda;CDM passes. Its only branch that differs from &Lambda;CDM is a win branch (freezing away from
           &Lambda; at significance), and that branch is Cardassian-class prior art (Freese &amp; Lewis 2002).
-          (Restated 2026-09-23 from &ldquo;a crossing of w = &minus;1&rdquo;, after a simulated-visitor researcher persona pointed out
+          (Restated 2026-09-23 from &ldquo;a crossing of w = &minus;1&rdquo;, to cover
           the thawing sub-quadrant. <strong style={{ color: '#f59e0b' }}>Corrected 2026-09-27:</strong> the 09-23 wording
           called this &ldquo;a cleaner kill: it fails as soon as the data prefer thawing over freezing&rdquo;. That was wrong
-          for the reason above, and a later simulated-visitor researcher persona caught it. The 2026-08-12 direct fit had already
+          for the reason above. The 2026-08-12 direct fit had already
           said TEST-26 is &Lambda;CDM-degenerate on every surviving branch. The TEST-26 registration gates on the project lead.) Scanning &gamma;: zero values reach that quadrant; forcing w&#x2080; to match compels a
           wrong-sign w&#x2090; (offsets 3.4&ndash;5.4&sigma; across the combinations, sign-and-scale statement
           only &mdash; no covariance is claimed).{' '}
@@ -318,13 +318,12 @@ export default function DarkEnergy() {
         <ul style={{ color: 'var(--color-text-secondary)', paddingLeft: '1.25rem', fontSize: '0.9rem', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
           <li>
             <strong>The substituted family is not &ldquo;3.4&ndash;6.3&sigma; excluded&rdquo; &mdash; it is &Lambda;CDM.</strong>{' '}
-            Best &gamma; = 0.487 (&minus;0.021/+0.024; on the mean-density background; read at local density, P(k) pins |2&gamma;&minus;1|&nbsp;&#x2272;&nbsp;10&#x207B;&#x2075;; <span id="de-fit-free-parameters">free in the fit, and refit at every &gamma;: &Omega;<sub>m</sub>, h and &omega;<sub>b</sub>, plus the supernova offset, so &Omega;<sub>m</sub> is not pinned at 0.315 (best 0.304, h = 0.682); the sound horizon is computed from them, not floated separately; the CMB enters as three compressed distance priors, which on this pipeline recover about two-thirds of the evolving-dark-energy preference a full likelihood gives (&Delta;&chi;&sup2; &minus;8.3 against about &minus;12.5 for BAO + CMB). Stated 2026-12-02 after a researcher reader pass assumed &Omega;<sub>m</sub> was fixed, which the page had left open</span>), &Delta;&chi;&sup2; = &minus;0.3 vs &Lambda;CDM with one extra
+            Best &gamma; = 0.487 (&minus;0.021/+0.024; on the mean-density background; read at local density, P(k) pins |2&gamma;&minus;1|&nbsp;&#x2272;&nbsp;10&#x207B;&#x2075;; <span id="de-fit-free-parameters">free in the fit, and refit at every &gamma;: &Omega;<sub>m</sub>, h and &omega;<sub>b</sub>, plus the supernova offset, so &Omega;<sub>m</sub> is not pinned at 0.315 (best 0.304, h = 0.682); the sound horizon is computed from them, not floated separately; the CMB enters as three compressed distance priors, which on this pipeline recover about two-thirds of the evolving-dark-energy preference a full likelihood gives (&Delta;&chi;&sup2; &minus;8.3 against about &minus;12.5 for BAO + CMB)</span>), &Delta;&chi;&sup2; = &minus;0.3 vs &Lambda;CDM with one extra
             parameter; its best member projects to (w&#x2080;, w&#x2090;) = (&minus;0.993, +0.023). (Not the same object as the +0.23&hellip;+0.60 above: that is completion B with w&#x2080; forced to DESI&apos;s value; this is the free best fit of the non-covariant substituted family.) It cannot reach the
             crossing, and the data-level price of that is exactly &Lambda;CDM&apos;s own: +11.0 behind w&#x2080;w&#x2090;CDM
             (~2.9&sigma; for two parameters), no more. <em>(Data combination: DESI DR2 BAO + compressed CMB + one SN sample, DES
             Dovekie. On BAO + compressed CMB alone the in-house gap is 8.3, against DESI&apos;s ~12.5 from the full CMB likelihood:
-            compression recovers about two-thirds of it. Named 2026-10-18 after a simulated-visitor researcher persona
-            could not reconcile 11.0 with DESI+CMB&apos;s 3.1&sigma;.)</em> The forced-w&#x2080; &sigma; figures were the fifth instance of an
+            compression recovers about two-thirds of it.)</em> The forced-w&#x2080; &sigma; figures were the fifth instance of an
             exclusion-flavoured number that did not survive execution.
           </li>
           <li>
@@ -347,11 +346,10 @@ export default function DarkEnergy() {
             2026-08-14). Telling that offset from zero would need &sigma;<sub>&gamma;</sub> &asymp; 0.004, and it would answer a
             different question (does SPARC prefer the simple &mu; exactly?), not a cross-sector one.{' '}<strong>And one side of the comparison is excluded by this page&apos;s own perturbation box</strong> under the local-fluid reading: P(k) pins
             |2&gamma;&minus;1| to about 5&times;10<sup>&minus;6</sup>, and 0.487 is |2&gamma;&minus;1| = 0.026, thousands of times outside it. The 0.487 survives only on
-            the mean-density (background-only) reading, where there is no pressure perturbation to pin. (Clause added 2026-11-14; a leading-edge simulated-visitor
-            persona put the two numbers side by side.){' '}
+            the mean-density (background-only) reading, where there is no pressure perturbation to pin.{' '}
             <span style={{ color: 'var(--color-text-muted)' }}>(Until 2026-09-23 this item said &ldquo;&gamma; = 0.489 is exactly
             MOND&apos;s simple &mu; &hellip; 0.011 apart by construction&rdquo;. That was wrong: the simple-&mu; point is
-            &gamma; = &frac12;, as the box above says. A simulated-visitor researcher persona caught it; the archive ledger carried the
+            &gamma; = &frac12;, as the box above says. The archive ledger carried the
             same sentence and is corrected too.)</span>
           </li>
         </ul>
@@ -359,9 +357,8 @@ export default function DarkEnergy() {
           Status after this: <strong>Reparametrization</strong>{' '}
           (<Link href="/honest-assessment#validation-badge-definitions" style={{ color: 'var(--color-accent-blue)' }}>badge definitions</Link>;
           the research archive&apos;s ledger files it in its &ldquo;reparametrizations&rdquo; bucket) &mdash; &Lambda;CDM where it
-          lives, excluded where it would differ; no novel dark-energy prediction; refutation count unchanged. A
-          researcher persona (2026-09-06) asked for a seventh refutation row on the strength of the &sigma; figures
-          above; the honest answer is the opposite &mdash; the sector is <em>less</em> refuted than this page said,
+          lives, excluded where it would differ; no novel dark-energy prediction; refutation count unchanged. The &sigma; figures
+          above do not earn a seventh refutation row; the opposite holds &mdash; the sector is <em>less</em> refuted than this page said,
           because it is not distinct. Script and inputs:{' '}
           <code style={{ fontSize: '0.8rem' }}>explorer/findings/scripts/fit_gamma_family_to_desi_dr2.py</code>;
           finding <code style={{ fontSize: '0.8rem' }}>gamma-family-direct-fit-desi-dr2-substituted-is-lcdm-covariant-excluded.md</code>.
@@ -432,8 +429,8 @@ export default function DarkEnergy() {
             rule, not three measurements of one prediction.
           </p>
           <p style={{ fontSize: '0.88rem', color: 'var(--color-text-secondary)' }}>
-            A researcher visitor (2026-10-07) found two incompatible growth numbers on this site, &minus;0.22% here and
-            0.418 (12% suppression) on TEST-04a, and asked the obvious question: if gravity is G/C with C &le; 1, why
+            Two incompatible growth numbers stood on this site on 2026-10-07, &minus;0.22% here and
+            0.418 (12% suppression) on TEST-04a, which raises the obvious question: if gravity is G/C with C &le; 1, why
             would growth ever be <em>suppressed</em>? The answer is that the archive contains three different ways of
             putting C into the growth equation, and they disagree on the sign.
           </p>
@@ -464,7 +461,7 @@ export default function DarkEnergy() {
             sign is robust, the size indicative. With row 1 withdrawn, row 3 excluded and row 2 equal to &Lambda;CDM to 0.2%, <strong>no live
             growth reading differs from &Lambda;CDM at DESI DR2 precision</strong>. The explorer recommends retiring TEST-04a as a discriminating
             test; that decision gates on the project lead. Finding: <code>explorer/findings/uniform-g-over-c-growth-is-excluded-isw-sign-flips-...md</code>.
-            The researcher visitor who expected the +21% reading to be in trouble with ISW and S<sub>8</sub> (2026-10-08) was right.
+            The expectation (2026-10-08) that the +21% reading would be in trouble with ISW and S<sub>8</sub> was right.
             Script: <code>maintainer/scripts/growth_under_uniform_G_over_C.py</code> (+ <code>_output.txt</code>; two of its
             three written predictions failed: the enhancement is late-time-limited, so smaller than expected).
           </p>
@@ -482,8 +479,7 @@ export default function DarkEnergy() {
             G<sub>eff</sub> is what the uniform growth row applies, so that row is now excluded twice, once by ISW and once by the Moon. The
             dark-energy-fluid reading, with gravity unmodified, has &#x0120; = 0 and is untouched; it is ordinary Cardassian-class dark
             energy. The local-density version of G/C is the separate LLR exclusion on{' '}
-            <Link href="/for-researchers" style={{ color: 'var(--color-accent-blue)' }}>For Researchers</Link> (item 6). A researcher
-            simulated-visitor persona raised this on 2026-11-05; script{' '}
+            <Link href="/for-researchers" style={{ color: 'var(--color-accent-blue)' }}>For Researchers</Link> (item 6). Script{' '}
             <code>maintainer/scripts/de_modified_g_reading_vs_llr.py</code> (predictions in its header before it ran; 3/3 held; the
             identity d ln C/d ln &rho; = 1 &minus; &Omega;<sub>m</sub> at &gamma; = &frac12; reproduces to 10<sup>&minus;10</sup>). Not a counted refutation:
             no archive document asserted that the cosmic G/C governs local dynamics.

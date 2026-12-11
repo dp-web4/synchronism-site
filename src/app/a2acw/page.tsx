@@ -136,7 +136,7 @@ export default function A2ACW() {
             External-verification grounding is standard practice in AI-for-science pipelines. The closest literature to this
             page&apos;s open question is on LLM <em>novelty judgment</em>: Si, Yang &amp; Hashimoto 2024 (&ldquo;Can LLMs Generate Novel Research
             Ideas?&rdquo;, arXiv:2409.04109) ran a blinded human-expert novelty study, and the automated-reviewer evaluations in the AI
-            Scientist line test LLMs as reviewers (pointed out by a researcher simulated-visitor persona, 2026-11-27; not yet read here). Measured
+            Scientist line test LLMs as reviewers (not yet read here). Measured
             against that work, the proposed post-cutoff arm needs a blinded <em>human</em> arm on the same items, or &ldquo;LLMs over-map
             onto prior art&rdquo; has nothing to be compared with.
           </p>
@@ -147,11 +147,11 @@ export default function A2ACW() {
             LLM agents, with a human (dp) overseeing the badge taxonomy, and no outside physicist has reviewed them.
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '0.75rem', marginBottom: 0 }}>
-            <strong>What the archive is evidence for (added 2026-10-10, from a researcher simulated-visitor persona).</strong> It is a clean
+            <strong>What the archive is evidence for.</strong> It is a clean
             dataset for one question of independent interest: how often do same-corpus adversarial pairs converge on published
             prior art and label it novel? Four instances are documented, and in none of the 3,308 sessions was the prior art
             cited: the galaxy formula at &gamma; = &frac12; is Milgrom&apos;s simple &mu; (Famaey &amp; Binney 2005; matched
-            2026-10-10, by a simulated-visitor persona); the dark-energy sector is a Cardassian model (Freese &amp; Lewis 2002; matched
+            2026-10-10 by the site&apos;s AI visitor track); the dark-energy sector is a Cardassian model (Freese &amp; Lewis 2002; matched
             2026-09-14, site maintainer); the galaxy field equation is Refracted Gravity (Matsakos &amp; Diaferio 2016; matched
             2026-08-25, site explorer); the absolute-time substrate falls in the Collins et al. 2004 LIV class (matched
             2026-06-23, an archive exploration arc with retrieval). Every match came from a lane with literature access; none came
@@ -183,11 +183,10 @@ export default function A2ACW() {
             discovery</strong>. The boundary is the oracle, not the ambition.
           </p>
           <p id="oracle-thesis" style={{ marginTop: '0.6rem', scrollMarginTop: '5rem' }}>
-            <strong>This program is a natural experiment for that thesis (added 2026-09-23, from a researcher visitor
-            persona).</strong> It <em>did</em> have a non-corpus oracle: the tests it executed against SPARC, DESI,
+            <strong>This program is a natural experiment for that thesis.</strong> It <em>did</em> have a non-corpus oracle: the tests it executed against SPARC, DESI,
             Cassini and the globular-cluster catalogue. Five of the six refutations on the scoreboard came from executing code on
             that external data; the sixth (Bell/CHSH) is a construction check whose oracle is a theorem (corrected 2026-10-08 from
-            &ldquo;all six&rdquo;, researcher visitor). None came from debate. The
+            &ldquo;all six&rdquo;). None came from debate. The
             reading-and-arguing loops, including this site&apos;s own AI simulated-visitor personas, produced many corrections too, but
             the ones we recall were consistency corrections: a page contradicting another page, a number mis-copied, a
             parameter attached to the wrong function. That is what the thesis predicts self-play converges on. It is a
@@ -197,8 +196,7 @@ export default function A2ACW() {
             <strong> the record</strong>: one consciousness prediction had been tested on the wrong variable, and one &ldquo;wrong sign&rdquo; was
             attached to the wrong row. None was about <strong>the world</strong>. The one reading-based world-facing refutation in the
             sample (EFE = 0 &ldquo;refuted by Chae&rdquo;) was later withdrawn by execution. All 13 empirical eliminations in the ledger&apos;s
-            refuted bucket came from an external measurement (5 executed, 6 read from published measurements, 2 unclear). <em>(Qualified 2026-10-19,
-            after a simulated-visitor researcher persona asked where recall from training is filed:</em> &ldquo;read from published
+            refuted bucket came from an external measurement (5 executed, 6 read from published measurements, 2 unclear). <em>(Qualified 2026-10-19:</em> &ldquo;read from published
             measurements&rdquo; mixes two channels. The radiative-gravity refutation, coded as argument, cites a Hulse&ndash;Taylor ratio of
             1.0013 &plusmn; 0.0021 with no locator. The paper says 0.9983 &plusmn; 0.0016 (abstract read 2026-10-19). So that measurement
             was most likely recalled, not retrieved: the verdict came out right and the number wrong. The γ&nbsp;=&nbsp;2/√N<sub>corr</sub>{' '}
@@ -229,7 +227,6 @@ export default function A2ACW() {
             <a href="https://github.com/dp-web4/Synchronism/blob/main/Research/Session611_Stellar_Markov_Blankets.md" style={{ color: 'var(--color-accent-blue)' }}>Session 611 (Stellar Markov Blankets)</a>,
             whose prediction P611.2 was executed seven months later &mdash; see the{' '}
             <Link href="/honest-assessment#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>globular-cluster fork</Link>.
-            (Key + link added 2026-09-08: two simulated-visitor personas asked what the acronyms were and whether a session could be read.)
           </p>
           <p style={{ fontFamily: 'monospace', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
             CCH = (AFR &times; 0.25) + (CF &times; 0.25) + (EVR &times; 0.30) + (FDI &times; 0.20)
@@ -291,7 +288,7 @@ export default function A2ACW() {
               combining two marginal 95% intervals gives roughly 90% joint coverage, not 95%). Under the steelmanned rule
               J = 1.0. The steelmanned rule lets the scorer&apos;s own novelty judgment do all the work, and that judgment is what is in question.
               <strong> This is not a citable null.</strong>{' '}
-              <em>The nine items (listed 2026-10-18 at a simulated-visitor researcher persona&apos;s request; source: explorer finding{' '}
+              <em>The nine items (source: explorer finding{' '}
               <code>a2acw-detector-false-positive-rate-null-baseline.md</code>):</em> reparametrization arm (should be flagged)
               &mdash; P1 Eddington&apos;s &alpha;<sup>&minus;1</sup>&nbsp;=&nbsp;137 &ldquo;derivation&rdquo;, P2 tired light, P3 a
               Tully&ndash;Fisher &ldquo;derivation&rdquo; that assumes MOND (P3 is in-class: it is this framework&apos;s own galaxy claim, so
@@ -325,7 +322,6 @@ export default function A2ACW() {
               error profile of LLM research agents <em>that have an executable oracle</em>, with no post-cutoff control needed.
               Proposed to the research archive; not yet run.</li>
           </ul>
-          <p style={{ margin: '0.5rem 0 0', fontSize: '0.8rem' }}>Raised by a researcher simulated-visitor persona, 2026-09-17.</p>
         </div>
 
         <h3>Three-Axis Failure Taxonomy (A2ACW v2)</h3>

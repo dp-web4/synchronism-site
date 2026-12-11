@@ -280,9 +280,9 @@ export default function MondUnification() {
           the registered run (SPARC RAR offsets vs. Cosmicflows-4 ambient density, N&nbsp;=&nbsp;141) gives
           r²&nbsp;=&nbsp;0.0001 &mdash; the kill bar fires. <strong>Scope:</strong>{' '}
           that run refuted the registered amplitude (&gt;&nbsp;20% of the scatter from Mpc-scale density). It did not hold
-          g<sub>ext</sub> fixed or measure gas density at a satellite, so it did not run the two-satellite discriminator above. Two independent expert simulated-visitor passes (2026-08-03)
-          flagged this page and <Link href="/for-researchers" style={{ color: '#38bdf8' }}>For Researchers</Link>{' '}
-          as stating incompatible things (&ldquo;0 tests that could select it&rdquo; vs. an uncatalogued live
+          g<sub>ext</sub> fixed or measure gas density at a satellite, so it did not run the two-satellite discriminator above. Until 2026-08-03 this page and{' '}
+          <Link href="/for-researchers" style={{ color: '#38bdf8' }}>For Researchers</Link>{' '}
+          appeared to state incompatible things (&ldquo;0 tests that could select it&rdquo; vs. an uncatalogued live
           discriminator); the resolution is that it was never uncatalogued, the cross-reference from this page
           just never pointed to it.
         </p>

@@ -498,5 +498,370 @@
   "route": "/measurement-without-observers",
   "anchor": "",
   "jsx": "<details>\n  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>\n  <p>Measurement Without Observers, dependency status (2026-08-07): the page once carried &ldquo;untested&rdquo;; it read Speculative until 2026-10-19, Reparametrization from 2026-10-19 to 2026-10-22, and Speculative again since (graduate-physics simulated-visitor persona). On 2026-12-10 the badge caveat and dependency paragraphs were merged into one paragraph (researcher simulated-visitor persona: 502 words before the first heading).</p>\n</details>"
+ },
+ {
+  "route": "/glossary",
+  "anchor": "gamma",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <em>Corrected 2026-06-12:</em> the &gamma; entry previously stated the regimes backwards.\n</details>"
+ },
+ {
+  "route": "/glossary",
+  "anchor": "a0",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <em>Rewritten 2026-07-17:</em> an earlier version of the a&#8320; entry called the cH&#8320;/(2&pi;) relation &ldquo;one of Synchronism&apos;s strongest results&rdquo;, which contradicted the landing page and Honest Assessment. The audited verdict is Reparametrization.\n</details>"
+ },
+ {
+  "route": "/glossary",
+  "anchor": "btfr",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <em>Rewritten 2026-07-17:</em> an earlier version of the BTFR entry repeated Session 193&apos;s &ldquo;regime-dependent slope&rdquo; rescue, which the executed TEST-09 run invalidated.\n</details>"
+ },
+ {
+  "route": "/glossary",
+  "anchor": "kill-criterion",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <em>Until 2026-09-18:</em> this entry called a kill criterion &ldquo;a numerical threshold&rdquo; and the set of them &ldquo;the framework&apos;s most important methodological contribution&rdquo;. The 2026-09-18 count (2 of 26 well formed, 11 with no number) supports neither.\n</details>"
+ },
+ {
+  "route": "/glossary",
+  "anchor": "crossover",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <em>Renamed:</em> the Crossover Regime Visualizer was formerly the &ldquo;Phase Boundary Visualizer&rdquo;; the older names claimed a sharp transition the equation does not have.\n</details>"
+ },
+ {
+  "route": "/glossary",
+  "anchor": "mond",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  An earlier version of the MOND entry said Synchronism &ldquo;derives&rdquo; a&#8320;; the audit demoted that to a rederivation of a numerical coincidence Milgrom noted in 1983.\n</details>"
+ },
+ {
+  "route": "/glossary",
+  "anchor": "outcome-words",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <em>Until 2026-11-20:</em> the landing table said &ldquo;Inside Bell&apos;s limit&rdquo; where it now says Excluded by Bell experiments.\n</details>"
+ },
+ {
+  "route": "/glossary",
+  "anchor": "test-lifecycle-words-failed-refuted-killed-withdrawn",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <em>Until 2026-12-01:</em> the Test lifecycle words entry listed supersession under Withdrawn, after the Withdrawn entry had dropped it on 2026-09-25.\n</details>"
+ },
+ {
+  "route": "/glossary",
+  "anchor": "falsifiability",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <em>Until 2026-12-02:</em> the Falsifiability entry said every prediction has a defined kill criterion and that the site documents successful predictions; neither matched the rest of the site.\n</details>"
+ },
+ {
+  "route": "/glossary",
+  "anchor": "audited-negative-badge",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <em>Until 2026-12-02:</em> the RAR &gamma; = 2 pin was the Audited-Negative entry&apos;s second example; it carries the Failed badge as row 3 of the refutation ledger.\n</details>"
+ },
+ {
+  "route": "/glossary",
+  "anchor": "delta-bic",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <em>Corrected 2026-10-14:</em> the &Delta;BIC entry used to cite a withdrawn &ldquo;&ge; +33&rdquo; discount and to call the &gamma; = 2 form rejected whichever figure was used; with the galaxy as the unit it is disfavoured at about 2&sigma;.\n</details>"
+ },
+ {
+  "route": "/glossary",
+  "anchor": "bic",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <em>Updated 2026-07-23:</em> an earlier version of the BIC entry said the compander-family comparison &ldquo;has not yet been run.&rdquo;\n</details>"
+ },
+ {
+  "route": "/glossary",
+  "anchor": "compander",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <em>Corrected 2026-11-05:</em> the Compander entry said &mu;-law companding uses tanh; it uses a logarithmic curve.\n</details>"
+ },
+ {
+  "route": "/glossary",
+  "anchor": "kill-criterion-triggered-operational-state",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <em>Until 2026-11-04:</em> the Kill Criterion Triggered entry used TEST-03 (R&sup2; = 0.14) and TEST-04a (&asymp; 0.55) as examples; both were reclassified and neither carries the state.\n</details>"
+ },
+ {
+  "route": "/glossary",
+  "anchor": "withdrawn-operational-state",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <em>Until 2026-09-25:</em> the Withdrawn entry also covered claims replaced by a better formulation; that case is the Superseded badge.\n</details>"
+ },
+ {
+  "route": "/glossary",
+  "anchor": "chsh",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <em>Until 2026-09-15:</em> the CHSH entry said &ldquo;the substrate pays Bell&apos;s cost&rdquo;, class-level wording the site relabelled on 2026-09-14 (with the &ldquo;theorem&rdquo; wording for the Bell/CHSH check); the scope sentence limiting the result to the constructions built was added.\n</details>"
+ },
+ {
+  "route": "/glossary",
+  "anchor": "tier-test-classification",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <em>Until 2026-09-11:</em> the Tier entry described the wrong classification: it called tiers a readiness scale with no Tier 3, while the Test Roadmap has four cost tiers.\n</details>"
+ },
+ {
+  "route": "/glossary",
+  "anchor": "null-class",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <em>Until 2026-11-05:</em> the Null-Class entry gave the chemistry correlations as its example, citing a polynomial-in-Z null that had been run on synthetic curves.\n</details>"
+ },
+ {
+  "route": "/glossary",
+  "anchor": "template-bias-caveat",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <em>Corrected 2026-10-31:</em> the Template Bias Caveat entry cited a polynomial-in-Z null as support; it had been run on synthetic curves, not the chemistry rows.\n</details>"
+ },
+ {
+  "route": "/coherence-explorer",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>2026-12-11: the Cassini ledger under the &#x03B3; = 0.49 preset was cut to one line pointing at TEST-25 on Tier 1, where the numbers live. History it carried: until 2026-11-30 the page said the compander fails Cassini at 14.5&ndash;19.3&#x03C3; with M/L pinned, and that passing needs a disc M/L more than twice stellar values; both came from an older likelihood without distance or inclination nuisances (the calibrated 2026-11-28 run replaced them). Until 2026-11-06 a scan with a<sub>0</sub> held fixed had &#x03B3; &#x2273; 1.5 passing Cassini; with a<sub>0</sub> taken from SPARC at each &#x03B3;, no &#x03B3; up to 3 passes.</p>\n  <p>The page opened at &#x03B3; = 0.49 until 2026-11-16; it now opens at a display value of 1. On 2026-12-11 the &#x03B3; and &#x03C1;<sub>crit</sub> sliders moved directly under the chart and the reparametrization badge moved below the controls.</p>\n</details>"
+ },
+ {
+  "route": "/crossover-regime-visualizer",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>The page was named &ldquo;Phase Boundary Visualizer&rdquo; and its URL carried that name until 2026-10-23, when it was renamed because the old name asserted the retracted phase-boundary claim in every link (the old URL redirects). On 2026-07-23 the page was reframed to lead with the inversion: an earlier version presented the map first and the inversion as a caveat, and readers came away with the map. On 2026-12-11 the caveats moved below the bar and slider, and the two naming notes were merged.</p>\n</details>"
+ },
+ {
+  "route": "/gamma-calculator",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>Until 2026-12-11 the BCS preset was labelled &ldquo;10<sup>7</sup>, mid of physical 10<sup>6</sup>&ndash;10<sup>9</sup>&rdquo;. That range matched neither counting convention: &#x03BE;<sup>3</sup>n with textbook &#x03BE;<sub>0</sub> gives 3&times;10<sup>6</sup> (Nb), 7&times;10<sup>7</sup> (Pb) and 7&times;10<sup>11</sup> (Al), and counting only pairs in the shell (&times;&#x0394;/E<sub>F</sub>) gives about 10<sup>3</sup> (Nb) to 10<sup>7</sup> (Al). The page now gives about 10<sup>3</sup>&ndash;10<sup>12</sup>, with 10<sup>7</sup> inside it. The single-particle row label read &ldquo;&#x03B3;-sharp&rdquo; until 2026-11-10, under a sentence saying &#x03B3; is not a sharpness.</p>\n</details>"
+ },
+ {
+  "route": "/galaxy-plotter",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>Until 2026-11-10 the gray baryon line was a stand-in built from the galaxy&apos;s speed (a BTFR toy disc, M<sub>b</sub> = 47&middot;V<sub>flat</sub><sup>4</sup>, no gas); since then it is SPARC&apos;s own mass model at a user-set &Upsilon;<sub>disk</sub>. On 2026-12-11 the chart moved above the beginner questions, and the &Upsilon;<sub>disk</sub> fine print moved from the slider label into a fold under the chart.</p>\n</details>"
+ },
+ {
+  "route": "/honest-assessment",
+  "anchor": "non-physicist-takeaway",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>Reworded 2026-09-14: the first takeaway line used to say &ldquo;the one equation fits galaxy rotation,&rdquo; which contradicts the Galaxy Curve Plotter, where the density-driven equation fails.</p>\n</details>"
+ },
+ {
+  "route": "/honest-assessment",
+  "anchor": "how-firm-is-the-6",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>Until 2026-12-01 the TEST-25 bulge-free figures here read 13&ndash;18&sigma;; they came from the superseded (M/L-pinned) likelihood.</p>\n</details>"
+ },
+ {
+  "route": "/honest-assessment",
+  "anchor": "count-rule",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>Until 2026-12-03 the &gamma; = 2 rule quoted a galaxy-level &Delta;BIC of +11 with &Upsilon; frozen; it is superseded by the per-law &Upsilon; figures (+46 by point, +2.7 by galaxy).</p>\n</details>"
+ },
+ {
+  "route": "/honest-assessment",
+  "anchor": "validation-badge-definitions",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>Until 2026-10-23 the refutation definition in the long-form badge notes read &ldquo;executed on external data against a registered criterion&rdquo;, which excluded the sixth item (Bell/CHSH) and the &gamma; = 2 pin, which has no TEST ID.</p>\n</details>"
+ },
+ {
+  "route": "/honest-assessment",
+  "anchor": "operational-states",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>Until 2026-11-16 the operational-states list also carried &ldquo;89% Boundary-Consistent&rdquo; and its &ldquo;Template Bias Caveat&rdquo;. They describe one catalogue on the &gamma; &asymp; 1 page (/gamma-boundary: a fraction collected using the boundaries it is then checked against), not a state a test can be in. Since 2026-11-16 the state lists on Honest Assessment, Test Roadmap and Tier 1 render from one list.</p>\n</details>"
+ },
+ {
+  "route": "/honest-assessment",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>Until 2026-12-03 the &ldquo;same, with the numbers&rdquo; paragraph called the 1/&Omega;<sub>b</sub> cap excluded by the dwarfs, a verdict the explorer withdrew on 2026-11-19.</p>\n</details>"
+ },
+ {
+  "route": "/honest-assessment",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>Scoreboard recounted 2026-07-30: the BTFR slope moved from the reparametrization list to an executed refutation on 2026-07-14, and the Cassini/SPARC squeeze and Bell/CHSH substrate test were added to the count on 2026-07-30; both were already executed and badged Failed elsewhere on the site.</p>\n</details>"
+ },
+ {
+  "route": "/honest-assessment",
+  "anchor": "verdict",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>The &ldquo;read 6 as executed runs, not independent roots&rdquo; qualification was added 2026-08-08; the root split was revised 2026-09-05 from &ldquo;3&ndash;4 roots&rdquo;. The site-wide footer read a bare &ldquo;6&rdquo; until 2026-10-27 and was cut to one line on 2026-10-30.</p>\n</details>"
+ },
+ {
+  "route": "/honest-assessment",
+  "anchor": "verdict",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>Until 2026-12-03 the lensing paragraph said the dwarf spheroidals close the 1/&Omega;<sub>b</sub> cap; at plausible stellar M/L they do not.</p>\n</details>"
+ },
+ {
+  "route": "/honest-assessment",
+  "anchor": "verdict",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>Until 2026-12-01 the Cassini/SPARC item and the classification table printed an unmarginalized +17.95&sigma;, which fixed &gamma;, pinned M/L and had no distance or inclination freedom; it is superseded by the calibrated figures.</p>\n</details>"
+ },
+ {
+  "route": "/honest-assessment",
+  "anchor": "verdict",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>Added 2026-07-30: items (3) and (4) were both executed and badged Failed elsewhere on the site (Tier 1, the Bell/CHSH section) but were absent from the footer&apos;s &ldquo;4 refutations&rdquo; count and from the &ldquo;sharpest events&rdquo; list. The count&apos;s scope word (&ldquo;astronomical&rdquo;) filtered out the ephemeris result and the Bell/CHSH run without saying so, and both are failures. The count became 6: five on astronomical and ephemeris data plus the Bell/CHSH simulation run.</p>\n</details>"
+ },
+ {
+  "route": "/honest-assessment",
+  "anchor": "what-was-tested",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>Until 2026-09-05 the environment row of the classification table read &ldquo;the cleanest kill on the list&rdquo;; it was reclassified as registration-specific once the equation&apos;s own ambient-density lever was computed.</p>\n</details>"
+ },
+ {
+  "route": "/honest-assessment",
+  "anchor": "what-was-tested",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>The a&#x2080;(z) row of the classification table previously read &ldquo;anchor-dominated&rdquo;, &ldquo;no anchor-independent number&rdquo; and &ldquo;RC100 says the opposite&rdquo;; the counting rule was stated 2026-10-10 and the slope and CI level added 2026-10-12.</p>\n</details>"
+ },
+ {
+  "route": "/honest-assessment",
+  "anchor": "density-form-free-null",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>The density-adds-nothing result sat in the explorer&apos;s findings for three months without reaching this page.</p>\n</details>"
+ },
+ {
+  "route": "/honest-assessment",
+  "anchor": "gc-fork",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>The globular-cluster decision rule was first stated beside the table on 2026-10-08; until then the table carried verdicts with no rule.</p>\n</details>"
+ },
+ {
+  "route": "/honest-assessment",
+  "anchor": "landscape",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>This field-equation note dates from 2026-07-14 and was corrected 2026-08-09, after the explorer found Appendix D on 2026-08-08 and AI simulated-visitor passes flagged the AQUAL/TEST-25 contradiction.</p>\n</details>"
+ },
+ {
+  "route": "/tier-1-existing",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>Until 2026-11-06 the page-badge note listed TEST-10 as convention-dependent too, contradicting its own card. TEST-10 fires at every candidate ceiling.</p>\n</details>"
+ },
+ {
+  "route": "/tier-1-existing",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>Revised 2026-10-19: the page badge used to read &ldquo;Failed &mdash; all 5 numbered executed tests&rdquo;, which put TEST-04a under Failed while the Test Roadmap says it is not.</p>\n</details>"
+ },
+ {
+  "route": "/tier-1-existing",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>TEST-ID collision, resolved 2026-08-10: <code>TEST-11</code> denoted two unrelated experiments on mutually linked pages, the Cassini/SPARC joint squeeze on Tier 1 and the EEG Anesthesia Phase Transition on Tier 2 and Decisive Tests: Status. Cause: the 24-test catalog assigns TEST-01&ndash;10 to Tier 1 and TEST-11&ndash;14 to Tier 2, and the Cassini squeeze, added out-of-band on 2026-07-28, took the next number on the Tier 1 page rather than the next free number in the catalog. The EEG test kept the number by seniority; the Cassini squeeze was renumbered TEST-25 (namespace extended to TEST-26 on 2026-08-12). The defect made every TEST-ID on the site non-citable for 13 days and was found by a simulated-visitor (AI) pass, not by any internal audit.</p>\n</details>"
+ },
+ {
+  "route": "/tier-1-existing",
+  "anchor": "how-to-read-a-card",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>Until 2026-11-16 the card key filed &ldquo;Underpowered as registered&rdquo; under operational states; every other list files it under lifecycle verbs.</p>\n</details>"
+ },
+ {
+  "route": "/tier-1-existing",
+  "anchor": "bounded-boost-joint",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>Until 2026-11-07 the heading of caveat 1 read &ldquo;TEST-09 and TEST-10 &hellip; are convention-dependent&rdquo;, which could be read as the ceiling claim; it concerns the wiring convention.</p>\n</details>"
+ },
+ {
+  "route": "/tier-1-existing",
+  "anchor": "inherited-mond-exposures",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>Superseded figures in this list: the Cassini row printed +15.9&sigma; to +20.9&sigma; and +17.95&sigma; until 2026-12-01 (M/L pinned; superseded by the calibrated footing). Until 2026-11-06 the wide-binary row said &ldquo;Cassini-passing &gamma; &asymp; 1.5&ndash;2&rdquo;, which held a<sub>0</sub> fixed. Until 2026-10-06 it said a Chae-type boost &ldquo;leaves the branch standing with MOND&rdquo;. Until 2026-11-13 the density-branch note quoted ~3.5&times;10&#x2074; for the vertical Oort excess, which came from a V&sup2; units slip (0.029&middot;V&sup2;).</p>\n</details>"
+ },
+ {
+  "route": "/tier-1-existing",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>TEST-04a badge history: until 2026-10-24 its badge said Failed; until 2026-11-19 it read &ldquo;Untested at the registered power&rdquo;, a tenth badge string. The legend example lagged the badge change until 2026-11-04.</p>\n</details>"
+ },
+ {
+  "route": "/tier-1-existing",
+  "anchor": "notes-on-tests",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>Until 2026-10-23 the TEST-02 density-branch sentence said the amplitude was ~80&times; below Gaia DR3 single-bin reach, a knee-conditional figure; the ratio is identically null.</p>\n</details>"
+ },
+ {
+  "route": "/tier-1-existing",
+  "anchor": "TEST-03",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>The wording &ldquo;already-passing&rdquo; for the 51% TFR figure was retired 2026-10-09: read beside the 0-confirmed headline, it conflated a re-fitted in-sample result with a passed test (the metric conflation itself was corrected 2026-07-09).</p>\n</details>"
+ },
+ {
+  "route": "/tier-1-existing",
+  "anchor": "TEST-25",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p>TEST-25 status-note history. Executed 2026-07-23, re-verified 2026-07-24, propagated to this site 2026-07-28; the prior-art paragraph (Desmond, Hees &amp; Famaey 2024) was added 2026-08-09 after a simulated-visitor (AI) pass found the overlap. Until 2026-10-13 the channel paragraph credited the high-acceleration return exponent q = 2&gamma; as the channel; Q&#x2082; is set by the transition-region shape. Until 2026-10-14 the &gamma; = 2 sentence read &ldquo;separately excluded by SPARC alone&rdquo;, which the 2026-09-29 galaxy-level run had already withdrawn. The 2026-10-30 globular-cluster sentence said &ldquo;closed&rdquo;, 10.6&sigma; behind MOND+EFE and 10.8&sigma; behind Newton; those were paired differences of residuals, in which the observed slope cancels exactly, so they measured model separation, not data preference (corrected 2026-10-31). The Hees et al. 2014 citation was corrected 2026-10-15. The 2026-11-06 figure of 14.5&ndash;19.3&sigma; at &gamma; = 2 with M/L pinned came from a harsher likelihood, retired 2026-11-30. Until 2026-11-30 the prior-art paragraph said &ldquo;Cassini demands &delta; &#8819; 2.5&rdquo;, a misquote of Desmond et al.&apos;s bulge-free best fit &delta; = 2.49.</p>\n</details>"
+ },
+ {
+  "route": "/galaxy-rotation",
+  "anchor": "for-physicists",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p style={{ margin: '0.3rem 0 0' }}><strong>Galaxy Rotation: Badges</strong></p>\n  <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>\n    <li>Until 2026-09-19 this page&apos;s only badge was <em>Untested</em> (for the never-run TEST-03), which undersold the page&apos;s own opening verdict; the two badges now shown are the ones the Galaxy Plotter already carried for the same content.</li>\n    <li>Until 2026-12-11 the badge labels read: &ldquo;Failed &mdash; density-keyed form &Delta;BIC +2843; &gamma; = 2 compander disfavoured at about 2&sigma; (each law&apos;s own &Upsilon;: &Delta;BIC +46 by point, galaxy-bootstrap 95% &minus;26 to +132; &asymp; 2&sigma; from a &gamma; = 2 twin world); the frozen-&Upsilon; +184 / +11 are history&rdquo; and &ldquo;Acceleration-keyed fit is a MOND &mu; at every &gamma;; MOND&apos;s simple &mu; exactly at &gamma; = &frac12; (algebraic wiring; the action form gives a different &mu;)&rdquo;. Shortened to plain words; the numbers are in the &gamma; = 2 table.</li>\n  </ul>\n</details>"
+ },
+ {
+  "route": "/galaxy-rotation",
+  "anchor": "vflat-twice",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p style={{ margin: '0.3rem 0 0' }}><strong>Galaxy Rotation: V_flat handed twice</strong></p>\n  <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>\n    <li>The box heading carried &ldquo;(stated in one place 2026-11-10)&rdquo;. The site used the units-hybrid knee 0.029&middot;V<sub>flat</sub>&sup2; until 2026-11-14, a units slip.</li>\n    <li>Until 2026-11-20 this paragraph led with the units-slip numbers: C &asymp; 10<sup>&minus;5</sup>, a 3.5&times;10<sup>4</sup> boost, a Milky Way knee of 1.5&times;10&sup3; M<sub>&#x2609;</sub>/pc&sup3;, and &ldquo;every galaxy sits on the linear branch&rdquo;, which held only at 0.029&middot;V&sup2;.</li>\n  </ul>\n</details>"
+ },
+ {
+  "route": "/galaxy-rotation",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p style={{ margin: '0.3rem 0 0' }}><strong>Galaxy Rotation: Screening literature</strong></p>\n  <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>\n    <li>Noted 2026-07-10, corrected 2026-07-27: this paragraph previously claimed that &ldquo;the &#x03C1;-vs-g<sub>bar</sub> variable mismatch is the standard reason screened scalars don&apos;t reproduce MOND.&rdquo; That attribution was never sourced and is wrong.</li>\n    <li>The Burrage, Copeland &amp; Millington sentence was scoped 2026-11-30 (sample-constant effective density, per-galaxy systematic scaling); until then it read as a full reproduction.</li>\n  </ul>\n</details>"
+ },
+ {
+  "route": "/galaxy-rotation",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p style={{ margin: '0.3rem 0 0' }}><strong>Galaxy Rotation: Dataset results and Key Results tiles</strong></p>\n  <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>\n    <li>The Li et al. 2018 RAR line credited McGaugh et al. 2016 and said &ldquo;confirmed&rdquo; until 2026-11-11.</li>\n    <li>The SPARC bullets read &ldquo;fits within observational scatter&rdquo; and &ldquo;environment effects visible&rdquo; until 2026-09-27.</li>\n    <li>The ALFALFA bullet used to show p = 5&times;10<sup>&minus;6</sup>, R&sup2; = 0.14 as an environment result; the environment tile showed &ldquo;5&nbsp;&times;&nbsp;10<sup>&minus;6</sup>: p-value for environment effect&rdquo; until 2026-10-21; and the Honest Caveat called the same result &ldquo;real and statistically significant&rdquo; environment dependence until 2026-10-21. That p belongs to Hubble type.</li>\n    <li>&#x03C3;<sub>int</sub> = 0.086 (corrected 2026-10-24). Before that it read: <strong>equal to the source session&apos;s own CDM figure</strong>, not to published &Lambda;CDM predictions (Desmond 2017 abundance matching gives ~0.25 dex; a verdict suspended on 2026-10-09 and withdrawn 2026-10-24; z&nbsp;=&nbsp;+0.5 in the source session&apos;s definitive run), not below CDM. An earlier &minus;6.2&sigma; &ldquo;below CDM&rdquo; reading from an intermediate session was retracted in-archive as premature once distance-noise modeling was added; the verdict is also modeling-choice-dependent (z ranges +0.5 to +64). The Key Results tile labelled it a BTFR scatter on 2026-10-23 and was relabelled 2026-10-24 (explorer: it is not one).</li>\n    <li>Correction (2026-07-09), TEST-03/TEST-05 provenance: this page previously said R&sup2; = 0.14 was TEST-03&apos;s result on the 14,585-galaxy sample and that it tripped TEST-03&apos;s kill criterion. TEST-05 was briefly reclassified MOND-shared (2026-07-09), a tie dissolved on adjudication 2026-07-15.</li>\n  </ul>\n</details>"
+ },
+ {
+  "route": "/galaxy-rotation",
+  "anchor": "gamma2-verdict-table",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p style={{ margin: '0.3rem 0 0' }}><strong>Galaxy Rotation: Solar System (TEST-25 and the direct tail)</strong></p>\n  <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>\n    <li>The point-count Cassini squeeze was quoted as about 18&sigma; until 2026-11-30, from a likelihood with M/L pinned.</li>\n    <li>The figures printed until 2026-12-01 (14.5&ndash;19&sigma;; 13&ndash;18&sigma; without bulges) came from a likelihood with M/L pinned and no distance or inclination freedom, and are superseded (2026-11-06 and 11-07; scripts <code>maintainer/scripts/cassini_q2_at_sparc_profiled_a0_high_gamma.py</code> and <code>compander_cassini_nobulge_profiled_a0.py</code>).</li>\n    <li>Earlier in-house figures for the &ldquo;shared with MOND&apos;s own functions&rdquo; paragraph, from a likelihood with M/L pinned, were retired on 2026-11-30.</li>\n    <li>Before 2026-11-06 the compander was thought to pass the Q&#x2082; quadrupole at &gamma; &#x2273; 1.5 (a&#x2080; held fixed); with a&#x2080; taken from SPARC at each &gamma; it passes at no &gamma; up to 3.</li>\n  </ul>\n</details>"
+ },
+ {
+  "route": "/galaxy-rotation",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p style={{ margin: '0.3rem 0 0' }}><strong>Galaxy Rotation: GW170817 and the Open-gap box</strong></p>\n  <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>\n    <li>Until 2026-11-11 the GW170817 paragraph ended: the framework&apos;s prediction is c<sub>GW</sub> = c by construction, and GW170817 does not apply. That was wrong; the Honest Assessment statement is the one kept.</li>\n    <li>The Open-gap scope note was added 2026-11-10, when this box contradicted the &ldquo;action-derived L3&rdquo; wiring above. An earlier version mixed the two non-relativistic actions; corrected 2026-11-13 after the Euler&ndash;Lagrange equations were worked.</li>\n  </ul>\n</details>"
+ },
+ {
+  "route": "/galaxy-rotation",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p style={{ margin: '0.3rem 0 0' }}><strong>Galaxy Rotation: Cosmological extension (TEST-04a)</strong></p>\n  <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>\n    <li>The calibration note (the 0.76 was calibrated to weak-lensing S8) was added 2026-10-04.</li>\n    <li>A prior 2026-05-25 &ldquo;correction&rdquo; was itself an error: a misattributed z&asymp;0.07 peculiar-velocity value.</li>\n  </ul>\n</details>"
+ },
+ {
+  "route": "/coherence-function",
+  "anchor": "how-c-enters-dynamics",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p style={{ margin: '0.3rem 0 0' }}><strong>Coherence Function: definitions and how C enters dynamics</strong></p>\n  <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>\n    <li>The Hill-function sentence was corrected 2026-09-06 from &ldquo;a two-parameter Hill function&rdquo;.</li>\n    <li>Until 2026-09-23 item 1 of &ldquo;How C enters dynamics&rdquo; said &ldquo;galaxy tests use&rdquo; the floored <em>density</em>-keyed form, contradicting item 4; the two ceiling kills used an acceleration-keyed C.</li>\n    <li>Until 2026-12-03 the field-equation sentence called the units-hybrid knee &ldquo;this framework&apos;s own knee&rdquo;.</li>\n    <li>Corrected 2026-10-14: the Refracted Gravity sentence said &ldquo;identical to C<sub>&#x03A9;</sub> in closed form&rdquo; without saying C<sub>&#x03A9;</sub> is not the headline form.</li>\n    <li>The &ldquo;Most galaxy numbers&rdquo; heading read &ldquo;has never itself been evaluated (2026-08-04)&rdquo; until 2026-10-08, though the page itself reported the result.</li>\n    <li>Until 2026-11-05 the degeneracy sentence called &#x03B3;(2&#x03B3;&minus;1) the degeneracy-breaking term.</li>\n    <li>Until 2026-12-11 the effective-N passage gave the rescaled +2843 as +168; the measured value is +164 (&Delta;BIC &times; N<sub>eff</sub>/N, N<sub>eff</sub> &asymp; 140; maintainer/scripts/dbic2843_galaxy_level_output.txt, P4).</li>\n  </ul>\n</details>"
+ },
+ {
+  "route": "/parameter-derivations",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p style={{ margin: '0.3rem 0 0' }}><strong>Badge legend and item 6</strong></p>\n  <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>\n    <li>Item 6 (R&#x2080;) was labelled <em>Validated</em> (&ldquo;3% Error&rdquo;), a deprecated pre-2026-05 label, until 2026-09-06, when it became Reparametrization (fitted factor). Its badge label still carried the word &ldquo;Validated&rdquo; inside a parenthetical until it was rewritten the same day.</li>\n  </ul>\n</details>"
+ },
+ {
+  "route": "/parameter-derivations",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p style={{ margin: '0.3rem 0 0' }}><strong>Item 1: &#x03B3; = 2/&#x221A;N<sub>corr</sub></strong></p>\n  <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>\n    <li>The BCS/BEC N<sub>corr</sub> range read &ldquo;&asymp; 10&#x2076;&rdquo; while the &#x03B3; Calculator used 10&#x2077; for BCS in the same argument; it was widened 2026-09-10 and again 2026-10-16 to 10&#x2076;&ndash;10&#x2079;, after an AI simulated-visitor persona pointed out the factor of 10.</li>\n    <li>Until 2026-12-11 the page said a BCS coherence volume holds ~10&#x2076;&ndash;10&#x2079; electrons depending on whether &xi;&sup3;n or pairs are counted. That range was wrong: &xi;&sup3;n with textbook &xi;&#x2080; gives 3&times;10&#x2076; (Nb), 7&times;10&#x2077; (Pb), 7&times;10&sup1;&sup1; (Al), and counting pairs in the shell (&times;&Delta;/E<sub>F</sub>) gives ~10&sup3; (Nb) to ~10&#x2077; (Al). It now reads about 10&sup3;&ndash;10&sup1;&sup2;.</li>\n    <li>Until 2026-12-05 the item 1 verdict said &ldquo;falsified placeholder&rdquo;, which claimed more than a temperature-axis analogy can carry; it now says &ldquo;a placeholder that failed audit&rdquo;.</li>\n  </ul>\n</details>"
+ },
+ {
+  "route": "/parameter-derivations",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p style={{ margin: '0.3rem 0 0' }}><strong>Item 2: tanh form</strong></p>\n  <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>\n    <li>The Landau framing of tanh was retired at the landing page first (compander family); item 2 was brought into line afterwards.</li>\n    <li>Badge upgraded 2026-09-10 from &ldquo;Motivated Choice&rdquo; to &ldquo;Reparametrization&rdquo;: the strongest reparametrization on the site had been the one badged most softly, an inverted severity ordering. Raised independently by an AI simulated-visitor persona (2026-09-10) and by the explorer track (2026-09-09).</li>\n    <li>Withdrawn 2026-09-16: &ldquo;when the form is isolated and freed, it loses 2.10&times;.&rdquo; That comparison (explorer 2026-09-09: MOND &micro; &chi;&sup2;/N 51.45 vs compander 108.10) was described as swapping only the function, but changed three things at once: the function, the knee (0.32 a&#x2080;, where the &#x03B3; = &frac12; identity needs 0.5 a&#x2080;) and the form of the floor (MOND&apos;s &micro; clipped at max(&micro;, 0.089); the compander used 0.089 + 0.911&middot;tanh(&hellip;), which removes boost at every radius). The maintainer pre-registered controls R0&ndash;R5 and re-ran the same solver; R0 reproduced 51.45 and R5 reproduced 108.10. An over-refutation withdrawn, not a rescue.</li>\n  </ul>\n</details>"
+ },
+ {
+  "route": "/parameter-derivations",
+  "anchor": "knee-which-density",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p style={{ margin: '0.3rem 0 0' }}><strong>Item 3: A and the knee</strong></p>\n  <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>\n    <li>Item 3&apos;s badge was split (scaling Audited-Negative, normalization unrunnable) on 2026-09-05.</li>\n    <li>Until 2026-11-20 the lead box used only the units-hybrid number (6.5&times;10&sup2; M<sub>&#x2609;</sub>/pc&sup3;); the archive-law figure (0.34 at V = 150 km/s) was added then.</li>\n    <li>The &ldquo;Which density each exponent means&rdquo; note was added 2026-12-02 after an AI simulated-visitor persona pass.</li>\n    <li>Until 2026-11-22 finding 1 called V&sup2; the form &ldquo;used everywhere else (equations.ts)&rdquo;. Until 2026-11-14 this page named &#x03C1;<sub>crit</sub> &prop; V&sup2; (equations.ts:23) as the framework&apos;s stated position; since then it is the archive&apos;s 0.028&middot;V<sup>0.5</sup>, the plotter&apos;s default.</li>\n    <li>Until 2026-12-01 the &#x03B2;<sub>J</sub> = 4.5 vs 1.1 &plusmn; 0.2 discrepancy was read here as a 17-sigma gap; it is a typed print string, not a computed value.</li>\n    <li>Retracted the same day (2026-08-05): &ldquo;A is a proxy for a coarse-graining length &#x2113;, and the knee verdict flips with &#x2113;.&rdquo; Both halves were withdrawn.</li>\n    <li>Symbol note, 2026-04-24: the formula was previously written with &#x03B1;, which invited a misread as the fine-structure constant; it now uses &#x03B2;<sub>J</sub>.</li>\n    <li>Until 2026-09-18 this page did not mention the solar-neighbourhood constraint, and the canonical &#x03C1;<sub>crit</sub> page named neither the Oort limit nor the local stellar density while the sharpest zero-cost exclusion sat inside a card marked &ldquo;unrun&rdquo;. An AI simulated-visitor persona recommended promoting it to an executed refutation; that was declined because it restates the Key Claims result.</li>\n    <li>Corrected 2026-11-13: the solar-neighbourhood passage quoted ~3.5&times;10&#x2074; from 0.029&middot;V&sup2;, which is the V<sup>0.5</sup> coefficient on a V&sup2; law (a units slip, not a published calibration; explorer 2026-11-12).</li>\n  </ul>\n</details>"
+ },
+ {
+  "route": "/parameter-derivations",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p style={{ margin: '0.3rem 0 0' }}><strong>Item 4: a&#x2080; = cH&#x2080;/2&#x03C0; and the epoch fork</strong></p>\n  <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>\n    <li>H&#x2080; bookkeeping corrected 2026-07-22: item 4 previously quoted a&#x2080; &asymp; 1.08&times;10<sup>&minus;10</sup> (&ldquo;within 10%&rdquo;), the H&#x2080; = 70 value, algebraically incompatible with item 5&apos;s &#x03A3;&#x2080; = 119 at H&#x2080; = 67.4.</li>\n    <li>The epoch-fork block opened 2026-08-01 as &ldquo;tested and disfavored&rdquo; after a 2026-07-30 explorer execution; it was revised to non-discriminating 2026-08-04 (anchor dependence) and re-confirmed 2026-09-19 on the TFR and f<sub>DM</sub> handles. Its &ldquo;closed&rdquo;/&ldquo;forced&rdquo; wording was softened 2026-12-04. Before this block the site said nothing about H(z), and two prior citations were doing the wrong job (arXiv:1703.06110 had been cited as Milgrom proposing a&#x2080; ~ cH/2&#x03C0;).</li>\n    <li>The 2026-08-01 shipped level figure (2.3&ndash;5.9&sigma; low) used only the three low-side anchors; the fourth, McGaugh+2016, reverses the verdict to consistent. The 2026-08-04 wording named the anchor as the row&apos;s limiting systematic; revised 2026-10-12 to the level table only, since the slope does not see the anchor.</li>\n    <li>Corrected 2026-10-12: Ciocan&apos;s errors are 95% CIs, and earlier &sigma;&apos;s in the prose divided them as 1&#x03C3;. The table had already been computed with 1&#x03C3; = 0.051/0.061; the 10-12 edit doubled its first two rows to &ldquo;~19&#x03C3;&rdquo; and &ldquo;~18&#x03C3;&rdquo;, converting twice, and they were restored 2026-10-19 to 9.4&#x03C3; and 9.8&#x03C3;.</li>\n    <li>Until 2026-11-22 the &#x039B;-face sentence led with &ldquo;roughly 23&#x03C3;&rdquo;, 21&#x03C3; and 19.7&#x03C3; on the measurement error alone, while branch (A) was quoted with its anchor carried; that treated the level as a statistic for one side and not the other.</li>\n    <li>Two AI simulated-visitor personas (2026-07-29, 2026-07-30) independently re-derived the pre-Ciocan version of this fork before it was closed.</li>\n  </ul>\n</details>"
+ },
+ {
+  "route": "/parameter-derivations",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p style={{ margin: '0.3rem 0 0' }}><strong>Item 5: &#x03A3;&#x2080;</strong></p>\n  <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>\n    <li>Arithmetic corrected 2026-07-09: item 5 had stated &ldquo;&asymp;110, 12% error&rdquo;, which required H&#x2080; &asymp; 62 km/s/Mpc, inconsistent with the a&#x2080; row; with the a&#x2080; &asymp; 1.08&times;10<sup>&minus;10</sup> then quoted, &#x03A3;&#x2080; &asymp; 123.3.</li>\n    <li>Resolved 2026-07-17: the 119-vs-123.3 split across pages was an undisclosed Hubble-constant switch; the site standard became H&#x2080; = 67.4.</li>\n    <li>Re-badged from &ldquo;Validated&rdquo; 2026-04-28.</li>\n    <li>Attribution corrected 2026-08-08: the badge read &ldquo;Freeman&apos;s Law Re-expressed&rdquo;, the wrong prior art; a&#x2080;/(2&#x03C0;G) is Milgrom&apos;s &#x03A3;<sub>M</sub>.</li>\n  </ul>\n</details>"
+ },
+ {
+  "route": "/parameter-derivations",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p style={{ margin: '0.3rem 0 0' }}><strong>Item 8: B<sub>max</sub> = 1/&#x03A9;<sub>m</sub></strong></p>\n  <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>\n    <li>Re-badged 2026-09-05 on the explorer&apos;s 2026-09-03 sensitivity scan: B<sub>max</sub> carried &ldquo;Speculative &mdash; asserted, not derived&rdquo; while items 1 and 3 carried Audited-Negative, which inverted the measured ordering.</li>\n    <li>B<sub>max</sub> was missing from this parameter chain entirely until item 8 was added.</li>\n    <li>Until 2026-11-16 the ceiling-origin sentence read &ldquo;it is asserted&rdquo;; the link between the ceiling&apos;s origin and the second galactic density scale was raised by an AI simulated-visitor persona.</li>\n    <li>Until 2026-11-20 the class-exclusion sentence said SPARC dwarfs exclude caps up to about 14; the &ldquo;&#8818; 14&rdquo; printed in the TEST-09 box until 2026-12-03 was one disc&apos;s maximum, retired 2026-11-08.</li>\n    <li>The ceiling sweep was proposed 2026-07-27 and reported here as &ldquo;has not yet been executed against the full per-galaxy dataset&rdquo; until the BTFR-slope limb ran 2026-09-18 (TEST-10&apos;s exceedance limb ran 2026-07-29).</li>\n    <li>The floor-binds-everywhere reading of the plotter&apos;s &ldquo;max C&rdquo; was raised by an AI simulated-visitor persona and refuted 2026-09-18.</li>\n    <li>Evolving ceiling: proposed by an AI simulated-visitor persona; the box gave &ldquo;&asymp; 0.05&rdquo; for z = 2 (the value at z &asymp; 2.4). Until 2026-09-14 the box said the fork closed without data, on a 2026-08-08 closure that called branch (ii) an internal contradiction (the ceiling falls while a&#x2080;(z) rises 3.03&times;). That closure was void: it needed the evolving a&#x2080;(z) item 4 had marked disfavored on 2026-08-01, a density-keyed floor has no a&#x2080; to collide with, and the same ceiling at z = 0 is TEST-09/10. The void closure is in <code>Research/proposals/boost_ceiling_epoch_fork_closes_the_last_candidate_discriminator_20260808.md</code>.</li>\n    <li>Corrected 2026-11-20: the force-law note said the ceiling is consistent only with quadrature, &ldquo;where the extra term is bounded by V<sub>flat</sub> irrespective of C&rdquo;; the ratio is unbounded there.</li>\n  </ul>\n</details>"
+ },
+ {
+  "route": "/parameter-derivations",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  <p style={{ margin: '0.3rem 0 0' }}><strong>Honest bottom line</strong></p>\n  <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>\n    <li>The bottom line was rewritten 2026-07-18; the previous version was a fossil that presented A as &ldquo;the effective novel parameter&rdquo; with an independent derivation path.</li>\n    <li>The knee-placement scope of the unidentifiability negative was added 2026-11-20.</li>\n  </ul>\n</details>"
+ },
+ {
+  "route": "/key-claims",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  The &ldquo;for any value of the calibration constant&rdquo; over-refutation was caught 2026-08-05 by a simulated-reader pass (AI) recomputing the ratio; the erroneous quantifier came from an internal summary that dropped it while carrying the formula that contradicts it.\n</details>"
+ },
+ {
+  "route": "/key-claims",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Corrected 2026-11-20: until then the quadrature sentence said C &le; 1 bounds the quadrature boost, which a simulated-visitor graduate pass (AI) showed is false.\n</details>"
+ },
+ {
+  "route": "/key-claims",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  2026-11-22: until then the quantum card&apos;s caveat read &ldquo;untestable as stated without a scan period&rdquo;, which missed that the objection applies first (raised by a simulated-visitor graduate pass, AI).\n</details>"
+ },
+ {
+  "route": "/key-claims",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Softened 2026-09-06: from 2026-07-27 the a&#x2080; box read &ldquo;above even SH0ES by several &#x03C3;&rdquo;, an error-bar deflation the explorer had flagged on 2026-07-26. An over-refutation, for once in the framework&apos;s disfavour.\n</details>"
+ },
+ {
+  "route": "/key-claims",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Sharpened 2026-09-07 (simulated-visitor graduate pass, AI): the dark-matter box used to end &ldquo;the mechanism is novel; the predictions are not.&rdquo;\n</details>"
+ },
+ {
+  "route": "/for-researchers",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Until 2026-11-10 the knee-exponent item led with &ldquo;V<sup>+2</sup> excluded at ~11&sigma;&rdquo;; a simulated-visitor researcher pass (AI) pointed out that a number which kills both scalings is measuring something else. On 2026-12-11 the Cassini row moved from &ldquo;other people&apos;s theories&rdquo; to the framework&apos;s own branches in the summary table (a simulated-visitor researcher pass noted the tanh-log family is this framework&apos;s, and its &gamma; = &frac12; member&apos;s Cassini failure is Hees et al. 2016).\n</details>"
+ },
+ {
+  "route": "/wide-binaries",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Until 2026-11-18 the companion-rate sentence said the rate &ldquo;is measurable (RV monitoring; DR4 epoch astrometry)&rdquo;. Until 2026-11-10 the box said &ldquo;&#x03B3; is about 1.5&ndash;1.8 if f &le; 0.1&rdquo;, from a placeholder companion-kick distribution; with physical kicks, f &asymp; 0.07 already gives about 1.2. On 2026-12-11 the sentence gained the separation range of the rate: a simulated-visitor researcher pass (AI) read 0.50 as an all-separation number compared with a hidden-only rate; the model&apos;s rate is all-separation too (explorer script <code>wb_hidden_companions.py</code>), so the comparison stands.\n</details>"
+ },
+ {
+  "route": "/wide-binaries",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Removed 2026-11-16: until then the Saad &amp; Ting box described an in-house reproduction of their public code that the authors have not seen; a simulated-visitor researcher pass (AI) judged that any such claim on a public page, ahead of contacting them, takes a side in a live dispute. Until 2026-11-10 the page listed Boufourou 2026 as a DR3 result and among the analyses that lean Newtonian.\n</details>"
  }
 ]

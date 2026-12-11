@@ -15,7 +15,7 @@ export default function TwoReframes() {
         <strong>Take-away first:</strong> use the two pictures for intuition. The literal version of the CRT picture (measurement
         as non-invasive sampling) was tested against existing data and failed; the pendulum picture has no discriminating test left
         (every clock mechanism dilates alike). The page explains both, which is why it spends more words on the failures than on
-        the pictures. (Line added 2026-10-27; a first-time visitor could not tell whether to keep the pictures or drop them.)
+        the pictures.
       </p>
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
@@ -100,8 +100,7 @@ export default function TwoReframes() {
             doesn&apos;t disturb the system predicts no quantum Zeno effect, and Itano et&nbsp;al. (1990) observed one:
             transition probability 0.194 &plusmn; 0.02 at 8 measurement pulses, where non-invasive sampling predicts 1
             (Phys. Rev. A 41, 2295, Table I, 1&rarr;2 transition; their full-model prediction is 0.201 and the idealised
-            &frac12;[1&minus;cos<sup>8</sup>(&pi;/8)] is 0.235. Checked against the table 2026-10-09 after a researcher visitor
-            remembered a different value; the quoted number stands).
+            &frac12;[1&minus;cos<sup>8</sup>(&pi;/8)] is 0.235. Checked against the table 2026-10-09).
           </p>
           <p style={{ margin: '0 0 0.6rem' }}>
             <ValidationBadge status="reparametrization" label="phase-lock reading (measurement is synchronization)" />{' '}
@@ -158,8 +157,7 @@ export default function TwoReframes() {
             experiment close the window from both sides (fast scans split the photon classically, slow scans kill its fringes). The R0 escape gets
             the same check. A pattern that visits modes one at a time produces fringes only if it carries a definite relative phase between them, and a
             list of modes with relative phases is the quantum amplitude vector under another name. Until 2026-11-22 this box called the slow-scan branch
-            &ldquo;what survives&rdquo;; a researcher simulated-visitor persona pointed to the interference half, and a graduate-student persona raised the
-            mixture objection on <Link href="/key-claims" style={{ color: 'var(--color-accent-blue)' }}>Key Claims</Link> the same day.
+            &ldquo;what survives&rdquo;. The mixture objection is also on <Link href="/key-claims" style={{ color: 'var(--color-accent-blue)' }}>Key Claims</Link>.
           </p>
         </div>
 
@@ -271,8 +269,8 @@ export default function TwoReframes() {
             Building such a substrate would be exactly the &ldquo;conditional setting-dependence&rdquo; the verdict below says
             the ontology would have to supply. It would be nonlocal the way Bohmian mechanics is: a choice about the ontology,
             not a loophole in Bell. (Until 2026-10-24 this sentence called the class &ldquo;<em>untested</em>, not
-            refuted&rdquo;; a researcher simulated-visitor persona pointed out that Toner &amp; Bacon already settle that it
-            works, and that the real cost is the preferred frame.)</li>
+            refuted&rdquo;. Toner &amp; Bacon already settle that it
+            works; the real cost is the preferred frame.)</li>
           <li><strong>Substrate-independence check (run 2026-07-06):</strong> the earlier runs used a
             borrowed Kuramoto <em>phase</em> substrate, leaving one escape open &mdash; maybe the
             framework&apos;s own scalar Intent-<em>density</em> substrate behaves differently. It was

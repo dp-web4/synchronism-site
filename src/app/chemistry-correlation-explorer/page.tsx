@@ -23,7 +23,7 @@ const phenomena: { name: string; note?: string; r: number | null; category: stri
   { name: 'Electrical conductivity', note: 'Failed: the session’s own verdict is “WRONG SIGN”. The −0.414 is σ against 1/γ_phonon, like every other row here (against γ_phonon itself it is +0.403), so σ falls as phonon coherence rises: 16 metals, p ≈ 0.11, 6 of them at the γ = 2 clip (unclipped −0.28). Until 2026-12-05 this note said “σ vs γ_phonon”, copied from the archive summary, which invited reading the sign as a success. Swapping in γ_electron (#86, −0.664) uses a different γ and does not rescue this row. Shown as +0.955 “Coherence helps” (#68) until 2026-11-02', r: -0.414, category: 'Transport', regime: 1, session: '#81', trace: 'corrected', signFailed: true },
   { name: 'Debye temperature', note: 'by construction: γ_phonon = 2T/θ_D contains θ_D, so at fixed T the correlation is exactly 1 and carries nothing. The 0.948 shown until 2026-11-09 is Richard’s rule (#77); the T_c row carried the same number from the initial commit, and #62 does not contain it', r: null, category: 'Thermal', regime: 1, session: '#78', trace: 'untraced' },
   { name: 'Piezoelectricity d₃₃', note: 'post-hoc fit d₃₃ ∝ γε; the direction stated in advance came out backward (Failed on /gamma-boundary). Session was shown as #110', r: 0.940, category: 'Response', regime: 2, session: '#93', trace: 'corrected', signFailed: true },
-  { name: 'Superconducting T_c', note: 'not traced: the cited #62 (Universal Coherence Test) contains no superconductivity result (checked 2026-11-10), and the proxy behind the 0.948 is unstated. Withheld rather than printed, because a large positive r against a θ_D-type proxy is not the expected sign: across elements the trend is weak and mostly negative, running through the coupling λ (soft lattices couple strongly; large scatter, e.g. Nb 275 K / 9.3 K vs Al 428 K / 1.2 K, but Zn 327 K / 0.85 K vs Cd 209 K / 0.52 K), while within one material the isotope effect makes it positive and McMillan’s (1968) prefactor is proportional to θ_D. The magnitude prediction is 6.5× wrong (Failed on /gamma-boundary). Shown as 0.923 (#95, electro-optic) until 2026-11-02 and as +0.948 “Coherence helps” at rank 2 until 2026-11-10, when a graduate-physics reader objected that a cell whose own footnote gives the opposite sign should not sort to the top', r: null, category: 'Phase transition', regime: 1, session: '#62', trace: 'untraced' },
+  { name: 'Superconducting T_c', note: 'not traced: the cited #62 (Universal Coherence Test) contains no superconductivity result (checked 2026-11-10), and the proxy behind the 0.948 is unstated. Withheld rather than printed, because a large positive r against a θ_D-type proxy is not the expected sign: across elements the trend is weak and mostly negative, running through the coupling λ (soft lattices couple strongly; large scatter, e.g. Nb 275 K / 9.3 K vs Al 428 K / 1.2 K, but Zn 327 K / 0.85 K vs Cd 209 K / 0.52 K), while within one material the isotope effect makes it positive and McMillan’s (1968) prefactor is proportional to θ_D. The magnitude prediction is 6.5× wrong (Failed on /gamma-boundary). Shown as 0.923 (#95, electro-optic) until 2026-11-02 and as +0.948 “Coherence helps” at rank 2 until 2026-11-10; a cell whose own footnote gives the opposite sign should not sort to the top', r: null, category: 'Phase transition', regime: 1, session: '#62', trace: 'untraced' },
   { name: 'Young\'s modulus', note: 'vs 1/γ_phonon (= θ_D); drops to 0.60 without diamond (jackknife). Shown as 0.912 (#58, fluorescence) until 2026-11-02', r: 0.920, category: 'Mechanical', regime: 1, session: '#110', trace: 'corrected' },
   { name: 'Shear modulus', note: 'vs 1/γ_phonon (= θ_D); drops to 0.63 without diamond (jackknife). Shown as 0.901 (#59, no such session) until 2026-11-02', r: 0.936, category: 'Mechanical', regime: 1, session: '#110', trace: 'corrected' },
   { name: 'Refractive index', note: 'not found in the archive; its refractive-index result is 0.986 (#76, Moss rule). Cited #85 is polarizability', r: null, category: 'Optical', regime: 1, session: '#85', trace: 'untraced' },
@@ -212,7 +212,7 @@ export default function ChemistryCorrelationExplorer() {
             This box used to read r&nbsp;=&nbsp;+0.982 as a positive correlation with &#x03B3; and list two live branches
             (r inherits the refuted sign, or r is a free-fit statistic), &ldquo;not yet resolved here&rdquo;. The
             2026-10-22 and 2026-10-24 notes below resolved it as a third branch: a proxy containing the target. Box
-            replaced 2026-11-28 after a researcher simulated-visitor persona noticed the page answered its own question.
+            replaced 2026-11-28, since the page had already answered its own question.
           </details>
         </div>
 
@@ -228,10 +228,10 @@ export default function ChemistryCorrelationExplorer() {
           bearing. Hall coefficient and magnetic susceptibility also carry this label, but they are not counting properties: the label
           records that no correlation was found, and /gamma-boundary lists both as failures. Four rows carry two verdicts across the two
           chemistry pages (Hall, susceptibility, piezoelectricity, T<sub>c</sub>); the row notes give one status each, and it is the failure
-          (reconciled 2026-10-31, graduate-physics simulated-visitor persona). The labels were assigned after the fits, not predicted in advance.
+          (reconciled 2026-10-31). The labels were assigned after the fits, not predicted in advance.
         </p>
         <p id="what-r-is-computed-against" style={{ fontSize: '0.82rem', color: 'var(--color-text-muted)', marginBottom: '0.5rem' }}>
-          <strong>What r is computed against (added 2026-10-22, researcher simulated-visitor persona):</strong> not C, and not
+          <strong>What r is computed against:</strong> not C, and not
           one shared &#x03B3;. Each r is the Pearson correlation between the property and that session&apos;s best-fitting
           expression in a <em>domain-specific</em> &#x03B3; proxy (for phonon properties &#x03B3;<sub>phonon</sub> = 2T/&#x03B8;<sub>D</sub>, a
           Debye-temperature ratio), chosen after looking at the data. So the sign of r says whether the property rises with
@@ -243,8 +243,7 @@ export default function ChemistryCorrelationExplorer() {
           entry quotes a different fit (r = &minus;0.988 against the Debye form). That row now prints &ldquo;&mdash;&rdquo; in the table (it showed +0.756 until 2026-11-09).
         </p>
         <p id="top-rows-one-identity" style={{ fontSize: '0.82rem', color: 'var(--color-text-muted)', marginBottom: '0.5rem' }}>
-          <strong>The top rows are close to one identity, not five correlations (added 2026-10-24, researcher simulated-visitor
-          persona).</strong> The phonon proxy &#x03B3;<sub>phonon</sub> = 2T/&#x03B8;<sub>D</sub> contains the Debye temperature, so the
+          <strong>The top rows are close to one identity, not five correlations.</strong> The phonon proxy &#x03B3;<sub>phonon</sub> = 2T/&#x03B8;<sub>D</sub> contains the Debye temperature, so the
           &ldquo;Debye temperature&rdquo; row (it printed r = +0.948 until 2026-11-09 and now prints &ldquo;&mdash;&rdquo;) correlates &#x03B8;<sub>D</sub> with a function of &#x03B8;<sub>D</sub>: high r
           there is <em>by construction</em>. Sound velocity and the three elastic moduli inherit it, because in the Debye model
           &#x03B8;<sub>D</sub> &#x221D; v<sub>s</sub> and v<sub>s</sub> &#x221D; &#x221A;(modulus/density). Those five rows (marked in the table) are one
@@ -301,6 +300,9 @@ export default function ChemistryCorrelationExplorer() {
           <strong>Read before sorting: the r column is not evidence.</strong> Each r is a post-hoc fit against a γ proxy that contains the target (null-model status above), and how &#x03B3; was assigned to each material is
           undocumented, so the r values are <strong>not reproducible from this site</strong>: the per-material N<sub>corr</sub> (or &#x03B3;) assignment table has not been published, and the full 1,703-row file is not linked. Per-row null values are not in this page&apos;s data, so they are not shown beside each r.
         </p>
+        <p style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', marginBottom: '0.5rem' }}>
+          Sorting by r puts rows whose predicted sign failed at the bottom with the untraced rows, whatever their |r| (at the top when reversed).
+        </p>
         <div style={{ overflowX: 'auto', marginBottom: '1.5rem' }}>
           <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.85rem' }}>
             <thead>
@@ -350,8 +352,8 @@ export default function ChemistryCorrelationExplorer() {
           types&rdquo; is not a count of distinct phenomena: from session #138 on, every chemistry session was logged as
           exactly one new type, so the type number equals the session number minus 137 with zero exceptions over 824
           checked pairs. 1,703 is that counter at session #1,840; the corpus ran to 2,671 sessions, and pairing 1,703 with
-          2,671 was a partial-update error in the archive (found 2026-10-09 when a visitor saw 1,840 here and 2,671 on
-          another page; source: whitepaper chemistry section, &ldquo;phenomenon_type = session &minus; 137&rdquo;).
+          2,671 was a partial-update error in the archive (found 2026-10-09: this page showed 1,840 and another
+          page 2,671; source: whitepaper chemistry section, &ldquo;phenomenon_type = session &minus; 137&rdquo;).
         </p>
       </section>
 

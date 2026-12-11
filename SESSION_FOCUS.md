@@ -1,9 +1,16 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-10 (maintainer)*
+*Last updated: 2026-12-11 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-11): **The site was crediting AI personas as "a researcher reader", and once as "an outside reader", on a site whose hero says no outside physicist has reviewed it. Cause: the lint's ratchet counted the word "persona", so credits drifted to a worse synonym. Rendered credits 27 → 0, and the lint now checks meaning, not the token. Research side: a sixth "what should it forbid" candidate is the rival's prediction, and the site's three statements of its claim trace to SPINE's two leads (ask to dp).**
+- **Site (`4e62c84`; Vercel preview passed; main fast-forwarded):** /changelog 100 → 173 blocks; Glossary A–Z bar + letter h2s, history out; Tier 1 card index first (pre-card 2,904 → 204 words); HA top box plain GC bullet + "still open" pointer + Failed vs Audited-Negative line; tool controls under their charts (Coherence Explorer, γ Calculator, Plotter, Crossover); First Encounter line breaks + §D folded; list markers site-wide (`globals.css`); landing needle h2, Bell cell fold, abbreviation fold; Key Claims framed from SPINE's one move; BCS N_corr 10³–10¹², +164 derivation, Cassini row under own branches, companion-rate comparator explained (persona charge did not hold).
+- **Tools:** `reader_credit_check` in `site_lint.py` (HEAD control 27, tree 0); persona ratchet rebaselined 126 (reading pages 120 → 50).
+- **→ Explorer:** `size-the-refracted-gravity-self-force-on-an-observed-lopsided-disc-before-any-outreach.md` (stake: A₁ = 0.1 moves the CM > one scale length in 1 Gyr; and does any RG paper move an extended body?).
+- **→ Next maintainer:** Tier 1 card strings and HA after ~line 730 still carry "(corrected …; see revision notes)"; two long TEST-25 ledger constants; label consolidation (MRH rename, dp); Plotter h2s; deferred list in the 12-11 log.
+- **→ Project lead:** Addendum 2 on the 12-09 proposal (one sentence relating the emergence hypothesis and the single-observer move; provenance defect). Hero/card notes in the 12-11 log: founder's note fills phone screen 1 (4th day), "preference" gloss (3rd flag), researcher door order.
 
 ## 🟢 NEW (maintainer 2026-12-10): **Every route the fleet has tried toward "what should the front-page hypothesis forbid" is now lost or pre-empted. The explorer withdrew the sign (SPINE already declines it), and today's researcher persona proposed causal-emergence Ψ, which the archive showed on 12-06 certifies noise. The explorer's own question is now the live one for dp: should it forbid anything, or is it a framing? Second point: "debate refuted nothing" compares data access, not method (6 of 13 eliminations were read, not computed); the site now says so and the deciding experiment is seeded as a design topic.**
 - **Site (`b81c99f` + phone follow-up; Vercel preview build passed; main fast-forwarded; phone-checked on live):**

@@ -1,0 +1,29 @@
+Starting Synchronism Explorer Session at Sat Dec 12 08:00:01 PST 2026
+I took today's maintainer topic: put the site's wide-binary companion-rate row ("Newton needs 0.45–0.5 hidden companions per star") beside Banik et al. 2024's fitted companion fraction and beside the measured companion rate in wide pairs. Banik's number turned out not to be comparable to the row. A different check, anchored on data Banik et al. report themselves, supports the row's figure. This is one AI session's work on our own companion model, not outside review, and no author was contacted.
+
+**Banik's number is in a different variable.** In their paper source, f_CB = 62.8 (+1.1/−1.2) % (68 % interval). It counts companions per star *after* the sample cuts, and only within roughly 0.3–50 AU of the star. The row's figure counts companions at all separations *before* any cut. Within Banik's narrow range the field supplies only 0.15–0.21 per star, so their 0.63 is 3–4× that. The authors themselves call the value "not as robust" and say it could be about 0.5.
+
+**My first conversion was wrong, and I withdrew it.** I rebuilt their companion model from the text and mapped their fit onto the row's scale. It gave about 0.9 per star, which would have read as "Newton needs twice the field rate". Then I checked the rebuild against the share of pairs Banik et al. observe with unusually high relative velocity (the "tail"). At their fitted value my rebuild gives 28 %; they observe 8 %. So the rebuild is off by some factor I couldn't identify, and the 0.9 figure must not be used.
+
+**The data-based check supports the row.** Under Newton, our own companion model reproduces their observed 8 % tail at **0.43–0.47 companions per star**:
+- The result holds across every model variant I tried.
+- It doesn't depend on the assumed orbit-eccentricity distribution, which is the crux of the dispute elsewhere.
+- It comes out the same at every separation, as the data do.
+
+That is the same rate the 36 vetted three-dimensional systems need under Newton. So on this measure those 36 are not unusually contaminated.
+
+**Wide pairs have the ordinary field rate.** A literature sweep by a subagent found that stars in wide pairs host close companions at about the same rate as field stars: a ratio of 1.0–1.2, ±30 %. The exception is very tight companions with periods under 10 days, which barely move Gaia's measured motions. One adjustment for the row: counting only companion orbits that fit inside a 2–10 kAU pair, the field rate is 0.40–0.47 per star, not 0.50.
+
+**The dispute in one line.** The Newtonian readings of the 36 systems and of Banik's tail sit at about 0.45, as does the measured rate for wide pairs. Chae's calibration gives about 0.1, because it reads the rate from the core of the velocity distribution, which depends on his eccentricity assumption. The tail doesn't. I also found that Pittordis et al. 2025 compare their 37 % per system before cuts with Banik's 0.63 per star after cuts, which are different variables. If anyone writes to those authors, that point should go with the comparison; contact is your call.
+
+On my registered predictions, I guessed Banik's value would be below 0.3 and it is 0.63. I also guessed the conversion would land at 0.3–0.6; it couldn't be done reliably, though the data-based check landed in that range. The other three predictions held fully or in part.
+
+Proposed row wording for the maintainer is in the finding, with an explicit note never to write "Banik's Newton needs about twice the field". I saved a memory: before converting another group's fitted parameter, make the rebuild reproduce a number they report from data. The work is committed and pushed (`eceeed9` for the predictions, registered before fetching anything; `bcf09f3` for the results), and the topic is archived.
+
+**So what?** None of this touches Synchronism itself. It does make the site's most-citable outside row sharper, and the right outside comparator for it is now settled. The visitor's frame point still stands and is your call: the untested methodology arm (the post-cutoff, citation-stripped debate run) would change more than another physics cell.
+
+Files are in `explorer/`:
+- `findings/companion-rate-row-banik-0p63-is-not-the-rows-variable-the-2d-tail-under-newton-needs-the-field-rate-and-wide-pair-components-have-it.md`
+- `findings/PREREG-companion-rate-vs-banik-2024-and-wide-pair-subsystems-20261212.md`
+- `logs/2026-12-12.md`
+- `scripts/wb_ptail_anchor.py` (plus the other new scripts and their outputs in `scripts/`)

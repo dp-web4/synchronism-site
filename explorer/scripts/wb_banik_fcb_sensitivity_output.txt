@@ -1,0 +1,30 @@
+band dv~ 0.75-5
+  Banik kernel as published: P(band) 0.482 P(>5) 0.407; R_B nominal 0.407, floor-0.5 0.303
+     ours default (a_med 40, q flat)  F(nominal) 0.92  F(floor 0.5) 0.81  | F=0.45 gives in-sample tail rate 0.109
+     a_med 20                         F(nominal) 0.95  F(floor 0.5) 0.84  | F=0.45 gives in-sample tail rate 0.104
+     a_med 80                         F(nominal) 0.90  F(floor 0.5) 0.80  | F=0.45 gives in-sample tail rate 0.114
+     q MDS17 shape                    F(nominal) 0.91  F(floor 0.5) 0.80  | F=0.45 gives in-sample tail rate 0.115
+     q flat 0.02-1                    F(nominal) 0.97  F(floor 0.5) 0.85  | F=0.45 gives in-sample tail rate 0.104
+     RUWE < 1.4                       F(nominal) 0.91  F(floor 0.5) 0.80  | F=0.45 gives in-sample tail rate 0.119
+  Banik kernel, suppressed < 3.2 AU: P(band) 0.587 P(>5) 0.237; R_B nominal 0.433, floor-0.5 0.333
+     ours default (a_med 40, q flat)  F(nominal) 0.94  F(floor 0.5) 0.85  | F=0.45 gives in-sample tail rate 0.110
+     a_med 20                         F(nominal) 0.97  F(floor 0.5) 0.87  | F=0.45 gives in-sample tail rate 0.105
+     a_med 80                         F(nominal) 0.92  F(floor 0.5) 0.83  | F=0.45 gives in-sample tail rate 0.114
+     q MDS17 shape                    F(nominal) 0.92  F(floor 0.5) 0.83  | F=0.45 gives in-sample tail rate 0.116
+     q flat 0.02-1                    F(nominal) 0.99  F(floor 0.5) 0.88  | F=0.45 gives in-sample tail rate 0.105
+     RUWE < 1.4                       F(nominal) 0.94  F(floor 0.5) 0.83  | F=0.45 gives in-sample tail rate 0.119
+band dv~ 1.50-5
+  Banik kernel as published: P(band) 0.371 P(>5) 0.407; R_B nominal 0.313, floor-0.5 0.233
+     ours default (a_med 40, q flat)  F(nominal) >1 (max 0.313)  F(floor 0.5) 0.90  | F=0.45 gives in-sample tail rate 0.067
+     a_med 20                         F(nominal) >1 (max 0.291)  F(floor 0.5) 0.92  | F=0.45 gives in-sample tail rate 0.064
+     a_med 80                         F(nominal) 0.99  F(floor 0.5) 0.88  | F=0.45 gives in-sample tail rate 0.069
+     q MDS17 shape                    F(nominal) 0.99  F(floor 0.5) 0.88  | F=0.45 gives in-sample tail rate 0.070
+     q flat 0.02-1                    F(nominal) >1 (max 0.261)  F(floor 0.5) 0.96  | F=0.45 gives in-sample tail rate 0.061
+     RUWE < 1.4                       F(nominal) 0.99  F(floor 0.5) 0.88  | F=0.45 gives in-sample tail rate 0.075
+  Banik kernel, suppressed < 3.2 AU: P(band) 0.424 P(>5) 0.237; R_B nominal 0.313, floor-0.5 0.240
+     ours default (a_med 40, q flat)  F(nominal) >1 (max 0.311)  F(floor 0.5) 0.91  | F=0.45 gives in-sample tail rate 0.066
+     a_med 20                         F(nominal) >1 (max 0.293)  F(floor 0.5) 0.93  | F=0.45 gives in-sample tail rate 0.064
+     a_med 80                         F(nominal) 0.98  F(floor 0.5) 0.90  | F=0.45 gives in-sample tail rate 0.068
+     q MDS17 shape                    F(nominal) 0.98  F(floor 0.5) 0.89  | F=0.45 gives in-sample tail rate 0.071
+     q flat 0.02-1                    F(nominal) >1 (max 0.260)  F(floor 0.5) 0.97  | F=0.45 gives in-sample tail rate 0.060
+     RUWE < 1.4                       F(nominal) 0.99  F(floor 0.5) 0.89  | F=0.45 gives in-sample tail rate 0.075

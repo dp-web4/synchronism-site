@@ -1,0 +1,67 @@
+Observed (Banik+2024 Fig. P_tail): P_tail ~ 0.08 in every r_sky bin.
+
+ r_sky 2-5 kAU
+   WB e-index 1.32, no companions: P_tail 0.0000
+   (a) Banik kernel f_CB 0.300: P_tail 0.111 (exits v~>5: 0.196)
+   (a) Banik kernel f_CB 0.500: P_tail 0.208 (exits v~>5: 0.316)
+   (a) Banik kernel f_CB 0.628: P_tail 0.284 (exits v~>5: 0.388)
+   (b) our kernel F 0.20: P_tail 0.027
+   (b) our kernel F 0.30: P_tail 0.043
+   (b) our kernel F 0.45: P_tail 0.072
+   (b) our kernel F 0.60: P_tail 0.110
+   (b) our kernel F 0.80: P_tail 0.183
+   (b) our kernel F 1.00: P_tail 0.298
+   WB e-index 2.04, no companions: P_tail 0.0000
+   (a) Banik kernel f_CB 0.300: P_tail 0.111 (exits v~>5: 0.196)
+   (a) Banik kernel f_CB 0.500: P_tail 0.206 (exits v~>5: 0.317)
+   (a) Banik kernel f_CB 0.628: P_tail 0.280 (exits v~>5: 0.388)
+   (b) our kernel F 0.20: P_tail 0.027
+   (b) our kernel F 0.30: P_tail 0.044
+   (b) our kernel F 0.45: P_tail 0.073
+   (b) our kernel F 0.60: P_tail 0.111
+   (b) our kernel F 0.80: P_tail 0.185
+   (b) our kernel F 1.00: P_tail 0.295
+
+ r_sky 5-12 kAU
+   WB e-index 1.32, no companions: P_tail 0.0000
+   (a) Banik kernel f_CB 0.300: P_tail 0.112 (exits v~>5: 0.197)
+   (a) Banik kernel f_CB 0.500: P_tail 0.208 (exits v~>5: 0.315)
+   (a) Banik kernel f_CB 0.628: P_tail 0.282 (exits v~>5: 0.388)
+   (b) our kernel F 0.20: P_tail 0.028
+   (b) our kernel F 0.30: P_tail 0.047
+   (b) our kernel F 0.45: P_tail 0.080
+   (b) our kernel F 0.60: P_tail 0.125
+   (b) our kernel F 0.80: P_tail 0.214
+   (b) our kernel F 1.00: P_tail 0.364
+   WB e-index 2.04, no companions: P_tail 0.0000
+   (a) Banik kernel f_CB 0.300: P_tail 0.111 (exits v~>5: 0.196)
+   (a) Banik kernel f_CB 0.500: P_tail 0.207 (exits v~>5: 0.316)
+   (a) Banik kernel f_CB 0.628: P_tail 0.282 (exits v~>5: 0.388)
+   (b) our kernel F 0.20: P_tail 0.029
+   (b) our kernel F 0.30: P_tail 0.046
+   (b) our kernel F 0.45: P_tail 0.080
+   (b) our kernel F 0.60: P_tail 0.125
+   (b) our kernel F 0.80: P_tail 0.212
+   (b) our kernel F 1.00: P_tail 0.360
+
+ r_sky 12-30 kAU
+   WB e-index 1.32, no companions: P_tail 0.0000
+   (a) Banik kernel f_CB 0.300: P_tail 0.111 (exits v~>5: 0.197)
+   (a) Banik kernel f_CB 0.500: P_tail 0.210 (exits v~>5: 0.316)
+   (a) Banik kernel f_CB 0.628: P_tail 0.281 (exits v~>5: 0.388)
+   (b) our kernel F 0.20: P_tail 0.025
+   (b) our kernel F 0.30: P_tail 0.042
+   (b) our kernel F 0.45: P_tail 0.071
+   (b) our kernel F 0.60: P_tail 0.115
+   (b) our kernel F 0.80: P_tail 0.206
+   (b) our kernel F 1.00: P_tail 0.393
+   WB e-index 2.04, no companions: P_tail 0.0000
+   (a) Banik kernel f_CB 0.300: P_tail 0.111 (exits v~>5: 0.195)
+   (a) Banik kernel f_CB 0.500: P_tail 0.207 (exits v~>5: 0.317)
+   (a) Banik kernel f_CB 0.628: P_tail 0.282 (exits v~>5: 0.388)
+   (b) our kernel F 0.20: P_tail 0.025
+   (b) our kernel F 0.30: P_tail 0.040
+   (b) our kernel F 0.45: P_tail 0.071
+   (b) our kernel F 0.60: P_tail 0.114
+   (b) our kernel F 0.80: P_tail 0.206
+   (b) our kernel F 1.00: P_tail 0.389

@@ -108,7 +108,7 @@ export const GAMMA2_OWN_UPSILON_SENTENCE =
  * Render this instead of hand-copying a figure. The long form is GAMMA2_OWN_UPSILON_SENTENCE.
  */
 export const GAMMA2_VERDICT_SHORT =
-  'disfavoured at about 2σ on galaxies alone, and excluded once the Solar System is added (Cassini, TEST-25: 7.1σ, or 4.9σ with a galaxy-block bootstrap, on the most lenient arm, where MOND’s sharper δ = 3 passes) (galaxies, with each law’s own global Υ: ΔBIC +46 by point, +2.7 by galaxy; “about 2σ” = the data at +46 sit next to a noise-free MOND twin world at +44 and ~2.2 galaxy-bootstrap σ (σ ≈ 40) from a γ = 2 twin at −43; the +184 holds only with the points treated as independent and Υ frozen at 0.5, and the frozen-Υ galaxy-level +11 is superseded)';
+  'disfavoured at about 2σ on galaxies alone, and excluded once the Solar System is added (Cassini, TEST-25: 7.1σ, or 4.9σ with a galaxy-block bootstrap, on the most lenient arm, where MOND’s sharper δ = 3 passes; read instead as an algebraic law of each body’s total acceleration, it turns Saturn’s perihelion by over 10³σ, maintainer/scripts/gamma2_total_acceleration_reading_saturn.py) (galaxies, with each law’s own global Υ: ΔBIC +46 by point, +2.7 by galaxy; “about 2σ” = the data at +46 sit next to a noise-free MOND twin world at +44 and ~2.2 galaxy-bootstrap σ (σ ≈ 40) from a γ = 2 twin at −43; the +184 holds only with the points treated as independent and Υ frozen at 0.5, and the frozen-Υ galaxy-level +11 is superseded)';
 
 /**
  * Badge descriptor for γ = 2/√N_corr (2026-12-04). The Crossover Visualizer's 2026-11-28 revision made the variable

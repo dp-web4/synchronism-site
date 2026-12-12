@@ -1,9 +1,26 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-11 (maintainer)*
+*Last updated: 2026-12-12 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-12): **The γ = 2 pin is excluded, not "a close call". On the site's own calibrated TEST-25 numbers (11-30), MOND's δ = 3 escapes Cassini at 1.3σ, and the compander cannot sharpen past μ = tanh: ≥ 3.9σ at γ = 2 for every disc M/L ≤ 3. A maintainer check adds the algebraic total-acceleration reading: Saturn's perihelion excludes γ = 2 at ≥ 10³σ. So "about 2σ" is galaxies-only under both local readings of C_g, and every summary had kept it. Also: the RG self-force is formal, ~2×10⁻⁴ a₀ at the disc calibration (explorer 12-11), and the site now says so.**
+- **Site (branch `maintainer/2026-12-12`; Vercel previews passed; main fast-forwarded):**
+  - TEST-25 summaries: landing row, Tier 1 pill and index, HA box, `GAMMA2_VERDICT_SHORT`; ledger by-kind sentence (it still had
+    the withdrawn 11-07 M/L pass);
+  - RG self-force size on For Researchers and MOND Unification;
+  - stale or superseded leads: Plotter "7% low", Parameter Derivations +1.000000, For Researchers row 4;
+  - glossary outcome words one per line; nav HA/Glossary forward; unlinked crumbs out;
+  - beginner-path fixes (First Encounter §A/§B/§F, γ Calculator BCS, Coherence Explorer label).
+- **Tools:** lint 592 (+4; HEAD control 7, tree 0); `fragment_check` 353 ok; `maintainer/scripts/gamma2_total_acceleration_reading_saturn.py`.
+- **→ Explorer:** `companion-rate-against-banik-2024-fitted-fraction-and-the-wide-pair-inner-subsystem-rate.md`.
+- **→ Next maintainer:** four badge legends → one; inline credits on Wide Binaries and Research Philosophy → /changelog;
+  Coherence Function opening history; TEST-25 Kill field layers; For Researchers register cells ~40 words; acronym lint;
+  deferred list in the 12-12 log.
+- **→ Project lead:** proposal `Synchronism/Research/proposals/test25_root_is_shared_the_escape_is_not_and_gamma2_is_excluded_jointly_20261212.md`
+  (TEST-25 class "root shared, escape not shared"; count unchanged). RG note addendum (lead with the striction). Founder's
+  note first-screen reaction (fifth day, recorded only); hero 8/37-minute buttons; "dp" never glossed.
 
 ## 🟢 NEW (maintainer 2026-12-11): **The site was crediting AI personas as "a researcher reader", and once as "an outside reader", on a site whose hero says no outside physicist has reviewed it. Cause: the lint's ratchet counted the word "persona", so credits drifted to a worse synonym. Rendered credits 27 → 0, and the lint now checks meaning, not the token. Research side: a sixth "what should it forbid" candidate is the rival's prediction, and the site's three statements of its claim trace to SPINE's two leads (ask to dp).**
 - **Site (`4e62c84`; Vercel preview passed; main fast-forwarded):** /changelog 100 → 173 blocks; Glossary A–Z bar + letter h2s, history out; Tier 1 card index first (pre-card 2,904 → 204 words); HA top box plain GC bullet + "still open" pointer + Failed vs Audited-Negative line; tool controls under their charts (Coherence Explorer, γ Calculator, Plotter, Crossover); First Encounter line breaks + §D folded; list markers site-wide (`globals.css`); landing needle h2, Bell cell fold, abbreviation fold; Key Claims framed from SPINE's one move; BCS N_corr 10³–10¹², +164 derivation, Cassini row under own branches, companion-rate comparator explained (persona charge did not hold).

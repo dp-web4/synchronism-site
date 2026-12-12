@@ -85,7 +85,7 @@ export default function Top5Tests() {
       <PathNav currentPath="/top-5-tests" />
       <h1>Decisive Tests: Status</h1>
 <p style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', margin: '0.35rem 0 0', maxWidth: '65ch' }}>
-        <strong>How the three test pages relate</strong> (one line, added 2026-10-27): the{' '}
+        <strong>How the three test pages relate</strong> (one line): the{' '}
         <Link href="/test-catalog" style={{ color: 'var(--color-accent-blue)' }}>Test Roadmap</Link> is the full 26-test registry;{' '}
         <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1</Link> is its zero-cost slice with verdict cards;{' '}
         <Link href="/top-5-tests" style={{ color: 'var(--color-accent-blue)' }}>Decisive Tests</Link> is the May 2026 ranked shortlist, now empty.

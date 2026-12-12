@@ -229,7 +229,7 @@ const tests: Test[] = [
       reading: 'Acceleration-keyed C_g as a QUMOND interpolating function, Milky Way external field included. The in-house instrument reproduces every Q₂ DHF24 and Park et al. 2026 print (≤ 0.3 %) and their tensions to about 1σ once distance and inclination float (explorer 2026-11-28).',
     },
     badge: 'failed',
-    badgeLabel: 'Failed — inherited: MOND\'s own functions fail it too (published 8.7σ)',
+    badgeLabel: 'Failed — root shared with MOND\'s simple μ; unlike MOND, no sharper member escapes (about 5σ at γ = 2)',
     state: 'Kill Criterion Triggered (the published, marginalized 8.7σ; the in-house empty intersection holds at point level only)',
     data: 'SPARC (2,807-point RAR, McGaugh 2016 pipeline) + Cassini spacecraft quadrupole bound on the Solar System',
     cost: '$0',
@@ -307,7 +307,7 @@ const CARD_INDEX: Record<string, { line: string; status: string }> = {
   'TEST-08': { line: 'Does the Freeman surface density Σ₀ follow from first principles?', status: 'Reparametrization: Σ₀ is a₀/(2πG), one number' },
   'TEST-09': { line: 'Does the baryonic Tully–Fisher slope match the capped-boost prediction?', status: 'Failed: kill fired at B_max = 1/Ω_m; convention-dependent' },
   'TEST-10': { line: 'Can dwarf galaxies be more dark-matter-dominated than the boost cap allows?', status: 'Failed: kill fired at every candidate cap' },
-  'TEST-25': { line: 'Can one γ fit SPARC rotation curves and pass the Cassini Solar-System bound?', status: 'Failed: inherited from MOND (MOND\'s own functions fail it too)' },
+  'TEST-25': { line: 'Can one γ fit SPARC rotation curves and pass the Cassini Solar-System bound?', status: 'Failed: root shared with MOND\'s simple μ, but MOND has sharper functions that pass and this family does not (about 5σ at γ = 2)' },
   'TEST-26': { line: 'Does DESI DR3 dark energy stay on the side the sign lock allows? (stub)', status: 'Untested: proposed, not registered' },
   'CLUSTER-SCALE': { line: 'Can the density law supply the Coma cluster\'s missing mass? (not a Tier 1 test)', status: 'Failed: all four bridge forms' },
 };

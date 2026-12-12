@@ -40,7 +40,10 @@ export default function Breadcrumbs({ currentPath }: BreadcrumbsProps) {
     return null;
   }
 
-  const showCategory = category !== pageInfo.title && !hiddenCategoryCrumbs.has(category);
+  // 2026-12-12: a section with no index page is no longer shown at all ("Core Theory", "Cosmology" read as sections a
+  // reader could visit; visitor tech-writer persona). Only linked hub crumbs remain.
+  const showCategory = category !== pageInfo.title && !hiddenCategoryCrumbs.has(category)
+    && !!categoryHubs[category] && categoryHubs[category] !== currentPath;
 
   return (
     <nav

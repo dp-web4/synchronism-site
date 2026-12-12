@@ -46,6 +46,22 @@ export default function RootLayout({
             >
               Learning Paths
             </Link>
+            {/* 2026-12-12: Honest Assessment and Glossary moved forward. On a 390 px phone the nav scrolls sideways and they sat at
+                x = 966 / 612 px, two swipes off-screen (visitor tech-writer persona). */}
+            <Link
+              href="/honest-assessment"
+              className="honest-link"
+              title="What works, what failed, what we don't know"
+            >
+              Honest Assessment
+            </Link>
+            <Link
+              href="/glossary"
+              style={{ color: 'var(--color-text-secondary)', textDecoration: 'none', fontSize: '0.9rem' }}
+              title={`${GLOSSARY_TERM_COUNT} terms defined`}
+            >
+              Glossary
+            </Link>
             <Link
               href="/tier-1-existing"
               style={{ color: 'var(--color-text-secondary)', textDecoration: 'none', fontSize: '0.9rem' }}
@@ -68,13 +84,6 @@ export default function RootLayout({
               Interactive Tools
             </Link>
             <Link
-              href="/glossary"
-              style={{ color: 'var(--color-text-secondary)', textDecoration: 'none', fontSize: '0.9rem' }}
-              title={`${GLOSSARY_TERM_COUNT} terms defined`}
-            >
-              Glossary
-            </Link>
-            <Link
               href="/research-philosophy"
               style={{ color: 'var(--color-text-secondary)', textDecoration: 'none', fontSize: '0.9rem' }}
               title="Methodology, falsifiability, badge families (definitions on Honest Assessment)"
@@ -91,13 +100,6 @@ export default function RootLayout({
               title="The citable negative results — what this program produced that transfers"
             >
               For Researchers
-            </Link>
-            <Link
-              href="/honest-assessment"
-              className="honest-link"
-              title="What works, what failed, what we don't know"
-            >
-              Honest Assessment
             </Link>
           </nav>
         </header>

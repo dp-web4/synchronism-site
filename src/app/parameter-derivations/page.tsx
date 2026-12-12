@@ -54,18 +54,15 @@ export default function ParameterDerivations() {
             </div>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>Sessions #64-65</p>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', background: 'rgba(239,68,68,0.07)', border: '1px solid rgba(239,68,68,0.3)', borderRadius: '0.375rem', padding: '0.5rem 0.75rem' }}>
-              <strong style={{ color: '#f87171' }}>Sensitivity ordering, measured 2026-09-03 (explorer, L2 field equation on 153 SPARC galaxies):</strong>{' '}
-              this page audits hardest the parameters the model is <em>least</em> sensitive to. Moving &#x03B3; by 40&times; and A
-              by 10<sup>9</sup>&times; at a working floor changes &#x03C7;&sup2;/N by only 1.07&ndash;2.7&times;; moving the <em>floor</em>{' '}
-              (item 8) at fixed (&#x03B3;, A) changes it by up to 6.35&times;10<sup>4</sup>. The Fisher correlation of (ln &#x03B3;, ln A) is
-              +1.000000 (&#x03BA; = 3.6&times;10<sup>8</sup>): the two are one parameter in the galaxy sector, and neither is
-              identifiable there. The CLT point below stands, but the practical verdict on &#x03B3; is not &ldquo;wrong sign&rdquo;
-              so much as <em>unmeasurable where it was fitted</em>. <strong>Scope:</strong> this scan used A&middot;V&sup2; with
-              A = 0.029, the units slip of item 3, where every disc sits in the linear regime C &asymp; &#x03B3;&#x03C1;/(A&middot;V&sup2;) and only &#x03B3;/A
-              enters, so a correlation of +1 is automatic. With one free global knee, &#x03B3; and &#x03C1;<sub>c</sub> are separately identified on the
-              same discs (correlation +0.89, explorer 2026-11-02), and at the archive&apos;s 0.028&middot;V<sup>0.5</sup> 45 of 122 SPARC galaxies have points
-              above the knee. Read &ldquo;neither is identifiable&rdquo; as a property of the slipped calibration; the scan at 0.028&middot;V<sup>0.5</sup> has not
-              been run (untested, not refuted). Finding: <code>explorer/findings/the-parameter-ledger-is-unfalsifiable-and-the-knee-is-misplaced-by-25000x.md</code>.
+              <strong style={{ color: '#f87171' }}>Sensitivity ordering (explorer 2026-09-03 and 2026-11-02, L2 field equation on SPARC):</strong>{' '}
+              with one free global knee, &#x03B3; and &#x03C1;<sub>c</sub> are separately identified on the galaxy discs (correlation +0.89), and at the
+              archive&apos;s 0.028&middot;V<sup>0.5</sup> 45 of 122 SPARC galaxies have points above the knee. What the fits are most sensitive to is the
+              <em> floor</em> (item 8): moving it at fixed (&#x03B3;, A) changes &#x03C7;&sup2;/N by up to 6.35&times;10<sup>4</sup>. So this page audits hardest
+              the parameters the fits are <em>least</em> sensitive to. <strong>The degenerate special case:</strong> a scan on the units-slipped
+              A&middot;V&sup2; (A = 0.029, item 3) puts every disc in the linear regime C &asymp; &#x03B3;&#x03C1;/(A&middot;V&sup2;), where only &#x03B3;/A enters, so the
+              Fisher correlation of (ln &#x03B3;, ln A) is +1.000000 automatically and moving &#x03B3; by 40&times; and A by 10<sup>9</sup>&times; changes
+              &#x03C7;&sup2;/N by only 1.07&ndash;2.7&times;. That scan has not been repeated at 0.028&middot;V<sup>0.5</sup> (untested, not refuted).
+              Finding: <code>explorer/findings/the-parameter-ledger-is-unfalsifiable-and-the-knee-is-misplaced-by-25000x.md</code>.
             </p>
             <p style={{ color: 'var(--color-text-secondary)' }}>
               The 1/&#x221A;N<sub>corr</sub> scaling borrows from central-limit-theorem (CLT) statistics.

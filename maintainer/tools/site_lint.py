@@ -24,6 +24,13 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    # Added 2026-12-12 (visitor Passes 3-4, 2026-12-12 log): TEST-25 summaries lagged the card's own status sentence.
+    (r"MOND(\\'|&apos;|')s own functions fail it too|shares MOND(&apos;|')s Solar-System \(Cassini\) tension|a close call rather than a clean exclusion", "2026-12-12",
+     "TEST-25: root shared with MOND's simple mu, but MOND's delta-family has sharper members that pass (delta=3, 1.3 sigma) and the compander does not (7.1 sigma point / 4.9 block bootstrap at gamma=2); gamma=2's 'close call' is galaxies only", True),
+    (r"green line is also 7% low by its normalisation", "2026-12-12",
+     "the green MOND line runs on SPARC baryons since 2026-11-10; the BTFR normalisation was removed (visitor Pass 4 checked the drawn curve numerically)", True),
+    (r"BCS[^\n]{0,200}C\(ρ\) saturates near 1|N_corr ≫ 1\)\. C\(ρ\) saturates near 1", "2026-12-12",
+     "at the collective band's deep end the curve stays near 0 across the chart; it reaches 1 only at enormous densities", True),
     # Added 2026-12-10 (visitor Passes 1-4, 2026-12-10 log).
     (r"Collapse = mysterious transition triggered by observation|Entanglement = &ldquo;spooky action at a distance&rdquo;", "2026-12-10",
      "pop-science incumbent; the textbook statement is entanglement + decoherence + Born rule, and non-separable states with no signalling", True),

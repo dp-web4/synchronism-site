@@ -230,7 +230,8 @@ export default function MondUnification() {
           spherical symmetry. Three properties matter.
           <br />&bull; <strong>On its own it does not conserve momentum.</strong> Integrating the force density &minus;ρ&nabla;Φ over an
           isolated system leaves a net self-force F = &minus;(1/8πG)&int;|&nabla;Φ|²&nabla;C d³x. That vanishes for reflection-symmetric
-          C profiles (hence spherical symmetry), not in general: a lopsided system would push itself. The variational
+          C profiles (hence spherical symmetry), not in general: a lopsided system would push itself (at Refracted Gravity&apos;s disc calibration, about
+          2&times;10<sup>&minus;4</sup> a&#x2080; for an observed lopsided disc; <Link href="/for-researchers#which-dynamics" style={{ color: 'var(--color-accent-blue)' }}>size and scope</Link>). The variational
           form, with action term &minus;&int;C(ρ)|&nabla;Φ|²/8πG, adds a <em>striction</em> force density
           &minus;ρ&nabla;(C&prime;(ρ)|&nabla;Φ|²/8πG), and that cancels the self-force exactly. Momentum conservation <em>is</em> the
           striction term. The site&apos;s Refracted Gravity disc runs (<Link href="/for-researchers" style={{ color: 'var(--color-accent-blue)' }}>For Researchers</Link>)

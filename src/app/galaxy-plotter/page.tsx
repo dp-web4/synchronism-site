@@ -476,10 +476,9 @@ export default function GalaxyPlotter() {
           </p>
           <p style={{ fontSize: '0.78rem', color: 'var(--color-text-muted)', margin: '0.4rem 0 0' }}>
             {calib === 'archive'
-              ? <>The violet line is Newton&apos;s shape boosted by at most &times;{Math.sqrt(1/0.315).toFixed(2)} in speed (= &radic;{(1/0.315).toFixed(2)}, the floored boost in gravity). On this galaxy it is about &times;{(1 / Math.sqrt(0.315 + 0.685 * maxC)).toFixed(2)} where the disc is densest, rising toward &times;{Math.sqrt(1/0.315).toFixed(2)} where it thins out{maxC >= 0.5 ? ' (near the gray line at the centre)' : ' (this disc is too faint for the switch to turn the boost off anywhere, so it is boosted everywhere)'}.</>
-              : <>The violet line is Newton&apos;s shape &times;{Math.sqrt(1/0.315).toFixed(2)} in speed at every radius (= &radic;{(1/0.315).toFixed(2)}, the floored boost in gravity): under this units-hybrid setting C never leaves its floor.</>}{' '}
-            The technical definition of each curve (division vs quadrature reading, the &#x03A9;<sub>m</sub> floor, max C<sub>&#x03C1;</sub> on this disk = {maxC.toFixed(3)},
-            the simple-&#x03BD; MOND function and its BTFR mass) is in the &ldquo;Reading this plot&rdquo; list and the formula box on this page.
+              ? <>The violet line can raise Newton&apos;s speed by at most &times;{Math.sqrt(1/0.315).toFixed(2)}. On this galaxy it is about &times;{(1 / Math.sqrt(0.315 + 0.685 * maxC)).toFixed(2)} where the disc is densest, rising toward &times;{Math.sqrt(1/0.315).toFixed(2)} where it thins out{maxC >= 0.5 ? ' (near the gray line at the centre)' : ' (this disc is too faint for the switch to turn the boost off anywhere, so it is boosted everywhere)'}.</>
+              : <>The violet line is Newton&apos;s speed &times;{Math.sqrt(1/0.315).toFixed(2)} at every radius: under this units-hybrid setting the switch never turns on.</>}{' '}
+            How each curve is built (max C<sub>&#x03C1;</sub> on this disc = {maxC.toFixed(3)}) is in the physicists&apos; notes below.
           </p>
           <details style={{ margin: '0.6rem 0 0', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
             <summary style={{ cursor: 'pointer' }}>For physicists: the &Upsilon;<sub>disk</sub> slider</summary>
@@ -535,7 +534,7 @@ export default function GalaxyPlotter() {
           </div>
           <div style={{ background: 'rgba(245,158,11,0.08)', borderRadius: '4px', padding: '0.4rem 0.6rem', marginBottom: '0.75rem', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
             <strong style={{ color: '#f59e0b' }}>V<sub>flat</sub> = {galaxy.vflat} km/s (observed input)</strong>
-            {' '}&mdash; taken from SPARC for this galaxy and fed <em>into</em> the curves, not predicted by them. <strong>In plain words:</strong> both violet lines use this galaxy&apos;s measured speed to set themselves up (the green MOND line no longer does, since 2026-11-10), so where they land at large radius is partly the answer fed back in; the green line is also 7% low by its normalisation.
+            {' '}&mdash; taken from SPARC for this galaxy and fed <em>into</em> the curves, not predicted by them. <strong>In plain words:</strong> both violet lines use this galaxy&apos;s measured speed to set themselves up (the green MOND line does not), so where they land at large radius is partly the answer fed back in.
             <details style={{ marginTop: '0.3rem' }}><summary style={{ cursor: 'pointer' }}>Detail for physicists (how V<sub>flat</sub> enters each curve, units, the 47 vs 62.8)</summary>
             It enters both violet curves through &#x03C1;<sub>crit</sub> (0.028&middot;V<sub>flat</sub><sup>0.5</sup> by default, here {(0.028 * Math.sqrt(galaxy.vflat)).toFixed(2)} M<sub>&#x2609;</sub>/pc&sup3;; or the units-hybrid 0.029&middot;V<sub>flat</sub>&sup2;,
             here {(0.029 * galaxy.vflat * galaxy.vflat).toFixed(0)} M<sub>&#x2609;</sub>/pc&sup3;), through the toy disc density that fed C<sub>&#x03C1;</sub> until 2026-11-17 (M<sub>b</sub> = 47&middot;V<sub>flat</sub>&#x2074;; now SPARC surface densities, which do not use V<sub>flat</sub>),

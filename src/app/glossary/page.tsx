@@ -168,7 +168,7 @@ export default function Glossary() {
                   {term.brief}
                 </p>
                 {term.explanation && (
-                  <p style={{ color: 'var(--color-text-muted)', fontSize: '0.875rem' }}>
+                  <p style={{ color: 'var(--color-text-muted)', fontSize: '0.875rem', whiteSpace: 'pre-line' }}>
                     {term.explanation}
                   </p>
                 )}

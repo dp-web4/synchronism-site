@@ -18,7 +18,7 @@ const steps = [
 
 But which stuff counts? Only the neighbours close enough to matter. A single atom doesn’t “feel” the Andromeda galaxy; it responds to what is immediately around it.
 
-Synchronism calls that bubble of neighbours the MRH (Markov Relevancy Horizon; the Glossary has the full definition). Density, measured inside that bubble, is the equation’s one input.`,
+Synchronism calls that bubble of neighbours the MRH (the Glossary has the full name). Density, measured inside that bubble, is the equation’s one input.`,
     highlight: '\u03C1 (density)',
   },
   {
@@ -29,7 +29,7 @@ What tanh does, in plain words: it is an S-shaped curve, like a dimmer switch �
 What ln does, in plain words: it squashes huge ranges, so 10×, 100× and 1000× the reference density become evenly spaced steps. That lets one dimmer switch cover densities that differ by many factors of ten.
 Out comes a number between 0 and 1. Zero means sparse and independent — few neighbors, each element acting on its own.
 One means dense and collective — everything interacting, behavior dominated by the crowd.
-This formula only sees crowding, not marching: C depends only on how densely matter is packed. So a superconductor, everything in step, scores low, because a metal is no denser once it superconducts. That mismatch is part of what went wrong.`,
+This formula only sees crowding, not marching: C depends only on how densely matter is packed. So a superconductor, everything in step, scores low, because a metal is no denser once it superconducts. So the equation tested one guess, that crowding is what makes parts act together, not the question itself.`,
     highlight: 'C = 0 (sparse) → C = 1 (collective)',
   },
   {
@@ -82,7 +82,7 @@ Is this the same "coherence" as quantum coherence? No. This section borrows the 
   },
   {
     title: 'Where It Fails',
-    content: `Melting points: 53% error. Superconductor Tc (the temperature below which a material superconducts):
+    content: `Melting points of solids, predicted from the coherence formula: off by 53% on average. Superconductor Tc (the temperature below which a material superconducts):
     6.5× wrong (607 K predicted for YBCO, a copper-oxide high-temperature superconductor; 93 K actual).
 The takeaway: even where an S-curve like C(ρ) can be fitted to data, it does not replace domain-specific physics
     (crystal structure and the details of how atoms are arranged and interact: spin-orbit coupling, many-body effects), and in galaxies, where it was tested hardest, the

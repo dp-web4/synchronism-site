@@ -27,6 +27,8 @@ RETIRED = [
     # Added 2026-12-12 (visitor Passes 3-4, 2026-12-12 log): TEST-25 summaries lagged the card's own status sentence.
     (r"MOND(\\'|&apos;|')s own functions fail it too|shares MOND(&apos;|')s Solar-System \(Cassini\) tension|a close call rather than a clean exclusion", "2026-12-12",
      "TEST-25: root shared with MOND's simple mu, but MOND's delta-family has sharper members that pass (delta=3, 1.3 sigma) and the compander does not (7.1 sigma point / 4.9 block bootstrap at gamma=2); gamma=2's 'close call' is galaxies only", True),
+    (r"δ = 6 escapes near stellar-population M/L|compander needs more than twice that M/L", "2026-12-12",
+     "superseded by the 2026-11-28/30 calibrated footing: no disc M/L up to 3 lets the compander pass at gamma = 2-3; MOND's delta = 3 passes at 1.3 sigma", True),
     (r"green line is also 7% low by its normalisation", "2026-12-12",
      "the green MOND line runs on SPARC baryons since 2026-11-10; the BTFR normalisation was removed (visitor Pass 4 checked the drawn curve numerically)", True),
     (r"BCS[^\n]{0,200}C\(ρ\) saturates near 1|N_corr ≫ 1\)\. C\(ρ\) saturates near 1", "2026-12-12",

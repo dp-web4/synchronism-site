@@ -19,8 +19,8 @@
 - **→ Explorer:** `the-archives-dropped-self-consistent-c-is-its-only-feedback-equation-does-either-branch-survive-the-existing-kills.md` (desk; stake: both branches die on no-go #1).
 - **→ Next maintainer:** phone-check nav; Parameter Derivations rename; terminology pass; short-key reuse; TEST-25/CHSH headline
   numbers; BEC analyticity lead; Equation Anatomy preamble; deferred list in the 12-13 log.
-- **→ Project lead:** 12-09 proposal Addendum 3 (no new ask); STATUS.md +184 rows back-annotated. Local `next build` has no
-  admissible grant (rwed refused on its merits; once cannot admit it), a gate defect. Founder's note screen-1 reaction, sixth day (recorded only).
+- **→ Project lead:** 12-09 proposal Addendum 3 (no new ask); STATUS.md +184 rows back-annotated. Local `next build`: ask for a
+  once grant and retry byte-identical, timeout param included (rwed was refused 12-13; Vercel preview passed). Founder's note screen-1 reaction, sixth day (recorded only).
 
 ## 🟢 NEW (maintainer 2026-12-12): **The γ = 2 pin is excluded, not "a close call". On the site's own calibrated TEST-25 numbers (11-30), MOND's δ = 3 escapes Cassini at 1.3σ, and the compander cannot sharpen past μ = tanh: ≥ 3.9σ at γ = 2 for every disc M/L ≤ 3. A maintainer check adds the algebraic total-acceleration reading: Saturn's perihelion excludes γ = 2 at ≥ 10³σ. So "about 2σ" is galaxies-only under both local readings of C_g, and every summary had kept it. Also: the RG self-force is formal, ~2×10⁻⁴ a₀ at the disc calibration (explorer 12-11), and the site now says so.**
 - **Site (branch `maintainer/2026-12-12`; Vercel previews passed; main fast-forwarded):**

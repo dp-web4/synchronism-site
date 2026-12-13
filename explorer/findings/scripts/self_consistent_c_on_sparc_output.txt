@@ -1,0 +1,35 @@
+SOLVER control K=1.2 h=0: bisection 0.658569660406  brentq 0.658569660406
+SOLVER control K=0 h=0.1: 0.099667994625  tanh(0.1) 0.099667994625
+SOLVER control K=0.9 h=0: 2.711e-20 (expect ~0)
+N = 2438, galaxies 122; log rho [Msun/pc3] min -5.61 median -1.51 max +1.39
+IDENTITY G -2lnL -7564.2 (target -7564.2);  F -2lnL -4721.7 (target -4721.7) gamma 0.0462 rho_c 4.400e-06
+
+#1 DATA beta +0.0029  95% CI [-0.0215, +0.0278]  (11-04 on file: +0.0029 [-0.0220, +0.0274])
+   beta_G (no rho in model) -0.0001;  beta_F -0.1654;  planted -0.2 log rho: -0.2000
+
+SC0f: K range [1.0002, 1.3466];  C* range [0.0265, 0.7840]
+
+======================================================================================================================================================
+arm                                       k     -2lnL  dBIC vs G  dBIC vs F  gal-sd  lose beta_model           beta_resid [95%]  notes
+G acceleration compander                  3   -7564.2       +0.0    -2842.6     0.0     0    -0.0001  +0.0030 [-0.0217,+0.0265]  
+F unfloored tanh density, free knee       3   -4721.7    +2842.6       +0.0   371.5   105    -0.1654  +0.1682 [+0.1391,+0.1937]  
+SC0f h=0, free knee                       3   -2714.2    +4850.0    +2007.5   469.1   113    -0.0687  +0.0715 [+0.0442,+0.0988]  gamma 0.02149 rho_c 1.477e-26 thr 2.405e-06 sub-thr rows 0
+SChf h free, free knee                    4   -5914.3    +1657.7    -1184.8   270.5   102    -0.1464  +0.1493 [+0.1221,+0.1756]  gamma 0.2533 rho_c 5.752e-03 h 0.1929 cap 1/tanh(h) 5.25
+SCh h=0.01 fixed, free knee               4   -5020.2    +2551.8     -290.7   345.5   104    -0.2306  +0.2335 [+0.2097,+0.2559]  gamma 0.02461 rho_c 2.237e-20 cap 100
+SCh h=0.03 fixed, free knee               4   -5382.6    +2189.4     -653.1   314.3   102    -0.2271  +0.2299 [+0.2047,+0.2542]  gamma 0.04764 rho_c 4.121e-11 cap 33.3
+SCh h=0.1 fixed, free knee                4   -5707.5    +1864.5     -978.0   287.1   102    -0.2096  +0.2125 [+0.1872,+0.2387]  gamma 0.1171 rho_c 4.203e-05 cap 10
+SCh h=0.3 fixed, free knee                4   -5481.1    +2090.9     -751.6   316.3   106    -0.0779  +0.0807 [+0.0544,+0.1110]  gamma 0.5228 rho_c 7.350e-02 cap 3.43
+SC0a h=0, archive knee, gamma=2           1   13870.9   +21419.6   +18577.0  1693.0   122    -1.2108  +1.2136 [+0.7348,+1.7725]  sub-thr rows 2001/2438 (82.1%) in 122 galaxies
+SCha h free, archive knee, gamma=2        2   -5502.2    +2054.3     -788.3   314.8   102    -0.1069  +0.1098 [+0.0805,+0.1414]  h 0.2575 cap 3.97
+
+LOCAL solar neighbourhood rho 0.09 Msun/pc3 (V 220 for archive knee); dSph Draco-like rho ~6e-3 (needs boost ~100)
+   SC0f     C_local 0.687285  dlnC/dlnrho 3.212e-02  (LLR needs <~1e-7)   dSph boost 1.62
+   SChf     C_local 0.499636  dlnC/dlnrho 3.838e-01  (LLR needs <~1e-7)   dSph boost 4.34
+   SCh0.01  C_local 0.448502  dlnC/dlnrho 1.246e-01  (LLR needs <~1e-7)   dSph boost 3.74
+   SCh0.03  C_local 0.475407  dlnC/dlnrho 1.781e-01  (LLR needs <~1e-7)   dSph boost 4.15
+   SCh0.1   C_local 0.499133  dlnC/dlnrho 2.696e-01  (LLR needs <~1e-7)   dSph boost 4.36
+   SCh0.3   C_local 0.454055  dlnC/dlnrho 3.419e-01  (LLR needs <~1e-7)   dSph boost 3.3
+   SC0a     C_local 0.000000  dlnC/dlnrho 0.000e+00  (LLR needs <~1e-7)   dSph boost 1e+12
+   SCha     C_local 0.388363  dlnC/dlnrho 4.536e-01  (LLR needs <~1e-7)   dSph boost 3.86
+
+ARCHIVE KNEE sub-threshold rows: median log g_bar -10.73 vs others -9.34

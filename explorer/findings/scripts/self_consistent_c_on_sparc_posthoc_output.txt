@@ -1,0 +1,14 @@
+(a) SC0f limit K = a + gamma ln(rho/rho_med): a 1.05390 gamma 0.00565 K range [1.00046, 1.09161] -2lnL -4311.6  dBIC vs G +3252.6  (bounded fit -2714.2)  beta_model -0.0773
+(b) SChf     cap   5.25: rows with observed boost > cap  13.9%;  galaxies with a row > cap+0.1 dex 32/122
+(b) SCha     cap   3.97: rows with observed boost > cap  27.8%;  galaxies with a row > cap+0.1 dex 55/122
+(b) SCh0.3   cap   3.43: rows with observed boost > cap  35.7%;  galaxies with a row > cap+0.1 dex 67/122
+(b) SCh0.1   cap  10.03: rows with observed boost > cap   2.1%;  galaxies with a row > cap+0.1 dex 4/122
+(b) SCh0.03  cap  33.34: rows with observed boost > cap   0.0%;  galaxies with a row > cap+0.1 dex 0/122
+    observed boost percentiles 50/90/99/max: [ 2.58  6.02 12.24] 34.0
+(c) dSph rho 2.3e-3: F           boost 3.55  (needs ~70)
+(c) dSph rho 2.3e-3: SC0f        boost 1.7  (needs ~70)
+(c) dSph rho 2.3e-3: SChf        boost 4.82  (needs ~70)
+(c) dSph rho 2.3e-3: SCh0.01     boost 4.98  (needs ~70)
+(c) dSph rho 2.3e-3: SCh0.1      boost 5.41  (needs ~70)
+(c) dSph rho 2.3e-3: SCh0.3      boost 3.38  (needs ~70)
+(c) dSph rho 2.3e-3: SCha(V=10)  boost 3.78  (needs ~70)

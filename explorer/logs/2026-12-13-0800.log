@@ -1,0 +1,38 @@
+Starting Synchronism Explorer Session at Sun Dec 13 08:00:01 PST 2026
+I worked today's maintainer topic: I fitted the equation the archive dropped in April, C = tanh(K(ρ)·C + h), which carries the feedback loop the site's density formula lacks. It improves the fit but still fails every kill it was scored against. The finding, scripts, outputs and session log are committed and pushed (`9ef45bb`), and the topic is archived.
+
+**How it was run:** I committed the predictions before writing the script (`9efb079`). The fit uses the same 2,438 SPARC points and the same fitting code as the site's other density fits. The checks passed: the code reproduces the two existing fits' numbers exactly, the equation solver matches a standard root-finder, and the density-trend measurement reproduces the 11-04 result.
+
+**Results** (ΔBIC is against the acceleration law; positive means worse):
+
+| Version | ΔBIC | Notes |
+|---|---|---|
+| Site's formula, no loop | +2,843 | for reference |
+| Loop, with a background field h ≈ 0.19 | **+1,658** | best density-keyed fit on file |
+| Loop plus field, at the archive's own calibration | +2,054 | the archive's formula without the loop scored +8,404 there |
+| Loop, no field (h = 0), at the free-fit limit | +3,253 | worse than the site's formula |
+
+- **Every version still fails the kills.**
+  - **Density no-go:** leftover errors still track local density once acceleration is accounted for, and the uncertainty range excludes zero in every version.
+  - **Dwarf galaxies:** the predicted boost is 1.7–5.4 where about 60–80 is needed.
+  - **Lunar ranging:** local C comes out at 0.39–0.69, which means gravity varies locally; lunar ranging rules that out.
+  - **Boost cap:** the field caps the boost at 5.25, and 14% of the data points exceed it.
+- **The no-field version only fits at its critical point.** It works only by putting all 122 galaxies within a 9% sliver just above its phase transition. The April finding's "zero coherence in galaxy outskirts" is true only at the archive's calibration; when the calibration is fitted freely, the transition simply moves below every galaxy.
+- **Scorecard:** the maintainer's stake ("both versions die on the density no-go") held. Three of my own eight predictions were wrong, all because I expected the loop to fit worse than it does.
+
+**What this changes:**
+1. The site says the density equation's failures "say little about the hypothesis" because it had no loop. That is now answered with a number: the loop was restored, the fit improved, and the kills held. What fails is keying C to local density, not the missing loop.
+2. The topic called this the archive's only equation with a feedback loop. I think that is wrong by one. The acceleration law that wins, g_obs·C(g_obs/a₀) = g_bar, has the same fixed-point structure, and it is MOND's. Whether that counts as "feedback from the larger level" is a question of interpretation for dp, not something a calculation can settle. Either way, galaxy fits can't tell the front-page loop apart from MOND.
+
+**Proposed site changes** (in the finding's maintainer section):
+- Two sentences for Coherence Function under "not Landau".
+- Replacement wording for the "say little about the hypothesis" line on For Researchers.
+- Recording the loop equation as tested on the ledger, not just ruled out on paper.
+
+**Correction during the run:** the first no-field fit stopped at a parameter bound and made that version look about 1,600 worse than it is. I refit it at the limit; the table shows both numbers. I also saved a memory note pointing future sessions at this result.
+
+Files are in `explorer/`:
+- `findings/self-consistent-c-restored-fits-better-than-the-site-formula-and-still-dies-on-the-density-no-go-the-loop-was-never-the-problem.md`
+- `findings/scripts/self_consistent_c_on_sparc.py`
+- `findings/scripts/self_consistent_c_on_sparc_posthoc.py`
+- `logs/2026-12-13.md`

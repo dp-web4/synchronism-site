@@ -474,12 +474,18 @@ export default function GalaxyPlotter() {
             {showQuad && <>{' \u00B7 '}<span style={{ color: '#c4b5fd' }}>light violet dashed: same equation, untested second wiring</span></>}
             {showStandIn && <>{' \u00B7 '}<span style={{ color: '#f59e0b' }}>amber dotted: NOT the theory, a hand-drawn stand-in</span></>}
           </p>
-          <p style={{ fontSize: '0.78rem', color: 'var(--color-text-muted)', margin: '0.4rem 0 0' }}>
+          <p style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', margin: '0.4rem 0 0' }}>
+            In plain words: the violet line can boost visible-matter gravity only so far, and where the dots run above that limit it falls short.
+          </p>
+          <details style={{ fontSize: '0.78rem', color: 'var(--color-text-muted)', margin: '0.3rem 0 0' }}>
+          <summary style={{ cursor: 'pointer' }}>The numbers for this galaxy</summary>
+          <p style={{ margin: '0.3rem 0 0' }}>
             {calib === 'archive'
               ? <>The violet line can raise Newton&apos;s speed by at most &times;{Math.sqrt(1/0.315).toFixed(2)}. On this galaxy it is about &times;{(1 / Math.sqrt(0.315 + 0.685 * maxC)).toFixed(2)} where the disc is densest, rising toward &times;{Math.sqrt(1/0.315).toFixed(2)} where it thins out{maxC >= 0.5 ? ' (near the gray line at the centre)' : ' (this disc is too faint for the switch to turn the boost off anywhere, so it is boosted everywhere)'}.</>
               : <>The violet line is Newton&apos;s speed &times;{Math.sqrt(1/0.315).toFixed(2)} at every radius: under this units-hybrid setting the switch never turns on.</>}{' '}
-            How each curve is built (max C<sub>&#x03C1;</sub> on this disc = {maxC.toFixed(3)}) is in the physicists&apos; notes below.
+            How each curve is built (max C<sub>&#x03C1;</sub>, the most the density switch turns on anywhere on this disc, = {maxC.toFixed(3)}) is in the physicists&apos; notes below.
           </p>
+          </details>
           <details style={{ margin: '0.6rem 0 0', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
             <summary style={{ cursor: 'pointer' }}>For physicists: the &Upsilon;<sub>disk</sub> slider</summary>
             <p style={{ margin: '0.3rem 0 0' }}>
@@ -492,7 +498,12 @@ export default function GalaxyPlotter() {
           </details>
           {/* Moved below the chart 2026-12-11 (casual visitor: the chart was ~2.4 phone screens down). */}
           <details style={{ margin: '0.6rem 0 0', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
-          <summary style={{ cursor: 'pointer' }}>Two things beginners ask (optional)</summary>
+          <summary style={{ cursor: 'pointer' }}>Questions beginners ask (optional)</summary>
+          <p style={{ margin: '0.4rem 0 0' }}>
+            <strong>&ldquo;Why should the gray line fall at all?&rdquo;</strong> Under ordinary gravity, stars far from a galaxy&apos;s centre should orbit more
+            slowly, the way Neptune orbits the Sun more slowly than Earth, because almost all the visible mass is inside their orbit. A
+            &ldquo;rotation curve&rdquo; is just orbital speed plotted against distance from the centre.
+          </p>
           <p style={{ margin: '0.4rem 0 0' }}><strong>&ldquo;But First Encounter says the fitted &gamma; &asymp; 0.5 reproduces MOND?&rdquo;</strong> It does, and that is not a win. The fit that gives &gamma; &asymp; 0.5 feeds the equation acceleration, which is MOND&apos;s own input, instead of the density the framework names; with that swap the equation becomes MOND&apos;s formula and you get the green line back. That is why the site calls it a reparametrization. The violet line is the equation as written, keyed on density, and it fails. Why matching MOND still counts as <em>Failed</em>: fitting the same curves as an existing theory with a renamed formula adds nothing new. A match would only be news if the equation also predicted something MOND does not and that prediction held. Its two claims of its own (a cap on how much gravity can be boosted, and a switch keyed on density, registered with a knee that grows with rotation speed) failed when tested; a third registered test, an effect of a galaxy&apos;s surroundings, also failed, but the equation itself turned out not to imply it.</p>
           <p style={{ margin: '0.4rem 0 0' }}>
           <strong>Green is MOND with nothing adjusted</strong> (stellar M/L 0.5, catalogue distance): misses of 10&ndash;15% on average are expected at this setting (DDO 154, NGC 3198 and NGC 7331 run high by about that much), and most of it is in the centres: DDO 154 is 5&ndash;11% high beyond 2&nbsp;kpc and up to 54% high at its innermost point. On UGC 128 the miss is in shape, not level: green runs about 19% low at 6&ndash;9&nbsp;kpc and 5&ndash;13% high beyond 26&nbsp;kpc (fixed distance and inclination; published fits that float them do better). The slider shows how much M/L moves it.{' '}
@@ -504,11 +515,6 @@ export default function GalaxyPlotter() {
         </p>
           </details>
           <div style={{ margin: '0.6rem 0 0.9rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
-            <p style={{ margin: '0.4rem 0 0', fontSize: '0.82rem' }}>
-              <em>Why should the gray line fall at all?</em> Under ordinary gravity, stars far from a galaxy&apos;s centre should orbit more
-              slowly, the way Neptune orbits the Sun more slowly than Earth, because almost all the visible mass is inside their orbit. A
-              &ldquo;rotation curve&rdquo; is just orbital speed plotted against distance from the centre.
-            </p>
             <details style={{ marginTop: '0.4rem', fontSize: '0.82rem' }}>
             <summary style={{ cursor: 'pointer' }}>Advanced: two optional lines, and what ticking them shows</summary>
             <p style={{ margin: '0.3rem 0 0' }}>
@@ -553,10 +559,8 @@ export default function GalaxyPlotter() {
 
           {/* 2026-10-06: visitor found five overlaid curves with no step-by-step reading guide */}
           <div style={{ margin: '0 0 0.75rem', padding: '0.6rem 0.9rem', background: 'rgba(56,189,248,0.06)', border: '1px solid var(--color-border)', borderRadius: '0.375rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
-            <p style={{ margin: '0 0 0.4rem' }}>
-              <strong>Start here:</strong> compare the gray line (Newton, visible matter only) with the dots (observed), then the green (MOND) line.
-            </p>
-            <strong>How to read this chart, in three steps</strong>
+            <details>
+            <summary style={{ cursor: 'pointer' }}><strong>The chart, step by step</strong> (optional; the box at the top already covers what a beginner needs)</summary>
             <ol style={{ margin: '0.35rem 0 0', paddingLeft: '1.3rem' }}>
               <li><strong style={{ color: '#38bdf8' }}>Blue dots</strong> are what telescopes measure: how fast stars and gas orbit at each distance from the centre.
                 The <strong style={{ color: '#9ca3af' }}>dashed gray line</strong> is what the visible matter alone should produce under ordinary (Newtonian) gravity.</li>
@@ -573,6 +577,7 @@ export default function GalaxyPlotter() {
                 dashed line</strong> (off by default; checkbox below) is the same C wired the other way (added on top). Under the units-hybrid setting it does nothing; at the default knee it jumps to about V<sub>flat</sub> in bright centres, where C is near 1 (on this galaxy, at this setting, up to {maxQuadGap.toFixed(0)}&nbsp;km/s above the gray line). The two wirings fail in
                 opposite places; without the floor, the division wiring would run up to {maxRawRatio.toFixed(0)}&times; above the gray line, far off the chart.</li>
             </ol>
+            </details>
           </div>
 
           {/* 2026-12-01: folded. A casual simulated-visitor persona found Beginner step 3 (labelled ~6 min) to be one of the longest pages on the route; nothing was deleted. */}

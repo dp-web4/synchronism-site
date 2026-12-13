@@ -240,10 +240,14 @@ export default function CoherenceFunction() {
           &#x03B3;x/(1+&#x03B3;x) only to first order; at &#x03B3;&nbsp;=&nbsp;&frac12; the two are the same function, x/(x+2)), and so
           to first order depends on &#x03B3; and &#x03C1;<sub>crit</sub> only through their ratio. The next term,
           C&nbsp;=&nbsp;&#x03B3;x&nbsp;&minus;&nbsp;&#x03B3;x&sup2;/2&nbsp;+&nbsp;&hellip;, separates them in principle at <em>any</em> &#x03B3;, but only where
-          the data reach x of order 0.1 or more; SPARC discs sit near x&nbsp;&asymp;&nbsp;10<sup>&minus;4</sup>, where only the ratio is
-          seen. (&#x03B3;(2&#x03B3;&minus;1) is not the degeneracy-breaking term: &#x03B3;(2&#x03B3;&minus;1)x&sup2;/2
-          is how far the shape departs from &#x03B3;x/(1+&#x03B3;x), MOND&apos;s simple form, and it vanishes at &#x03B3;&nbsp;=&nbsp;&frac12;.) So &#x03B3;&nbsp;&asymp;&nbsp;0.489 is not a clean measurement of &#x03B3; alone without
-          also stating the &#x03C1;<sub>crit</sub> (or, for the acceleration-keyed fit, a&#x2080;&prime;) it was fit with.
+          the data reach x of order 0.1 or more. Whether they do depends on the knee: at the retired units-hybrid 0.029&middot;V&sup2;,
+          SPARC discs sit near x&nbsp;&asymp;&nbsp;10<sup>&minus;4</sup> and only the ratio is seen; at the archive&apos;s 0.028&middot;V<sup>0.5</sup> or
+          with a free global knee, discs reach the curved part and the two separate (correlation +0.89,{' '}
+          <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link> item 1).
+          (&#x03B3;(2&#x03B3;&minus;1) is not the degeneracy-breaking term: &#x03B3;(2&#x03B3;&minus;1)x&sup2;/2
+          is how far the shape departs from &#x03B3;x/(1+&#x03B3;x), MOND&apos;s simple form, and it vanishes at &#x03B3;&nbsp;=&nbsp;&frac12;.) Any fitted
+          &#x03B3; should be quoted with the knee it was fit with. (The &#x03B3;&nbsp;&asymp;&nbsp;0.489 quoted elsewhere is from the acceleration-keyed fit,
+          whose x&nbsp;=&nbsp;g<sub>obs</sub>/a&#x2080;&prime; runs from about 0.1 to 10 on discs, so it is quoted with its a&#x2080;&prime;.)
         </div>
 
         <div style={{ background: 'rgba(239,68,68,0.06)', border: '1px solid rgba(239,68,68,0.28)', borderRadius: '0.375rem', padding: '0.75rem 1rem', marginBottom: '1rem', fontSize: '0.88rem', color: 'var(--color-text-secondary)' }}>

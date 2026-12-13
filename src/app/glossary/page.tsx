@@ -60,7 +60,7 @@ export default function Glossary() {
           {([
             ['Coherence', 'a score from 0 (parts act independently) to 1 (parts act together). On this site read it as a crowdedness score; it is not the “quantum coherence” of popular science.'],
             ['Density (ρ)', 'how much stuff is packed into a volume. It is the input the equation was written for.'],
-            ['γ', 'a dial that sets how wide the equation’s S-shaped switch is.'],
+            ['γ', 'a dial that sets how early and how gradually the equation’s S-shaped switch turns on.'],
             ['tanh', 'an S-shaped curve that rises from 0 and levels off at 1.'],
             ['MOND', 'an existing rival to dark matter, from 1983: gravity is slightly stronger than Newton’s where it is very weak.'],
             ['Dark matter', 'unseen mass proposed to explain why the outer parts of galaxies orbit so fast.'],

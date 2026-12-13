@@ -24,6 +24,13 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    # Added 2026-12-13 (visitor Passes 1-3, 2026-12-13 log).
+    (r"lost all five|it lost all (five|5)", "2026-12-13",
+     "over-refutes the ledger: two clean kills of own content, one ~2 sigma on galaxies alone, one shared with MOND's functions, one unmeetable registration", True),
+    (r"x ≈ 5×10⁵\) the fractional anomaly|δg ≈ 3×10⁻¹⁰", "2026-12-13",
+     "Saturn tail used g/a0 for x; with a0' = 5.33e-11, x = 1.2e6, fraction 2e-6, dg 1.5e-10 (matches the -9,576 mas/cy ephemeris figure)", True),
+    (r"cooperative ensembles\. C\(ρ\) is high", "2026-12-13",
+     "the band's own readout shows C(rho_crit) = 0.14-0.39; the band rises late and slowly", True),
     # Added 2026-12-12 (visitor Passes 3-4, 2026-12-12 log): TEST-25 summaries lagged the card's own status sentence.
     (r"MOND(\\'|&apos;|')s own functions fail it too|shares MOND(&apos;|')s Solar-System \(Cassini\) tension|a close call rather than a clean exclusion", "2026-12-12",
      "TEST-25: root shared with MOND's simple mu, but MOND's delta-family has sharper members that pass (delta=3, 1.3 sigma) and the compander does not (7.1 sigma point / 4.9 block bootstrap at gamma=2); gamma=2's 'close call' is galaxies only", True),

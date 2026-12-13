@@ -130,7 +130,7 @@ export default function CoherenceExplorer() {
                 <span style={{ display: 'block' }}>&larr; Left: sparse, far below the knee (at the archive knee a typical disc point sits ~10× below it; some bright centres cross it).</span>
                 <span style={{ display: 'block' }}>Right: far above the knee: dense, parts act together &rarr;</span>
                 {kneeOnChart && (
-                  <span style={{ display: 'block' }}>Dotted line: &rho; = &rho;<sub>crit</sub> (reference scale); C = {Math.tanh(gamma * Math.LN2).toFixed(2)} at this &#x03B3;.</span>
+                  <span style={{ display: 'block' }}>Vertical dotted line: &rho; = &rho;<sub>crit</sub> (reference scale), where C = {Math.tanh(gamma * Math.LN2).toFixed(2)} at this &#x03B3;. Orange horizontal line: C = 0.50, halfway.</span>
                 )}
               </>
             ) : 'Across: density, linear scale.'}
@@ -141,12 +141,12 @@ export default function CoherenceExplorer() {
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1rem', marginBottom: '1.5rem' }}>
           <div className="card">
             <label style={{ display: 'block', marginBottom: '0.5rem', fontSize: '0.9rem' }}>
-              <strong>&#x03B3;, how wide the switch is</strong> = <span style={{ fontFamily: 'monospace', color: 'var(--color-accent-violet)' }}>{gamma < 0.1 ? gamma.toFixed(3) : gamma.toFixed(2)}</span>
-              {gamma > 0 && <span title="Width of the rise from C = 0.1 to C = 0.9, in decades of density (1 dex = a factor of 10). Above γ ≈ 1 it barely shrinks; more γ mostly moves the rise to lower density." style={{ color: 'var(--color-text-muted)', fontSize: '0.8em' }}> &middot; width {Math.log10((Math.exp(Math.atanh(0.9) / gamma) - 1) / (Math.exp(Math.atanh(0.1) / gamma) - 1)).toFixed(2)} dex <span style={{ color: 'var(--color-text-muted)' }}>(the rise from 10% to 90% takes a {(() => { const w = Math.log10((Math.exp(Math.atanh(0.9) / gamma) - 1) / (Math.exp(Math.atanh(0.1) / gamma) - 1)); return w < 3 ? `${Math.round(Math.pow(10, w))}×` : `10^${w.toFixed(0)}×`; })()} increase in density)</span></span>}
+              <strong>&#x03B3;, how early and how gradually the switch turns on</strong> = <span style={{ fontFamily: 'monospace', color: 'var(--color-accent-violet)' }}>{gamma < 0.1 ? gamma.toFixed(3) : gamma.toFixed(2)}</span>
+              {gamma > 0 && <span title="Width of the rise from C = 0.1 to C = 0.9, in decades of density (1 dex = a factor of 10). Above γ ≈ 1 it barely shrinks; more γ mostly moves the rise to lower density." style={{ color: 'var(--color-text-muted)', fontSize: '0.8em' }}> &middot; width (in powers of ten) {Math.log10((Math.exp(Math.atanh(0.9) / gamma) - 1) / (Math.exp(Math.atanh(0.1) / gamma) - 1)).toFixed(2)} dex <span style={{ color: 'var(--color-text-muted)' }}>(the rise from 10% to 90% takes a {(() => { const w = Math.log10((Math.exp(Math.atanh(0.9) / gamma) - 1) / (Math.exp(Math.atanh(0.1) / gamma) - 1)); return w < 3 ? `${Math.round(Math.pow(10, w))}×` : `10^${w.toFixed(0)}×`; })()} increase in density)</span></span>}
             </label>
             <input
               type="range" min="0.05" max="4.0" step="0.01" value={gamma}
-              aria-label="γ (gamma): how wide the switch is"
+              aria-label="γ (gamma): how early and how gradually the switch turns on"
               onChange={e => setGamma(parseFloat(e.target.value))}
               style={{ width: '100%' }}
             />
@@ -168,7 +168,9 @@ export default function CoherenceExplorer() {
             <p style={{ color: regimeColor, fontSize: '0.8rem', marginTop: '0.25rem' }}>{regime}</p>
             {gamma > 1.5 && (
               <p style={{ color: 'var(--color-accent-warm)', fontSize: '0.75rem', marginTop: '0.25rem' }}>
-                N<sub>corr</sub> = {(4 / (gamma * gamma)).toFixed(1)} &mdash; mean-field approximation weakens as N<sub>corr</sub> approaches 1
+                {gamma > 2
+                  ? <>N<sub>corr</sub> = {(4 / (gamma * gamma)).toFixed(1)}: below 1, which counts no particles at all. Past &#x03B3; = 2 the formula &#x03B3; = 2/&#x221A;N<sub>corr</sub> has no physical reading.</>
+                  : <>N<sub>corr</sub> = {(4 / (gamma * gamma)).toFixed(1)} &mdash; mean-field approximation weakens as N<sub>corr</sub> approaches 1</>}
               </p>
             )}
           </div>

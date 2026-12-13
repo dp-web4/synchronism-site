@@ -122,24 +122,18 @@ main ul ul { list-style: circle; }
     flex-wrap: wrap;
     padding: 0.75rem 1rem 0.5rem;
   }
+  /* 2026-12-13: the sideways-scrolling row hid 6 of 9 links with no cue anyone noticed (visitor, two passes; the fade
+     mask did not read as "swipe"). The links now wrap onto short rows, so every one is visible without a gesture. */
   .nav-links {
     order: 3;
     width: 100%;
-    gap: 1rem;
-    overflow-x: auto;
-    flex-wrap: nowrap;
-    padding-bottom: 0.4rem;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: thin;
-    -webkit-mask-image: linear-gradient(to right, #000 85%, transparent);
-    mask-image: linear-gradient(to right, #000 85%, transparent);
+    gap: 0.3rem 0.9rem;
+    flex-wrap: wrap;
+    padding-bottom: 0.3rem;
   }
   .nav-links a {
     white-space: nowrap;
-    flex-shrink: 0;
-  }
-  .nav-links a:last-child {
-    padding-right: 2.5rem;
+    font-size: 0.82rem !important;
   }
 }
 

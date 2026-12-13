@@ -34,15 +34,15 @@ This formula only sees crowding, not marching: C depends only on how densely mat
   },
   {
     title: 'The γ Parameter — the original idea, and what happened to it',
-    content: `γ is a setting on the dial C: how wide its turn is. Small γ: the change from 0 to 1 is spread over many powers of ten in density. Large γ: narrower, but never a sudden switch.
+    content: `γ is a setting on the dial C: how early and how gradually it turns on. Small γ: the change from 0 to 1 is spread over many powers of ten in density. Large γ: it turns on earlier, but never as a sudden switch.
 
-γ in three lines:
-(1) The proposed formula, γ = 2/√N_corr (N_corr: how many particles move together as a unit): failed. Where it made a checkable prediction, the sign came out backwards.
+MOND is a 40-year-old rival idea: gravity itself gets stronger than Newton predicts in very weak fields, so no dark matter is needed. Section D says more.`,
+    more: `γ in three lines:
+(1) The proposed formula, γ = 2/√N_corr (N_corr: how many particles move together as a unit): failed. Where it made a checkable prediction, the sign came out backwards (below).
 (2) γ = 2, the framework's own choice for galaxies: does slightly worse than MOND (a close call) on real rotation curves.
 (3) γ fitted freely ≈ 0.5: exactly MOND's own formula, so nothing new survives.
 
-MOND is a 40-year-old rival idea: gravity itself gets stronger than Newton predicts in very weak fields, so no dark matter is needed. Section D says more.`,
-    more: `"Predicted" means the number was fixed before looking at the data; "fitted" means a knob was turned until the curve matched. A fitted match is not evidence, and here the tuned knob lands on an older, already-known theory.
+"Predicted" means the number was fixed before looking at the data; "fitted" means a knob was turned until the curve matched. A fitted match is not evidence, and here the tuned knob lands on an older, already-known theory.
 
 The backwards sign, in plain words: the formula said galaxies with fewer stars moving together should sit further above the standard galaxy rotation relation, and the real galaxies did the reverse. N_corr also had to be defined differently in every field to make it work.
 

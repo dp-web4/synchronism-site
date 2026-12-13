@@ -41,18 +41,22 @@ export default function ConsciousnessDemo() {
       <Breadcrumbs currentPath="/consciousness-demo" />
       <h1>Consciousness Threshold Demo</h1>
       <ValidationBadge status="speculative" label="Speculative — no calibration exists" />
-      <p style={{ color: 'var(--color-text-muted)', fontSize: '0.78rem', marginTop: '0.35rem' }}>
-        Tools-index grouping: <strong>Artifact Lesson</strong> (a tool kept to demonstrate a failure mode). That is a content
-        grouping, not a verdict; the verdict is the Speculative badge above. (Both shown here since 2026-09-08 so the index and
-        this page cannot drift apart.)
-      </p>
-      <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.95rem', marginTop: '0.75rem', maxWidth: '65ch' }}>
-        <strong>What this shows, in one sentence:</strong> seven Synchronism-internal estimates of a consciousness threshold all
-        land near C &asymp; 0.50 (the chart draws an eighth row hollow: a method with nothing to measure), and the chart below is why that is expected (they share one midpoint assumption) rather than
-        evidence. It is a static chart with hover tooltips; there are no controls. (Lead sentence added 2026-10-10.)
-      </p>
+      <div style={{ color: 'var(--color-text-secondary)', fontSize: '0.95rem', marginTop: '0.75rem', maxWidth: '65ch' }}>
+        <p style={{ margin: '0 0 0.5rem' }}><strong>What this shows, in three points.</strong> It is a static chart with hover notes; there are no controls.</p>
+        <ol style={{ margin: 0, paddingLeft: '1.3rem' }}>
+          <li><strong>The density-keyed C cannot move in a brain.</strong> Brain tissue is about 1&nbsp;g/cm&sup3; (&asymp;&nbsp;1.5&times;10<sup>22</sup>&nbsp;M&#x2609;/pc&sup3;),
+            about 22 orders of magnitude above every knee on this site, so C is pinned near 1 for every &gamma; on file. Sleep and anaesthesia happen at fixed
+            tissue density, so this C cannot track them at all.</li>
+          <li><strong>The seven estimates below agree because they share one assumption.</strong> Each picks the middle of a 0-to-1 range, so each lands near
+            0.50 by construction. Their agreement is not evidence.</li>
+          <li><strong>A real target exists, and nothing connects to it.</strong> The Perturbational Complexity Index separates conscious from unconscious
+            states at PCI* = 0.31 (Casali et al. 2013; Casarotto et al. 2016, 150 subjects). No map from C to PCI has been written.</li>
+        </ol>
+      </div>
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
+        <details style={{ marginBottom: '1rem' }}>
+        <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)', fontSize: '0.9rem', marginBottom: '0.5rem' }}>The full audit: which C this is, what the one cited test measured, and why the convergence is circular (optional)</summary>
         <div style={{
           background: 'rgba(56,189,248,0.08)',
           border: '1px solid rgba(56,189,248,0.3)',
@@ -181,6 +185,7 @@ export default function ConsciousnessDemo() {
             physics persona, 2026-08-08.
           </p>
         </div>
+        </details>
         <p>
           The 8 rows below (7 approaches, plus one drawn hollow because it does not exist) converge on C &#x2248; 0.50 — an illustration of how the geometric
           midpoint artifact operates. The convergence was shown to be forced (geometric, not empirical) and

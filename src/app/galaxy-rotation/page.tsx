@@ -511,11 +511,11 @@ export default function GalaxyRotation() {
             <br /><br />
             <strong>A separate, larger effect: the direct tail.</strong> The compander returns to Newton as a power law,
             1&minus;C ≈ 2(1+x)<sup>&minus;2γ</sup>, while McGaugh&apos;s function returns exponentially. At Saturn
-            (x ≈ 5×10⁵) the fractional anomaly is ≈ 5×10⁻⁶ against e<sup>&minus;707</sup>. Small as a fraction, it is
-            not small as an acceleration: with g ≈ 6.5×10⁻⁵&nbsp;m/s² it is δg ≈ 3×10⁻¹⁰&nbsp;m/s², an a₀-sized extra
+            (g/a₀ ≈ 5.4×10⁵; x = g/a₀&prime; ≈ 1.2×10⁶ at the SPARC fit, a₀&prime; = 5.33×10⁻¹¹&nbsp;m/s²) the fractional anomaly is ≈ 2×10⁻⁶ against e<sup>&minus;737</sup>. Small as a fraction, it is
+            not small as an acceleration: with g ≈ 6.5×10⁻⁵&nbsp;m/s² it is δg ≈ 1.5×10⁻¹⁰&nbsp;m/s², an a₀-sized extra
             pull (for any simple-μ-class return, ν&minus;1 ≈ a₀/g, so δg ≈ a₀). The Cassini-bound external-field
             quadrupole gives δg ~ Q₂·r ≈ 3×10⁻²⁷&nbsp;s⁻² × 1.43×10¹²&nbsp;m ≈ 4×10⁻¹⁵&nbsp;m/s² at the same place &mdash;
-            about 10⁵ times smaller. Nor can the tail hide in GM☉: a near-constant δg makes δg/g grow as ~r² from
+            about 3×10⁴ times smaller. Nor can the tail hide in GM☉: a near-constant δg makes δg/g grow as ~r² from
             planet to planet. The literature finds this branch (simple μ, slow power-law return) already disfavoured by
             planetary ephemerides, independently of the external-field effect (Hees et&nbsp;al. 2016; Blanchet &amp; Novak
             2011). <strong>Computed for the compander (explorer 2026-10-15):</strong> on EPM2011 supplementary perihelion

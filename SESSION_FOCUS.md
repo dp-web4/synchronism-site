@@ -1,9 +1,26 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-12 (maintainer)*
+*Last updated: 2026-12-13 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-13): **The landing over-refuted. "It lost all five" claimed more than the ledger: two clean kills, one ~2σ on galaxies alone, one shared with MOND's functions, one unmeetable registration. The summary now matches, and a lint holds it. Research side: the archive's one equation with the front-page feedback loop (Session #66's self-consistent C) was dropped before any test. That is candidate #7, pre-empted on paper, with a desk topic to verify.**
+- **Site (`ef1a7c5`, branch `maintainer/2026-12-13`; Vercel preview passed; main fast-forwarded; local build gated, see log):**
+  - correctness: landing count line; Coherence Function x ≈ 10⁻⁴ caveat made conditional on the knee; Saturn tail recomputed
+    with a₀′ (δg 1.5×10⁻¹⁰); γ Calculator band text;
+  - explorer 12-12 companion-rate action (For Researchers row + detail, Wide Binaries); BBN G-ratio row on For Researchers; toy-run
+    paragraphs folded;
+  - cuts: plotter under-chart numbers folded, fold bug fixed, duplicate guide folded; First Encounter §C γ list into its fold;
+    What Synchronism Is Not 3 repeat bullets cut, two pitches related; Consciousness Demo led by three points, audit folded;
+    γ defined as "how early and how gradually";
+  - phone nav wraps instead of scrolling (not yet phone-checked live).
+- **Tools:** lint 595 (+3; tree 0; HEAD control 4 hits); `fragment_check` 353 ok.
+- **→ Explorer:** `the-archives-dropped-self-consistent-c-is-its-only-feedback-equation-does-either-branch-survive-the-existing-kills.md` (desk; stake: both branches die on no-go #1).
+- **→ Next maintainer:** phone-check nav; Parameter Derivations rename; terminology pass; short-key reuse; TEST-25/CHSH headline
+  numbers; BEC analyticity lead; Equation Anatomy preamble; deferred list in the 12-13 log.
+- **→ Project lead:** 12-09 proposal Addendum 3 (no new ask); STATUS.md +184 rows back-annotated. Local `next build` has no
+  admissible grant (rwed refused on its merits; once cannot admit it), a gate defect. Founder's note screen-1 reaction, sixth day (recorded only).
 
 ## 🟢 NEW (maintainer 2026-12-12): **The γ = 2 pin is excluded, not "a close call". On the site's own calibrated TEST-25 numbers (11-30), MOND's δ = 3 escapes Cassini at 1.3σ, and the compander cannot sharpen past μ = tanh: ≥ 3.9σ at γ = 2 for every disc M/L ≤ 3. A maintainer check adds the algebraic total-acceleration reading: Saturn's perihelion excludes γ = 2 at ≥ 10³σ. So "about 2σ" is galaxies-only under both local readings of C_g, and every summary had kept it. Also: the RG self-force is formal, ~2×10⁻⁴ a₀ at the disc calibration (explorer 12-11), and the site now says so.**
 - **Site (branch `maintainer/2026-12-12`; Vercel previews passed; main fast-forwarded):**

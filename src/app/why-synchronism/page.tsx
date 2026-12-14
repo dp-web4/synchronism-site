@@ -41,7 +41,7 @@ export default function WhySynchronism() {
 
       <details className="content-width" style={{ margin: '0 auto 1.5rem auto', border: '1px solid var(--color-border)', borderRadius: '0.5rem', padding: '0.75rem 1rem' }}>
         <summary style={{ cursor: 'pointer', fontWeight: 600 }}>
-          More detail (optional): the problem and the approach in plain words, with the crowd-vs-marching-band picture, then what was tested and what failed (gets technical toward the end; jargon is glossed where it first appears)
+          More detail (optional)
         </summary>
 
       <section className="section content-width">

@@ -43,7 +43,7 @@ const coreTools = [
     pageBadges: ['failed', 'reparametrization'] as ValidationStatus[],
     // 2026-10-12: two bare badges ran together with no indication which applied to what; 2026-10-22 the
     // long per-badge labels moved into badgeNote so each badge is one term (tech-writer persona).
-    badgeNote: 'Failed = the density law at the archive\'s own knee (γ = 2, ρ_crit = 0.028·V_flat^0.5; the units-hybrid 0.029·V_flat² is selectable) with division wiring g = g_bar/C. Reparametrization = the hand-drawn stand-in, whose fitted γ ≈ 0.49 is MOND.',
+    badgeNote: 'Failed = the violet line (the density equation at the archive\'s own settings). Reparametrization = the line fitted to galaxies, which turns out to be MOND. The formulas are on the tool page.',
   },
   {
     title: 'γ Calculator',
@@ -57,7 +57,7 @@ const coreTools = [
   {
     title: 'Crossover Regime Visualizer',
     href: '/crossover-regime-visualizer',
-    desc: '(Formerly "Phase Boundary Visualizer" — C(ρ) has no phase transition, only a smooth crossover.) Drag the γ slider and catch a refuted formula being wrong at every stop. The lesson: C(ρ) has no temperature axis, so it cannot represent these transitions at all; even the sign is backwards (real BCS transitions are among nature\'s sharpest, and the formula files them at the flat end). Each regime card carries a live reality-check line. Note: the axis here is γ, not coherence C.',
+    desc: 'Drag the γ slider and catch a refuted formula being wrong at every stop. The lesson: C(ρ) has no temperature axis, so it cannot represent these transitions at all; even the sign is backwards (real BCS transitions are among nature\'s sharpest, and the formula files them at the flat end). Each regime card carries a live reality-check line. Note: the axis here is γ, not coherence C.',
     level: 'Intermediate',
     state: 'Artifact Lesson',
     epistemic: 'core' as EpistemicStatus,
@@ -75,7 +75,7 @@ const coreTools = [
   {
     title: 'Chemistry Correlation Explorer',
     href: '/chemistry-correlation-explorer',
-    desc: 'See how γ correlates with chemical properties on 23 curated rows; the source table and the γ assignments are unpublished (the archive\'s "1,703 phenomenon types" is a counter that went up by one per session, not a table of distinct phenomena). High r values (0.98+) are post-hoc fits against a γ proxy that contains the target, not Synchronism-specific physics; the polynomial-in-Z null once cited against them was run on synthetic curves; run on the 10 rows whose data could be recovered (of 23, 2026-10-31) it does not reproduce the correlations, so the r values are explained by the proxy, not by atomic number. How γ was assigned per material is undocumented.',
+    desc: 'See how γ correlates with chemical properties on 23 curated rows, and why the high r values (0.98+) mean little: the γ proxy contains the target (1/γ_phonon is the Debye temperature at fixed T), and many rows cannot be traced to the session they cite.',
     level: 'Advanced',
     state: 'Artifact Lesson',
     epistemic: 'chemistry' as EpistemicStatus,
@@ -87,7 +87,7 @@ const speculativeTools = [
   {
     title: 'Consciousness Threshold Demo',
     href: '/consciousness-demo',
-    desc: 'A static chart with hover notes, not an interactive tool: no controls. Watch 7 "independent" approaches converge on C ≈ 0.50 — because they share one assumption. The convergence is geometric, not empirical: any approach keyed to the midpoint of a [0,1)-bounded range lands near 0.50 by construction. The threshold is untestable as stated (no calibration to EEG/fMRI/IIT/PCI* exists; the one cited test measured a different variable). An artifact lesson, not a finding about consciousness. Static chart with hover tooltips, no controls.',
+    desc: 'A static chart (tap or hover for notes; no controls). Watch 7 "independent" approaches converge on C ≈ 0.50 — because they share one assumption. The convergence is geometric, not empirical: any approach keyed to the midpoint of a [0,1)-bounded range lands near 0.50 by construction. The threshold is untestable as stated (no calibration to EEG/fMRI/IIT/PCI* exists; the one cited test measured a different variable). An artifact lesson, not a finding about consciousness.',
     level: 'Intermediate',
     state: 'Artifact Lesson',
     epistemic: 'consciousness' as EpistemicStatus,
@@ -102,7 +102,7 @@ export default function InteractiveTools() {
       <h1>Interactive Tools</h1>
       {/* 2026-12-08: a ~300-word legend for four label slots cut to two sentences (technical-writer visitor). */}
       <p style={{ color: 'var(--color-text-secondary)', marginBottom: '1rem', maxWidth: '60ch' }}>
-        Each card shows the tool&apos;s topic, its level (Beginner / Intermediate / Advanced) and the verdict badge from the
+        Each card shows the tool&apos;s topic, its level (Beginner / Intermediate / Advanced) and the status badge from the
         tool&apos;s own page; no tool here is certified correct. Most of these tools now show <em>how the idea failed</em>,
         which is what the amber &ldquo;Artifact Lesson&rdquo; state means (<Link href="/glossary#label-map" style={{ color: 'var(--color-accent-blue)' }}>all labels</Link>).
       </p>

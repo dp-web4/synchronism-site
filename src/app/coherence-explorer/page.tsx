@@ -142,7 +142,7 @@ export default function CoherenceExplorer() {
           <div className="card">
             <label style={{ display: 'block', marginBottom: '0.5rem', fontSize: '0.9rem' }}>
               <strong>&#x03B3;, how early and how gradually the switch turns on</strong> = <span style={{ fontFamily: 'monospace', color: 'var(--color-accent-violet)' }}>{gamma < 0.1 ? gamma.toFixed(3) : gamma.toFixed(2)}</span>
-              {gamma > 0 && <span title="Width of the rise from C = 0.1 to C = 0.9, in decades of density (1 dex = a factor of 10). Above γ ≈ 1 it barely shrinks; more γ mostly moves the rise to lower density." style={{ color: 'var(--color-text-muted)', fontSize: '0.8em' }}> &middot; width (in powers of ten) {Math.log10((Math.exp(Math.atanh(0.9) / gamma) - 1) / (Math.exp(Math.atanh(0.1) / gamma) - 1)).toFixed(2)} dex <span style={{ color: 'var(--color-text-muted)' }}>(the rise from 10% to 90% takes a {(() => { const w = Math.log10((Math.exp(Math.atanh(0.9) / gamma) - 1) / (Math.exp(Math.atanh(0.1) / gamma) - 1)); return w < 3 ? `${Math.round(Math.pow(10, w))}×` : `10^${w.toFixed(0)}×`; })()} increase in density)</span></span>}
+              {gamma > 0 && <span title="Width of the rise from C = 0.1 to C = 0.9, in decades of density (1 dex = a factor of 10). Above γ ≈ 1 it barely shrinks; more γ mostly moves the rise to lower density." style={{ color: 'var(--color-text-muted)', fontSize: '0.8em' }}> &middot; width {Math.log10((Math.exp(Math.atanh(0.9) / gamma) - 1) / (Math.exp(Math.atanh(0.1) / gamma) - 1)).toFixed(2)} powers of ten <span style={{ color: 'var(--color-text-muted)' }}>(the rise from 10% to 90% takes a {(() => { const w = Math.log10((Math.exp(Math.atanh(0.9) / gamma) - 1) / (Math.exp(Math.atanh(0.1) / gamma) - 1)); return w < 3 ? `${Math.round(Math.pow(10, w))}×` : `10^${w.toFixed(0)}×`; })()} increase in density)</span></span>}
             </label>
             <input
               type="range" min="0.05" max="4.0" step="0.01" value={gamma}
@@ -169,7 +169,7 @@ export default function CoherenceExplorer() {
             {gamma > 1.5 && (
               <p style={{ color: 'var(--color-accent-warm)', fontSize: '0.75rem', marginTop: '0.25rem' }}>
                 {gamma > 2
-                  ? <>N<sub>corr</sub> = {(4 / (gamma * gamma)).toFixed(1)}: below 1, which counts no particles at all. Past &#x03B3; = 2 the formula &#x03B3; = 2/&#x221A;N<sub>corr</sub> has no physical reading.</>
+                  ? <>Nothing is broken: the curve still works. But the framework&apos;s rule for &#x03B3; (&#x03B3; = 2/&#x221A;N<sub>corr</sub>, N<sub>corr</sub> = how many particles move together) can only give &#x03B3; up to 2, so this setting is outside anything it says.</>
                   : <>N<sub>corr</sub> = {(4 / (gamma * gamma)).toFixed(1)} &mdash; mean-field approximation weakens as N<sub>corr</sub> approaches 1</>}
               </p>
             )}

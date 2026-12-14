@@ -79,15 +79,15 @@ export default function ResearchPhilosophy() {
         <h2 id="validation-badge-taxonomy">Status Badge Taxonomy</h2>
         <p style={{ color: 'var(--color-text-secondary)', marginBottom: '0.5rem' }}>
           Every scientific claim on this site carries a status badge (called a &ldquo;validation badge&rdquo; until 2026-11-16), except withdrawn claims, which carry none. For how the badges relate to the words &ldquo;refuted&rdquo;, &ldquo;kill&rdquo; and &ldquo;excluded&rdquo;, see <Link href="/glossary#outcome-words" style={{ color: 'var(--color-accent-blue)' }}>Outcome words</Link>.
-          The <strong>canonical reference</strong> is on the{' '}
+          The list of badges, which every badge links to, is on{' '}
           <Link href="/honest-assessment#validation-badge-definitions" style={{ color: 'var(--color-accent-blue)' }}>
-            Honest Assessment page
-          </Link>. The taxonomy has two families, plus three retired labels (Validated, Strongly Supported, MOND-shared) that survive only in revision notes on old pages:
+            Honest Assessment
+          </Link>; the Glossary label map (below) covers every other kind of label. The taxonomy has two families, plus three retired labels (Validated, Strongly Supported, MOND-shared) that survive only in revision notes on old pages:
         </p>
 
         <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', marginBottom: '1rem' }}>
           The one-line definitions below are rendered from the site&apos;s single label registry, the same text every badge shows
-          on hover. All label systems on the site (badges, scoreboard words, card states) are explained in one place, the{' '}
+          on hover. Badges, scoreboard words and card states are mapped together in the{' '}
           <Link href="/glossary#label-map" style={{ color: 'var(--color-accent-blue)' }}>Glossary label map</Link>; this page keeps only the
           rationale for having two badge families.
         </p>
@@ -123,7 +123,7 @@ export default function ResearchPhilosophy() {
         </div>
 
         <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '0.5rem' }}>
-          <strong>Descriptive tags</strong> — describe an empirical relationship rather than a verdict on truth-status:
+          <strong>Descriptive tags</strong> — say how a claim stands against data (untested, failed, or known physics renamed), not whether the framework as a whole is true:
         </p>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginBottom: '1rem' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
@@ -150,11 +150,10 @@ export default function ResearchPhilosophy() {
           &mdash; verdict-shaped; conflicts with the stewardship discipline (nothing is honestly characterizable as &ldquo;established&rdquo; at the current stage).
         </p>
 
-        <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '0.5rem' }}>
-          <strong>Post-diction</strong> is a sub-status used on some pages (amber inline label, not a separate badge tier): the formula was derived <em>after</em> the experimental result was published — it is consistent with the data but was not a prediction ahead of time. Post-diction sits between Reparametrization (algebraically equivalent to known physics) and Untested (a genuine forward prediction). It counts as evidence of framework coherence, not evidence of predictive power.
-        </p>
         <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '1.5rem' }}>
-          <strong>Speculative sub-types</strong> used on /parameter-derivations describe how a parameter was set: &ldquo;Motivated Ansatz&rdquo; (physically motivated but not derived), &ldquo;Dimensional Analysis&rdquo; (set by dimensional coincidence, e.g. a₀ ≈ cH₀/2π), &ldquo;Freeman&apos;s Law Re-expressed&rdquo; (matches an existing empirical law in different notation), &ldquo;Jeans Criterion&rdquo; (derived from gravitational stability arguments), &ldquo;5% Agreement / 3% Error&rdquo; (quantifying how well a Speculative parameter matches data). All are sub-types of Speculative &mdash; they carry no novel predictive content.
+          Two inline notes are not badges: <strong>post-diction</strong> (an amber label: the formula was written after the result it matches, so it shows
+          consistency, not prediction) and the <strong>sub-types of Speculative</strong> on Parameter Derivations (how a parameter was set, e.g. &ldquo;Motivated Ansatz&rdquo;
+          or &ldquo;Dimensional Analysis&rdquo;). Neither adds predictive content.
         </p>
 
         <h2>The Reparametrization Pattern</h2>

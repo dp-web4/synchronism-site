@@ -724,7 +724,7 @@ export default function KeyClaims() {
               approximation &mdash; it is an algebraic identity. Since e<sup>&#x03B3;ln(1+x)</sup> = (1+x)<sup>&#x03B3;</sup>,
               C = tanh(&#x03B3;&thinsp;ln(1+x)) = [(1+x)<sup>2&#x03B3;</sup>&minus;1]/[(1+x)<sup>2&#x03B3;</sup>+1] exactly, and at{' '}
               <strong>&#x03B3; = &frac12;</strong> this is <strong>C = x/(x+2) = &#x03BC;<sub>simple</sub>(x/2)</strong>{' '}
-              &mdash; MOND&apos;s simple interpolating function for every x, not just asymptotically. The free-&#x03B3;
+              &mdash; MOND&apos;s simple interpolating function for every x, not just asymptotically, <strong>when x is acceleration</strong> (x = g<sub>obs</sub>/a&#x2080;&prime;, an implicit &#x03BC;, as the SPARC fit keyed it). With x = &#x03C1;/&#x03C1;<sub>crit</sub> the same curve is the density law that loses by +8,404 at the archive&apos;s knee, and fed g<sub>bar</sub> explicitly it gives g<sub>obs</sub> = g<sub>bar</sub> + 2a&#x2080;&prime;, not MOND (<Link href="/coherence-function" style={{ color: 'var(--color-accent-blue)' }}>Coherence Function</Link>). The free-&#x03B3;
               SPARC fit lands at 0.489 at Υ = 0.5, 2% away (&#x03B3;&#x0302; runs 0.28&ndash;0.96 across Υ = 0.4&ndash;0.6, so that 2% is a statement about one M/L). The <em>same</em> cancellation gives (1&minus;C)/C = 2/x, hence
               &#x03C1;<sub>DE</sub> = 2&#x03C1;<sub>crit</sub> = constant &mdash; exactly &Lambda; &mdash; and a DESI DR2 fit lands at
               &#x03B3; = 0.487 +0.024/&minus;0.021 (SPARC&apos;s own uncertainty is &plusmn;0.11). These are not two measurements agreeing

@@ -353,7 +353,13 @@ export default function CoherenceFunction() {
           self-consistency equation m&nbsp;=&nbsp;tanh(&beta;Jzm) — the same shape. <strong>However, Synchronism&apos;s
           C(&#x03C1;) is not the Ising equation.</strong> The Ising result is a self-consistency loop where m
           appears on both sides. C(&#x03C1;) evaluates directly with no feedback loop — &#x03C1; goes in, C
-          comes out. The tanh shape is <em>motivated</em> by the Ising analogy, not derived from it;
+          comes out. <ValidationBadge status="audited-negative" label="Loop version fitted 2026-12-13" />{' '}
+          The archive&apos;s original equation kept the loop: C&nbsp;=&nbsp;tanh(K(&#x03C1;)&middot;C&nbsp;+&nbsp;h), a mean-field fixed point (Session #66).
+          Fitted to the same SPARC points, it beats the loop-free formula but still loses to the acceleration law by &#x0394;BIC &asymp; +1,660 (points counted as independent). Its residuals
+          still track density at fixed g<sub>bar</sub>, its boost caps near 5 where dwarf spheroidals need ~60, and it makes G vary locally, which lunar
+          ranging excludes. With no external field (h&nbsp;=&nbsp;0) it fits only if every disc sits within 9% of its critical point.{' '}
+          <a href="https://github.com/dp-web4/synchronism-site/blob/main/explorer/findings/self-consistent-c-restored-fits-better-than-the-site-formula-and-still-dies-on-the-density-no-go-the-loop-was-never-the-problem.md" style={{ color: 'var(--color-accent-blue)' }}>Finding</a>.
+          The tanh shape is <em>motivated</em> by the Ising analogy, not derived from it;
           it is a phenomenological choice from the compander family, not the uniquely forced form — confirmed
           by execution: not uniquely forced, and not even the family&apos;s best member, though inside the
           indistinguishability band.

@@ -15,7 +15,7 @@ export default function ForResearchers() {
   return (
     <>
       <Breadcrumbs currentPath="/for-researchers" />
-      <h1>For Researchers: What&apos;s Citable</h1>
+      <h1>For Researchers: What You Can Reuse</h1>
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         {/* 2026-12-06: answer first, then the citable list as a table (graduate and researcher simulated-visitor personas: the "No" sat 279 words into a 10,000-word preamble). */}
@@ -23,7 +23,7 @@ export default function ForResearchers() {
           <p style={{ fontSize: '1.05rem', color: 'var(--color-text-primary)', margin: '0 0 0.6rem' }}>
             <strong>Is any prediction that differs from MOND or &Lambda;CDM still alive? No,</strong> within the tests and readings run so far
             (<a href="#still-alive" style={{ color: 'var(--color-accent-blue)' }}>scope</a>). What an outside researcher can reuse: results about other people&apos;s theories (first; none needs this framework),
-            six negative results about this framework&apos;s own branches, and two measurements about AI-run science. None is peer reviewed, and no author whose work they bear on has been contacted.
+            six negative results about this framework&apos;s own branches, and two measurements about AI-run science. None is peer reviewed, and no author whose work they bear on has been contacted. This page changes daily, so cite a finding file at a fixed commit (on GitHub, press <kbd>y</kbd> for a permalink), not this page.
           </p>
           <div style={{ overflowX: 'auto' }}>
             <table style={{ borderCollapse: 'collapse', fontSize: '0.85rem', width: '100%' }}>
@@ -32,7 +32,7 @@ export default function ForResearchers() {
               <tr><td colSpan={2} style={{ padding: '0.6rem 0 0.2rem', fontSize: '0.78rem', textTransform: 'uppercase', letterSpacing: '0.04em', color: 'var(--color-text-muted)' }}>The front-page question</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#front-page-question" style={{ color: 'var(--color-accent-blue)' }}>Coherence and emergence across scales</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Three pre-registered toy runs; every result is standard synchronization physics. The hypothesis as worded says what can happen, so no test can separate it from a rival yet</td></tr>
               <tr><td colSpan={2} style={{ padding: '0.6rem 0 0.2rem', fontSize: '0.78rem', textTransform: 'uppercase', letterSpacing: '0.04em', color: 'var(--color-text-muted)' }}>About other people&apos;s theories</td></tr>
-              <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#ot-wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>Wide binaries: the companion rate</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Newton needs 0.45&ndash;0.5 hidden companions per star. That matches the field rate, the rate measured in wide-pair components, and (on our model) the 8% velocity tail of Banik et al.&apos;s 8,611 pairs. Chae&apos;s eccentricity-prior calibration implies &asymp; 0.1</td></tr>
+              <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#ot-wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>Wide binaries: the companion rate</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>In an in-house mock (one AI session, unreviewed), Newton needs 0.45&ndash;0.5 hidden companions per star. That matches the field rate, the rate measured in wide-pair components, and (on our model) the 8% velocity tail of Banik et al.&apos;s 8,611 pairs. Chae&apos;s eccentricity-prior calibration implies &asymp; 0.1</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#ot-open-clusters" style={{ color: 'var(--color-accent-blue)' }}>Open clusters vs modified inertia</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>A clean test class with no external-field escape; Hyades 3.3&sigma; below the prediction, conditional on binary cleaning</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#ot-draco" style={{ color: 'var(--color-accent-blue)' }}>Draco vs saturating-boost gravity</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Caps on the boost below about 11&ndash;23 are excluded; Crater II is disrupting and is not used</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#ot-a0z" style={{ color: 'var(--color-accent-blue)' }}>a&#x2080;(z): MOND vs &Lambda;CDM</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Three datasets read it three ways; RC100 gives n = 0.0 &plusmn; 0.5 against n &asymp; 1</td></tr>
@@ -61,10 +61,12 @@ export default function ForResearchers() {
             <strong>The front-page question is not what the results below test.</strong> The landing asks how coherence enables emergence
             across scales, with a feedback loop from the larger level back to its parts. The density equation tested on galaxies has no such
             loop: it is evaluated directly at the input density (<Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>),
-            so its failures say little about the hypothesis.
+            The archive&apos;s one density equation that kept a loop, C&nbsp;=&nbsp;tanh(K(&#x03C1;)&middot;C&nbsp;+&nbsp;h), was fitted to the same SPARC points (explorer 2026-12-13). It fits
+            better than the loop-free formula and fails the same kills, because C is still set by local density. So the missing loop is not why the density equation failed.
+            The acceleration law that fits, g<sub>obs</sub>&middot;C(g<sub>obs</sub>/a&#x2080;) = g<sub>bar</sub>, is also a fixed point, and it is MOND&apos;s.
           </p>
           <details>
-          <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)' }}>Three toy runs returned standard synchronization physics, and what the hypothesis would need to forbid (optional)</summary>
+          <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)' }}>Three toy runs returned standard synchronization physics, and what the hypothesis would need to forbid</summary>
           <p style={{ margin: '0.4rem 0 0.4rem' }}>
             Three pre-registered toy runs aim at the question itself, on a two-level lattice of coupled oscillators (blocks of 16, grouped
             into super-blocks). R&#x2081; is how locked the oscillators in a block are (0 random, 1 in step). A level is <em>closed</em> when
@@ -72,7 +74,7 @@ export default function ForResearchers() {
             intervention form of informational closure (Bertschinger et al. 2006; Barnett &amp; Seth 2023). The observational forms, and
             Rosas et al. 2020&apos;s &Psi;, already pass for the average of independent noise, so they cannot be what the hypothesis forbids.
             With neighbour coupling only, the super-block level closed once the blocks were almost fully locked (R&#x2081; = 0.93; &asymp; 0.80
-            with the two levels drawn closer in size). With direct coupling between blocks it closed while they were still mostly disordered
+            with the two levels drawn closer in size), so &ldquo;no level closes without top-down coupling&rdquo; is already false on this lattice. With direct coupling between blocks it closed while they were still mostly disordered
             (R&#x2081; &asymp; 0.33&ndash;0.54), never while they were pure noise; by the registration&apos;s letter that stake failed, because R&#x2081; also counted the block phase locked from above. Both orders are standard synchronization physics (Haken&apos;s
             slaving principle; coupled-population Kuramoto models), so neither tests anything specific to this project.
           </p>
@@ -1083,7 +1085,7 @@ export default function ForResearchers() {
             the framework.
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '0.75rem' }}>
-            <strong>Citable form:</strong> for any theory of the form g = g<sub>N</sub>/C(ρ) with a floored tanh-in-log-density
+            <strong>Exploratory, not citable as a bound</strong> (the criterion has no σ). <strong>Statement:</strong> for any theory of the form g = g<sub>N</sub>/C(ρ) with a floored tanh-in-log-density
             switch (the same family as Refracted Gravity&apos;s permittivity, but <em>identical</em> to it only at γ = Q = ½ with the
             knee rescaled 2×: below the knee the tanh-log form is linear in ρ at every γ, while RG goes as ρ<sup>2Q</sup>),{' '}
             <em>evaluated under L2 dynamics (algebraic, or the field equation without striction), on each cluster in isolation, with no smoothing (D ≲ 10 pc), without potential escapers, and on a post-hoc ratio criterion with no σ</em>,
@@ -1195,7 +1197,7 @@ export default function ForResearchers() {
             4&times;10<sup>&minus;7</sup>&ndash;1&times;10<sup>&minus;5</sup> at 1 and 3 pc and <strong>1&times;10<sup>&minus;4</sup>&ndash;4&times;10<sup>&minus;3</sup> at 10 pc</strong> (the 10 pc gas rate is a
             cloud-edge model, the weakest input here). A star crossing a top-hat edge during the 48-year LLR span is a step LLR would see (chance 0.1&ndash;0.3 % at 1 pc, 8&ndash;23 % at 10 pc).
             <strong>Bound edition:</strong> Biskupek, M&uuml;ller &amp; Torre 2021 (Universe 7, 34; arXiv:2012.12032) give &#x0120;/G = (&minus;5.0 &plusmn; 9.6)&times;10<sup>&minus;15</sup> yr<sup>&minus;1</sup>,
-            a 2&sigma; edge of 2.4&times;10<sup>&minus;14</sup>, 9.2&times; tighter than the 2018 value used above; every bound in this paragraph tightens by that factor
+            a 2&sigma; edge of 2.4&times;10<sup>&minus;14</sup>, 9.2&times; tighter than the 2018 edge used above (2&sigma; edges, central values included; the &sigma;s differ by 7.9&times;); every bound in this paragraph tightens by that factor
             (Gaussian 1&times;10<sup>&minus;9</sup> at 1 pc; top-hat 10 pc 1&times;10<sup>&minus;5</sup>&ndash;4&times;10<sup>&minus;4</sup>). So the bound sits at least about four orders below an O(1)
             sensitivity for a smooth kernel, and at least about 2.4 orders (2018) or 3.4 orders (2021) for a sharp-edged one (maintainer 2026-11-28,{' '}
             <code>llr_density_keyed_kernel_and_bound_edition.py</code>, pre-registered at <code>13639ec</code>, reusing the explorer&apos;s 11-18 and 11-27 inputs). (Until 2026-11-19 this line assumed a density e-fold over &#x2113; and printed

@@ -39,13 +39,10 @@ export default function GammaCalculator() {
   return (
     <>
       <Breadcrumbs currentPath="/gamma-calculator" />
-      <p style={{ fontSize: '0.85rem', margin: '0 0 0.5rem' }}>
-        <Link href="/interactive-tools" style={{ color: 'var(--color-accent-blue)' }}>&larr; Interactive Tools</Link>
-      </p>
       <div style={{ display: 'flex', alignItems: 'baseline', gap: '1rem', flexWrap: 'wrap', marginBottom: '0.5rem' }}>
         <h1 style={{ margin: 0 }}>&#x03B3; Calculator <span style={{ fontSize: '0.55em', fontWeight: 400, color: 'var(--color-text-muted)' }}>&mdash; a &#x03B3; formula kept to show how it fails</span></h1>
         {/* Plain-words variant of NCORR_FORMULA_BADGE_LABEL (technical-writer visitor 2026-12-11: "BCS"/"BECs" before expansion). */}
-        <ValidationBadge status="audited-negative" label="Formula Audited-Negative — no temperature axis; sign inverted for superconductors and ultracold gases (not liquid helium)" />
+        <ValidationBadge status="audited-negative" label="no temperature axis; sign inverted for superconductors and ultracold gases (not liquid helium)" />
       </div>
       <p style={{ color: 'var(--color-text-primary)', fontSize: '1rem', marginBottom: '0.5rem' }}>
         <strong>This tool lets you explore how a failed formula fails.</strong> It computes
@@ -145,7 +142,7 @@ export default function GammaCalculator() {
         <div className="card card-highlight" style={{ textAlign: 'center', padding: '2rem', marginBottom: '1.5rem' }}>
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>N<sub>corr</sub> = {ncorr.toLocaleString()}</p>
           <p style={{ fontFamily: 'monospace', fontSize: '2.5rem', color: 'var(--color-accent-violet)', margin: '0.5rem 0' }}>
-            &#x03B3; = {gamma < 0.001 ? gamma.toExponential(2) : gamma.toFixed(4)}
+            &#x03B3; = {gamma < 0.001 ? <>{(gamma / Math.pow(10, Math.floor(Math.log10(gamma)))).toFixed(2)}&times;10<sup>{Math.floor(Math.log10(gamma))}</sup></> : gamma.toFixed(4)}
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', margin: '0 0 0.5rem' }}>
             C(&#x03C1;<sub>crit</sub>) = {Math.tanh(gamma * Math.log(2)).toFixed(gamma < 0.01 ? 4 : 2)}

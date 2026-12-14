@@ -540,7 +540,7 @@ export default function GalaxyPlotter() {
           </div>
           <div style={{ background: 'rgba(245,158,11,0.08)', borderRadius: '4px', padding: '0.4rem 0.6rem', marginBottom: '0.75rem', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
             <strong style={{ color: '#f59e0b' }}>V<sub>flat</sub> = {galaxy.vflat} km/s (observed input)</strong>
-            {' '}&mdash; taken from SPARC for this galaxy and fed <em>into</em> the curves, not predicted by them. <strong>In plain words:</strong> both violet lines use this galaxy&apos;s measured speed to set themselves up (the green MOND line does not), so where they land at large radius is partly the answer fed back in.
+            {' '}&mdash; measured. The violet lines use it to set themselves up, so they cannot predict it; even so, they miss. The green MOND line does not use it.
             <details style={{ marginTop: '0.3rem' }}><summary style={{ cursor: 'pointer' }}>Detail for physicists (how V<sub>flat</sub> enters each curve, units, the 47 vs 62.8)</summary>
             It enters both violet curves through &#x03C1;<sub>crit</sub> (0.028&middot;V<sub>flat</sub><sup>0.5</sup> by default, here {(0.028 * Math.sqrt(galaxy.vflat)).toFixed(2)} M<sub>&#x2609;</sub>/pc&sup3;; or the units-hybrid 0.029&middot;V<sub>flat</sub>&sup2;,
             here {(0.029 * galaxy.vflat * galaxy.vflat).toFixed(0)} M<sub>&#x2609;</sub>/pc&sup3;), through the toy disc density that fed C<sub>&#x03C1;</sub> until 2026-11-17 (M<sub>b</sub> = 47&middot;V<sub>flat</sub>&#x2074;; now SPARC surface densities, which do not use V<sub>flat</sub>),

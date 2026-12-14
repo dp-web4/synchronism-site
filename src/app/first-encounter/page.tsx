@@ -18,7 +18,7 @@ const steps = [
 
 But which stuff counts? Only the neighbours close enough to matter. A single atom doesn’t “feel” the Andromeda galaxy; it responds to what is immediately around it.
 
-Synchronism calls that bubble of neighbours the MRH (the Glossary has the full name). Density, measured inside that bubble, is the equation’s one input.`,
+Synchronism calls that bubble of neighbours the MRH. Density, measured inside that bubble, is the equation’s one input.`,
     highlight: '\u03C1 (density)',
   },
   {
@@ -50,7 +50,7 @@ Two details: the turn never gets narrower than about a factor of 15 in density, 
 
 When γ was fitted material by material in chemistry, most values landed near 1. They were fitted, not predicted, and nothing in the curve singles out γ ≈ 1.`,
     numbers: `Predicted correlation +0.55, measured −0.55: the same size, opposite sign. The 0.55 is the correlation between the formula's γ and how far each galaxy sits from the standard galaxy rotation relation.`,
-    highlight: 'In short: the formula for γ failed. The γ the framework chose does slightly worse than MOND, an older rival theory (a close call). When we tuned γ until it matched galaxies, the equation turned into MOND, so it added nothing new there.',
+    highlight: 'In short: the rule for γ (more particles moving together, smaller γ) failed. The γ the framework chose does slightly worse than MOND, an older rival theory (a close call). When we tuned γ until it matched galaxies, the equation turned into MOND, so it added nothing new there.',
   },
   {
     title: 'Scale Up: Galaxies',
@@ -291,11 +291,13 @@ export default function FirstEncounter() {
           </span>
         )}
       </div>
+      {step === steps.length - 1 && (
       <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
         <Link href="/two-reframes" style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>
-          Prefer analogies? Try Two Reframes (side trip: analogies, with a heavy physics section in the middle marked as safe to skip) &rarr;
+          Prefer analogies? Two Reframes (a side trip) &rarr;
         </Link>
       </div>
+      )}
 
       <RelatedConcepts currentPath="/first-encounter" />
     </>

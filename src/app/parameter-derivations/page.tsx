@@ -141,9 +141,9 @@ export default function ParameterDerivations() {
               <strong style={{ color: '#fbbf24' }}>Why the badge is Reparametrization: this is the strongest
               reparametrization on the site.</strong>
               <br />• <strong>It is an exact algebraic identity, not a family resemblance.</strong> At
-              &gamma;&nbsp;=&nbsp;&frac12;, C(x)&nbsp;=&nbsp;tanh(&frac12;&nbsp;ln(1+x)) is <em>identically</em>
-              MOND&apos;s simple interpolating function &micro;<sub>simple</sub>, for <strong>every</strong>
-              &rho;<sub>crit</sub>, with no free content left over. That is an identity of <em>functional form</em>:
+              &gamma;&nbsp;=&nbsp;&frac12;, C(x)&nbsp;=&nbsp;tanh(&frac12;&nbsp;ln(1+x)) is <em>identically</em>{' '}
+              x/(x+2) = &micro;<sub>simple</sub>(x/2): MOND&apos;s simple interpolating function with the scale doubled, for{' '}
+              <strong>any</strong> value of the knee, with no free content left over. That is an identity of <em>functional form</em>:
               it is physically MOND only when the argument x is g<sub>obs</sub>/a₀&prime;. Keyed on &rho;, the same
               function is a different force law (see{' '}
               <Link href="/coherence-function" style={{ color: 'var(--color-accent-blue)' }}>Coherence Function</Link>). Compare what the site <em>does</em> badge

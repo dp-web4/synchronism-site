@@ -123,7 +123,7 @@ export default function WideBinaries() {
             TEST-02 reads &ldquo;&#x03B3;<sub>g</sub> &equiv; 1&rdquo; for this version. But the Sun moves through the Galactic
             disc and past nearby stars (&alpha; Cen is closing at 22&nbsp;km/s), so the local density, and with it
             G<sub>eff</sub> = G/C(&#x03C1;), changes <em>now</em>. Lunar laser ranging measures &#x0120;/G = (7.1 &plusmn; 7.6)&times;10&#x207B;&sup1;&#x2074;
-            per year (Hofmann &amp; M&uuml;ller 2018; the 2021 edition, Biskupek et al., is 9.2&times; tighter and only strengthens what follows). With density smoothed over 1&ndash;10&nbsp;pc, the scale the galaxy fits need,
+            per year (Hofmann &amp; M&uuml;ller 2018; the 2021 edition, Biskupek et al., has a 2&sigma; edge 9.2&times; tighter (its &sigma; alone is 7.9&times; smaller) and only strengthens what follows). With density smoothed over 1&ndash;10&nbsp;pc, the scale the galaxy fits need,
             the knee grid used on this site predicts 10&#x207B;&#x2078;&ndash;10&#x207B;&#x2075; per year. <strong>68 of 74 laws are
             excluded</strong> at 1 pc (62 at 10 pc) against a bound loosened 13&times; (the Sun&apos;s own mass is inside the smoothed density; <a href="/for-researchers#llr-sun-in-kernel" style={{ color: 'var(--color-accent-blue)' }}>without it, 70&ndash;72 are excluded</a>), including all eight near-Newtonian windows of the kind in the last bullet above that the TEST-02 card lists.
             The survivors are laws that are Newtonian to 10&#x207B;&#x2078; at the Sun, so they predict nothing here. The count holds

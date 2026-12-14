@@ -26,7 +26,7 @@ export default function Changelog() {
         <ul>
           <li><a href="#from-home" style={{ color: 'var(--color-accent-blue)' }}>Home (landing page)</a></li>
           <li><a href="#from-honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</a></li>
-          <li><a href="#from-for-researchers" style={{ color: 'var(--color-accent-blue)' }}>For Researchers: What&apos;s Citable</a></li>
+          <li><a href="#from-for-researchers" style={{ color: 'var(--color-accent-blue)' }}>For Researchers: What You Can Reuse</a></li>
           <li><a href="#from-tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1: Existing Data</a></li>
           <li><a href="#from-key-claims" style={{ color: 'var(--color-accent-blue)' }}>Key Claims</a></li>
           <li><a href="#from-parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</a></li>
@@ -385,7 +385,7 @@ export default function Changelog() {
           </div>
         </section>
         <section id="from-for-researchers" style={{ scrollMarginTop: '5rem' }}>
-          <h2><Link href="/for-researchers" style={{ color: 'inherit' }}>For Researchers: What&apos;s Citable</Link></h2>
+          <h2><Link href="/for-researchers" style={{ color: 'inherit' }}>For Researchers: What You Can Reuse</Link></h2>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers#still-alive" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers#still-alive</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.4rem' }}>

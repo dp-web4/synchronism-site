@@ -42,7 +42,7 @@ export default function ConsciousnessDemo() {
       <h1>Consciousness Threshold Demo</h1>
       <ValidationBadge status="speculative" label="Speculative — no calibration exists" />
       <div style={{ color: 'var(--color-text-secondary)', fontSize: '0.95rem', marginTop: '0.75rem', maxWidth: '65ch' }}>
-        <p style={{ margin: '0 0 0.5rem' }}><strong>What this shows, in three points.</strong> It is a static chart with hover notes; there are no controls.</p>
+        <p style={{ margin: '0 0 0.5rem' }}><strong>What this shows, in three points.</strong> It is a static chart: tap or hover a row for its notes; there are no controls.</p>
         <ol style={{ margin: 0, paddingLeft: '1.3rem' }}>
           <li><strong>The density-keyed C cannot move in a brain.</strong> Brain tissue is about 1&nbsp;g/cm&sup3; (&asymp;&nbsp;1.5&times;10<sup>22</sup>&nbsp;M&#x2609;/pc&sup3;),
             about 22 orders of magnitude above every knee on this site, so C is pinned near 1 for every &gamma; on file. Sleep and anaesthesia happen at fixed
@@ -193,7 +193,7 @@ export default function ConsciousnessDemo() {
           &ldquo;phase transition analysis&rdquo;, has nothing to analyse: the C(&rho;) curve has no critical point
           and, on a linear density axis, no inflection (on a log-density axis it has one steepest point, at C* = 1/(2&gamma;u*) with u = &rho;/&rho;<sub>crit</sub> (not the log argument), which is C* = &frac12; at &gamma; = &frac12;; a steepest point on a chosen axis is not a phase transition; see <Link href="/coherence-function" style={{ color: 'var(--color-accent-blue)' }}>Coherence Function</Link>),
           so there is no phase transition for it to locate. It is relabelled below rather than removed, so the
-          count of eight stays visible. Hover over each to see the methodology.
+          count of eight stays visible. Tap or hover over each to see the methodology.
         </p>
 
         <div className="card" style={{ marginBottom: '1.5rem' }}>
@@ -227,6 +227,7 @@ export default function ConsciousnessDemo() {
                   key={a.name}
                   onMouseEnter={() => setHighlighted(i)}
                   onMouseLeave={() => setHighlighted(null)}
+                  onClick={() => setHighlighted(i)}
                   style={{ cursor: 'pointer' }}
                 >
                   {/* Label */}
@@ -283,7 +284,7 @@ export default function ConsciousnessDemo() {
 
         {highlighted === null && (
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '1rem', textAlign: 'center' }}>
-            Hover over an approach to see details. The dashed bars are asserted ranges, not uncertainties: nothing on this chart was measured.
+            Tap or hover over an approach to see details. The dashed bars are asserted ranges, not uncertainties: nothing on this chart was measured.
           </p>
         )}
 

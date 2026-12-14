@@ -446,9 +446,9 @@ export const navigationTree: NavigationTree = {
 
   'Methodology': [
     {
-      title: 'For Researchers: What\'s Citable',
+      title: 'For Researchers: What You Can Reuse',
       href: '/for-researchers',
-      desc: 'The citable artifacts, each with its limits, extracted from the failure documentation',
+      desc: 'Results an outside researcher can reuse, each with its limits; cite the finding file at a commit',
       keywords: ['researchers', 'citable', 'no-go', 'locality', 'A2ACW', 'null result', 'deliverables', 'expert'],
       related: ['/honest-assessment', '/a2acw', '/research-philosophy'],
     },

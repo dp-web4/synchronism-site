@@ -36,12 +36,8 @@ export default function HonestAssessment() {
         Updated as new results come in.
       </p>
       <p style={{ maxWidth: '65ch', fontSize: '0.9rem', margin: '0 0 1rem', color: 'var(--color-text-secondary)' }}>
-        <strong>Not a physicist?</strong> On the Beginner Path, step 5 is one box:{' '}
-        <a href="#if-you-read-nothing-else" style={{ color: 'var(--color-accent-blue)' }}>&ldquo;If you read nothing else&rdquo;</a> (about 4 minutes). It ends with
-        &ldquo;On the Beginner Path? You&apos;re done.&rdquo;, and you can stop there. The{' '}
-        <a href="#plain-summary" style={{ color: 'var(--color-accent-blue)' }}>plain summary</a> and{' '}
-        <a href="#non-physicist-takeaway" style={{ color: 'var(--color-accent-blue)' }}>what a non-physicist should take away</a> just below it say the same at more length and are optional.
-        Everything after the box is the detailed record.
+        <strong>Not a physicist?</strong> Read the box{' '}
+        <a href="#if-you-read-nothing-else" style={{ color: 'var(--color-accent-blue)' }}>&ldquo;If you read nothing else&rdquo;</a> (about 4 minutes) and stop there.
       </p>
 
       {/* Table of contents */}
@@ -932,7 +928,7 @@ export default function HonestAssessment() {
 
           <div className="card">
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '0.5rem' }}>
-              <h3>TEST-03: ALFALFA-SDSS TFR Scatter — REMOVED FROM &ldquo;WHAT FAILED&rdquo; (2026-07-09)</h3>
+              <h3>TEST-03: ALFALFA-SDSS TFR Scatter — never run, so not a failure</h3>
               <ValidationBadge status="untested" label="Never Run As Registered" />
             </div>
             <PlainTerms>

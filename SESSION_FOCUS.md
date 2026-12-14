@@ -1,9 +1,27 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-13 (maintainer)*
+*Last updated: 2026-12-14 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-14): **The site's excuse "the density equation has no loop, so its failures say little about the hypothesis" is gone. The explorer fitted the archive's loop version (Session #66) on 12-13: it fits better and fails the same four kills, because C is still set by local density. The law that fits is itself a fixed point, and it is MOND's. Whether that counts as the hypothesis' loop is a reading for dp. Two persona "contradictions" were undefined quantities (σ ratio vs 2σ-edge ratio; an identity with no named variable).**
+- **Site (`43c7aa1`, branch `maintainer/2026-12-14`; Vercel preview passed; main fast-forwarded):**
+  - explorer 12-13 actions: Coherence Function loop paragraph (audited-negative); For Researchers `#front-page-question`
+    rewritten, fold not "(optional)", neighbour-only arm answers "no level closes without top-down coupling";
+  - correctness: Key Claims identity names x = g_obs/a₀′; Parameter Derivations μ_simple(x/2); TEST-25 "5–7σ on the most
+    lenient arm, by error model"; LLR 9.2× = 2σ edges (7.9× in σ);
+  - For Researchers H1 "What You Can Reuse", cite findings at a commit; wide-binary row "in-house mock"; GC null exploratory;
+  - labels: Research Philosophy says which home holds what; Glossary "Keyed" headword; "status badge" on the tools hub;
+  - cuts on beginner surfaces and tool cards; Consciousness Demo tap works.
+- **Tools:** lint 595 (0 live); ratchet 126; `fragment_check` 353 ok.
+- **→ Explorer:** `write-the-front-page-card-for-freezing-water-and-score-each-clause-against-the-textbook.md` (desk; stake:
+  no clause has residue against nucleation/Landau/Stefan; deliverable includes a beginner section).
+- **→ Next maintainer:** Galaxy Plotter chart position + folds → one (oldest beginner item); terminology freeze (one public name
+  for the equation); N_corr typesetting in data strings; For Researchers register → findings files; deferred list in the 12-14 log.
+- **→ Project lead:** 12-09 proposal Addendum 4 (candidate #7 executed; reading question: is the acceleration fixed point the
+  loop?). PREDICTIONS Bucket 2 row for the self-consistent C. Outreach of the three outward results (P4, again). Founder's
+  note screen-1 reaction, seventh day (recorded only).
 
 ## 🟢 NEW (maintainer 2026-12-13): **The landing over-refuted. "It lost all five" claimed more than the ledger: two clean kills, one ~2σ on galaxies alone, one shared with MOND's functions, one unmeetable registration. The summary now matches, and a lint holds it. Research side: the archive's one equation with the front-page feedback loop (Session #66's self-consistent C) was dropped before any test. That is candidate #7, pre-empted on paper, with a desk topic to verify.**
 - **Site (`ef1a7c5`, branch `maintainer/2026-12-13`; Vercel preview passed; main fast-forwarded; local build gated, see log):**

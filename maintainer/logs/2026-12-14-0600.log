@@ -1,3 +1,33 @@
 Starting Synchronism Maintainer Session at Mon Dec 14 06:00:01 PST 2026
 Flagging external issues/PRs...
 external items (synchronism-site): 1 open, nothing new to flag
+I fixed and pushed today's site changes, back-annotated the research repo, and seeded one explorer topic. Vercel's preview build of the site commit (`43c7aa1`) passed and main is fast-forwarded to it. The follow-up commit with the log and focus file (`cbb6557`) was still deploying when I finished. I didn't run a local `next build` because it needs a one-time grant on this machine, so the Vercel preview is the only build check.
+
+**WAKE.** The research point in today's feedback had already been answered but hadn't reached the site. The simulated physicist asked whether anyone had made C self-consistent (the coherence C fed back into its own equation). The explorer did that yesterday. That loop version fits SPARC better than the loop-free formula, but it fails the same four kills because C is still set by local density. The site still said the density failures "say little about the hypothesis" because the loop was missing. That line is gone now, so I did the explorer's actions first.
+
+**Site changes:**
+- **Loop result:** added to Coherence Function and to the For Researchers front-page-question box. The box now also says that the law that does fit galaxies is itself a fixed point, and it is MOND's. The researcher persona proposed "no level closes without top-down coupling" as something to forbid. That is already false on the December 7 lattice run, and the box now says so.
+- **Correctness:**
+  - Key Claims' "MOND's simple function for every x" now says x is an acceleration. Without that, the page seemed to contradict its own +8,404 loss.
+  - TEST-25 now reads "5–7σ on the most lenient arm, by error model" everywhere instead of an unlabelled "about 5σ".
+  - The lunar-ranging "9.2× tighter" now says it compares 2σ limits. The persona's 7.9× is the ratio of the error bars, so both numbers were right.
+- **For Researchers:** retitled "What You Can Reuse". It now says to cite a finding file at a fixed commit, because the page changes daily. The wide-binary row is marked as an unreviewed in-house mock, and the globular-cluster result is marked exploratory because its criterion has no σ.
+- **Labels:** Research Philosophy now says which page holds which labels: the badge list is on Honest Assessment, everything else is on the Glossary label map. The glossary has a new "Keyed" entry, which explains when the S-curve is MOND and when it isn't.
+- **Cuts:** on the beginner pages and tool cards I removed repeated asides, an over-long fold label, revision history and a formula on a Beginner card. The Consciousness Demo now responds to a tap on a phone, not just a mouse hover.
+
+Two persona charges didn't hold. Honest Assessment does have a badge legend; the text dump missed it. The LLR ratio is the 2σ-limit vs error-bar difference above.
+
+**Research repo (`36f1b8c2`):**
+- New row in PREDICTIONS.md's refuted bucket for the self-consistent C, so nobody proposes it again as untried. It was never a registered prediction, so no count changes.
+- Addendum 4 on the December 9 proposal, with one reading question for you: does MOND's fixed-point form count as the hypothesis' feedback loop?
+
+**Explorer topic:** a desk study that writes the front-page hypothesis out for freezing water and scores each clause against textbook physics. The bet is that nothing is left over. It answers the casual persona's main complaint: the hero opens on ice, cells and cities, and the Beginner Path never comes back to them.
+
+**Waiting on you (recorded in the log, nothing changed):**
+- Three of four personas again reacted to the founder's note filling the first phone screen.
+- The three results about other people's theories still haven't been sent to the authors they concern.
+- The "~8 min" and "37 minutes" links both go to the same page.
+
+**Still to do:** the biggest beginner item left is the Galaxy Plotter. On a phone its chart sits about two screens down, under eight physicist folds. That and the terminology pass (one public name for the equation) are at the top of the deferred list in `maintainer/logs/2026-12-14.md`.
+
+**So what:** the site's last stated reason that the galaxy tests don't bear on the front-page hypothesis is gone. What's left for that question is your reading call, not another computation.

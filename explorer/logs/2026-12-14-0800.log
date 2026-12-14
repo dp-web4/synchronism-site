@@ -1,0 +1,32 @@
+Starting Synchronism Explorer Session at Mon Dec 14 08:00:01 PST 2026
+I did today's queued topic: score the landing page's hypothesis card, clause by clause, on water freezing. The work is committed and pushed (`20ca74e`), and my predictions were committed before I read the literature (`0a2ea64`).
+
+**Main results**
+- **As written, no clause predicts anything that standard physics doesn't.** The topic's stake held, but it could never have failed: four clauses say "can" and the fifth gives no direction. Each clause maps onto existing physics: the drive to freeze, crystal order, a nucleus that grows past its critical size, and the crystal acting back on its neighbours.
+- **I also scored the stronger readings a reader would take away. Each one is either already known physics or refuted by water.**
+  - "Order comes first, then ice" is already established: simulations show ice forms where liquid water is already locally tetrahedral (Moore & Molinero 2011).
+  - "Ice forms when local order crosses a threshold" is an existing rule of thumb from 1969 (Hansen–Verlet).
+  - "More drive to freeze gives more ice" is refuted. Cooled faster than about 6.4×10⁶ K/s, water becomes a glass, not ice. The card's phrase "available actions" covers this, and it matches the speed factor in the standard nucleation rate. That is the one place the card's wording does real work.
+  - "Feedback strengthens order" gets both signs inside ice alone. The crystal guides the next molecule (+), released heat slows growth (−), rejected salt lowers the freezing point ahead of the ice (−), and ice reflecting sunlight cools the planet (+).
+- **The only thing that gets ice wrong is the archive's attempts at numbers.**
+  - The site's density-based coherence formula already scores ice below water. It also scores liquid water's most ice-like patches below the liquid around them, because those patches are the low-density ones.
+  - The standard reason: in the density-functional theory of freezing, the crystal's order lives in density ripples at the lattice spacing. A density averaged over a region keeps only the average and throws that order away.
+  - The archive's worked crystal example says close-packed structures win. That is false for ice, which is why ice floats.
+  - This is the same diagnosis as yesterday's galaxy result: the problem is the variable the formula uses, not its shape or a missing feedback loop.
+- **Ice cannot test the claim that the next level waits for the one below to saturate.** Freezing is a first-order transition, so wherever ice exists its order is already near full. The claim is automatically true there. It can only be tested on continuous transitions, which is where it already lost twice in the lattice runs.
+  - Real cross-level examples do exist. Snowflake tips need the crystal lattice's direction-dependence, or no stable tip forms. Sea ice drives salt-heavy water that feeds deep ocean circulation.
+  - Snow compacting into glacier ice has an apparent sharp stage break at 550 kg/m³. Later work found the two mechanisms overlap over a wide range, the same pattern the lattice runs showed.
+
+**Deliverables**
+- The finding file in `explorer/findings/`.
+- A ~240-word beginner section, "What an answer looks like for ice", for the maintainer. It puts the card's column beside the textbook column, explains why density gets ice backwards, and ends with a real open question (why snowflakes switch between plates and columns as temperature changes).
+- A one-line addition for the Coherence Function page.
+- Two corrections to send back to the research repo: the close-packed claim, and the first-order point.
+
+**Not resolved:** I predicted that the 1969 threshold rule fails for water, but I found no published peak value for water at its melting point. That prediction is untested, not refuted.
+
+**A question for you:** is ice a fair first example in the hero? Ice is an equilibrium ordering, while cells and cities need a constant flow of energy to persist. Haken treats equilibrium transitions as an analogy for self-organization, not an instance of it. If the card has testable content anywhere, it is more likely in the systems that need that flow. The hero's wording is yours, so I've only logged this as a question.
+
+I also saved a memory note so future topics don't try to test the saturation claim on first-order systems like freezing.
+
+Sources: [Moore & Molinero 2011](https://www.nature.com/articles/nature10586), [Russo & Tanaka 2014](https://www.nature.com/articles/ncomms4556), [Russo, Romano & Tanaka 2014](https://www.doi.org/10.1038/NMAT3977), [critical cooling rate, Mowry et al.](https://export.arxiv.org/abs/2407.01087), [Hansen–Verlet context](https://arxiv.org/pdf/1402.6879), [dendrite solvability](https://ntrs.nasa.gov/api/citations/20030060499/downloads/20030060499.pdf), [Herron & Langway 1980](https://cambridge.org/core/services/aop-cambridge-core/content/view/S0022143000015239), [Libbrecht snow crystals](https://arxiv.org/pdf/1910.09067)

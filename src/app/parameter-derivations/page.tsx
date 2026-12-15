@@ -151,7 +151,7 @@ export default function ParameterDerivations() {
               constants, and &Sigma;₀ likewise &mdash; both dimensional numerology, both defensible as such, both
               weaker claims than an exact functional identity.
               <br />• <strong>With the function swapped alone, the compander ties MOND&apos;s &micro;.</strong>{' '}
-              Same 153 SPARC discs, same field-equation solver, pre-registered controls, &chi;&sup2;/N:
+              Same 153 SPARC discs, same field-equation solver, registered controls, &chi;&sup2;/N:
               <br />&nbsp;&nbsp;R0 MOND &micro;, clip floor max(&micro;, 0.089): <strong>51.45</strong> &middot; R1 compander at
               γ&nbsp;=&nbsp;&frac12;, knee a₀/2, clip floor: <strong>51.45</strong> (identity control, exact) &middot; <strong>R2
               compander at γ&nbsp;=&nbsp;0.489, knee a₀/2, clip floor &mdash; the function-only swap: 50.83, i.e. 0.988× MOND</strong>{' '}
@@ -339,7 +339,7 @@ export default function ParameterDerivations() {
               high-z TFR zero points, and 41 published f<sub>DM</sub>(R<sub>e</sub>) values; the f<sub>DM</sub> route
               splits by fitting method (Price MCMC vs Genzel least squares), so the <em>level</em> is
               method-dominated. The level-free test is the trend ratio k(z<sub>hi</sub>)/k(z<sub>lo</sub>). <strong>Run
-              2026-10-06 on RC100 (z 0.6&ndash;2.5, pre-registered before the table was read): non-discriminating</strong>,
+              2026-10-06 on RC100 (z 0.6&ndash;2.5, registered before the table was read): non-discriminating</strong>,
               with ratio 1.11 (galaxy-bootstrap error &plusmn;0.36 on ln of the ratio) against branch (A)&apos;s 1.74 and constant-a&#x2080; MOND&apos;s 1; all three are plain ratios. Post-hoc
               only: fitting a&#x2080; &prop; E(z)<sup>n</sup> gives n = 0.0, with branch (A) at the ~2&sigma; edge of the
               galaxy-bootstrap 95% interval (&plusmn;1.0; the formal &plusmn;0.2 understates it). Deciding the row needs
@@ -410,7 +410,7 @@ export default function ParameterDerivations() {
               the paper&apos;s own estimator spread, a methods question per-galaxy data would settle.)</em>
             </p>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginTop: '0.5rem' }}>
-              <strong>The slope, level-free (explorer 2026-10-10, pre-registered):</strong>{' '}
+              <strong>The slope, level-free (explorer 2026-10-10, registered):</strong>{' '}
               fit a&#x2080; &prop; E(z)<sup>n</sup> with the level free. Branch (A) is n = 1; constant a&#x2080; is
               n = 0. The anchor does not enter this statistic (adding the SPARC anchor moves n by 0.05).
             </p>
@@ -693,7 +693,7 @@ export default function ParameterDerivations() {
               A free scan shows why the sweep bites at all: the predicted slope moves monotonically from 3.26 at
               B<sub>max</sub> = 2 to 3.89 at B<sub>max</sub> = 100, a range of 0.62, so the ceiling is a real lever on
               this observable rather than a labelling choice. Count unchanged; the recount gates on the project lead (proposal open
-              question 4). Pre-registered at site commit <code style={{ fontSize: '0.78rem' }}>89e0467</code>;{' '}
+              question 4). Registered at site commit <code style={{ fontSize: '0.78rem' }}>89e0467</code>;{' '}
               <code style={{ fontSize: '0.78rem' }}>maintainer/scripts/which_C_carries_the_floor.py</code> (+{' '}
               <code style={{ fontSize: '0.78rem' }}>_PREREG.md</code>, <code style={{ fontSize: '0.78rem' }}>_output.txt</code>).
             </p>
@@ -733,7 +733,7 @@ export default function ParameterDerivations() {
               &#x03C1;<sub>DE</sub> = &#x03C1;<sub>m</sub>(1&minus;C)/C, makes C at the mean matter density
               <em> identically</em> the model&apos;s own &#x03A9;<sub>m</sub>(z) (maximum deviation 1.1&times;10<sup>&minus;16</sup>).
               That is the literal reading of the floor as &ldquo;the cosmic average coherence&rdquo;. The rule was
-              pre-registered before any table was fetched. It covers z &ge; 1.5 and refutes if at least max(5, 10%) of
+              registered before any table was fetched. It covers z &ge; 1.5 and refutes if at least max(5, 10%) of
               the discs sit more than 2&sigma; above the cap, or if the median exceeds the median cap by more than
               3 s.e. It was run across &#x03B3;<sub>DE</sub> &isin; [0.428, 0.560], the DESI DR2 wCDM 2&sigma; envelope,
               mapped crudely at single pivot redshifts. On the N = 21 published discs:

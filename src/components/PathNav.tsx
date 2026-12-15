@@ -37,7 +37,7 @@ export default function PathNav({ currentPath }: { currentPath: string }) {
               Part of the{' '}
               <Link href="/learning-paths" style={{ color: path.color, fontWeight: 600, textDecoration: 'none' }}>
                 {path.name}
-                {path.kind === 'difficulty' ? ' Path' : ' path'}
+                {path.kind === 'difficulty' ? ' Path' : ''}
               </Link>
               , step {stepIndex + 1} of {path.steps.length}
             </span>

@@ -58,7 +58,7 @@ export default function CdmDiscrimination() {
         </p>
 
         <p id="not-a-btfr-scatter" style={{ scrollMarginTop: '5rem', background: 'rgba(239,68,68,0.06)', borderLeft: '3px solid rgba(239,68,68,0.5)', padding: '0.6rem 0.9rem', borderRadius: '4px' }}>
-          <strong>The 0.086 is not a Tully&ndash;Fisher scatter (explorer 2026-10-23, pre-registered; this box added 2026-10-24).</strong>{' '}
+          <strong>The 0.086 is not a Tully&ndash;Fisher scatter (explorer 2026-10-23, registered; this box added 2026-10-24).</strong>{' '}
           Session 610&apos;s 0.086 dex is the residual of log M<sub>b</sub> regressed on five predictors: log V, the i-band
           Tully&ndash;Fisher residual, a stellar-population offset, g&minus;i colour and gas fraction. Shuffle V across galaxies, or drop it,
           and the residual is 0.0870 against 0.0864: <strong>velocity contributes 0.0006 dex</strong>, so the number is independent of V.
@@ -196,7 +196,7 @@ export default function CdmDiscrimination() {
             direct regression on e<sub>env</sub> has 18% (26% using low-acceleration points only). The observed slope sits
             0.6&#x03C3; from the MOND+EFE prediction and 1.35&#x03C3; from zero, so both fit. 80% power needs ~1,500 galaxies at
             SPARC&apos;s noise (BIG-SPARC scale), or a sample selected for strong external fields. First computed 2026-08-07,
-            recomputed 2026-10-18 (explorer, <code>efe-offset-vs-eenv-regression-power-at-n141.md</code>, pre-registered). So
+            recomputed 2026-10-18 (explorer, <code>efe-offset-vs-eenv-regression-power-at-n141.md</code>, registered). So
             this stays <em>untested</em>: no power is not a result about MOND either way.
           </li>
         </ul>

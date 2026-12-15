@@ -77,7 +77,7 @@ export default function StatusDashboard() {
         </div>
 
         <h2>Summary</h2>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '1rem', marginBottom: '1.5rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(8rem, 1fr))', gap: '1rem', marginBottom: '1.5rem' }}>
           <div className="card" style={{ textAlign: 'center' }}>
             <p style={{ fontSize: '1.5rem', fontFamily: 'monospace', color: 'var(--color-text-primary)' }}>92</p>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>Total Predictions</p>

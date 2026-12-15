@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import PathNav from '@/components/PathNav';
 import ScriptsNote from '@/components/ScriptsNote';
 import RelatedConcepts from '@/components/RelatedConcepts';
 import ValidationBadge from '@/components/ValidationBadge';
@@ -10,6 +11,7 @@ export default function DarkEnergy() {
   return (
     <>
       <Breadcrumbs currentPath="/dark-energy" />
+      <PathNav currentPath="/dark-energy" />
       <h1>Dark Energy &amp; DESI</h1>
       <ValidationBadge status="reparametrization" label="ΛCDM where it fits (direct DESI DR2 fit 2026-08-12: γ = 0.487, Δχ² = −0.3, mean-density reading only; read at local density as a fluid, P(k) pins γ = ½ to 5e-6, |2γ−1| < 1e-5); covariant completions fail the fit — proposed TEST-26 is a consistency check at DESI DR3, not a discriminator" />
       <div id="gamma-half-nesting" style={{ fontSize: '0.88rem', color: 'var(--color-text-secondary)', borderLeft: '3px solid #f59e0b', paddingLeft: '0.75rem', margin: '0.75rem 0 1rem', scrollMarginTop: '5rem' }}>
@@ -37,7 +39,7 @@ export default function DarkEnergy() {
           G/C(&rho;&#772;) drifts as the cosmic density falls, and lunar laser ranging excludes that by 635&times; its 2018 2&sigma; limit, and by 1.0&times;10<sup>4</sup>&times; the 2021 limit (both against the upper 2&sigma; edge, at &gamma; = &frac12;)
           (<a href="#modified-g-llr" style={{ color: 'var(--color-accent-blue)' }}>box below</a>). Read at the local density (the framework&apos;s own postulate), existing galaxy clustering data already pin
           &gamma; to &frac12; (box below), so there is nothing left for DR3 to decide. On the mean-density reading: at DESI DR3 it is killed if DR3 excludes &Lambda; in the thawing or crossing direction (w&#x2080; &gt; &minus;1 with w<sub>a</sub> &lt; 0, whether or not w = &minus;1 is crossed) and tied if the data sit at &Lambda;CDM (&gamma;&nbsp;=&nbsp;&frac12;). <strong>It has no
-          win branch at DR3 either</strong> (executed 2026-10-08, pre-registered <code>f3e045e</code>): if the data move into the
+          win branch at DR3 either</strong> (executed 2026-10-08, registered <code>f3e045e</code>): if the data move into the
           freezing quadrant it allows, the 2002 constant-w Cardassian (wCDM, same parameter count) fits the framework&apos;s
           curve to &Delta;&chi;&sup2;&nbsp;&le;&nbsp;0.42 at every DR2-allowed &gamma;. Telling the two apart at 2&sigma; would need
           a 9.3&sigma; departure from &Lambda;, i.e. &gamma;&nbsp;&asymp;&nbsp;0.30, which DR2 already excludes at
@@ -101,7 +103,7 @@ export default function DarkEnergy() {
             &gamma; manages while still accelerating today is 1.5 (0.8 if C is keyed on the total density). The
             &gamma; values that do give 5.4 at recombination decelerate today (q&#x2080;&nbsp;&asymp;&nbsp;+0.33). The
             log-argument tanh changes too slowly to do both jobs. This result uses only the expansion history; no
-            perturbations, CMB peaks or fluid reading are needed. The check was pre-registered before the script
+            perturbations, CMB peaks or fluid reading are needed. The check was registered before the script
             existed: <code>maintainer/scripts/de_sector_without_cdm.py</code>.{' '}
             <strong>So this is a dark-energy sector that needs cold dark matter put in by hand.</strong> That fits the
             SPINE reading of dark matter as real patterns that interact only gravitationally, and it doesn&apos;t fit
@@ -119,7 +121,7 @@ export default function DarkEnergy() {
             today (Gondolo &amp; Freese&apos;s fluid Cardassian): negative below &gamma;&nbsp;=&nbsp;&frac12; (clumps blow
             up), positive above it (clumps are smoothed out). That pressure term enters growth multiplied by
             (k/aH)&sup2;, which is 10&#x2074;&ndash;10&#x2075; on the scales where the matter power spectrum P(k) is
-            measured. <strong>Executed (explorer 2026-09-14, rule pre-registered before computing):</strong> existing P(k)
+            measured. <strong>Executed (explorer 2026-09-14, rule registered before computing):</strong> existing P(k)
             requires <strong>|2&gamma;&minus;1|&nbsp;&#x2272;&nbsp;10&#x207B;&#x2075;</strong>, i.e. &gamma;&nbsp;=&nbsp;&frac12;
             to within ~5&times;10&#x207B;&#x2076; &mdash; about 5,000&times; narrower than the DESI fit&apos;s 1&sigma;. <strong>The two sides of that bound are different in kind:</strong> below &gamma;&nbsp;=&nbsp;&frac12;, c<sub>s</sub>&sup2; &lt; 0 is a <em>gradient instability</em>: in linear theory every scale smaller than about (aH)/&radic;|c<sub>s</sub>&sup2;| grows exponentially, so on the adiabatic reading the &gamma; &lt; &frac12; side has no stable member at any distance from &frac12;, and 10&#x207B;&#x2075; only marks where the blow-up reaches the scales P(k) measures. Above &frac12; the pressure smooths clumps out (Jeans suppression), and 10&#x207B;&#x2075; is an amplitude bound. The DESI mean-density fit, &gamma;&nbsp;=&nbsp;0.487, sits on the unstable side. (The galaxy fit&apos;s &gamma; &asymp; 0.49 is a different function, keyed on acceleration, so it is not on this axis.) The escape is the same on both sides: a non-adiabatic sound speed (c<sub>s</sub>&sup2; = 0, or an entropy-carrying second field), which the archive does not write down. The order of magnitude in one line: the gradient term enters growth as c<sub>s</sub>&sup2;(k/aH)&sup2;, and (k/aH)&sup2; &asymp; 9&times;10&#x2074; at k = 0.1 h/Mpc today, so a mode changes by order unity over the matter era once |2&gamma;&minus;1| ~ 10&#x207B;&#x2075;; the executed run gives a power ratio of 1.2 at k = 0.2 h/Mpc for |2&gamma;&minus;1| = 2&times;10&#x207B;&#x2075; and 2.7&times;10&sup2;&sup2; at k = 0.1 for the DESI-fit 0.026. At the
             DESI best fit &gamma;&nbsp;=&nbsp;0.487 the matter power is already ~10&times; &Lambda;CDM&apos;s at
@@ -451,7 +453,7 @@ export default function DarkEnergy() {
             uniformly, <em>enhances</em> growth; the suppression came from a ratio of two C&apos;s that the framework no longer
             has. Any DESI DR2/DR3 growth registration has to say which row it tests before the data arrive. As adopted,
             TEST-04a tests the first row. <strong>The uniform reading has since been checked against existing data, and it is
-            excluded</strong> (explorer 2026-10-07, pre-registered at site <code>be3ecba</code>). How C enters light deflection is not
+            excluded</strong> (explorer 2026-10-07, registered at site <code>be3ecba</code>). How C enters light deflection is not
             specified anywhere in the archive, so both options were run. If lensing feels the same G/C (no slip, the plain reading),
             the lensing potential grows 2.7&times; from z = 3 to today. The ISW&ndash;galaxy cross-correlation then flips sign (proxy
             A &asymp; &minus;8.5 against the observed &asymp; +1.0 &plusmn; 0.2), which is the same categorical test that ruled out the cubic Galileon.
@@ -500,7 +502,7 @@ export default function DarkEnergy() {
           the local-fluid reading, existing P(k) already pins |2&gamma;&minus;1|&nbsp;&#x2272;&nbsp;10<sup>&minus;5</sup> (and every &gamma; &lt; &frac12; is gradient-unstable), so the
           sector <em>is</em> &Lambda; there. On the mean-density reading &gamma; is free, and the only non-&Lambda; outcome is
           freezing, which is a win branch for a known model class. <strong>The win side is shared too (explorer
-          2026-10-08, pre-registered <code>f3e045e</code>):</strong> on DR3-like Asimov data the 2002 constant-w Cardassian
+          2026-10-08, registered <code>f3e045e</code>):</strong> on DR3-like Asimov data the 2002 constant-w Cardassian
           fits any DR2-allowed point on the framework&apos;s curve to &Delta;&chi;&sup2;&nbsp;&le;&nbsp;0.42, in all 11 precision
           arms. Resolving the curve&apos;s shape at 2&sigma; needs a &ge;&nbsp;9.3&sigma; departure from &Lambda;, which needs
           &gamma;&nbsp;&asymp;&nbsp;0.30, and DR2 excludes that at &Delta;&chi;&sup2;&nbsp;=&nbsp;137. No TEST-26 outcome singles
@@ -514,7 +516,7 @@ export default function DarkEnergy() {
           pre-committed projection-robustness check; the &ldquo;confirming&rdquo; branch is a tie (the
           substituted &gamma;&nbsp;=&nbsp;1/2 branch <em>is</em> &Lambda;CDM &mdash; though that identity is
           itself substitution-conditional, since completion B has no &Lambda;CDM member). Recorded now so a
-          later tie cannot be read as a success. Adoption gates on the operator.
+          later tie cannot be read as a success. Adoption gates on the project lead.
         </p>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
           Provenance chain: sector derived 2025-12-08 (Session 100) &middot; this site falsely declared

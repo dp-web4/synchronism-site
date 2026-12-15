@@ -30,7 +30,8 @@ export default function CoherenceFunction() {
           Before the math: <strong>coherence</strong> measures how collectively particles behave.
           Steam has low coherence (random motion). In the intuition the framework started from, a crystal has high coherence (a
           rigid lattice). <strong>This function does not see order, only density.</strong> Ice floats, so it is less dense than liquid
-          water, and on this formula C(ice) &lt; C(water). The formula assigns a value along that spectrum from density alone.
+          water, and on this formula C(ice) &lt; C(water). The same happens inside liquid water: its most ice-like patches are its least dense, so they
+          score lowest. Order lies in how the molecules are arranged, not in the average density. The formula assigns a value along that spectrum from density alone.
         </p>
 
         <EquationDisplay size="lg" label="The Synchronism coherence function">
@@ -80,10 +81,11 @@ export default function CoherenceFunction() {
           for all x</strong>, not asymptotically. &#x03B3;&nbsp;=&nbsp;1/2 is the exact algebraic MOND point of
           this function family. The free-&#x03B3; SPARC fit in the table below independently lands at
           &#x03B3;&nbsp;=&nbsp;0.489 &plusmn; 0.11 (statistical, at &Upsilon; = 0.5; 0.43&ndash;0.95 once the nuisances are refit) &mdash; consistent with that point. This is the executed form-selection table
-          (below) reporting the <em>same</em> parameter two ways: its independently-fitted Hill exponent
-          n&nbsp;=&nbsp;0.975 and this page&apos;s 2&#x03B3;&nbsp;=&nbsp;0.978 agree to 0.3% because they are the
-          same quantity, and the table&apos;s best-scoring simple form is Hill with n&nbsp;=&nbsp;1 exactly &mdash;
-          again, MOND. Combined with f<sub>DM</sub>&nbsp;=&nbsp;1&minus;C on{' '}
+          (below) finding the same curve twice: its independently fitted Hill exponent
+          n&nbsp;=&nbsp;0.975 and this page&apos;s 2&#x03B3;&nbsp;=&nbsp;0.978 both land near 1 because both families contain
+          MOND&apos;s simple &#x03BC; at 1. They are not the same parameter: Hill&apos;s n sets both ends of its curve, while
+          &#x03B3; sets only the high end (the low end is always linear), and the two curves coincide only at n = 2&#x03B3; = 1.
+          The table&apos;s best-scoring simple form is Hill with n&nbsp;=&nbsp;1 exactly &mdash; again, MOND. Combined with f<sub>DM</sub>&nbsp;=&nbsp;1&minus;C on{' '}
           <Link href="/tier-1-existing" style={{ color: '#38bdf8' }}>Tier 1</Link> (so C <em>is</em> the
           interpolating function μ by definition), the galaxy sector reduces to: <strong>MOND, with μ&apos;s
           argument swapped from the acceleration it is keyed on in MOND to local density ρ.</strong> That
@@ -303,13 +305,10 @@ export default function CoherenceFunction() {
 
         <h2>Why This Specific Function?</h2>
 
-        <h3>1. The Compression Requirement</h3>
+        <h3>1. Why one bounded number?</h3>
         <p>
-          The physical state of any system lives in a high-dimensional space: magnitude, direction,
-          temporal structure, spatial correlations, interference patterns. But the quantum/classical
-          distinction is binary. You need a function that compresses high-dimensional information
-          into a bounded scalar. This is an{' '}
-          <strong>information-theoretically necessary compression</strong> (Session #67).
+          The framework wanted one number between 0 and 1 to summarise a system&apos;s state. That is a choice. The archive
+          called it a necessary compression (Session #67), but no theorem was given.
         </p>
 
         <h3>2. Why tanh?</h3>
@@ -346,7 +345,7 @@ export default function CoherenceFunction() {
           correlation along each curve, by about 5.6&times; (/galaxy-rotation, +184 &rarr; 33) or 20&times; (/core-idea,
           +2843 &rarr; +142). Divided by either factor, all three &ldquo;refuted&rdquo; forms (+23.8, +46.7, +58.0) fall near or below
           the decisive line of 10, and the survivors&apos; ranking is noise. So the claim that asymptotic rate selects among
-          forms is conditional on point independence. <strong>Measured 2026-09-29:</strong> a galaxy-block bootstrap of the +184 comparison has a spread 4.3&times; the point-independent expectation, i.e. an effective N of about 150, one per galaxy; at that N the +184 becomes +10.9 and this table&apos;s three &ldquo;refuted&rdquo; forms fall to +1.4, +2.8 and +3.4. The form-selection verdict does not survive the measured N_eff; only the +2843 density-vs-acceleration comparison does (+164).
+          forms is conditional on point independence. <strong>Measured 2026-09-29:</strong> a galaxy-block bootstrap of the +184 comparison has a spread 4.3&times; the point-independent expectation, i.e. an effective N of about 150, one per galaxy; at that N the +184 becomes +10.9 and this table&apos;s three &ldquo;refuted&rdquo; forms fall to about +6, +7 and +8 (the fit part shrinks; the penalty for their one extra parameter, ln N &asymp; 5, does not). The form-selection verdict does not survive the measured N_eff; only the +2843 density-vs-acceleration comparison does (+164).
           (&ldquo;Logistic&rdquo; is not a distinct member: the logistic sigmoid applied to the log-argument
           is identically tanh.) See the executed selection table below.
           tanh is the chosen form, motivated historically by its appearance in the Ising mean-field
@@ -419,9 +418,9 @@ export default function CoherenceFunction() {
               <tr><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>erf-log, free &#x03B3;</td><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>&#x03B3;=0.39</td><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>0.1435</td><td style={{ padding: '0.2rem 0' }}>+1.5</td></tr>
               <tr><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>Hill, free n</td><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>n=0.975</td><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>0.1437</td><td style={{ padding: '0.2rem 0' }}>+5.9</td></tr>
               <tr><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}><strong>tanh-log, free &#x03B3; (this site&apos;s form)</strong></td><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>&#x03B3;=0.489</td><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>0.1437</td><td style={{ padding: '0.2rem 0' }}>+7.1</td></tr>
-              <tr><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>algebraic-log</td><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>&#x03B3;=0.66</td><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>0.1441</td><td style={{ padding: '0.2rem 0' }}><strong style={{ color: '#f59e0b' }}>+23.8</strong> <span style={{ fontSize: '0.8em' }}>(points independent; +1.4 at N_eff &asymp; 150: not refuted)</span></td></tr>
-              <tr><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>arctan-log</td><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>&#x03B3;=2.15</td><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>0.1447</td><td style={{ padding: '0.2rem 0' }}><strong style={{ color: '#f59e0b' }}>+46.7</strong> <span style={{ fontSize: '0.8em' }}>(points independent; +2.8 at N_eff &asymp; 150: not refuted)</span></td></tr>
-              <tr><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>Gompertz</td><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>n=0.61</td><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>0.1450</td><td style={{ padding: '0.2rem 0' }}><strong style={{ color: '#f59e0b' }}>+58.0</strong> <span style={{ fontSize: '0.8em' }}>(points independent; +3.4 at N_eff &asymp; 150: not refuted)</span></td></tr>
+              <tr><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>algebraic-log</td><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>&#x03B3;=0.66</td><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>0.1441</td><td style={{ padding: '0.2rem 0' }}><strong style={{ color: '#f59e0b' }}>+23.8</strong> <span style={{ fontSize: '0.8em' }}>(points independent; about +6 at N_eff &asymp; 150: not refuted)</span></td></tr>
+              <tr><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>arctan-log</td><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>&#x03B3;=2.15</td><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>0.1447</td><td style={{ padding: '0.2rem 0' }}><strong style={{ color: '#f59e0b' }}>+46.7</strong> <span style={{ fontSize: '0.8em' }}>(points independent; about +7 at N_eff &asymp; 150: not refuted)</span></td></tr>
+              <tr><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>Gompertz</td><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>n=0.61</td><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>0.1450</td><td style={{ padding: '0.2rem 0' }}><strong style={{ color: '#f59e0b' }}>+58.0</strong> <span style={{ fontSize: '0.8em' }}>(points independent; about +8 at N_eff &asymp; 150: not refuted)</span></td></tr>
               <tr><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>tanh-log, &#x03B3;=2 pinned (the framework&apos;s asserted value)</td><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>pinned</td><td style={{ padding: '0.2rem 0.75rem 0.2rem 0' }}>0.1485</td><td style={{ padding: '0.2rem 0' }}><strong style={{ color: '#ef4444' }}>+184.0</strong> <span style={{ fontSize: '0.8em' }}>(points independent; +10.9 at N_eff &asymp; 150, at the decisive line)</span></td></tr>
             </tbody>
           </table>
@@ -446,8 +445,9 @@ export default function CoherenceFunction() {
         <p>
           Presence spans enormous ranges &mdash; in the astrophysical case, density alone covers about 38 orders
           of magnitude (interstellar gas at ~10<sup>&minus;24</sup> g/cm&sup3;
-          to neutron stars at ~10<sup>14</sup> g/cm&sup3;). The logarithm maps this
-          range into something tanh can differentiate between. The &ldquo;+1&rdquo; inside
+          to neutron stars at ~10<sup>14</sup> g/cm&sup3;). The logarithm was meant to let one curve cover that
+          range. It does not: C climbs from 10% to 90% within one to two powers of ten, so nearly everything else reads 0 or 1,
+          and each system needs its own &#x03C1;<sub>crit</sub>. The &ldquo;+1&rdquo; inside
           the log prevents divergence at &#x03C1; = 0.
         </p>
 
@@ -469,7 +469,7 @@ export default function CoherenceFunction() {
             <h3 style={{ color: '#22c55e' }}>C &rarr; 1: Dense/Collective</h3>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
               High density relative to ρ<sub>crit</sub>, moderate N<sub>corr</sub>.
-              Elements act together as a collective — dense matter, crystal lattices, everyday macroscopic physics.
+              Elements act together as a collective — dense matter. (A crystal is a poor example: the <Link href="/gamma-parameter" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; rule</Link> gives it &#x03B3; &asymp; 10<sup>&minus;12</sup>, which makes C &asymp; 0 at any density. The two pages disagree, and neither is tested.)
               Newton&apos;s laws work reliably here.
               Where galaxies sit depends on the knee: at the archive&apos;s 0.028&middot;V<sup>0.5</sup> most disc points are below it
               (45 of 122 SPARC galaxies have any point above), while under the cosmic knee they sit at C&nbsp;&asymp;&nbsp;1, which is Newtonian gravity.
@@ -484,7 +484,7 @@ export default function CoherenceFunction() {
         <div style={{ padding: '0.75rem 1rem', background: 'rgba(245,158,11,0.07)', borderRadius: '6px', borderLeft: '3px solid #f59e0b', marginBottom: '1rem' }}>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', margin: 0 }}>
             The consciousness and measurement pages of this site use a second form of coherence:
-            C = f(&#x03B3;, D, S) where D is decoherence and S is self-modeling. Both are called
+            C = f(&#x03B3;, D, S), where S is self-modeling and D is undefined: the archive glosses it as decoherence in one place and as &ldquo;dimensional embedding&rdquo; in another. Both are called
             &ldquo;coherence&rdquo; (C) but they are not obviously the same observable. The
             relationship &mdash; whether there is a function &#x03C1; = g(&#x03B3;, D, S) that
             reduces the parametric form to the density-based form &mdash; has not been derived.
@@ -504,8 +504,8 @@ export default function CoherenceFunction() {
           <p style={{ margin: '0.5rem 0 0', color: 'var(--color-text-secondary)', fontSize: '0.85rem' }}>
             The <strong>compander class</strong> includes: μ-law audio compression (telephone networks), Hill function (oxygen binding to hemoglobin),
             Naka-Rushton equation (retinal response), the Langevin/Brillouin magnetization curve (a saturating, non-critical paramagnet). All map a wide dynamic range onto a
-            bounded output using a sigmoidal curve. C(ρ) does the same: density spanning about 38 orders of magnitude →
-            coherence in [0, 1].
+            bounded output using a sigmoidal curve. C(ρ) does the same: density in,
+            a number in [0, 1] out, with its whole rise inside one to two powers of ten.
           </p>
           <p style={{ margin: '0.5rem 0 0', color: 'var(--color-text-secondary)', fontSize: '0.85rem' }}>
             <strong>Key implication:</strong> Companders are purely evaluative (input → output). They cannot encode
@@ -546,7 +546,7 @@ export default function CoherenceFunction() {
             condensed-matter definition, so this is conditional).
           </p>
           <p style={{ margin: '0.5rem 0 0', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-            Source: site explorer 2026-11-13, pre-registered at commit <code>d5e38a3</code> before the run (not blind), all six predictions held;
+            Source: site explorer 2026-11-13, registered at commit <code>d5e38a3</code> before the run (not blind), all six predictions held;
             <code> explorer/findings/scripts/template_forbidden_shapes.py</code>. SPARC width W = 1.85 dex (galaxy bootstrap 95% 1.61&ndash;2.12) with &Upsilon; frozen,
             1.64 (1.38&ndash;1.96) with one global &Upsilon; scale floating; per-galaxy &Upsilon; was not floated. Positive control: if the truth were MOND &delta; = 6 (width 1.01 dex),
             the template&apos;s best member would cost only +12.3 by point, about 1&sigma; at galaxy level, so the width restriction is real in shape space and nearly
@@ -581,7 +581,7 @@ export default function CoherenceFunction() {
         </div>
         <p style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
           Source: site explorer 2026-11-15, <code>explorer/scripts/gamma_incumbent_map/</code> (<code>dict.py</code>, <code>nest.py</code>,{' '}
-          <code>sc2.py</code>; identity controls exact, not pre-registered, run after the data fits were known). The template is fitted as
+          <code>sc2.py</code>; identity controls exact, not registered, run after the data fits were known). The template is fitted as
           g<sub>bar</sub> = g&middot;tanh(&gamma; ln(1 + g/a&#x2080;&prime;)) with &gamma; and a&#x2080;&prime; free. <strong>Why Cassini fails at every &gamma;
           (TEST-25):</strong> the only MOND functions that can pass Cassini are sharp ones (&delta; = 6 passes with M/L free per galaxy and no bulges; &delta; = 4 fails at +9.2&sigma; once a&#x2080; is refit to SPARC), and the template cannot reach that end,
           because its transition is never narrower than 1.17 dex (row &ldquo;the +1 in ln(1 + x)&rdquo; above). The width floor that rotation curves

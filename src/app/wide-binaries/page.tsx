@@ -128,7 +128,7 @@ export default function WideBinaries() {
             excluded</strong> at 1 pc (62 at 10 pc) against a bound loosened 13&times; (the Sun&apos;s own mass is inside the smoothed density; <a href="/for-researchers#llr-sun-in-kernel" style={{ color: 'var(--color-accent-blue)' }}>without it, 70&ndash;72 are excluded</a>), including all eight near-Newtonian windows of the kind in the last bullet above that the TEST-02 card lists.
             The survivors are laws that are Newtonian to 10&#x207B;&#x2078; at the Sun, so they predict nothing here. The count holds
             under L2 and L3 alike: with the smoothing kernel inside the action the field equation is unchanged (explorer
-            2026-10-19, pre-registered <code>edb0108</code>). Pre-registered
+            2026-10-19, registered <code>edb0108</code>). Registered
             (site commit <code>80b8c9c</code>) before the script existed. This is a second, SPARC-independent root for the
             density-keyed kill, not a new refutation, and it does not touch the acceleration-keyed version. Finding:{' '}
             <code>explorer/findings/density-keyed-C-is-a-moving-G-lunar-laser-ranging-excludes-it-at-pc-smoothing.md</code>.
@@ -141,7 +141,7 @@ export default function WideBinaries() {
 
         <h2>The Data</h2>
         <p>
-          The European Space Agency&apos;s Gaia mission provides the necessary measurements (every published analysis so far uses Data Release 3; Data Release 4 is the tile below): positions, proper motions, parallaxes, and radial velocities for over a
+          The European Space Agency&apos;s Gaia mission provides the necessary measurements (every peer-reviewed analysis so far uses Data Release 3; Data Release 4 is the tile below): positions, proper motions, parallaxes, and radial velocities for over a
           billion stars. From this, wide binary candidates can be identified and their orbital
           dynamics characterized.
           {' '}<a href="https://gea.esac.esa.int/archive/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-accent-blue)' }}>Gaia Archive (ESA) &rarr;</a>
@@ -151,7 +151,7 @@ export default function WideBinaries() {
           <div className="card" style={{ textAlign: 'center' }}>
             <div style={{ fontSize: '1.3rem', fontWeight: 700, color: '#38bdf8' }}>Gaia DR4</div>
             <div style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
-              Released 2 December 2026 (per ESA); published analyses likely take months
+              Released 2 December 2026 (per ESA); one unreviewed analysis public
             </div>
           </div>
           <div className="card" style={{ textAlign: 'center' }}>
@@ -195,7 +195,7 @@ export default function WideBinaries() {
             cleaner than TEST-09&apos;s 3.3&sigma;. It follows from the knee calibration, and the archive&apos;s calibration (0.028&middot;V<sup>0.5</sup>) is
             already excluded on other grounds: its velocity exponent +0.5 is 3.5&sigma; from the measured &minus;0.16 &plusmn; 0.19, and on SPARC
             the law at that calibration loses to the acceleration-keyed version by &Delta;BIC +8,404, worse in 115 of 122 galaxies (explorer
-            2026-11-12, pre-registered). The &ldquo;~11&sigma;&rdquo; often quoted here is for a V&sup2; exponent, which is the site&apos;s reading, not the archive&apos;s. The site counts executed tests grouped by root. Whether this becomes its own booked result is
+            2026-11-12, registered). The &ldquo;~11&sigma;&rdquo; often quoted here is for a V&sup2; exponent, which is the site&apos;s reading, not the archive&apos;s. The site counts executed tests grouped by root. Whether this becomes its own booked result is
             ledger governance and gates on the project lead.
           </p>
           
@@ -204,7 +204,7 @@ export default function WideBinaries() {
         <h2 id="dr4">Gaia DR4: released 2 December 2026</h2>
         <Dr4Glance />
         <p>
-          ESA published DR4 (66 months of data) on 2 December 2026 (what this site checked on the day is in the log above). No analysis of its wide binaries exists yet. A reading key for this framework (a table, written before the data, that turns each possible measured boost into the value of &#x03B3; it would imply) was committed before the data (<code>maintainer/scripts/wb_dr4_reading_key_PREREG.md</code>, 2026-11-06). Whatever DR4 shows, it <strong>cannot raise the novelty count</strong>: every outcome lands on a compander member (the compander is this framework&apos;s acceleration-keyed curve, C = tanh(&#x03B3; ln(1 + g/a<sub>0</sub>&prime;)), which is a MOND interpolating function at every &#x03B3;) that Cassini already excludes at every &#x03B3; the framework&apos;s rule allows; no disc M/L up to six times the stellar-population value changes that (explorer 2026-11-30). What DR4 decides is MOND&apos;s question: today Chae et al. against Saad &amp; Ting on the same 36 systems, and the earlier large-sample analyses (Banik et al. 2024 and Pittordis &amp; Sutherland, which use the velocity-ratio statistic &#x1E7D;). The key is a dated mapping, not a registered test; adopting it gates on the project lead.
+          ESA published DR4 (66 months of data) on 2 December 2026 (what this site checked on the day is in the log above). One analysis of its wide binaries is public, unreviewed: Kupferberg 2026, read against the key in the log above. A reading key for this framework (a table, written before the data, that turns each possible measured boost into the value of &#x03B3; it would imply) was committed before the data (<code>maintainer/scripts/wb_dr4_reading_key_PREREG.md</code>, 2026-11-06). Whatever DR4 shows, it <strong>cannot raise the novelty count</strong>: every outcome lands on a compander member (the compander is this framework&apos;s acceleration-keyed curve, C = tanh(&#x03B3; ln(1 + g/a<sub>0</sub>&prime;)), which is a MOND interpolating function at every &#x03B3;) that Cassini already excludes at every &#x03B3; the framework&apos;s rule allows; no disc M/L up to six times the stellar-population value changes that (explorer 2026-11-30). What DR4 decides is MOND&apos;s question: today Chae et al. against Saad &amp; Ting on the same 36 systems, and the earlier large-sample analyses (Banik et al. 2024 and Pittordis &amp; Sutherland, which use the velocity-ratio statistic &#x1E7D;). The key is a dated mapping, not a registered test; adopting it gates on the project lead.
         </p>
         <p id="dr4-decision-status" style={{ background: 'rgba(245,158,11,0.07)', border: '1px solid rgba(245,158,11,0.3)', borderRadius: '0.375rem', padding: '0.6rem 0.9rem', fontSize: '0.88rem', scrollMarginTop: '5rem' }}>
           <strong style={{ color: '#f59e0b' }}>Decision status, checked 2026-11-26 (6 days before release; first stamped 2026-11-13):</strong> the project lead has neither adopted

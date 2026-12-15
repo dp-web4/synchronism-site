@@ -29,14 +29,27 @@ What tanh does, in plain words: it is an S-shaped curve, like a dimmer switch �
 What ln does, in plain words: it squashes huge ranges, so 10×, 100× and 1000× the reference density become evenly spaced steps. That lets one dimmer switch cover densities that differ by many factors of ten.
 Out comes a number between 0 and 1. Zero means sparse and independent — few neighbors, each element acting on its own.
 One means dense and collective — everything interacting, behavior dominated by the crowd.
-This formula only sees crowding, not marching: C depends only on how densely matter is packed. So a superconductor, everything in step, scores low, because a metal is no denser once it superconducts. So the equation tested one guess, that crowding is what makes parts act together, not the question itself.`,
+This formula only sees crowding, not marching: C depends only on how densely matter is packed.`,
     highlight: 'C = 0 (sparse) → C = 1 (collective)',
+  },
+  {
+    // 2026-12-15: the beginner path never returned to the front page's first example (casual persona, two days running).
+    // Source: explorer/findings/the-card-on-freezing-water-... (2026-12-14). Paid for by cuts in sections B, E and F.
+    title: 'Try It on Ice',
+    content: `Water freezing is the front page's first example. Here is the idea, step by step.
+
+Below 0 °C, each molecule slightly prefers joining ice to leaving it. Neighbours line up. If an ordered patch grows big enough, it survives as a crystal: something new has emerged. The crystal then guides where the next molecules settle, so the whole acts back on its parts.
+
+Every step is real, and physics already explains each one. So for ice, the idea is a way of describing what happens. It predicts nothing new.
+
+The equation does worse. It sees only crowding, and ice is less crowded than water, which is why it floats. So it scores ice as less coherent than water. That is backwards. What makes ice is how the molecules are arranged, not how tightly they are packed.`,
+    highlight: 'The idea describes ice; the equation gets it backwards',
   },
   {
     title: 'The γ Parameter — the original idea, and what happened to it',
     content: `γ is a setting on the dial C: how early and how gradually it turns on. Small γ: the change from 0 to 1 is spread over many powers of ten in density. Large γ: it turns on earlier, but never as a sudden switch.
 
-MOND is a 40-year-old rival idea: gravity itself gets stronger than Newton predicts in very weak fields, so no dark matter is needed. Section D says more.`,
+MOND is a 40-year-old rival idea: gravity itself gets stronger than Newton predicts in very weak fields, so no dark matter is needed. The next section says more.`,
     more: `γ in three lines:
 (1) The proposed formula, γ = 2/√N_corr (N_corr: how many particles move together as a unit): failed. Where it made a checkable prediction, the sign came out backwards (below).
 (2) γ = 2, the framework's own choice for galaxies: does slightly worse than MOND (a close call) on real rotation curves.
@@ -54,8 +67,10 @@ When γ was fitted material by material in chemistry, most values landed near 1.
   },
   {
     title: 'Scale Up: Galaxies',
-    content: `Apply the same equation to galaxies. Stars in a galaxy are treated as individual, uncorrelated particles (N_corr = 1, so γ = 2). The switch-over density is tied to how fast the galaxy spins, with a fitted constant. This is the default on the Galaxy Curve Plotter, the next step. MOND (see above) has an acceleration constant a₀. Its value happens to match a combination of the speed of light and the universe's expansion rate. That may be luck; nobody has derived it.`,
-    numbers: `The archive writes the switch-over density as ρ_crit = 0.028 × V_flat^0.5 (V_flat is the steady top speed of stars far from a galaxy's centre; 0.028 is a calibrated constant: it comes out of a rough estimate whose length scale was fitted, so it is not derived from first principles).`,
+    content: `Galaxies have a puzzle. Stars far from the centre orbit too fast: the matter we can see does not pull hard enough to hold them. Most astronomers add unseen dark matter. MOND changes gravity instead.
+
+Synchronism tried a third answer: where matter is thin, gravity gets a boost, and the equation says how big. You can see how that did on real galaxies in the Galaxy Curve Plotter, the next step on this path.`,
+    numbers: `Stars are treated as individual, uncorrelated particles (N_corr = 1, so γ = 2). The archive writes the switch-over density as ρ_crit = 0.028 × V_flat^0.5 (V_flat is the steady top speed of stars far from a galaxy's centre; 0.028 is a calibrated constant: it comes out of a rough estimate whose length scale was fitted, so it is not derived from first principles).`,
     // Visitor 2026-09-27: the dimensional-analysis detail was pitched above the rest of the page;
     // it now sits behind a "For the curious" fold rendered below the section text.
     curious: `Verdict first: probably a coincidence, and not evidence for this framework. Why: c and H₀ (the Hubble
@@ -63,17 +78,14 @@ When γ was fitted material by material in chemistry, most values landed near 1.
     land near MOND's a₀ for some number. Here the number is 1/(2π), which nothing derives; with it the match is off by
     ~13%. Is 13% close? For a number built this way, not impressively: some simple multiple of cH₀ will always land
     about this near, so the closeness by itself carries little weight. Milgrom noticed that a₀ is close to cH₀ in 1983, so the closeness was known before this framework. See Honest Assessment.`,
-    highlight: 'A coincidence in galaxy physics?',
+    highlight: 'Outer stars orbit too fast',
   },
   {
     title: 'Scale Down: Quantum Measurement',
     content: `What if "wave function collapse" isn't a special event? What if it's just a system
     crossing the MRH — the Markov Relevancy Horizon — where correlations decay below the noise floor?
     No observer needed. No consciousness required. Just a boundary crossing.
-    ("Noise floor", in everyday terms: a whisper in a loud room is still there, but nobody can pick it out
-    from the background. The proposal is that a quantum correlation fades the same way — it is not destroyed,
-    it just drops below what the surroundings can tell apart from noise.)
-    (See "Two Reframes" for the old tube-TV (CRT) analogy that makes this intuitive.)
+    (A whisper in a loud room is still there, but nobody can pick it out.)
 Status, in one line: an interpretation; it predicts the same as standard quantum mechanics.`,
     more: `Why "the same as standard quantum mechanics": read as "looking doesn't disturb anything", the idea is contradicted by experiment (the quantum Zeno effect: watching a system very frequently can freeze it in place, Itano et al. 1990). Read as "measuring resets the system", it gives exactly standard quantum mechanics. Read as a literal one-mode-at-a-time scan, it cannot produce the interference fringes single photons show. So the version that survives is standard quantum mechanics described differently.
 
@@ -142,10 +154,10 @@ export default function FirstEncounter() {
       </div>
 
       <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '2rem' }}>
-        6 short sections, about 10 minutes in all.
+        7 short sections, about 10 minutes in all.
       </p>
 
-      {/* All parts are in the server HTML (crawlers and no-JS readers get A–F); the stepper only
+      {/* All parts are in the server HTML (crawlers and no-JS readers get A–G); the stepper only
           toggles which one is displayed. Without JS, the noscript rule shows every part and hides the
           stepper controls, which would do nothing. */}
       <noscript>
@@ -251,7 +263,7 @@ export default function FirstEncounter() {
             </details>
           </>
         )}
-        {i === 2 && (
+        {i === 3 && (
           <div style={{ marginTop: '1rem', padding: '0.6rem 1rem', background: 'rgba(56,189,248,0.07)', borderRadius: '0.375rem', fontSize: '0.85rem' }}>
             <strong>Try it: </strong>
             <Link href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>γ Calculator</Link>

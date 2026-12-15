@@ -21,14 +21,15 @@ export default function TwoReframes() {
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         <div style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', marginBottom: '1rem', borderLeft: '2px solid rgba(148,163,184,0.3)', paddingLeft: '0.75rem' }}>
           <strong>Terminology note:</strong> this page uses <em>phase relationship</em>, <em>phase alignment</em>,
-          and <em>pattern synchronization</em> for what the rest of the site calls &ldquo;coherence.&rdquo;
-          These are the same quantity — the CRT framing emphasizes the oscillatory picture.
-          See the <Link href="/glossary" style={{ color: 'var(--color-accent-blue)' }}>Glossary</Link> for the canonical definition.
+          and <em>pattern synchronization</em>: how well oscillations keep in step, which can be measured.
+          The site&apos;s equation C(&#x03C1;) uses the word &ldquo;coherence&rdquo; for something else, a number computed from density alone.
+          The two are not the same quantity, and the failure of the density equation says nothing about phase alignment
+          (<Link href="/glossary" style={{ color: 'var(--color-accent-blue)' }}>Glossary</Link>).
         </div>
         <p>
           Synchronism proposes a shift analogous to heliocentrism. Anthropocentric physics places
           the observer at the center &mdash; measurement &ldquo;collapses&rdquo; quantum states,
-          simultaneity is observer-dependent, consciousness is privileged. Like epicycles, the math
+          simultaneity is observer-dependent, and some readings of quantum mechanics give consciousness a special role. Like epicycles, the math
           works, but the framing creates mysteries that may not exist.
         </p>
         <p>
@@ -130,7 +131,7 @@ export default function TwoReframes() {
         <div style={{ margin: '0.75rem 0 1.25rem', padding: '0.75rem 1rem', background: 'rgba(239,68,68,0.06)', border: '1px solid rgba(239,68,68,0.25)', borderRadius: '0.375rem', fontSize: '0.88rem', color: 'var(--color-text-secondary)' }}>
           <ValidationBadge status="audited-negative" label="T_scan under the archive's own window rule: the Planck, Compton and Bohr clocks all predict classical splitting of single photons" />
           <p style={{ margin: '0.5rem 0 0' }}>
-            <strong>The archive does name an observable (explorer 2026-10-09, pre-registered before the script).</strong> The
+            <strong>The archive does name an observable (explorer 2026-10-09, registered before the script).</strong> The
             Observer Synchronization Framework writes the detector as a window integral over the pattern and says long windows show
             &ldquo;multiple states&rdquo; and short ones a single state. Taken literally, a window that straddles a mode boundary reads
             mixed. The cleanest test is one photon on a 50:50 beam splitter, an exact p = &frac12; superposition. Every clock the

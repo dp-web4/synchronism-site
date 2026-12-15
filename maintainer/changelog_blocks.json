@@ -863,5 +863,35 @@
   "route": "/wide-binaries",
   "anchor": "",
   "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Removed 2026-11-16: until then the Saad &amp; Ting box described an in-house reproduction of their public code that the authors have not seen; a simulated-visitor researcher pass (AI) judged that any such claim on a public page, ahead of contacting them, takes a side in a live dispute. Until 2026-11-10 the page listed Boufourou 2026 as a DR3 result and among the analyses that lean Newtonian.\n</details>"
+ },
+ {
+  "route": "/fundamentals",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Until 2026-12-15 this page said the substrate &ldquo;is not just described by fluid dynamics &mdash; it is fluid dynamics, all the way up&rdquo;, that saturation gives &ldquo;Navier-Stokes directly &mdash; not by analogy, but by construction&rdquo;, that &ldquo;no preferred spatial direction is introduced by the update rule&rdquo;, and that &ldquo;the ontology is untested, not refuted&rdquo;. The research ledger had listed the Navier-Stokes claim as refuted, and FUNDAMENTALS.md had carried the correction since 2026-11-13; this page was never updated. It listed the mapping I/I<sub>max</sub> = density, J/I = velocity, I<sub>max</sub> &minus; I = pressure, D&middot;R(I) = viscosity, Intent conservation = incompressibility.\n</details>"
+ },
+ {
+  "route": "/scale-invariance",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Until 2026-12-15 this page said &ldquo;This is not an analogy&rdquo; and &ldquo;The Intent transfer equation in continuum form IS the incompressible Navier-Stokes equation&rdquo;, with a six-row table naming a density, a pressure and a viscosity for Planck, quantum, classical, neural, social and cosmic scales, and called a match between C &asymp; 0.70 and a critical Reynolds number &ldquo;a testable prediction&rdquo;. All of it rested on the refuted Navier-Stokes claim.\n</details>"
+ },
+ {
+  "route": "/coherence-function",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Corrected 2026-12-15 (arithmetic checked). (1) The Hill exponent n and 2&#x03B3; were called &ldquo;the same quantity&rdquo;; they coincide only at 1. (2) The three &ldquo;refuted&rdquo; forms were rescaled to +1.4, +2.8 and +3.4 by dividing the whole &Delta;BIC, penalty included; scaling only the fit part gives about +6, +7 and +8. The verdict (not refuted) is unchanged. (3) &ldquo;Why log?&rdquo; said the log maps 38 orders of magnitude into something tanh can differentiate between; the rise covers one to two. (4) The bounded output was called an &ldquo;information-theoretically necessary compression&rdquo;; no theorem was given. (5) Crystal lattices were an example of C &rarr; 1, against the &#x03B3; rule on the next page.\n</details>"
+ },
+ {
+  "route": "/gamma-parameter",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Removed 2026-12-15: a section &ldquo;Structural Interpretation: MRH Coupling Density&rdquo; gave &#x03B3; &prop; &#x03BB;&middot;K/D, so stronger coupling raised &#x03B3;, and said this &ldquo;naturally explains why emergence thresholds differ across scales&rdquo;. The page&apos;s own law, &#x03B3; = 2/&radic;N<sub>corr</sub>, has the opposite sign. Neither was tested against the other.\n</details>"
+ },
+ {
+  "route": "/consciousness-threshold",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Until 2026-12-15 this page listed eight approaches (0.48&ndash;0.52) that did not match the seven on the Consciousness Demo in name or value. It now lists the demo&apos;s seven. A text search of the research archive found neither list. Its section on critical Reynolds numbers was withdrawn with the Navier-Stokes claim.\n</details>"
+ },
+ {
+  "route": "/wide-binaries",
+  "anchor": "dr4",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Until 2026-12-15 several pages said no wide-binary analysis of Gaia DR4 existed. One had been public since 7 December (Kupferberg 2026). Also on 2026-12-15, &ldquo;pre-registered&rdquo; became &ldquo;registered&rdquo; site-wide for runs on data that already existed, to match the Test Roadmap and Glossary definitions.\n</details>"
  }
 ]

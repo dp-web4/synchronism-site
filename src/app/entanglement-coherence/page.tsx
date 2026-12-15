@@ -104,7 +104,7 @@ export default function EntanglementCoherence() {
 
         <div style={{ marginTop: '2rem', display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
           <Link href="/born-rule" className="btn-primary">
-            Next: Born Rule Derivation &rarr;
+            Next: Born Rule: An Equivalent Formulation &rarr;
           </Link>
           <Link href="/quantum-predictions" className="btn-secondary">
             Testable Predictions

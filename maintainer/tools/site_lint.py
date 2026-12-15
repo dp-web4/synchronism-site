@@ -24,6 +24,15 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    # Added 2026-12-15 (visitor Passes 2-4, 2026-12-15 log).
+    (r"IS the incompressible Navier-Stokes|it is fluid dynamics, all the way up|not by analogy, but by construction", "2026-12-15",
+     "the transfer rule is 1-DOF diffusion, not Navier-Stokes (S617/S665/S666; PREDICTIONS Bucket 2; FUNDAMENTALS.md corrected 2026-11-13)", True),
+    (r"No preferred spatial direction is introduced|ontology is untested, not refuted", "2026-12-15",
+     "stable one-cell-per-tick stencils all depend on direction; the local grid is excluded by Bell experiments", True),
+    (r"no wide-binary analysis yet|No analysis of its wide binaries exists", "2026-12-15",
+     "Kupferberg 2026 (Zenodo 24962685) is public, unreviewed; see DR4_LOG", True),
+    (r"information-theoretically necessary|\+(1\.4|2\.8|3\.4) at N_eff", "2026-12-15",
+     "no theorem; and the effective-N rescaling must keep the parameter penalty (about +6, +7, +8)", True),
     # Added 2026-12-13 (visitor Passes 1-3, 2026-12-13 log).
     (r"lost all five|it lost all (five|5)", "2026-12-13",
      "over-refutes the ledger: two clean kills of own content, one ~2 sigma on galaxies alone, one shared with MOND's functions, one unmeetable registration", True),

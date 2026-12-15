@@ -120,7 +120,7 @@ export default function QuantumComputing() {
             Next: Wave Function Interpretation &rarr;
           </Link>
           <Link href="/born-rule" className="btn-secondary">
-            Back: Born Rule Derivation
+            Back: Born Rule: An Equivalent Formulation
           </Link>
         </div>
       </section>

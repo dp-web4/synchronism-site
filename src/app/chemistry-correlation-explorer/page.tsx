@@ -155,7 +155,7 @@ export default function ChemistryCorrelationExplorer() {
           session (n = 19–33; some include compounds). There is no single 23-material sample. On the 10 property rows that could be
           recovered from the session scripts, a polynomial in atomic number Z <strong>fails</strong> to reproduce the
           correlations: |r(property, Z)| &#x2264; 0.53 and a quadratic in Z reaches R &#x2264; 0.51, against framework r of
-          0.60–0.98 (site explorer, pre-registered, 2026-10-31). So the high r values do not come from a trend with Z. They
+          0.60–0.98 (site explorer, registered, 2026-10-31). So the high r values do not come from a trend with Z. They
           come from the proxy being a renamed textbook quantity: &#x03B3;<sub>phonon</sub> = 2T/&#x03B8;<sub>D</sub>, so every
           correlation with 1/&#x03B3;<sub>phonon</sub> equals the same correlation with the Debye temperature &#x03B8;<sub>D</sub>,
           exactly; and &#x03B3;<sub>optical</sub> = 13.6&nbsp;eV / ionization energy, so &ldquo;electronegativity vs

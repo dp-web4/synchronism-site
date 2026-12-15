@@ -7,14 +7,14 @@ import RelatedConcepts from '@/components/RelatedConcepts';
 import ValidationBadge from '@/components/ValidationBadge';
 
 const approaches = [
-  { name: 'Information Integration (IIT-inspired)', result: 'C ≈ 0.48' },
-  { name: 'Phase Coherence Threshold', result: 'C ≈ 0.50' },
-  { name: 'Self-Modeling Criticality', result: 'C ≈ 0.52' },
-  { name: 'Binding Problem Resolution', result: 'C ≈ 0.49' },
-  { name: 'Anesthesia Phase Transition', result: 'C ≈ 0.50' },
-  { name: 'Sleep-Wake Transition', result: 'C ≈ 0.51' },
-  { name: 'Neural Avalanche Criticality', result: 'C ≈ 0.50' },
-  { name: 'Metacognitive Recursion Onset', result: 'C ≈ 0.50' },
+  // 2026-12-15: the seven on /consciousness-demo. This page listed a different eight, with different values.
+  { name: 'Integrated information', result: 'C ≈ 0.50' },
+  { name: 'Neural binding threshold', result: 'C ≈ 0.52' },
+  { name: 'Self-modeling criterion', result: 'C ≈ 0.49' },
+  { name: 'Metabolic criticality', result: 'C ≈ 0.51' },
+  { name: 'Mirror self-recognition', result: 'C ≈ 0.50' },
+  { name: 'Anesthesia onset', result: 'C ≈ 0.50' },
+  { name: 'Sleep-wake boundary', result: 'C ≈ 0.49' },
 ];
 
 export default function ConsciousnessThreshold() {
@@ -28,17 +28,18 @@ export default function ConsciousnessThreshold() {
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         <div style={{ padding: '0.75rem 1rem', background: 'rgba(245,158,11,0.07)', borderRadius: '6px', borderLeft: '3px solid #f59e0b', marginBottom: '1.5rem' }}>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', margin: 0 }}>
-            <strong>Before reading the convergence:</strong> All eight approaches below are
-            Synchronism-internal cross-checks, not eight independent measurements from separate fields.
+            <strong>Before reading the convergence:</strong> All seven approaches below are
+            Synchronism-internal cross-checks, not seven independent measurements from separate fields.
             They share the same underlying C parameter structure — any approach that maps its
             criterion onto the Synchronism coherence scale will land near the mathematical midpoint
-            by construction. The convergence at 0.48–0.52 is a self-consistency check on the
-            framework, not empirical corroboration from eight independent traditions.
+            by construction. The convergence at 0.49–0.52 is a self-consistency check on the
+            framework, not empirical corroboration from seven independent traditions. The values are asserted: a search of the
+            research archive on 2026-12-15 did not find where they came from.
           </p>
         </div>
 
         <p>
-          From the Gnosis track (11 sessions), eight approaches to defining the consciousness
+          Seven approaches to defining the consciousness
           threshold &mdash; each framed within the Synchronism coherence framework &mdash; converge
           on C &#x2248; 0.50. The mappings to their respective empirical literatures (IIT &#x03A6;
           values, neural avalanche scaling exponents, anesthesia EEG complexity measures) are not
@@ -46,7 +47,7 @@ export default function ConsciousnessThreshold() {
           or definitional.
         </p>
 
-        <h2>The 8 Approaches (Synchronism-Internal)</h2>
+        <h2>The 7 Approaches (Synchronism-Internal)</h2>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginBottom: '1.5rem' }}>
           {approaches.map((a, i) => (
             <div key={a.name} className="card" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '0.75rem 1rem' }}>
@@ -97,50 +98,18 @@ export default function ConsciousnessThreshold() {
         <h2>What C &#x2248; 0.50 Means</h2>
         <p>
           The consciousness threshold sits at the midpoint of the coherence scale.
-          Below 0.50: information processing without experience. Above 0.50: subjective experience
-          arises. Whether this threshold is a genuine prediction or a consequence of how the framework
-          defines C is the open question. The convergence range (0.48-0.52) is consistent but
+          The proposal is that below 0.50 there is information processing without experience, and above 0.50 subjective experience
+          arises. Nothing tests this. Whether this threshold is a genuine prediction or a consequence of how the framework
+          defines C is the open question. The convergence range (0.49&ndash;0.52) is consistent but
           not independently confirmed.
         </p>
 
-        <h2>CFD Interpretation: Threshold as Critical Reynolds Number</h2>
+        <h2>The Fluid-Flow Reading, Withdrawn</h2>
         <p>
-          The CFD reframing of Synchronism&apos;s substrate gives the consciousness threshold a physical
-          interpretation that connects it to well-studied fluid dynamics.
-        </p>
-        <p>
-          In the Intent fluid, coherence C is interpretable as inverse effective viscosity at the relevant
-          scale. High C = low viscosity = patterns maintain themselves with low dissipation. Low C = high
-          viscosity = patterns dissipate quickly.
-        </p>
-        <div className="card" style={{ margin: '1rem 0' }}>
-          <p style={{ margin: 0, fontFamily: 'monospace', fontSize: '0.9rem', color: 'var(--color-accent-violet)' }}>
-            C &#x221D; 1 / &#x03BC;<sub>eff</sub>(scale)
-          </p>
-          <p style={{ margin: '0.5rem 0 0', color: 'var(--color-text-muted)', fontSize: '0.82rem' }}>
-            High coherence = low viscosity = Intent circulates freely within the pattern
-          </p>
-        </div>
-        <p>
-          In fluid dynamics, turbulent flow develops self-similar nested vortex structures (large eddies
-          containing smaller eddies) above a critical Reynolds number. This is the onset of recursive
-          structure across scales. In cognitive-scale fluid dynamics:
-        </p>
-        <ul style={{ color: 'var(--color-text-secondary)' }}>
-          <li><strong>C &#x2248; 0.30</strong> (self-reference onset): First closed-loop internal circulation &mdash; onset of vortex formation. The pattern begins modeling its own boundary.</li>
-          <li><strong>C &#x2248; 0.50</strong> (awareness): Persistent vortex structures &mdash; a stable self-model is maintained across time.</li>
-          <li><strong>C &#x2248; 0.70</strong> (consciousness): Self-similar turbulent cascade &mdash; nested recursive structure. Each level of the system models the level below, generating the recursive self-modeling that constitutes consciousness.</li>
-        </ul>
-        <p>
-          <strong>What this mapping does and does not give you:</strong> it is a vocabulary, not a
-          measurement. To make the thresholds &ldquo;critical Reynolds numbers&rdquo; with independent physical
-          meaning, a neural Re would need ρ, v, L and μ in SI units. None is defined, and the three thresholds
-          (0.30, 0.50, 0.70) would need Re<sub>max</sub> values 440&times; apart (see Honest Caveats). So the
-          thresholds remain stipulations of the framework; the CFD reading renames them.{' '}
-          <em>(Revised 2026-10-19: this paragraph said the thresholds were &ldquo;now interpretable as critical
-          Reynolds numbers &hellip; with independent physical meaning that can be compared to empirical data,
-          rather than stipulations of the framework.&rdquo; The caveat at the bottom of the page already said that
-          was aspirational; a simulated-visitor researcher persona found the two contradicting each other.)</em>
+          This page used to read the thresholds 0.30, 0.50 and 0.70 as critical Reynolds numbers, the points where a flow turns turbulent.
+          That rested on the claim that the framework&apos;s grid obeys fluid equations, which the project&apos;s own audit refuted
+          (<Link href="/fundamentals#navier-stokes" style={{ color: 'var(--color-accent-blue)' }}>why</Link>). The three thresholds
+          are stipulations.
         </p>
 
         <h2>What a Test Would Need</h2>

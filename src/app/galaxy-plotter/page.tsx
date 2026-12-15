@@ -633,7 +633,7 @@ export default function GalaxyPlotter() {
             within 0.01 of the cap), and TEST-09&apos;s slope is <em>not</em> ceiling-independent &mdash; it moves 0.62
             across B<sub>max</sub> &isin; [2, 100]. <strong>What the sweep did find, and it is adverse:</strong>{' '}
             TEST-09&apos;s kill is <Link href="/tier-1-existing" style={{ color: '#38bdf8' }}>convention-dependent</Link>,
-            firing only under the site&apos;s own undefended ceiling. Pre-registered at site commit{' '}
+            firing only under the site&apos;s own undefended ceiling. Registered at site commit{' '}
             <code style={{ fontSize: '0.76rem' }}>89e0467</code>; script{' '}
             <code style={{ fontSize: '0.76rem' }}>maintainer/scripts/which_C_carries_the_floor.py</code> (+{' '}
             <code style={{ fontSize: '0.76rem' }}>_output.txt</code>), identity control reproduces TEST-09&apos;s

@@ -279,12 +279,12 @@ export default function TestCatalog() {
           &gamma;&nbsp;&asymp;&nbsp;0.30, excluded by DR2, explorer 2026-10-08; on the local fluid reading P(k) pins &#x03B3; = &frac12; to about 5&times;10<sup>&minus;6</sup>, i.e. |2&#x03B3; &minus; 1| &#x2272; 10<sup>&minus;5</sup>). So no branch of TEST-26 singles out the framework or moves the confirmed-novel count off zero. <strong>It cannot select
           the framework as postulated.</strong> It is listed outside the 24-test discrimination count. (This line said
           &ldquo;cannot select the framework&rdquo;, unqualified, until 2026-09-22, after{' '}
-          <Link href="/dark-energy" style={{ color: 'var(--color-accent-violet)' }}>Dark Energy</Link> was corrected on 2026-09-14.) Adoption gates on the operator. <strong>Booking if the kill fires (proposed):</strong> a DR3 result that excludes &Lambda; in the
+          <Link href="/dark-energy" style={{ color: 'var(--color-accent-violet)' }}>Dark Energy</Link> was corrected on 2026-09-14.) Adoption gates on the project lead. <strong>Booking if the kill fires (proposed):</strong> a DR3 result that excludes &Lambda; in the
           thawing or crossing direction kills &Lambda;CDM equally, because &Lambda;CDM is the &gamma; = &frac12; member of this
           family and can do neither. It would therefore be booked as an <em>inherited root (inherited from
           &Lambda;CDM)</em>, not as a framework-specific seventh refutation. This is the same rule that books
           TEST-25 (Cassini/SPARC) as &ldquo;inherited from MOND&rdquo;. The booking is stated before DR3 so that it cannot
-          be chosen after the result. The booking also gates on the operator (ledger governance).
+          be chosen after the result. The booking also gates on the project lead (ledger governance).
           Full statement:{' '}
           <Link href="/top-5-tests" style={{ color: 'var(--color-accent-violet)' }}>Top Decisive Tests</Link>{' '}
           &middot; derivation:{' '}
@@ -335,7 +335,7 @@ export default function TestCatalog() {
             environment claim was executed 2026-07-14 with r&sup2; = 0.0001 — refuted. That run is TEST-03s, a
             substitute; the ALFALFA-registered TEST-03 remains unrun.{' '}
             <em style={{ color: 'var(--color-text-muted)' }}>(ID corrected 2026-09-14; this label previously
-            said TEST-03, the ALFALFA TFR-scatter card.)</em> Wide binaries (TEST-02): <em>Self-Eliminating-or-Tie; density branch identically null in the wide/close ratio and excluded by SPARC and LLR (lunar laser ranging); acceleration branch already failed via TEST-25; DR3 dispute unresolved</em> (Gaia DR4 was released on 2 December 2026, a catalogue with no wide-binary analysis yet; <Link href="/wide-binaries#dr4-at-a-glance" style={{ color: 'var(--color-accent-blue)' }}>what to expect and where any outcome is posted</Link>) —
+            said TEST-03, the ALFALFA TFR-scatter card.)</em> Wide binaries (TEST-02): <em>Self-Eliminating-or-Tie; density branch identically null in the wide/close ratio and excluded by SPARC and LLR (lunar laser ranging); acceleration branch already failed via TEST-25; DR3 dispute unresolved</em> (Gaia DR4 was released on 2 December 2026, a catalogue with one unreviewed wide-binary analysis so far; <Link href="/wide-binaries#dr4-at-a-glance" style={{ color: 'var(--color-accent-blue)' }}>what it reports</Link>) —
             on the density-keyed branch the boost cancels in the wide/close ratio the test measures, so it predicts no signal
             at all; the branch is excluded independently by SPARC and by LLR (lunar laser ranging): as the Sun moves through
             the Galaxy the density-keyed law makes G vary at Ġ/G &asymp; 10⁻⁸&ndash;10⁻⁵ yr⁻¹, against LLR&apos;s (7.1 &plusmn; 7.6)&times;10⁻¹⁴
@@ -445,7 +445,7 @@ export default function TestCatalog() {
             excluded, 18&ndash;21 of the 74-law grid at a warm density of 0.4 cm&#x207B;&sup3; (27&ndash;29 at 0.2), with 11&ndash;12 more
             disfavoured. Refracted Gravity&apos;s disc calibration has no split (every neutral phase sits above its knee). The design is
             not new: Hui, Nicolis &amp; Stubbs proposed comparing stellar and HI rotation in 2009 for chameleon theories (the offset version is Jain &amp; VanderPlas 2011); the MaNGA run (Landim et al. 2024)
-            fits away a sample-wide offset, so it does not bound a universal split (explorer 2026-12-02, pre-registered at{' '}
+            fits away a sample-wide offset, so it does not bound a universal split (explorer 2026-12-02, registered at{' '}
             <code>549c3dd</code>, 6 of 8 predictions held and 2 half; the maintainer&apos;s stake that the split survives under L3 failed; papers as read by the explorer, authors not contacted).{' '}
             <ValidationBadge status="audited-negative" label="Audited-Negative (L2, sub-parsec window; partial)" /></li>
         </ul>

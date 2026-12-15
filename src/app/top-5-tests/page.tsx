@@ -46,7 +46,7 @@ const proposedTests = [
   {
     id: 'TEST-26 (proposed)',
     name: 'DESI DR3 Dark-Energy Class No-Go (Self-Eliminating-or-Tie)',
-    status: 'DRAFTED 2026-08-10 — HARDENED TO MODEL CLASS 2026-08-11 — ADOPTION GATES ON OPERATOR',
+    status: 'DRAFTED 2026-08-10 — HARDENED TO MODEL CLASS 2026-08-11 — ADOPTION IS THE PROJECT LEAD’S CALL',
     verdict: 'KILL IS SHARED WITH ΛCDM (2026-09-27); WIN SIDE SHARED WITH CONSTANT-w CARDASSIAN (2026-10-08: wCDM fits any DR2-allowed point on the framework\'s curve to Δχ² ≤ 0.42 on DR3-like data; resolving the shape needs γ ≈ 0.30, excluded by DR2 at Δχ² = 137): the family contains ΛCDM at γ = ½, so its kill fires only when DR3 excludes Λ in the thawing or crossing direction, and that refutes ΛCDM equally. It cannot single out the framework. Its only non-Λ outcome (freezing away from Λ) is a win branch for Cardassian-class prior art. | The framework\'s cosmic sector (Session 100: G_eff = G/C in the Friedmann equation, C₀ = Ω_m forced, γ the only parameter) cannot produce the w = −1 crossing DESI DR2 prefers (w₀ > −1 with wₐ < 0, all four data combinations) — and as of 2026-08-11 that statement holds for the model CLASS, not just the model as specified. The originally drafted criterion targeted the substituted model\'s literal sign lock, sign(w₀ + 1) = sign(wₐ); the covariant completions were then derived, and in them the literal lock does not hold (the Brans-Dicke completion populates mixed-sign pairs, and the Appendix-D equation as written has no dark-energy sector at all). The lock itself still holds for the substituted, mean-density model that /dark-energy fits (w runs monotonically from −2γ to −1), so both pages are right about different objects: the lock is live on the substituted background and absent in the covariant completions, which both fail on data (wording clarified 2026-11-16; until then it said only that the literal lock had died) while the no-go HARDENED: every consistent completion misses the DESI quadrant — 0/192 γ values at four Brans-Dicke ω; forced wₐ comes out +0.23…+0.60, wrong sign every time (this is the Brans-Dicke covariant completion with w₀ forced to DESI\'s value; the non-covariant substituted family\'s best fit is a different object, (w₀, wₐ) = (−0.993, +0.023), i.e. ΛCDM; see /dark-energy). The class statement to register: dark energy slaved to matter density reaches the DESI quadrant iff ρ_DE(x) has an interior maximum, and no completion of C = tanh(γ·ln(1+x)) produces one. Kill fires if DR3 (full published covariance, Ω_m and r_d·H₀ marginalised, one SNe compilation fixed in advance) excludes Λ in the thawing or crossing direction (w₀ > −1 with wₐ < 0, whether or not w = −1 is crossed; worded "requires the crossing" until 2026-10-26, which a thawing-only result would not have fired) — with a pre-committed projection-robustness check, since the CPL (w₀, wₐ) crossing preference is itself debated as a parameterization artifact (Shlivko & Steinhardt 2024; Cortês & Liddle 2024 — a debate that cuts in the framework\'s favor and is cited both ways). NOT discriminating in the confirming direction — though the tie is now conditional: the γ = 1/2 = ΛCDM identity is a property of the substitution (completion B has no ΛCDM member), so "kill-or-tie" is substitution-conditional. Timeline: DESI DR3 ~2027–2028. Full derivation and honest bounds: /dark-energy and /honest-assessment#dark-energy.',
   },
 ];
@@ -183,7 +183,7 @@ export default function Top5Tests() {
           Closed self-eliminating: <strong>1</strong> (TEST-02) &nbsp;|&nbsp;
           Not rankable, observables undefined: <strong>1</strong> (TEST-11 consciousness) &nbsp;|&nbsp;
           Monitoring: <strong>1</strong> (TEST-07 no derivation) &nbsp;|&nbsp;
-          Proposed prospective, Self-Eliminating-or-Tie: <strong>1</strong> (TEST-26 DESI DR3 sign-lock — adoption gates on operator)
+          Proposed prospective, Self-Eliminating-or-Tie: <strong>1</strong> (TEST-26 DESI DR3 sign-lock — adoption gates on the project lead)
         </div>
 
         <h3 style={{ fontSize: '0.95rem', color: 'var(--color-text-muted)', textTransform: 'uppercase', letterSpacing: '0.05em', marginBottom: '0.75rem' }}>
@@ -276,9 +276,9 @@ export default function Top5Tests() {
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', marginBottom: '2rem' }}>
           {proposedTests.map(t => (
             <div key={t.id} className="card" style={{ borderLeft: '3px solid var(--color-accent-violet)' }}>
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '0.35rem' }}>
+              <div style={{ marginBottom: '0.35rem' }}>
                 <h3 style={{ fontSize: '0.95rem' }}>{t.id}: {t.name}</h3>
-                <span style={{ color: 'var(--color-accent-violet)', fontFamily: 'monospace', fontSize: '0.75rem', whiteSpace: 'nowrap', marginLeft: '0.5rem' }}>{t.status}</span>
+                <span style={{ color: 'var(--color-accent-violet)', fontFamily: 'monospace', fontSize: '0.75rem', display: 'block', overflowWrap: 'anywhere' }}>{t.status}</span>
               </div>
               <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem' }}>{t.verdict}</p>
             </div>
@@ -291,9 +291,9 @@ export default function Top5Tests() {
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', marginBottom: '2rem' }}>
           {closedTests.map(t => (
             <div key={t.id} className="card" style={{ borderLeft: '3px solid #ef4444', opacity: 0.8 }}>
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '0.35rem' }}>
+              <div style={{ marginBottom: '0.35rem' }}>
                 <h3 style={{ fontSize: '0.95rem' }}>{t.id}: {t.name}</h3>
-                <span style={{ color: '#ef4444', fontFamily: 'monospace', fontSize: '0.75rem', whiteSpace: 'nowrap', marginLeft: '0.5rem' }}>{t.status}</span>
+                <span style={{ color: '#ef4444', fontFamily: 'monospace', fontSize: '0.75rem', display: 'block', overflowWrap: 'anywhere' }}>{t.status}</span>
               </div>
               <p style={{ color: 'var(--color-text-muted)', fontSize: '0.82rem' }}>{t.verdict}</p>
             </div>
@@ -306,7 +306,7 @@ export default function Top5Tests() {
             With zero active discriminating tests, the strategy is no longer &ldquo;run the next test&rdquo; —
             it is to hold the two falsifiable positions the framework still occupies, both prospective and
             both Self-Eliminating-or-Tie: the adopted DESI DR2 f&sigma;&#x2088; pre-commitment (adjudicates ~Spring 2027)
-            and the proposed TEST-26 DESI DR3 sign-lock registration (above; adoption gates on the operator).
+            and the proposed TEST-26 DESI DR3 sign-lock registration (above; adoption gates on the project lead).
             Neither can select the framework over &Lambda;CDM; each can kill it or retire cleanly. That is what
             remains when the discriminating list is honestly empty.
           </p>

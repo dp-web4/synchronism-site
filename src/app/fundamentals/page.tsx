@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ValidationBadge from '@/components/ValidationBadge';
 
 export default function Fundamentals() {
   return (
@@ -15,8 +16,8 @@ export default function Fundamentals() {
 
         <div className="card" style={{ borderLeft: '4px solid var(--color-accent-violet)', marginBottom: '1.5rem' }}>
           <p style={{ fontStyle: 'italic', color: 'var(--color-text-secondary)', margin: 0 }}>
-            This page extracts from the whitepaper. It does not interpret or extend.
-            If autonomous research contradicts these definitions, the research drifted &mdash; not the fundamentals.
+            This page states the framework&apos;s own definitions, from the whitepaper and FUNDAMENTALS.md.
+            Where the project has tested one and it failed, the page says so beside it.
           </p>
         </div>
 
@@ -28,8 +29,9 @@ export default function Fundamentals() {
             ledger reads zero confirmed novel results, for two reasons that are both true: the discriminating
             tests borrowed data could run <strong>were run and lost</strong>, and confirming anything new{' '}
             <strong>needs instruments the program does not have</strong> (every test is borrowed data aimed elsewhere).
-            <em> The quantitative probes are refuted where testable; the ontology is untested, not refuted &mdash;
-            that part is the invitation.</em>
+            <em> The quantitative probes are refuted where testable. The ontology is partly tested: as a local grid it is
+            excluded by Bell experiments (<Link href="/#bell-and-clock" style={{ color: 'var(--color-accent-blue)' }}>details</Link>),
+            and no non-local version has been built.</em>
           </p>
           <p style={{ color: 'var(--color-text-secondary)', margin: 0, fontSize: '0.9rem' }}>
             On a separate axis, the same foundations are already load-bearing in running code &mdash;{' '}
@@ -40,8 +42,9 @@ export default function Fundamentals() {
         <h2>Foundation 1: Discrete CFD Substrate</h2>
 
         <p>
-          The universe is a discrete-time computational fluid dynamics simulation where Intent flows.
-          Not metaphor. Not analogy. This IS the model.
+          The universe is <strong>modeled as</strong> a discrete-time computational fluid dynamics grid on which Intent flows.
+          That is a modeling commitment, not a claim about what reality ultimately is. It names what would break it: if local
+          grid rules cannot produce stable, particle-like patterns, the idea fails.
         </p>
 
         <ul>
@@ -54,7 +57,9 @@ export default function Fundamentals() {
 
         <div className="card" style={{ marginTop: '1rem' }}>
           <p style={{ margin: 0 }}>
-            <strong>Parallel update consequence</strong>: No preferred spatial direction is introduced by the update rule.
+            <strong>Parallel update</strong>: all cells step at once, so no scan order picks out a direction. The grid itself still does:
+            at one cell per tick, every stable rule found so far treats its axes and diagonals differently
+            (<Link href="/for-researchers#distinct-content" style={{ color: 'var(--color-accent-blue)' }}>register</Link>).
             The CRT analogy describes how observers <em>sample</em> a fast-cycling process &mdash; not how the substrate updates.
             Entanglement is a global tension pattern resolved simultaneously everywhere, not a signal transmitted between locations.
           </p>
@@ -67,7 +72,7 @@ export default function Fundamentals() {
           computable within the model.
         </p>
 
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', marginTop: '1rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(14rem, 1fr))', gap: '1rem', marginTop: '1rem' }}>
           <div className="card">
             <h3 style={{ color: '#ef4444', fontSize: '1rem', marginBottom: '0.5rem' }}>Intent is NOT</h3>
             <ul style={{ margin: 0, paddingLeft: '1.2rem' }}>
@@ -111,14 +116,28 @@ export default function Fundamentals() {
         </ul>
 
         <p>
-          Saturation is not a computational convenience. It is THE mechanism that makes pattern existence possible.
-          Every entity &mdash; from quantum particles to galaxies &mdash; depends on saturation resistance for stability.
+          In the framework, saturation is the mechanism that lets patterns exist: every entity, from particles to galaxies,
+          is meant to depend on it for stability.
         </p>
 
+        <div id="rule-has-no-patterns" className="card" style={{ borderLeft: '4px solid #ef4444', margin: '1rem 0', scrollMarginTop: '5rem' }}>
+          <p style={{ margin: '0 0 0.5rem' }}>
+            <strong style={{ color: '#ef4444' }}>Tested, and this rule does not do it.</strong>{' '}
+            With the resistance above, Intent only spreads out. Started from a lump, it fades toward uniform. Apart from a
+            two-step checkerboard at the edge of stability, the rule has no repeating states, so it has none of the recurring
+            patterns that the definition of an entity below requires.
+          </p>
+          <p style={{ margin: 0 }}>
+            Grid patterns that hold together do exist, but in a different rule: a wave equation, which has inertia, with a term that
+            pulls a lump together. That is textbook physics, and it is not the saturation rule. Which rule the framework should adopt
+            is undecided. Until one is chosen, there is no substrate theory to test (
+            <Link href="/for-researchers#distinct-content" style={{ color: 'var(--color-accent-blue)' }}>the runs</Link>).
+          </p>
+        </div>
+
         <p>
-          The resistance function IS viscosity (shear-thinning, power-law). This gives{' '}
-          <Link href="/two-reframes" style={{ color: 'var(--color-accent-blue)' }}>Navier-Stokes directly</Link>{' '}
-          &mdash; not by analogy, but by construction.
+          The resistance function behaves like a viscosity. The framework once claimed that this yields the Navier-Stokes
+          equations of fluid flow. It does not (<a href="#navier-stokes" style={{ color: 'var(--color-accent-blue)' }}>below</a>).
         </p>
 
         <h2 style={{ marginTop: '2.5rem' }}>Foundation 4: Paradigm Shift Over Epicycles</h2>
@@ -128,7 +147,7 @@ export default function Fundamentals() {
           to change the paradigm?&rdquo;
         </p>
 
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', marginTop: '1rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(14rem, 1fr))', gap: '1rem', marginTop: '1rem' }}>
           <div className="card">
             <h3 style={{ color: '#ef4444', fontSize: '1rem', marginBottom: '0.5rem' }}>Bad paradigm</h3>
             <p style={{ margin: 0 }}>More parameters, more complexity, less explanatory power</p>
@@ -159,7 +178,7 @@ export default function Fundamentals() {
 
         <h3>Interaction</h3>
         <p>When tension fields of two self-sustaining oscillations share the same region of the grid:</p>
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '1rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(14rem, 1fr))', gap: '1rem' }}>
           <div className="card" style={{ textAlign: 'center' }}>
             <h4 style={{ color: '#22c55e' }}>Resonance</h4>
             <p style={{ fontSize: '0.9rem', margin: 0 }}>
@@ -207,49 +226,22 @@ export default function Fundamentals() {
 
         <hr style={{ margin: '2.5rem 0', borderColor: 'var(--color-border)' }} />
 
-        <h2>The Navier-Stokes Connection</h2>
-
-        <div style={{ overflowX: 'auto' }}>
-          <table style={{ width: '100%', borderCollapse: 'collapse' }}>
-            <thead>
-              <tr style={{ borderBottom: '2px solid var(--color-border)' }}>
-                <th style={{ textAlign: 'left', padding: '0.5rem' }}>Intent Dynamics</th>
-                <th style={{ textAlign: 'left', padding: '0.5rem' }}>N-S Term</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr style={{ borderBottom: '1px solid var(--color-border)' }}>
-                <td style={{ padding: '0.5rem' }}>I/I<sub>max</sub></td>
-                <td style={{ padding: '0.5rem' }}>Density</td>
-              </tr>
-              <tr style={{ borderBottom: '1px solid var(--color-border)' }}>
-                <td style={{ padding: '0.5rem' }}>Intent flux J/I</td>
-                <td style={{ padding: '0.5rem' }}>Velocity</td>
-              </tr>
-              <tr style={{ borderBottom: '1px solid var(--color-border)' }}>
-                <td style={{ padding: '0.5rem' }}>I<sub>max</sub> &minus; I</td>
-                <td style={{ padding: '0.5rem' }}>Pressure</td>
-              </tr>
-              <tr style={{ borderBottom: '1px solid var(--color-border)' }}>
-                <td style={{ padding: '0.5rem' }}>D&middot;R(I) = D&middot;[1&minus;(I/I<sub>max</sub>)<sup>n</sup>]</td>
-                <td style={{ padding: '0.5rem' }}>Viscosity</td>
-              </tr>
-              <tr style={{ borderBottom: '1px solid var(--color-border)' }}>
-                <td style={{ padding: '0.5rem' }}>External gradient sources</td>
-                <td style={{ padding: '0.5rem' }}>Body force</td>
-              </tr>
-              <tr>
-                <td style={{ padding: '0.5rem' }}>Intent conservation</td>
-                <td style={{ padding: '0.5rem' }}>Incompressibility (&nabla;&middot;v = 0)</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
+        <h2 id="navier-stokes" style={{ scrollMarginTop: '5rem' }}>The Navier-Stokes Claim, and Why It Failed</h2>
+        <ValidationBadge status="failed" label="the stated rule is diffusion, not fluid flow" />
         <p style={{ marginTop: '1rem' }}>
-          Same structure at every{' '}
-          <Link href="/mrh" style={{ color: 'var(--color-accent-blue)' }}>MRH</Link> scale.
-          The substrate is not just described by fluid dynamics &mdash; it is fluid dynamics, all the way up.
+          The whitepaper matched Intent to a fluid: I/I<sub>max</sub> as density, the flux divided by I as velocity,
+          I<sub>max</sub>&nbsp;&minus;&nbsp;I as pressure, D&middot;R(I) as viscosity. The project&apos;s own audit refuted the match
+          (archive sessions 617, 665 and 666). It fails in four places:
+        </p>
+        <ul>
+          <li><strong>No inertia.</strong> The flux is set by the local slope of I, so nothing keeps moving. With no momentum equation, what is left is nonlinear diffusion.</li>
+          <li><strong>No swirl.</strong> One number per cell cannot describe a vortex.</li>
+          <li><strong>The pressure has the wrong sign.</strong> It falls as density rises. A fluid like that clumps and carries no sound.</li>
+          <li><strong>Conservation is not incompressibility.</strong> Conserving Intent gives a continuity equation. &nabla;&middot;v&nbsp;=&nbsp;0 is a separate assumption, and it fails wherever density varies.</li>
+        </ul>
+        <p>
+          &ldquo;CFD-like&rdquo; above therefore describes the kind of model intended, a grid stepped forward in time. It does not mean
+          that fluid equations have been derived.
         </p>
 
         <hr style={{ margin: '2.5rem 0', borderColor: 'var(--color-border)' }} />

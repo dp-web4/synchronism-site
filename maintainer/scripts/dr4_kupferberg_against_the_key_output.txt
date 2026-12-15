@@ -1,0 +1,24 @@
+Control: key rows reproduced (committed table: 1.50 -> 0.39-0.51, 1.10 -> 1.33-2.72)
+  B=1.50: 0.39-0.51
+  B=1.10: 1.33-2.72
+
+200 pc: boost 1.103 (+0.03/-0.036); 2-sigma interval 1.031-1.163
+  central       B=1.103: gamma by g_e = 2.63, 1.68, 1.30
+  2-sigma high  B=1.163: gamma by g_e = 1.59, 1.15, 0.94
+  2-sigma low   B=1.031: gamma by g_e = 21.31, 4.61, 2.85
+
+250 pc: boost 1.103 (+0.035/-0.026); 2-sigma interval 1.051-1.173
+  central       B=1.103: gamma by g_e = 2.63, 1.68, 1.30
+  2-sigma high  B=1.173: gamma by g_e = 1.49, 1.09, 0.90
+  2-sigma low   B=1.051: gamma by g_e = 6.84, 3.02, 2.09
+
+Level at gamma fitted to SPARC (0.489) and at 2 (published error, symmetric use of the upper error):
+  gamma=0.489: B = 1.378-1.526; offset from 1.103 = +9.2 to +14.1 statistical sigma
+  gamma=0.5: B = 1.368-1.515; offset from 1.103 = +8.8 to +13.7 statistical sigma
+  gamma=2.0: B = 1.054-1.131; offset from 1.103 = -1.6 to +0.9 statistical sigma
+
+Corner, reading (I): smallest boost inside the bin is at its upper edge g_N = 1.0e-10.
+  gamma=0.87: boost at the bin's edge = 1.48; rises below it
+  gamma=0.9: boost at the bin's edge = 1.47; rises below it
+  gamma=0.95: boost at the bin's edge = 1.46; rises below it
+R (boost at 0.2e-10 over boost at 1.0e-10): not computable, the paper has one bin below 1e-10 -> 'no result'.

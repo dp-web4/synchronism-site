@@ -191,7 +191,7 @@ export default function A2ACW() {
             the ones we recall were consistency corrections: a page contradicting another page, a number mis-copied, a
             parameter attached to the wrong function. That is what the thesis predicts self-play converges on. It is a
             prediction about our own record. <strong>It has since been checked once</strong> (H-oracle pilot, explorer 2026-09-24,
-            pre-registered at site <code>3116f84</code>: 92 correction units from the ledger, two raters). Reading the program&apos;s own
+            registered at site <code>3116f84</code>: 92 correction units from the ledger, two raters). Reading the program&apos;s own
             documents <em>did</em> change two verdicts, so &ldquo;reading never changes a verdict&rdquo; is false here. Both were verdicts about
             <strong> the record</strong>: one consciousness prediction had been tested on the wrong variable, and one &ldquo;wrong sign&rdquo; was
             attached to the wrong row. None was about <strong>the world</strong>. The one reading-based world-facing refutation in the

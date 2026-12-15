@@ -189,7 +189,7 @@ export default function CriticalDensity() {
         <p>
           The symbol &#x03C1;<sub>crit</sub> names at least six different objects across the site and archive. They span
           more than ten orders of magnitude. All values are in M<sub>&#x2609;</sub>/pc&sup3;, at V = 200 km/s where V enters
-          (explorer finding 2026-10-24, arithmetic on knees the site already prints; not a pre-registered test):
+          (explorer finding 2026-10-24, arithmetic on knees the site already prints; not a registered test):
         </p>
         <div style={{ overflowX: 'auto' }}>
           <table style={{ width: '100%', fontSize: '0.85rem', borderCollapse: 'collapse' }}>

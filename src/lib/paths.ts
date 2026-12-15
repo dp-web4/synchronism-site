@@ -45,7 +45,7 @@ export const learningPaths: LearningPath[] = [
   },
   {
     name: 'Intermediate',
-    timeEstimate: '~1 hour',
+    timeEstimate: '~1 hour 40 min',
     desc: 'Undergrad science background. Equations with explanations, key results.',
     color: 'var(--color-accent-blue)',
     kind: 'difficulty',
@@ -72,14 +72,14 @@ export const learningPaths: LearningPath[] = [
       { title: 'Relation to MOND', href: '/mond-unification' },
       { title: 'Dark Energy & DESI', href: '/dark-energy' },
       { title: 'Superconductivity (η)', href: '/superconductivity' },
-      { title: 'Born Rule Derivation', href: '/born-rule' },
+      { title: 'Born Rule: An Equivalent Formulation', href: '/born-rule' },
       { title: 'Falsifiability', href: '/falsifiability' },
       { title: 'Test Roadmap (26 tests: 24 in the original registry + 2 added later)', href: '/test-catalog' },
     ],
   },
   {
     name: 'Physics Track',
-    timeEstimate: '~1 hour',
+    timeEstimate: '~1 hour 45 min',
     desc: 'Quantum → galaxies → predictions',
     color: '#38bdf8',
     kind: 'domain',
@@ -95,7 +95,7 @@ export const learningPaths: LearningPath[] = [
   },
   {
     name: 'Chemistry Track',
-    timeEstimate: '~45 min',
+    timeEstimate: '~25 min',
     desc: 'The γ ≈ 1 band → correlations → limitations',
     color: '#22c55e',
     kind: 'domain',
@@ -110,7 +110,7 @@ export const learningPaths: LearningPath[] = [
   },
   {
     name: 'Philosophy Track',
-    timeEstimate: '~45 min',
+    timeEstimate: '~30 min',
     desc: 'Consciousness → free will → identity',
     color: '#a78bfa',
     kind: 'domain',
@@ -126,7 +126,7 @@ export const learningPaths: LearningPath[] = [
   },
   {
     name: 'Methodology Track',
-    timeEstimate: '~45 min',
+    timeEstimate: '~50 min with step 6\'s summary box only; add about 2 hours for that page in full',
     desc: 'How the research was done → how we handle failure',
     color: '#f59e0b',
     kind: 'domain',
@@ -136,7 +136,7 @@ export const learningPaths: LearningPath[] = [
       { title: 'Autonomous Research', href: '/autonomous-research' },
       { title: 'How We Handle Failure', href: '/handling-failure' },
       { title: 'Falsifiability', href: '/falsifiability' },
-      { title: 'Honest Assessment', href: '/honest-assessment' },
+      { title: 'Honest Assessment', href: '/honest-assessment', anchor: 'if-you-read-nothing-else' },
     ],
   },
 ];

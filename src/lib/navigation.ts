@@ -194,9 +194,9 @@ export const navigationTree: NavigationTree = {
       related: ['/born-rule', '/quantum-predictions'],
     },
     {
-      title: 'Born Rule Derivation',
+      title: 'Born Rule: An Equivalent Formulation',
       href: '/born-rule',
-      desc: 'Quantum probabilities from coherence conservation',
+      desc: 'Restates the Born rule; assumes the answer in one step, so not a derivation',
       keywords: ['Born', 'rule', 'probability', 'derivation', 'conservation'],
       prerequisites: ['/coherence-function', '/measurement-without-observers'],
       related: ['/quantum-computing', '/entanglement-coherence'],

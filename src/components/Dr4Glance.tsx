@@ -14,9 +14,14 @@ export const DR4_RELEASE_DATE = '2 December 2026';
 export const DR4_STATUS = 'released 2 December 2026';
 /** What a release-day reader needs: did it happen, and does anything change here. */
 export const DR4_STATUS_PLAIN =
-  'The catalogue came out on 2 December 2026. It is a star catalogue, not a gravity result: nothing on this site changed because of it, and outside analyses of widely separated star pairs will likely take months.';
+  'The catalogue came out on 2 December 2026. One outside analysis of its widely separated star pairs is public (a manuscript and code by one author, not peer reviewed). It finds gravity close to Newton and excludes MOND\u2019s common forms. No status on this site moves on one unreviewed result.';
 
 export const DR4_LOG: { date: string; entry: string }[] = [
+  {
+    date: '2026-12-15',
+    entry:
+      'First public DR4 wide-binary analysis found: Kupferberg 2026 (Zenodo 10.5281/zenodo.24962685, code at github.com/connerkup/gaia-dr4-wide-binaries, first DR4 results committed 7 December). One author, not peer reviewed, AI-assisted code; the headline version was revised after unblinding, and the version locked beforehand is kept beside it. As reported: boost in g of 1.103 (+0.030/\u22120.036) below 10\u207b\u00b9\u2070 m/s\u00b2, with the high-acceleration control bin already at 1.035; MOND\u2019s simple function excluded at 12.9\u03c3 and 14.8\u03c3 (10.8\u03c3 and 12.7\u03c3 in the locked version); Newton 2.3\u03c3 and 3.0\u03c3 away, which the author attributes to systematics; MOND\u2019s sharper \u201cstandard\u201d function about 2\u03c3 away. Read against the key as committed (dated before the data, not adopted): the 2\u03c3 range 1.03\u20131.16 maps to \u03b3 \u2273 0.9, with no upper limit at the weakest Galactic field. The \u03b3 \u2248 \u00bd that galaxies select predicts 1.38\u20131.53. The corner\u2019s ratio R is \u201cno result\u201d: the paper has one bin below 10\u207b\u00b9\u2070. Separately from that rule, the corner predicts at least 1.46 everywhere in that bin. The key asks whether an injection test ran at the real-data configuration: the paper reports mocks of 15,000 pairs that recover Newton and simple MOND; nothing was re-run here. No status moves: every \u03b3 the key allows is already excluded by Cassini, and one unreviewed analysis does not settle the MOND question.',
+  },
   {
     date: '2026-12-02',
     entry:
@@ -48,7 +53,7 @@ export default function Dr4Glance() {
       <strong style={{ color: '#38bdf8' }}>Gaia DR4 at a glance</strong>{' '}
       <span style={{ color: 'var(--color-text-muted)', fontSize: '0.82rem' }}>(the four paragraphs below were written 1 December 2026, before the release, and are kept as written)</span>
       <p style={{ ...row, background: 'rgba(16,185,129,0.08)', border: '1px solid rgba(16,185,129,0.3)', borderRadius: '0.375rem', padding: '0.45rem 0.7rem' }}>
-        <strong>Status, 2 December 2026.</strong> {DR4_STATUS_PLAIN} What was checked, and when, is the first entry of the log at the bottom of this box.
+        <strong>Status, 15 December 2026.</strong> {DR4_STATUS_PLAIN} The numbers are in the first entry of the log at the bottom of this box.
       </p>
       <p style={row}>
         <strong>What is released.</strong> The European Space Agency&apos;s fourth Gaia star catalogue (66 months of

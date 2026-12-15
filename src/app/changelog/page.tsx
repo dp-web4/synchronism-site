@@ -35,7 +35,7 @@ export default function Changelog() {
           <li><a href="#from-gamma-regimes" style={{ color: 'var(--color-accent-blue)' }}>γ Regimes: Crossovers, Not Phase Transitions</a></li>
           <li><a href="#from-dark-energy" style={{ color: 'var(--color-accent-blue)' }}>Dark Energy &amp; DESI</a></li>
           <li><a href="#from-dark-matter" style={{ color: 'var(--color-accent-blue)' }}>Dark Matter Reframed</a></li>
-          <li><a href="#from-born-rule" style={{ color: 'var(--color-accent-blue)' }}>Born Rule Derivation</a></li>
+          <li><a href="#from-born-rule" style={{ color: 'var(--color-accent-blue)' }}>Born Rule: An Equivalent Formulation</a></li>
           <li><a href="#from-research-philosophy" style={{ color: 'var(--color-accent-blue)' }}>Research Philosophy</a></li>
           <li><a href="#from-test-catalog" style={{ color: 'var(--color-accent-blue)' }}>Test Roadmap</a></li>
           <li><a href="#from-interactive-tools" style={{ color: 'var(--color-accent-blue)' }}>Interactive Tools</a></li>
@@ -46,12 +46,16 @@ export default function Changelog() {
           <li><a href="#from-crossover-regime-visualizer" style={{ color: 'var(--color-accent-blue)' }}>Crossover Regime Visualizer</a></li>
           <li><a href="#from-equation-walkthrough" style={{ color: 'var(--color-accent-blue)' }}>Equation Anatomy</a></li>
           <li><a href="#from-galaxy-plotter" style={{ color: 'var(--color-accent-blue)' }}>Galaxy Curve Plotter</a></li>
-          <li><a href="#from-gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>\u03B3 Calculator</a></li>
+          <li><a href="#from-gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>γ Calculator</a></li>
           <li><a href="#from-measurement-without-observers" style={{ color: 'var(--color-accent-blue)' }}>Measurement Without Observers</a></li>
           <li><a href="#from-what-synchronism-is-not" style={{ color: 'var(--color-accent-blue)' }}>What Synchronism Is Not</a></li>
           <li><a href="#from-wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>Wide Binaries</a></li>
           <li><a href="#from-glossary" style={{ color: 'var(--color-accent-blue)' }}>Glossary</a></li>
           <li><a href="#from-coherence-function" style={{ color: 'var(--color-accent-blue)' }}>The Coherence Function</a></li>
+          <li><a href="#from-fundamentals" style={{ color: 'var(--color-accent-blue)' }}>Fundamentals</a></li>
+          <li><a href="#from-scale-invariance" style={{ color: 'var(--color-accent-blue)' }}>Scale Invariance</a></li>
+          <li><a href="#from-gamma-parameter" style={{ color: 'var(--color-accent-blue)' }}>The γ Parameter</a></li>
+          <li><a href="#from-consciousness-threshold" style={{ color: 'var(--color-accent-blue)' }}>Consciousness Threshold</a></li>
         </ul>
         <section id="from-home" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/" style={{ color: 'inherit' }}>Home (landing page)</Link></h2>
@@ -1495,7 +1499,7 @@ export default function Changelog() {
           </div>
         </section>
         <section id="from-born-rule" style={{ scrollMarginTop: '5rem' }}>
-          <h2><Link href="/born-rule" style={{ color: 'inherit' }}>Born Rule Derivation</Link></h2>
+          <h2><Link href="/born-rule" style={{ color: 'inherit' }}>Born Rule: An Equivalent Formulation</Link></h2>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/born-rule" style={{ color: 'var(--color-accent-blue)' }}>/born-rule</Link></p>
             <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', marginBottom: '1.5rem' }}>
@@ -1783,7 +1787,7 @@ export default function Changelog() {
           </div>
         </section>
         <section id="from-gamma-calculator" style={{ scrollMarginTop: '5rem' }}>
-          <h2><Link href="/gamma-calculator" style={{ color: 'inherit' }}>\u03B3 Calculator</Link></h2>
+          <h2><Link href="/gamma-calculator" style={{ color: 'inherit' }}>γ Calculator</Link></h2>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>/gamma-calculator</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.5rem' }}>
@@ -1910,6 +1914,13 @@ export default function Changelog() {
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
   <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
   Removed 2026-11-16: until then the Saad &amp; Ting box described an in-house reproduction of their public code that the authors have not seen; a simulated-visitor researcher pass (AI) judged that any such claim on a public page, ahead of contacting them, takes a side in a live dispute. Until 2026-11-10 the page listed Boufourou 2026 as a DR3 result and among the analyses that lean Newtonian.
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/wide-binaries#dr4" style={{ color: 'var(--color-accent-blue)' }}>/wide-binaries#dr4</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
+  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  Until 2026-12-15 several pages said no wide-binary analysis of Gaia DR4 existed. One had been public since 7 December (Kupferberg 2026). Also on 2026-12-15, &ldquo;pre-registered&rdquo; became &ldquo;registered&rdquo; site-wide for runs on data that already existed, to match the Test Roadmap and Glossary definitions.
 </details>
           </div>
         </section>
@@ -2065,6 +2076,53 @@ export default function Changelog() {
     <li>Until 2026-11-05 the degeneracy sentence called &#x03B3;(2&#x03B3;&minus;1) the degeneracy-breaking term.</li>
     <li>Until 2026-12-11 the effective-N passage gave the rescaled +2843 as +168; the measured value is +164 (&Delta;BIC &times; N<sub>eff</sub>/N, N<sub>eff</sub> &asymp; 140; maintainer/scripts/dbic2843_galaxy_level_output.txt, P4).</li>
   </ul>
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/coherence-function" style={{ color: 'var(--color-accent-blue)' }}>/coherence-function</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
+  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  Corrected 2026-12-15 (arithmetic checked). (1) The Hill exponent n and 2&#x03B3; were called &ldquo;the same quantity&rdquo;; they coincide only at 1. (2) The three &ldquo;refuted&rdquo; forms were rescaled to +1.4, +2.8 and +3.4 by dividing the whole &Delta;BIC, penalty included; scaling only the fit part gives about +6, +7 and +8. The verdict (not refuted) is unchanged. (3) &ldquo;Why log?&rdquo; said the log maps 38 orders of magnitude into something tanh can differentiate between; the rise covers one to two. (4) The bounded output was called an &ldquo;information-theoretically necessary compression&rdquo;; no theorem was given. (5) Crystal lattices were an example of C &rarr; 1, against the &#x03B3; rule on the next page.
+</details>
+          </div>
+        </section>
+        <section id="from-fundamentals" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/fundamentals" style={{ color: 'inherit' }}>Fundamentals</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/fundamentals" style={{ color: 'var(--color-accent-blue)' }}>/fundamentals</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
+  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  Until 2026-12-15 this page said the substrate &ldquo;is not just described by fluid dynamics &mdash; it is fluid dynamics, all the way up&rdquo;, that saturation gives &ldquo;Navier-Stokes directly &mdash; not by analogy, but by construction&rdquo;, that &ldquo;no preferred spatial direction is introduced by the update rule&rdquo;, and that &ldquo;the ontology is untested, not refuted&rdquo;. The research ledger had listed the Navier-Stokes claim as refuted, and FUNDAMENTALS.md had carried the correction since 2026-11-13; this page was never updated. It listed the mapping I/I<sub>max</sub> = density, J/I = velocity, I<sub>max</sub> &minus; I = pressure, D&middot;R(I) = viscosity, Intent conservation = incompressibility.
+</details>
+          </div>
+        </section>
+        <section id="from-scale-invariance" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/scale-invariance" style={{ color: 'inherit' }}>Scale Invariance</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/scale-invariance" style={{ color: 'var(--color-accent-blue)' }}>/scale-invariance</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
+  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  Until 2026-12-15 this page said &ldquo;This is not an analogy&rdquo; and &ldquo;The Intent transfer equation in continuum form IS the incompressible Navier-Stokes equation&rdquo;, with a six-row table naming a density, a pressure and a viscosity for Planck, quantum, classical, neural, social and cosmic scales, and called a match between C &asymp; 0.70 and a critical Reynolds number &ldquo;a testable prediction&rdquo;. All of it rested on the refuted Navier-Stokes claim.
+</details>
+          </div>
+        </section>
+        <section id="from-gamma-parameter" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/gamma-parameter" style={{ color: 'inherit' }}>The γ Parameter</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/gamma-parameter" style={{ color: 'var(--color-accent-blue)' }}>/gamma-parameter</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
+  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  Removed 2026-12-15: a section &ldquo;Structural Interpretation: MRH Coupling Density&rdquo; gave &#x03B3; &prop; &#x03BB;&middot;K/D, so stronger coupling raised &#x03B3;, and said this &ldquo;naturally explains why emergence thresholds differ across scales&rdquo;. The page&apos;s own law, &#x03B3; = 2/&radic;N<sub>corr</sub>, has the opposite sign. Neither was tested against the other.
+</details>
+          </div>
+        </section>
+        <section id="from-consciousness-threshold" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/consciousness-threshold" style={{ color: 'inherit' }}>Consciousness Threshold</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/consciousness-threshold" style={{ color: 'var(--color-accent-blue)' }}>/consciousness-threshold</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
+  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  Until 2026-12-15 this page listed eight approaches (0.48&ndash;0.52) that did not match the seven on the Consciousness Demo in name or value. It now lists the demo&apos;s seven. A text search of the research archive found neither list. Its section on critical Reynolds numbers was withdrawn with the Navier-Stokes claim.
 </details>
           </div>
         </section>

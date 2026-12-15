@@ -745,7 +745,7 @@ export const terms: Record<string, TermDefinition> = {
     term: 'CFD',
     fullName: 'Computational Fluid Dynamics',
     brief: 'Numerical simulation of fluid flow using discretized equations of motion on a grid — the structural analogy for Synchronism\'s substrate model.',
-    explanation: 'Computational fluid dynamics solves the Navier-Stokes equations on a discrete grid (finite-element, finite-volume, or lattice methods). SPINE.md describes Synchronism as a "CFD-like model": reality is a Planck-scale discrete grid where a field (Intent) flows, with saturation resistance forming walls that stabilize patterns. The analogy emphasizes that Synchronism models dynamics (flowing, saturating) on a grid, not objects in a container. Like CFD, stability emerges from the interplay of flow and boundary conditions — not from properties of the objects themselves.',
+    explanation: 'Computational fluid dynamics solves the Navier-Stokes equations on a discrete grid (finite-element, finite-volume, or lattice methods). SPINE.md describes Synchronism as a "CFD-like model": reality is a Planck-scale discrete grid where a field (Intent) flows, with saturation resistance forming walls that stabilize patterns. The analogy covers the kind of model (a grid stepped forward in time), not the equations: the claim that the stated rule yields Navier-Stokes was refuted by the project\'s own audit. That rule is diffusion, with no inertia, and it does not hold patterns together.',
     learnMore: '/core-idea',
   },
   'intent': {

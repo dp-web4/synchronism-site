@@ -80,7 +80,7 @@ export default function PredictionTracker() {
         </p>
 
         {/* Summary cards */}
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(5, 1fr)', gap: '0.75rem', marginBottom: '1.5rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(7rem, 1fr))', gap: '0.75rem', marginBottom: '1.5rem' }}>
           {(['untested', 'failed', 'reparametrization', 'speculative', 'audited-negative'] as const).map(s => (
             <button
               key={s}

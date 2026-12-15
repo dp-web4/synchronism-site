@@ -142,7 +142,7 @@ export default function CoreIdea() {
           <a href="#density-fit" style={{ color: 'var(--color-accent-blue)' }}>Details below &darr;</a>
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '1rem', marginTop: '1.5rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(13rem, 1fr))', gap: '1rem', marginTop: '1.5rem' }}>
           <div className="card" style={{ textAlign: 'center' }}>
             <div style={{ fontSize: '1.5rem', color: 'var(--color-accent-violet)', fontFamily: 'serif', fontStyle: 'italic' }}>&#x03C1;</div>
             <div style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem' }}>

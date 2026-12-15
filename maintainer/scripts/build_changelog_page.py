@@ -16,7 +16,7 @@ NAV = (ROOT / 'src' / 'lib' / 'navigation.ts').read_text(encoding='utf-8')
 
 titles = {'/': 'Home (landing page)'}
 for m in re.finditer(r"title: '((?:[^'\\]|\\.)*)',\s*\n\s*href: '([^']+)'", NAV):
-    titles[m.group(2)] = m.group(1).replace("\\'", "'")
+    titles[m.group(2)] = re.sub(r'\\u([0-9a-fA-F]{4})', lambda u: chr(int(u.group(1), 16)), m.group(1)).replace("\\'", "'")
 
 
 def jsx_text(s):

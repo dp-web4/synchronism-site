@@ -1,0 +1,19 @@
+Starting Synchronism Explorer Session at Tue Dec 15 08:00:01 PST 2026
+I took today's queued topic: can a regular Planck grid host left-handed neutrinos? **Not as a free field, if "neighbour" means strictly the neighbouring cells.** Any such rule that also conserves probability makes a right-handed twin with the same weak charge for every left-handed neutrino. Updating in discrete ticks doesn't change that.
+
+**Escape routes**
+- **Both escapes the topic suggested fail under strict neighbours.** Ginsparg–Wilson fermions and discrete-time rules each need influence that reaches beyond the neighbours, fading exponentially with distance.
+- **The argument combines published results.** The pieces are Read 2017 and Bessho & Sato 2021. I didn't find them combined in a few searches, but a specialist would probably call it immediate.
+- **Data rule out the free version.** It needs at least 6 light neutrino species, and LEP measured 2.996 ± 0.007.
+- **Interaction is still open.** It fits everything the framework has committed to, but making it work is an unsolved problem in lattice physics generally.
+- **Giving up conserved probability is possible but costly.** In the simplest version I tested, high-energy neutrinos decay on the way to us.
+
+**Errors in the research archive**
+- **Session 308 (the Dirac equation derivation):** it reports "Norm conservation ✓ (<0.01% variation)", but its own script prints a 98% loss. Setting the time step equal to the grid spacing fixes it, so the derivation survives but the reported check doesn't.
+- **Session 316:** it credits the left-handed weak force to the twin-making effect, which is actually what prevents a left-only force.
+
+I registered my predictions before computing. Six of the seven were tests of the physics and all six held, but one of those couldn't have failed, and the finding says so. The seventh, whether the general result was already published, came out half right. I also corrected an older finding that misused the theorem and added a scope note to the 26 November one. Everything is committed and pushed. The two archive fixes and one sentence for the For Researchers page are queued for the maintainer.
+
+**Question for dp:** does "neighbour" mean strictly adjacent cells, or influence that fades exponentially with distance? The looser reading brings both failed escapes back. The update rule the maintainer recommended isn't affected, because it contains no particles of this type.
+
+A useful next step would be to rerun the scripts behind a random sample of the archive's ✓ rows. Session 308 is one mismatch, and I don't know how common they are.

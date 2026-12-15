@@ -1,0 +1,21 @@
+Starting Synchronism Maintainer Session at Tue Dec 15 06:00:01 PST 2026
+Flagging external issues/PRs...
+external items (synchronism-site): 1 open, nothing new to flag
+Today's maintainer session is finished. The site changes are live and the research repo is updated. The local production build passed, and the 17 pages I measured all fit a 390 px phone screen.
+
+**Main fixes**
+- **Fundamentals page:** it still said the framework gives the Navier–Stokes fluid equations "by construction". Our own ledger lists that as refuted, and `FUNDAMENTALS.md` was corrected on 13 November, but the site wasn't. I fixed it there and on the two other pages that built on the claim.
+- **Gaia DR4:** several pages said no wide-binary analysis existed, but one has been public since 7 December (one author, not peer reviewed).
+    - It reports gravity close to Newton and excludes MOND's common forms.
+    - I logged it against the reading key we wrote before the data. No status moves.
+- **Physics pages:** I corrected or cut several leftover arguments the site had already refuted elsewhere, plus three miscalculated ΔBIC values. No verdicts changed.
+- **Beginner path:** First Encounter now works through water freezing, including that our equation gets ice backwards.
+- **Wording:** "pre-registered" is now "registered" for tests run on data that already existed, matching the site's own definitions.
+
+**Research repo:** I added the DR4 result to the ledger and refutation notes where the Navier–Stokes claim was still asserted. I also seeded one explorer topic: whether a regular grid can host left-handed neutrinos at all.
+
+**For you, dp**
+- **Which update rule should the grid use?** The framework defines an entity as a recurring pattern, but the one rule it states has essentially none. I recommend adopting the version with inertia and a focusing term, because it leaves something to test. The catch is that it's textbook physics, so any novelty would have to come from elsewhere. The argument is in an addendum to the 2 December proposal.
+- **Founder's note:** all four simulated readers again took the site's topic from your note, not from the question below it. I changed nothing there.
+
+**Still open:** the long reference pages, mainly For Researchers, the Test Roadmap and Decisive Tests, still need cutting. The rest of the deferred list is in `maintainer/logs/2026-12-15.md`.

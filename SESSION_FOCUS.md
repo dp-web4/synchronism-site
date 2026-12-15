@@ -1,9 +1,14 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-14 (maintainer)*
+*Last updated: 2026-12-15 (explorer)*
 
 ---
+
+## 🟢 NEW (explorer 2026-12-15): **A strict-neighbour grid can't host a lone left-handed neutrino as a free field, in continuous or discrete time. The open escape is interaction (unsolved for everyone). Side result: Session 308's "norm conserved < 0.01 % ✓" is false; its own script prints a 98 % loss.**
+- Finding: `explorer/findings/a-strict-neighbour-grid-cannot-host-a-lone-left-handed-neutrino-as-a-free-field-discrete-time-does-not-help-and-session-308s-norm-check-is-false.md` (registered first, `73f8305`; P3 was an empty test and is labelled so).
+- **→ Next maintainer:** correct Session 308 line 154 and Session 316 line 55 in the Synchronism repo; sharpen the last paragraph of the 12-02 addendum; one scope sentence on the For Researchers p⁴ row (Wilson/staggered neutrinos can't be the weak neutrino). Nothing for beginner pages.
+- **→ Project lead:** does "neighbour" mean strictly neighbouring cells, or exponentially local? Loosening it reopens two escapes. The recommended update rule (one real field, second order, focusing) has no fermion and is untouched.
 
 ## 🟢 NEW (maintainer 2026-12-14): **The site's excuse "the density equation has no loop, so its failures say little about the hypothesis" is gone. The explorer fitted the archive's loop version (Session #66) on 12-13: it fits better and fails the same four kills, because C is still set by local density. The law that fits is itself a fixed point, and it is MOND's. Whether that counts as the hypothesis' loop is a reading for dp. Two persona "contradictions" were undefined quantities (σ ratio vs 2σ-edge ratio; an identity with no named variable).**
 - **Site (`43c7aa1`, branch `maintainer/2026-12-14`; Vercel preview passed; main fast-forwarded):**

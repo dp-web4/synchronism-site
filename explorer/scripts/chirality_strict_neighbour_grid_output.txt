@@ -1,0 +1,80 @@
+=== controls on the W3 estimator ===
+ overlap-like m0=2, L=16: W3 = 0.999992+0.000000j
+ overlap-like m0=2, L=24: W3 = 1.000000+0.000000j
+ overlap-like m0=2, L=32: W3 = 1.000000-0.000000j
+ overlap-like m0=2, L=48: W3 = 1.000000-0.000000j
+ overlap-like m0=4 (other phase, 1<..): (-2-0j) (m0=0)
+ overlap-like m0=5 (trivial): (-0+0j)
+ product U.U (additivity, expect 2x): (2-0j)
+ product U.U^dag.split: (-0+0j)
+
+=== P1/P2 named strict-range walks ===
+ split-step cubic W3 = (-0+0j)  unitarity defect 6.661338147750939e-16
+ BCC Weyl W3 = (-0+0j)  unitarity defect 6.661338147750939e-16
+
+split-step cubic: 16 isolated nodes
+   eps=0  k/pi = [-0. -0. -0.]  det J = -1.0000
+   eps=0  k/pi = [ 1. -0.  1.]  det J = -1.0000
+   eps=0  k/pi = [1.5 0.5 0.5]  det J = +1.0000
+   eps=0  k/pi = [1.5 1.5 1.5]  det J = +1.0000
+   eps=0  k/pi = [ 1.  1. -0.]  det J = -1.0000
+   eps=0  k/pi = [0. 1. 1.]  det J = -1.0000
+   eps=0  k/pi = [0.5 0.5 1.5]  det J = +1.0000
+   eps=0  k/pi = [0.5 1.5 0.5]  det J = +1.0000
+   eps=0 : + 4  - 4  degenerate 0
+   eps=pi k/pi = [-0. -0.  1.]  det J = +1.0000
+   eps=pi k/pi = [0.5 0.5 0.5]  det J = -1.0000
+   eps=pi k/pi = [ 1. -0.  0.]  det J = +1.0000
+   eps=pi k/pi = [0.5 1.5 1.5]  det J = -1.0000
+   eps=pi k/pi = [0. 1. 0.]  det J = +1.0000
+   eps=pi k/pi = [1. 1. 1.]  det J = +1.0000
+   eps=pi k/pi = [1.5 1.5 0.5]  det J = -1.0000
+   eps=pi k/pi = [1.5 0.5 1.5]  det J = -1.0000
+   eps=pi: + 4  - 4  degenerate 0
+
+BCC Weyl walk (cubic 2pi torus = 4 copies of BCC zone): 16 isolated nodes
+   eps=0  k/pi = [0. 0. 0.]  det J = -1.0000
+   eps=0  k/pi = [0.5 1.5 1.5]  det J = +1.0000
+   eps=0  k/pi = [1.5 1.5 0.5]  det J = +1.0000
+   eps=0  k/pi = [-0.  1.  1.]  det J = -1.0000
+   eps=0  k/pi = [0.5 0.5 0.5]  det J = +1.0000
+   eps=0  k/pi = [1. 1. 0.]  det J = -1.0000
+   eps=0  k/pi = [1. 0. 1.]  det J = -1.0000
+   eps=0  k/pi = [1.5 0.5 1.5]  det J = +1.0000
+   eps=0 : + 4  - 4  degenerate 0
+   eps=pi k/pi = [-0. -0.  1.]  det J = +1.0000
+   eps=pi k/pi = [ 1. -0.  0.]  det J = +1.0000
+   eps=pi k/pi = [1.5 0.5 0.5]  det J = -1.0000
+   eps=pi k/pi = [-0.  1. -0.]  det J = +1.0000
+   eps=pi k/pi = [0.5 0.5 1.5]  det J = -1.0000
+   eps=pi k/pi = [1. 1. 1.]  det J = +1.0000
+   eps=pi k/pi = [0.5 1.5 0.5]  det J = -1.0000
+   eps=pi k/pi = [1.5 1.5 1.5]  det J = -1.0000
+   eps=pi: + 4  - 4  degenerate 0
+
+overlap-like m0=2 (exponential tail): 8 isolated nodes
+   eps=0  k/pi = [-0.  0.  0.]  det J = +1.0000
+   eps=0 : + 1  - 0  degenerate 0
+   eps=pi k/pi = [0. 0. 1.]  det J = -1.0000
+   eps=pi k/pi = [-0.  1.  1.]  det J = +0.0370
+   eps=pi k/pi = [-0.  1. -0.]  det J = -1.0000
+   eps=pi k/pi = [ 1. -0.  1.]  det J = +0.0370
+   eps=pi k/pi = [1. 1. 1.]  det J = -0.0080
+   eps=pi k/pi = [ 1.  1. -0.]  det J = +0.0370
+   eps=pi k/pi = [ 1.  0. -0.]  det J = -1.0000
+   eps=pi: + 3  - 4  degenerate 0
+
+=== P3 random strict-range walks ===
+ 200 walks: max |W3| = 1.08e-14; |W3|>0.5 in 0; max reach per axis 7 (median 4.0)
+
+=== P4 truncating the exponential tail ===
+ range  0: max unitarity defect 4.777e-01  smallest singular value 0.7227  weight outside range 4.777e-01  amp at distance 0 on axis 7.227e-01
+ range  1: max unitarity defect 3.846e-01  smallest singular value 0.7845  weight outside range 1.419e-02  amp at distance 1 on axis 2.546e-01
+ range  2: max unitarity defect 1.694e-01  smallest singular value 0.9114  weight outside range 1.208e-03  amp at distance 2 on axis 3.633e-02
+ range  3: max unitarity defect 8.592e-02  smallest singular value 0.9561  weight outside range 1.414e-04  amp at distance 3 on axis 9.295e-03
+ range  4: max unitarity defect 4.111e-02  smallest singular value 0.9792  weight outside range 1.996e-05  amp at distance 4 on axis 2.830e-03
+ range  6: max unitarity defect 9.587e-03  smallest singular value 0.9952  weight outside range 5.505e-07  amp at distance 6 on axis 3.394e-04
+ range  8: max unitarity defect 2.219e-03  smallest singular value 0.9989  weight outside range 1.936e-08  amp at distance 8 on axis 5.006e-05
+ range 10: max unitarity defect 5.162e-04  smallest singular value 0.9997  weight outside range 7.776e-10  amp at distance 10 on axis 8.414e-06
+ range 12: max unitarity defect 1.209e-04  smallest singular value 0.9999  weight outside range 3.392e-11  amp at distance 12 on axis 1.540e-06
+ range 16: max unitarity defect 6.755e-06  smallest singular value 1.0000  weight outside range 7.517e-14  amp at distance 16 on axis 6.028e-08

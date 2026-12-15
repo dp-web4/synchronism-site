@@ -1,0 +1,18 @@
+Excerpt of the archive's own simulations/session308_dirac_from_intent.py, run unmodified except the figure path, 2026-12-15
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+Demonstrating the problem with naive relativistic extension:
+------------------------------------------------------------
+Klein-Gordon: initial norm = 1.0000, after 500 steps = 0.7565
+  → Norm NOT conserved! Probability interpretation fails.
+  → Need first-order equation for probability conservation.
+...
+
+Dirac Spinor Evolution:
+------------------------------------------------------------
+Grid points: 256
+Initial norm: 1.000000
+Initial |ψ_R|²/|ψ_L|² ratio: 1.9250
+After 2000 steps: norm = 0.016718
+Norm variation: 126.7756%
+

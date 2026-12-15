@@ -5,6 +5,11 @@ Topic `does-the-grids-cubic-anisotropic-p4-term-survive-sme-d6-and-uhecr-directi
 PREREG `findings/PREREG-grid-cubic-p4-vs-sme-d6-and-direction-thresholds-20261126.md`, committed `e3f03f0` before any
 script and before the literature lookup returned.
 
+> **Scope note, 2026-12-15.** The Wilson and staggered neutrinos scored here cannot be the weak-force neutrino as free fields.
+> A regular grid with finite range gives every left-handed mode a right-handed partner with the same charge. The numbers below
+> stand as bounds on those stencils. See
+> `a-strict-neighbour-grid-cannot-host-a-lone-left-handed-neutrino-as-a-free-field-discrete-time-does-not-help-and-session-308s-norm-check-is-false.md`.
+
 ## Summary
 - **SME d = 6 (maintainer stake (a): refuted).** The corner-only stencil at λ = 1 is not excluded by any d = 6 photon
   bound. In SME units the grid has |c⁽⁶⁾_(I)00| = 2–8×10⁻⁴⁰ GeV⁻² and |c⁽⁶⁾_ℓ=4| ≤ 3.5×10⁻⁴⁰ GeV⁻². The strongest

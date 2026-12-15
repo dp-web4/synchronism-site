@@ -1,0 +1,35 @@
+A. Session 308 stepper (first-order upwind), archive parameters N=256 L=20 dt=0.005 m=1 k0=3, 2000 steps
+   Courant dt/dx = 0.0640;  norm after 2000 steps = 0.0167 (start 1);  std/mean of sampled norms = 126.78 %
+   dt = dx, m = 0: norm after 2000 steps = 1.0000000000 (pure shift)
+   |u| per step at k dx = 0.234: 0.9984
+   |u| per step at k dx = 1.571: 0.9382
+   |u| per step at k dx = 3.142: 0.8720
+
+B. non-unitary 6-neighbour rule
+   r = lam^2 = 0.200: max|U| on grid 1.000000; |U| at (pi,0,0),(pi,pi,0),(pi,pi,pi) = [0.6 0.2 0.2]
+   r = lam^2 = 0.250: max|U| on grid 1.000000; |U| at (pi,0,0),(pi,pi,0),(pi,pi,pi) = [0.5 0.  0.5]
+   r = lam^2 = 0.300: max|U| on grid 1.000000; |U| at (pi,0,0),(pi,pi,0),(pi,pi,pi) = [0.4 0.2 0.8]
+   r = lam^2 = 0.333: max|U| on grid 1.000000; |U| at (pi,0,0),(pi,pi,0),(pi,pi,pi) = [0.333 0.333 1.   ]
+   r = lam^2 = 0.350: max|U| on grid 1.100000; |U| at (pi,0,0),(pi,pi,0),(pi,pi,pi) = [0.3 0.4 1.1]
+   r=0.25, lam^2=0.20 (not tuned): decay per tick (r-lam^2)k^2/2 -> max|U| 1.000000
+   tuned case (lam^2 = r): |U| = 1 - D k^4, D = (r*Sum n^4 - r^2)/8 ; check: 0.023427737918524368 0.0234375
+   IceCube Glashow 6.05 PeV, 10 kpc   r=0.25: -ln P(survive) median 4.39e+04, min over directions 1.2e+04, fraction of directions with >5: 1.0000; untuned k^2 (r-lam^2=0.05): 5.2e+29
+   IceCube Glashow 6.05 PeV, 10 kpc   r=0.33: -ln P(survive) median 3.69e+04, min over directions 0.584, fraction of directions with >5: 1.0000; untuned k^2 (r-lam^2=0.05): 5.2e+29
+   IceCube 100 TeV, 10 kpc            r=0.25: -ln P(survive) median 0.00328, min over directions 0.000895, fraction of directions with >5: 0.0000; untuned k^2 (r-lam^2=0.05): 1.4e+26
+   IceCube 100 TeV, 10 kpc            r=0.33: -ln P(survive) median 0.00275, min over directions 4.36e-08, fraction of directions with >5: 0.0000; untuned k^2 (r-lam^2=0.05): 1.4e+26
+   IceCube 100 TeV, 1 Gpc             r=0.25: -ln P(survive) median 328, min over directions 89.5, fraction of directions with >5: 1.0000; untuned k^2 (r-lam^2=0.05): 1.4e+31
+   IceCube 100 TeV, 1 Gpc             r=0.33: -ln P(survive) median 275, min over directions 0.00436, fraction of directions with >5: 0.9939; untuned k^2 (r-lam^2=0.05): 1.4e+31
+   SN1987A 10 MeV, 51.4 kpc           r=0.25: -ln P(survive) median 1.69e-30, min over directions 4.6e-31, fraction of directions with >5: 0.0000; untuned k^2 (r-lam^2=0.05): 7.4e+12
+   SN1987A 10 MeV, 51.4 kpc           r=0.33: -ln P(survive) median 1.42e-30, min over directions 2.24e-35, fraction of directions with >5: 0.0000; untuned k^2 (r-lam^2=0.05): 7.4e+12
+
+C. dispersion of the exponential-tail single-Weyl map, m0 = 2
+   direction (1, 0, 0): eta = -0.00000   formula (1 - Sum n^4)/3 = 0.00000
+   direction (1, 1, 0): eta = 0.16665   formula (1 - Sum n^4)/3 = 0.16667
+   direction (1, 1, 1): eta = 0.22220   formula (1 - Sum n^4)/3 = 0.22222
+   Wilson r=1 (control, 11-26 value 0.529): fraction of directions with eta > 0.060 = 0.529
+   exponential-tail map m0=2: fraction of directions with eta > 0.060 = 0.847
+
+D. Z width: strict free rule needs N_nu(light, weakly charged) >= 6
+   LEP 2006: 2.984 +- 0.0082 -> (6 - N)/sigma = 368
+   Janot & Jadach 2020: 2.9963 +- 0.0074 -> (6 - N)/sigma = 406
+Session 308 stepper with dt = dx, m = 1, 2000 steps: norm = 1.000000000000

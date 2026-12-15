@@ -58,7 +58,8 @@ The Fractal Coherence Bridge (0/7) isn't just poor accuracy — it's zero predic
 ### Category 4: Structural Gaps (Foundational Incompleteness)
 
 **Examples:**
-- Lorentz invariance: Nielsen-Ninomiya theorem means discrete lattice updates cannot produce continuous Lorentz symmetry
+- Lorentz invariance: a regular grid singles out directions and a rest frame, so continuous Lorentz symmetry is not exact on it and has to be shown to emerge
+- Handedness: the Nielsen-Ninomiya theorem says a local, regular grid with a free field and an exact charge has equal numbers of left- and right-handed particles. *[Corrected 2026-12-15: this list used to cite that theorem for Lorentz symmetry, which is not what it says.]*
 - Born rule circularity: Derivation assumes what it claims to prove (acknowledged)
 - |S| ≈ 2.39 calculation error: E(a,b) = −cos(a−b) gives 2√2, not 2.39 (see companion finding)
 - R(I) correction at 10⁻⁸⁰: "Intent" field's physical effect is negligible to the point of unfalsifiability

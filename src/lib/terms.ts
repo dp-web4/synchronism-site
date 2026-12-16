@@ -627,14 +627,14 @@ export const terms: Record<string, TermDefinition> = {
     term: 'BCS',
     fullName: 'Bardeen-Cooper-Schrieffer (Superconductivity)',
     brief: 'The standard theory of conventional superconductivity: electrons form Cooper pairs and condense into a macroscopic quantum state.',
-    explanation: 'BCS theory (Bardeen, Cooper, Schrieffer 1957) explains how phonon-mediated attraction causes electrons to form bound pairs (Cooper pairs) below a critical temperature T_c. Above T_c, electrons behave independently (low coherence). Below T_c, they condense into a macroscopic quantum state with high coherence. In Synchronism\'s \u03b3 Calculator, BCS superconductors are placed in the "Collective" regime with N_corr \u2248 10\u2077 (pairs per coherence volume) \u2014 but this is a back-fit, not a forward prediction from BCS theory itself.',
+    explanation: 'BCS theory (Bardeen, Cooper, Schrieffer 1957) explains how phonon-mediated attraction causes electrons to form bound pairs (Cooper pairs) below a critical temperature T_c. Below T_c the pairs condense into one shared quantum state. The framework\'s formula gets this backwards: it is given a large N_corr by hand (about 10\u2077 pairs per coherence volume), so \u03b3 is tiny and C comes out near 0, as if the electrons acted independently. See the \u03b3 Calculator.',
     learnMore: '/gamma-calculator',
   },
   'BEC': {
     term: 'BEC',
     fullName: 'Bose-Einstein Condensate',
     brief: 'A state of matter where bosons occupy the same quantum ground state below a critical temperature, forming a macroscopic quantum object.',
-    explanation: 'A Bose-Einstein Condensate (BEC) forms when bosons (integer-spin particles: photons, He-4 atoms, Cooper pairs) are cooled below a critical temperature T_c. Unlike fermions, bosons can occupy the same quantum state, allowing a macroscopic fraction to condense into the ground state. BEC is highly coherent \u2014 N_corr is the entire condensate (10\u2076\u201310\u2079 atoms). In Synchronism\'s \u03b3 Calculator, BEC is placed in the "Collective" regime, which is correct (high N_corr, classical in Synchronism\'s non-standard usage). Note: Synchronism uses "Classical" to mean high-coherence collective behavior \u2014 the opposite of the standard physics usage.',
+    explanation: 'A Bose-Einstein Condensate (BEC) forms when bosons (integer-spin particles: photons, He-4 atoms, Cooper pairs) are cooled below a critical temperature T_c. Unlike fermions, bosons can occupy the same quantum state, allowing a macroscopic fraction to condense into the ground state. It is one of the most collective states known. The framework\'s formula gets this backwards: a large N_corr gives a tiny \u03b3 and so a C near 0, as if the atoms acted independently. See the \u03b3 Calculator.',
     learnMore: '/gamma-calculator',
   },
   'keyed': {
@@ -983,7 +983,7 @@ export const terms: Record<string, TermDefinition> = {
     fullName: 'Lunar laser ranging (LLR)',
     brief: 'Timing laser pulses to reflectors on the Moon to millimetre precision; among other things it bounds any drift of Newton\u2019s G over time.',
     explanation: 'Laser pulses fired at retroreflectors left on the Moon return with their round-trip time measured to picoseconds, which tracks the Earth\u2013Moon distance to millimetres over five decades. One by-product is a bound on how fast G could be changing: Hofmann & M\u00fcller 2018 give \u0120/G = (7.1 \u00b1 7.6)\u00d710\u207b\u00b9\u2074 per year; the later edition, Biskupek, M\u00fcller & Torre 2021, gives (\u22125.0 \u00b1 9.6)\u00d710\u207b\u00b9\u2075, about 9\u00d7 tighter (most site numbers still use 2018, so their margins are conservative). On this site it matters because a gravity law keyed on the local density would make G drift as the Sun moves through the Galaxy, even though the boost itself cancels in any same-instant ratio. That argument excludes most density-keyed laws, including Refracted Gravity\u2019s published calibrations at smoothing lengths of 1\u201310 pc (one AI session, not externally reviewed).',
-    learnMore: '/for-researchers#gdot-llr',
+    learnMore: '/lunar-ranging-bound',
   },
   'CAI': {
     term: 'CAI',

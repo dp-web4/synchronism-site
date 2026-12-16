@@ -64,9 +64,9 @@ function PathCard({ path }: { path: PathEntry }) {
               </span>
               <span>
                 {step.title}
-                {step.time && (
+                {(step.short ?? step.time) && (
                   <span style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginLeft: '0.5rem' }}>
-                    &middot; {step.time}
+                    &middot; {step.short ?? step.time}
                   </span>
                 )}
               </span>

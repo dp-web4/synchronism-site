@@ -460,10 +460,11 @@ export default function GalaxyRotation() {
             </span>
             &mdash; MOND&apos;s simple interpolating function <em>for all x</em>, not just in the tail, with
             a&#x2080; &rarr; 2a&#x2080;. (&ldquo;&#x03B3; = &frac12;&rdquo; is an L2 statement, the algebraic or plain field-equation wiring. Under the
-            action-derived L3 wiring the effective μ is C + &frac12;xC&prime;, which at &#x03B3; = &frac12; is x(x+3)/(x+2)&sup2;, <em>not</em> &#x03BC;<sub>simple</sub>: its deep limit is 3x/4, so a&#x2080; = (4/3)a&#x2080;&prime; there, not 2a&#x2080;&prime;. The tanh-log family maps onto itself, and the same
-            fitted curve sits at &#x03B3; &asymp; 0.44 with identical RMS; explorer 2026-10-13. <strong>Which equation each test used:</strong> the SPARC fits and the Galaxy Plotter use the algebraic &#x03BC;-form g<sub>bar</sub> = g<sub>obs</sub>&middot;C; TEST-25&apos;s Cassini quadrupole uses the quasi-linear (QUMOND) field equation built from that same &#x03BC; = C (code: <code style={{ fontSize: '0.78rem' }}>TanhLogNu</code> in Synchronism/simulations/sparc_cassini_q2.py); TEST-09/10 use the floored g<sub>bar</sub>-keyed division. The L3 action has been refit to SPARC but never run against Cassini, so it is untested there. That L3 is the <em>acceleration-keyed</em>{' '}
+            action-derived L3 wiring the effective μ is C + &frac12;xC&prime;, which at &#x03B3; = &frac12; is x(x+3)/(x+2)&sup2;, <em>not</em> &#x03BC;<sub>simple</sub>: its deep limit is 3x/4, so a&#x2080; = (4/3)a&#x2080;&prime; there, not 2a&#x2080;&prime;. Near the fitted value a tanh-log curve matches it to about 0.001 dex, so the same
+            galaxy fit sits at &#x03B3; &asymp; 0.44 with equal RMS. The match is approximate: for &#x03B3; &gt; 1, &mu;<sub>eff</sub> overshoots 1
+            (by 0.9% at &#x03B3; = 2, near x = 1.6), which no tanh-log curve does. <strong>Which equation each test used:</strong> the SPARC fits and the Galaxy Plotter use the algebraic &#x03BC;-form g<sub>bar</sub> = g<sub>obs</sub>&middot;C; TEST-25&apos;s Cassini quadrupole uses the quasi-linear (QUMOND) field equation built from that same &#x03BC; = C (code: <code style={{ fontSize: '0.78rem' }}>TanhLogNu</code> in Synchronism/simulations/sparc_cassini_q2.py); TEST-09/10 use the floored g<sub>bar</sub>-keyed division. The L3 action does no better in the Solar System (run 2026-12-16: <Link href="/for-researchers#l3-acceleration" style={{ color: 'var(--color-accent-blue)' }}>perihelion floor &gamma; = 0.82, Cassini unchanged</Link>). That L3 is the <em>acceleration-keyed</em>{' '}
             action, L = (1/8&pi;G)&thinsp;C(|&nabla;&Phi;|/a&#x2080;&prime;)&thinsp;|&nabla;&Phi;|&sup2;, an AQUAL-type Lagrangian; the density-keyed action
-            gives a different equation, see the box under GW170817 below.) <strong>x is defined once, and it matters which:</strong> here x = g<sub>obs</sub>/a&#x2080;&prime;, and
+            gives a different equation, see the fold at the end of this page.) <strong>x is defined once, and it matters which:</strong> here x = g<sub>obs</sub>/a&#x2080;&prime;, and
             the fit solves g<sub>bar</sub> = g<sub>obs</sub>&middot;C(g<sub>obs</sub>/a&#x2080;&prime;) implicitly for g<sub>obs</sub>, the
             &#x03BC;-form. The identity does <em>not</em> survive keying on g<sub>bar</sub>: with g<sub>obs</sub> = g<sub>bar</sub>/C(g<sub>bar</sub>/a&#x2080;&prime;)
             at &#x03B3; = &frac12; one gets g<sub>obs</sub> = g<sub>bar</sub> + 2a&#x2080;&prime;, a constant acceleration offset (v&sup2; rising linearly
@@ -483,11 +484,27 @@ export default function GalaxyRotation() {
             and <Link href="/dark-energy" style={{ color: 'var(--color-accent-blue)' }}>Dark Energy</Link>.
           </div>
           <div style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', marginBottom: '1rem' }}>
-            <strong>The fitted γ has a consequence beyond MOND-equivalence: the Solar System (TEST-25).</strong>{' '}
+            <strong>The Solar System rules this law out (TEST-25).</strong> At the framework&apos;s own &gamma; = 2 it fails Cassini at
+            5&ndash;7&sigma; (by error model) even on the most lenient treatment. MOND&apos;s most-used galaxy function fails too, but MOND has sharper functions that pass.
+            <table style={{ borderCollapse: 'collapse', margin: '0.6rem 0', fontSize: '0.85rem' }}>
+              <thead><tr>
+                <th style={{ textAlign: 'left', padding: '0.2rem 1rem 0.2rem 0' }}>Function</th>
+                <th style={{ textAlign: 'left', padding: '0.2rem 1rem 0.2rem 0' }}>Fiducial</th>
+                <th style={{ textAlign: 'left', padding: '0.2rem 0' }}>Most lenient (no bulges, M/L free)</th>
+              </tr></thead>
+              <tbody>
+                <tr><td style={{ padding: '0.2rem 1rem 0.2rem 0' }}>This framework&apos;s curve</td><td style={{ padding: '0.2rem 1rem 0.2rem 0' }}>13.8&sigma;</td><td>7.1&sigma; at &gamma; = 2, 5.5&sigma; at &gamma; = 3, 2.2&sigma; only as &gamma; &rarr; &infin;</td></tr>
+                <tr><td style={{ padding: '0.2rem 1rem 0.2rem 0' }}>McGaugh&apos;s galaxy function</td><td style={{ padding: '0.2rem 1rem 0.2rem 0' }}>13.3&sigma;</td><td>2.8&sigma; (no-bulge fit)</td></tr>
+                <tr><td style={{ padding: '0.2rem 1rem 0.2rem 0' }}>MOND, &delta; = 3 (sharper)</td><td style={{ padding: '0.2rem 1rem 0.2rem 0' }}>&mdash;</td><td>1.3&sigma;, passes</td></tr>
+              </tbody>
+            </table>
+            Separately, planetary perihelia exclude &gamma; &lt; 0.87, which includes the value galaxies prefer (0.489).
+            <details style={{ marginTop: '0.5rem' }}><summary style={{ cursor: 'pointer' }}>How each number was obtained, and the direct-tail calculation</summary>
+            <p style={{ margin: '0.5rem 0' }}>{TEST25_STATUS_SENTENCE}</p>
             A QUMOND interpolating function used for galaxies also acts in the Solar System. There the Galactic field
             induces a small quadrupole in the Sun&apos;s potential, and Cassini bounds it. That quadrupole is set near
             the Sun&apos;s MOND radius, √(GM☉/a₀) ≈ 7,000&nbsp;AU, where the Sun&apos;s field is about a₀, so it tests
-            the interpolating function <em>in its transition</em>. <strong>{TEST25_STATUS_SENTENCE}</strong> The measured bound is
+            the interpolating function <em>in its transition</em>. The measured bound is
             Q₂ = (3 ± 3)×10⁻²⁷&nbsp;s⁻² (Hees, Folkner, Jacobson &amp; Park 2014, PRD 89, 102002); an updated DE440 analysis gives
             (1.6 ± 1.8)×10⁻²⁷&nbsp;s⁻² and puts the galaxy tension at 3&ndash;15σ depending on mass modelling (Park et&nbsp;al. 2026,
             PRD 114, 024066). The in-house numbers below already use the 2026 value; the 3&ndash;15σ range is theirs. Our own registered squeeze used the point-count SPARC interval
@@ -495,9 +512,6 @@ export default function GalaxyRotation() {
             With the galaxy as the unit, the retained
             interval widens to roughly γ ≈ 0.3&ndash;1.7 (the registered statistic: the ΔBIC ≤ 10 band against the best fit, N = 166, nuisances frozen as in the original run; not the same object as the 95% interval [0.43, 0.95] on the best-fit &#x03B3; above, which profiles the nuisances), and the intersection is <strong>still empty</strong>. On the footing calibrated against the two published analyses (per-galaxy distance and inclination floating; explorer 2026-11-28), Cassini fails at 13.8σ fiducial, and with the bulge-dominated galaxies dropped and M/L free at 7.1σ for γ = 2 and 5.5σ for γ = 3. No disc M/L up to six times the stellar-population value gives a pass at γ = 1&ndash;3 (explorer 2026-11-30). So TEST-25&apos;s in-house kill does not depend on N<sub>eff</sub>, and it sits in the count&apos;s rule-independent floor on{' '}
             <a href="/honest-assessment#count-rule" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment</a>. This holds for a modified-Poisson (QUMOND) reading of the law; an algebraic g = g<sub>bar</sub>/C law has no external-field quadrupole, and its Solar-System test is the direct tail below.
-            <details style={{ marginTop: '0.4rem', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}><summary style={{ cursor: 'pointer' }}>History of this paragraph</summary>
-            From 2026-10-24 to 2026-11-06 this paragraph said the galaxy-level intersection was &ldquo;narrow, not empty&rdquo;, with a steep-return survivor near γ ≈ 1.5&ndash;1.7, so the in-house kill fired only with points as independent. That relied on a Cassini pass at γ ≳ 1.5 computed with a₀ held fixed at 1.03×10⁻¹⁰ for every γ; with SPARC&apos;s a₀ no γ up to 3 passes. The conclusion was left behind for a day after the pass was withdrawn (corrected 2026-11-07).
-            </details>
             <br /><br />
             <strong>This failure is shared with MOND&apos;s own functions.</strong> On the same instrument, McGaugh&apos;s
             RAR function ν = 1/(1&minus;e<sup>&minus;√y</sup>), the one fitted on this page, fails at 13.3σ on the fiducial sample, against the compander&apos;s 13.8σ (footing calibrated against the published analyses, explorer 2026-11-28).
@@ -535,7 +549,7 @@ export default function GalaxyRotation() {
             quadrupole channel only. (
             <a href="https://github.com/dp-web4/synchronism-site/blob/main/explorer/findings/direct-tail-planetary-precession-floor-gamma-087-closes-point-level-not-galaxy-level.md" style={{ color: 'var(--color-accent-blue)' }}>finding</a>;
             supplementary precessions fitted without the tail in the dynamical model, the standard Iorio-style test.)
-            
+            </details>
           </div>
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: 0 }}>
             Galaxy tests that selected Synchronism over MOND: <strong style={{ color: '#ef4444' }}>0, by execution</strong> (this RAR-shape test cannot separate them at free γ).
@@ -544,80 +558,33 @@ export default function GalaxyRotation() {
           </p>
         </div>
 
-        <h2>Wide Binaries</h2>
+        <h2>Wide Binaries and Gravitational Waves</h2>
         <p style={{ color: 'var(--color-text-secondary)' }}>
-          The RAR environment test refuted its registered amplitude, and the RAR
-          transition-shape test (above) has now closed the main galaxy-scale question.
-          The <Link href="/wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>wide binary test (TEST-02)</Link>{' '}
-          was previously identified as a discriminator, but with the compander collapsing to MOND
-          at its best-fit γ, the wide-binary question is now whether MOND+EFE and the compander
-          (at fitted γ≈0.49) diverge in a density-stratified wide-binary sample. Wide stellar binaries
-          (separations &gt; 0.1 pc) probe the sub-a&#x2080; acceleration regime in a fundamentally
-          different mass and density environment from galaxy rotation curves — no dark matter halos,
-          no baryonic feedback, just two stars in a nearly Keplerian orbit.
-        </p>
-        <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
-          The key papers are Pittordis &amp; Sutherland (2023) and Hernandez et al. (2024), using
-          Gaia DR3. They disagree on the strength of the MOND signal. Synchronism predicts
-          a density-dependent wide binary anomaly (stronger anomaly in denser stellar fields).
-          Gaia DR3 is public; stratifying the sample by local stellar density is a tractable
-          one-week analysis. See{' '}
-          <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>TEST-02</Link>{' '}
-          for the kill criterion.
-        </p>
-        <div style={{ background: 'rgba(239, 68, 68, 0.07)', border: '1px solid rgba(239, 68, 68, 0.25)', borderRadius: '0.375rem', padding: '0.7rem 1rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)', marginTop: '0.5rem', marginBottom: '0.5rem' }}>
-          <strong style={{ color: '#ef4444' }}>MOND+EFE / wide-binary avenue: CLOSED (2026-06-03)</strong>{' '}
-          MOND <em>with the External Field Effect</em> (EFE, Bekenstein-Milgrom 1984) also predicts
-          environment-dependent wide-binary dynamics. The quantitative divergence was computed
-          on 2026-06-03: a bounded C(a) is the only form whose EFE prediction differs from MOND
-          (in Tidal Dwarf Galaxies; the velocity-dispersion intervals once quoted here are retracted on <Link href="/mond-unification" style={{ color: 'var(--color-accent-blue)' }}>MOND Unification</Link>), but that same
-          boundedness caps the acceleration boost at ≈3.17 while ~42% of SPARC RAR data points
-          require boosts above that (up to ~34×), giving RMS 0.224 vs McGaugh&apos;s 0.146.
-          The boost ceiling and RAR fit trade off monotonically with opposite sign — no ceiling
-          simultaneously fits the RAR and stays distinct from MOND+EFE.
-          This is the same fork as the RAR transition-shape test: the one non-degenerate
-          form is refuted by the data. Wide-binary density stratification cannot discriminate
-          Synchronism from MOND+EFE. See{' '}
-          <Link href="/wide-binaries" style={{ color: '#ef4444' }}>TEST-02</Link>{' '}
-          and <Link href="/honest-assessment" style={{ color: '#ef4444' }}>Honest Assessment</Link>{' '}
-          for the full picture.
-        </div>
-
-        <h2>GW170817 and the Speed of Gravity</h2>
-        <p style={{ color: 'var(--color-text-secondary)' }}>
-          The binary neutron star merger GW170817 constrained |c<sub>GW</sub> &minus; c|/c &lt; 10<sup>&minus;15</sup>,
-          killing TeVeS, Bekenstein-Sanders, and large swaths of Horndeski parameter space (Sakstein &amp; Jain 2017,
-          Ezquiaga &amp; Zumalacárregui 2017). Synchronism is marketed in part as a modified-gravity alternative,
-          so this constraint is relevant.
+          <strong>Wide binaries cannot single out this framework.</strong> On the density version the boost is the same for close and wide pairs, so it
+          cancels in the ratio the test measures. On the acceleration version the prediction is MOND&apos;s. Data, including Gaia DR4:{' '}
+          <Link href="/wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>Wide Binaries</Link>.
         </p>
         <p style={{ color: 'var(--color-text-secondary)' }}>
-          <strong>Synchronism&apos;s posture:</strong> The coherence function C(&#x03C1;) is not a tensor-vector-scalar
-          theory and does not introduce new propagating tensor degrees of freedom.
-          It does not modify the graviton kinetic term or introduce derivative couplings of a scalar
-          to the metric that would change gravitational wave speed. That is a description of what has not been written, not a prediction. GW170817 bounds |c<sub>T</sub>/c &minus; 1| below ~10<sup>&minus;15</sup>; the framework has no relativistic completion, and its one radiative model (scalar inflow) is already refuted for having no spin-2 waves, so c<sub>T</sub> = c is an unaddressed constraint, not a passed one.
+          <strong>Gravitational-wave speed is not a test it has passed.</strong> GW170817 holds it to the speed of light within about 10<sup>&minus;15</sup>.
+          The one covariant equation the archive writes, G<sub>&mu;&nu;</sub> = 8&pi;G&thinsp;T<sub>&mu;&nu;</sub>/C(&rho;), has general relativity&apos;s left-hand side, so its
+          waves travel at c with nothing to show for it. That equation is already out: it gives a universe with no dark energy
+          (<Link href="/dark-energy" style={{ color: 'var(--color-accent-blue)' }}>Dark Energy</Link>), and its weak-field limit fails
+          (<Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>). The equations the galaxy tests used have no covariant form, so for them
+          the question has no answer yet.
         </p>
-        <div style={{ background: 'rgba(245, 158, 11, 0.07)', border: '1px solid rgba(245, 158, 11, 0.25)', borderRadius: '0.375rem', padding: '0.7rem 1rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)', marginBottom: '1rem' }}>
-          <strong style={{ color: '#f59e0b' }}>Open gap:</strong>{' '}
-          This statement has not been formally derived from the framework&apos;s equations.
-          The coherence field couples to density (ρ), not directly to the metric, and no <em>covariant</em> (relativistic)
-          action containing C(ρ) has been written down, so the relationship between C(ρ) and GW propagation is undefined.
-          (Scope: there are two non-relativistic actions, and the &ldquo;action-derived L3&rdquo; wiring above is the first.
-          <span style={{ display: 'block', margin: '0.4rem 0 0.4rem 1rem' }}>
+        <details style={{ color: 'var(--color-text-secondary)', fontSize: '0.88rem', marginBottom: '1rem' }}>
+          <summary style={{ cursor: 'pointer' }}>The two non-relativistic actions called &ldquo;L3&rdquo;</summary>
+          <p style={{ margin: '0.5rem 0' }}>
             <strong>Acceleration-keyed</strong>: L = (1/8&pi;G)&thinsp;C(|&nabla;&Phi;|/a&#x2080;&prime;)&thinsp;|&nabla;&Phi;|&sup2; + &rho;&Phi;. Varying &Phi; gives
-            &nabla;&middot;[&mu;<sub>eff</sub>&nabla;&Phi;] = 4&pi;G&rho; with &mu;<sub>eff</sub> = C + &frac12;xC&prime;, the AQUAL form. This is where
-            &ldquo;L3 sits at &#x03B3; &asymp; 0.44&rdquo; comes from.
-          </span>
-          <span style={{ display: 'block', margin: '0 0 0.4rem 1rem' }}>
+            &nabla;&middot;[&mu;<sub>eff</sub>&nabla;&Phi;] = 4&pi;G&rho; with &mu;<sub>eff</sub> = C + &frac12;xC&prime;, the AQUAL form.
+          </p>
+          <p style={{ margin: 0 }}>
             <strong>Density-keyed</strong>: L = (1/8&pi;G)&thinsp;C(&rho;)&thinsp;|&nabla;&Phi;|&sup2; + &rho;&Phi;. Varying &Phi; gives
-            &nabla;&middot;[C(&rho;)&nabla;&Phi;] = 4&pi;G&rho;, with no xC&prime; term. Varying the matter adds a striction force on matter
-            proportional to C&prime;(&rho;)|&nabla;&Phi;|&sup2;&nabla;&rho;. The globular-cluster, LLR and disc-equilibrium results that say
-            &ldquo;under L3&rdquo; use this one (explorer 2026-10-13, 10-19).
-          </span>
-          Neither is a relativistic action. It says nothing about photons, wave speed or polarization, which is why GW170817, c<sub>T</sub> and lensing
-          are not well-posed questions here; see <Link href="/for-researchers#dynamics-per-branch" style={{ color: 'var(--color-accent-blue)' }}>dynamics per branch</Link>.)
-          Until a covariant action exists, &ldquo;GW170817 doesn&apos;t apply&rdquo;
-          is a reasonable expectation but not a proven constraint.
-        </div>
+            &nabla;&middot;[C(&rho;)&nabla;&Phi;] = 4&pi;G&rho;. Varying the matter adds a striction force proportional to C&prime;(&rho;)|&nabla;&Phi;|&sup2;&nabla;&rho;. The globular-cluster,
+            lunar-ranging and disc-equilibrium results &ldquo;under L3&rdquo; use this one. See{' '}
+            <Link href="/for-researchers#dynamics-per-branch" style={{ color: 'var(--color-accent-blue)' }}>dynamics per branch</Link>.
+          </p>
+        </details>
 
         <div style={{ background: 'rgba(239, 68, 68, 0.07)', border: '1px solid rgba(239, 68, 68, 0.25)', borderRadius: '0.375rem', padding: '0.7rem 1rem', marginTop: '1.5rem', fontSize: '0.9rem', color: 'var(--color-text-secondary)' }}>
           <strong style={{ color: '#ef4444' }}>Cosmological extension — disfavored 2.4σ on σ₈ amplitude (reframed 2026-07-02):</strong>{' '}

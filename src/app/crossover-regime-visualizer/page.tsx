@@ -34,7 +34,7 @@ const regions = [
     range: [1.4, 2.0],
     systems: ['Ideal gases', 'Single atoms', 'Few-particle systems', 'Uncorrelated matter'],
     physics: 'Few correlated particles (small N_corr, large γ) — the single-particle / uncorrelated regime. Individual behavior dominates; the parts act independently. γ = 2 (N_corr = 1) is the value the framework asserts for galaxies — but on the SPARC RAR ensemble γ = 2 is ' + GAMMA2_VERDICT_SHORT + '; the free fit gives γ ≈ 0.49, which back-implies N_corr ≈ 17 and contradicts the N_corr = 1 premise. The galaxy marker below is shown at the asserted value with that verdict flagged.',
-    realityCheck: 'Reality check: an ideal classical gas has no phase transition at all (an ideal Bose gas does: it condenses, sharply, which this family cannot draw at any γ) — yet the formula assigns it the sharpest curve on the map: maximal sharpness with nothing to be sharp about. And the galaxies the framework pins here at γ = 2 are disfavoured on SPARC data at about 2σ, a close call (ΔBIC +2.7 by galaxy and +46 by point with each law’s own Υ; the often-quoted +184 needs Υ frozen and the points treated as independent).',
+    realityCheck: 'Reality check: an ideal classical gas has no phase transition at all (an ideal Bose gas does: it condenses, sharply, which this family cannot draw at any γ) — yet the formula gives it the steepest start on the map. And the galaxies the framework pins here at γ = 2 are disfavoured on SPARC data at about 2σ, a close call (ΔBIC +2.7 by galaxy and +46 by point with each law’s own Υ; the often-quoted +184 needs Υ frozen and the points treated as independent).',
   },
 ];
 

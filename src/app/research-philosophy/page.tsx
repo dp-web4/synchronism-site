@@ -340,8 +340,8 @@ export default function ResearchPhilosophy() {
             session checked it against the source; it is not an outside expert&apos;s review. That loop now has one calibration, run like the A2ACW control above
             (explorer 2026-11-24, pre-registered before the runs; <code>explorer/findings/persona-loop-catch-rate-is-set-by-how-it-reads-not-by-error-class-78pct-full-text-23pct-through-fetch-briefs.md</code>).
             A separate agent planted 20 errors (arithmetic, stale numbers, citations, overclaims, over-refutations) in an offline copy of seven pages. Reading the full
-            page text, the four-persona loop caught <strong>31 of 40</strong> planted-error trials (0.78, 95% interval 0.62&ndash;0.88). Reading the way the real visitor
-            track has usually read the site, through a fetch helper that returns a summary, it caught <strong>9 of 40</strong> (0.23, 0.12&ndash;0.38). On a clean copy no review
+            page text, the four-persona loop caught <strong>31 of 40</strong> planted-error trials (0.78, 95% interval 0.60&ndash;0.93, resampling the 20 errors, since each was read twice). Reading the way the real visitor
+            track has usually read the site, through a fetch helper that returns a summary, it caught <strong>9 of 40</strong> (0.23, 0.08&ndash;0.40). On a clean copy no review
             happened to match a planted item by coincidence (0 of 80); how often the loop flags a correct sentence as wrong is untested. Both stakes on which error class it would miss were refuted: what predicts a catch is whether the wrong sentence, and the
             sentence that contradicts it, reach the reader&apos;s eyes. Limits: the planter, the personas and the scorer are all Claude models, the pages were forced
             (the real loop reads about 8 of ~74 pages a day), and the rate of the loop <em>introducing</em> errors has not been measured.

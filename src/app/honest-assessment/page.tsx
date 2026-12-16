@@ -37,7 +37,7 @@ export default function HonestAssessment() {
       </p>
       <p style={{ maxWidth: '65ch', fontSize: '0.9rem', margin: '0 0 1rem', color: 'var(--color-text-secondary)' }}>
         <strong>Not a physicist?</strong> Read the box{' '}
-        <a href="#if-you-read-nothing-else" style={{ color: 'var(--color-accent-blue)' }}>&ldquo;If you read nothing else&rdquo;</a> (about 4 minutes) and stop there.
+        <a href="#if-you-read-nothing-else" style={{ color: 'var(--color-accent-blue)' }}>&ldquo;If you read nothing else&rdquo;</a> (about 2 minutes) and stop there.
       </p>
 
       {/* Table of contents */}
@@ -104,31 +104,9 @@ export default function HonestAssessment() {
 
       {/* 2026-12-03: plain summary and takeaway moved below the box (casual pass: the landing promises "you read only the box at its top"). */}
       <div style={{ maxWidth: '65ch', marginBottom: '1.5rem' }}>
-        <p id="plain-summary" style={{ scrollMarginTop: '5rem', margin: '0 0 0.75rem', color: 'var(--color-text-secondary)', fontSize: '0.95rem', lineHeight: 1.6, background: 'rgba(59,130,246,0.07)', borderLeft: '3px solid rgba(59,130,246,0.5)', borderRadius: '4px', padding: '0.75rem 1rem' }}>
-          <strong>What failed, in one paragraph — no jargon:</strong> This project proposed one equation meant to describe how things hold together at
-          every scale, from atoms to galaxies. When its galaxy predictions were tested against real telescope
-          measurements, the predictions that differed from its rival theory failed. It predicted a specific relationship between a
-          galaxy&apos;s mass and its rotation speed — the measured relationship landed far enough away to cross
-          the line the project itself had drawn in advance as &ldquo;this would kill the theory&rdquo; (with one
-          catch: that verdict depends on where the project sets its cap on extra gravity; what holds at every
-          reasonable setting is that small caps are ruled out). It puts
-          a hard cap on how much &ldquo;missing gravity&rdquo; a galaxy can display — and at the cap the project itself
-          uses, about two-thirds of real galaxies display more than it allows (the same catch applies: at the most
-          generous cap anyone has proposed, rotation curves alone no longer rule it out, and the case rests on the
-          dwarf spheroidal galaxies, small dim satellites with far more missing gravity than any disc; Draco is the cleanest single case). An environmental effect written into its test list was measured and not found,
-          though on inspection the equation itself never implied that effect, so this one counts against the test
-          list rather than the equation. Where the equation <em>does</em> fit galaxies, it fits only by
-          imitating MOND — a 40-year-old rival theory that tweaks gravity instead of adding dark matter — and
-          ties it at best: it never beats MOND once its extra dial is charged. <strong>How fatal is this?</strong> As a theory of galaxies: fatal, by its
-          own scoreboard — zero confirmed predictions, <strong>six</strong> executed refutations
-          in all: two on the framework&apos;s own content (one mechanism root, the boost cap), one that only disfavours its own content at about two standard deviations (the &gamma; = 2 pin; counted until a rule says otherwise), one unmeetable registration, one constraint
-          inherited from MOND, and one Bell/CHSH construction check (six rows: 2 + 1 + 1 + 1 + 1 = 6; some rows share a cause, which is why other counting rules give 4 to 8). <strong>Why does the site
-          still exist?</strong> Because a few of the framework&apos;s core ideas have never been testable with
-          existing instruments (untested is not the same as failed), and because this record — a theory testing
-          itself in public and publishing every failure — is itself the point. The paragraph &ldquo;the same, with the
-          numbers&rdquo;, after the refutation table, says it with the actual figures.
-        </p>
-        <div id="non-physicist-takeaway" style={{ marginTop: '0.75rem', scrollMarginTop: '5rem' }}>
+        {/* 2026-12-16: the 432-word "no jargon" paragraph that sat here was cut (it repeated the box above it); its breakdown of the six is in the ledger. */}
+        <span id="plain-summary" style={{ scrollMarginTop: '5rem' }} />
+        <div id="non-physicist-takeaway" style={{ scrollMarginTop: '5rem' }}>
           <strong style={{ color: 'var(--color-text-primary)', fontSize: '0.95rem' }}>What a non-physicist should take away:</strong>
           <ul style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', lineHeight: 1.6, margin: '0.5rem 0 0', paddingLeft: '1.25rem' }}>
             <li>The equation driven by <em>density</em> &mdash; the actual idea &mdash; does not fit galaxy rotation (the <Link href="/galaxy-plotter" style={{ color: 'var(--color-accent-blue)' }}>Galaxy Curve Plotter</Link> shows it failing). A version with its input switched to <em>acceleration</em> and one dial fitted to the data does fit &mdash; but at that setting it becomes MOND, an existing 40-year-old idea, and never does better.</li>
@@ -1219,8 +1197,8 @@ export default function HonestAssessment() {
               the cluster&apos;s own C profile, a linear external-field dependence rather than MOND&apos;s nonlinear EFE. That is the L2 statement. Under L3 the internal residuals are 1&ndash;30 g<sub>ext</sub>, plus a quadratic term. These
               rows do not contain it, so &ldquo;EFE = 0 exactly&rdquo; describes the algebraic reading only. (2) <strong>The exclusion is a window on the knee, transferable to any
               theory of the form g = g<sub>N</sub>/C(ρ):</strong> ρ<sub>c</sub> ∈ 0.1–300 M<sub>☉</sub>/pc³ is excluded at γ = 0.489,
-              narrowing to 0.5–100 at γ = 2 &mdash; and the two knees this framework has <em>calibrated</em> (the A·V² value at
-              650, the measured 0.161) are inside or at the edge of it, while Refracted Gravity&apos;s
+              narrowing to 0.5–100 at γ = 2 &mdash; and the two knees on file (the archive&apos;s 0.028·V<sup>0.5</sup>, 0.42 at the Milky Way&apos;s 220 km/s, and the measured
+              0.161) are inside it at γ = 0.489 and just below its lower edge at γ = 2, while Refracted Gravity&apos;s
               published elliptical-galaxy knee (0.0083, Cesare et al. 2022; attribution corrected 2026-09-16, it had been cited as the disc value) and both of its disc knees (7.4×10⁻⁴, 4.3×10⁻³) lie below the excluded window, the first across its whole 1σ range &mdash; Refracted Gravity is <strong>not</strong> excluded, even with this framework&apos;s Ω<sub>m</sub> floor
               substituted in (wording disambiguated 2026-09-14). <em>Form is not what fails; the number is</em> &mdash; the knee sits 13–500× above RG&apos;s elliptical
               calibration (more above its disc ones) in the theory this sector rediscovered.{' '}
@@ -1572,8 +1550,8 @@ export default function HonestAssessment() {
               Tsirelson bound (2&radic;2 &asymp; 2.83) without signaling. <strong>Scope:</strong> that is a statement about three constructions, not about the substrate class. Toner &amp;
               Bacon (PRL 91, 187904, 2003) reproduce the singlet correlations exactly with local hidden variables plus one{' '}
               <em>hidden</em> bit of communication per trial and no observable signaling, and no such construction was built
-              here. Stated accurately: purely local substrates are excluded by Bell&apos;s theorem (these runs illustrate it,
-              they do not add to it); the two nonlocal constructions that were built failed; hidden-communication substrates
+              here. Stated accurately: local substrates <em>with freely chosen measurement settings</em> are capped at 2 by Bell&apos;s theorem and excluded by the experiments (these runs
+              illustrate that, they do not add to it). Dropping the free-settings assumption (superdeterminism) escapes, and no such construction was built here. The two nonlocal constructions that were built failed; hidden-communication substrates
               are untested. It stays in the ledger as a construction check, not as an executed refutation of the class.{' '}<strong>The registered bet (research ledger B1, verbatim):</strong> &ldquo;a substrate measured only via an observer-pattern&apos;s phase-lock to a target (free CHSH setting choice) reproduces quantum correlations without superluminal signaling&rdquo;; &ldquo;refuted if observer-relative statistics obey CHSH S &le; 2 OR if violation only appears with signaling / superdeterminism.&rdquo; <strong>Run sizes:</strong> 400,000 trials per setting pair (local, nonlocal-grid and density-substrate scripts), 200,000 (global clock); the statistical error on S is about &plusmn;0.005 (binomial error on each correlator; the scripts do not report it, this is our estimate). The nonlocal-grid sweep reads 2.000&ndash;2.004 over ten couplings, i.e. 2 within error: a deterministic local strategy at the standard angles reaches exactly 2, which is what an angle relabelling leaves you with. The global-clock 2.67 is <em>not a Bell test</em>: once a model signals, any S up to 4 is available, so that arm shows only that this construction signals (setting-dependence of the far marginal 0.43).
             </p>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
@@ -1745,16 +1723,12 @@ export default function HonestAssessment() {
               <strong>The no-go on the velocity axis (2026-07-02):</strong> the same obstruction as a
               sign statement — for the density knee to track MOND&apos;s acceleration threshold, the BTFR
               forces &rho;<sub>crit</sub> &prop; a&#x2080;&sup2;/(GV&sup2;) &prop; <strong>V<sup>&minus;2</sup></strong>{' '}
-              (profile-independent); the framework asserts &rho;<sub>crit</sub> = A&middot;V<sup>+2</sup>.
-              As first stated (restated below), the exponent is inverted, the magnitude 240&times;&ndash;300,000&times; too high, and with the
-              framework&apos;s own values the entire luminous disk sits at C &#x2272; 0.28 — the knee is never
-              crossed inside a galaxy. No recalibration of A repairs a sign. Full derivation on{' '}
-              <a href="/parameter-derivations">Parameter Derivations</a>.<strong> Restated 2026-08-28 (propagated here 2026-09-24):</strong> measured on SPARC (N = 129), the Jeans knee
-              carries no velocity exponent at all, &#x03C1;<sub>crit</sub> &prop; V<sup>&minus;0.16 &plusmn; 0.19</sup> (median 0.161
-              M&#x2299;/pc&sup3;). The framework&apos;s V<sup>+2</sup> is excluded at ~11&sigma; (one point per galaxy, N&nbsp;=&nbsp;129, galaxy bootstrap). A V<sup>&minus;2</sup> law <em>for this Jeans-construction knee</em> is excluded at ~10&sigma; by the same exponent, so the construction cannot be the a&#x2080; knee. That is not a test of MOND: MOND&apos;s transition density (the mean enclosed density where g<sub>bar</sub> = a&#x2080;) is a different quantity, and it scales as V<sup>&minus;2</sup> by construction on any sample that obeys the BTFR. The refutation stands as a <em>wrong exponent</em>, not a sign inversion. The 240&times;&ndash;300,000&times;
-              magnitude is withdrawn: it used &#x03C1;<sub>crit</sub> = 0.029&middot;V&sup2;, but A = 0.028 was derived (Session 53)
-              for &#x03C1;<sub>crit</sub> = A&middot;V<sup>0.5</sup>. Whether a disc crosses the knee is therefore reopened and
-              estimator-dependent.
+              (profile-independent); the archive&apos;s law rises, &rho;<sub>crit</sub> = 0.028&middot;V<sup>+0.5</sup>. Measured on SPARC (one point per galaxy,
+              N&nbsp;=&nbsp;129, galaxy bootstrap), this kind of knee has no velocity exponent: &minus;0.16 &plusmn; 0.19, median 0.161 M&#x2299;/pc&sup3;.
+              So the archive&apos;s +0.5 is about 3.5&sigma; off, and a &minus;2 law for this estimator is about 10&sigma; off: it is a wrong
+              exponent, and this construction cannot be the a&#x2080; knee. It does not test MOND, whose transition density is the mean <em>enclosed</em> density where
+              g<sub>bar</sub> = a&#x2080;. Derivation on <a href="/parameter-derivations">Parameter Derivations</a>; earlier versions of this paragraph on the{' '}
+              <Link href="/changelog" style={{ color: 'var(--color-accent-blue)' }}>changelog</Link>.
             </p>
           </div>
 
@@ -1803,8 +1777,7 @@ export default function HonestAssessment() {
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
               A separate, structurally protected LIV channel (time-of-flight dispersion, dim≥5) is <em>not</em>{' '}
               affected by this gap — even-k lattice symmetry forbids the linear term, and the surviving quadratic
-              term sits ~10<sup>7</sup> below current LHAASO reach and is non-unique to this framework (shared with
-              LQG/causal-set models). Full three-lock argument and both LIV faces:{' '}
+              term sits ~10<sup>7</sup> below current LHAASO reach and is not unique to this framework (loop quantum gravity has contested precedents). Full three-lock argument and both LIV faces:{' '}
               <Link href="/for-researchers" style={{ color: 'var(--color-accent-blue)' }}>For Researchers &rarr;</Link>.
             </p>
           </div>
@@ -2069,9 +2042,9 @@ export default function HonestAssessment() {
           (<code style={{ fontSize: '0.78rem' }}>maintainer/scripts/cluster_r500_boost_vs_ceiling_estimate.py</code>). Inherited, not a new root.
           A g<sub>bar</sub>/a&#x2080; variant without the 1/&phi; power would meet the cluster at the no-CDM floor, but that is the explicit
           wiring that sits 0.8&ndash;1.8 dex above the galaxy RAR (Coherence Function). <strong>Gravitational-wave speed:</strong>{' '}
-          GW170817 bounds |c<sub>T</sub>/c &minus; 1| below ~10⁻¹⁵. The framework has no specified relativistic completion, and its one
-          radiative model (scalar inflow) is already refuted for having no spin-2 waves, so c<sub>T</sub> = c is an unaddressed constraint,
-          not a passed one.
+          GW170817 bounds |c<sub>T</sub>/c &minus; 1| below ~10⁻¹⁵. The one covariant equation on file (Appendix D) keeps general relativity&apos;s left-hand side, so
+          it gives c<sub>T</sub> = c trivially, but it is already eliminated (no dark energy, and a weak-field limit that fails). The one radiative model,
+          scalar inflow, is refuted for having no spin-2 waves. No viable completion exists, so this is not a test passed.
         </p>
         <div id="dark-energy" style={{
           background: 'rgba(139,92,246,0.07)',

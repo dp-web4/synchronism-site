@@ -893,5 +893,65 @@
   "route": "/wide-binaries",
   "anchor": "dr4",
   "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Until 2026-12-15 several pages said no wide-binary analysis of Gaia DR4 existed. One had been public since 7 December (Kupferberg 2026). Also on 2026-12-15, &ldquo;pre-registered&rdquo; became &ldquo;registered&rdquo; site-wide for runs on data that already existed, to match the Test Roadmap and Glossary definitions.\n</details>"
+ },
+ {
+  "route": "/for-researchers",
+  "anchor": "locality-no-go",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Until 2026-12-16 this card led with &ldquo;the framework asserts &rho;<sub>crit</sub> &prop; V<sup>+2</sup>, excluded at about 11&sigma;&rdquo;. The archive&apos;s calibrated law is 0.028&middot;V<sup>+0.5</sup>; V<sup>+2</sup> is the Jeans formula before its length scale is scaled with V, and no archive fit uses it. The current figure is 3.5&sigma;. A corollary, &ldquo;the coherence knee is unreachable, parameter-free&rdquo;, was cut for the same reason: it holds only for A&middot;V&sup2;. The research ledger&apos;s Bucket 2 row still names both forms.\n</details>"
+ },
+ {
+  "route": "/for-researchers",
+  "anchor": "unidentifiability",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Until 2026-12-16 this card printed a Fisher correlation of +1.000000 and a median x of 7&times;10<sup>&minus;5</sup> as results about SPARC. Both were computed at a knee of 0.029&middot;V&sup2;, a units slip. They are not properties of the archive&apos;s law.\n</details>"
+ },
+ {
+  "route": "/for-researchers",
+  "anchor": "dim4-liv",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Until 2026-12-16 this card and Honest Assessment said quadratic Lorentz violation is &ldquo;generic to LQG and causal-set models&rdquo;. Causal sets are discrete without violating Lorentz invariance.\n</details>"
+ },
+ {
+  "route": "/lunar-ranging-bound",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  The lunar-ranging result got its own page on 2026-12-16; it had been item 6 on For Researchers. Until 2026-11-19 the 10 pc end of the bound assumed the density changes by a factor e over the smoothing length and was 25&ndash;50&times; too strong. Until 2026-11-18 it divided by the lunar-ranging central value, which is not an upper limit. Until 2026-12-01 no page said that the Sun&apos;s own mass is inside the smoothed density.\n</details>"
+ },
+ {
+  "route": "/galaxy-rotation",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Until 2026-12-16 the wide-binary section said the framework predicts a &ldquo;stronger anomaly in denser stellar fields&rdquo;. The sign was wrong (the boost falls as density rises), and the density version predicts no signal in that test at all. The page also said the tanh-log family maps onto itself under the action-derived dynamics; that is approximate, and fails for &gamma; &gt; 1. From 2026-10-24 to 2026-11-06 the TEST-25 paragraph said the galaxy-level intersection with Cassini was &ldquo;narrow, not empty&rdquo;; that relied on a pass computed with a&#x2080; held fixed.\n</details>"
+ },
+ {
+  "route": "/cosmology-predictions",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Until 2026-12-16 this page called wide binaries &ldquo;the only live cosmological discriminator&rdquo; and said the anomaly is &ldquo;stronger in denser stellar fields&rdquo;. Neither was right.\n</details>"
+ },
+ {
+  "route": "/honest-assessment",
+  "anchor": "plain-summary",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Until 2026-12-16 a 432-word paragraph headed &ldquo;What failed, in one paragraph &mdash; no jargon&rdquo; sat here. It repeated the box above it. Its count of the six refutations by kind (two on the framework&apos;s own content, one that disfavours it at about 2&sigma;, one unmeetable registration, one inherited from MOND, one Bell construction check) is in the ledger. The velocity-exponent paragraph lower down led with V<sup>+2</sup>, an &ldquo;inverted&rdquo; exponent, and a magnitude 240&times;&ndash;300,000&times; too high (withdrawn 2026-08-28).\n</details>"
+ },
+ {
+  "route": "/",
+  "anchor": "sector-status",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Until 2026-12-16 the Bell row said every local substrate is excluded by data. That holds only if the measurement settings are freely chosen, as the same cell said further down.\n</details>"
+ },
+ {
+  "route": "/glossary",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Until 2026-12-16 the BEC entry called a condensate&apos;s placement in the &ldquo;Collective&rdquo; regime correct and said the framework uses &ldquo;Classical&rdquo; to mean high coherence. The formula gives condensates and superconductors a C near 0, which is its known defect.\n</details>"
+ },
+ {
+  "route": "/core-idea",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Until 2026-12-16 a heading here called the logarithm cosmetic. It sets the power-law tail, as Equation Anatomy has said since 2026-11-07.\n</details>"
+ },
+ {
+  "route": "/parameter-derivations",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Until 2026-12-16 the bottom line said &gamma; and A cannot be measured on galaxies (Fisher correlation +1.000000). That was computed at the units-slip knee; with a free knee the two separate (correlation +0.89).\n</details>"
+ },
+ {
+  "route": "/research-philosophy",
+  "anchor": "",
+  "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Until 2026-12-16 the planted-error intervals (0.62&ndash;0.88 and 0.12&ndash;0.38) treated 40 readings of 20 errors as independent.\n</details>"
  }
 ]

@@ -198,7 +198,7 @@ export default function CosmologyPredictions() {
                 <td style={{ padding: '0.75rem' }}>Wide binary anomaly (TEST-02)</td>
                 <td style={{ padding: '0.75rem' }}><ValidationBadge status="untested" label="Gaia DR3" /></td>
                 <td style={{ padding: '0.75rem', color: 'var(--color-text-secondary)' }}>Gaia</td>
-                <td style={{ padding: '0.75rem', color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>Discriminating — ξ(ρ) functional form not yet specified</td>
+                <td style={{ padding: '0.75rem', color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>Cannot select the framework: no signal on the density version, MOND&apos;s on the acceleration version</td>
               </tr>
             </tbody>
           </table>
@@ -206,16 +206,12 @@ export default function CosmologyPredictions() {
 
         <h2>What Remains Live</h2>
         <p>
-          After TEST-03 and TEST-04a, the only live cosmological discriminator is TEST-02
-          (wide binary density dependence). It is genuinely novel: standard MOND predicts a density-independent
-          anomaly; Synchronism predicts it is stronger in denser stellar fields.
-          <strong> But it is currently underspecified</strong> — the functional form ξ(ρ) for the
-          density dependence has not been derived. Without ξ(ρ), any future Gaia result showing
-          a non-uniform anomaly can be claimed as confirmation post-hoc.
+          Nothing here can still select this framework. Wide binaries (TEST-02) were the last candidate. On the density version the
+          boost is shared by close and wide pairs and cancels in the ratio the test measures, so it predicts no signal, and lunar ranging
+          and galaxy rotation exclude that version independently. On the acceleration version the prediction is MOND&apos;s.
         </p>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
-          The framework needs to publish a specific ξ(ρ) before further Gaia analyses resolve
-          the Chae (2023) vs Banik et al. (2024) disagreement. See{' '}
+          See{' '}
           <Link href="/wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>Wide Binaries</Link>{' '}
           for the current state of the observational controversy.
         </p>

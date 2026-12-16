@@ -24,7 +24,7 @@ const tiers = [
     time: '6–24 months',
     color: 'var(--color-accent-blue)',
     href: '/tier-2-pilots',
-    desc: 'Small-scale experiments: EEG studies, circadian rhythm monitoring, QC coherence tests. ⚠ Every C-dependent entry is unrunnable as stated — no protocol maps any observable to C (see the protocol-status box above).',
+    desc: 'Small-scale experiments: EEG studies, circadian rhythm monitoring, QC coherence tests. ⚠ Every C-dependent entry is unrunnable as stated — no protocol maps any observable to C (see “Which tests cannot be run” below).',
   },
   {
     tier: 'Tier 3: Major Experiments',
@@ -33,7 +33,7 @@ const tiers = [
     time: '2–5 years',
     color: 'var(--color-accent-violet)',
     href: '/tier-3-major',
-    desc: 'Dedicated facilities: gravitational wave correlation, multi-messenger astronomy, controlled decoherence. ⚠ TEST-16, TEST-17 and TEST-19 are unrunnable as stated (see the protocol-status box above); TEST-15 and TEST-20 cannot select the framework (verdicts on the tier page).',
+    desc: 'Dedicated facilities: gravitational wave correlation, multi-messenger astronomy, controlled decoherence. ⚠ TEST-16, TEST-17 and TEST-19 are unrunnable as stated (see “Which tests cannot be run” below); TEST-15 and TEST-20 cannot select the framework (verdicts on the tier page).',
   },
   {
     tier: 'Tier 4: Frontier',
@@ -58,63 +58,69 @@ export default function TestCatalog() {
         <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1</Link> is its zero-cost slice with verdict cards;{' '}
         <Link href="/top-5-tests" style={{ color: 'var(--color-accent-blue)' }}>Decisive Tests</Link> is the May 2026 ranked shortlist, now empty.
       </p>
-      <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', margin: '0.25rem 0 0', maxWidth: '65ch' }}>
-        <strong>26 tests</strong> (24 in the original registry + 2 added later). There is no single page-level status, so
-        each test carries its own badge on its tier page. <strong>Executed and Failed:</strong> TEST-09, TEST-10, TEST-25, and
-        one environment run filed on TEST-03s (which also answers TEST-01 and TEST-05). The TEST-09 and TEST-10 kills
-        fire at the site&apos;s ceiling B<sub>max</sub> = 1/&Omega;<sub>m</sub>. On galaxy rotation data TEST-09 does not fire at the other two candidate ceilings, and TEST-10 exceeds them at face value only (two discs at 3&sigma; at the most permissive one, none after correcting for 153 discs).
-        Galaxy weak lensing excludes the framework&apos;s own ceiling whichever way light is assumed to bend, and the most permissive candidate only if hidden baryons are below about 6&times; the stars and cold gas (<Link href="/honest-assessment#lensing-ceiling" style={{ color: 'var(--color-accent-blue)' }}>conditions</Link>). Whether TEST-09 stays in the count of 6 is
-        pending the project lead (&ldquo;dp&rdquo;).{' '}
-        <Link href="/honest-assessment#refutation-ledger" style={{ color: 'var(--color-accent-blue)' }}>All six in one table &rarr;</Link> <strong>Underpowered as registered (not Failed, not counted as a
-        refutation):</strong> TEST-04a. <strong>Reparametrization:</strong> TEST-08. <strong>Withdrawn:</strong> TEST-04.
-        The rest have not been run, or cannot be run as stated (details on each tier page).
+      <p style={{ color: 'var(--color-text-secondary)', fontSize: '1rem', margin: '0.5rem 0 0', maxWidth: '65ch' }}>
+        <strong>26 numbered tests, and no outcome of any of them can single out this framework.</strong> Four were run and failed: TEST-09, TEST-10,
+        TEST-25, and the environment run filed as TEST-03s (<Link href="/honest-assessment#refutation-ledger" style={{ color: 'var(--color-accent-blue)' }}>all six
+        refutations in one table</Link>). TEST-04a was run but was too weak to decide. TEST-08 turned out to be existing physics in new notation, and TEST-04 was
+        withdrawn. The rest have not been run, or cannot be run as stated.{' '}
+        <a href="#how-the-registry-works" style={{ color: 'var(--color-accent-blue)' }}>How the registry works</a>.
       </p>
       
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
-        <div style={{
-          background: 'rgba(255,255,255,0.03)',
-          border: '1px solid var(--color-dark-border)',
-          borderRadius: '0.375rem',
-          padding: '0.7rem 1rem',
-          marginBottom: '1.25rem',
-          fontSize: '0.8rem',
-          color: 'var(--color-text-muted)',
-        }}>
-          {/* 2026-12-08: was one ~400-word paragraph listing badges, operational states, lifecycle verbs and retired labels
-              (technical-writer visitor). Readers need the nine badges; the rest is one link away. */}
-          <strong style={{ color: 'var(--color-text-secondary)' }}>The nine status badges</strong>
-          <ul style={{ margin: '0.35rem 0 0.35rem', paddingLeft: '1.1rem' }}>
-            {BADGES.filter((x) => x.family === 'mrh' || x.family === 'descriptive').map((x) => (
-              <li key={x.name}><span style={{ color: x.color }}>■ {x.name}</span> — {x.oneLiner}</li>
-            ))}
-          </ul>
-          Cards also show a <em>state</em> (what the test can still do), which is not a verdict.{' '}
-          <Link href="/glossary#test-card-states" style={{ color: 'var(--color-accent-blue)' }}>States, one line each →</Link>{' '}
-          <Link href="/honest-assessment#validation-badge-definitions" style={{ color: 'var(--color-accent-blue)' }}>Full badge definitions →</Link>
+        <h2>The tests, by tier</h2>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', marginBottom: '1.5rem' }}>
+          {tiers.map(t => (
+            <Link key={t.tier} href={t.href} style={{ textDecoration: 'none' }}>
+              <div className="card" style={{ cursor: 'pointer' }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '0.5rem' }}>
+                  <h3>{t.tier}</h3>
+                  <span style={{ color: t.color, fontFamily: 'monospace', fontSize: '0.85rem' }}>
+                    {t.count} tests
+                  </span>
+                </div>
+                <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '0.5rem' }}>
+                  {t.desc}
+                </p>
+                <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>
+                  Cost: {t.cost} &nbsp;&bull;&nbsp; Timeline: {t.time}
+                </p>
+              </div>
+            </Link>
+          ))}
         </div>
+
         <div style={{
-          background: 'rgba(239, 68, 68, 0.07)',
-          border: '1px solid rgba(239, 68, 68, 0.3)',
-          borderRadius: '0.375rem',
-          padding: '0.7rem 1rem',
-          marginBottom: '1.25rem',
-          fontSize: '0.875rem',
-          color: 'var(--color-text-secondary)',
+          background: 'rgba(16, 185, 129, 0.08)',
+          border: '1px solid rgba(16, 185, 129, 0.3)',
+          borderRadius: '0.5rem',
+          padding: '1rem 1.25rem',
+          marginBottom: '2rem',
         }}>
-          <strong style={{ color: '#ef4444' }}>Pre-registration status:</strong>{' '}
-          None of the 24 registry experiments (TEST-01 to TEST-24) was formally pre-registered before the data was available.
-          This means results cannot be treated as prospective predictions &mdash; they are retrospective
-          consistency checks until a kill criterion is publicly registered <em>before</em> the relevant
-          dataset is analyzed. <strong>Two words, kept apart:</strong> <em>registered</em> means the kill criterion was
-          written down before the test was <em>run</em>; <em>pre-registered</em> means before the <em>data existed</em>.
-          TEST-09&apos;s BTFR (baryonic Tully&ndash;Fisher relation: a galaxy&apos;s baryon mass against its rotation speed) kill is registered, not pre-registered: its &gt;&nbsp;0.3 threshold was fixed on 2026-04-24, eleven
-          weeks before the 2026-07-14 run, but SPARC (a public catalogue of 175 galaxy rotation curves) had been public since 2016. So when Honest Assessment calls it a
-          &ldquo;registered kill&rdquo;, that and this box agree.{' '}
-          <Link href="/research-philosophy#kill-criterion-audit-trail" style={{ color: '#ef4444' }}>
-            See the prediction audit trail →
+          <h2 style={{ fontSize: '1.1rem', margin: '0 0 0.75rem', color: '#10b981' }}>
+            What&apos;s Already Been Analyzed
+          </h2>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '0.75rem' }}>
+            The &ldquo;Pre-registered &amp; Completed: 0&rdquo; tile below refers to the 24 registry experiments above — none have been
+            run as formal pre-registered tests. Separately, the framework has been checked against existing
+            datasets with these results:
+          </p>
+          <ul style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', margin: '0 0 0.5rem', paddingLeft: '1.25rem' }}>
+            <li><strong>RAR transition shape</strong> (2807 SPARC points, 2026-05-21): γ=2 compander at ΔBIC=+184 by point with Υ frozen, +46 with each law&apos;s own Υ (ΔBIC: difference in Bayesian Information Criterion; positive disfavours the first model): disfavoured at about 2σ; free-γ=0.49=MOND — <span style={{ color: '#ef4444' }}>FAILED (γ=2); collapses to MOND at fitted γ (curve-equivalence only — the field equation is postulated in the archive, not derived, and the version stated there is eliminated a priori — corrected 2026-08-09 from &ldquo;no action, no Lagrangian, no dynamics&rdquo;). Galaxy tests that selected Synchronism over MOND: 0 (2 discriminated, TEST-09 and TEST-10, and both selected MOND).</span>{' '}
+              </li>
+            <li><strong>Galaxy rotation</strong> (14,610 galaxies run: 175 SPARC + 14,435 ALFALFA-SDSS after the quality cut; 14,760 = 175 + 14,585 before it &mdash; the site quotes the sample actually run): qualitative curve match — <span style={{ color: '#f59e0b' }}>MOND reparametrization</span>, not novel</li>
+            <li><strong>TEST-03 TFR scatter</strong>: <span style={{ color: '#f59e0b' }}>NEVER RUN AS REGISTERED</span> — the R&sup2; = 0.14 figure previously reported here was a metric conflation (morphology statistic on N &asymp; 171, not the registered test on N = 14,585; corrected 2026-07-09). The environment claim was later executed 2026-07-14 (research repo): r&sup2; = 0.0001, ~900&times; under the kill bar (r&sup2; &lt; 0.09) and ~1,400&times; under the framework&apos;s &gt;20% claim (r = 0.012) — <span style={{ color: '#ef4444' }}>environment prediction REFUTED by execution</span>. <strong>But not as registered</strong> (declared 2026-07-27): that run used N = 141 SPARC galaxies vs Cosmicflows-4 ambient density, not the registered N = 14,585 ALFALFA-SDSS cluster/field/void classification — different dataset, different proxy, ~100&times; smaller sample. It is designated <strong>TEST-03s</strong> and the registered TEST-03 remains unrun and runnable. Read the census as <strong>3 registered kills + 1 substituted-protocol kill</strong>, not 4 identical ones</li>
+            <li><strong>DESI fσ₈ (TEST-04a)</strong>: <span style={{ color: '#f59e0b' }}>UNDERPOWERED AS REGISTERED; not counted as a refutation, not Failed &mdash; ~0.9σ on the registered fσ₈(z=0.51) against a 3σ bar; the 2.4σ disfavor is on σ₈, a GR-conditioned statistic; post-hoc either way</span> <span style={{ color: 'var(--color-text-muted)' }}>(prediction 0.418 sits ~1.5σ from the DESI DR1 LRG1 value 0.516 +0.057/−0.066; the registered fσ₈(z=0.51) &gt; 0.46 threshold is crossed on the point estimate but only by ~0.9σ, short of the &gt;3σ it was registered to deliver; that &gt;3σ presumed σ &asymp; 0.014, and DR1 delivers ~0.066, 4.7&times; larger; corrected 2026-07-14, restated in this three-number form 2026-09-15, numbers corrected 2026-10-10 when the 1.16 ± 0.13 ratio used since May turned out to be Table 9&apos;s QSO row; the widely-quoted 2.4σ disfavor is on σ₈, a GR-conditioned statistic that cannot falsify modified growth; DESI&apos;s own MG analysis gives μ₀ within 1σ of zero. Not counted in the refutation census. DR2 both-outcome pre-commitment registered 2026-07-17 — the program&apos;s first prospective registration; as adopted, its kill branch fires with under 1% probability if &Lambda;CDM is true, found 2026-09-21, and re-registering gates on the project lead)</span></li>
+            <li><strong>Chemistry boundary consistency</strong> (1,703 logged sessions, a counter rather than a census): 89% consistent — <span style={{ color: '#f59e0b' }}>calibration set, not blind test</span></li>
+            <li><strong>Superconductivity (η factor)</strong>: reproduces Abrikosov-Gor&apos;kov formula — <span style={{ color: '#f59e0b' }}>reparametrization</span></li>
+            <li><strong>Born rule</strong>: reproduces |α|² via coherence conservation — <span style={{ color: '#f59e0b' }}>reparametrization</span> (no deviation predicted)</li>
+          </ul>
+          <Link href="/honest-assessment" style={{ color: '#10b981', fontSize: '0.85rem' }}>
+            Full ledger: wins, failures, and reparametrizations &rarr;
           </Link>
         </div>
+
+        <h2>What the tests can and cannot show</h2>
         <div style={{
           background: 'rgba(245, 158, 11, 0.07)',
           border: '1px solid rgba(245, 158, 11, 0.3)',
@@ -163,8 +169,7 @@ export default function TestCatalog() {
           fontSize: '0.875rem',
           color: 'var(--color-text-secondary)',
         }}>
-          <strong style={{ color: '#ef4444' }}>Protocol status — the &ldquo;unrunnable&rdquo; verdict, propagated
-          (2026-07-18; restated as a rule over all tiers 2026-09-14):</strong>{' '}
+          <strong style={{ color: '#ef4444' }}>Which tests cannot be run as stated:</strong>{' '}
           No protocol maps any laboratory or astronomical observable to the coherence value C, in any domain
           (the site&apos;s own adjudication — see{' '}
           <Link href="/for-researchers" style={{ color: '#ef4444' }}>For Researchers</Link> and{' '}
@@ -174,78 +179,33 @@ export default function TestCatalog() {
           covers the Tier 2 EEG, circadian and QC-coherence pilots, the C-dependent Tier 4 entries, and in Tier 3{' '}
           <Link href="/tier-3-major" style={{ color: '#ef4444' }}>TEST-16 (MRH boundaries), TEST-17 (cluster γ
           profile) and TEST-19 (C &asymp; 0.50)</Link>. Funding one would buy a measurement of a variable the
-          framework has not mapped to any of those quantities.{' '}
-          <em style={{ color: 'var(--color-text-muted)' }}>(Until 2026-09-14 this box named only Tiers 2 and 4,
-          so Tier 3 fell through; explorer finding 2026-09-12.)</em> These
+          framework has not mapped to any of those quantities. These
           entries stay listed as what they are — proposals pending a calibration protocol that does not exist —
-          not as fundable tests. An external review flagged this page as presenting them as fundable; this box
-          is the correction.
+          not as fundable tests.
         </div>
-        <p>
-          Synchronism has defined 24 experiments in its original registry (TEST-01 through TEST-24; TEST-25 and TEST-26
-          below were added after the registry closed), each with a kill-criterion field organized into four tiers
-          by cost and feasibility. Every experiment has a kill-criterion <em>field</em>; most of those fields are not yet
-          specific enough to fire. Counted 2026-09-18 over the 26 kill fields then on the tier pages (TEST-01&ndash;24, TEST-04a
-          and TEST-25; TEST-26 had no tier-page card yet). Four disjoint groups, summing to 26:
-          {' '}<strong>2</strong> well-formed (a statistic, a threshold and a significance the data can deliver: TEST-06, TEST-25);
-          {' '}<strong>2</strong> state a significance their data cannot deliver (TEST-01, TEST-04a);
-          {' '}<strong>11</strong> contain a number but no significance (TEST-02, 03, 04, 08, 09, 10, 11, 13, 15, 19, 21);
-          {' '}<strong>11</strong> contain no number at all, one of which (TEST-07) reads &ldquo;not falsifiable as stated&rdquo;.
-          2 + 2 + 11 + 11 = 26.{' '}
-          <em style={{ color: 'var(--color-text-muted)' }}>(Until 2026-10-18 this sentence listed overlapping flags (&ldquo;2 well-formed, 3 state a
-          significance, 11 no number, TEST-07&rdquo;) that summed to 17 with no remainder named; flagged by a simulated-visitor persona.)</em> See <Link href="/falsifiability" style={{ color: 'var(--color-accent-blue)' }}>Falsifiability</Link> for the count. This page covers <em>proposed</em> tests; for results
-          on what has actually been analyzed, see below.
-        </p>
-        <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '1rem' }}>
-          Tests use <strong>one flat namespace</strong>: TEST-01 &hellip; TEST-24 across the four tiers
-          (Tier 1 = 01&ndash;10, Tier 2 = 11&ndash;14, Tier 3 = 15&ndash;21, Tier 4 = 22&ndash;24), plus <strong>TEST-25</strong>,
-          the Cassini/SPARC squeeze added out-of-band 2026-07-28, and <strong>TEST-26</strong>, the DESI (Dark Energy Spectroscopic Instrument) DR3
-          dark-energy class no-go (proposed 2026-08-10, prospective; kill or tie for the framework as postulated, select only
-          on the mean-density reading). <strong>TEST-26 is numbered in this list but not registered:</strong> it was added 2026-08-12, after a simulated-visitor pass found it existing on one page and absent here, and its kill text has not been adopted. So 26 tests are numbered and 25 have a registered kill criterion. Both use existing data or scheduled survey data,
-          so both are listed with Tier 1 (<Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1: Existing Data</Link>),
-          even though the ID-range rule above does not cover them. Suffixes: <code>a</code> = amended sub-test
-          registered after the parent was withdrawn (TEST-04a); <code>s</code> = substituted protocol, run on a
-          different sample than the one registered (TEST-03s). Both suffixes mark a test that is{' '}
-          <em>not</em> the registered one and must not be read as the parent&apos;s result.{' '}
-          <em style={{ color: 'var(--color-text-muted)' }}>(Namespace and suffix grammar stated here
-          2026-08-10, after a simulated-visitor Pass 3 found TEST-11 denoting two unrelated experiments and Pass 2 found
-          the suffix convention undocumented. The Cassini squeeze was renumbered 11 &rarr; 25 to clear the
-          collision.)</em> Tier 1 cards live on the{' '}
-          <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1 page</Link>{' '}
-          (each test card has an anchor: e.g., <code style={{ fontSize: '0.8rem' }}>/tier-1-existing#TEST-04a</code>).
-          Cross-references elsewhere on the site to TEST-NN resolve directly to those cards.
-        </p>
-
         <div style={{
-          background: 'rgba(16, 185, 129, 0.08)',
-          border: '1px solid rgba(16, 185, 129, 0.3)',
-          borderRadius: '0.5rem',
-          padding: '1rem 1.25rem',
-          marginBottom: '2rem',
+          background: 'rgba(239, 68, 68, 0.07)',
+          border: '1px solid rgba(239, 68, 68, 0.3)',
+          borderRadius: '0.375rem',
+          padding: '0.7rem 1rem',
+          marginBottom: '1.25rem',
+          fontSize: '0.875rem',
+          color: 'var(--color-text-secondary)',
         }}>
-          <h2 style={{ fontSize: '1rem', margin: '0 0 0.75rem', color: '#10b981' }}>
-            What&apos;s Already Been Analyzed
-          </h2>
-          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '0.75rem' }}>
-            The &ldquo;Pre-registered &amp; Completed: 0&rdquo; tile below refers to the 24 registry experiments above — none have been
-            run as formal pre-registered tests. Separately, the framework has been checked against existing
-            datasets with these results:
-          </p>
-          <ul style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', margin: '0 0 0.5rem', paddingLeft: '1.25rem' }}>
-            <li><strong>RAR transition shape</strong> (2807 SPARC points, 2026-05-21): γ=2 compander at ΔBIC=+184 by point with Υ frozen, +46 with each law&apos;s own Υ (ΔBIC: difference in Bayesian Information Criterion; positive disfavours the first model): disfavoured at about 2σ; free-γ=0.49=MOND — <span style={{ color: '#ef4444' }}>FAILED (γ=2); collapses to MOND at fitted γ (curve-equivalence only — the field equation is postulated in the archive, not derived, and the version stated there is eliminated a priori — corrected 2026-08-09 from &ldquo;no action, no Lagrangian, no dynamics&rdquo;). Galaxy tests that selected Synchronism over MOND: 0 (2 discriminated, TEST-09 and TEST-10, and both selected MOND).</span>{' '}
-              </li>
-            <li><strong>Galaxy rotation</strong> (14,610 galaxies run: 175 SPARC + 14,435 ALFALFA-SDSS after the quality cut; 14,760 = 175 + 14,585 before it &mdash; the site quotes the sample actually run): qualitative curve match — <span style={{ color: '#f59e0b' }}>MOND reparametrization</span>, not novel</li>
-            <li><strong>TEST-03 TFR scatter</strong>: <span style={{ color: '#f59e0b' }}>NEVER RUN AS REGISTERED</span> — the R&sup2; = 0.14 figure previously reported here was a metric conflation (morphology statistic on N &asymp; 171, not the registered test on N = 14,585; corrected 2026-07-09). The environment claim was later executed 2026-07-14 (research repo): r&sup2; = 0.0001, ~900&times; under the kill bar (r&sup2; &lt; 0.09) and ~1,400&times; under the framework&apos;s &gt;20% claim (r = 0.012) — <span style={{ color: '#ef4444' }}>environment prediction REFUTED by execution</span>. <strong>But not as registered</strong> (declared 2026-07-27): that run used N = 141 SPARC galaxies vs Cosmicflows-4 ambient density, not the registered N = 14,585 ALFALFA-SDSS cluster/field/void classification — different dataset, different proxy, ~100&times; smaller sample. It is designated <strong>TEST-03s</strong> and the registered TEST-03 remains unrun and runnable. Read the census as <strong>3 registered kills + 1 substituted-protocol kill</strong>, not 4 identical ones</li>
-            <li><strong>DESI fσ₈ (TEST-04a)</strong>: <span style={{ color: '#f59e0b' }}>UNDERPOWERED AS REGISTERED; not counted as a refutation, not Failed &mdash; ~0.9σ on the registered fσ₈(z=0.51) against a 3σ bar; the 2.4σ disfavor is on σ₈, a GR-conditioned statistic; post-hoc either way</span> <span style={{ color: 'var(--color-text-muted)' }}>(prediction 0.418 sits ~1.5σ from the DESI DR1 LRG1 value 0.516 +0.057/−0.066; the registered fσ₈(z=0.51) &gt; 0.46 threshold is crossed on the point estimate but only by ~0.9σ, short of the &gt;3σ it was registered to deliver; that &gt;3σ presumed σ &asymp; 0.014, and DR1 delivers ~0.066, 4.7&times; larger; corrected 2026-07-14, restated in this three-number form 2026-09-15, numbers corrected 2026-10-10 when the 1.16 ± 0.13 ratio used since May turned out to be Table 9&apos;s QSO row; the widely-quoted 2.4σ disfavor is on σ₈, a GR-conditioned statistic that cannot falsify modified growth; DESI&apos;s own MG analysis gives μ₀ within 1σ of zero. Not counted in the refutation census. DR2 both-outcome pre-commitment registered 2026-07-17 — the program&apos;s first prospective registration; as adopted, its kill branch fires with under 1% probability if &Lambda;CDM is true, found 2026-09-21, and re-registering gates on the project lead)</span></li>
-            <li><strong>Chemistry boundary consistency</strong> (1,703 logged sessions, a counter rather than a census): 89% consistent — <span style={{ color: '#f59e0b' }}>calibration set, not blind test</span></li>
-            <li><strong>Superconductivity (η factor)</strong>: reproduces Abrikosov-Gor&apos;kov formula — <span style={{ color: '#f59e0b' }}>reparametrization</span></li>
-            <li><strong>Born rule</strong>: reproduces |α|² via coherence conservation — <span style={{ color: '#f59e0b' }}>reparametrization</span> (no deviation predicted)</li>
-          </ul>
-          <Link href="/honest-assessment" style={{ color: '#10b981', fontSize: '0.85rem' }}>
-            Full ledger: wins, failures, and reparametrizations &rarr;
+          <strong style={{ color: '#ef4444' }}>Pre-registration status:</strong>{' '}
+          None of the 24 registry experiments (TEST-01 to TEST-24) was formally pre-registered before the data was available.
+          This means results cannot be treated as prospective predictions &mdash; they are retrospective
+          consistency checks until a kill criterion is publicly registered <em>before</em> the relevant
+          dataset is analyzed. <strong>Two words, kept apart:</strong> <em>registered</em> means the kill criterion was
+          written down before the test was <em>run</em>; <em>pre-registered</em> means before the <em>data existed</em>.
+          TEST-09&apos;s BTFR (baryonic Tully&ndash;Fisher relation: a galaxy&apos;s baryon mass against its rotation speed) kill is registered, not pre-registered: its &gt;&nbsp;0.3 threshold was fixed on 2026-04-24, eleven
+          weeks before the 2026-07-14 run, but SPARC (a public catalogue of 175 galaxy rotation curves) had been public since 2016. So when Honest Assessment calls it a
+          &ldquo;registered kill&rdquo;, that and this box agree.{' '}
+          <Link href="/research-philosophy#kill-criterion-audit-trail" style={{ color: '#ef4444' }}>
+            See the prediction audit trail →
           </Link>
         </div>
-
+        <h2>TEST-26: the one prospective test</h2>
         <div style={{
           background: 'rgba(139,92,246,0.07)',
           border: '1px solid rgba(139,92,246,0.3)',
@@ -291,28 +251,6 @@ export default function TestCatalog() {
           <Link href="/dark-energy" style={{ color: 'var(--color-accent-violet)' }}>Dark Energy &amp; DESI</Link>.
         </div>
 
-        <h2>Overview by Tier</h2>
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', marginBottom: '1.5rem' }}>
-          {tiers.map(t => (
-            <Link key={t.tier} href={t.href} style={{ textDecoration: 'none' }}>
-              <div className="card" style={{ cursor: 'pointer' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '0.5rem' }}>
-                  <h3>{t.tier}</h3>
-                  <span style={{ color: t.color, fontFamily: 'monospace', fontSize: '0.85rem' }}>
-                    {t.count} tests
-                  </span>
-                </div>
-                <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '0.5rem' }}>
-                  {t.desc}
-                </p>
-                <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>
-                  Cost: {t.cost} &nbsp;&bull;&nbsp; Timeline: {t.time}
-                </p>
-              </div>
-            </Link>
-          ))}
-        </div>
-
         <h2>Recommendation</h2>
         <div className="card card-highlight" style={{ marginBottom: '1.5rem' }}>
           <p style={{ color: 'var(--color-text-secondary)' }}>
@@ -354,6 +292,57 @@ export default function TestCatalog() {
           </p>
         </div>
 
+        <h2 id="how-the-registry-works" style={{ scrollMarginTop: '5rem' }}>How this registry works</h2>
+        <div style={{
+          background: 'rgba(255,255,255,0.03)',
+          border: '1px solid var(--color-dark-border)',
+          borderRadius: '0.375rem',
+          padding: '0.7rem 1rem',
+          marginBottom: '1.25rem',
+          fontSize: '0.8rem',
+          color: 'var(--color-text-muted)',
+        }}>
+          {/* 2026-12-08: was one ~400-word paragraph listing badges, operational states, lifecycle verbs and retired labels
+              (technical-writer visitor). Readers need the nine badges; the rest is one link away. */}
+          <strong style={{ color: 'var(--color-text-secondary)' }}>The nine status badges</strong>
+          <ul style={{ margin: '0.35rem 0 0.35rem', paddingLeft: '1.1rem' }}>
+            {BADGES.filter((x) => x.family === 'mrh' || x.family === 'descriptive').map((x) => (
+              <li key={x.name}><span style={{ color: x.color }}>■ {x.name}</span> — {x.oneLiner}</li>
+            ))}
+          </ul>
+          Cards also show a <em>state</em> (what the test can still do), which is not a verdict.{' '}
+          <Link href="/glossary#test-card-states" style={{ color: 'var(--color-accent-blue)' }}>States, one line each →</Link>{' '}
+          <Link href="/honest-assessment#validation-badge-definitions" style={{ color: 'var(--color-accent-blue)' }}>Full badge definitions →</Link>
+        </div>
+        <p>
+          Synchronism has defined 24 experiments in its original registry (TEST-01 through TEST-24; TEST-25 and TEST-26
+          below were added after the registry closed), each with a kill-criterion field organized into four tiers
+          by cost and feasibility. Every experiment has a kill-criterion <em>field</em>; most of those fields are not yet
+          specific enough to fire. Counted 2026-09-18 over the 26 kill fields then on the tier pages (TEST-01&ndash;24, TEST-04a
+          and TEST-25; TEST-26 had no tier-page card yet). Four disjoint groups, summing to 26:
+          {' '}<strong>2</strong> well-formed (a statistic, a threshold and a significance the data can deliver: TEST-06, TEST-25);
+          {' '}<strong>2</strong> state a significance their data cannot deliver (TEST-01, TEST-04a);
+          {' '}<strong>11</strong> contain a number but no significance (TEST-02, 03, 04, 08, 09, 10, 11, 13, 15, 19, 21);
+          {' '}<strong>11</strong> contain no number at all, one of which (TEST-07) reads &ldquo;not falsifiable as stated&rdquo;.
+          2 + 2 + 11 + 11 = 26. See <Link href="/falsifiability" style={{ color: 'var(--color-accent-blue)' }}>Falsifiability</Link> for the count. This page covers <em>proposed</em> tests; for results
+          on what has actually been analyzed, see below.
+        </p>
+        <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '1rem' }}>
+          Tests use <strong>one flat namespace</strong>: TEST-01 &hellip; TEST-24 across the four tiers
+          (Tier 1 = 01&ndash;10, Tier 2 = 11&ndash;14, Tier 3 = 15&ndash;21, Tier 4 = 22&ndash;24), plus <strong>TEST-25</strong>,
+          the Cassini/SPARC squeeze added out-of-band 2026-07-28, and <strong>TEST-26</strong>, the DESI (Dark Energy Spectroscopic Instrument) DR3
+          dark-energy class no-go (proposed 2026-08-10, prospective; kill or tie for the framework as postulated, select only
+          on the mean-density reading). <strong>TEST-26 is numbered in this list but not registered:</strong> its kill text has not been adopted. So 26 tests are numbered and 25 have a registered kill criterion. Both use existing data or scheduled survey data,
+          so both are listed with Tier 1 (<Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1: Existing Data</Link>),
+          even though the ID-range rule above does not cover them. Suffixes: <code>a</code> = amended sub-test
+          registered after the parent was withdrawn (TEST-04a); <code>s</code> = substituted protocol, run on a
+          different sample than the one registered (TEST-03s). Both suffixes mark a test that is{' '}
+          <em>not</em> the registered one and must not be read as the parent&apos;s result. Tier 1 cards live on the{' '}
+          <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1 page</Link>{' '}
+          (each test card has an anchor: e.g., <code style={{ fontSize: '0.8rem' }}>/tier-1-existing#TEST-04a</code>).
+          Cross-references elsewhere on the site to TEST-NN resolve directly to those cards.
+        </p>
+
         <h2>Status</h2>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1rem', marginBottom: '0.5rem' }}>
           <div className="card" style={{ textAlign: 'center' }}>
@@ -375,7 +364,7 @@ export default function TestCatalog() {
           carries the variant 04a and the 2 tests added later, TEST-25 and TEST-26. 10 + 1 + 2 = 13.{' '}
           The &ldquo;Pre-registered &amp; Completed: 0&rdquo; counts only tests whose kill criterion was registered
           <em> before</em> the relevant dataset was analyzed. This is distinct from the retrospective analyses
-          in the &ldquo;What&apos;s Already Been Analyzed&rdquo; box above (galaxy rotation, chemistry, TEST-03/04a).
+          in &ldquo;What&apos;s Already Been Analyzed&rdquo; above (galaxy rotation, chemistry, TEST-03/04a).
           Those analyses produced results, but they were not pre-registered prospective predictions.
         </p>
 

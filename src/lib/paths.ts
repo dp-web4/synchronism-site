@@ -13,6 +13,9 @@ export interface PathStep {
    *  an honest-by-mission site publishing a time estimate that is off by 3x is
    *  a credibility cost out of all proportion to the fix. */
   time?: string;
+  /** Time if the reader stops where the page itself says they can (measured 2026-12-16 at ~200 wpm from text visible on a
+   *  phone with folds closed). Shown on /learning-paths instead of `time`; the landing hero still uses `time` (its wording is dp's). */
+  short?: string;
   /** Optional in-page anchor the learning-paths index links to (PathNav still matches by href). */
   anchor?: string;
 }
@@ -31,16 +34,16 @@ export interface LearningPath {
 export const learningPaths: LearningPath[] = [
   {
     name: 'Beginner',
-    timeEstimate: '~37 min on the short route (step 5\'s summary box); 3 hours or more reading every page in full',
+    timeEstimate: '~15 min if you stop where each page says you can; ~37 min if you read a bit past those points; 3 hours or more for every page in full',
     desc: 'No physics background needed. Plain language, core concepts only. Keep the Glossary open alongside for any word you trip on. Step 5 (Honest Assessment) is the site\'s long audit page — on this path, read its "If you read nothing else" box and stop there; the full read (over 30,000 words, about 2 hours on its own) is for when you want the evidence rather than the verdict.',
     color: '#10b981',
     kind: 'difficulty',
     steps: [
-      { title: 'Why Synchronism?', href: '/why-synchronism', time: '~8 min; the technical fold is optional' },
-      { title: 'First Encounter', href: '/first-encounter', time: '~10 min' },
-      { title: 'Galaxy Curve Plotter', href: '/galaxy-plotter', time: '~6 min: read the green "three things" box at the top, then pick a galaxy' },
-      { title: 'What Synchronism Is Not', href: '/what-synchronism-is-not', time: '~9 min' },
-      { title: 'Honest Assessment', href: '/honest-assessment', anchor: 'if-you-read-nothing-else', time: '~4 min: the "If you read nothing else" box (the stop on this path); full page over 30,000 words, about 2 hours, optional' },
+      { title: 'Why Synchronism?', href: '/why-synchronism', time: '~8 min; the technical fold is optional', short: '~2 min; the technical fold is optional' },
+      { title: 'First Encounter', href: '/first-encounter', time: '~10 min', short: '~7 min' },
+      { title: 'Galaxy Curve Plotter', href: '/galaxy-plotter', time: '~6 min: read the green "three things" box at the top, then pick a galaxy', short: '~4 min: read the green "three things" box at the top, then pick a galaxy' },
+      { title: 'What Synchronism Is Not', href: '/what-synchronism-is-not', time: '~9 min', short: '~1 min: the box at the top is enough' },
+      { title: 'Honest Assessment', href: '/honest-assessment', anchor: 'if-you-read-nothing-else', time: '~4 min: the "If you read nothing else" box (the stop on this path); full page over 30,000 words, about 2 hours, optional', short: '~2 min: the "If you read nothing else" box (the stop on this path); the full page, over 30,000 words, is optional' },
     ],
   },
   {

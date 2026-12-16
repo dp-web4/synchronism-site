@@ -55,6 +55,41 @@ export default function CoherenceFunction() {
           (an 8-step tour with the same symbols in plain language).
         </div>
 
+        <h2 id="which-c" style={{ scrollMarginTop: '5rem' }}>Which C? Three functions share the symbol</h2>
+        <p style={{ fontSize: '0.9rem' }}>Most galaxy numbers on this site did not use the equation above. This table says which result used which.</p>
+          <div style={{ overflowX: 'auto' }}>
+            <table style={{ borderCollapse: 'collapse', fontSize: '0.82rem', width: '100%' }}>
+              <thead>
+                <tr style={{ borderBottom: '1px solid rgba(56,189,248,0.3)', textAlign: 'left' }}>
+                  <th style={{ padding: '0.25rem 0.6rem 0.25rem 0' }}>Name</th>
+                  <th style={{ padding: '0.25rem 0.6rem 0.25rem 0' }}>Formula</th>
+                  <th style={{ padding: '0.25rem 0.6rem 0.25rem 0' }}>Keyed on</th>
+                  <th style={{ padding: '0.25rem 0' }}>Results that used it</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style={{ borderBottom: '1px solid rgba(255,255,255,0.06)', verticalAlign: 'top' }}>
+                  <td style={{ padding: '0.25rem 0.6rem 0.25rem 0' }}><strong>C<sub>&#x03C1;</sub></strong> (the headline)</td>
+                  <td style={{ padding: '0.25rem 0.6rem 0.25rem 0' }}>tanh(&#x03B3; ln(1 + &#x03C1;/&#x03C1;<sub>crit</sub>)), optionally floored at f</td>
+                  <td style={{ padding: '0.25rem 0.6rem 0.25rem 0' }}>local density &#x03C1;</td>
+                  <td style={{ padding: '0.25rem 0' }}>&Delta;BIC +2843 (&#x03C1;<sub>crit</sub> free) and +3309 (&#x03C1;<sub>crit</sub> = A&middot;V<sub>flat</sub>&sup2;, A free) head-to-head on SPARC; TEST-03s environment null; SPARC knee grid (floored); globular clusters; Ġ/G from the Sun&apos;s motion vs lunar laser ranging (explorer 2026-09-23: at 1 pc smoothing, 68 of 74 grid laws excluded, 62 at 10 pc; survivors are locally Newtonian; holds under L2 and L3); under L3 only, at smoothing &le;&nbsp;0.3 pc, planetary perihelia via the striction force sourced by the Sun&apos;s self-energy (explorer 2026-10-19: closes that window for 21 of 32 &#x03B3; = 0.489 laws). In cosmology the same formula is read on the <em>mean</em> matter density: &#x03B3; = 0.487 &plusmn; 0.02 on DESI (that is &Lambda;); read on the local density as a fluid, P(k) pins &#x03B3; = &frac12; to 5&times;10<sup>&minus;6</sup></td>
+                </tr>
+                <tr style={{ borderBottom: '1px solid rgba(255,255,255,0.06)', verticalAlign: 'top' }}>
+                  <td style={{ padding: '0.25rem 0.6rem 0.25rem 0' }}><strong>C<sub>g</sub></strong></td>
+                  <td style={{ padding: '0.25rem 0.6rem 0.25rem 0' }}>tanh(&#x03B3; ln(1 + g<sub>obs</sub>/a&#x2080;&prime;)), solved implicitly</td>
+                  <td style={{ padding: '0.25rem 0.6rem 0.25rem 0' }}>observed acceleration (MOND&apos;s variable)</td>
+                  <td style={{ padding: '0.25rem 0' }}>&#x03B3; = 0.489 fit; &Delta;BIC +184 at &#x03B3; = 2 (RAR shape, Υ frozen; +46 with Υ free per law; &asymp;&nbsp;+11 with the galaxy as the unit); form-selection table; Cassini (TEST-25)</td>
+                </tr>
+                <tr style={{ verticalAlign: 'top' }}>
+                  <td style={{ padding: '0.25rem 0.6rem 0.25rem 0' }}><strong>C<sub>a</sub></strong> (the ceiling)</td>
+                  <td style={{ padding: '0.25rem 0.6rem 0.25rem 0' }}>&#x03A9;<sub>m</sub> + (1&minus;&#x03A9;<sub>m</sub>)&middot;x/(1+x), x = (g<sub>bar</sub>/a&#x2080;)<sup>1/&phi;</sup> (&phi; = 1.618, the golden ratio; exponent 0.618, fitted then named); no tanh, no &#x03B3;</td>
+                  <td style={{ padding: '0.25rem 0.6rem 0.25rem 0' }}>baryonic acceleration</td>
+                  <td style={{ padding: '0.25rem 0' }}>TEST-09 (BTFR slope) and TEST-10 (dark-matter fraction), the boost-ceiling kills</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        <h2>What the equation is, algebraically</h2>
         <div style={{ background: 'rgba(139,92,246,0.07)', border: '1px solid rgba(139,92,246,0.3)', borderRadius: '0.375rem', padding: '0.75rem 1rem', marginBottom: '1rem', fontSize: '0.88rem', color: 'var(--color-text-secondary)' }}>
           <strong style={{ color: 'var(--color-accent-violet)' }}>The most clarifying algebraic fact about this
           equation (moved here 2026-07-18 — it previously lived only on the walkthrough):</strong>{' '}
@@ -107,6 +142,7 @@ export default function CoherenceFunction() {
           </span>
         </div>
 
+        <h2>How C enters gravity</h2>
         <div id="how-c-enters-dynamics" style={{ background: 'rgba(56,189,248,0.07)', border: '1px solid rgba(56,189,248,0.3)', borderRadius: '0.375rem', padding: '0.75rem 1rem', marginBottom: '1rem', fontSize: '0.88rem', color: 'var(--color-text-secondary)' }}>
           <strong style={{ color: '#38bdf8' }}>How C enters dynamics &mdash; in one place.</strong>{' '}
           C(&#x03C1;) on its own predicts nothing; it has to be coupled to gravity.
@@ -115,7 +151,7 @@ export default function CoherenceFunction() {
             <li><strong>The floor.</strong> Some galaxy tests use a <em>floored</em> C, with a minimum value
               f = &#x03A9;<sub>m</sub> = 0.315. The unfloored headline form goes to 0 as &#x03C1; &rarr; 0, which makes any
               1/C boost unbounded; the floor is what creates the boost ceiling B &le; 1/f = 3.17. It is asserted, not derived.
-              Which tests use which floored function is in the table below this list. The two ceiling kills
+              Which tests use which floored function is in <a href="#which-c" style={{ color: 'var(--color-accent-blue)' }}>the table above</a>. The two ceiling kills
               evaluated an acceleration-keyed C with no tanh and no &#x03C1;.</li>
             <li><strong>The coupling: two live forms.</strong> (a) Algebraic g<sub>obs</sub> = g<sub>bar</sub>/C, the reading
               behind f<sub>DM</sub> = 1 &minus; C and the ledger. (b) The field equation
@@ -159,39 +195,6 @@ export default function CoherenceFunction() {
               40&ndash;110 of 153 discs. These verdicts therefore hold at fixed disc thickness. A self-consistent vertical equilibrium has not been
               solved (explorer 2026-11-14).</li>
           </ol>
-          <p style={{ margin: '0.75rem 0 0.35rem', fontWeight: 600 }}>Which C, in one table</p>
-          <div style={{ overflowX: 'auto' }}>
-            <table style={{ borderCollapse: 'collapse', fontSize: '0.82rem', width: '100%' }}>
-              <thead>
-                <tr style={{ borderBottom: '1px solid rgba(56,189,248,0.3)', textAlign: 'left' }}>
-                  <th style={{ padding: '0.25rem 0.6rem 0.25rem 0' }}>Name</th>
-                  <th style={{ padding: '0.25rem 0.6rem 0.25rem 0' }}>Formula</th>
-                  <th style={{ padding: '0.25rem 0.6rem 0.25rem 0' }}>Keyed on</th>
-                  <th style={{ padding: '0.25rem 0' }}>Results that used it</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr style={{ borderBottom: '1px solid rgba(255,255,255,0.06)', verticalAlign: 'top' }}>
-                  <td style={{ padding: '0.25rem 0.6rem 0.25rem 0' }}><strong>C<sub>&#x03C1;</sub></strong> (the headline)</td>
-                  <td style={{ padding: '0.25rem 0.6rem 0.25rem 0' }}>tanh(&#x03B3; ln(1 + &#x03C1;/&#x03C1;<sub>crit</sub>)), optionally floored at f</td>
-                  <td style={{ padding: '0.25rem 0.6rem 0.25rem 0' }}>local density &#x03C1;</td>
-                  <td style={{ padding: '0.25rem 0' }}>&Delta;BIC +2843 (&#x03C1;<sub>crit</sub> free) and +3309 (&#x03C1;<sub>crit</sub> = A&middot;V<sub>flat</sub>&sup2;, A free) head-to-head on SPARC; TEST-03s environment null; SPARC knee grid (floored); globular clusters; Ġ/G from the Sun&apos;s motion vs lunar laser ranging (explorer 2026-09-23: at 1 pc smoothing, 68 of 74 grid laws excluded, 62 at 10 pc; survivors are locally Newtonian; holds under L2 and L3); under L3 only, at smoothing &le;&nbsp;0.3 pc, planetary perihelia via the striction force sourced by the Sun&apos;s self-energy (explorer 2026-10-19: closes that window for 21 of 32 &#x03B3; = 0.489 laws). In cosmology the same formula is read on the <em>mean</em> matter density: &#x03B3; = 0.487 &plusmn; 0.02 on DESI (that is &Lambda;); read on the local density as a fluid, P(k) pins &#x03B3; = &frac12; to 5&times;10<sup>&minus;6</sup></td>
-                </tr>
-                <tr style={{ borderBottom: '1px solid rgba(255,255,255,0.06)', verticalAlign: 'top' }}>
-                  <td style={{ padding: '0.25rem 0.6rem 0.25rem 0' }}><strong>C<sub>g</sub></strong></td>
-                  <td style={{ padding: '0.25rem 0.6rem 0.25rem 0' }}>tanh(&#x03B3; ln(1 + g<sub>obs</sub>/a&#x2080;&prime;)), solved implicitly</td>
-                  <td style={{ padding: '0.25rem 0.6rem 0.25rem 0' }}>observed acceleration (MOND&apos;s variable)</td>
-                  <td style={{ padding: '0.25rem 0' }}>&#x03B3; = 0.489 fit; &Delta;BIC +184 at &#x03B3; = 2 (RAR shape, Υ frozen; +46 with Υ free per law; &asymp;&nbsp;+11 with the galaxy as the unit); form-selection table; Cassini (TEST-25)</td>
-                </tr>
-                <tr style={{ verticalAlign: 'top' }}>
-                  <td style={{ padding: '0.25rem 0.6rem 0.25rem 0' }}><strong>C<sub>a</sub></strong> (the ceiling)</td>
-                  <td style={{ padding: '0.25rem 0.6rem 0.25rem 0' }}>&#x03A9;<sub>m</sub> + (1&minus;&#x03A9;<sub>m</sub>)&middot;x/(1+x), x = (g<sub>bar</sub>/a&#x2080;)<sup>1/&phi;</sup> (&phi; = 1.618, the golden ratio; exponent 0.618, fitted then named); no tanh, no &#x03B3;</td>
-                  <td style={{ padding: '0.25rem 0.6rem 0.25rem 0' }}>baryonic acceleration</td>
-                  <td style={{ padding: '0.25rem 0' }}>TEST-09 (BTFR slope) and TEST-10 (dark-matter fraction), the boost-ceiling kills</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
           <p style={{ fontSize: '0.82rem', color: 'var(--color-text-secondary)', margin: '0.5rem 0 0' }}>
             <strong>Which &#x03B3;.</strong> The symbol carries different numbers in different rows, and they are not one
             parameter measured several times. &#x03B3; &asymp; 0.489 is the <strong>C<sub>g</sub></strong> fit (acceleration-keyed; the deep-MOND regime identifies only a&#x2080;&prime;/&#x03B3;, and &#x03B3; itself is constrained only weakly, by the transition shape: &plusmn; 0.11, 0.43&ndash;0.95 with nuisances refit). The density-keyed <strong>C<sub>&#x03C1;</sub></strong> fitted on SPARC goes to
@@ -320,16 +323,11 @@ export default function CoherenceFunction() {
           <li><strong>Handles extremes</strong>: &#x03C1; &rarr; 0 gives C &rarr; 0, &#x03C1; &rarr; &infin; gives C &rarr; 1</li>
         </ul>
         <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', background: 'rgba(239,68,68,0.06)', border: '1px solid rgba(239,68,68,0.25)', borderRadius: '0.375rem', padding: '0.6rem 0.9rem' }}>
-          <strong style={{ color: '#ef4444' }}>The site&apos;s own flagship chemistry result contradicts this axiom
-          (explorer finding, 2026-07-29):</strong> C(&#x03C1;) as written is monotone <em>increasing</em> in
-          density for any &#x03B3;, &#x03C1;<sub>crit</sub> &gt; 0. But <Link href="/sound-velocity" style={{ color: '#ef4444' }}>Sound
-          Velocity</Link> &mdash; the site&apos;s strongest single chemistry correlation &mdash; ranks diamond
-          (&#x03C1; = 3.51 g/cm&sup3;) as <em>more</em> coherent than lead (&#x03C1; = 11.34 g/cm&sup3;): higher
-          density, lower coherence. Because C is strictly increasing in &#x03C1;, its rank correlation with any property equals &#x03C1;&apos;s own:
-          Spearman(&#x03C1;, sound velocity) = &minus;0.32, independent of &#x03B3; and &#x03C1;<sub>crit</sub> by construction &mdash; the opposite sign from what this monotonicity property requires.
-          Either the chemistry sector uses a different (inverse) orientation of C that this page does not
-          document, or this axiom is violated by the framework&apos;s own strongest empirical claim. Not yet
-          resolved.
+          <strong style={{ color: '#ef4444' }}>Density alone does not order real materials this way.</strong> C(&#x03C1;) rises with density for any
+          &#x03B3; and &#x03C1;<sub>crit</sub>, so its rank correlation with any property equals density&apos;s own. For the speed of sound that is
+          &minus;0.32, the wrong sign: diamond is lighter than lead and carries sound far faster. The strong correlation on{' '}
+          <Link href="/sound-velocity" style={{ color: '#ef4444' }}>Sound Velocity</Link> is not a test of this function. It uses a different variable,
+          which already contains the answer (<Link href="/chemistry-correlation-explorer" style={{ color: '#ef4444' }}>Chemistry Explorer</Link>).
         </p>
         <p>
           Several compander functions satisfy the four qualitative constraints — but as of 2026-07-22 the
@@ -370,8 +368,7 @@ export default function CoherenceFunction() {
         </p>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
           <strong>Saturation note:</strong> At &#x03B3; = 2, C(&#x03C1;) saturates within ~1 decade of &#x03C1;<sub>crit</sub>{' '}
-          (C(10&#x00B7;&#x03C1;<sub>crit</sub>) &#x2248; 0.9999). The coherence transition is a sharp but smooth
-          saturation (a companding curve) — analytic, with no non-analyticity or critical exponents, so
+          (C(10&#x00B7;&#x03C1;<sub>crit</sub>) &#x2248; 0.9999). It is a smooth saturation, at least 1.17 decades wide at any &#x03B3; (a companding curve) — analytic, with no non-analyticity or critical exponents, so
           &ldquo;phase transition&rdquo; is a loose description, not a literal one. Each system has its own
           &#x03C1;<sub>crit</sub>, so what is universal is the <em>form</em> of the crossover, not its location.
         </p>

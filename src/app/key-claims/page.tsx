@@ -56,7 +56,7 @@ export default function KeyClaims() {
           <span style={{ fontSize: '0.85rem' }}>
             The rest of this page is written for readers with some physics. If the three sentences are enough, go on with the{' '}
             <Link href="/why-synchronism" style={{ color: 'var(--color-accent-blue)' }}>Beginner Path</Link> or read{' '}
-            <Link href="/honest-assessment#plain-summary" style={{ color: 'var(--color-accent-blue)' }}>what failed, in one paragraph</Link>.
+            <Link href="/honest-assessment#plain-summary" style={{ color: 'var(--color-accent-blue)' }}>what a non-physicist should take away</Link>.
           </span>
         </div>
 

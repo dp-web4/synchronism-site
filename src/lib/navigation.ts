@@ -114,7 +114,7 @@ export const navigationTree: NavigationTree = {
     {
       title: 'Reference Density (\u03C1_crit)',
       href: '/critical-density',
-      desc: '\u03C1_crit = A V_flat\u00B2: the saturation knee of C(\u03C1), a reference scale, not a transition point',
+      desc: '\u03C1_crit = 0.028\u00B7V^0.5 in the archive: where C(\u03C1) bends, a reference density, not a transition point',
       keywords: ['density', 'critical', 'rho_crit', 'transition', 'threshold'],
       prerequisites: ['/coherence-function'],
       related: ['/gamma-parameter', '/parameter-derivations'],
@@ -450,7 +450,15 @@ export const navigationTree: NavigationTree = {
       href: '/for-researchers',
       desc: 'Results an outside researcher can reuse, each with its limits; cite the finding file at a commit',
       keywords: ['researchers', 'citable', 'no-go', 'locality', 'A2ACW', 'null result', 'deliverables', 'expert'],
-      related: ['/honest-assessment', '/a2acw', '/research-philosophy'],
+      related: ['/honest-assessment', '/lunar-ranging-bound', '/a2acw', '/research-philosophy'],
+    },
+    {
+      title: 'Lunar Ranging vs Density-Dependent Gravity',
+      href: '/lunar-ranging-bound',
+      desc: 'A bound other theories can reuse: a G set by local density would drift, and the Moon says it does not',
+      keywords: ['lunar laser ranging', 'LLR', 'varying G', 'Gdot', 'density', 'smoothing', 'kernel', 'bound', 'Refracted Gravity'],
+      prerequisites: ['/for-researchers'],
+      related: ['/for-researchers', '/wide-binaries', '/critical-density'],
     },
     {
       title: 'Research Philosophy',
@@ -483,7 +491,7 @@ export const navigationTree: NavigationTree = {
     {
       title: 'Autonomous Research',
       href: '/autonomous-research',
-      desc: '3,308 sessions run by AI agents, with a human (dp) overseeing direction and the ledger',
+      desc: '3,308 sessions run by AI agents, with one person (dp) setting direction',
       keywords: ['autonomous', 'research', 'sessions', 'AI', 'automated', 'agent'],
       related: ['/a2acw', '/publisher-track'],
     },
@@ -521,7 +529,7 @@ export const navigationTree: NavigationTree = {
     {
       title: 'Tier 1: Existing Data',
       href: '/tier-1-existing',
-      desc: '10 tests using available datasets',
+      desc: 'Tests that use existing public data, with a verdict on each',
       keywords: ['tier 1', 'existing', 'data', 'Gaia', 'SPARC', 'reanalysis'],
       prerequisites: ['/test-catalog'],
       related: ['/tier-2-pilots', '/galaxy-rotation'],

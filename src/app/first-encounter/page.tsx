@@ -52,18 +52,18 @@ The equation does worse. It sees only crowding, and ice is less crowded than wat
 MOND is a 40-year-old rival idea: gravity itself gets stronger than Newton predicts in very weak fields, so no dark matter is needed. The next section says more.`,
     more: `γ in three lines:
 (1) The proposed formula, γ = 2/√N_corr (N_corr: how many particles move together as a unit): failed. Where it made a checkable prediction, the sign came out backwards (below).
-(2) γ = 2, the framework's own choice for galaxies: does slightly worse than MOND (a close call) on real rotation curves.
+(2) γ = 2, the framework's own choice for galaxies: slightly worse than MOND on real rotation curves (a close call), and ruled out by Solar System tracking.
 (3) γ fitted freely ≈ 0.5: exactly MOND's own formula, so nothing new survives.
 
 "Predicted" means the number was fixed before looking at the data; "fitted" means a knob was turned until the curve matched. A fitted match is not evidence, and here the tuned knob lands on an older, already-known theory.
 
 The backwards sign, in plain words: the formula said galaxies with fewer stars moving together should sit further above the standard galaxy rotation relation, and the real galaxies did the reverse. N_corr also had to be defined differently in every field to make it work.
 
-Two details: the turn never gets narrower than about a factor of 15 in density, at any γ; and γ = 2 does slightly worse than MOND (a close call), once whole galaxies rather than individual data points are counted.
+Two details: the turn never gets narrower than about a factor of 15 in density, at any γ, and the close call for γ = 2 is what you get when whole galaxies, not individual data points, are counted.
 
 When γ was fitted material by material in chemistry, most values landed near 1. They were fitted, not predicted, and nothing in the curve singles out γ ≈ 1.`,
     numbers: `Predicted correlation +0.55, measured −0.55: the same size, opposite sign. The 0.55 is the correlation between the formula's γ and how far each galaxy sits from the standard galaxy rotation relation.`,
-    highlight: 'In short: the rule for γ (more particles moving together, smaller γ) failed. The γ the framework chose does slightly worse than MOND, an older rival theory (a close call). When we tuned γ until it matched galaxies, the equation turned into MOND, so it added nothing new there.',
+    highlight: 'γ is the setting on the dial. We tried three ways to set it. A rule for predicting it failed. The value we first chose did a little worse than an older theory, MOND, on galaxies, and the Solar System rules it out. The value that fits galaxies best turns the equation into MOND.',
   },
   {
     title: 'Scale Up: Galaxies',
@@ -154,7 +154,7 @@ export default function FirstEncounter() {
       </div>
 
       <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '2rem' }}>
-        7 short sections, about 10 minutes in all.
+        7 short sections, about 7 minutes in all.
       </p>
 
       {/* All parts are in the server HTML (crawlers and no-JS readers get A–G); the stepper only

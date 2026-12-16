@@ -7,8 +7,8 @@ import ValidationBadge from '@/components/ValidationBadge';
 import { THIRD_PARTY_CLAIM_LABEL, BOUNDED_BOOST_JOINT } from '@/lib/ledger';
 
 export const metadata: Metadata = {
-  title: 'For Researchers: What\'s Citable',
-  description: 'Six citable negative results extracted from the failure documentation: the local-density locality no-go, dim-4 LIV naturalness gap for absolute-time substrates, the B1 CHSH check (Bell illustrated; two nonlocal construction nulls), density-keyed unidentifiability (knee above the sampled density ⇒ interpolant unmeasurable), the globular-cluster exclusion window on density-keyed knees (L2-conditional, quoted as residuals), and the lunar-laser-ranging Ġ/G no-go for ambient-density-keyed G (the most transferable). Plus one DESI power calculation (mechanism withdrawn, not citable) and one open question about the audit instrument (A2ACW), which is not a citable null.',
+  title: 'For Researchers: What You Can Reuse',
+  description: 'Results an outside researcher can reuse, each with its limits: results about other people\'s theories, six negative results about this framework\'s own branches (the lunar-ranging bound on density-dependent G is the most transferable), and two measurements about AI-run science.',
 };
 
 export default function ForResearchers() {
@@ -37,7 +37,7 @@ export default function ForResearchers() {
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#ot-draco" style={{ color: 'var(--color-accent-blue)' }}>Draco vs saturating-boost gravity</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Caps on the boost below about 11&ndash;23 are excluded; Crater II is disrupting and is not used</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#ot-a0z" style={{ color: 'var(--color-accent-blue)' }}>a&#x2080;(z): MOND vs &Lambda;CDM</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Three datasets read it three ways; RC100 gives n = 0.0 &plusmn; 0.5 against n &asymp; 1</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#which-dynamics" style={{ color: 'var(--color-accent-blue)' }}>Refracted Gravity: force law</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Its field equation (the L2 form) gives an isolated lopsided body a net self-force, so momentum is not conserved, but at RG&apos;s disc calibration it is ~2&times;10<sup>&minus;4</sup> a&#x2080; (formal; no observable found). The variational repair is the large effect</td></tr>
-              <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#gdot-llr" style={{ color: 'var(--color-accent-blue)' }}>Refracted Gravity: covariant completion</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Its published completion fails Cassini and lunar-ranging &#x0120;/G</td></tr>
+              <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><Link href="/lunar-ranging-bound#covariant-rg" style={{ color: 'var(--color-accent-blue)' }}>Refracted Gravity: covariant completion</Link></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Its published completion fails Cassini and lunar-ranging &#x0120;/G</td></tr>
               <tr><td colSpan={2} style={{ padding: '0.6rem 0 0.2rem', fontSize: '0.78rem', textTransform: 'uppercase', letterSpacing: '0.04em', color: 'var(--color-text-muted)' }}>About this framework&apos;s own branches</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#ot-cassini" style={{ color: 'var(--color-accent-blue)' }}>Cassini vs this framework&apos;s acceleration branch</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>At &gamma; = &frac12; it is the simple &mu;, whose Cassini failure is Hees et al. 2016; the whole tanh-log family is excluded at SPARC&apos;s a&#x2080;: 11&ndash;14&sigma; with bulges, 7&sigma; at &gamma; = 2 on the most lenient footing; only the &gamma; &rarr; &infin; limit escapes (2.2&sigma;)</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#locality-no-go" style={{ color: 'var(--color-accent-blue)' }}>1. Local-density no-go</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Worked instance of the RAR&apos;s acceleration (not density) organisation; cite McGaugh 2004 and Lelli et al. 2016/2017</td></tr>
@@ -60,7 +60,7 @@ export default function ForResearchers() {
           <p style={{ margin: '0 0 0.4rem' }}>
             <strong>The front-page question is not what the results below test.</strong> The landing asks how coherence enables emergence
             across scales, with a feedback loop from the larger level back to its parts. The density equation tested on galaxies has no such
-            loop: it is evaluated directly at the input density (<Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>),
+            loop: it is evaluated directly at the input density (<Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>).
             The archive&apos;s one density equation that kept a loop, C&nbsp;=&nbsp;tanh(K(&#x03C1;)&middot;C&nbsp;+&nbsp;h), was fitted to the same SPARC points (explorer 2026-12-13). It fits
             better than the loop-free formula and fails the same kills, because C is still set by local density. So the missing loop is not why the density equation failed.
             The acceleration law that fits, g<sub>obs</sub>&middot;C(g<sub>obs</sub>/a&#x2080;) = g<sub>bar</sub>, is also a fixed point, and it is MOND&apos;s.
@@ -124,7 +124,7 @@ export default function ForResearchers() {
           (striction) dynamics with the knee inside discs, is now closed by a rate rather than a rotation curve. Under
           the action the field equation is unchanged, so lunar laser ranging&apos;s Ġ/G = &minus;Ċ/C bound carries over
           exactly: 68 of 74 density-keyed laws are excluded at a 1 pc smoothing length (62 at 10 pc; the Sun&apos;s own mass is inside the smoothed density, and{' '}
-          <a href="#llr-sun-in-kernel" style={{ color: 'var(--color-accent-blue)' }}>taking it out excludes more, not fewer</a>), the in-disc knees
+          <a href="/lunar-ranging-bound#llr-sun-in-kernel" style={{ color: 'var(--color-accent-blue)' }}>taking it out excludes more, not fewer</a>), the in-disc knees
           among them, and the survivors are &#x03B3; = 2 laws that are Newtonian to 10&#x207B;&#x2078; at the Sun. What L3 adds on top is a striction force sourced by the Sun&apos;s own gravitational
           self-energy, a repulsive &Lambda;-like term on the planets; it is redundant at pc smoothing and closes the
           small-smoothing hole for 21 of 32 &gamma; = 0.489 laws (explorer 2026-10-19, registered{' '}
@@ -224,7 +224,7 @@ export default function ForResearchers() {
               </tr>
             </tbody>
           </table>
-          <p style={{ marginTop: '0.4rem' }}>Two consequences. Cassini&apos;s Q<sub>2</sub> is an external-field observable, so it tests the modified-Poisson row, not the algebraic ones. The perihelion tail tests all three acceleration-keyed rows. C<sub>a</sub> fails it outright (above). For a point-mass Sun QUMOND gives g = &nu;(g<sub>N</sub>/a<sub>0</sub>)g<sub>N</sub> at the planets, the same as the implicit algebraic reading (C<sub>g</sub>), so both are excluded at &gamma; &lt; 0.87 (explorer 2026-11-29; until then this said the perihelion tail tests the first row only). And &ldquo;&rho;&rdquo; means mass density in rows 4&ndash;6; the ontology pages&apos; broader &ldquo;Presence&rdquo; reading has no equation of motion of its own.</p>
+          <p style={{ marginTop: '0.4rem' }}>Two consequences. Cassini&apos;s Q<sub>2</sub> is an external-field observable, so it tests the modified-Poisson row, not the algebraic ones. The perihelion tail tests all three acceleration-keyed rows. C<sub>a</sub> fails it outright (above). For a point-mass Sun QUMOND gives g = &nu;(g<sub>N</sub>/a<sub>0</sub>)g<sub>N</sub> at the planets, the same as the implicit algebraic reading (C<sub>g</sub>), so both are excluded at &gamma; &lt; 0.87. <strong id="l3-acceleration">Those bounds use &mu; = C. The action-derived wiring, &mu;<sub>eff</sub> = C + &frac12;xC&prime;, does no better</strong> (run 2026-12-16, predictions written before the run, one AI session): its leading tail does cancel at &gamma; = 1, so the perihelion floor drops to 0.82, but SPARC fits &gamma; = 0.82 under it as badly as 1.02 under &mu; = C (equal RMS), past the 0.95 edge of the corner in row 2. Cassini is unchanged: 17.2&sigma; at &gamma; = 1 and 15.7&sigma; at &gamma; = 2, against 17.5 and 16.3 for &mu; = C on the same point-level footing (<code>maintainer/scripts/l3_action_derived_solar_system.py</code>). And &ldquo;&rho;&rdquo; means mass density in rows 4&ndash;6; the ontology pages&apos; broader &ldquo;Presence&rdquo; reading has no equation of motion of its own.</p>
         </div>
         <h2 style={{ fontSize: '1.2rem', margin: '1.5rem 0 0.75rem' }}>What differs from MOND, &Lambda;CDM or standard QM, and what a referee asks</h2>
         <div id="distinct-content" style={{ fontSize: '0.9rem', color: 'var(--color-text-secondary)', borderLeft: '3px solid #f59e0b', paddingLeft: '0.75rem', margin: '0 0 1rem', scrollMarginTop: '5rem' }}>
@@ -244,7 +244,7 @@ export default function ForResearchers() {
                   (i) the face-neighbour stencil gives &#x03B7; = &minus;1/18 along an axis and 0 along a body diagonal at its stability limit;
                   (ii) the direction dependence can be removed by a stencil choice, but then &#x03B7; = (&lambda;&sup2; &minus; 1)/12 &lt; 0 for every such stencil (&lambda; = c&middot;tick/spacing), and none of them is stable above &lambda; = &radic;3/2;
                   (iii) at FUNDAMENTALS&apos; one cell per tick (&lambda; = 1), the 651 stable stencils found all depend on direction, with an axis-to-diagonal spread of at least 0.028.
-                  So within this class the p&#x2074; term cannot be made zero, and on the archive&apos;s own tick it cannot be made isotropic. Isotropic quantum-gravity dispersion does not have this pattern. Against the anisotropic d&nbsp;=&nbsp;6 bounds it was checked on 2026-11-26 (explorer, registered, one AI session): about 15 orders below the strongest d&nbsp;=&nbsp;6 photon bound (time-of-flight, LHAASO GRB 221009A). A staggered lattice Maxwell field with transverse-averaged differences has the same pattern, is stable at one cell per tick, and does not split polarisations, so the birefringent d&nbsp;=&nbsp;6 bounds do not apply. Along the six grid axes these &lambda; = 1 stencils are luminal to all orders. The run had predictions written before it ran, and 4 of 5 held; the miss was a stencil with no p&#x2074; term at all, and none exists. Scalar field only. It is not an external review. Separately, one cell per tick is unstable for the face-neighbour stencil (79% of modes grow). The script is <code>maintainer/scripts/grid_dispersion_anisotropy_by_stencil.py</code> in the site repository.</span></td><td style={{ padding: '0.3rem' }}>Isotropic modified dispersion has loop-quantum-gravity precedents (Gambini &amp; Pullin 1999, gr-qc/9809038, photons at linear order; contested). Causal sets are the counter-example: discreteness <em>without</em> Lorentz violation (Bombelli, Henson &amp; Sorkin 2009, gr-qc/0605006). The cubic &#x2113; = 4 pattern belongs to the anisotropic dimension-6 coefficients of the Standard-Model Extension (Kosteleck&yacute; &amp; Mewes 2009, arXiv:0905.0031)</td><td style={{ padding: '0.3rem' }}>None for a scalar or photon stencil: time-of-flight is ~10&sup1;&#x2075; short, birefringence is zero, the photon threshold bound weakens under a shared coefficient, and arrival directions add nothing the spectrum does not. The fermion stencil is the one with data: a continuous-time Wilson neutrino is superluminal off the axes, and the single KM3-230213A event excludes 53% of grid orientations for that Wilson stencil (through pair emission); about five events at &#x2265; 200 PeV would close it. A staggered-fermion neutrino is subluminal everywhere and untouched. So the commitment that would make this a bet that can lose is the fermion action (explorer 2026-11-26)</td></tr>
+                  So within this class the p&#x2074; term cannot be made zero, and on the archive&apos;s own tick it cannot be made isotropic. Isotropic quantum-gravity dispersion does not have this pattern. Against the anisotropic d&nbsp;=&nbsp;6 bounds it was checked on 2026-11-26 (explorer, registered, one AI session): about 15 orders below the strongest d&nbsp;=&nbsp;6 photon bound (time-of-flight, LHAASO GRB 221009A). A staggered lattice Maxwell field with transverse-averaged differences has the same pattern, is stable at one cell per tick, and does not split polarisations, so the birefringent d&nbsp;=&nbsp;6 bounds do not apply. Along the six grid axes these &lambda; = 1 stencils are luminal to all orders. The run had predictions written before it ran, and 4 of 5 held; the miss was a stencil with no p&#x2074; term at all, and none exists. Scalar field only. It is not an external review. Separately, one cell per tick is unstable for the face-neighbour stencil (79% of modes grow). The script is <code>maintainer/scripts/grid_dispersion_anisotropy_by_stencil.py</code> in the site repository.</span></td><td style={{ padding: '0.3rem' }}>Isotropic modified dispersion has loop-quantum-gravity precedents (Gambini &amp; Pullin 1999, gr-qc/9809038, photons at linear order; contested). Causal sets are the counter-example: discreteness <em>without</em> Lorentz violation (Bombelli, Henson &amp; Sorkin 2009, gr-qc/0605006). The cubic &#x2113; = 4 pattern belongs to the anisotropic dimension-6 coefficients of the Standard-Model Extension (Kosteleck&yacute; &amp; Mewes 2009, arXiv:0905.0031)</td><td style={{ padding: '0.3rem' }}>None for a scalar or photon stencil: time-of-flight is ~10&sup1;&#x2075; short, birefringence is zero, the photon threshold bound weakens under a shared coefficient, and arrival directions add nothing the spectrum does not. The fermion stencil is the one with data: a continuous-time Wilson neutrino is superluminal off the axes, and the single KM3-230213A event excludes 53% of grid orientations for that Wilson stencil (through pair emission); about five events at &#x2265; 200 PeV would close it. A staggered-fermion neutrino is subluminal everywhere and untouched. As free fields, though, neither can be the weak-force neutrino: a regular grid with strictly finite range pairs every left-handed mode with a right-handed one of the same charge (Nielsen &amp; Ninomiya 1981; in discrete time, Read 2017 combined with Bessho &amp; Sato 2021; explorer 2026-12-15). So the commitment that would make this a bet that can lose is the fermion action (explorer 2026-11-26)</td></tr>
                 <tr><td style={{ padding: '0.3rem' }}>External-field refraction (&nabla;ln C)</td><td style={{ padding: '0.3rem' }}>Density-keyed field equation</td><td style={{ padding: '0.3rem' }}>Framework&apos;s permittivity excluded; for RG it is order unity and dipolar in satellites (<Link href="/test-catalog#what-excluded-covers" style={{ color: 'var(--color-accent-blue)' }}>scope</Link>)</td><td style={{ padding: '0.3rem' }}>Refracted Gravity (Matsakos &amp; Diaferio 2016)</td><td style={{ padding: '0.3rem' }}>Host-aligned m&nbsp;=&nbsp;1 lopsidedness of Milky Way satellites (unrun; would score for RG)</td></tr>
                 <tr><td style={{ padding: '0.3rem' }}>Ambient density at fixed g<sub>ext</sub></td><td style={{ padding: '0.3rem' }}>Density-keyed</td><td style={{ padding: '0.3rem' }}>Branch excluded; lever capped by a tidal identity, signal/systematics &asymp; 4&times;10&#x207B;&sup3;</td><td style={{ padding: '0.3rem' }}>&mdash;</td><td style={{ padding: '0.3rem' }}>None useful (systematics-limited)</td></tr>
                 <tr><td style={{ padding: '0.3rem' }}>Scan period T<sub>scan</sub> &ge; 1.6&ndash;9.4 &micro;s, drawn per particle</td><td style={{ padding: '0.3rem' }}>Measurement as synchronization</td><td style={{ padding: '0.3rem' }}>Audited-Negative: closed from both sides by one experiment. Fast scans fail g&sup2;(0); slow scans (and the R0 escape) fail single-photon interference (<Link href="/two-reframes#t-scan-interference" style={{ color: 'var(--color-accent-blue)' }}>Two Reframes</Link>)</td><td style={{ padding: '0.3rem' }}>Grangier, Roger &amp; Aspect 1986 (both halves: g&sup2;(0) and Mach&ndash;Zehnder fringes)</td><td style={{ padding: '0.3rem' }}>None left. A new scan rule would need a definite relative phase between modes, which is the quantum amplitude under another name</td></tr>
@@ -252,7 +252,7 @@ export default function ForResearchers() {
                 <tr><td style={{ padding: '0.3rem' }}>Joint galaxy + cosmology content (one &gamma; in both sectors)</td><td style={{ padding: '0.3rem' }}>Cross-sector</td><td style={{ padding: '0.3rem' }}>None, or already excluded. The galaxy &gamma; is fitted on acceleration (C<sub>g</sub>), the cosmology &gamma; on mean density (C<sub>&rho;</sub>), so &ldquo;one &gamma;&rdquo; mixes variables, and &gamma; = 2/&radic;N<sub>corr</sub> makes &gamma; system-dependent anyway. Read as one parameter, the local-fluid P(k) pin forces &gamma; = &frac12;, the galaxy law becomes MOND&apos;s simple &mu; exactly, and TEST-25&apos;s Cassini bound already excludes that function</td><td style={{ padding: '0.3rem' }}>&mdash;</td><td style={{ padding: '0.3rem' }}>None: no outcome is framework-specific</td></tr>
                 <tr><td style={{ padding: '0.3rem' }}>Non-monogamous entanglement (dimension form)</td><td style={{ padding: '0.3rem' }}>Bell sector</td><td style={{ padding: '0.3rem' }}>Gated: needs a construction that exceeds S&nbsp;=&nbsp;2 first, and none exists (<a href="#chsh" style={{ color: 'var(--color-accent-blue)' }}>&sect;CHSH</a>)</td><td style={{ padding: '0.3rem' }}>&mdash;</td><td style={{ padding: '0.3rem' }}>None until the construction exists</td></tr>
                 <tr><td style={{ padding: '0.3rem' }}>Intrinsic decoherence &prop; Dk&sup2; (door #3)</td><td style={{ padding: '0.3rem' }}>Dissipative substrate</td><td style={{ padding: '0.3rem' }}>A direction, not a registered bet; gated because the dissipative substrate cannot host matter. The diffusion is in <em>position</em> (a random displacement), not momentum, so the CSL (&lambda;, r<sub>C</sub>) exclusion plane does not apply to it; the binding bound is nuclear stability (Borexino &sup1;&sup1;C): D/D<sub>Pl</sub> &lt; 4&times;10<sup>&minus;39</sup> (explorer 2026-10-26)</td><td style={{ padding: '0.3rem' }}>Collapse-model class; the correlated-noise variant is Amelino-Camelia 1999 (Nature 398, 216), excluded with Caltech 40 m data</td><td style={{ padding: '0.3rem' }}>None winnable: with a correlation length &#x2113;, nuclei exclude &#x2113; &lt; 17 km and aLIGO &#x2113; &lt; 3&times;10<sup>7</sup> m at the natural D; the survivor is a global translation</td></tr>
-                              <tr><td style={{ padding: '0.3rem' }}>The ontology itself: a deterministic discrete substrate in which observers are patterns</td><td style={{ padding: '0.3rem' }}>Substrate ontology (SPINE&apos;s &ldquo;one move&rdquo;)</td><td style={{ padding: '0.3rem' }}>Untested as physics; the nearest-neighbour version is excluded by Bell experiments (<Link href="/#bell-and-clock" style={{ color: 'var(--color-accent-blue)' }}>landing Bell row</Link>), leaving superdeterminism or a global update. For superdeterminism, a cosmic Bell test with settings taken from quasar light pushes any mechanism that correlates the settings back to at least about 7.8 billion years ago (Rauch et al. 2018, PRL 121, 080403; abstract read 2026-12-01)</td><td style={{ padding: '0.3rem' }}>&apos;t Hooft, <em>The Cellular Automaton Interpretation of Quantum Mechanics</em> (Springer 2016; arXiv:1405.1548): the same ontology, past Bell by superdeterminism. Not cited in the research archive before 2026-11-25. Wolfram-model work on observers inside the computation not checked.
+                              <tr><td style={{ padding: '0.3rem' }}>The ontology itself: a deterministic discrete substrate in which observers are patterns</td><td style={{ padding: '0.3rem' }}>Substrate ontology (SPINE&apos;s &ldquo;one move&rdquo;)</td><td style={{ padding: '0.3rem' }}>Untested as physics; the nearest-neighbour version with freely chosen settings is excluded by Bell experiments (<Link href="/#bell-and-clock" style={{ color: 'var(--color-accent-blue)' }}>landing Bell row</Link>), leaving superdeterminism or a global update. For superdeterminism, a cosmic Bell test with settings taken from quasar light pushes any mechanism that correlates the settings back to at least about 7.8 billion years ago (Rauch et al. 2018, PRL 121, 080403; abstract read 2026-12-01)</td><td style={{ padding: '0.3rem' }}>&apos;t Hooft, <em>The Cellular Automaton Interpretation of Quantum Mechanics</em> (Springer 2016; arXiv:1405.1548): the same ontology, past Bell by superdeterminism. Not cited in the research archive before 2026-11-25. Wolfram-model work on observers inside the computation not checked.
                   <span id="cai-differences" style={{ display: 'block', marginTop: '0.3rem', scrollMarginTop: '5rem' }}><strong>How it differs (explorer 2026-11-25, registered).</strong> In two places, and both cost the framework.
                   (1) <em>Dynamics.</em> CAI requires the update to be a permutation, so no information is lost. The stated diffusion rule (FUNDAMENTALS &sect;1/&sect;3) loses it: &Sigma;I&sup2; never increases, so its only repeating states are fixed points, plus a two-step checkerboard at the stability edge. In CAI&apos;s terms that gives no quantum dynamics at all; Stage&nbsp;1&apos;s &ldquo;0 of 24 oscillate&rdquo; is a theorem. Measurement as phase-locking also loses information (about 7 bits per lock). So it is either fundamental and irreversible, outside CAI, or decoherence, which is where standard QM and CAI already put measurement. Only the working substrate (the focusing Klein&ndash;Gordon lattice) is in CAI&apos;s class. It runs as an exact reversible integer automaton, but its particles survive only at &ge; 2&sup1;&sup2;&ndash;2&sup1;&#x2074; levels per cell (they die at 2&#x2078;&ndash;2&sup1;&sup1;).
                   (2) <em>Particles.</em> CAI&apos;s particles are templates, so single-particle interference comes for free. SPINE&apos;s are ontic lumps, which &apos;t Hooft calls &ldquo;hopeless&rdquo; (&sect;5.7.6). A lump would have to produce interference by its own dynamics. Doing it through its own tail is excluded: for Rb-87 fringes across 54&nbsp;cm (Kovachy et al. 2015), the binding would have to be &lt;&nbsp;10&#x207B;&sup3;&#x2074; of mc&sup2;. What remains needs a guiding background field (the walking-droplet class).
@@ -273,7 +273,9 @@ export default function ForResearchers() {
               completions of the dark-energy equation fail the DESI + CMB + supernova fit (one gives exactly Einstein&ndash;de Sitter, the
               Brans&ndash;Dicke-pinned one gives &Delta;&chi;&sup2; &ge; +79). The dark-energy sector fits only in its non-covariant form, where it is
               &Lambda;CDM.</li>
-            <li><strong>Speed of gravitational waves:</strong> not derived. GW170817 bounds |c<sub>T</sub>/c &minus; 1| below ~10&#x207B;&sup1;&#x2075;.
+            <li><strong>Speed of gravitational waves:</strong> GW170817 bounds |c<sub>T</sub>/c &minus; 1| below ~10&#x207B;&sup1;&#x2075;. The field equation the archive
+              writes, G<sub>&mu;&nu;</sub> = 8&pi;G&thinsp;T<sub>&mu;&nu;</sub>/C, gives c<sub>T</sub> = c trivially, but it is the Einstein&ndash;de Sitter completion above, and its weak-field
+              limit is eliminated too. The galaxy tests&apos; equations have no covariant form.
               The one radiative model on file (scalar inflow) is refuted for having no spin-2 waves. Whether a Brans&ndash;Dicke-type completion
               stays luminal, as conformally coupled scalar&ndash;tensor theories do, has not been checked here.</li>
             <li><strong>CMB:</strong> not computed. The dark-energy equation belongs to the Cardassian class, whose perturbed versions over-produce
@@ -484,21 +486,24 @@ export default function ForResearchers() {
           <strong style={{ color: 'var(--color-accent-violet)' }}>Start here: negative results on density-keyed modified gravity
           (framework-independent)</strong>
           <p style={{ margin: '0.4rem 0 0.5rem' }}>
-            <strong>If you read one thing:</strong> item 6 (the lunar-ranging &#x0120;/G bound: framework-independent, no SPARC; the bound sits four to eight orders below an O(1)
-            sensitivity, eight at &#x2113; = 1 pc and about five at 10 pc on the measured Gaia gradient, corrected 2026-11-19), then the sign statement in item 1, then item 5 with its &#x03B3; attached, then
-            item 4. None of the four needs Synchronism to be right; each is scoped in its own card.
+            <strong>If you read one thing:</strong> item 6, the lunar-ranging &#x0120;/G bound. It is framework-independent, uses no galaxies, and has{' '}
+            <Link href="/lunar-ranging-bound" style={{ color: 'var(--color-accent-blue)' }}>its own short page</Link>. Then item 1, then item 5 with its &#x03B3; attached.
           </p>
           <ul style={{ margin: 0, paddingLeft: '1.2rem', lineHeight: 1.6 }}>
             <li>
               <a href="#gdot-llr" style={{ color: 'var(--color-accent-blue)' }}>6. Solar-neighbourhood &#x0120;/G no-go</a>: any
-              G<sub>eff</sub> that depends on the matter density smoothed on 1&ndash;10 pc drifts as the Sun moves through its
-              neighbourhood; lunar laser ranging holds &#x0120;/G to (7.1 &plusmn; 7.6)&times;10<sup>&minus;14</sup> yr<sup>&minus;1</sup>, so
-              |d ln G<sub>eff</sub>/d ln &rho;| &#x2272; 10<sup>&minus;8</sup> at 1 pc and 3&ndash;6&times;10<sup>&minus;6</sup> at 10 pc (2&sigma;, measured Gaia gradient). 68 of 74 density-keyed laws die at 1 pc (62 at 10 pc), and Refracted Gravity as published wherever its galaxy fits apply: RG averages &rho; over a smoothing length D it leaves free (Matsakos &amp; Diaferio 2016 &sect;2.2), and for D &#x2273; 1 pc &epsilon; is uniform across the solar system, so G<sub>eff</sub> = G/&epsilon;(&rho;<sub>s</sub>) is RG itself (explorer 2026-11-20, below).
+              G<sub>eff</sub> that depends on the matter density smoothed on 1&ndash;10 pc drifts as the Sun moves, and lunar ranging sees no drift:
+              |d ln G<sub>eff</sub>/d ln &rho;| &#x2272; 10<sup>&minus;9</sup> at 1 pc and 3&ndash;7&times;10<sup>&minus;7</sup> at 10 pc (2&sigma;, smooth kernel, Biskupek et al. 2021).
+              68 of 74 density-keyed laws are excluded at 1 pc (62 at 10 pc), and so is Refracted Gravity as published where its galaxy fits apply
+              (<Link href="/lunar-ranging-bound#refracted-gravity" style={{ color: 'var(--color-accent-blue)' }}>conditions</Link>).
             </li>
             <li>
               <a href="#locality-no-go" style={{ color: 'var(--color-accent-blue)' }}>1. Local-density no-go</a>: a knee keyed
-              on local volumetric density must fall as V<sup>&minus;2</sup> (BTFR-forced); the framework asserts &#x03C1;<sub>crit</sub> &prop;
-              V<sup>+2</sup>, and <strong>the measured knee has no velocity exponent: &minus;0.16 &plusmn; 0.19, consistent with zero (0.8&sigma;)</strong>. Neither the framework&apos;s V<sup>+2</sup> nor the BTFR-forced V<sup>&minus;2</sup> is seen; each sits about 10&ndash;11&sigma; from the measured value (one point per galaxy, N&nbsp;=&nbsp;129, galaxy bootstrap), so the number that excludes V<sup>+2</sup> excludes the rival scaling <em>for this knee estimator</em> in the same breath, and the result is a statement about the estimator, not a kill of one scaling. MOND&apos;s own transition density is a different object and is not tested by it. Provenance (stated 2026-10-27): the exponent is Session 53&apos;s Jeans-construction knee &#x03C1;<sub>crit</sub> &prop; V<sup>s&minus;2</sup>, with s = 1.84 &plusmn; 0.19 the forward-regression slope of SPARC Table 1 central disc surface density on V<sub>flat</sub>; neither A nor &#x03B3; is fitted, so item 4&apos;s &#x03B3;/A degeneracy does not enter &mdash; quantified 2026-10-10, restated 2026-10-14). Algebraic-coupling class only; gradient (symmetron-class) schemes escape. Refracted Gravity (item 5&apos;s comparison, not excluded) is outside this class for the same reason: its permittivity &epsilon;(&rho;) enters the Poisson equation under the divergence, &nabla;&middot;(&epsilon;&nabla;&Phi;) = 4&pi;G&rho;, not as a multiplier on g, so its knee is identifiable where an algebraic one is not.
+              on local volumetric density must fall as V<sup>&minus;2</sup> to follow MOND&apos;s acceleration scale (forced by the BTFR). The archive&apos;s
+              law rises, &#x03C1;<sub>crit</sub> = 0.028&middot;V<sup>+0.5</sup>, and the exponent measured on SPARC is <strong>&minus;0.16 &plusmn; 0.19</strong>,
+              consistent with zero. That puts the archive&apos;s +0.5 about 3.5&sigma; off and a &minus;2 law <em>for this knee estimator</em> about 10&sigma; off.
+              It covers laws that multiply the force by a function of local density; schemes that use the density <em>gradient</em> (symmetron class, Refracted
+              Gravity) are outside it.
             </li>
             <li>
               <a href="#gc-window" style={{ color: 'var(--color-accent-blue)' }}>5. Globular-cluster exclusion window</a>: 42
@@ -515,9 +520,8 @@ export default function ForResearchers() {
             </li>
             <li>
               <a href="#unidentifiability" style={{ color: 'var(--color-accent-blue)' }}>4. Density-keyed unidentifiability</a>:
-              a methodological warning more than a finding: when the knee sits above the sampled density, C &asymp; &#x03B3;x and
-              only &#x03B3;/&#x03C1;<sub>crit</sub> is identified. Fisher correlation &#x03C1;(ln&#x03B3;, ln A) = +1.000000 is that
-              one-line Taylor limit made numerical; useful to anyone fitting a density-keyed law, not an empirical result.
+              a methodological warning, not a finding: if the knee sits above every sampled density, C &asymp; &#x03B3;x and only
+              &#x03B3;/&#x03C1;<sub>crit</sub> can be measured.
             </li>
             <li>
               Different domain, also framework-independent:{' '}
@@ -631,7 +635,7 @@ export default function ForResearchers() {
             cross-system &#x03C1;&#x2194;g<sub>bar</sub> offset is ~1.7 dex; and clusters require a &#x03C1;<sub>crit</sub> 10<sup>4</sup>–10<sup>6</sup>&times;
             off the galaxy calibration (Coma, four ansätze, one structurally bounded at velocity ratio &le;2 vs observed 4.6).
             The sign statement below (&#x03C1;<sub>t</sub> &prop; V<sup>&minus;2</sup> required by the BTFR, &#x03C1;<sub>crit</sub>{' '}
-            &prop; V<sup>+2</sup> asserted) is the data-free reason all three fail. <em>Not</em> a route against density
+            &prop; V<sup>+0.5</sup> in the archive) is the data-free reason all three fail. <em>Not</em> a route against density
             keying: the SPARC RAR &#x0394;BIC = +184 (removed from this list 2026-09-14; see revision notes). That fit keyed the compander on
             acceleration (C as an implicit &mu; on g<sub>obs</sub>, &#x03B3; pinned at 2), so it refutes the &#x03B3; = 2 pin in the
             acceleration-keyed realization, not density keying. Nor is the environment run (r&sup2; = 0.0001): Honest
@@ -641,13 +645,11 @@ export default function ForResearchers() {
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', background: 'rgba(239,68,68,0.07)', border: '1px solid rgba(239,68,68,0.35)', borderRadius: '0.375rem', padding: '0.6rem 0.85rem' }}>
             <strong style={{ color: '#ef4444' }}>Companion result, no data required:</strong> the framework&apos;s galaxy sector is not local either, so the
             no-go above is not a contest between a local theory and a non-local phenomenon.
-            &#x03C1;<sub>crit</sub> = A&middot;V<sub>flat</sub><sup>n</sup> (archive n = 0.5; the V&sup2; form is a units slip; any n gives the same objection) keys the coherence threshold to an
+            &#x03C1;<sub>crit</sub> = A&middot;V<sub>flat</sub><sup>n</sup> (archive n = 0.5; any n gives the same objection) keys the coherence threshold to an
             r &rarr; &infin; quantity (BTFR-fixed by total baryonic mass), and B<sub>max</sub> = 1/&#x03A9;<sub>m</sub>{' '}
             caps a per-galaxy boost with a cosmological parameter. Both are <em>Predictive Closure</em> violations
             under the framework&apos;s own MRH definition. The sector needs the one non-local variable it lacks
-            (g<sub>bar</sub>) and uses two it should not have. This also supplies the mechanism behind artifact 4
-            below: at SPARC-sampled x, C &#x2248; &#x03B3;&#x03C1;/(A V<sub>flat</sub><sup>n</sup>), so &#x03B3; and A enter
-            only as &#x03B3;/A — one number per galaxy, which is what &#x03C1;(ln&#x03B3;, lnA) = +1.000000 measures. That holds for the <em>fixed-A</em> family (&#x03B3;/A = 1.26&times;10<sup>7</sup> at its optimum), not for the +2843 fit: there one global knee lands at 4.4&times;10<sup>&minus;6</sup> M<sub>&#x2609;</sub>/pc&sup3;, the discs sit at x ~ 10&sup3;&ndash;10&#x2075;, and &#x03B3; and &#x03C1;<sub>c</sub> are separately identified (correlation +0.89; explorer 2026-11-02).
+            (g<sub>bar</sub>) and uses two it should not have.
             Full statement on <Link href="/mrh" style={{ color: 'var(--color-accent-blue)' }}>MRH</Link>.
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', background: 'rgba(56,189,248,0.08)', border: '1px solid rgba(56,189,248,0.3)', borderRadius: '0.375rem', padding: '0.6rem 0.85rem' }}>
@@ -683,17 +685,13 @@ export default function ForResearchers() {
             Cite the sign statement for generality; cite the &#x0394;BIC +2843 for this family (and the &#x03B3; = 2 row only as a choice among MOND&apos;s functions, about 2&sigma; with &Upsilon; free, not +184).
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-            <strong>One-line citable form — the sign statement (2026-07-02):</strong> a knee keyed on
-            local volumetric density must <em>fall</em> as V<sup>&minus;2</sup> to track an a&#x2080;
-            acceleration threshold (forced by the BTFR: r<sub>t</sub> &prop; V&sup2;, M &prop; V&#x2074;,
-            so &rho;<sub>t</sub> &prop; a&#x2080;&sup2;/GV&sup2;); the framework asserts
-            &rho;<sub>crit</sub> &prop; V<sup>+2</sup>; the Jeans-construction knee measured on SPARC carries exponent
-            &minus;0.16 &plusmn; 0.19, consistent with zero; V<sup>+2</sup> sits ~11&sigma; from it, and so does the BTFR-forced V<sup>&minus;2</sup> at ~10&sigma; (one point per galaxy, N&nbsp;=&nbsp;129, galaxy bootstrap), so read this as &ldquo;no velocity exponent&rdquo; rather than as a kill of V<sup>+2</sup> alone. This is profile-independent within the family it covers.
-           {' '}
-            <strong>Measured since (2026-08-27; archive ledger row restated 2026-08-28):</strong> on SPARC the knee
-            carries no velocity exponent at all; V<sup>+2</sup> is excluded at about 11&sigma; (one point per galaxy, N&nbsp;=&nbsp;129, galaxy bootstrap), and a V<sup>&minus;2</sup> law <em>for this knee estimator</em> at about 10&sigma; by the same measured exponent (&minus;0.16 &plusmn; 0.19): the Jeans construction cannot be the a&#x2080; knee. This does not test MOND. MOND&apos;s transition density (mean enclosed density where g<sub>bar</sub> = a&#x2080;) is a different object and scales as V<sup>&minus;2</sup> by construction under the BTFR. That figure is for the forward regression of disc surface density on V, which is the question a law &#x03C1;<sub>crit</sub>(V) poses; the inverse and orthogonal fits answer different questions and would give about V<sup>+2</sup>, and the gap between them is the intrinsic scatter of real galaxies (r = 0.64; explorer finding 2026-08-27). The refutation stands as
-            a <em>wrong exponent</em>. &ldquo;Inverted sign&rdquo; and the 240&times;&ndash;300,000&times; figures are the
-            pre-measurement statement, kept in the parenthesis above as history only.{' '}
+            <strong>One-line citable form: the exponent statement.</strong> A knee keyed on local volumetric density must <em>fall</em> as
+            V<sup>&minus;2</sup> to track an a&#x2080; acceleration threshold (the BTFR gives r<sub>t</sub> &prop; V&sup2; and M &prop; V&#x2074;, so
+            &rho;<sub>t</sub> &prop; a&#x2080;&sup2;/GV&sup2;). The archive&apos;s knee rises as V<sup>+0.5</sup>. On SPARC the Jeans-construction knee has exponent
+            &minus;0.16 &plusmn; 0.19 (forward regression of disc surface density on V, one point per galaxy, N&nbsp;=&nbsp;129, galaxy bootstrap).
+            So +0.5 is 3.5&sigma; off, and a &minus;2 law for this estimator is about 10&sigma; off: the Jeans construction has no velocity exponent and
+            cannot be the a&#x2080; knee. MOND&apos;s own transition density (mean enclosed, where g<sub>bar</sub> = a&#x2080;) is a different object and is not tested.
+            (An exponent of +2, which this page led with until 2026-12-16, is the Jeans formula at a fixed length scale. No archive fit uses it.){' '}
             <strong>Scope:</strong> the result does not hold for{' '}
             <em>any</em> local-&rho; MOND mimic — see the counterexample
             paragraph below. It holds for local-&rho; schemes that modulate the force{' '}
@@ -816,32 +814,6 @@ export default function ForResearchers() {
             viable Vainshtein/Galileon class under &ldquo;local density&rdquo; — including the working
             relativistic MOND of Babichev, Deffayet &amp; Esposito-Far&egrave;se, PRD 84, 061502(R) (2011).
           </p>
-          <div style={{ background: 'rgba(56, 189, 248, 0.08)', border: '1px solid rgba(56, 189, 248, 0.3)', borderRadius: '0.375rem', padding: '0.75rem', margin: '0.75rem 0', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
-            <strong style={{ color: 'var(--color-accent-blue)' }}>Corollary (2026-08-05) &mdash; the coherence knee
-            is unreachable, parameter-free.</strong> If the density &#x03C1; entering C(&#x03C1;) is defined by
-            coarse-graining on a scale &#x2113;, that same &#x2113; must smooth &#x03C1;<sub>crit</sub> &#x221D; V&sup2;.
-            Doing both, &#x2113; cancels and the argument of the coupling reduces to a <strong>virial ratio</strong>:
-            <div style={{ textAlign: 'center', margin: '0.5rem 0', color: 'var(--color-text-primary)' }}>
-              x = &#x03C1;/&#x03C1;<sub>crit</sub> = (3/16&#x03C0;&sup2;)&middot;&#x03B2;<sub>J</sub>&sup2;&middot;[V<sub>c</sub>(&#x2113;)/V<sub>flat</sub>]&sup2;
-              &#x2272; 0.019&nbsp;&#x03B2;<sub>J</sub>&sup2;
-            </div>
-            Since V<sub>c</sub> &#x2272; V<sub>flat</sub> for any bound system, x is bounded at ~0.02 in
-            <em> every</em> sector at <em>every</em> &#x2113; <em>for the knee keyed on the host&apos;s V<sub>flat</sub> (ρ<sub>crit</sub> = A·V²)</em>
-            &mdash; the knee is out of reach by ~40&times; with no
-            fitted parameter. Verified on all five plotter disks (max over &#x2113;:
-            1.7&times;10<sup>&minus;3</sup>&ndash;1.1&times;10<sup>&minus;2</sup>) and to four digits at Cassini and
-            wide-binary scales; kernel-robust (Gaussian coefficient 0.00505, ceiling 3.8&times; lower still).
-            <strong> This is the only galaxy-sector result on this site that depends on no estimator choice, no
-            velocity definition, and no contested external measurement</strong> &mdash; every other one does.
-            Sole escape: &#x03B2;<sub>J</sub> = 4.5 lifts x to 0.385, at 17&#x03C3; from the framework&apos;s own
-            calibration &#x03B2;<sub>J</sub> = 1.1 &plusmn; 0.2. Does <em>not</em> add to the refutation count.
-            <em>Scope:</em> the bound is about the A·V² knee only. The other knees
-            in use on this site are fixed densities and are not bounded by it: the globular-cluster-measured 0.161, the
-            solar/cluster joint window 0.0039&ndash;0.078 (γ-dependent), and Refracted Gravity&apos;s fitted knees. A knee keyed on
-            the host&apos;s V<sub>flat</sub> is also a global quantity, so this corollary is not an instance of the local-density no-go.
-            Derivation: <code>explorer/scripts/coarse_graining_length_universality.py</code>.
-          </div>
-
           <Link href="/honest-assessment" style={{ fontSize: '0.85rem' }}>Full closure documentation in Honest Assessment &rarr;</Link>
         </div>
 
@@ -914,9 +886,10 @@ export default function ForResearchers() {
               event; closing 10<sup>7</sup> is not a foreseeable-instrument prospect.
             </li>
             <li>
-              <strong>Non-uniqueness makes it non-confirming even if reached.</strong> n=2
-              discrete-substrate LIV is generic to LQG and causal-set models; a detection would
-              read as &ldquo;quantum gravity,&rdquo; not as Synchronism specifically.
+              <strong>Non-uniqueness makes it non-confirming even if reached.</strong> Modified dispersion has precedents
+              in loop quantum gravity (contested), so a detection would read as &ldquo;quantum gravity,&rdquo; not as Synchronism
+              specifically. It would not be generic to discreteness: causal sets are discrete <em>without</em> violating Lorentz
+              invariance (Bombelli, Henson &amp; Sorkin 2009).
             </li>
           </ol>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '0.5rem', fontWeight: 600, marginBottom: '0.25rem' }}>
@@ -996,7 +969,7 @@ export default function ForResearchers() {
             (2026-09-11):</strong> the local arm <em>illustrates</em> Bell&apos;s theorem and adds nothing to it. The two
             nonlocal constructions built (the grid, whose setting dependence is a relabeling, and the clock, which exceeds 2
             only by signaling) are <em>construction nulls</em>, facts about those constructions and not about the
-            substrate class. Hidden-communication substrates were not built. The local constructions are excluded by data, not only by theorem: loophole-free experiments measure S = 2.42 &plusmn; 0.20 (Hensen et al. 2015, Nature 526, 682). And the hidden-communication class is constrained without being built: Bancal et al. 2012 (Nature Physics 8, 867) show that influences at any finite speed above c permit signalling, and Salart et al. 2008 bound the speed above 10<sup>4</sup>&nbsp;c in preferred frames where Earth moves slower than 10<sup>&minus;3</sup>&nbsp;c. The framework&apos;s nearest-neighbour update moves influence at most one cell per tick, so only a global, instantaneous update survives, which is Bohm-class (abstracts read). Toner &amp; Bacon (PRL 91,
+            substrate class. Hidden-communication substrates were not built. The local constructions are excluded by data, not only by theorem: loophole-free experiments exceed the local bound (Giustina et al. 2015, PRL 115, 250401, p &le; 3.7&times;10<sup>&minus;31</sup>; Shalm et al. 2015, PRL 115, 250402, p = 2.3&times;10<sup>&minus;7</sup>; Hensen et al. 2015, Nature 526, 682, S = 2.42 &plusmn; 0.20). That excludes local models <em>with freely chosen settings</em>. The realist escapes are a global update in a preferred frame, retrocausal models, and superdeterminism (Wharton &amp; Argaman 2020, Rev. Mod. Phys. 92, 021002); the last works even with a nearest-neighbour rule and is not excluded by experiment (Hossenfelder &amp; Palmer 2020). And the hidden-communication class is constrained without being built: Bancal et al. 2012 (Nature Physics 8, 867) show that influences at any finite speed above c permit signalling, and Salart et al. 2008 bound the speed above 10<sup>4</sup>&nbsp;c in preferred frames where Earth moves slower than 10<sup>&minus;3</sup>&nbsp;c. The framework&apos;s nearest-neighbour update moves influence at most one cell per tick, so with freely chosen settings only a global, instantaneous update survives, which is Bohm-class (abstracts read). Toner &amp; Bacon (PRL 91,
             187904, 2003) reproduce singlet correlations from local variables plus one hidden bit per trial, with no
             observable signaling. Nothing here is a theorem about nonlocal substrates. The triptych A (real-local) = 2 &lt; B (Born-rule cos&sup2;
             projection) = 2&radic;2 &lt; C (PR-box) = 4 localizes the Tsirelson value as the fixed
@@ -1037,39 +1010,24 @@ export default function ForResearchers() {
             <ValidationBadge status="audited-negative" />
           </div>
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0.35rem 0 0' }}>
-            Audited-Negative: executed 2026-09-03; the statement does not depend on the framework.
+            Audited-Negative. A general caution about fitting density-keyed laws; not a result about the data.
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '0.75rem' }}>
-            <strong>Statement.</strong> For any algebraic modification of gravity keyed on local density,
-            g<sub>obs</sub> = g<sub>bar</sub>/&#x03B5;(&#x03C1;) with a saturating &#x03B5; whose knee &#x03C1;<sub>c</sub> is
-            calibrated above galactic midplane densities (here &#x03C1;<sub>crit</sub> &asymp; 10&sup3; M<sub>&#x2609;</sub>/pc&sup3;
-            at V = 200 km/s against ~0.1 M<sub>&#x2609;</sub>/pc&sup3; in the solar neighbourhood), rotation-curve data sample
-            only x = &#x03C1;/&#x03C1;<sub>c</sub> &#x226A; 1, where &#x03B5; equals its own linearisation to better than
-            observational precision. The shape parameter and the knee normalisation then enter only through their
-            product: the model has <em>one</em> measurable number, and it is the floor.
+            <strong>Statement.</strong> Take any algebraic modification of gravity keyed on local density,
+            g<sub>obs</sub> = g<sub>bar</sub>/&#x03B5;(&#x03C1;), with a saturating &#x03B5;. <em>If</em> its knee &#x03C1;<sub>c</sub> sits above every density
+            the data sample, &#x03B5; equals its own linearisation there, and the shape parameter and the knee enter only through one ratio. The data
+            then measure that ratio and the floor, nothing else.
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-            <strong>Numbers (SPARC, explorer 2026-09-03).</strong> SPARC samples x at a median of ~7&times;10<sup>&minus;5</sup>;
-            C = &#x03B3;x holds to 1.8% at worst, 0.22&times; the data&apos;s precision on C. Fisher correlation
-            &#x03C1;(ln&#x03B3;, ln A) = +1.000000. Moving &#x03B3; by 40&times; and A by 10&#x2079; changes &#x03C7;&sup2;/N by
-            1.07&ndash;2.7&times;; moving the boost floor changes it by 6.35&times;10&#x2074;. The galaxy data measure the
-            ceiling and nothing else.
-          </p>
-          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-            <strong>Transferability and the counter-example.</strong> This applies to any &#x03B5;(&#x03C1;) model with a knee
-            above ~10<sup>&minus;2</sup> M<sub>&#x2609;</sub>/pc&sup3;. Refracted Gravity (Matsakos &amp; Diaferio 2016;
-            Cesare et al. 2020) is the contrast case: its permittivity &#x03B5;(&#x03C1;) is the <em>same family</em> as this
-            framework&apos;s C<sub>&#x03A9;</sub> (the floored x/(1+x) form is RG at Q = ½ exactly; the tanh-log compander matches it
-            only at γ = Q = ½ with the knee rescaled 2×; qualifier added 2026-09-16) but its knee is fitted <em>inside</em>{' '}
-            the sampled range, so its shape parameters are identifiable and were measured. Same equation, one identifiable
-            and one not, decided entirely by where the knee was placed &mdash; which is the citable point.
+            <strong>Where it does not apply: here.</strong> With one free global knee, &#x03B3; and &#x03C1;<sub>c</sub> are separately identified on SPARC
+            (correlation +0.89, explorer 2026-11-02), and at the archive&apos;s own knee, 0.028&middot;V<sup>0.5</sup>, 45 of 122 galaxies have points above it.
+            The Fisher numbers this card printed until 2026-12-16 came from a knee of about 10&sup3; M<sub>&#x2609;</sub>/pc&sup3;, a units slip no fit uses.
+            Refracted Gravity is the other contrast case: same family, knee fitted <em>inside</em> the sampled range, shape parameters measured
+            (Matsakos &amp; Diaferio 2016; Cesare et al. 2020).
           </p>
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
-            <strong>Honest novelty statement:</strong> the identifiability logic is standard (a linearised model cannot
-            constrain its nonlinearity); what is new is the executed Fisher analysis on the specific framework and the
-            placement of Refracted Gravity as the identifiable member of the same family.
-            The full Fisher matrix is not yet written up as a standalone artifact &mdash; seeded to the
-            explorer track.
+            <strong>Novelty:</strong> none. A linearised model cannot constrain its nonlinearity. It is kept as a check to run before fitting any
+            density-keyed law.
           </p>
 
         </div>
@@ -1175,103 +1133,16 @@ export default function ForResearchers() {
             <ValidationBadge status="audited-negative" />
           </div>
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0.35rem 0 0' }}>
-            Audited-Negative: executed 2026-09-23 (explorer; registered at site commit <code>80b8c9c</code> before the script,{' '}
-            <code>density_keyed_gdot_solar_motion.py</code>). The bound does not depend on the framework. It lived only inside the{' '}
-            <Link href="/tier-1-existing#TEST-02" style={{ color: 'var(--color-accent-blue)' }}>TEST-02 card</Link> until 2026-10-27.
+            Audited-Negative: executed 2026-09-23, registered before the run. The bound does not depend on the framework.
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '0.75rem' }}>
-            <strong>The statement.</strong> Write any law as G<sub>eff</sub> = G&middot;f(&rho;<sub>s</sub>), with &rho;<sub>s</sub> the matter
-            density smoothed on a length &#x2113;. A boost shared by everything in one volume cancels in a same-instant ratio (which is
-            why TEST-02&apos;s Gaia statistic is identically null on this branch), but not in time: the Sun moves at ~20 km/s
-            (2&times;10<sup>&minus;5</sup> pc/yr) through its neighbourhood, so
-            &#x0120;/G = (d ln f/d ln &rho;)&middot;(d ln &rho;<sub>s</sub>/dt). The second factor is <em>measured</em>, not assumed
-            (explorer 2026-11-18, Gaia DR3 census to 30 pc, each star weighted by its radial velocity): <strong>2.3&times;10<sup>&minus;5</sup> yr<sup>&minus;1</sup> at
-            &#x2113; = 1 pc</strong> (set by &alpha; Centauri and Barnard&apos;s Star), 1.7&times;10<sup>&minus;6</sup> at 3 pc, and <strong>4&ndash;8&times;10<sup>&minus;8</sup> at
-            10 pc</strong>, where the 2,640 stars in the kernel average down as &radic;N. Lunar
-            laser ranging gives &#x0120;/G = (7.1 &plusmn; 7.6)&times;10<sup>&minus;14</sup> yr<sup>&minus;1</sup> (Hofmann &amp; M&uuml;ller 2018),
-            so at the 2&sigma; upper edge (|&#x0120;/G| &lt; 2.2&times;10<sup>&minus;13</sup> yr<sup>&minus;1</sup>) <strong>|d ln G<sub>eff</sub>/d ln &rho;<sub>s</sub>| &#x2272; 1&times;10<sup>&minus;8</sup> at
-            &#x2113; = 1 pc, 1.5&times;10<sup>&minus;7</sup> at 3 pc and 3&ndash;6&times;10<sup>&minus;6</sup> at 10 pc</strong>; beyond ~30 pc the Galaxy&apos;s own radial
-            density gradient and the Sun&apos;s inward motion set a floor of about 5&times;10<sup>&minus;5</sup>. <strong>Those numbers assume a smooth (Gaussian, &sigma; = &#x2113;) kernel</strong>, and
-            the 1 pc rate comes from that kernel&apos;s tails reaching &alpha; Cen (1.34 pc) and Barnard&apos;s Star (1.83 pc). Under a sharp-edged (top-hat) kernel no star
-            lies inside 1 pc, stars inside larger kernels are a constant, and the rate between star crossings is interstellar gas crossing the edge: the bound becomes
-            4&times;10<sup>&minus;7</sup>&ndash;1&times;10<sup>&minus;5</sup> at 1 and 3 pc and <strong>1&times;10<sup>&minus;4</sup>&ndash;4&times;10<sup>&minus;3</sup> at 10 pc</strong> (the 10 pc gas rate is a
-            cloud-edge model, the weakest input here). A star crossing a top-hat edge during the 48-year LLR span is a step LLR would see (chance 0.1&ndash;0.3 % at 1 pc, 8&ndash;23 % at 10 pc).
-            <strong>Bound edition:</strong> Biskupek, M&uuml;ller &amp; Torre 2021 (Universe 7, 34; arXiv:2012.12032) give &#x0120;/G = (&minus;5.0 &plusmn; 9.6)&times;10<sup>&minus;15</sup> yr<sup>&minus;1</sup>,
-            a 2&sigma; edge of 2.4&times;10<sup>&minus;14</sup>, 9.2&times; tighter than the 2018 edge used above (2&sigma; edges, central values included; the &sigma;s differ by 7.9&times;); every bound in this paragraph tightens by that factor
-            (Gaussian 1&times;10<sup>&minus;9</sup> at 1 pc; top-hat 10 pc 1&times;10<sup>&minus;5</sup>&ndash;4&times;10<sup>&minus;4</sup>). So the bound sits at least about four orders below an O(1)
-            sensitivity for a smooth kernel, and at least about 2.4 orders (2018) or 3.4 orders (2021) for a sharp-edged one (maintainer 2026-11-28,{' '}
-            <code>llr_density_keyed_kernel_and_bound_edition.py</code>, registered at <code>13639ec</code>, reusing the explorer&apos;s 11-18 and 11-27 inputs). (Until 2026-11-19 this line assumed a density e-fold over &#x2113; and printed
-            1&times;10<sup>&minus;8</sup> to 1&times;10<sup>&minus;7</sup> for &#x2113; = 1&ndash;10 pc; the e-fold holds only at 1 pc, so the 10-pc end was 25&ndash;50&times; too strong.) (Until 2026-11-18 this line divided the LLR <em>central value</em>, 7.1&times;10<sup>&minus;14</sup>, and printed 4&times;10<sup>&minus;9</sup> to 4&times;10<sup>&minus;8</sup>, which is not an upper limit. The 68/74 count below is unaffected: its script uses a looser cut, 10<sup>&minus;12</sup> yr<sup>&minus;1</sup>.) <strong>Which density carries that gradient matters, and a referee will ask:</strong> an e-fold over 1&ndash;10 pc is the lumpy part of &rho;<sub>s</sub>, the individual stars and gas clouds that pass through the smoothing volume. If &rho;<sub>s</sub> is the total mass density and is smooth over 100 pc or more, the gradient is the Galaxy&apos;s and the bound is &#x2272; 5&times;10<sup>&minus;5</sup> (2&sigma;), about four orders below O(1), weaker near &#x2113; &asymp; 100 pc where disc terms can partly cancel. In the small-x regime of this framework&apos;s C, d ln C/d ln &rho; = 1,
-            so the whole gradient lands on &#x0120;/G.
+            <strong>The statement.</strong> If G depends on the matter density smoothed over 1&ndash;10 parsecs, it drifts as the Sun moves past its
+            neighbours. Lunar ranging sees no drift. For a smooth kernel that limits |d ln G/d ln &rho;| to about 10<sup>&minus;9</sup> at 1 pc and
+            3&ndash;7&times;10<sup>&minus;7</sup> at 10 pc (2&sigma;, Biskupek et al. 2021). 68 of the 74 density-keyed laws on file are excluded at 1 pc, 62 at 10 pc.
           </p>
-          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-            <strong>Why not stars?</strong> A density-keyed G also changes stellar luminosities between environments (roughly L &prop; G<sup>7</sup>), and
-            globular-cluster cores would sit under a G 0.3&ndash;47% weaker than the field on the &gamma; = 0.489 grid. That route was checked and set aside: at
-            parsec smoothing, every law with a static contrast above about 10<sup>&minus;4</sup> is already excluded by the lunar &#x0120;/G bound by a factor of 10<sup>4</sup> or more,
-            and the survivors have contrast below 10<sup>&minus;8</sup>, under anything stellar populations resolve. Not done: a comparison with the published
-            Cepheid and tip-of-the-red-giant-branch tests of screened gravity, which may be the older statement of this bound class.
-          </p>
-          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-            <strong>What it kills.</strong> 68 of 74 density-keyed grid laws at &#x2113; = 1 pc (62 at 10 pc; Sun&apos;s own weight in the kernel, see (b&prime;) below), including every TEST-02
-            &ldquo;Newtonian-null&rdquo; window, and an algebraic, pc-smoothed G<sub>eff</sub> = G&middot;f(&rho;<sub>s</sub>) evaluated at both Refracted Gravity
-            calibrations&apos; knee values. <strong>Refracted Gravity as published:</strong> RG averages &rho; over a smoothing length D that it leaves
-            free (Matsakos &amp; Diaferio 2016 &sect;2.2: &ldquo;tens of astronomical units or larger&rdquo;). For D &#x2273; 1 pc, &epsilon; is uniform across the solar
-            system and G<sub>eff</sub> = G/&epsilon;(&rho;<sub>s</sub>) exactly, so this item tests RG itself. At D = 1&ndash;10 pc, LLR excludes all three published
-            calibrations under all three in-repo readings of Eq. 4.1 (30&times; to 10<sup>7</sup>&times; the 2018 2&sigma; bound, smooth kernel). At D &#x2273; 30 pc only the DMS joint
-            calibration survives the 2018 bound, and only if the smoothed solar density is &#x2273; 0.06 M<sub>&#x2609;</sub> pc<sup>&minus;3</sup>; under Biskupek et al. 2021 it is
-            excluded too (2.3&ndash;5.2&times;), and it fails the dwarf-spheroidal leg on file. RG&apos;s papers write &epsilon; as tanh[ln(&rho;/&rho;<sub>c</sub>)<sup>Q</sup>] (the Q&middot;ln reading,
-            checked against the authors&apos; LaTeX, explorer 2026-11-27). <strong>Kernel shape is the escape:</strong> with a sharp-edged kernel, D &asymp; 1 pc (DMS joint 0.03&ndash;0.9&times;
-            the 2018 bound) and D &asymp; 10 pc (both DMS calibrations straddle it) loosen; D = 2&ndash;5 pc stays excluded under both bound editions, and a kernel holding a fixed number
-            of nearest stars makes the bound stronger (4&times;10<sup>3</sup>&ndash;5&times;10<sup>7</sup>&times;). Below about 0.5 pc the local tests pass (because the Sun&apos;s own weight saturates &epsilon;, see (b&prime;) below), but RG&apos;s galaxy fits were never computed there: &epsilon; would follow the interstellar
-            medium&apos;s phase structure, and the verdict there is <em>untested</em>. The D &rarr; 0 reading, which Matsakos &amp; Diaferio disclaim, also fails
-            (the 2026-09-15 Earth&ndash;Saturn check). Explorer 2026-11-20, registered, one AI session, not reviewed, RG authors not contacted. The six
-            survivors are &#x03B3; = 2 laws with &rho;<sub>c</sub> &le; 10<sup>&minus;3</sup> M<sub>&#x2609;</sub>/pc&sup3;, Newtonian to
-            10<sup>&minus;8</sup> at the Sun. Even the floored units-hybrid knee (&rho;<sub>crit</sub> = 0.029&middot;V&sup2; &asymp; 650
-            M<sub>&#x2609;</sub>/pc&sup3;, &#x03B3; = 2; a units slip no archive fit uses, labelled &ldquo;published&rdquo; here until 2026-11-20) fails, and the archive&apos;s
-            own 0.028&middot;V<sup>0.5</sup> (x &asymp; 0.2 at the Sun, d ln C<sub>f</sub>/d ln &rho; &asymp; 0.36 at &#x03B3; = 2) fails by far more. At the hybrid: d ln C<sub>f</sub>/d ln &rho; = (1&minus;&Omega;<sub>m</sub>)&middot;&#x03B3;x/C<sub>f</sub>
-            &asymp; 7&times;10<sup>&minus;4</sup> at the solar x &asymp; 1.5&times;10<sup>&minus;4</sup>, about five orders above the 2&sigma; bound at 1 pc and two above it at 10 pc.
-            Under the action-derived (L3) dynamics the field equation is unchanged, so the bound carries over exactly (explorer 2026-10-19).
-          </p>
-          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-            <strong>Assumptions that must travel with it.</strong> (a) The smoothing length &#x2113; &isin; [1, 10] pc, which is also what
-            the wide-binary null needs (&#x2113; &#x226B; 10&#x2074; AU) and what the galaxy fits&apos; smooth profiles need (&#x2113; &#x2273; 1 pc).
-            (b) &rho;<sub>s</sub> includes the discrete stellar neighbourhood. At &#x2113; &asymp; 1 pc the rate is set by the nearest stars
-            (and is epoch-specific: &alpha; Cen is still approaching, closest in ~28 kyr, which does not matter for a 50-year baseline); at larger
-            &#x2113; it averages down as &radic;N (Gaia DR3 census, explorer 2026-11-18). If &rho;<sub>s</sub> is a smooth stellar-plus-halo density
-            on &ge; 100 pc, the Galaxy&apos;s radial gradient sets the rate and the bound is ~5&times;10<sup>&minus;5</sup>, about four orders.
-            <span id="llr-sun-in-kernel" style={{ scrollMarginTop: '5rem' }}><strong>(b&prime;) The Sun is inside &rho;<sub>s</sub>.</strong></span> Its own kernel weight
-            (0.063 M<sub>&#x2609;</sub>/pc&sup3; at &#x2113; = 1 pc for a Gaussian kernel, 0.24 for a 1 pc top-hat; the stars-plus-gas background is about 0.05) has been in
-            every run since 2026-09-23; until 2026-12-01 no page said so. For an Earth&ndash;Moon test the Sun is a
-            neighbouring mass, not the system&apos;s own body, so no local rule removes it; a kernel that left it out would need a rule about which bound
-            system the laboratory belongs to, and no density-keyed law on file has one. The Sun&apos;s weight is constant in time, so it dilutes the
-            fractional drift: taking it out <em>tightens</em> the bound, 2.2&times; at 1 pc, 14&times; at 0.5 pc, 1.05&times; at 3 pc (top-hat: 5.6&times;, 1.14&times;, 1.005&times; at 1, 3, 10 pc).
-            The count both ways at 1 pc: <strong>68 of 74 with the Sun in, 70&ndash;72 with it out</strong> (the 10<sup>&minus;12</sup> cut the count was registered under); under Biskupek et al. 2021, 71&ndash;72 in and 74 out (ranges are over the two density inventories on file).
-            At 3 pc and above nothing excluded becomes allowed under either published bound.
-            <strong>Below about 0.3 pc every law passes only because the Sun&apos;s own weight (64 M<sub>&#x2609;</sub>/pc&sup3; at 0.1 pc) saturates it:</strong> with
-            the Sun in, 0 of 74 are excluded at 0.1 pc; with it out, the edge of the local interstellar cloud alone excludes 69&ndash;74. So the sub-parsec
-            &ldquo;pass&rdquo; is the star&apos;s own C &asymp; 1 bubble, not a property of the law. Inside that window, under L2 only, the law also keys on
-            interstellar phase: warm HI would rotate faster than molecular gas and stars, while Milky Way terminal velocities show CO 7 km/s above HI and
-            stars within 5&ndash;15 km/s of it, which excludes 18&ndash;21 of the 74 laws (split &ge; 20% at a warm density of 0.4 cm&#x207B;&sup3;; 27&ndash;29 at 0.2);
-            under L3 there is no split (explorer 2026-12-02; <Link href="/test-catalog" style={{ color: 'var(--color-accent-blue)' }}>Test Roadmap</Link>, &ldquo;no test ID&rdquo; list) (explorer 2026-12-01, registered at <code>f545629</code>, 6 predictions held and 1 failed in one cell of twelve;{' '}
-            <code>explorer/scripts/llr_self_term_in_and_out.py</code>; one AI session, not reviewed).
-            (c) The coupling is keyed on the <em>ambient</em> density, smoothed over more than the Earth&ndash;Moon&ndash;Sun bodies. Screened couplings
-            (chameleon, symmetron, stiff-field) and couplings keyed on each body&apos;s own density or potential escape, because each body pins the field
-            to its interior value; this framework cannot use that escape, since its own wide-binary and galaxy fits need &#x2113; &#x226B; 10&#x2074; AU.
-            <strong> Escapes:</strong> a relaxation-time law (&tau; &#x2273; 83 Myr, which is a different, orbit-averaged law), or C as a
-            field with its own dynamics (covariant Refracted Gravity&apos;s route; that theory itself fails the same &#x0120;/G bound by &ge; 900&sigma;, 2026-10-23. Screening assumption, stated: on this project&apos;s weak-field reduction the covariant completion&apos;s scalar obeys an exactly linear equation, &omega; = &minus;1 Brans&ndash;Dicke with a 2.2&nbsp;Gpc range, so the high-density saturation of RG&apos;s original permittivity, which would act like screening, is not in the covariant theory, and its cosmological &#x0120;/G &ge; 0.99&nbsp;H&#x2080; reaches the Moon unscreened. That reduction is an in-house computation, unchecked outside this project, and it contradicts the authors, who present the theory as viable in the Solar System; read the &sigma; as conditional on it (<Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>, Refracted Gravity row). Screening note added 2026-11-30). <strong>Scope:</strong> the archive ledger counts this as a second root of the density-keyed row,
-            not a seventh refutation; on this page the question is what an outsider can cite, and on that axis this is the cleanest item.
-          </p>
-          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-            <strong>Prior art.</strong> Both ingredients are published: converting a spatial gradient times the observer&apos;s motion into a
-            laboratory drift is Berengut &amp; Flambaum 2010 (eq. 4, for the fine-structure constant), and couplings keyed on the ambient matter
-            density are Olive &amp; Pospelov 2008 (eq. 2.7, with G<sub>N</sub> held fixed). Applying LLR to a G keyed on parsec-smoothed ambient
-            density was <em>not found</em> in twelve sources read (six on 2026-11-18; on 2026-12-01 Uzan 2011 &sect;4, &sect;5.4.2 and &sect;6, Shaw &amp; Barrow 2006 I and II,
-            Clifton, Mota &amp; Barrow 2005, two Mota &amp; Barrow 2004 papers, and Barrow &amp; O&apos;Toole 2001). The nearest neighbours, each one step away:
-            Shaw &amp; Barrow 2006 I &sect;VIII (gr-qc/0512022), where interstellar matter flowing past the Sun enters the local rate of a field that carries G, as a fractional
-            correction of order 10<sup>&minus;14</sup> n to a cosmological rate, not as a bound on a density response; Uzan 2011 &sect;6.1 (arXiv:1009.5514), a seasonal signal for clocks
-            moving in the Sun&apos;s potential, with coefficients for &alpha;, &mu; and quark masses and none for G; and Barrow &amp; O&apos;Toole 2001 (astro-ph/9904116), where local density sets the
-            local value and rate of G for static observers, with no lunar ranging. Coverage limits: Uzan was read in arXiv v1, those sections in full and the rest by keyword;
-            the long matched-asymptotics sections of Shaw &amp; Barrow were keyword-searched only. &ldquo;Not found in twelve sources&rdquo; is not &ldquo;new&rdquo;.
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: 0 }}>
+            <Link href="/lunar-ranging-bound" style={{ color: 'var(--color-accent-blue)' }}><strong>The result on its own page</strong></Link>: assumptions,
+            sharp-edged kernels, what escapes, Refracted Gravity, and prior art. In the archive ledger it is a second root of the density-keyed row, not a seventh refutation.
           </p>
         </div>
 

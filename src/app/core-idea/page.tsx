@@ -252,7 +252,7 @@ export default function CoreIdea() {
         </p>
         <p><Link href="/gamma-parameter" style={{ color: 'var(--color-accent-blue)' }}>Why 2/&#x221A;N<sub>corr</sub>? (motivation, not derivation) &rarr;</Link></p>
 
-        <h3>Why log? (Honest answer: it&apos;s cosmetic)</h3>
+        <h3>Why log? (Not for the reason first given)</h3>
         <p>
           The traditional motivation was compression: density spans 80+ orders of magnitude (from
           interstellar gas at 10<sup>&minus;24</sup> g/cm&sup3; to neutron stars at 10<sup>14</sup> g/cm&sup3;),
@@ -264,9 +264,9 @@ export default function CoreIdea() {
         </p>
         <p>
           The equation is an ordinary rational (Hill-type) saturation function of (1+x)<sup>2&#x03B3;</sup>;
-          the tanh&#x2218;ln decomposition is notation, not mechanism. Any saturating rational function
-          &ldquo;spans 80 orders of magnitude&rdquo; for free &mdash; the ln does no work that the exponent
-          2&#x03B3; doesn&apos;t undo. So the Hill functions and Naka&ndash;Rushton curves named below (standard
+          any saturating rational function &ldquo;spans 80 orders of magnitude&rdquo; for free, so compression was never the reason.
+          What the log does do is set the tail: 1&minus;C falls as a power law, 2x<sup>&minus;2&#x03B3;</sup>, and that is why
+          &#x03B3;&nbsp;=&nbsp;&frac12; is exactly MOND&apos;s simple function. Without it, tanh(&#x03B3;x) has an exponential tail. So the Hill functions and Naka&ndash;Rushton curves named below (standard
           saturation curves from biochemistry and vision science; see{' '}
           <Link href="/glossary#compander" style={{ color: 'var(--color-accent-blue)' }}>compander</Link>, a curve
           that squeezes a huge input range into a fixed output range) are not

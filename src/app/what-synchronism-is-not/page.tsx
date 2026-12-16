@@ -148,7 +148,7 @@ export default function WhatSynchronismIsNot() {
             <Link href="/glossary#Decoherence" style={{ color: 'inherit', textDecoration: 'underline dotted' }}>decoherence</Link>, <Link href="/glossary#CHSH" style={{ color: 'inherit', textDecoration: 'underline dotted' }}>CHSH</Link>, <Link href="/glossary#A2ACW" style={{ color: 'inherit', textDecoration: 'underline dotted' }}>A2ACW</Link>, &ldquo;compander,&rdquo;
             Lorentz invariance&hellip;). Each is defined in the{' '}
             <Link href="/glossary" style={{ color: 'var(--color-accent-blue)' }}>Glossary</Link>; you can skip them and
-            keep the five points above.
+            keep the box and the two points above.
           </p>
         </div>
 
@@ -227,14 +227,13 @@ export default function WhatSynchronismIsNot() {
           hold up as the candidate, was re-described on 2026-09-17: the density-keyed branch predicts no signal at all in the ratio it
           measures, and the acceleration-keyed branch is a member of MOND&apos;s family that solar-system data already exclude, so{' '}
           <Link href="/wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>Gaia DR4</Link> settles a question about MOND, not about this framework.
-          The framework&apos;s contribution is interpretive and methodological,
-          not empirically novel. That&apos;s a real contribution — just not the one the landing page implies.
+          The framework&apos;s contribution is interpretive and methodological, not empirically novel.
         </p>
 
         <p style={{ marginTop: '2rem', marginBottom: 0, color: 'var(--color-text-secondary)', fontSize: '0.92rem' }}>
           <strong>Beginner path, next step:</strong> read only the{' '}
           <Link href="/honest-assessment#if-you-read-nothing-else" style={{ color: 'var(--color-accent-blue)' }}>&ldquo;If you read nothing else&rdquo; box on Honest Assessment</Link>{' '}
-          (~4 min). The rest of that page is a long audit, there for when you want the evidence behind the verdict.
+          (~2 min). The rest of that page is a long audit, there for when you want the evidence behind the verdict.
         </p>
         <div style={{ marginTop: '1rem', display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
           <Link href="/honest-assessment#if-you-read-nothing-else" className="btn-primary">

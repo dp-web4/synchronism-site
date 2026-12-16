@@ -183,7 +183,7 @@ export default function Tier3Major() {
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem', marginBottom: '1.5rem' }}>
           {tests.map(t => (
-            <div key={t.id} className="card">
+            <div key={t.id} id={t.id} className="card" style={{ scrollMarginTop: '5rem' }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '0.5rem' }}>
                 <h3 style={{ fontSize: '0.95rem' }}>{t.id}: {t.name}</h3>
                 <span style={{ color: 'var(--color-accent-violet)', fontFamily: 'monospace', fontSize: '0.8rem', whiteSpace: 'nowrap' }}>

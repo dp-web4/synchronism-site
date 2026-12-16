@@ -1,0 +1,2 @@
+200 pc: ratio 1.066 +0.034/-0.038; Newton at 1.7 sigma; 2-sigma upper edge 1.133 -> gamma >= 1.08-1.96 over g_e
+250 pc: ratio 1.074 +0.036/-0.030; Newton at 2.5 sigma; 2-sigma upper edge 1.147 -> gamma >= 1.01-1.77 over g_e

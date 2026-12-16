@@ -24,6 +24,19 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    # Added 2026-12-16 (visitor Passes 2-4, 2026-12-16 log). Each claim had been corrected on one page and survived on another.
+    (r"asserts &(rho|#x03C1);<sub>crit</sub> (&prop;|= A&middot;)|framework asserts &#x03C1;<sub>crit</sub>|framework(&apos;s|'s) V<sup>\+2</sup>", "2026-12-16",
+     "the archive's calibrated knee is 0.028 V^0.5 (3.5 sigma off), not V^2 (Session 53; critical-density page)", True),
+    (r"knee\s+is unreachable, parameter-free|A V_flat\\u00B2", "2026-12-16", "holds only for A V^2, a law no archive fit uses", True),
+    (r"causal-set models", "2026-12-16", "causal sets are Lorentz-invariant discreteness (Bombelli, Henson & Sorkin 2009)", True),
+    (r"denser stellar fields", "2026-12-16", "wrong sign, and the density branch is null in the wide/close ratio", True),
+    (r"family maps onto itself", "2026-12-16", "approximate near gamma = 0.44; mu_eff exceeds 1 for gamma > 1", True),
+    (r"every local substrate, this one included|purely local substrates are excluded", "2026-12-16",
+     "Bell excludes local models with freely chosen settings; superdeterminism is the named escape", True),
+    (r"log\? \(Honest answer: it&apos;s cosmetic|ln does no work", "2026-12-16", "the log sets the power-law tail (Equation Anatomy, 2026-11-07)", True),
+    (r"regime, which is correct \(high N_corr|macroscopic quantum state with high coherence", "2026-12-16",
+     "the formula gives BEC/BCS a LOW C; that is its defect", True),
+    (r"unidentifiable in that sector", "2026-12-16", "true only at the units-slip knee; with a free knee the correlation is +0.89", True),
     # Added 2026-12-15 (visitor Passes 2-4, 2026-12-15 log).
     (r"IS the incompressible Navier-Stokes|it is fluid dynamics, all the way up|not by analogy, but by construction", "2026-12-15",
      "the transfer rule is 1-DOF diffusion, not Navier-Stokes (S617/S665/S666; PREDICTIONS Bucket 2; FUNDAMENTALS.md corrected 2026-11-13)", True),

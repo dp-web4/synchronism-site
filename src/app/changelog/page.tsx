@@ -56,6 +56,8 @@ export default function Changelog() {
           <li><a href="#from-scale-invariance" style={{ color: 'var(--color-accent-blue)' }}>Scale Invariance</a></li>
           <li><a href="#from-gamma-parameter" style={{ color: 'var(--color-accent-blue)' }}>The γ Parameter</a></li>
           <li><a href="#from-consciousness-threshold" style={{ color: 'var(--color-accent-blue)' }}>Consciousness Threshold</a></li>
+          <li><a href="#from-lunar-ranging-bound" style={{ color: 'var(--color-accent-blue)' }}>Lunar Ranging vs Density-Dependent Gravity</a></li>
+          <li><a href="#from-cosmology-predictions" style={{ color: 'var(--color-accent-blue)' }}>Cosmology Predictions</a></li>
         </ul>
         <section id="from-home" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/" style={{ color: 'inherit' }}>Home (landing page)</Link></h2>
@@ -165,6 +167,13 @@ export default function Changelog() {
             <details>
   <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>
   <p>Landing, Bell row: until 2026-11-22 this row said the Bohm class was the only escape (explorer 2026-11-21). Row relabelled 2026-11-20 from &ldquo;Inside Bell&apos;s limit&rdquo; (researcher simulated-visitor persona). Abstracts read 2026-11-20.</p>
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/#sector-status" style={{ color: 'var(--color-accent-blue)' }}>/#sector-status</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
+  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  Until 2026-12-16 the Bell row said every local substrate is excluded by data. That holds only if the measurement settings are freely chosen, as the same cell said further down.
 </details>
           </div>
         </section>
@@ -385,6 +394,13 @@ export default function Changelog() {
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
   <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
   <p>This field-equation note dates from 2026-07-14 and was corrected 2026-08-09, after the explorer found Appendix D on 2026-08-08 and AI simulated-visitor passes flagged the AQUAL/TEST-25 contradiction.</p>
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#plain-summary" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#plain-summary</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
+  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  Until 2026-12-16 a 432-word paragraph headed &ldquo;What failed, in one paragraph &mdash; no jargon&rdquo; sat here. It repeated the box above it. Its count of the six refutations by kind (two on the framework&apos;s own content, one that disfavours it at about 2&sigma;, one unmeetable registration, one inherited from MOND, one Bell construction check) is in the ledger. The velocity-exponent paragraph lower down led with V<sup>+2</sup>, an &ldquo;inverted&rdquo; exponent, and a magnitude 240&times;&ndash;300,000&times; too high (withdrawn 2026-08-28).
 </details>
           </div>
         </section>
@@ -694,6 +710,27 @@ export default function Changelog() {
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
   <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
   Until 2026-11-10 the knee-exponent item led with &ldquo;V<sup>+2</sup> excluded at ~11&sigma;&rdquo;; a simulated-visitor researcher pass (AI) pointed out that a number which kills both scalings is measuring something else. On 2026-12-11 the Cassini row moved from &ldquo;other people&apos;s theories&rdquo; to the framework&apos;s own branches in the summary table (a simulated-visitor researcher pass noted the tanh-log family is this framework&apos;s, and its &gamma; = &frac12; member&apos;s Cassini failure is Hees et al. 2016).
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers#locality-no-go" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers#locality-no-go</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
+  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  Until 2026-12-16 this card led with &ldquo;the framework asserts &rho;<sub>crit</sub> &prop; V<sup>+2</sup>, excluded at about 11&sigma;&rdquo;. The archive&apos;s calibrated law is 0.028&middot;V<sup>+0.5</sup>; V<sup>+2</sup> is the Jeans formula before its length scale is scaled with V, and no archive fit uses it. The current figure is 3.5&sigma;. A corollary, &ldquo;the coherence knee is unreachable, parameter-free&rdquo;, was cut for the same reason: it holds only for A&middot;V&sup2;. The research ledger&apos;s Bucket 2 row still names both forms.
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers#unidentifiability" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers#unidentifiability</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
+  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  Until 2026-12-16 this card printed a Fisher correlation of +1.000000 and a median x of 7&times;10<sup>&minus;5</sup> as results about SPARC. Both were computed at a knee of 0.029&middot;V&sup2;, a units slip. They are not properties of the archive&apos;s law.
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers#dim4-liv" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers#dim4-liv</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
+  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  Until 2026-12-16 this card and Honest Assessment said quadratic Lorentz violation is &ldquo;generic to LQG and causal-set models&rdquo;. Causal sets are discrete without violating Lorentz invariance.
 </details>
           </div>
         </section>
@@ -1201,6 +1238,13 @@ export default function Changelog() {
   </ul>
 </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>/parameter-derivations</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
+  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  Until 2026-12-16 the bottom line said &gamma; and A cannot be measured on galaxies (Fisher correlation +1.000000). That was computed at the units-slip knee; with a free knee the two separate (correlation +0.89).
+</details>
+          </div>
         </section>
         <section id="from-galaxy-rotation" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/galaxy-rotation" style={{ color: 'inherit' }}>Galaxy Rotation Curves</Link></h2>
@@ -1333,6 +1377,13 @@ export default function Changelog() {
     <li>The calibration note (the 0.76 was calibrated to weak-lensing S8) was added 2026-10-04.</li>
     <li>A prior 2026-05-25 &ldquo;correction&rdquo; was itself an error: a misattributed z&asymp;0.07 peculiar-velocity value.</li>
   </ul>
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-rotation" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-rotation</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
+  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  Until 2026-12-16 the wide-binary section said the framework predicts a &ldquo;stronger anomaly in denser stellar fields&rdquo;. The sign was wrong (the boost falls as density rises), and the density version predicts no signal in that test at all. The page also said the tanh-log family maps onto itself under the action-derived dynamics; that is approximate, and fails for &gamma; &gt; 1. From 2026-10-24 to 2026-11-06 the TEST-25 paragraph said the galaxy-level intersection with Cassini was &ldquo;narrow, not empty&rdquo;; that relied on a pass computed with a&#x2080; held fixed.
 </details>
           </div>
         </section>
@@ -1535,6 +1586,13 @@ export default function Changelog() {
           &ldquo;see canonical legend&rdquo; link until today, when a technical-writer pass found nine names with no definitions.)
         </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/research-philosophy" style={{ color: 'var(--color-accent-blue)' }}>/research-philosophy</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
+  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  Until 2026-12-16 the planted-error intervals (0.62&ndash;0.88 and 0.12&ndash;0.38) treated 40 readings of 20 errors as independent.
+</details>
+          </div>
         </section>
         <section id="from-test-catalog" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/test-catalog" style={{ color: 'inherit' }}>Test Roadmap</Link></h2>
@@ -1667,6 +1725,13 @@ export default function Changelog() {
             density-keyed law; the density-keyed law&apos;s own head-to-head result (&#x0394;BIC +2843, best-fit
             &#x03B3; &rarr; 0.046) now carries the conclusion.
           </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/core-idea" style={{ color: 'var(--color-accent-blue)' }}>/core-idea</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
+  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  Until 2026-12-16 a heading here called the logarithm cosmetic. It sets the power-law tail, as Equation Anatomy has said since 2026-11-07.
+</details>
           </div>
         </section>
         <section id="from-crossover-regime-visualizer" style={{ scrollMarginTop: '5rem' }}>
@@ -2059,6 +2124,13 @@ export default function Changelog() {
   <em>Corrected 2026-10-31:</em> the Template Bias Caveat entry cited a polynomial-in-Z null as support; it had been run on synthetic curves, not the chemistry rows.
 </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/glossary" style={{ color: 'var(--color-accent-blue)' }}>/glossary</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
+  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  Until 2026-12-16 the BEC entry called a condensate&apos;s placement in the &ldquo;Collective&rdquo; regime correct and said the framework uses &ldquo;Classical&rdquo; to mean high coherence. The formula gives condensates and superconductors a C near 0, which is its known defect.
+</details>
+          </div>
         </section>
         <section id="from-coherence-function" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/coherence-function" style={{ color: 'inherit' }}>The Coherence Function</Link></h2>
@@ -2123,6 +2195,26 @@ export default function Changelog() {
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
   <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
   Until 2026-12-15 this page listed eight approaches (0.48&ndash;0.52) that did not match the seven on the Consciousness Demo in name or value. It now lists the demo&apos;s seven. A text search of the research archive found neither list. Its section on critical Reynolds numbers was withdrawn with the Navier-Stokes claim.
+</details>
+          </div>
+        </section>
+        <section id="from-lunar-ranging-bound" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/lunar-ranging-bound" style={{ color: 'inherit' }}>Lunar Ranging vs Density-Dependent Gravity</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/lunar-ranging-bound" style={{ color: 'var(--color-accent-blue)' }}>/lunar-ranging-bound</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
+  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  The lunar-ranging result got its own page on 2026-12-16; it had been item 6 on For Researchers. Until 2026-11-19 the 10 pc end of the bound assumed the density changes by a factor e over the smoothing length and was 25&ndash;50&times; too strong. Until 2026-11-18 it divided by the lunar-ranging central value, which is not an upper limit. Until 2026-12-01 no page said that the Sun&apos;s own mass is inside the smoothed density.
+</details>
+          </div>
+        </section>
+        <section id="from-cosmology-predictions" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/cosmology-predictions" style={{ color: 'inherit' }}>Cosmology Predictions</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/cosmology-predictions" style={{ color: 'var(--color-accent-blue)' }}>/cosmology-predictions</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
+  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  Until 2026-12-16 this page called wide binaries &ldquo;the only live cosmological discriminator&rdquo; and said the anomaly is &ldquo;stronger in denser stellar fields&rdquo;. Neither was right.
 </details>
           </div>
         </section>

@@ -1,0 +1,17 @@
+(a) zCassini vs integration settings, g_ext = 2.32e-10
+  L2 gamma 0.3000:   17.87   18.70   18.73    9.40   18.71   17.08
+  L3 gamma 0.3000:   11.73   18.76   18.75   13.99   16.69   17.07
+  L3 gamma 0.4435:   17.82   17.81   17.81   17.81   17.81   17.81
+  L3 gamma 1.0000:   17.24   17.24   17.24   17.24   17.24   17.24
+(a2) same, a finer nu table built without the float-saturated 1 - mu
+  L2 gamma 0.3000:   17.83
+  L3 gamma 0.3000:   19.06
+  L3 gamma 0.3500:   19.60
+  L3 gamma 0.4435:   17.81
+(b) L2 gamma with the same SPARC RMS (right-hand branch) as L3 at gamma_3
+  L3 gamma 0.70 (RMS 0.14504)  ~  L2 gamma 0.84
+  L3 gamma 0.75 (RMS 0.14538)  ~  L2 gamma 0.91
+  L3 gamma 0.78 (RMS 0.14558)  ~  L2 gamma 0.95
+  L3 gamma 0.80 (RMS 0.14572)  ~  L2 gamma 0.99
+  L3 gamma 0.82 (RMS 0.14585)  ~  L2 gamma 1.02
+  L3 gamma 0.85 (RMS 0.14604)  ~  L2 gamma 1.06

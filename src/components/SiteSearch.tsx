@@ -4,9 +4,33 @@ import { useState, useRef, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import { searchPages, NavItem, getCategory } from '@/lib/navigation';
 
+/** Match "ncorr" to "N_corr" and "audited negative" to "Audited-Negative". */
+const normalize = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+
+const TIER_PAGES: [number, string, string][] = [
+  [10, '/tier-1-existing', 'Tier 1: existing data'],
+  [14, '/tier-2-pilots', 'Tier 2: pilot experiments'],
+  [21, '/tier-3-major', 'Tier 3: major experiments'],
+  [24, '/tier-4-frontier', 'Tier 4: frontier'],
+  [26, '/tier-1-existing', 'Added after the registry closed; listed with Tier 1'],
+];
+
+/** "test-09", "TEST 9" and "test-04a" go straight to the card. */
+function testResult(query: string): NavItem[] {
+  const m = /^test[\s-]*0?(\d{1,2})(a?)s?$/i.exec(query.trim());
+  if (!m) return [];
+  const n = Number(m[1]);
+  const tier = n >= 1 ? TIER_PAGES.find(([max]) => n <= max) : undefined;
+  if (!tier) return [];
+  const id = `TEST-${String(n).padStart(2, '0')}${n === 4 ? m[2].toLowerCase() : ''}`;
+  return [{ title: id, href: `${tier[1]}#${id}`, desc: tier[2] }];
+}
+
 export default function SiteSearch() {
   const [query, setQuery] = useState('');
   const [results, setResults] = useState<NavItem[]>([]);
+  // Glossary entries load on first focus, so the term text stays out of every page's bundle.
+  const [glossary, setGlossary] = useState<NavItem[]>([]);
   const [isOpen, setIsOpen] = useState(false);
   const [selectedIndex, setSelectedIndex] = useState(0);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -15,13 +39,26 @@ export default function SiteSearch() {
 
   useEffect(() => {
     if (query.length >= 2) {
-      const found = searchPages(query).slice(0, 8);
-      setResults(found);
+      const q = normalize(query);
+      const tests = testResult(query);
+      const words = glossary.filter(t => normalize(t.title).includes(q))
+        .sort((a, b) => Number(normalize(b.title).startsWith(q)) - Number(normalize(a.title).startsWith(q)) || a.title.length - b.title.length)
+        .slice(0, 4);
+      setResults([...tests, ...searchPages(query).slice(0, 8 - tests.length - words.length), ...words]);
       setSelectedIndex(0);
     } else {
       setResults([]);
     }
-  }, [query]);
+  }, [query, glossary]);
+
+  const loadGlossary = () => {
+    if (glossary.length > 0) return;
+    import('@/lib/terms').then(({ terms }) => setGlossary(Object.values(terms).map(t => ({
+      title: t.fullName && t.fullName !== t.term ? `${t.term}: ${t.fullName}` : t.term,
+      href: `/glossary#${encodeURIComponent(t.term)}`,
+      desc: t.brief,
+    }))));
+  };
 
   useEffect(() => {
     function handleClickOutside(event: MouseEvent) {
@@ -90,9 +127,9 @@ export default function SiteSearch() {
           placeholder="Search..."
           value={query}
           onChange={(e) => { setQuery(e.target.value); setIsOpen(true); }}
-          onFocus={() => setIsOpen(true)}
+          onFocus={() => { setIsOpen(true); loadGlossary(); }}
           onKeyDown={handleKeyDown}
-          aria-label="Search pages"
+          aria-label="Search pages and glossary"
           style={{
             background: 'transparent',
             border: 'none',
@@ -123,7 +160,7 @@ export default function SiteSearch() {
           }}
         >
           {results.map((page, idx) => {
-            const category = getCategory(page.href);
+            const category = page.href.startsWith('/glossary#') ? 'Glossary' : getCategory(page.href.split('#')[0]);
             const isSelected = idx === selectedIndex;
 
             return (
@@ -206,7 +243,13 @@ export default function SiteSearch() {
             color: 'var(--color-text-muted)',
           }}
         >
-          No pages found for &ldquo;{query}&rdquo;
+          Nothing found for &ldquo;{query}&rdquo;. Try the{' '}
+          <button
+            onClick={() => { router.push('/glossary'); setIsOpen(false); setQuery(''); }}
+            style={{ background: 'none', border: 'none', padding: 0, color: 'var(--color-accent-blue)', textDecoration: 'underline', cursor: 'pointer', font: 'inherit' }}
+          >
+            glossary
+          </button>.
         </div>
       )}
     </div>

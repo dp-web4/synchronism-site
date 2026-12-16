@@ -45,9 +45,8 @@ export default function GammaCalculator() {
         <ValidationBadge status="audited-negative" label="no temperature axis; sign inverted for superconductors and ultracold gases (not liquid helium)" />
       </div>
       <p style={{ color: 'var(--color-text-primary)', fontSize: '1rem', marginBottom: '0.5rem' }}>
-        <strong>This tool lets you explore how a failed formula fails.</strong> It computes
-        &#x03B3; = 2/&#x221A;N<sub>corr</sub>, the framework&apos;s original guess for &#x03B3;, which an internal audit
-        found gets the direction backwards for collective systems. It is kept so you can watch that happen, not as a
+        <strong>This formula is wrong, and the tool shows where.</strong> It computes
+        &#x03B3; = 2/&#x221A;N<sub>corr</sub>, the framework&apos;s original guess for &#x03B3;. It is not a
         way to estimate &#x03B3;. <strong>What to watch:</strong> click the presets from gas to superconductor. The more
         particles move together (bigger N<sub>corr</sub>), the <em>smaller</em> &#x03B3; gets, which makes the curve gentler. Real
         collective systems get sharper, not gentler, so the formula points the opposite way from what the idea needed.
@@ -138,34 +137,10 @@ export default function GammaCalculator() {
             <strong>Selected preset:</strong> {presets.find(p => p.ncorr === ncorr)!.label}
           </p>
         )}
-        {/* γ readout sits directly under the presets (graduate visitor 2026-12-11: on a phone a preset tap changed nothing visible). */}
-        <div className="card card-highlight" style={{ textAlign: 'center', padding: '2rem', marginBottom: '1.5rem' }}>
-          <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>N<sub>corr</sub> = {ncorr.toLocaleString()}</p>
-          <p style={{ fontFamily: 'monospace', fontSize: '2.5rem', color: 'var(--color-accent-violet)', margin: '0.5rem 0' }}>
-            &#x03B3; = {gamma < 0.001 ? <>{(gamma / Math.pow(10, Math.floor(Math.log10(gamma)))).toFixed(2)}&times;10<sup>{Math.floor(Math.log10(gamma))}</sup></> : gamma.toFixed(4)}
-          </p>
-          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', margin: '0 0 0.5rem' }}>
-            C(&#x03C1;<sub>crit</sub>) = {Math.tanh(gamma * Math.log(2)).toFixed(gamma < 0.01 ? 4 : 2)}
-          </p>
-          <p style={{ color: regime.color, fontSize: '1rem', fontWeight: 'bold' }}>
-            {regime.label}{' '}
-            <span style={{ fontSize: '0.75rem', fontWeight: 'normal', color: 'var(--color-text-muted)' }}>
-              — a label per the inverted formula (Caveat 2, below), not a physical classification
-            </span>
-          </p>
-          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '0.5rem' }}>{regime.desc}</p>
-          {touched && presets.find(p => p.ncorr === ncorr) && (
-            <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '0.75rem', textAlign: 'left', borderTop: '1px solid var(--color-border)', paddingTop: '0.75rem' }}>
-              <strong style={{ color: 'var(--color-accent-violet)' }}>What just changed, and why it matters:</strong>{' '}
-              {presets.find(p => p.ncorr === ncorr)!.story}
-            </p>
-          )}
-        </div>
-
+        {/* Curve first, then the readout: on a phone the buttons and the curve must be on screen together. */}
         <div className="card" style={{ marginBottom: '1.5rem' }}>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '0.5rem' }}>
-            <strong>The curve this &#x03B3; produces</strong> — C(&#x03C1;) = tanh(&#x03B3;&middot;ln(1+&#x03C1;/&#x03C1;<sub>crit</sub>))
-            at your current &#x03B3; (violet), with &#x03B3; = 2 ghosted for comparison (gray).
+            <strong>&#x03B3; = {gamma < 0.01 ? <>{(gamma / Math.pow(10, Math.floor(Math.log10(gamma)))).toFixed(1)}&times;10<sup>{Math.floor(Math.log10(gamma))}</sup></> : gamma.toFixed(2)}</strong> gives the violet curve. Gray is &#x03B3; = 2, for comparison.
           </p>
           <svg viewBox="0 0 560 240" role="img" aria-label={`The coherence S-curve at gamma = ${gamma < 0.001 ? gamma.toExponential(2) : gamma.toFixed(3)}: larger gamma means a steeper switch, smaller gamma a flatter curve`} style={{ width: '100%', height: 'auto' }}>
             <line x1="50" y1="200" x2="530" y2="200" stroke="var(--color-dark-border, #374151)" strokeWidth="1" />
@@ -206,6 +181,30 @@ export default function GammaCalculator() {
             system gets the <em>flattest</em> curve. A superconductor is one of the most collective states known,
             so it should get the sharpest switch. The formula gives it the flattest.
           </p>
+        </div>
+
+        {/* 2026-12-16: the curve sits directly under the presets and the long readout below it, so a preset tap is visible on a phone. */}
+        <div className="card card-highlight" style={{ textAlign: 'center', padding: '2rem', marginBottom: '1.5rem' }}>
+          <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>N<sub>corr</sub> = {ncorr.toLocaleString()}</p>
+          <p style={{ fontFamily: 'monospace', fontSize: '2.5rem', color: 'var(--color-accent-violet)', margin: '0.5rem 0' }}>
+            &#x03B3; = {gamma < 0.001 ? <>{(gamma / Math.pow(10, Math.floor(Math.log10(gamma)))).toFixed(2)}&times;10<sup>{Math.floor(Math.log10(gamma))}</sup></> : gamma.toFixed(4)}
+          </p>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', margin: '0 0 0.5rem' }}>
+            C(&#x03C1;<sub>crit</sub>) = {Math.tanh(gamma * Math.log(2)).toFixed(gamma < 0.01 ? 4 : 2)}
+          </p>
+          <p style={{ color: regime.color, fontSize: '1rem', fontWeight: 'bold' }}>
+            {regime.label}{' '}
+            <span style={{ fontSize: '0.75rem', fontWeight: 'normal', color: 'var(--color-text-muted)' }}>
+              — a label per the inverted formula (Caveat 2, below), not a physical classification
+            </span>
+          </p>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '0.5rem' }}>{regime.desc}</p>
+          {touched && presets.find(p => p.ncorr === ncorr) && (
+            <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '0.75rem', textAlign: 'left', borderTop: '1px solid var(--color-border)', paddingTop: '0.75rem' }}>
+              <strong style={{ color: 'var(--color-accent-violet)' }}>What just changed, and why it matters:</strong>{' '}
+              {presets.find(p => p.ncorr === ncorr)!.story}
+            </p>
+          )}
         </div>
 
         <div style={{ marginBottom: '1.5rem', padding: '0.75rem 1rem', background: 'rgba(245,158,11,0.07)', borderRadius: '6px', borderLeft: '3px solid #f59e0b' }}>
@@ -291,7 +290,7 @@ export default function GammaCalculator() {
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', marginBottom: 0 }}>
             C(&#x03C1;) itself is a smooth crossover, not a phase transition (tanh has no non-analyticity), and nothing in it singles
-            out &#x03B3; &#x2248; 1 (<a href="/gamma-boundary" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Boundary</a>).
+            out &#x03B3; &#x2248; 1 (<a href="/gamma-boundary" style={{ color: 'var(--color-accent-blue)' }}>the &#x03B3; &#x2248; 1 Band</a>).
             The presets:
             {' '}<strong>BCS</strong> = Bardeen-Cooper-Schrieffer superconductors (electrons paired by phonons, conventional: Al, Nb, Pb);
             {' '}<strong>BEC</strong> = Bose-Einstein Condensate (ultra-cold atoms collapsed into a single quantum state).

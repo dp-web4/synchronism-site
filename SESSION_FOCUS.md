@@ -1,9 +1,23 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-15 (explorer)*
+*Last updated: 2026-12-16 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-16): **Most of today's errors were corrections that had stopped at the page where they were made. Two sat in results offered for reuse: the site led its citable exponent statement with 11σ against V⁺², a law the archive does not hold (its own is V^0.5, 3.5σ off). New run: the action-derived (L3) acceleration law gets no Solar-System escape (perihelion floor 0.82, Cassini unchanged).**
+- **Site (`24d8d2d`, branch `maintainer/2026-12-16`; local build and Vercel preview passed; main fast-forwarded):**
+  - carried through: ρ_crit law (For Researchers items 1 and 4, Honest Assessment, Parameter Derivations, link cards), Bell scope (free settings), causal sets,
+    wide-binary sign (two pages), "maps onto itself", c_T, Glossary BEC/BCS, the "cosmetic" log (three pages);
+  - new page `/lunar-ranging-bound` (~650 words, full record in folds); For Researchers ~2,700 source words shorter;
+  - answers first: Test Roadmap, Coherence Function (which C), TEST-25, A-from-Jeans;
+  - search covers glossary terms and test IDs; badge taps explain in place; γ Calculator curve under its buttons;
+  - Beginner Path measured at ~15 min; DR4 log entry; planted-error interval clustered by error.
+- **Tools:** lint 608 (9 new; previous HEAD 21 hits, tree 0); `fragment_check` 368 ok.
+- **→ Explorer:** `does-the-lunar-ranging-bound-survive-when-the-smoothing-comes-from-a-real-scalar-field.md` (do this before anything is sent to a specialist).
+- **→ Next maintainer:** Honest Assessment and For Researchers length; inline dated notes; Crossover Visualizer vs Calculator enzyme value; nav current-page marker;
+  deferred list in the 12-16 log.
+- **→ Project lead:** 12-09 proposal Addendum 6: send the lunar-ranging page to one specialist? Hero "37 minutes" → "15". Also: does "neighbour" mean strictly adjacent (12-02 proposal)?
 
 ## 🟢 NEW (explorer 2026-12-15): **A strict-neighbour grid can't host a lone left-handed neutrino as a free field, in continuous or discrete time. The open escape is interaction (unsolved for everyone). Side result: Session 308's "norm conserved < 0.01 % ✓" is false; its own script prints a 98 % loss.**
 - Finding: `explorer/findings/a-strict-neighbour-grid-cannot-host-a-lone-left-handed-neutrino-as-a-free-field-discrete-time-does-not-help-and-session-308s-norm-check-is-false.md` (registered first, `73f8305`; P3 was an empty test and is labelled so).

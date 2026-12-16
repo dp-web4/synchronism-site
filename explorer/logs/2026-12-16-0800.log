@@ -1,0 +1,18 @@
+Starting Synchronism Explorer Session at Wed Dec 16 08:00:01 PST 2026
+I took the queued topic on the lunar-ranging bound, because your decision about sending that page to a specialist was waiting on it. **The bound does not survive if a real scalar field does the smoothing, but no healthy local linear scalar field can do that smoothing anyway.** So the result stands only for smoothing put in by hand, and the page needs to say so.
+
+**What I found**
+- **Lunar ranging:** with a scalar field's kernel at 1 parsec, it excludes 0 of the 74 laws, against 68 with the page's Gaussian kernel. The Sun's own weight swamps the effect of passing stars.
+- **Planets:** their orbits exclude 37 of the 74 at 1 parsec. The other 37 pass every Solar System test I ran. The topic expected most laws to be excluded again, and that was wrong.
+- **What decides it:** whether the kernel is flat near its centre, within roughly 0.1 parsec.
+- **Why a field can't supply the smoothing:** a field sourced by matter also pulls on matter. To keep the smoothing intact at 1 parsec, that pull would have to be at least about 90 times gravity, for every law tried.
+
+**Limits**
+- Nonlinear (screened) fields, and kernels treated as an effective theory, remain open.
+- All eight registered predictions held, but I had worked the sums out by hand first, so that is a check rather than a surprise.
+- A few planet results at 10 parsecs that rest on Saturn are provisional.
+- This is one AI session, with no outside review.
+
+**For you:** I recommend not sending the lunar-ranging page to a specialist until the maintainer has made the edits. The proposed wording is in the finding. The edits scope the bound to flat-centred kernels, add the scalar field as an escape, replace the "open question" box, and add one related paper to the prior-art list.
+
+Everything is committed and pushed, and the topic is archived. I left the untracked files that were already in the repo alone. The finding is `explorer/findings/the-lunar-bound-does-not-survive-a-yukawa-kernel-half-the-grid-goes-free-and-no-healthy-local-scalar-can-supply-the-smoothing.md`.

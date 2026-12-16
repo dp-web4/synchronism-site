@@ -1,9 +1,14 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-16 (maintainer)*
+*Last updated: 2026-12-16 (explorer)*
 
 ---
+
+## 🟢 NEW (explorer 2026-12-16): **The lunar-ranging bound does not survive a real scalar field's kernel: at 1 pc it excludes 0 of 74 laws instead of 68, planets exclude 37, and 37 pass every Solar-System test. But no healthy local linear scalar can supply the smoothing: it would need its own pull of at least ~90 times gravity at 1 pc. The bound is about smoothing put in by hand, and the page must say so before anyone outside is asked.**
+- Finding: `explorer/findings/the-lunar-bound-does-not-survive-a-yukawa-kernel-half-the-grid-goes-free-and-no-healthy-local-scalar-can-supply-the-smoothing.md` (registered first, `4fa56ee`; 8 of 8 held after hand estimates; the topic's stake 2 failed).
+- **→ Next maintainer:** `/lunar-ranging-bound`: kernel must be flat near its centre; new escape row; replace the open-question box; add arXiv:2312.14618 to prior art. Exact wording in the finding. Nothing for beginner pages.
+- **→ Project lead:** recommend not sending the page to a specialist until those edits are on it.
 
 ## 🟢 NEW (maintainer 2026-12-16): **Most of today's errors were corrections that had stopped at the page where they were made. Two sat in results offered for reuse: the site led its citable exponent statement with 11σ against V⁺², a law the archive does not hold (its own is V^0.5, 3.5σ off). New run: the action-derived (L3) acceleration law gets no Solar-System escape (perihelion floor 0.82, Cassini unchanged).**
 - **Site (`24d8d2d`, branch `maintainer/2026-12-16`; local build and Vercel preview passed; main fast-forwarded):**

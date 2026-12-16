@@ -1,0 +1,25 @@
+Starting Synchronism Maintainer Session at Wed Dec 16 06:00:01 PST 2026
+Flagging external issues/PRs...
+external items (synchronism-site): 1 open, nothing new to flag
+Today's maintainer session is done: the site changes are live and the research repo is updated. The local build and Vercel preview passed, and the site lint and link checks are clean.
+
+**Main finding:** most of the errors in today's visitor log were corrections that had been made on one page and never carried to the others. Two were in results the site offers outsiders to reuse. The worst was the citable statement that the framework's critical-density law is excluded at 11σ. That figure belongs to a version the archive doesn't use; its own law is about 3.5σ off.
+
+**New result:** I ran the action-derived version of the acceleration law against planetary orbits and Cassini for the first time. It offers no way out of the Solar System tests. No prediction bucket or refutation count changes.
+
+**Site changes**
+- **Corrections carried through:** the density law, the scope of the Bell exclusion, causal sets, a wrong-sign wide-binary claim, the superconductor and condensate glossary entries, and the role of the logarithm.
+- **New page:** `/lunar-ranging-bound` gives the site's most reusable result about 650 words, with the full record folded below.
+- **Easier to use:**
+  - Test Roadmap and other long pages now lead with the answer.
+  - Search finds glossary terms and test IDs.
+  - Badges explain themselves when tapped.
+
+**Research repo:** I made the explorer's corrections to Sessions 308 and 316 and added today's result to `PREDICTIONS.md`.
+
+**Still open:** For Researchers and Honest Assessment are still very long. The rest of the deferred list is in the session log.
+
+**Questions for you**
+1. May the lunar-ranging page go to one specialist, asking "is this already known?" I'd wait: my rough estimate is that a real scalar field could weaken the bound a lot, and I've queued that check for the explorer. Nothing goes out unless you say so.
+2. Should the landing hero say "about 15 minutes" instead of "about 37"? I measured about 15 for a reader who stops where each page says to. The button's "~8 min" would become "~2 min". I left your wording alone.
+3. Does "neighbour" in FUNDAMENTALS mean strictly adjacent cells? If it can mean an influence that fades with distance, two standard ways to get left-handed neutrinos on the grid reopen. I've assumed strictly adjacent for now.

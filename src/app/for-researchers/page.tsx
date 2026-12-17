@@ -32,10 +32,10 @@ export default function ForResearchers() {
               <tr><td colSpan={2} style={{ padding: '0.6rem 0 0.2rem', fontSize: '0.78rem', textTransform: 'uppercase', letterSpacing: '0.04em', color: 'var(--color-text-muted)' }}>The front-page question</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#front-page-question" style={{ color: 'var(--color-accent-blue)' }}>Coherence and emergence across scales</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Three pre-registered toy runs; every result is standard synchronization physics. The hypothesis as worded says what can happen, so no test can separate it from a rival yet</td></tr>
               <tr><td colSpan={2} style={{ padding: '0.6rem 0 0.2rem', fontSize: '0.78rem', textTransform: 'uppercase', letterSpacing: '0.04em', color: 'var(--color-text-muted)' }}>About other people&apos;s theories</td></tr>
-              <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#ot-wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>Wide binaries: the companion rate</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>In an in-house mock (one AI session, unreviewed), Newton needs 0.45&ndash;0.5 hidden companions per star. That matches the field rate, the rate measured in wide-pair components, and (on our model) the 8% velocity tail of Banik et al.&apos;s 8,611 pairs. Chae&apos;s eccentricity-prior calibration implies &asymp; 0.1</td></tr>
+              <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#ot-wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>Wide binaries: the companion rate</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>In an in-house mock (one AI session, unreviewed), Newton needs 0.45&ndash;0.5 hidden companions per star. That matches the field rate, the rate measured in wide-pair components, and (on our model) the 8% velocity tail of Banik et al.&apos;s 8,611 pairs. But Pittordis et al. 2025, fitting Newton to their own sample with the same companion separations, need only about 0.2. Unreconciled</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#ot-open-clusters" style={{ color: 'var(--color-accent-blue)' }}>Open clusters vs modified inertia</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>A clean test class with no external-field escape; Hyades 3.3&sigma; below the prediction, conditional on binary cleaning</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#ot-draco" style={{ color: 'var(--color-accent-blue)' }}>Draco vs saturating-boost gravity</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Caps on the boost below about 11&ndash;23 are excluded; Crater II is disrupting and is not used</td></tr>
-              <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#ot-a0z" style={{ color: 'var(--color-accent-blue)' }}>a&#x2080;(z): MOND vs &Lambda;CDM</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Three datasets read it three ways; RC100 gives n = 0.0 &plusmn; 0.5 against n &asymp; 1</td></tr>
+              <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#ot-a0z" style={{ color: 'var(--color-accent-blue)' }}>a&#x2080;(z): MOND vs &Lambda;CDM</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Unsettled: high-z datasets disagree (RC100 gives n = 0.0 &plusmn; 0.5 against n &asymp; 1), and MIGHTEE-HI/LADUMA 2026 finds no evolution below z = 0.09</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#which-dynamics" style={{ color: 'var(--color-accent-blue)' }}>Refracted Gravity: force law</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Its field equation (the L2 form) gives an isolated lopsided body a net self-force, so momentum is not conserved, but at RG&apos;s disc calibration it is ~2&times;10<sup>&minus;4</sup> a&#x2080; (formal; no observable found). The variational repair is the large effect</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><Link href="/lunar-ranging-bound#covariant-rg" style={{ color: 'var(--color-accent-blue)' }}>Refracted Gravity: covariant completion</Link></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Its published completion fails Cassini and lunar-ranging &#x0120;/G</td></tr>
               <tr><td colSpan={2} style={{ padding: '0.6rem 0 0.2rem', fontSize: '0.78rem', textTransform: 'uppercase', letterSpacing: '0.04em', color: 'var(--color-text-muted)' }}>About this framework&apos;s own branches</td></tr>
@@ -45,7 +45,7 @@ export default function ForResearchers() {
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#chsh" style={{ color: 'var(--color-accent-blue)' }}>3. CHSH substrate check</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>S &le; 2 in every construction built (local arm 1.98); Bell&apos;s theorem illustrated</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#unidentifiability" style={{ color: 'var(--color-accent-blue)' }}>4. Density-keyed unidentifiability</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Below the knee C &asymp; &gamma;x, so &gamma; and the knee cannot be measured separately when every sampled point is below the knee</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#gc-window" style={{ color: 'var(--color-accent-blue)' }}>5. Globular-cluster window on density-keyed knees</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Conditional (L2) null, quoted as slope residuals against Newton and MOND+EFE</td></tr>
-              <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#gdot-llr" style={{ color: 'var(--color-accent-blue)' }}>6. Lunar-ranging &#x0120;/G null for ambient-density-keyed G</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>68 of 74 density-keyed laws excluded at 1 pc smoothing (62 at 10 pc)</td></tr>
+              <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#gdot-llr" style={{ color: 'var(--color-accent-blue)' }}>6. Lunar-ranging &#x0120;/G null for ambient-density-keyed G</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>With Gaussian smoothing put in by hand, 68 of 74 density-keyed laws excluded at 1 pc (62 at 10 pc). With a scalar field&apos;s own kernel, 0 of 74</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><Link href="/wide-binaries#bbn-absolute-boost" style={{ color: 'var(--color-accent-blue)' }}>BBN G-ratio for density-keyed G</Link></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>G<sub>BBN</sub>/G<sub>lab</sub> = C(&#x03C1;<sub>local</sub>); against Alvey et al. 2020 every knee on the site is out at 4&ndash;36&sigma; except Refracted Gravity&apos;s at &gamma; = 2. Smoothed-density reading only</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><Link href="/research-philosophy" style={{ color: 'var(--color-accent-blue)' }}>Methodology (not physics)</Link></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Persona-loop catch rate on planted errors: 31/40 on full text, 9/40 through fetch summaries; and the A2ACW audit calibration</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#oracle-result" style={{ color: 'var(--color-accent-blue)' }}>Methodology: argument vs outside data</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>About 3,300 AI debate sessions produced no refutation of the physics; every elimination came from outside data (run or read) or a theorem. A comparison of access, not yet of method</td></tr>
@@ -78,6 +78,12 @@ export default function ForResearchers() {
             (R&#x2081; &asymp; 0.33&ndash;0.54), never while they were pure noise; by the registration&apos;s letter that stake failed, because R&#x2081; also counted the block phase locked from above. Both orders are standard synchronization physics (Haken&apos;s
             slaving principle; coupled-population Kuramoto models), so neither tests anything specific to this project.
           </p>
+          <p style={{ margin: '0 0 0.4rem' }}>
+            <strong>The nearest rivals already define the question.</strong> Hoel and colleagues&apos; causal emergence asks when a coarse description has more
+            causal power than the fine one. Rosas et al. 2024 (arXiv:2402.09090) define informational, causal and computational closure: when a larger-scale process
+            runs on its own terms, and what it computes. For condensed matter, symmetry breaking and the renormalization group answer it in detail. This project&apos;s
+            hypothesis adds no quantity to any of these. Its extra sentence, that the larger level then changes what its parts favour, has no measure attached yet.
+          </p>
           <p style={{ margin: 0 }}>
             <strong>Checked (2026-12-08):</strong> the landing card&apos;s sentences say what <em>can</em> happen, so they rule out nothing a
             rival allows, and no separating configuration can be written from them. Its one definite sentence, that emergence feeds back
@@ -89,41 +95,24 @@ export default function ForResearchers() {
           </details>
         </div>
         <h2 style={{ fontSize: '1.2rem', margin: '0 0 0.75rem' }}>The answer in full: what can still move, and which dynamics</h2>
-        {/* Added 2026-11-18: a researcher persona assembled this from the four forward-data rows and asked for it first. */}
-        <p id="can-only-lose" style={{ fontSize: '1rem', color: 'var(--color-text-primary)', margin: '0 0 0.9rem', fontWeight: 600 }}>
-          No dataset on the horizon can confirm a novel prediction of this framework. Every release on file (Gaia DR4, out since 2 December 2026, with <a href="/wide-binaries#dr4-at-a-glance" style={{ color: 'var(--color-accent-blue)' }}>one unreviewed wide-binary analysis</a>;
-          BIG-SPARC and DESI DR3, upcoming; RC100, already in) can only remove options or leave them standing (<a href="#forward-data" style={{ color: 'var(--color-accent-blue)' }}>table</a>).
-          The one exception in kind is the grid&apos;s p&#x2074;/M<sub>Pl</sub>&sup2; dispersion term. It sits at the reach of
-          ultra-high-energy cosmic-ray threshold bounds, and at the archive&apos;s one cell per tick it must depend on direction.
-          But no update rule (stencil) is committed, so it predicts no number yet (<a href="#distinct-content" style={{ color: 'var(--color-accent-blue)' }}>register</a>), and it is a
-          prediction only <em>conditional on</em> the same substrate escaping its dimension-4 problem: loop corrections on any absolute-time grid generate
-          Lorentz violation 15&ndash;27 orders above bounds unless a protecting mechanism exists, and none has been exhibited (register row directly above it).
-          What an outside researcher can use is in the <a href="#other-theories" style={{ color: 'var(--color-accent-blue)' }}>results about other people&apos;s theories</a> and the
-          transferable negatives below. Ranked by how new they are to an outside reader: the lunar-ranging &#x0120;/G null (#6) and the BBN G-ratio leg
-          (<Link href="/wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>Wide Binaries</Link>) are new combinations of published inputs; #1 and #2 are
-          worked instances of published no-gos, so cite the originals. For the AI-for-science reader the newest results are methodological: the
-          persona loop&apos;s measured catch rate on planted errors (31/40 on full text, 9/40 through fetch summaries) and the A2ACW calibration, both on{' '}
-          <Link href="/research-philosophy" style={{ color: 'var(--color-accent-blue)' }}>Research Philosophy</Link>. The loop&apos;s false-positive rate
-          (how often it &ldquo;corrects&rdquo; a true sentence) has not been measured (ordering added 2026-12-04).
+        <p id="can-only-lose" style={{ fontSize: '0.95rem', color: 'var(--color-text-secondary)', margin: '0 0 0.9rem', scrollMarginTop: '5rem' }}>
+          <strong>No dataset on the horizon can confirm a novel prediction of this framework;</strong> new data can only remove options or leave them
+          standing (<a href="#forward-data" style={{ color: 'var(--color-accent-blue)' }}>table</a>). The one exception in kind is the grid&apos;s p&#x2074;/M<sub>Pl</sub>&sup2; dispersion
+          term, which has no number until an update rule is committed and which first has to escape a{' '}
+          <a href="#dim4-liv" style={{ color: 'var(--color-accent-blue)' }}>larger Lorentz-violation problem</a>.
         </p>
         <div id="still-alive" style={{ fontSize: '0.92rem', color: 'var(--color-text-secondary)', borderLeft: '3px solid #ef4444', paddingLeft: '0.75rem', margin: '0 0 1rem', scrollMarginTop: '5rem' }}>
-          <strong>Is any prediction that differs from MOND or &Lambda;CDM still alive?</strong> No, within the registered
-          tests and the readings run so far. Every prediction that differed sits in a branch already excluded (the
-          framework&apos;s density-keyed C<sub>&rho;</sub>: environment null, &Delta;BIC +2843 on SPARC read algebraically, lunar laser ranging;
-          the Refracted Gravity class it belongs to is scoped separately, <Link href="/test-catalog#what-excluded-covers" style={{ color: 'var(--color-accent-blue)' }}>here</Link>;
-          all distinct items in <a href="#distinct-content" style={{ color: 'var(--color-accent-blue)' }}>one register</a>), and every surviving
-          branch is nested in its parent: the galaxy fit is MOND&apos;s simple interpolating function (at &#x03B3; &asymp; &frac12; under the L2 field equation; the action-derived L3 draws the same curve at &#x03B3; &asymp; 0.44), the dark-energy sector is
-          &Lambda;CDM at &gamma; = &frac12; (or Cardassian/wCDM-degenerate off it). Scope: this covers the 26 numbered tests and the
-          versions of the equation actually run; it does not cover two things nobody has built: a substrate that could pass Bell
-          tests, and &ldquo;door #3&rdquo; (the archive names three routes to a distinct prediction: #1 galaxy profiles, closed; #2
-          discreteness and Lorentz violation, see <a href="#dim4-liv" style={{ color: 'var(--color-accent-blue)' }}>below</a>; #3 slow drifts
-          over time, a direction with no registered bet). 
+          <strong>What the &ldquo;No&rdquo; above covers:</strong> the 26 numbered tests and the versions of the equation actually run
+          (<a href="#distinct-content" style={{ color: 'var(--color-accent-blue)' }}>register of distinct items</a>;{' '}
+          <Link href="/test-catalog#what-excluded-covers" style={{ color: 'var(--color-accent-blue)' }}>how Refracted Gravity is scoped</Link>). Each surviving branch is
+          a known theory: MOND&apos;s simple function on galaxies, &Lambda;CDM or Cardassian in cosmology. Not covered, because nobody has built them: a
+          substrate that could pass Bell tests, and slow drifts over time (the archive&apos;s &ldquo;door #3&rdquo;, which has no registered bet).
           <details style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', marginTop: '0.4rem' }}>
             <summary style={{ cursor: 'pointer' }}>Detail: the action-derived (L3) dynamics and lunar ranging</summary>
             A gap that stayed open until 2026-10-19, density-keyed L3
           (striction) dynamics with the knee inside discs, is now closed by a rate rather than a rotation curve. Under
           the action the field equation is unchanged, so lunar laser ranging&apos;s Ġ/G = &minus;Ċ/C bound carries over
-          exactly: 68 of 74 density-keyed laws are excluded at a 1 pc smoothing length (62 at 10 pc; the Sun&apos;s own mass is inside the smoothed density, and{' '}
+          exactly: with a Gaussian kernel, 68 of 74 density-keyed laws are excluded at a 1 pc smoothing length (62 at 10 pc; <Link href="/lunar-ranging-bound#kernel-condition" style={{ color: 'var(--color-accent-blue)' }}>none with a Yukawa kernel</Link>; the Sun&apos;s own mass is inside the smoothed density, and{' '}
           <a href="/lunar-ranging-bound#llr-sun-in-kernel" style={{ color: 'var(--color-accent-blue)' }}>taking it out excludes more, not fewer</a>), the in-disc knees
           among them, and the survivors are &#x03B3; = 2 laws that are Newtonian to 10&#x207B;&#x2078; at the Sun. What L3 adds on top is a striction force sourced by the Sun&apos;s own gravitational
           self-energy, a repulsive &Lambda;-like term on the planets; it is redundant at pc smoothing and closes the
@@ -384,6 +373,9 @@ export default function ForResearchers() {
               components find the field rate (Tokovinin 2014, 2015, 2023; Riddle et al. 2015). Banik et al. 2024&apos;s fitted f<sub>CB</sub> = 0.63 &plusmn; 0.01
               is a different variable (per star after cuts, inside a 1.5-dex window near 0.3&ndash;50 AU) and does not convert to this one without their
               companion library; read under Newton with our model, the velocity tail it was fitted to needs 0.43&ndash;0.47 (explorer 2026-12-12, PREREG <code>eceeed9</code>; one AI session).
+              <strong>Two published fits sit well below it.</strong> Pittordis, Sutherland &amp; Shepherd 2025 (arXiv:2504.07569) draw inner orbits from the same
+              separation distribution, prefer Newton, and infer 37% triples before cuts: about 0.2 per star. Chae &amp; Yoon 2026 (arXiv:2607.14450) calibrate 43 &plusmn; 5% of
+              systems before a RUWE cut, about 0.25 per star, and find the anomaly remains. Why our mock needs twice that is not known; it may be the mock.
               Conditional on one mock pipeline (explorer 2026-11-09; <Link href="/wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>Wide Binaries</Link>).
               A dated DR4 reading (the parent rate; S1 flag counts declared non-decisive in advance) is in <code>explorer/findings/</code> (2026-11-17).</li>
             <li id="ot-open-clusters" style={{ scrollMarginTop: '5rem' }}><strong>Open clusters test modified inertia without an external field effect.</strong> This is Milgrom&apos;s 2011 frequency-by-frequency
@@ -428,11 +420,13 @@ export default function ForResearchers() {
               100 and 60, and M/L &ge; 8&ndash;12: the script applied Wolf&apos;s projected-radius coefficient (4) to the 3D radius, which overstates the mass by
               4/3 (<code>maintainer/scripts/cap6p39_vs_dsph_estimator.py</code>). Draco is a shared failure with
               MOND+EFE; Crater II is where MOND&apos;s a-priori prediction matched, but it is disrupting, so it is no cleaner a test of MOND than of the cap and counts for neither (<Link href="/tier-1-existing#bounded-boost-joint" style={{ color: 'var(--color-accent-blue)' }}>bounded-boost joint statement</Link>).</li>
-            <li id="ot-a0z" style={{ scrollMarginTop: '5rem' }}><strong>a&#x2080;(z) is a MOND-versus-&Lambda;CDM question, and three direct datasets read it three ways.</strong> A constant a&#x2080; (MOND) predicts no
+            <li id="ot-a0z" style={{ scrollMarginTop: '5rem' }}><strong>a&#x2080;(z) is a MOND-versus-&Lambda;CDM question, and the direct datasets disagree.</strong> A constant a&#x2080; (MOND) predicts no
               redshift trend; cosmologically coupled MOND (a&#x2080; &prop; H(z), the form this framework&apos;s cH/2&pi; takes) and the <em>apparent</em> a&#x2080; in
               &Lambda;CDM-plus-baryons simulations (Mayer et al. 2023, n &asymp; 1) both predict a&#x2080; &prop; H(z)<sup>n</sup> with n &asymp; 1. Ciocan&apos;s
               high-z bins rise (constant a&#x2080; out at ~5&sigma; with the normalisation free; n = 1 at 2.2&sigma; on 1&sigma; bars), Del Popolo&apos;s are flat to
-              falling, and this site&apos;s registered RC100 run gives n = 0.0 &plusmn; 0.5 (galaxy bootstrap 95% &plusmn;1.0), about 2&sigma; from n = 1. Not
+              falling, and this site&apos;s registered RC100 run gives n = 0.0 &plusmn; 0.5 (galaxy bootstrap 95% &plusmn;1.0), about 2&sigma; from n = 1. Below z = 0.09,
+              V&#x103;r&#x103;&#x15F;teanu et al. 2026 (arXiv:2608.03576, 130 galaxies) find a&#x2080; = 1.50 &plusmn; 0.05 and no significant evolution in their own sample; adding SPARC as
+              the anchor produces a 5&sigma; trend that they attribute mostly to sample selection. Not
               yet checked: whether the simulated n &asymp; 1 survives the estimator RC100 used. An estimator-matched comparison, with a measured method floor and
               N &#x2273; 170 galaxies, would decide between two other people&apos;s theories; this framework only sides with one of them
               (<Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>, a&#x2080;(z) row).</li>
@@ -494,7 +488,7 @@ export default function ForResearchers() {
               <a href="#gdot-llr" style={{ color: 'var(--color-accent-blue)' }}>6. Solar-neighbourhood &#x0120;/G no-go</a>: any
               G<sub>eff</sub> that depends on the matter density smoothed on 1&ndash;10 pc drifts as the Sun moves, and lunar ranging sees no drift:
               |d ln G<sub>eff</sub>/d ln &rho;| &#x2272; 10<sup>&minus;9</sup> at 1 pc and 3&ndash;7&times;10<sup>&minus;7</sup> at 10 pc (2&sigma;, smooth kernel, Biskupek et al. 2021).
-              68 of 74 density-keyed laws are excluded at 1 pc (62 at 10 pc), and so is Refracted Gravity as published where its galaxy fits apply
+              With a Gaussian kernel put in by hand, 68 of 74 density-keyed laws are excluded at 1 pc (62 at 10 pc; a scalar field&apos;s Yukawa kernel escapes), and so is Refracted Gravity as published where its galaxy fits apply
               (<Link href="/lunar-ranging-bound#refracted-gravity" style={{ color: 'var(--color-accent-blue)' }}>conditions</Link>).
             </li>
             <li>
@@ -1138,7 +1132,7 @@ export default function ForResearchers() {
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '0.75rem' }}>
             <strong>The statement.</strong> If G depends on the matter density smoothed over 1&ndash;10 parsecs, it drifts as the Sun moves past its
             neighbours. Lunar ranging sees no drift. For a smooth kernel that limits |d ln G/d ln &rho;| to about 10<sup>&minus;9</sup> at 1 pc and
-            3&ndash;7&times;10<sup>&minus;7</sup> at 10 pc (2&sigma;, Biskupek et al. 2021). 68 of the 74 density-keyed laws on file are excluded at 1 pc, 62 at 10 pc.
+            3&ndash;7&times;10<sup>&minus;7</sup> at 10 pc (2&sigma;, Biskupek et al. 2021). With that kernel 68 of the 74 density-keyed laws on file are excluded at 1 pc, 62 at 10 pc; with a scalar field&apos;s Yukawa kernel, none at 1 pc.
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: 0 }}>
             <Link href="/lunar-ranging-bound" style={{ color: 'var(--color-accent-blue)' }}><strong>The result on its own page</strong></Link>: assumptions,

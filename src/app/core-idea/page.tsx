@@ -22,7 +22,7 @@ export default function CoreIdea() {
       {/* Plain-words summary for first-time readers (visitor 2026-09-23 bailed at the jargon below). */}
       <div className="content-width" style={{ fontSize: '0.92rem', color: 'var(--color-text-secondary)', margin: '0 0 1.25rem', padding: '0.75rem 1rem', borderLeft: '2px solid var(--color-accent-violet)', background: 'rgba(139,92,246,0.06)', borderRadius: '0.25rem', lineHeight: 1.7 }}>
         <strong>In plain words.</strong> This page is about one equation, C(&#x03C1;). You give it how densely packed
-        a system is, and it gives back a number from 0 (the parts act on their own) to 1 (the parts act together).
+        a system is, and it gives back a number from 0 (sparse) to 1 (crowded). It was proposed as a measure of the parts acting together; it does not measure that.
         The proposal was that this one S-shaped curve works at every scale, from atoms to galaxies. When it was
         tested on real galaxy data, the density version lost: left free, the data make the curve barely respond to
         density at all, the opposite of the idea. The version that does fit galaxies runs on acceleration instead of

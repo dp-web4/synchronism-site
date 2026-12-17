@@ -24,6 +24,15 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    # Added 2026-12-17 (visitor log 2026-12-17: withdrawn claims surviving on short pages; the lunar count's kernel).
+    (r"Quantitative match|independently confirmed shared-bath", "2026-12-17", "Salhov et al. 2024 is one NV spin with two correlated drive errors at c = 1; Hall et al. 2024 is theory", True),
+    (r"validates the fundamental idea", "2026-12-17", "r = 0.982 is the Debye relation (gamma = 2T/theta_D; Session 669)", True),
+    (r"one genuine contribution|The One Genuine Contribution", "2026-12-17", "minimising eta raises T_c without limit in a formula already 6.5x too high", True),
+    (r"tanh form is a mean-field result|exponents? (are |is )?2(&times;|\u00d7) off because", "2026-12-17", "C(rho) has no exponents (gamma-regimes)", True),
+    (r"exponentially many paths|number of coherent branches", "2026-12-17", "the resource is interference (born-rule)", True),
+    (r"C here measures collective ordering|measures density-driven collective ordering", "2026-12-17", "C is a crowding score, proposed as a measure of acting together", True),
+    (r"Nobody on this project has worked that out", "2026-12-17", "explorer 2026-12-16: a Yukawa kernel escapes; no healthy linear scalar supplies the smoothing at 1 pc", True),
+    (r"published values disagree by 69%|1\.69 &plusmn; 0\.13 \(at z", "2026-12-17", "MIGHTEE-HI/LADUMA 2026: 1.50 +/- 0.05, 130 galaxies (spread 50%)", True),
     # Added 2026-12-16 (visitor Passes 2-4, 2026-12-16 log). Each claim had been corrected on one page and survived on another.
     (r"asserts &(rho|#x03C1);<sub>crit</sub> (&prop;|= A&middot;)|framework asserts &#x03C1;<sub>crit</sub>|framework(&apos;s|'s) V<sup>\+2</sup>", "2026-12-16",
      "the archive's calibrated knee is 0.028 V^0.5 (3.5 sigma off), not V^2 (Session 53; critical-density page)", True),

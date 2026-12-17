@@ -700,9 +700,13 @@ export default function GalaxyPlotter() {
           physics is exactly what&apos;s being debated). MOND
           (Modified Newtonian Dynamics) explains the same curves by changing the gravity law.
           Synchronism proposed a third interpretation: the coherence function C(ρ) would mimic the extra
-          gravity via density-dependent coupling. Only the first two fit the observations: dark-matter
-          halos and MOND both reproduce these curves (MOND with one global constant, a&#x2080;, for every
-          galaxy). The framework&apos;s own equation, as written (with the registered tests&apos; &#x03A9;<sub>m</sub> floor), does not &mdash; wired by division (solid violet below) it is
+          gravity where matter is thin. Only the first two fit. The violet curve falls short on faint discs: pick UGC 128 to see it. On a bright
+          disc like NGC&nbsp;7331 violet and green look about equally good, so bright discs do not separate the two laws.
+        </p>
+        <details style={{ margin: '0 0 0.75rem' }}>
+          <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)', fontSize: '0.9rem' }}>For physicists: how each wiring misses</summary>
+        <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', margin: '0.4rem 0 0' }}>
+          Dark-matter halos and MOND both reproduce these curves (MOND with one global constant, a&#x2080;, for every galaxy). The framework&apos;s own equation, as written (with the registered tests&apos; &#x03A9;<sub>m</sub> floor), does not &mdash; wired by division (solid violet below) it is
           the visible-matter line, boosted little in bright centres and by at most 3.17&times; in the outskirts, falling short of the dots on faint discs (it reaches about 60&ndash;65% of the measured speed at the edge of DDO&nbsp;154 and UGC&nbsp;128) and, on a bright disc like NGC&nbsp;7331 whose needed boost stays under the cap, near or a little above them
           (under the units-hybrid setting the boost is a constant 3.17&times;); wired in quadrature (dashed light
           violet) it overshoots the bright centres, because it hands back about V<sub>flat</sub> wherever C is near 1, and falls back to the
@@ -711,6 +715,7 @@ export default function GalaxyPlotter() {
           (one extra free parameter per galaxy). The violet curve is not a fit of any kind: nothing in it
           is adjusted to the dots.
         </p>
+        </details>
         {/* 2026-12-01: folded. A casual simulated-visitor persona found Beginner step 3 (labelled ~6 min) to be one of the longest pages on the route; nothing was deleted. */}
         <details style={{ margin: '0 0 1rem' }}>
           <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)', fontSize: '0.9rem', marginBottom: '0.5rem' }}>For physicists: what exactly each curve on this tool draws, and since when</summary>

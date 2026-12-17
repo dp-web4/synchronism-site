@@ -170,7 +170,7 @@ export default function GammaCalculator() {
               fill="none" stroke="#8b5cf6" strokeWidth="2.5" strokeLinejoin="round"
             />
             <circle cx="290" cy={200 - Math.tanh(gamma * Math.log(2)) * 180} r="4" fill="#8b5cf6" />
-            <text x="298" y={Math.max(32, 196 - Math.tanh(gamma * Math.log(2)) * 180)} fill="#c4b5fd" fontSize="10">
+            <text x="298" y={Math.max(32, Math.min(176, 196 - Math.tanh(gamma * Math.log(2)) * 180))} fill="#c4b5fd" fontSize="10">
               C(&#x03C1;<tspan baselineShift="sub" fontSize="8">crit</tspan>) = {Math.tanh(gamma * Math.log(2)).toFixed(gamma < 0.01 ? 4 : 2)}
             </text>
           </svg>

@@ -250,7 +250,7 @@ export default function WhySynchronism() {
               against a quantity built from the material&apos;s Debye temperature, which already sets its sound speed.
               So they restate textbook solid-state physics (the Debye model, 1912), not this framework.
               <br /><small style={{ color: 'var(--color-text-muted)' }}>
-                Note: C here measures collective ordering, not quantum phase coherence —
+                Note: C is a crowding score, not quantum phase coherence —
                 quantum-coherent systems (superconductors, ultra-cold atom clouds) sit at <em>low</em> C due to their tiny &#x03B3;.
               </small>
             </p>

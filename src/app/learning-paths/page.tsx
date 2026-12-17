@@ -107,7 +107,7 @@ export default function LearningPaths() {
         Choose by difficulty level or by topic. Each path builds concepts sequentially.
       </p>
       <p style={{ color: 'var(--color-text-muted)', marginBottom: '2rem', maxWidth: '65ch', fontSize: '0.85rem' }}>
-        Topic tracks are entry points; only the Advanced path covers the derivation chain. Want the equation explained step by step? Try{' '}
+        Topic tracks are entry points; only the Advanced path covers where the parameters came from. Want the equation explained step by step? Try{' '}
         <Link href="/equation-walkthrough" style={{ color: 'var(--color-accent-blue)' }}>Equation Anatomy</Link>.
       </p>
 

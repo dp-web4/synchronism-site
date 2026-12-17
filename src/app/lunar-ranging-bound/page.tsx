@@ -6,7 +6,7 @@ import ValidationBadge from '@/components/ValidationBadge';
 
 export const metadata: Metadata = {
   title: 'Lunar Ranging vs Density-Dependent Gravity',
-  description: 'If G depends on the matter density smoothed over parsecs, it drifts as the Sun moves past its neighbours. Lunar laser ranging limits that to |d ln G/d ln rho| below about 1e-9 at 1 pc. Assumptions, escapes and prior art.',
+  description: 'If G depends on the matter density smoothed over parsecs, it drifts as the Sun moves past its neighbours. Lunar laser ranging limits that to |d ln G/d ln rho| below about 1e-9 at 1 pc if the smoothing is a bell curve put in by hand; a field\'s own kernel escapes. Assumptions, escapes and prior art.',
 };
 
 const P = { color: 'var(--color-text-secondary)' } as const;
@@ -24,8 +24,9 @@ export default function LunarRangingBound() {
         <div style={{ marginBottom: '1rem' }}><ValidationBadge status="audited-negative" /></div>
         <p style={{ fontSize: '1.05rem' }}>
           <strong>If the strength of gravity depends on the matter density around you, averaged over a few light-years, it has to drift as the
-          Sun moves past its neighbours. Laser ranging to the Moon sees no drift.</strong> That rules out 68 of the 74 such laws tried here, with no
-          galaxy data and no need for this site&apos;s framework to be right.
+          Sun moves past its neighbours. Laser ranging to the Moon sees no drift.</strong> If the averaging is put in by hand, with a weighting
+          that is flat near its centre (a bell curve, for example), that rules out 68 of the 74 such laws tried here. If a simple field does the
+          averaging, the Sun&apos;s own weight hides the drift and none of the 74 are ruled out this way.
         </p>
 
         <h2>The argument</h2>
@@ -58,12 +59,14 @@ export default function LunarRangingBound() {
           The sharp-edged column rests on a model of gas clouds crossing the edge, which is the weakest input.
         </p>
         <p style={P}>
-          <strong>In practice:</strong> of 74 density-keyed laws on this project&apos;s grid, 68 are excluded at 1 pc and 62 at 10 pc, using a looser cut
+          <strong>In practice, with the Gaussian kernel:</strong> of 74 density-keyed laws on this project&apos;s grid, 68 are excluded at 1 pc and 62 at 10 pc, using a looser cut
           than the table&apos;s. The survivors are Newtonian to about 10<sup>&minus;8</sup> at the Sun.
         </p>
 
         <h2>What it assumes</h2>
         <ul style={P}>
+          <li id="kernel-condition" style={{ scrollMarginTop: '5rem' }}><strong>A kernel that is flat inside about 0.1 pc</strong> (Gaussian, top-hat, or a squared propagator). This decides the
+            answer; see the first escape below.</li>
           <li><strong>Smoothing between 1 and 10 parsecs</strong>, over the real, lumpy distribution of stars and gas. If the density that matters is already
             smooth over 100 pc, the Galaxy&apos;s own gradient sets the rate and the limit weakens a great deal.</li>
           <li id="llr-sun-in-kernel" style={{ scrollMarginTop: '5rem' }}><strong>The Sun&apos;s own mass is counted.</strong> Leaving it out makes the bound
@@ -73,6 +76,9 @@ export default function LunarRangingBound() {
 
         <h2>What escapes</h2>
         <ul style={P}>
+          <li><strong>Smoothing by a massive scalar field (Yukawa kernel).</strong> That kernel peaks sharply at each star, so at 1 AU the Sun&apos;s own weight
+            is about 16,000 M<sub>&#x2609;</sub>/pc&sup3; and passing stars hardly matter. At 1 pc lunar ranging then excludes none of the 74 laws. The
+            planets&apos; orbits exclude 37; the other 37 pass.</li>
           <li>Laws where each body fixes its own field (chameleon, symmetron and similar screening).</li>
           <li>Laws that respond more slowly than about 83 million years.</li>
           <li>Smoothing below about 0.3 pc: there the Sun&apos;s own mass hides the effect.</li>
@@ -81,12 +87,13 @@ export default function LunarRangingBound() {
         <h2>Is it new?</h2>
         <p style={P}>
           Both ingredients are published: turning a spatial gradient plus the observer&apos;s motion into a laboratory drift (Berengut &amp; Flambaum 2010), and
-          couplings to the ambient matter density (Olive &amp; Pospelov 2008). Putting lunar ranging and parsec-smoothed G together was not found in twelve
-          sources read. That is not the same as new. It was computed by AI agents, and no specialist in lunar ranging has checked it.
+          couplings to the ambient matter density (Olive &amp; Pospelov 2008). Putting lunar ranging and parsec-smoothed G together was not found in thirteen
+          sources read (one in part). That is not the same as new. It was computed by AI agents, and no specialist in lunar ranging has checked it.
         </p>
         <p style={P}>
-          <strong>Open question:</strong> does it hold inside a real field theory? Here the smoothing is put in by hand. A scalar field with a mass would
-          smooth and screen together, and could escape. Nobody on this project has worked that out.
+          <strong>Can a field supply the smoothing?</strong> Not a healthy linear one at this range, by our calculation. A field that smooths density also pulls
+          on matter, and keeping the smoothing intact at 1 pc needs a pull at least about 90 times gravity for every law tried. So the bound limits laws
+          whose smoothing is written in by hand. <strong>Still open:</strong> nonlinear fields, and kernels treated as an effective theory.
         </p>
 
         <h2>Full record</h2>
@@ -124,6 +131,25 @@ export default function LunarRangingBound() {
             sensitivity for a smooth kernel, and at least about 2.4 orders (2018) or 3.4 orders (2021) for a sharp-edged one (maintainer 2026-11-28,{' '}
             <code>llr_density_keyed_kernel_and_bound_edition.py</code>, registered at <code>13639ec</code>, reusing the explorer&apos;s 11-18 and 11-27 inputs).(The 68/74 count uses a looser cut, 10<sup>&minus;12</sup> yr<sup>&minus;1</sup>.) <strong>Which density carries that gradient matters, and a referee will ask:</strong> an e-fold over 1&ndash;10 pc is the lumpy part of &rho;<sub>s</sub>, the individual stars and gas clouds that pass through the smoothing volume. If &rho;<sub>s</sub> is the total mass density and is smooth over 100 pc or more, the gradient is the Galaxy&apos;s and the bound is &#x2272; 5&times;10<sup>&minus;5</sup> (2&sigma;), about four orders below O(1), weaker near &#x2113; &asymp; 100 pc where disc terms can partly cancel. In the small-x regime of this framework&apos;s C, d ln C/d ln &rho; = 1,
             so the whole gradient lands on &#x0120;/G.
+          </p>
+        </details>
+        <details id="field-kernel" style={{ marginBottom: '0.75rem', scrollMarginTop: '5rem' }}>
+          <summary style={{ cursor: 'pointer' }}>What changes when a field does the smoothing</summary>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
+            <strong>The rate.</strong> At &#x2113; = 1 pc, d ln &rho;<sub>s</sub>/dt is 2.3&times;10<sup>&minus;5</sup> per year for the Gaussian, 1.0&times;10<sup>&minus;5</sup> for
+            the squared propagator, and 1.2&times;10<sup>&minus;10</sup> for the Yukawa kernel. Laws excluded: 68, 68 and 0 of 74. At 10 pc the Yukawa rate excludes 16
+            under the 2021 bound, all with &#x03B3; = 0.489.
+          </p>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
+            <strong>The planets.</strong> Perihelia exclude all 36 laws with &#x03B3; = 0.489 and Refracted Gravity&apos;s elliptical calibration. At 1 and 3 pc
+            they exclude none of the &#x03B3; = 2 laws; at 10 pc, eight (Saturn; provisional under L3). 22 of the 37 free laws at 1 pc are not Newtonian in the local disc, and the
+            galaxy results still apply to them.
+          </p>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
+            <strong>The push-back.</strong> With a healthy scalar in the action, the gravitational field energy acts back on the smoothed density, and the
+            scalar adds its own attraction. Keeping the first small at each law&apos;s knee needs the second to be 94 to 1.7&times;10<sup>9</sup> times gravity
+            at 1 pc. Several mixed linear fields obey the same limit. Explorer 2026-12-16, predictions registered at <code>4fa56ee</code> before the scripts;
+            one AI session, not reviewed (<code>explorer/scripts/yukawa_smoothing_lunar_bound.py</code>, <code>scalar_smoothing_reciprocity.py</code>).
           </p>
         </details>
         <details id="refracted-gravity" style={{ marginBottom: '0.75rem', scrollMarginTop: '5rem' }}>
@@ -192,16 +218,21 @@ export default function LunarRangingBound() {
         <details style={{ marginBottom: '0.75rem' }}>
           <summary style={{ cursor: 'pointer' }}>Prior-art search: what was read and how far</summary>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
+            <strong>A near neighbour (thirteenth source, read in part):</strong> March, Bertolami, Muccino &amp; Dell&apos;Agnello (arXiv:2312.14618) test a
+            density-dependent screening length with lunar ranging. They use the Earth&ndash;Moon differential fall toward the Sun, not &#x0120;/G, with local layered
+            densities. The parts read do not discuss motion through the Galaxy.
+          </p>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
             <strong>Prior art.</strong> Both ingredients are published: converting a spatial gradient times the observer&apos;s motion into a
             laboratory drift is Berengut &amp; Flambaum 2010 (eq. 4, for the fine-structure constant), and couplings keyed on the ambient matter
             density are Olive &amp; Pospelov 2008 (eq. 2.7, with G<sub>N</sub> held fixed). Applying LLR to a G keyed on parsec-smoothed ambient
-            density was <em>not found</em> in twelve sources read (six on 2026-11-18; on 2026-12-01 Uzan 2011 &sect;4, &sect;5.4.2 and &sect;6, Shaw &amp; Barrow 2006 I and II,
+            density was <em>not found</em> in the first twelve sources read (six on 2026-11-18; on 2026-12-01 Uzan 2011 &sect;4, &sect;5.4.2 and &sect;6, Shaw &amp; Barrow 2006 I and II,
             Clifton, Mota &amp; Barrow 2005, two Mota &amp; Barrow 2004 papers, and Barrow &amp; O&apos;Toole 2001). The nearest neighbours, each one step away:
             Shaw &amp; Barrow 2006 I &sect;VIII (gr-qc/0512022), where interstellar matter flowing past the Sun enters the local rate of a field that carries G, as a fractional
             correction of order 10<sup>&minus;14</sup> n to a cosmological rate, not as a bound on a density response; Uzan 2011 &sect;6.1 (arXiv:1009.5514), a seasonal signal for clocks
             moving in the Sun&apos;s potential, with coefficients for &alpha;, &mu; and quark masses and none for G; and Barrow &amp; O&apos;Toole 2001 (astro-ph/9904116), where local density sets the
             local value and rate of G for static observers, with no lunar ranging. Coverage limits: Uzan was read in arXiv v1, those sections in full and the rest by keyword;
-            the long matched-asymptotics sections of Shaw &amp; Barrow were keyword-searched only. &ldquo;Not found in twelve sources&rdquo; is not &ldquo;new&rdquo;.
+            the long matched-asymptotics sections of Shaw &amp; Barrow were keyword-searched only. &ldquo;Not found in thirteen sources&rdquo; is not &ldquo;new&rdquo;.
           </p>
         </details>
       </section>

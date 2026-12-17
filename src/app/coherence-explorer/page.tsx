@@ -170,7 +170,7 @@ export default function CoherenceExplorer() {
               <p style={{ color: 'var(--color-accent-warm)', fontSize: '0.75rem', marginTop: '0.25rem' }}>
                 {gamma > 2
                   ? <>Nothing is broken: the curve still works. But the framework&apos;s rule for &#x03B3; (&#x03B3; = 2/&#x221A;N<sub>corr</sub>, N<sub>corr</sub> = how many particles move together) can only give &#x03B3; up to 2, so this setting is outside anything it says.</>
-                  : <>N<sub>corr</sub> = {(4 / (gamma * gamma)).toFixed(1)} &mdash; mean-field approximation weakens as N<sub>corr</sub> approaches 1</>}
+                  : <>N<sub>corr</sub> = {(4 / (gamma * gamma)).toFixed(1)} (N<sub>corr</sub> = how many particles move together)</>}
               </p>
             )}
           </div>
@@ -357,14 +357,13 @@ export default function CoherenceExplorer() {
         <div className="card" style={{ marginBottom: '1.5rem', borderLeft: '3px solid var(--color-accent-violet)' }}>
           <h3 style={{ marginBottom: '0.5rem' }}>What is coherence?</h3>
           <p style={{ color: 'var(--color-accent-warm)', fontSize: '0.95rem', marginBottom: '0.75rem', fontStyle: 'italic' }}>
-            Coherence &#x2248; 0 is like a crowd of strangers in a plaza &mdash; everyone moving independently, no shared rhythm.
-            Coherence &#x2248; 1 is like a marching band &mdash; everyone in lockstep.
-            This curve shows how a system transitions between the two as density increases.
+            The word means parts acting together. This equation measures only crowding: near 0 is an empty plaza, near 1 is a packed train.
+            The curve shows the score rising as density increases.
           </p>
           <p style={{ color: 'var(--color-text-secondary)', marginBottom: '0.5rem' }}>
             This tool plots the coherence function &mdash; the single equation at the heart of Synchronism.
             It takes a density (&#x03C1;) and returns a coherence value between 0 (sparse/independent)
-            and 1 (dense/collective).
+            and 1 (dense).
           </p>
           <p style={{ color: 'var(--color-accent-warm)', fontSize: '0.95rem', marginBottom: '0.5rem' }}>
             After trying &#x03B3;, move &#x03C1;<sub>crit</sub>: it slides the curve sideways without changing its shape.
@@ -386,7 +385,7 @@ export default function CoherenceExplorer() {
             recomputes them as you drag &#x03B3;. Details in the caveats below.
           </p>
           <div style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginBottom: '0.5rem', padding: '0.5rem 0.75rem', background: 'rgba(239,68,68,0.06)', borderRadius: '0.375rem', borderLeft: '2px solid rgba(239,68,68,0.4)' }}>
-            <strong>&#x26A0; Terminology note for physicists:</strong> &ldquo;Coherence&rdquo; here means <em>density-driven collective ordering</em> (C&nbsp;&#x2248;&nbsp;0 = sparse/independent; C&nbsp;&#x2248;&nbsp;1 = dense/collective). It is a <em>different quantity</em> from <strong>quantum phase coherence</strong> as used in condensed-matter physics (off-diagonal long-range order), not its opposite: the two axes are orthogonal. Macroscopic quantum states show why &mdash; BEC/BCS condensates are simultaneously quantum-coherent <em>and</em> collective. That this equation nonetheless places them at low C (their large N<sub>corr</sub> flattens the curve through &#x03B3; = 2/&#x221A;N<sub>corr</sub>) is a property of that audited-negative, sign-inverted &#x03B3; map, not a sign that the two quantities run against each other.
+            <strong>&#x26A0; Terminology note for physicists:</strong> C here is a <em>crowding score</em>, proposed as a measure of collective ordering (C&nbsp;&#x2248;&nbsp;0 = sparse; C&nbsp;&#x2248;&nbsp;1 = dense). It is a <em>different quantity</em> from <strong>quantum phase coherence</strong> as used in condensed-matter physics (off-diagonal long-range order), not its opposite: the two axes are orthogonal. Macroscopic quantum states show why &mdash; BEC/BCS condensates are simultaneously quantum-coherent <em>and</em> collective. That this equation nonetheless places them at low C (their large N<sub>corr</sub> flattens the curve through &#x03B3; = 2/&#x221A;N<sub>corr</sub>) is a property of that audited-negative, sign-inverted &#x03B3; map, not a sign that the two quantities run against each other.
             
           </div>
           <p style={{ color: 'var(--color-text-secondary)', marginBottom: '0.5rem' }}>

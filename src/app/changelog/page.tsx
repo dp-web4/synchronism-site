@@ -19,7 +19,7 @@ export default function Changelog() {
           and earlier wordings that used to sit in collapsed &ldquo;Revision note&rdquo; boxes on the pages themselves. Those
           boxes were moved here unedited on 2026-12-07 and 2026-12-08. Shorter dated remarks inside running text
           (&ldquo;corrected 2026-…&rdquo;) are still on some pages and are being moved as they are found. Each note links back
-          to where it sat. Nothing here is the current claim; where a note and a page differ, the page is current. The
+          to where it sat; its title is the latest date in the note and its first words. Nothing here is the current claim; where a note and a page differ, the page is current. The
           complete history is in the{' '}
           <a href="https://github.com/dp-web4/synchronism-site/commits/main" style={{ color: 'var(--color-accent-blue)' }}>site&apos;s git log</a>.
         </p>
@@ -58,20 +58,22 @@ export default function Changelog() {
           <li><a href="#from-consciousness-threshold" style={{ color: 'var(--color-accent-blue)' }}>Consciousness Threshold</a></li>
           <li><a href="#from-lunar-ranging-bound" style={{ color: 'var(--color-accent-blue)' }}>Lunar Ranging vs Density-Dependent Gravity</a></li>
           <li><a href="#from-cosmology-predictions" style={{ color: 'var(--color-accent-blue)' }}>Cosmology Predictions</a></li>
+          <li><a href="#from-quantum-predictions" style={{ color: 'var(--color-accent-blue)' }}>Quantum Predictions</a></li>
+          <li><a href="#from-sound-velocity" style={{ color: 'var(--color-accent-blue)' }}>Sound Velocity</a></li>
         </ul>
         <section id="from-home" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/" style={{ color: 'inherit' }}>Home (landing page)</Link></h2>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/#checking-the-work" style={{ color: 'var(--color-accent-blue)' }}>/#checking-the-work</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginTop: '0.35rem' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+          <summary style={{ cursor: 'pointer' }}>2026-09-10 revision note: Corrected 2026-09-10: the Beginner Path time read “~30 min” while…</summary>
           <em>Corrected 2026-09-10:</em> the Beginner Path time read &ldquo;~30 min&rdquo; while step 5 was a ~18,000-word page (then; about 30,000 words today) &mdash; well over an hour on its own.
         </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/#checking-the-work" style={{ color: 'var(--color-accent-blue)' }}>/#checking-the-work</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginBottom: '0.25rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+            <summary style={{ cursor: 'pointer' }}>2026-11-21 revision note: The “Which C the galaxy numbers used” paragraph was added…</summary>
             The &ldquo;Which C the galaxy numbers used&rdquo; paragraph was added 2026-09-14. On 2026-11-02 it moved into a
             collapsed &ldquo;for physicists&rdquo; block, with the C<sub>&rho;</sub>/C<sub>a</sub>/C<sub>g</sub> pointer, because two
             simulated-visitor personas met its terms before the abbreviation key that defines them. Until 2026-11-20 it said &ldquo;three
@@ -82,7 +84,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/#checking-the-work" style={{ color: 'var(--color-accent-blue)' }}>/#checking-the-work</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', margin: '-2.5rem 0 3rem' }}>
-        <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+        <summary style={{ cursor: 'pointer' }}>2026-09-14 revision note: One row per claim, same verdict as the Key Claims…</summary>
         One row per claim, same verdict as the Key Claims page &mdash; aligned 2026-09-14 after a visitor found this
         teaser listing a different set of three.
       </details>
@@ -90,7 +92,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/#checking-the-work" style={{ color: 'var(--color-accent-blue)' }}>/#checking-the-work</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', margin: '0 0 0.6rem' }}>
-              <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+              <summary style={{ cursor: 'pointer' }}>2026-09-18 revision note: These two points were moved up here 2026-09-18 — a…</summary>
               These two points were moved up here 2026-09-18 &mdash; a first-time visitor reached
               both only on their eleventh page, and said they changed the meaning of everything before them.
             </details>
@@ -98,7 +100,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/#terms-on-this-page" style={{ color: 'var(--color-accent-blue)' }}>/#terms-on-this-page</Link></p>
             <details style={{ marginTop: '0.3rem' }}>
-                  <summary style={{ cursor: 'pointer' }}>Revision notes for this cell (history kept verbatim)</summary>
+                  <summary style={{ cursor: 'pointer' }}>2026-09-17 revision note: the TEST-25 row read “tanh-log compander in μ-form (as TEST-09’s…</summary>
                   <p style={{ margin: '0.4rem 0 0' }}>
                     2026-09-17: the TEST-25 row read &ldquo;tanh-log compander in μ-form (as TEST-09&apos;s RAR row)&rdquo; and &ldquo;SPARC-allowed γ
                     fails Cassini at +17.95σ.&rdquo; TEST-09 keys C explicitly on g<sub>bar</sub> with no implicit solve, so the comparison now points at
@@ -130,13 +132,13 @@ export default function Changelog() {
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/#terms-on-this-page" style={{ color: 'var(--color-accent-blue)' }}>/#terms-on-this-page</Link></p>
-            <details><summary style={{ cursor: 'pointer' }}>Revision notes</summary>2026-09-23: the &ldquo;So this count is not evidence against the claims&rdquo; clause added after graduate-physics and researcher visitor
+            <details><summary style={{ cursor: 'pointer' }}>2026-09-23 revision note: the “So this count is not evidence against the claims”…</summary>2026-09-23: the &ldquo;So this count is not evidence against the claims&rdquo; clause added after graduate-physics and researcher visitor
                 personas both made the point. 2026-09-15: auditor named and the calibration statement corrected after a researcher visitor found /research-philosophy saying &ldquo;external domain-expert audit&rdquo; and &ldquo;the control was run&rdquo; while /for-researchers said it never was; the archive record shows LLM auditors and one self-scored in-distribution arm. The cell as it read before: &ldquo;Validated&rdquo; claims surviving audit: <strong style={{ color: 'var(--color-text-secondary)' }}>0 of 6</strong> — all demoted (current ledger: 5 reparametrizations; the sixth, the BTFR slope, moved to the refutation column 2026-07-14). Across <em>all</em> audited claims the canonical count is <strong>0 of 9</strong> (6 demoted claims, of which only 2 are confirmed to have carried a &ldquo;Validated&rdquo; badge, plus 3 swept later &mdash; see the <Link href="/honest-assessment#research-outputs" style={{ color: 'var(--color-accent-blue)' }}>Research Outputs</Link> section; this cell quoted only the 6-claim subtotal until 2026-09-08). Instrument-limited: the same audit false-flags 6/6 genuine discoveries as reparametrizations — kept in a separate cell from the data-driven refutations for that reason</details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/#alive-or-dead" style={{ color: 'var(--color-accent-blue)' }}>/#alive-or-dead</Link></p>
             <details style={{ fontSize: '0.75rem', color: 'var(--color-text-muted)', margin: '0.3rem 0 0' }}>
-              <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+              <summary style={{ cursor: 'pointer' }}>2026-11-06 revision note: The “6 refutations” count read “4” until 2026-08-09 — the…</summary>
               The &ldquo;6 refutations&rdquo; count read &ldquo;4&rdquo; until 2026-08-09 &mdash; the pre-recount number, stale here while the footer said 6.{' '}
               The preferred-frame range was corrected 2026-08-09 from &ldquo;11 to 28&rdquo; to 16&ndash;28 (the &ldquo;11&rdquo; had no derivation behind it), and on 2026-10-30 to 15&ndash;27 (α/π = 2.3&times;10<sup>&minus;3</sup>). A leftover sentence calling 16&ndash;28 &ldquo;the range the computation actually yields&rdquo; was removed 2026-11-06 (graduate simulated-visitor persona).
             </details>
@@ -144,7 +146,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/#alive-or-dead" style={{ color: 'var(--color-accent-blue)' }}>/#alive-or-dead</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.7rem', marginTop: '0.3rem', lineHeight: 1.5, textAlign: 'left' }}>
-                  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+                  <summary style={{ cursor: 'pointer' }}>2026-08-10 revision note: Corrected 2026-08-10 from “14,760 (175 + 14,585).” 14,585 is the…</summary>
                   Corrected 2026-08-10 from &ldquo;14,760 (175 + 14,585).&rdquo; 14,585 is the{' '}
                   <em>registered</em> cross-match for TEST-03 &mdash; a test this site&apos;s own ledger
                   marks <strong>never run as registered</strong>. The definitive session analysed
@@ -158,21 +160,21 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/" style={{ color: 'var(--color-accent-blue)' }}>/</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-11-24 revision note: Landing, the four-C’s paragraph: moved here from the opening paragraph…</summary>
   <p>Landing, the four-C&apos;s paragraph: moved here from the opening paragraph 2026-11-24 (a casual simulated-visitor persona met four C&apos;s before understanding one; the hero keeps a one-line pointer).</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/" style={{ color: 'var(--color-accent-blue)' }}>/</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-11-22 revision note: Landing, Bell row: until 2026-11-22 this row said the Bohm…</summary>
   <p>Landing, Bell row: until 2026-11-22 this row said the Bohm class was the only escape (explorer 2026-11-21). Row relabelled 2026-11-20 from &ldquo;Inside Bell&apos;s limit&rdquo; (researcher simulated-visitor persona). Abstracts read 2026-11-20.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/#sector-status" style={{ color: 'var(--color-accent-blue)' }}>/#sector-status</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-16 revision note: Until 2026-12-16 the Bell row said every local substrate is…</summary>
   Until 2026-12-16 the Bell row said every local substrate is excluded by data. That holds only if the measurement settings are freely chosen, as the same cell said further down.
 </details>
           </div>
@@ -182,7 +184,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#if-you-read-nothing-else" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#if-you-read-nothing-else</Link></p>
             <details style={{ marginTop: '0.5rem', fontSize: '0.78rem', color: 'var(--color-text-muted)' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+          <summary style={{ cursor: 'pointer' }}>2026-11-06 revision note: Until 2026-10-06 the first bullet said “every decisive test it…</summary>
           Until 2026-10-06 the first bullet said &ldquo;every decisive test it ran on real data&rdquo;, which its own table
           contradicted (researcher simulated-visitor persona). On 2026-10-20 &Lambda;CDM and &ldquo;cap&rdquo; were defined in
           place, &ldquo;rows #1 and #2&rdquo; became &ldquo;those two&rdquo;, and the table of contents and plain summary were moved
@@ -195,7 +197,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#status-lifecycle-verbs" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#status-lifecycle-verbs</Link></p>
             <details style={{ margin: '0 0 0.75rem', fontSize: '0.78rem', color: 'var(--color-text-muted)' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+          <summary style={{ cursor: 'pointer' }}>2026-08-09 revision note: From 2026-07-23 to 2026-08-09 this paragraph said “there is no…</summary>
           From 2026-07-23 to 2026-08-09 this paragraph said &ldquo;there is no field equation anywhere in this
           framework&apos;s galaxy sector &mdash; no action, no Lagrangian, no covariant formulation, no dynamics.&rdquo; That was
           false: Appendix D had existed since 2025-12-01, and the site asserted its non-existence for seven months without
@@ -206,7 +208,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#status-lifecycle-verbs" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#status-lifecycle-verbs</Link></p>
             <details style={{ margin: '0 0 0.75rem', fontSize: '0.78rem', color: 'var(--color-text-muted)' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision notes for the plain summary</summary>
+          <summary style={{ cursor: 'pointer' }}>2026-10-15 revision note: Added 2026-07-24 for readers on the beginner path. It read…</summary>
           Added 2026-07-24 for readers on the beginner path. It read &ldquo;four executed refutations&rdquo; until
           2026-08-09 and &ldquo;three to four independent roots&rdquo; until 2026-09-05, while the landing page said two;
           three simulated-visitor personas caught the drift on one day. The count is now imported site-wide from one
@@ -217,7 +219,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#verdict" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#verdict</Link></p>
             <details style={{ marginTop: '0.5rem', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-              <summary style={{ cursor: 'pointer' }}>Revision notes</summary>
+              <summary style={{ cursor: 'pointer' }}>2026-09-17 revision note: a researcher pass argued TEST-25 should be reclassified as framework-specific…</summary>
               <ul style={{ margin: '0.3rem 0 0', paddingLeft: '1.1rem' }}>
                 <li>2026-09-10: a researcher persona argued TEST-25 should be reclassified as framework-specific, because &ldquo;MOND
                 picks a different &micro; and survives. Synchronism cannot.&rdquo; The maintainer agreed, citing a 2.10× compander-form
@@ -234,7 +236,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#bottom-line" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#bottom-line</Link></p>
             <details style={{ margin: '2rem 0', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-        <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim). Dated corrections moved here from the running text on 2026-11-08, verbatim, in page order.</summary>
+        <summary style={{ cursor: 'pointer' }}>2026-11-07 revision note: this anchor was linked from the homepage and the footer…</summary>
         <ul style={{ paddingLeft: '1.1rem' }}>
           <li>this anchor was linked from the homepage and the footer but did not exist until 2026-10-27</li>
           <li>until 2026-11-06 a &minus;1 stood here: its in-house intersection seemed to reopen at galaxy level, at &gamma; &asymp; 1.5&ndash;1.7, but that Cassini pass came from a scan holding a<sub>0</sub> fixed; with a<sub>0</sub> from SPARC at each &gamma; and M/L pinned, Cassini fails at 14.5&ndash;19.3&sigma; for every &gamma; from 0.3 to 3, maintainer/scripts/cassini_q2_at_sparc_profiled_a0_high_gamma.py</li>
@@ -264,7 +266,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#gc-fork</Link></p>
             <details style={{ marginTop: '0.35rem' }}>
-                <summary style={{ cursor: 'pointer' }}>Revision note: what this bullet said on 2026-10-30, and why it was wrong</summary>
+                <summary style={{ cursor: 'pointer' }}>2026-10-31 revision note: The 2026-10-30 version scored paired per-cluster differences of residuals between…</summary>
                 The 2026-10-30 version scored paired per-cluster differences of residuals between two laws. For two laws A and B the
                 difference is (s<sub>obs</sub> − s<sub>A</sub>) − (s<sub>obs</sub> − s<sub>B</sub>) = s<sub>B</sub> − s<sub>A</sub>: the observed slope cancels
                 exactly. Shuffling the observed slopes across clusters reproduces every difference and its bootstrap width to the last
@@ -278,7 +280,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-09-22 revision note: “construction nulls” read “theorem” until 2026-09-14. Until 2026-09-05 this line…</summary>
   <p>&ldquo;construction nulls&rdquo; read &ldquo;theorem&rdquo; until 2026-09-14. Until 2026-09-05
           this line said &ldquo;6 on external data&rdquo; while the table below classified one of the six as a theorem.
           The heading read &ldquo;Updated July 2026&rdquo; until 2026-09-22, over September revisions.</p>
@@ -287,119 +289,119 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#non-physicist-takeaway" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#non-physicist-takeaway</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-09-14 revision note: Reworded 2026-09-14: the first takeaway line used to say “the…</summary>
   <p>Reworded 2026-09-14: the first takeaway line used to say &ldquo;the one equation fits galaxy rotation,&rdquo; which contradicts the Galaxy Curve Plotter, where the density-driven equation fails.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#how-firm-is-the-6" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#how-firm-is-the-6</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-01 revision note: Until 2026-12-01 the TEST-25 bulge-free figures here read 13–18…</summary>
   <p>Until 2026-12-01 the TEST-25 bulge-free figures here read 13&ndash;18&sigma;; they came from the superseded (M/L-pinned) likelihood.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#count-rule" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#count-rule</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-03 revision note: Until 2026-12-03 the = 2 rule quoted a galaxy-level &amp;Delta;BIC…</summary>
   <p>Until 2026-12-03 the &gamma; = 2 rule quoted a galaxy-level &Delta;BIC of +11 with &Upsilon; frozen; it is superseded by the per-law &Upsilon; figures (+46 by point, +2.7 by galaxy).</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#validation-badge-definitions" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#validation-badge-definitions</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-10-23 revision note: Until 2026-10-23 the refutation definition in the long-form badge notes…</summary>
   <p>Until 2026-10-23 the refutation definition in the long-form badge notes read &ldquo;executed on external data against a registered criterion&rdquo;, which excluded the sixth item (Bell/CHSH) and the &gamma; = 2 pin, which has no TEST ID.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#operational-states" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#operational-states</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-11-16 revision note: Until 2026-11-16 the operational-states list also carried “89% Boundary-Consistent” and…</summary>
   <p>Until 2026-11-16 the operational-states list also carried &ldquo;89% Boundary-Consistent&rdquo; and its &ldquo;Template Bias Caveat&rdquo;. They describe one catalogue on the &gamma; &asymp; 1 page (/gamma-boundary: a fraction collected using the boundaries it is then checked against), not a state a test can be in. Since 2026-11-16 the state lists on Honest Assessment, Test Roadmap and Tier 1 render from one list.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-03 revision note: Until 2026-12-03 the “same, with the numbers” paragraph called the…</summary>
   <p>Until 2026-12-03 the &ldquo;same, with the numbers&rdquo; paragraph called the 1/&Omega;<sub>b</sub> cap excluded by the dwarfs, a verdict the explorer withdrew on 2026-11-19.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-07-30 revision note: Scoreboard recounted 2026-07-30: the BTFR slope moved from the reparametrization…</summary>
   <p>Scoreboard recounted 2026-07-30: the BTFR slope moved from the reparametrization list to an executed refutation on 2026-07-14, and the Cassini/SPARC squeeze and Bell/CHSH substrate test were added to the count on 2026-07-30; both were already executed and badged Failed elsewhere on the site.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#verdict" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#verdict</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-10-30 revision note: The “read 6 as executed runs, not independent roots” qualification…</summary>
   <p>The &ldquo;read 6 as executed runs, not independent roots&rdquo; qualification was added 2026-08-08; the root split was revised 2026-09-05 from &ldquo;3&ndash;4 roots&rdquo;. The site-wide footer read a bare &ldquo;6&rdquo; until 2026-10-27 and was cut to one line on 2026-10-30.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#verdict" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#verdict</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-03 revision note: Until 2026-12-03 the lensing paragraph said the dwarf spheroidals close…</summary>
   <p>Until 2026-12-03 the lensing paragraph said the dwarf spheroidals close the 1/&Omega;<sub>b</sub> cap; at plausible stellar M/L they do not.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#verdict" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#verdict</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-01 revision note: Until 2026-12-01 the Cassini/SPARC item and the classification table printed…</summary>
   <p>Until 2026-12-01 the Cassini/SPARC item and the classification table printed an unmarginalized +17.95&sigma;, which fixed &gamma;, pinned M/L and had no distance or inclination freedom; it is superseded by the calibrated figures.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#verdict" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#verdict</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-07-30 revision note: Added 2026-07-30: items (3) and (4) were both executed and…</summary>
   <p>Added 2026-07-30: items (3) and (4) were both executed and badged Failed elsewhere on the site (Tier 1, the Bell/CHSH section) but were absent from the footer&apos;s &ldquo;4 refutations&rdquo; count and from the &ldquo;sharpest events&rdquo; list. The count&apos;s scope word (&ldquo;astronomical&rdquo;) filtered out the ephemeris result and the Bell/CHSH run without saying so, and both are failures. The count became 6: five on astronomical and ephemeris data plus the Bell/CHSH simulation run.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#what-was-tested" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#what-was-tested</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-09-05 revision note: Until 2026-09-05 the environment row of the classification table read…</summary>
   <p>Until 2026-09-05 the environment row of the classification table read &ldquo;the cleanest kill on the list&rdquo;; it was reclassified as registration-specific once the equation&apos;s own ambient-density lever was computed.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#what-was-tested" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#what-was-tested</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-10-12 revision note: The a₀(z) row of the classification table previously read “anchor-dominated”…</summary>
   <p>The a&#x2080;(z) row of the classification table previously read &ldquo;anchor-dominated&rdquo;, &ldquo;no anchor-independent number&rdquo; and &ldquo;RC100 says the opposite&rdquo;; the counting rule was stated 2026-10-10 and the slope and CI level added 2026-10-12.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#density-form-free-null" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#density-form-free-null</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>Undated revision note: The density-adds-nothing result sat in the explorer’s findings for three…</summary>
   <p>The density-adds-nothing result sat in the explorer&apos;s findings for three months without reaching this page.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#gc-fork</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-10-08 revision note: The globular-cluster decision rule was first stated beside the table…</summary>
   <p>The globular-cluster decision rule was first stated beside the table on 2026-10-08; until then the table carried verdicts with no rule.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#landscape" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#landscape</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-08-09 revision note: This field-equation note dates from 2026-07-14 and was corrected 2026-08-09…</summary>
   <p>This field-equation note dates from 2026-07-14 and was corrected 2026-08-09, after the explorer found Appendix D on 2026-08-08 and AI simulated-visitor passes flagged the AQUAL/TEST-25 contradiction.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#plain-summary" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#plain-summary</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-16 revision note: Until 2026-12-16 a 432-word paragraph headed “What failed, in one…</summary>
   Until 2026-12-16 a 432-word paragraph headed &ldquo;What failed, in one paragraph &mdash; no jargon&rdquo; sat here. It repeated the box above it. Its count of the six refutations by kind (two on the framework&apos;s own content, one that disfavours it at about 2&sigma;, one unmeetable registration, one inherited from MOND, one Bell construction check) is in the ledger. The velocity-exponent paragraph lower down led with V<sup>+2</sup>, an &ldquo;inverted&rdquo; exponent, and a magnitude 240&times;&ndash;300,000&times; too high (withdrawn 2026-08-28).
 </details>
           </div>
@@ -409,7 +411,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers#still-alive" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers#still-alive</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.4rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+            <summary style={{ cursor: 'pointer' }}>2026-10-20 revision note: the in-disc L3 door moved from “probably closed, not shown…</summary>
             <ul style={{ margin: '0.3rem 0 0', paddingLeft: '1.1rem' }}>
               <li>2026-10-20: the in-disc L3 door moved from &ldquo;probably closed, not shown closed&rdquo; (10-19, while the
               striction force on the lunar orbit was uncomputed) to closed, after the explorer computed it. The striction
@@ -421,7 +423,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers#relativistic-gaps" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers#relativistic-gaps</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.4rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+            <summary style={{ cursor: 'pointer' }}>2026-10-06 revision note: Until 2026-10-06 this box was one ~150-word sentence that called…</summary>
             <ul style={{ margin: '0.3rem 0 0', paddingLeft: '1.1rem' }}>
               <li>Until 2026-10-06 this box was one ~150-word sentence that called 0.489 and 0.487 &ldquo;the single parameter&rdquo; and quoted 0.489 without its frozen-&Upsilon; qualifier; split into claim, numbers and caveat after a technical-writer simulated-visitor persona called it the least parseable sentence on the site.</li>
               <li>Until 2026-09-23 the deflation sentence said the two sectors&apos; standard models sit &ldquo;0.011 apart by construction&rdquo;.</li>
@@ -434,7 +436,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers#c-a-planets" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers#c-a-planets</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '-0.5rem 0 1rem' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+          <summary style={{ cursor: 'pointer' }}>2026-08-08 revision note: This page said “0 tests currently discriminating” until 2026-07-27, which…</summary>
           This page said &ldquo;0 tests currently discriminating&rdquo; until 2026-07-27, which booked the framework&apos;s two
           strongest empirical results as zero; the bolded line was reunified 2026-08-08.
         </details>
@@ -442,14 +444,14 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers#start-here" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers#start-here</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '-0.5rem 0 1rem' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+          <summary style={{ cursor: 'pointer' }}>2026-09-14 revision note: This paragraph said “it cannot win” until 2026-09-14</summary>
           This paragraph said &ldquo;it cannot win&rdquo; until 2026-09-14.
         </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers#locality-no-go" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers#locality-no-go</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0 0 0.75rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+            <summary style={{ cursor: 'pointer' }}>2026-09-14 revision note: Scope correction 2026-09-11: this page previously said the algebraic-coupling class…</summary>
             <ul style={{ margin: '0.3rem 0 0', paddingLeft: '1.1rem' }}>
               <li>Scope correction 2026-09-11 (simulated-visitor researcher persona): this page previously said the algebraic-coupling
               class is &ldquo;the class this framework belongs to,&rdquo; but the framework&apos;s field-equation form is outside
@@ -478,7 +480,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers#dim4-liv" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers#dim4-liv</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.35rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+            <summary style={{ cursor: 'pointer' }}>2026-07-09 revision note: Author list corrected 2026-07-09: CPSU 2004 was previously misattributed to…</summary>
             <ul style={{ margin: '0.3rem 0 0', paddingLeft: '1.1rem' }}>
               <li>Author list corrected 2026-07-09: CPSU 2004 was previously misattributed to Gambini &amp; Pullin, who are not
               authors on this paper.</li>
@@ -490,7 +492,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers#unidentifiability" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers#unidentifiability</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.35rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+            <summary style={{ cursor: 'pointer' }}>2026-09-06 revision note: Until its promotion on 2026-09-06 this result lived under item…</summary>
             Until its promotion on 2026-09-06 this result lived under item 7 of{' '}
             <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>.
           </details>
@@ -498,7 +500,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers#gc-window" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers#gc-window</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.35rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+            <summary style={{ cursor: 'pointer' }}>2026-09-09 revision note: Scope correction 2026-09-09: evaluating the two windows at the same…</summary>
             Scope correction 2026-09-09: evaluating the two windows at the same γ is the step this program got wrong twice.
             A briefly-published claim that the globular-cluster and solar-neighbourhood windows are disjoint was a γ mismatch
             and is withdrawn.
@@ -507,10 +509,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers#a2acw-open-question" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers#a2acw-open-question</Link></p>
             <details style={{ margin: '0.75rem 0', color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>
-            <summary style={{ cursor: 'pointer' }}>
-              Revision notes (history; not the current claim): verbatim text from 2026-07-09 to 2026-09-10. The current-state
-              box above supersedes it wherever they differ.
-            </summary>
+            <summary style={{ cursor: 'pointer' }}>2026-12-02 revision note: Superseded on 2026-09-15: the 09-14 box’s detector bullet, which took…</summary>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.82rem', marginTop: '0.6rem' }}>
               <strong>Superseded on 2026-09-15:</strong> the 09-14 box&apos;s detector bullet, which took the 6 demoted claims
               as the positive arm (&ldquo;flagged 6/6 by the combined three-axis protocol, sensitivity 1.0&rdquo;) and quoted
@@ -690,7 +689,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers#a2acw-open-question" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers#a2acw-open-question</Link></p>
             <details style={{ margin: '2rem 0', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-        <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim). Dated corrections moved here from the running text on 2026-11-08, verbatim, in page order.</summary>
+        <summary style={{ cursor: 'pointer' }}>2026-11-07 revision note: Until 2026-11-07 this sentence called both kills convention-dependent, one day…</summary>
         <ul style={{ paddingLeft: '1.1rem' }}>
           <li>Until 2026-11-07 this sentence called both kills convention-dependent, one day after TEST-10&apos;s own card was corrected.</li>
           <li>Corrected 2026-07-27 and 2026-08-08; see revision notes.</li>
@@ -708,28 +707,28 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-11 revision note: Until 2026-11-10 the knee-exponent item led with “V +2 excluded…</summary>
   Until 2026-11-10 the knee-exponent item led with &ldquo;V<sup>+2</sup> excluded at ~11&sigma;&rdquo;; a simulated-visitor researcher pass (AI) pointed out that a number which kills both scalings is measuring something else. On 2026-12-11 the Cassini row moved from &ldquo;other people&apos;s theories&rdquo; to the framework&apos;s own branches in the summary table (a simulated-visitor researcher pass noted the tanh-log family is this framework&apos;s, and its &gamma; = &frac12; member&apos;s Cassini failure is Hees et al. 2016).
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers#locality-no-go" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers#locality-no-go</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-16 revision note: Until 2026-12-16 this card led with “the framework asserts crit…</summary>
   Until 2026-12-16 this card led with &ldquo;the framework asserts &rho;<sub>crit</sub> &prop; V<sup>+2</sup>, excluded at about 11&sigma;&rdquo;. The archive&apos;s calibrated law is 0.028&middot;V<sup>+0.5</sup>; V<sup>+2</sup> is the Jeans formula before its length scale is scaled with V, and no archive fit uses it. The current figure is 3.5&sigma;. A corollary, &ldquo;the coherence knee is unreachable, parameter-free&rdquo;, was cut for the same reason: it holds only for A&middot;V&sup2;. The research ledger&apos;s Bucket 2 row still names both forms.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers#unidentifiability" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers#unidentifiability</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-16 revision note: Until 2026-12-16 this card printed a Fisher correlation of +1.000000…</summary>
   Until 2026-12-16 this card printed a Fisher correlation of +1.000000 and a median x of 7&times;10<sup>&minus;5</sup> as results about SPARC. Both were computed at a knee of 0.029&middot;V&sup2;, a units slip. They are not properties of the archive&apos;s law.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers#dim4-liv" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers#dim4-liv</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-16 revision note: Until 2026-12-16 this card and Honest Assessment said quadratic Lorentz…</summary>
   Until 2026-12-16 this card and Honest Assessment said quadratic Lorentz violation is &ldquo;generic to LQG and causal-set models&rdquo;. Causal sets are discrete without violating Lorentz invariance.
 </details>
           </div>
@@ -739,7 +738,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#how-to-read-a-card" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#how-to-read-a-card</Link></p>
             <details style={{ margin: '-0.5rem 0 1rem', fontSize: '0.78rem', color: 'var(--color-text-muted)' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+          <summary style={{ cursor: 'pointer' }}>2026-08-08 revision note: Count corrected from “10” 2026-08-08 — a hand-maintained number that…</summary>
           <em style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>(Count corrected from &ldquo;10&rdquo;
           2026-08-08 — a hand-maintained number that drifted when the Cassini squeeze was added. Flagged by a
           visitor documentation persona, along with the observation that every hand-typed count on this site has
@@ -749,7 +748,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#how-to-read-a-card" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#how-to-read-a-card</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.78rem', marginTop: '0.4rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+            <summary style={{ cursor: 'pointer' }}>2026-08-12 revision note: The namespace sentence read “… TEST-25” for two days (until…</summary>
             The namespace sentence read &ldquo;… TEST-25&rdquo; for two days (until 2026-08-12) while TEST-26, the proposed
             DESI DR3 dark-energy no-go, already existed on Top Decisive Tests &mdash; the namespace claim was stale on
             arrival, which is the exact defect this box documents.
@@ -758,7 +757,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#bounded-boost-joint" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#bounded-boost-joint</Link></p>
             <details style={{ margin: '0 0 0.5rem 0', fontSize: '0.78rem', color: 'var(--color-text-muted)' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+            <summary style={{ cursor: 'pointer' }}>2026-09-18 revision note: This caveat was previously stated only where it was found…</summary>
             <ul style={{ margin: '0.3rem 0 0', paddingLeft: '1.1rem' }}>
               <li><em>This caveat was previously stated only where it was found, not where the tests are counted.</em></li>
               <li><em>The honest-accounting sentence read
@@ -773,7 +772,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#bounded-boost-joint" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#bounded-boost-joint</Link></p>
             <details style={{ margin: '0.5rem 0 0', fontSize: '0.78rem', color: 'var(--color-text-muted)' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes for items 2 and 3 (history; not the current claim)</summary>
+            <summary style={{ cursor: 'pointer' }}>2026-09-14 revision note: Item 2’s heading read “blocked on a theory decision” until…</summary>
             <ul style={{ margin: '0.3rem 0 0', paddingLeft: '1.1rem' }}>
               <li>Item 2&apos;s heading read &ldquo;blocked on a theory decision&rdquo; until 2026-09-05, while{' '}
               <Link href="/mond-unification" style={{ color: 'var(--color-accent-blue)' }}>Relation to MOND</Link> said &ldquo;EFE = 0
@@ -789,7 +788,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#inherited-mond-exposures" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#inherited-mond-exposures</Link></p>
             <details style={{ fontSize: '0.78rem', color: 'var(--color-text-muted)', marginTop: '0.3rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>{' '}
+            <summary style={{ cursor: 'pointer' }}>2026-09-10 revision note: the three-way split was added 2026-09-10: this line pointed only…</summary>{' '}
             (<em>the three-way split was added 2026-09-10:
             this line pointed only at the badge anchor, so a reader looking up &ldquo;Underpowered as registered,&rdquo;
             &ldquo;Demoted to Tier-2&rdquo; or &ldquo;Closed&rdquo; &mdash; all used on this page, none in the legend
@@ -799,7 +798,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#inherited-mond-exposures" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#inherited-mond-exposures</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.78rem', marginTop: '0.4rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+            <summary style={{ cursor: 'pointer' }}>2026-09-14 revision note: Until 2026-09-14 the environment sentence said TEST-01, 03s and 05…</summary>
             <ul style={{ margin: '0.3rem 0 0', paddingLeft: '1.1rem' }}>
               <li>Until 2026-09-14 the environment sentence said TEST-01, 03s and 05 ran &ldquo;on different samples&rdquo;.</li>
               <li>Until 2026-09-08 TEST-02 was described as &ldquo;pending&rdquo;, which read as if the site were waiting on its own run.</li>
@@ -809,7 +808,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#TEST-01" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#TEST-01</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision notes, TEST-01 SPARC Environment Dependence (2)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-09-14 revision note: Until 2026-09-14 this card read as an open $0 /…</summary>
   <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
     <li>{"Until 2026-09-14 this card read as an open $0 / 6-week proposal."}</li>
     <li>{"The scope note previously assigned the ALFALFA-SDSS sample to TEST-05, whose data line is SPARC."}</li>
@@ -819,7 +818,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#TEST-02" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#TEST-02</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision notes, TEST-02 Wide Binary Density Dependence (8)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-11-24 revision note: MOVED FROM THE STATUS NOTE TO HISTORY 2026-10-06 (the current-status…</summary>
   <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
     <li>{"MOVED FROM THE STATUS NOTE TO HISTORY 2026-10-06 (the current-status note supersedes its conclusions where they conflict) — EACH OUTCOME SPARES ONE BRANCH: the framework has two galaxy-fitting wirings, and they predict opposite wide-binary results. A Chae-type ~1.4× boost refutes the density-keyed C(ρ), which predicts a Newtonian null, but it is what the acceleration-keyed γ ≈ 0.49 branch predicts, because that branch is MOND. A Banik-type Newtonian null refutes the acceleration branch, as it does MOND, and leaves C(ρ) standing, degenerate with Newton. So whichever way the data fall, one realization of the framework survives, and until the framework names one wiring, this test cannot refute \"the framework\". Why \"adjudicable now\" below is still pending: the literature adjudication was queued to the explorer track in June and has not been run. The published DR3 analyses are not evenly split (Banik+2024, Pittordis & Sutherland 2023 on the Newtonian side; Chae and Hernandez on the boost side), so the likely outcome is non-discriminating."}</li>
     <li>{"MOVED FROM THE STATUS NOTE TO HISTORY 2026-10-06 (the current-status note supersedes its conclusions where they conflict) — KILL BRANCH ADJUDICABLE NOW (2026-06-12): the refutation branch does not wait on future Gaia data — it waits on the published Gaia DR3 adjudication already in the literature: Chae (2023–2025) claims a MOND-like ~1.4× boost at low internal accelerations; Banik et al. (2024) claims Newtonian behavior excludes that boost at high significance, from the same data with different cuts. If the Chae side prevails, C(ρ) is refuted with existing data; if Banik holds, C(ρ) survives degenerately with Newton. Adjudication queued to the explorer track (proposal: test02_kill_branch_adjudicable_now.md)."}</li>
@@ -835,7 +834,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#TEST-03" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#TEST-03</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision notes, TEST-03 ALFALFA-SDSS TFR Scatter (4)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-09-11 revision note: The 2026-07-09 correction closed a \"presumptively failed\" note on this…</summary>
   <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
     <li>{"The 2026-07-09 correction closed a \"presumptively failed\" note on this card, after independent citation-walks by the explorer track 2026-07-08 and two simulated-visitor personas 2026-07-09 converged on the same five errors."}</li>
     <li>{"From 2026-04 until 2026-07-09 this card conflated the 51% TFR-residual/BTFR result (an in-sample MOND-TFR fit, not a framework prediction) with the failing 14% figure."}</li>
@@ -847,7 +846,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#TEST-04a" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#TEST-04a</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision notes, TEST-04a DESI RSD fσ₈ (8)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-10-24 revision note: Until 2026-10-24 the card badge read \"Failed — on σ₈…</summary>
   <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
     <li>{"Until 2026-10-24 the card badge read \"Failed — on σ₈ only (GR-conditioned); registered criterion not met; not counted\" and the status note opened \"Current verdict: FAILED\". The page-level badge had already said TEST-04a is not Failed (2026-10-19), and the Test Roadmap gives it no badge, only the state Underpowered as registered. Technical-writer and graduate simulated-visitor personas (2026-10-24) saw the badge word Failed contradict both. The σ₈ miss is unchanged and now sits in the status note, not the badge word."}</li>
     <li>{"CORRECTED 2026-10-10: the LRG1 ratio this card used since 2026-05-26, 1.16 ± 0.13, is DESI DR1 Table 9's QSO row (z_eff = 1.49, 1.16 ± 0.12). The LRG1 row reads 1.09 +0.12/−0.14 (identical in the ShapeFit-only and ShapeFit+BAO variants; Table 11 fiducial 0.4733), so LRG1 fσ₈ = 0.516 +0.057/−0.066. Before: prediction 2.1σ from data, threshold cleared by ~1.5σ, Δχ² ≈ 3.1. After: ~1.5σ, ~0.9σ, ≈ 1.8. The explorer's own 2026-07 transcription of Table 9 listed both LRG1 and QSO at 1.16; the duplicate was the tell. Found when a researcher simulated-visitor persona asked for the table value to be quoted directly (it had asked whether correct error propagation would fire the kill; the sourced number moves the other way)."}</li>
@@ -863,7 +862,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#TEST-05" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#TEST-05</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision notes, TEST-05 RAR Environment Partition (2)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-09-14 revision note: Prediction field until 2026-09-14 read \"(p = 5×10⁻⁶)\". That is…</summary>
   <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
     <li>{"Prediction field until 2026-09-14 read \"(p = 5×10⁻⁶)\". That is a result, not a prediction, and it belongs to the Hubble-type R² = 0.14 term, not to environment."}</li>
     <li>{"HISTORY (2026-07-09): TEST-05's registered criterion is a null-independence test (\"RAR scatter independent of Hubble type / environment\"), and the p = 5×10⁻⁶ / R² = 0.14 result (N ≈ 130–175, SPARC scale — see the corrected TEST-03 note above) rejects that null on its own terms; the 07-09 pass reclassified it MOND-shared on the grounds that MOND+EFE predicts the same qualitative dependence — an argument that compared directions while neither side's amplitude had been computed."}</li>
@@ -873,7 +872,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#TEST-07" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#TEST-07</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision notes, TEST-07 Cosmic Interference Patterns (Tier 1 by cost; exploratory, not falsifiable as stated) (1)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-09-11 revision note: The status note read \"DEMOTED TO TIER-2\" until 2026-09-11, when…</summary>
   <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
     <li>{"The status note read \"DEMOTED TO TIER-2\" until 2026-09-11, when the glossary separated the two meanings of Tier."}</li>
   </ul>
@@ -882,7 +881,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#TEST-08" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#TEST-08</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision notes, TEST-08 Freeman Law Derivation Test (1)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-07-09 revision note: Corrected 2026-07-09 from a prior arithmetic error stating 110/12%</summary>
   <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
     <li>{"Corrected 2026-07-09 from a prior arithmetic error stating 110/12%."}</li>
   </ul>
@@ -891,7 +890,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#TEST-09" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#TEST-09</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision notes, TEST-09 BTFR Slope (2)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-09-15 revision note: Status note until 2026-09-15 read \"Synchronism n = 3.35 ±…</summary>
   <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
     <li>{"Status note until 2026-09-15 read \"Synchronism n = 3.35 ± 0.07 (fails, 3.3σ; deviation 0.41 > 0.3).\" (Changed because 3.3σ is the prediction-to-data separation, not the margin by which the registered |Δn| > 0.3 criterion is exceeded; simulated-visitor researcher persona 2026-09-15.)"}</li>
     <li>{"OPEN ROBUSTNESS ITEM (flagged by two simulated-visitor personas, both AI passes, 2026-07-18): the observed BTFR slope is velocity-definition dependent (Lelli 2019: V_flat vs W_P20 vs V_max spans roughly 3.0–4.1 — the same systematic this page cites on TEST-06), and the kill margin (0.41 vs 0.3) sits inside that range. The execution's defense is that the SAME V_flat estimator was applied to observation, MOND, and Synchronism — the adjudicated quantity is a differential under one consistent definition — but whether the differential stays above 0.3 under W_P20 and V_max has NOT been executed. [Superseded the same day by the definition-robustness run in the status note.]"}</li>
@@ -901,7 +900,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#TEST-10" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#TEST-10</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision notes, TEST-10 Dwarf Galaxy DM Dominance (3)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-09-25 revision note: Kill line: This card previously argued the threshold needed no…</summary>
   <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
     <li>{"Kill line: This card previously argued the threshold needed no registration date because it was structural rather than tuned; a simulated-visitor graduate-physics persona pointed out that a choosable normalization is a tuning freedom, and it is."}</li>
     <li>{"LEAD REWRITTEN 2026-08-10 — this card previously led with the \"69% exceed the ceiling\" percentage while its own text, further down, said the surviving kill was \"not the median-based percentage this card leads with.\" The page stated its lead was wrong and left the lead standing; a simulated-visitor Pass 4 then re-reported the convention-dependence as a new P0."}</li>
@@ -912,7 +911,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#TEST-25" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#TEST-25</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision notes, TEST-25 Solar System / SPARC Joint Squeeze (3)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-10-04 revision note: When propagated on 2026-07-28 the status note read \"not yet…</summary>
   <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
     <li>{"When propagated on 2026-07-28 the status note read \"not yet on this site until today, though flagged independently by a 2026-07-28 simulated-visitor persona who thought it unregistered\"."}</li>
     <li>{"Before 2026-08-09 this row cited only the two older papers (Blanchet & Novak 2011; Hees et al. 2016) and never stated the consequence of the Desmond, Hees & Famaey (2024) prior art."}</li>
@@ -923,7 +922,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#TEST-26" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#TEST-26</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision notes, TEST-26 Cluster Scale (Not a Tier 1 Test) (1)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-05-28 revision note: Superseded framing, before the 2026-05-28 execution: \"if [a bridge] exists…</summary>
   <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
     <li>{"Superseded framing, before the 2026-05-28 execution: \"if [a bridge] exists in the archive, it is the last open door\"."}</li>
   </ul>
@@ -932,70 +931,70 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-11-06 revision note: Until 2026-11-06 the page-badge note listed TEST-10 as convention-dependent too…</summary>
   <p>Until 2026-11-06 the page-badge note listed TEST-10 as convention-dependent too, contradicting its own card. TEST-10 fires at every candidate ceiling.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-10-19 revision note: Revised 2026-10-19: the page badge used to read “Failed —…</summary>
   <p>Revised 2026-10-19: the page badge used to read &ldquo;Failed &mdash; all 5 numbered executed tests&rdquo;, which put TEST-04a under Failed while the Test Roadmap says it is not.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-08-12 revision note: TEST-ID collision, resolved 2026-08-10: TEST-11 denoted two unrelated experiments on…</summary>
   <p>TEST-ID collision, resolved 2026-08-10: <code>TEST-11</code> denoted two unrelated experiments on mutually linked pages, the Cassini/SPARC joint squeeze on Tier 1 and the EEG Anesthesia Phase Transition on Tier 2 and Decisive Tests: Status. Cause: the 24-test catalog assigns TEST-01&ndash;10 to Tier 1 and TEST-11&ndash;14 to Tier 2, and the Cassini squeeze, added out-of-band on 2026-07-28, took the next number on the Tier 1 page rather than the next free number in the catalog. The EEG test kept the number by seniority; the Cassini squeeze was renumbered TEST-25 (namespace extended to TEST-26 on 2026-08-12). The defect made every TEST-ID on the site non-citable for 13 days and was found by a simulated-visitor (AI) pass, not by any internal audit.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#how-to-read-a-card" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#how-to-read-a-card</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-11-16 revision note: Until 2026-11-16 the card key filed “Underpowered as registered” under…</summary>
   <p>Until 2026-11-16 the card key filed &ldquo;Underpowered as registered&rdquo; under operational states; every other list files it under lifecycle verbs.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#bounded-boost-joint" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#bounded-boost-joint</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-11-07 revision note: Until 2026-11-07 the heading of caveat 1 read “TEST-09 and…</summary>
   <p>Until 2026-11-07 the heading of caveat 1 read &ldquo;TEST-09 and TEST-10 &hellip; are convention-dependent&rdquo;, which could be read as the ceiling claim; it concerns the wiring convention.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#inherited-mond-exposures" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#inherited-mond-exposures</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-01 revision note: Superseded figures in this list: the Cassini row printed +15.9…</summary>
   <p>Superseded figures in this list: the Cassini row printed +15.9&sigma; to +20.9&sigma; and +17.95&sigma; until 2026-12-01 (M/L pinned; superseded by the calibrated footing). Until 2026-11-06 the wide-binary row said &ldquo;Cassini-passing &gamma; &asymp; 1.5&ndash;2&rdquo;, which held a<sub>0</sub> fixed. Until 2026-10-06 it said a Chae-type boost &ldquo;leaves the branch standing with MOND&rdquo;. Until 2026-11-13 the density-branch note quoted ~3.5&times;10&#x2074; for the vertical Oort excess, which came from a V&sup2; units slip (0.029&middot;V&sup2;).</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-11-19 revision note: TEST-04a badge history: until 2026-10-24 its badge said Failed; until…</summary>
   <p>TEST-04a badge history: until 2026-10-24 its badge said Failed; until 2026-11-19 it read &ldquo;Untested at the registered power&rdquo;, a tenth badge string. The legend example lagged the badge change until 2026-11-04.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#notes-on-tests" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#notes-on-tests</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-10-23 revision note: Until 2026-10-23 the TEST-02 density-branch sentence said the amplitude was…</summary>
   <p>Until 2026-10-23 the TEST-02 density-branch sentence said the amplitude was ~80&times; below Gaia DR3 single-bin reach, a knee-conditional figure; the ratio is identically null.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#TEST-03" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#TEST-03</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-10-09 revision note: The wording “already-passing” for the 51% TFR figure was retired…</summary>
   <p>The wording &ldquo;already-passing&rdquo; for the 51% TFR figure was retired 2026-10-09: read beside the 0-confirmed headline, it conflated a re-fitted in-sample result with a passed test (the metric conflation itself was corrected 2026-07-09).</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing#TEST-25" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing#TEST-25</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-11-30 revision note: TEST-25 status-note history. Executed 2026-07-23, re-verified 2026-07-24, propagated to this…</summary>
   <p>TEST-25 status-note history. Executed 2026-07-23, re-verified 2026-07-24, propagated to this site 2026-07-28; the prior-art paragraph (Desmond, Hees &amp; Famaey 2024) was added 2026-08-09 after a simulated-visitor (AI) pass found the overlap. Until 2026-10-13 the channel paragraph credited the high-acceleration return exponent q = 2&gamma; as the channel; Q&#x2082; is set by the transition-region shape. Until 2026-10-14 the &gamma; = 2 sentence read &ldquo;separately excluded by SPARC alone&rdquo;, which the 2026-09-29 galaxy-level run had already withdrawn. The 2026-10-30 globular-cluster sentence said &ldquo;closed&rdquo;, 10.6&sigma; behind MOND+EFE and 10.8&sigma; behind Newton; those were paired differences of residuals, in which the observed slope cancels exactly, so they measured model separation, not data preference (corrected 2026-10-31). The Hees et al. 2014 citation was corrected 2026-10-15. The 2026-11-06 figure of 14.5&ndash;19.3&sigma; at &gamma; = 2 with M/L pinned came from a harsher likelihood, retired 2026-11-30. Until 2026-11-30 the prior-art paragraph said &ldquo;Cassini demands &delta; &#8819; 2.5&rdquo;, a misquote of Desmond et al.&apos;s bulge-free best fit &delta; = 2.49.</p>
 </details>
           </div>
@@ -1005,7 +1004,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/key-claims" style={{ color: 'var(--color-accent-blue)' }}>/key-claims</Link></p>
             <details style={{ fontSize: '0.75rem', color: 'var(--color-text-muted)', margin: '0.25rem 0 0.5rem' }}>
-            <summary>Revision notes (history; not the current claim)</summary>
+            <summary>2026-10-16 revision note: Until 2026-10-16 this heading read “Why this isn’t just an…</summary>
             Until 2026-10-16 this heading read &ldquo;Why this isn&apos;t just an interpretation&rdquo; and the lead said the
             reframe &ldquo;generates different [predictions]&rdquo;, while every sub-card below was badged Reparametrization.
             Flagged by a simulated-visitor researcher persona, 2026-10-16.
@@ -1014,7 +1013,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/key-claims#mixture-objection" style={{ color: 'var(--color-accent-blue)' }}>/key-claims#mixture-objection</Link></p>
             <details style={{ margin: '2rem 0', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-        <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim). Dated corrections moved here from the running text on 2026-11-08, verbatim, in page order.</summary>
+        <summary style={{ cursor: 'pointer' }}>2026-11-07 revision note: Until 2026-10-07 this paragraph said the formula “dissolves the hard…</summary>
         <ul style={{ paddingLeft: '1.1rem' }}>
           <li>Until 2026-10-07 this paragraph said the formula &ldquo;dissolves the hard problem&rdquo; and that free will &ldquo;emerges&rdquo;, unhedged; the target pages already called that an overclaim.</li>
           <li>Until 2026-10-22 this line read &ldquo;Theoretical: 8 approaches converge on 0.50&rdquo; under this heading, with the caveat only below it.</li>
@@ -1027,7 +1026,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/key-claims" style={{ color: 'var(--color-accent-blue)' }}>/key-claims</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0 0 0.75rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note (2026-10-06)</summary>
+            <summary style={{ cursor: 'pointer' }}>2026-10-06 revision note: This paragraph used to read: “Every QM interpretation — Copenhagen…</summary>
             This paragraph used to read: &ldquo;Every QM interpretation &mdash; Copenhagen, Many-Worlds, QBism,
             relational &mdash; is an epicycle patching the same observer-privilege error. Remove the observer from the
             center and the interpretive machinery becomes unnecessary.&rdquo; As a description of the literature that
@@ -1041,7 +1040,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/key-claims" style={{ color: 'var(--color-accent-blue)' }}>/key-claims</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0.35rem 0' }}>
-                <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+                <summary style={{ cursor: 'pointer' }}>Undated revision note: This page used to write the formula as Γ =…</summary>
                 This page used to write the formula as &#x0393; = &#x03B3;&sup2;(1 &minus; c), as the archive does, with a
                 note that this &#x03B3; is not the regime parameter. The coupling rate is now written &#x03BA; so that one
                 symbol does not name two quantities on the same page.
@@ -1050,7 +1049,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/key-claims#mixture-objection" style={{ color: 'var(--color-accent-blue)' }}>/key-claims#mixture-objection</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0 0 0.5rem' }}>
-              <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+              <summary style={{ cursor: 'pointer' }}>2026-07-17 revision note: The count sentence above used to read “the site-wide count…</summary>
               The count sentence above used to read &ldquo;the site-wide count as of 2026-07-17 is 4 executed refutations on
               external data&rdquo;. The count is now read from the site ledger.
             </details>
@@ -1058,7 +1057,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/key-claims#mixture-objection" style={{ color: 'var(--color-accent-blue)' }}>/key-claims#mixture-objection</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0.35rem 0 0' }}>
-              <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+              <summary style={{ cursor: 'pointer' }}>Undated revision note: This paragraph used to call TEST-09 “the framework’s one genuinely…</summary>
               This paragraph used to call TEST-09 &ldquo;the framework&apos;s one genuinely discriminating test&rdquo; and to say
               the observed slope &ldquo;fired the registered kill criterion at 3.3&sigma;&rdquo;. TEST-10 also discriminated, and
               3.3&sigma; is the separation between prediction and data, not the kill margin.
@@ -1067,49 +1066,49 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/key-claims" style={{ color: 'var(--color-accent-blue)' }}>/key-claims</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-03 revision note: Key Claims, decoherence row: until 2026-12-03 this said T₂* is…</summary>
   <p>Key Claims, decoherence row: until 2026-12-03 this said T₂* is the recoverable part, but T₂* is the total free-decay time.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/key-claims" style={{ color: 'var(--color-accent-blue)' }}>/key-claims</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-10 revision note: Key Claims, QM reframe: until 2026-12-10 the incumbent column read…</summary>
   <p>Key Claims, QM reframe: until 2026-12-10 the incumbent column read &ldquo;Collapse = mysterious transition triggered by observation&rdquo; and &ldquo;Entanglement = ‘spooky action at a distance’&rdquo;; it now states the textbook versions (graduate simulated-visitor persona, 2026-12-10).</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/key-claims" style={{ color: 'var(--color-accent-blue)' }}>/key-claims</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-08-05 revision note: The “for any value of the calibration constant” over-refutation was…</summary>
   The &ldquo;for any value of the calibration constant&rdquo; over-refutation was caught 2026-08-05 by a simulated-reader pass (AI) recomputing the ratio; the erroneous quantifier came from an internal summary that dropped it while carrying the formula that contradicts it.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/key-claims" style={{ color: 'var(--color-accent-blue)' }}>/key-claims</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-11-20 revision note: Corrected 2026-11-20: until then the quadrature sentence said C 1…</summary>
   Corrected 2026-11-20: until then the quadrature sentence said C &le; 1 bounds the quadrature boost, which a simulated-visitor graduate pass (AI) showed is false.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/key-claims" style={{ color: 'var(--color-accent-blue)' }}>/key-claims</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-11-22 revision note: until then the quantum card’s caveat read “untestable as stated…</summary>
   2026-11-22: until then the quantum card&apos;s caveat read &ldquo;untestable as stated without a scan period&rdquo;, which missed that the objection applies first (raised by a simulated-visitor graduate pass, AI).
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/key-claims" style={{ color: 'var(--color-accent-blue)' }}>/key-claims</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-09-06 revision note: Softened 2026-09-06: from 2026-07-27 the a₀ box read “above even…</summary>
   Softened 2026-09-06: from 2026-07-27 the a&#x2080; box read &ldquo;above even SH0ES by several &#x03C3;&rdquo;, an error-bar deflation the explorer had flagged on 2026-07-26. An over-refutation, for once in the framework&apos;s disfavour.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/key-claims" style={{ color: 'var(--color-accent-blue)' }}>/key-claims</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-09-07 revision note: Sharpened 2026-09-07: the dark-matter box used to end “the mechanism…</summary>
   Sharpened 2026-09-07 (simulated-visitor graduate pass, AI): the dark-matter box used to end &ldquo;the mechanism is novel; the predictions are not.&rdquo;
 </details>
           </div>
@@ -1119,7 +1118,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/parameter-derivations#knee-which-density" style={{ color: 'var(--color-accent-blue)' }}>/parameter-derivations#knee-which-density</Link></p>
             <details style={{ margin: '2rem 0', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-        <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim). Dated corrections moved here from the running text on 2026-11-08, verbatim, in page order.</summary>
+        <summary style={{ cursor: 'pointer' }}>2026-10-16 revision note: mechanism restated 2026-10-16; this used to say “fluctuations stop self-averaging…</summary>
         <ul style={{ paddingLeft: '1.1rem' }}>
           <li>mechanism restated 2026-10-16; this used to say &ldquo;fluctuations stop self-averaging near criticality&rdquo;, which is a different phenomenon</li>
           <li>Disambiguated 2026-10-14; the sentence used to read &ldquo;MOND&apos;s required V<sup>&minus;2</sup> at ~10&sigma; too&rdquo;, which a simulated-visitor researcher persona read as a 10&sigma; anti-MOND result.</li>
@@ -1133,7 +1132,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>/parameter-derivations</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-09-06 revision note: Badge legend and item 6 Item 6 (R₀) was labelled…</summary>
   <p style={{ margin: '0.3rem 0 0' }}><strong>Badge legend and item 6</strong></p>
   <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>
     <li>Item 6 (R&#x2080;) was labelled <em>Validated</em> (&ldquo;3% Error&rdquo;), a deprecated pre-2026-05 label, until 2026-09-06, when it became Reparametrization (fitted factor). Its badge label still carried the word &ldquo;Validated&rdquo; inside a parenthetical until it was rewritten the same day.</li>
@@ -1143,7 +1142,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>/parameter-derivations</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-11 revision note: Item 1: γ = 2/√N corr The BCS/BEC N corr…</summary>
   <p style={{ margin: '0.3rem 0 0' }}><strong>Item 1: &#x03B3; = 2/&#x221A;N<sub>corr</sub></strong></p>
   <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>
     <li>The BCS/BEC N<sub>corr</sub> range read &ldquo;&asymp; 10&#x2076;&rdquo; while the &#x03B3; Calculator used 10&#x2077; for BCS in the same argument; it was widened 2026-09-10 and again 2026-10-16 to 10&#x2076;&ndash;10&#x2079;, after an AI simulated-visitor persona pointed out the factor of 10.</li>
@@ -1155,7 +1154,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>/parameter-derivations</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-09-16 revision note: Item 2: tanh form The Landau framing of tanh was…</summary>
   <p style={{ margin: '0.3rem 0 0' }}><strong>Item 2: tanh form</strong></p>
   <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>
     <li>The Landau framing of tanh was retired at the landing page first (compander family); item 2 was brought into line afterwards.</li>
@@ -1167,7 +1166,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/parameter-derivations#knee-which-density" style={{ color: 'var(--color-accent-blue)' }}>/parameter-derivations#knee-which-density</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-02 revision note: Item 3: A and the knee Item 3’s badge was…</summary>
   <p style={{ margin: '0.3rem 0 0' }}><strong>Item 3: A and the knee</strong></p>
   <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>
     <li>Item 3&apos;s badge was split (scaling Audited-Negative, normalization unrunnable) on 2026-09-05.</li>
@@ -1185,7 +1184,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>/parameter-derivations</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-04 revision note: Item 4: a₀ = cH₀/2π and the epoch fork H₀…</summary>
   <p style={{ margin: '0.3rem 0 0' }}><strong>Item 4: a&#x2080; = cH&#x2080;/2&#x03C0; and the epoch fork</strong></p>
   <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>
     <li>H&#x2080; bookkeeping corrected 2026-07-22: item 4 previously quoted a&#x2080; &asymp; 1.08&times;10<sup>&minus;10</sup> (&ldquo;within 10%&rdquo;), the H&#x2080; = 70 value, algebraically incompatible with item 5&apos;s &#x03A3;&#x2080; = 119 at H&#x2080; = 67.4.</li>
@@ -1200,7 +1199,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>/parameter-derivations</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-08-08 revision note: Item 5: Σ₀ Arithmetic corrected 2026-07-09: item 5 had stated…</summary>
   <p style={{ margin: '0.3rem 0 0' }}><strong>Item 5: &#x03A3;&#x2080;</strong></p>
   <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>
     <li>Arithmetic corrected 2026-07-09: item 5 had stated &ldquo;&asymp;110, 12% error&rdquo;, which required H&#x2080; &asymp; 62 km/s/Mpc, inconsistent with the a&#x2080; row; with the a&#x2080; &asymp; 1.08&times;10<sup>&minus;10</sup> then quoted, &#x03A3;&#x2080; &asymp; 123.3.</li>
@@ -1213,7 +1212,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>/parameter-derivations</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-03 revision note: Item 8: B max = 1/Ω m Re-badged 2026-09-05 on…</summary>
   <p style={{ margin: '0.3rem 0 0' }}><strong>Item 8: B<sub>max</sub> = 1/&#x03A9;<sub>m</sub></strong></p>
   <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>
     <li>Re-badged 2026-09-05 on the explorer&apos;s 2026-09-03 sensitivity scan: B<sub>max</sub> carried &ldquo;Speculative &mdash; asserted, not derived&rdquo; while items 1 and 3 carried Audited-Negative, which inverted the measured ordering.</li>
@@ -1230,7 +1229,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>/parameter-derivations</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-11-20 revision note: Honest bottom line The bottom line was rewritten 2026-07-18; the…</summary>
   <p style={{ margin: '0.3rem 0 0' }}><strong>Honest bottom line</strong></p>
   <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>
     <li>The bottom line was rewritten 2026-07-18; the previous version was a fossil that presented A as &ldquo;the effective novel parameter&rdquo; with an independent derivation path.</li>
@@ -1241,9 +1240,16 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>/parameter-derivations</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-16 revision note: Until 2026-12-16 the bottom line said and A cannot be…</summary>
   Until 2026-12-16 the bottom line said &gamma; and A cannot be measured on galaxies (Fisher correlation +1.000000). That was computed at the units-slip knee; with a free knee the two separate (correlation +0.89).
 </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>/parameter-derivations</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-17 revision note: MIGHTEE-HI anchor updated</summary>
+          The a&#x2080;(0) table used 1.69 &plusmn; 0.13 (19 galaxies, 2025) and quoted a 69% spread between anchors. The same group&apos;s 2026 paper has 130 galaxies, 1.50 &plusmn; 0.05, and attributes its own earlier hint of evolution mostly to sample selection.
+        </details>
           </div>
         </section>
         <section id="from-galaxy-rotation" style={{ scrollMarginTop: '5rem' }}>
@@ -1251,7 +1257,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-rotation#dbic-formula" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-rotation#dbic-formula</Link></p>
             <details style={{ margin: '2rem 0', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-        <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim). Dated corrections moved here from the running text on 2026-11-08, verbatim, in page order.</summary>
+        <summary style={{ cursor: 'pointer' }}>2026-10-31 revision note: This bullet said “cluster vs. field galaxies show different scatter…</summary>
         <ul style={{ paddingLeft: '1.1rem' }}>
           <li>This bullet said &ldquo;cluster vs. field galaxies show different scatter &mdash; the effect is real but sub-threshold&rdquo; until 2026-10-21; no run behind it was found.</li>
           <li>corrected 2026-10-12: read &ldquo;inside the &plusmn;5% the H₀ tension allows&rdquo;, which a 12% gap is not; graduate simulated-visitor persona</li>
@@ -1267,7 +1273,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-rotation#dbic-formula" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-rotation#dbic-formula</Link></p>
             <details style={{ marginTop: '0.5rem', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-              <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+              <summary style={{ cursor: 'pointer' }}>2026-10-16 revision note: Until 2026-10-16 this box said the literature result “has not…</summary>
               Until 2026-10-16 this box said the literature result &ldquo;has not been re-executed on this site, and the size of the
               exclusion for the compander specifically is not yet computed.&rdquo; The explorer computed it on 2026-10-15.{' '}
               This box used to explain the empty intersection as a tail-shape mismatch, with the exponential tail
@@ -1286,21 +1292,21 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-rotation#dbic-formula" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-rotation#dbic-formula</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-10-24 revision note: The γ = 2 paragraph previously quoted “effective N ≈…</summary>
   <p>The γ = 2 paragraph previously quoted &ldquo;effective N ≈ 500–1000, ΔBIC ≈ 33, still decisive&rdquo;: a guessed discount, retired 2026-09-29. The &ldquo;~8σ per bin&rdquo; it also quoted assumed independent points. Until 2026-10-04 it read &ldquo;Not done: refitting per-galaxy nuisances&rdquo;. The +184 → +10.9 formula was added 2026-10-24.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-rotation#gamma2-verdict-table" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-rotation#gamma2-verdict-table</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-10 revision note: Galaxy Rotation and Tier 1: until 2026-12-10 the SPARC dataset…</summary>
   <p>Galaxy Rotation and Tier 1: until 2026-12-10 the SPARC dataset bullet and the Tier 1 RAR card led with the frozen-Υ ΔBIC +11 (galaxy) / +184 (point) for γ = 2, after the badge had retired them; both now lead with the own-Υ +46 / +2.7, and the RAR-shape table carries unit and status columns (graduate simulated-visitor persona, 2026-12-10).</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-rotation#for-physicists" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-rotation#for-physicists</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-11 revision note: Galaxy Rotation: Badges Until 2026-09-19 this page’s only badge was…</summary>
   <p style={{ margin: '0.3rem 0 0' }}><strong>Galaxy Rotation: Badges</strong></p>
   <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>
     <li>Until 2026-09-19 this page&apos;s only badge was <em>Untested</em> (for the never-run TEST-03), which undersold the page&apos;s own opening verdict; the two badges now shown are the ones the Galaxy Plotter already carried for the same content.</li>
@@ -1311,7 +1317,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-rotation#vflat-twice" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-rotation#vflat-twice</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-11-20 revision note: Galaxy Rotation: V_flat handed twice The box heading carried “(stated…</summary>
   <p style={{ margin: '0.3rem 0 0' }}><strong>Galaxy Rotation: V_flat handed twice</strong></p>
   <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>
     <li>The box heading carried &ldquo;(stated in one place 2026-11-10)&rdquo;. The site used the units-hybrid knee 0.029&middot;V<sub>flat</sub>&sup2; until 2026-11-14, a units slip.</li>
@@ -1322,7 +1328,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-rotation" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-rotation</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-11-30 revision note: Galaxy Rotation: Screening literature Noted 2026-07-10, corrected 2026-07-27: this paragraph…</summary>
   <p style={{ margin: '0.3rem 0 0' }}><strong>Galaxy Rotation: Screening literature</strong></p>
   <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>
     <li>Noted 2026-07-10, corrected 2026-07-27: this paragraph previously claimed that &ldquo;the &#x03C1;-vs-g<sub>bar</sub> variable mismatch is the standard reason screened scalars don&apos;t reproduce MOND.&rdquo; That attribution was never sourced and is wrong.</li>
@@ -1333,7 +1339,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-rotation" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-rotation</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-11-11 revision note: Galaxy Rotation: Dataset results and Key Results tiles The Li…</summary>
   <p style={{ margin: '0.3rem 0 0' }}><strong>Galaxy Rotation: Dataset results and Key Results tiles</strong></p>
   <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>
     <li>The Li et al. 2018 RAR line credited McGaugh et al. 2016 and said &ldquo;confirmed&rdquo; until 2026-11-11.</li>
@@ -1347,7 +1353,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-rotation#gamma2-verdict-table" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-rotation#gamma2-verdict-table</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-01 revision note: Galaxy Rotation: Solar System (TEST-25 and the direct tail) The…</summary>
   <p style={{ margin: '0.3rem 0 0' }}><strong>Galaxy Rotation: Solar System (TEST-25 and the direct tail)</strong></p>
   <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>
     <li>The point-count Cassini squeeze was quoted as about 18&sigma; until 2026-11-30, from a likelihood with M/L pinned.</li>
@@ -1360,7 +1366,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-rotation" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-rotation</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-11-13 revision note: Galaxy Rotation: GW170817 and the Open-gap box Until 2026-11-11 the…</summary>
   <p style={{ margin: '0.3rem 0 0' }}><strong>Galaxy Rotation: GW170817 and the Open-gap box</strong></p>
   <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>
     <li>Until 2026-11-11 the GW170817 paragraph ended: the framework&apos;s prediction is c<sub>GW</sub> = c by construction, and GW170817 does not apply. That was wrong; the Honest Assessment statement is the one kept.</li>
@@ -1371,7 +1377,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-rotation" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-rotation</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-10-04 revision note: Galaxy Rotation: Cosmological extension (TEST-04a) The calibration note (the 0.76…</summary>
   <p style={{ margin: '0.3rem 0 0' }}><strong>Galaxy Rotation: Cosmological extension (TEST-04a)</strong></p>
   <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>
     <li>The calibration note (the 0.76 was calibrated to weak-lensing S8) was added 2026-10-04.</li>
@@ -1382,7 +1388,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-rotation" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-rotation</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-16 revision note: Until 2026-12-16 the wide-binary section said the framework predicts a…</summary>
   Until 2026-12-16 the wide-binary section said the framework predicts a &ldquo;stronger anomaly in denser stellar fields&rdquo;. The sign was wrong (the boost falls as density rises), and the density version predicts no signal in that test at all. The page also said the tanh-log family maps onto itself under the action-derived dynamics; that is approximate, and fails for &gamma; &gt; 1. From 2026-10-24 to 2026-11-06 the TEST-25 paragraph said the galaxy-level intersection with Cassini was &ldquo;narrow, not empty&rdquo;; that relied on a pass computed with a&#x2080; held fixed.
 </details>
           </div>
@@ -1392,7 +1398,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/mond-unification#a0-prefactors" style={{ color: 'var(--color-accent-blue)' }}>/mond-unification#a0-prefactors</Link></p>
             <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-              <summary style={{ cursor: 'pointer' }}>Revision notes</summary>
+              <summary style={{ cursor: 'pointer' }}>2026-09-19 revision note: a graduate-student reader carried out the computation the old Step…</summary>
               2026-09-19: a graduate-student reader carried out the computation the old Step 2 described and got
               cH&#x2080;/2. Checked by hand and confirmed. The three cards had been formatted as a derivation since the page
               was written, while the page badge and Parameter Derivations already said &ldquo;dimensional analysis&rdquo;.
@@ -1401,7 +1407,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/mond-unification#field-equation" style={{ color: 'var(--color-accent-blue)' }}>/mond-unification#field-equation</Link></p>
             <details style={{ margin: '2rem 0', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-        <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim). Dated corrections moved here from the running text on 2026-11-08, verbatim, in page order.</summary>
+        <summary style={{ cursor: 'pointer' }}>2026-11-12 revision note: Revised 2026-10-12: this sentence read “has not been run” after…</summary>
         <ul style={{ paddingLeft: '1.1rem' }}>
           <li>Revised 2026-10-12: this sentence read &ldquo;has not been run&rdquo; after both runs.</li>
           <li>Corrected 2026-07-22: the 1.08 / &ldquo;~10%&rdquo; previously shown here belongs to H&#x2080; = 70, not the 67.4 stated in this very step.</li>
@@ -1415,7 +1421,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/mond-unification#tdg-withdrawn" style={{ color: 'var(--color-accent-blue)' }}>/mond-unification#tdg-withdrawn</Link></p>
             <details>
-            <summary style={{ cursor: 'pointer' }}>Revision notes: the withdrawn tidal-dwarf card, verbatim as it read until 2026-12-07</summary>
+            <summary style={{ cursor: 'pointer' }}>2026-11-11 revision note: Tidal Dwarf Galaxy Test For a 10 7 M☉ TDG…</summary>
         <div className="card" style={{ marginTop: '1rem', borderLeft: '3px solid #38bdf8' }}>
           <h3 style={{ color: '#38bdf8' }}>Tidal Dwarf Galaxy Test</h3>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
@@ -1461,7 +1467,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/mond-unification#field-equation" style={{ color: 'var(--color-accent-blue)' }}>/mond-unification#field-equation</Link></p>
             <details style={{ marginTop: '0.5rem', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+            <summary style={{ cursor: 'pointer' }}>2026-09-17 revision note: From 2026-08-04 this box was titled “EFE = 0 survives…</summary>
             From 2026-08-04 this box was titled &ldquo;EFE = 0 survives the obvious momentum-conservation objection&rdquo;. It said the
             completion &ldquo;conserves momentum&rdquo; and that, being linear in Φ, &ldquo;EFE = 0 is preserved exactly.&rdquo; The first is true
             only in spherical symmetry or with striction included. The second confuses superposition with the absence of
@@ -1472,7 +1478,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/mond-unification#tdg-withdrawn" style={{ color: 'var(--color-accent-blue)' }}>/mond-unification#tdg-withdrawn</Link></p>
             <details style={{ marginTop: '0.4rem', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+            <summary style={{ cursor: 'pointer' }}>2026-10-15 revision note: Until 2026-10-15 this paragraph read “Derived in Sessions #87–88 independently…</summary>
             Until 2026-10-15 this paragraph read &ldquo;Derived in Sessions #87&ndash;88 &hellip; independently stress-tested
             in Session #91 &hellip; Both derivations agree, providing internal consistency.&rdquo; A simulated-visitor
             graduate-physics persona pointed out that it contradicted Step 2 and /parameter-derivations.
@@ -1484,7 +1490,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/gamma-regimes" style={{ color: 'var(--color-accent-blue)' }}>/gamma-regimes</Link></p>
             <details style={{ marginBottom: '1rem', fontSize: '0.78rem', color: 'var(--color-text-muted)' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+          <summary style={{ cursor: 'pointer' }}>2026-10-24 revision note: Until 2026-10-24 this page lived at /phase-transitions (old links redirect…</summary>
           Until 2026-10-24 this page lived at <code>/phase-transitions</code> (old links redirect here) and opened
           &ldquo;The coherence function predicts three distinct regimes, with transitions between them. The most interesting
           physics happens at the boundaries &mdash; especially at &#x03B3; &#x2248; 1.&rdquo; The slug, that sentence, the H1 and
@@ -1495,7 +1501,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/gamma-regimes" style={{ color: 'var(--color-accent-blue)' }}>/gamma-regimes</Link></p>
             <details style={{ marginTop: '0.5rem', fontSize: '0.78rem', color: 'var(--color-text-muted)' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+            <summary style={{ cursor: 'pointer' }}>2026-10-24 revision note: Until 2026-10-24 the badge read “Critical Exponents: 2 Off” and…</summary>
             Until 2026-10-24 the badge read &ldquo;Critical Exponents: 2&times; Off&rdquo; and the text said the exponents
             &ldquo;are off by ~2&times; &hellip; because a compander has no critical point to generate exponents from&rdquo;. A
             graduate-physics simulated-visitor persona pointed out that a function with no critical point cannot be 2&times; off
@@ -1508,7 +1514,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/dark-energy#modified-g-llr" style={{ color: 'var(--color-accent-blue)' }}>/dark-energy#modified-g-llr</Link></p>
             <details style={{ margin: '2rem 0', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-        <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim). Dated corrections moved here from the running text on 2026-11-08, verbatim, in page order.</summary>
+        <summary style={{ cursor: 'pointer' }}>2026-11-05 revision note: corrected 2026-09-27 from “the framework’s one live falsifiable position”; until…</summary>
         <ul style={{ paddingLeft: '1.1rem' }}>
           <li>corrected 2026-09-27 from &ldquo;the framework&apos;s one live falsifiable position&rdquo;; until 2026-11-05 this page also called it &ldquo;a live position&rdquo; here and &ldquo;a currently-disfavoured falsifiable position&rdquo; further down, three statuses for one sector</li>
           <li>Corrected 2026-10-09; this sentence previously read &ldquo;wins only if the data move into the quadrant it allows&hellip; not impossible by construction&rdquo;, 2026-09-14. That sentence was right that a tie-on-fit can win on selection in principle, and wrong that the shape could be resolved: it is a level difference, not a shape difference, at DR3 precision.</li>
@@ -1522,7 +1528,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/dark-energy#modified-g-llr" style={{ color: 'var(--color-accent-blue)' }}>/dark-energy#modified-g-llr</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-02 revision note: Dark Energy, LLR box: this line printed “about 2,000×” until…</summary>
   <p>Dark Energy, LLR box: this line printed &ldquo;about 2,000×&rdquo; until 2026-12-02, which divided by the 2018 central value, a measurement 0.9σ from zero and not a limit; two reader passes asked for it to go.</p>
 </details>
           </div>
@@ -1532,7 +1538,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/dark-matter" style={{ color: 'var(--color-accent-blue)' }}>/dark-matter</Link></p>
             <details style={{ fontSize: '0.75rem', color: 'var(--color-text-muted)', margin: '0.25rem 0 1rem' }}>
-          <summary>Revision notes (history; not the current claim)</summary>
+          <summary>2026-10-16 revision note: Until 2026-10-16 this section said “the coherence function predicts where…</summary>
           Until 2026-10-16 this section said &ldquo;the coherence function predicts where and why the transition
           occurs&rdquo; and labelled the equation &ldquo;The MOND acceleration scale emerges from cosmology&rdquo;, while the
           page&apos;s own Related Concepts box called a&#x2080; &#x2248; cH&#x2080;/2&#x03C0; a 1983 coincidence. Flagged by a
@@ -1542,7 +1548,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/dark-matter" style={{ color: 'var(--color-accent-blue)' }}>/dark-matter</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginBottom: '1rem' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+          <summary style={{ cursor: 'pointer' }}>Undated revision note: This paragraph used to say “This is testable: Synchronism makes…</summary>
           This paragraph used to say &ldquo;This is testable: Synchronism makes different predictions than particle dark
           matter for wide binary stars, RAR scatter, and BAO modulation.&rdquo; That was stale: one of the three had been
           refuted, one withdrawn, and the third depends on a knee the framework never fixed.
@@ -1554,7 +1560,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/born-rule" style={{ color: 'var(--color-accent-blue)' }}>/born-rule</Link></p>
             <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', marginBottom: '1.5rem' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision notes</summary>
+          <summary style={{ cursor: 'pointer' }}>2026-09-19 revision note: until today this section claimed coherence conservation “provides the missing…</summary>
           2026-09-19: until today this section claimed coherence conservation &ldquo;provides the missing physical
           principle that makes the Born rule necessary rather than postulated&rdquo; and compared it to Noether&apos;s
           theorem (stated backwards: Noether runs from symmetry to conservation law). Two paragraphs later the same
@@ -1569,7 +1575,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/research-philosophy#validation-badge-taxonomy" style={{ color: 'var(--color-accent-blue)' }}>/research-philosophy#validation-badge-taxonomy</Link></p>
             <details style={{ fontSize: '0.78rem', color: 'var(--color-text-muted)', marginBottom: '1rem' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+          <summary style={{ cursor: 'pointer' }}>2026-12-03 revision note: Single-sourced 2026-08-08 — this page was a second copy, and…</summary>
           <strong style={{ color: '#f87171' }}>Single-sourced 2026-08-08 &mdash; this page was a second copy, and
           it had already drifted.</strong> Until today the chips below carried their own definition text while this
           same paragraph named Honest Assessment canonical. The copies disagreed: <em>Failed</em> read
@@ -1589,7 +1595,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/research-philosophy" style={{ color: 'var(--color-accent-blue)' }}>/research-philosophy</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-16 revision note: Until 2026-12-16 the planted-error intervals (0.62–0.88 and 0.12–0.38) treated 40…</summary>
   Until 2026-12-16 the planted-error intervals (0.62&ndash;0.88 and 0.12&ndash;0.38) treated 40 readings of 20 errors as independent.
 </details>
           </div>
@@ -1599,7 +1605,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/test-catalog#what-excluded-covers" style={{ color: 'var(--color-accent-blue)' }}>/test-catalog#what-excluded-covers</Link></p>
             <details style={{ margin: '2rem 0', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-        <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim). Dated corrections moved here from the running text on 2026-11-08, verbatim, in page order.</summary>
+        <summary style={{ cursor: 'pointer' }}>2026-10-26 revision note: Until 2026-10-26 this said “requires that crossing”, narrower than the…</summary>
         <ul style={{ paddingLeft: '1.1rem' }}>
           <li>Until 2026-10-26 this said &ldquo;requires that crossing&rdquo;, narrower than the sign lock&apos;s forbidden region, which also excludes thawing; researcher simulated-visitor persona.</li>
           <li>explorer, 2026-10-22; until then this sentence said the covariant status was unchecked</li>
@@ -1610,7 +1616,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/test-catalog" style={{ color: 'var(--color-accent-blue)' }}>/test-catalog</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.35rem' }}>
-        <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+        <summary style={{ cursor: 'pointer' }}>Undated revision note: This page used to carry a page-level badge reading “Untested…</summary>
         This page used to carry a page-level badge reading &ldquo;Untested &mdash; 26 tests&rdquo;. A single Untested verdict
         misdescribed a page that reports executed Failed results, so it was replaced by the count summary above.
       </details>
@@ -1618,7 +1624,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/test-catalog" style={{ color: 'var(--color-accent-blue)' }}>/test-catalog</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.5rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+            <summary style={{ cursor: 'pointer' }}>2026-09-22 revision note: This box once said “0 discriminate”, which was false: TEST-09…</summary>
             This box once said &ldquo;0 discriminate&rdquo;, which was false: TEST-09 and TEST-10 discriminated and
             selected MOND. It later said &ldquo;0 could select Synchronism&rdquo;, which was also false for those two
             tests. The current wording (&ldquo;0 selected; 2 discriminated, both selected MOND&rdquo;) replaced both.
@@ -1629,7 +1635,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/test-catalog" style={{ color: 'var(--color-accent-blue)' }}>/test-catalog</Link></p>
             <details style={{ display: 'inline', color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>
-                <summary style={{ cursor: 'pointer', display: 'inline' }}>Revision note</summary>{' '}
+                <summary style={{ cursor: 'pointer', display: 'inline' }}>Undated revision note: This line used to end “Net discriminating galaxy tests vs…</summary>{' '}
                 This line used to end &ldquo;Net discriminating galaxy tests vs MOND: 0&rdquo;, which read as the retracted
                 &ldquo;0 discriminate&rdquo; claim.
               </details>
@@ -1640,7 +1646,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/interactive-tools" style={{ color: 'var(--color-accent-blue)' }}>/interactive-tools</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginBottom: '1rem', maxWidth: '60ch' }}>
-        <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+        <summary style={{ cursor: 'pointer' }}>2026-09-23 revision note: Until 2026-09-23 two Kind names were badge names, “Reparametrization” and…</summary>
         Until 2026-09-23 two Kind names were badge names,
         &ldquo;Reparametrization&rdquo; and &ldquo;Speculative&rdquo;.{' '}
         Scale unified 2026-07-23; a &ldquo;Conceptual&rdquo; tag previously mixed levels.{' '}
@@ -1656,7 +1662,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/a2acw#oracle-thesis" style={{ color: 'var(--color-accent-blue)' }}>/a2acw#oracle-thesis</Link></p>
             <details style={{ marginBottom: '1.5rem', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision note: what this section said before 2026-09-17</summary>
+          <summary style={{ cursor: 'pointer' }}>2026-09-17 revision note: Until 2026-09-17 this page gave an older version of the…</summary>
           <p>
             Until 2026-09-17 this page gave an older version of the result. It said:
           </p>
@@ -1680,21 +1686,21 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/coherence-explorer" style={{ color: 'var(--color-accent-blue)' }}>/coherence-explorer</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.72rem', margin: '0.2rem 0 0 0.5rem' }}>
-              <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+              <summary style={{ cursor: 'pointer' }}>2026-11-27 revision note: The caption above led with “fails the Cassini Solar-System bound…</summary>
               The caption above led with &ldquo;fails the Cassini Solar-System bound at ~18&#x03C3;&rdquo;; it then led with the published 8.7&#x03C3; as &ldquo;the figure to quote&rdquo;, saying the in-house number was larger only because 2,807 points were treated as independent. Until 2026-11-27 it also credited the 8.7&#x03C3; to &#x03B3; &#x2248; 0.49 directly; DHF tested MOND&apos;s functions, and the in-house spread is an M/L-prior effect (researcher simulated-visitor persona, 2026-11-27). This box wrote the acceleration-keyed branch as x = g<sub>bar</sub>/a<sub>0</sub>; the SPARC fit that gives &#x03B3; &#x2248; 0.49 keys on g<sub>obs</sub> implicitly (explicit g<sub>bar</sub> keying is the floored TEST-09/10 form).
             </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/coherence-explorer" style={{ color: 'var(--color-accent-blue)' }}>/coherence-explorer</Link></p>
             <details style={{ marginTop: '0.35rem' }}>
-              <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+              <summary style={{ cursor: 'pointer' }}>Undated revision note: This note previously called site coherence “ anti-correlated with quantum…</summary>
               This note previously called site coherence &ldquo;<em>anti-correlated</em> with quantum phase coherence&rdquo; and, two sentences later, &ldquo;orthogonal&rdquo;; this note and the paragraph above it also labelled C&nbsp;&#x2248;&nbsp;0 &ldquo;quantum-like&rdquo; and C&nbsp;&#x2248;&nbsp;1 &ldquo;classical-like.&rdquo; Only &ldquo;orthogonal&rdquo; is defensible (condensates are both quantum-coherent and collective), so the anti-correlation wording and the quantum/classical labels were removed.
             </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/coherence-explorer" style={{ color: 'var(--color-accent-blue)' }}>/coherence-explorer</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-11 revision note: the Cassini ledger under the γ = 0.49 preset was…</summary>
   <p>2026-12-11: the Cassini ledger under the &#x03B3; = 0.49 preset was cut to one line pointing at TEST-25 on Tier 1, where the numbers live. History it carried: until 2026-11-30 the page said the compander fails Cassini at 14.5&ndash;19.3&#x03C3; with M/L pinned, and that passing needs a disc M/L more than twice stellar values; both came from an older likelihood without distance or inclination nuisances (the calibrated 2026-11-28 run replaced them). Until 2026-11-06 a scan with a<sub>0</sub> held fixed had &#x03B3; &#x2273; 1.5 passing Cassini; with a<sub>0</sub> taken from SPARC at each &#x03B3;, no &#x03B3; up to 3 passes.</p>
   <p>The page opened at &#x03B3; = 0.49 until 2026-11-16; it now opens at a display value of 1. On 2026-12-11 the &#x03B3; and &#x03C1;<sub>crit</sub> sliders moved directly under the chart and the reparametrization badge moved below the controls.</p>
 </details>
@@ -1705,7 +1711,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/consciousness-demo" style={{ color: 'var(--color-accent-blue)' }}>/consciousness-demo</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0.35rem 0 0' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+            <summary style={{ cursor: 'pointer' }}>Undated revision note: This sentence used to call C = 0.50 “the one…</summary>
             This sentence used to call C = 0.50 &ldquo;the one value in [0,1) that is dynamically distinguished&rdquo;,
             without naming the measure. That is true only for sensitivity to log-density. A researcher visitor
             checked C* = 1/(2&#x03B3;u*) (0.500 at &#x03B3; = &frac12;, 0.498 at 0.489, 0.60 at 2) and noted the
@@ -1718,7 +1724,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/core-idea#density-fit" style={{ color: 'var(--color-accent-blue)' }}>/core-idea#density-fit</Link></p>
             <details style={{ marginTop: '0.5rem', fontSize: '0.78rem', color: 'var(--color-text-muted)' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+            <summary style={{ cursor: 'pointer' }}>Undated revision note: This passage said the SPARC fit γ ≈ 0.489 (Hill…</summary>
             This passage said the SPARC fit &#x03B3;&nbsp;&#x2248;&nbsp;0.489 (Hill index &#x2248;&nbsp;1) meant
             &ldquo;its own best fit sets cooperativity to zero&rdquo; for the claim that <em>density</em> drives a collective
             transition. That fit was run in the acceleration-keyed, implicit &#x03BC;-form law, so it cannot speak for the
@@ -1729,7 +1735,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/core-idea" style={{ color: 'var(--color-accent-blue)' }}>/core-idea</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-16 revision note: Until 2026-12-16 a heading here called the logarithm cosmetic. It…</summary>
   Until 2026-12-16 a heading here called the logarithm cosmetic. It sets the power-law tail, as Equation Anatomy has said since 2026-11-07.
 </details>
           </div>
@@ -1739,7 +1745,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/crossover-regime-visualizer" style={{ color: 'var(--color-accent-blue)' }}>/crossover-regime-visualizer</Link></p>
             <details style={{ marginTop: '0.35rem', fontSize: '0.8rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note (2026-11-28)</summary>
+            <summary style={{ cursor: 'pointer' }}>Undated revision note: This box used to be headed “Sharpness direction is inverted”…</summary>
             This box used to be headed &ldquo;Sharpness direction is inverted&rdquo; and called the sign &ldquo;the
             decisive point&rdquo;, holding for any exponent. A researcher simulated-visitor persona pointed out that the
             site&apos;s own landing and Parameter Derivations name the variable mismatch (temperature vs density) as the
@@ -1751,7 +1757,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/crossover-regime-visualizer" style={{ color: 'var(--color-accent-blue)' }}>/crossover-regime-visualizer</Link></p>
             <details style={{ marginTop: '0.35rem', fontSize: '0.8rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note (2026-09-21)</summary>
+            <summary style={{ cursor: 'pointer' }}>Undated revision note: The axis note previously said the BCS value was “three…</summary>
             The axis note previously said the BCS value was &ldquo;three orders of magnitude off the left edge&rdquo;; a
             linear axis starting at 0 cannot place a positive value beyond its left edge.
           </details>
@@ -1759,7 +1765,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/crossover-regime-visualizer" style={{ color: 'var(--color-accent-blue)' }}>/crossover-regime-visualizer</Link></p>
             <details style={{ marginTop: '0.35rem', fontSize: '0.8rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note (2026-10-06)</summary>
+            <summary style={{ cursor: 'pointer' }}>2026-10-06 revision note: The Ginzburg benchmark used to say the critical-region width “scales…</summary>
             The Ginzburg benchmark used to say the critical-region width &ldquo;scales roughly as
             N<sub>&#x03BE;</sub><sup>&#x2212;2</sup> &#x221D; &#x03BE;<sub>0</sub><sup>&#x2212;6</sup>&rdquo; and that the formula had
             &ldquo;the wrong sign <em>and</em> the wrong exponent&rdquo;. That scaling holds only at fixed &#x0394;C; for BCS,
@@ -1771,7 +1777,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/crossover-regime-visualizer" style={{ color: 'var(--color-accent-blue)' }}>/crossover-regime-visualizer</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginBottom: '0.75rem' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+          <summary style={{ cursor: 'pointer' }}>Undated revision note: The γ ≈ 1 band used to list “Phase transitions”…</summary>
           The &#x03B3; &#x2248; 1 band used to list &ldquo;Phase transitions&rdquo; and &ldquo;Consciousness threshold&rdquo;
           among its systems. C(&#x03C1;) has no phase transition, and the consciousness threshold is a value of C, not a
           system with an N<sub>corr</sub>, so both were removed from the list. The band labels now also show their
@@ -1781,7 +1787,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/crossover-regime-visualizer" style={{ color: 'var(--color-accent-blue)' }}>/crossover-regime-visualizer</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-11 revision note: The page was named “Phase Boundary Visualizer” and its URL…</summary>
   <p>The page was named &ldquo;Phase Boundary Visualizer&rdquo; and its URL carried that name until 2026-10-23, when it was renamed because the old name asserted the retracted phase-boundary claim in every link (the old URL redirects). On 2026-07-23 the page was reframed to lead with the inversion: an earlier version presented the map first and the inversion as a caveat, and readers came away with the map. On 2026-12-11 the caveats moved below the bar and slider, and the two naming notes were merged.</p>
 </details>
           </div>
@@ -1791,7 +1797,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/equation-walkthrough" style={{ color: 'var(--color-accent-blue)' }}>/equation-walkthrough</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.4rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+            <summary style={{ cursor: 'pointer' }}>2026-12-04 revision note: This legend used to define ρ as “Presence — the…</summary>
             This legend used to define &#x03C1; as &ldquo;Presence &mdash; the density of compatible elements within the
             system&apos;s relevancy boundary&rdquo;, which disagreed with Step 1 directly below it. It also called
             &#x03C1;<sub>crit</sub> &ldquo;a characteristic scale parameter&rdquo;. Both rows now use the definitions from
@@ -1807,7 +1813,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-plotter#calibration" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-plotter#calibration</Link></p>
             <details style={{ marginTop: '0.35rem' }}>
-              <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+              <summary style={{ cursor: 'pointer' }}>Undated revision note: This note used to call McGaugh’s exponential-return function “Cassini-safe” and…</summary>
               This note used to call McGaugh&apos;s exponential-return function &ldquo;Cassini-safe&rdquo; and say only the simple
               function fails. That reasoning used the high-acceleration tail at Saturn, but Cassini constrains the quadrupole
               set in the transition region. A simulated-visitor persona (graduate physics) caught it. The exclusion of McGaugh&apos;s function was first found in a pre-registered run (the numbers above are from the later calibration): <code>maintainer/scripts/cassini_q2_mond_interpolating_functions.py</code>.
@@ -1816,7 +1822,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-plotter#calibration" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-plotter#calibration</Link></p>
             <details style={{ marginTop: '0.3rem' }}>
-              <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+              <summary style={{ cursor: 'pointer' }}>2026-11-10 revision note: Until 2026-11-10 the gray curve was a toy exponential disc…</summary>
               Until 2026-11-10 the gray curve was a toy exponential disc whose whole mass came from the BTFR, M<sub>b</sub> = 47&middot;V<sub>flat</sub>&#x2074;, with no gas component, so on the gas-dominated default galaxy the &ldquo;visible matter&rdquo; line was MOND&apos;s own mass&ndash;velocity relation fed in as the baryons (a leading-edge reader, 2026-11-10; the fix had been &ldquo;queued&rdquo; on this page). Before that, until 2026-10-29, the gray curve used spherical enclosed mass, &radic;(G&middot;M(&lt;r)/r). That ran 14&ndash;16% low
               between 2 and 3 R<sub>d</sub> (0.542 against 0.622 &radic;(GM/R<sub>d</sub>) at 2.2 R<sub>d</sub>), so the
               visual gap near the peak was exaggerated; the two agree to under 3% beyond 10 R<sub>d</sub>, where the
@@ -1826,7 +1832,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-plotter#calibration" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-plotter#calibration</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0.3rem 0 0' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note (history; not the current setup)</summary>
+            <summary style={{ cursor: 'pointer' }}>2026-11-22 revision note: Until 2026-11-10 the green curve ran on a mass fixed…</summary>
             Until 2026-11-10 the green curve ran on a mass fixed by the baryonic Tully&ndash;Fisher relation, M<sub>b</sub> = 47&middot;V<sub>flat</sub>&#x2074;,
             with no gas component, so part of its agreement with V<sub>flat</sub> was built in and it levelled off at (47/62.8)<sup>&frac14;</sup> &asymp; 0.93 V<sub>flat</sub>{' '}
             (circularity disclosed 2026-10-08 after a researcher visitor checked it). The wiring changed on 2026-11-10 but this paragraph kept describing
@@ -1836,7 +1842,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-plotter#calibration" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-plotter#calibration</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-10-20 revision note: until 2026-09-15 the paragraph above said “all three fit the…</summary>
   <p>until 2026-09-15 the paragraph above said &ldquo;all three fit the observations&rdquo; and described
             the violet curve as refitting &#x03C1;<sub>crit</sub>; the chart shows neither. On 2026-10-20 the technical notes
             below were folded into this block after a casual simulated-visitor persona found Beginner Path step 3 showed
@@ -1846,7 +1852,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-plotter" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-plotter</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-11 revision note: Until 2026-11-10 the gray baryon line was a stand-in built…</summary>
   <p>Until 2026-11-10 the gray baryon line was a stand-in built from the galaxy&apos;s speed (a BTFR toy disc, M<sub>b</sub> = 47&middot;V<sub>flat</sub><sup>4</sup>, no gas); since then it is SPARC&apos;s own mass model at a user-set &Upsilon;<sub>disk</sub>. On 2026-12-11 the chart moved above the beginner questions, and the &Upsilon;<sub>disk</sub> fine print moved from the slider label into a fold under the chart.</p>
 </details>
           </div>
@@ -1856,7 +1862,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>/gamma-calculator</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.5rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+            <summary style={{ cursor: 'pointer' }}>2026-07-27 revision note: This block was added 2026-07-27 as a fourth numbered caveat…</summary>
             This block was added 2026-07-27 as a fourth numbered caveat, headed &ldquo;Four caveats&rdquo;, and began
             &ldquo;Until today this page never applied its map&hellip;&rdquo;. It is a finding about the framework&apos;s
             parameters rather than a caveat on using the tool, so it now stands on its own. Its last sentence said the flip
@@ -1866,7 +1872,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>/gamma-calculator</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-11 revision note: Until 2026-12-11 the BCS preset was labelled “10 7…</summary>
   <p>Until 2026-12-11 the BCS preset was labelled &ldquo;10<sup>7</sup>, mid of physical 10<sup>6</sup>&ndash;10<sup>9</sup>&rdquo;. That range matched neither counting convention: &#x03BE;<sup>3</sup>n with textbook &#x03BE;<sub>0</sub> gives 3&times;10<sup>6</sup> (Nb), 7&times;10<sup>7</sup> (Pb) and 7&times;10<sup>11</sup> (Al), and counting only pairs in the shell (&times;&#x0394;/E<sub>F</sub>) gives about 10<sup>3</sup> (Nb) to 10<sup>7</sup> (Al). The page now gives about 10<sup>3</sup>&ndash;10<sup>12</sup>, with 10<sup>7</sup> inside it. The single-particle row label read &ldquo;&#x03B3;-sharp&rdquo; until 2026-11-10, under a sentence saying &#x03B3; is not a sharpness.</p>
 </details>
           </div>
@@ -1876,7 +1882,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/measurement-without-observers#door3-basis" style={{ color: 'var(--color-accent-blue)' }}>/measurement-without-observers#door3-basis</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.82rem' }}>
-          <summary style={{ cursor: 'pointer' }}>Revision note (2026-10-19)</summary>
+          <summary style={{ cursor: 'pointer' }}>Undated revision note: This paragraph said irreversibility “is why measurements produce definite outcomes”…</summary>
           This paragraph said irreversibility &ldquo;is why measurements produce definite outcomes&rdquo;, contradicting
           the comparison table two sections up.
         </details>
@@ -1884,14 +1890,14 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/measurement-without-observers" style={{ color: 'var(--color-accent-blue)' }}>/measurement-without-observers</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-07-24 revision note: Measurement Without Observers, badge caveat (2026-07-24, simulated-visitor pass): the badge…</summary>
   <p>Measurement Without Observers, badge caveat (2026-07-24, simulated-visitor persona): the badge previously read &ldquo;6 Testable Protocols&rdquo; unqualified, though no calibration procedure maps any real apparatus to &#x03B3; or N<sub>corr</sub>; a protocol-by-protocol audit against the calibration gap was queued.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/measurement-without-observers" style={{ color: 'var(--color-accent-blue)' }}>/measurement-without-observers</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-10 revision note: Measurement Without Observers, dependency status (2026-08-07): the page once carried…</summary>
   <p>Measurement Without Observers, dependency status (2026-08-07): the page once carried &ldquo;untested&rdquo;; it read Speculative until 2026-10-19, Reparametrization from 2026-10-19 to 2026-10-22, and Speculative again since (graduate-physics simulated-visitor persona). On 2026-12-10 the badge caveat and dependency paragraphs were merged into one paragraph (researcher simulated-visitor persona: 502 words before the first heading).</p>
 </details>
           </div>
@@ -1901,7 +1907,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/what-synchronism-is-not" style={{ color: 'var(--color-accent-blue)' }}>/what-synchronism-is-not</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.5rem' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+            <summary style={{ cursor: 'pointer' }}>Undated revision note: This box used to read “6 reparametrizations, 0 galaxy-scale discriminators…</summary>
             This box used to read &ldquo;6 reparametrizations, 0 galaxy-scale discriminators vs MOND&rdquo; and
             &ldquo;amplitude is ~80× below reach&rdquo;. The reparametrization count now matches the Honest Assessment
             scoreboard. &ldquo;0 discriminators&rdquo; read as the retracted claim that no test separated the two models,
@@ -1911,7 +1917,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/what-synchronism-is-not" style={{ color: 'var(--color-accent-blue)' }}>/what-synchronism-is-not</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '1.5rem' }}>
-        <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+        <summary style={{ cursor: 'pointer' }}>2026-07-09 revision note: This page used to carry the badge “Active-MRH — Scope…</summary>
         This page used to carry the badge &ldquo;Active-MRH &mdash; Scope Boundaries &mdash; Not a Claim&rdquo;. Before
         2026-07-09 it carried the deprecated &ldquo;Validated&rdquo;. Active-MRH means a claim in active research focus,
         which does not describe a scope page, and the badge text carried its own revision history. The verdict badge was
@@ -1921,7 +1927,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/what-synchronism-is-not" style={{ color: 'var(--color-accent-blue)' }}>/what-synchronism-is-not</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision note, &ldquo;A replacement for ΛCDM or MOND&rdquo;</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-07-14 revision note: This card used to end: \"The genuinely new claims (environment-dependent…</summary>
   <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
     <li>{"This card used to end: \"The genuinely new claims (environment-dependent RAR scatter, density-dependent wide binaries) are untested.\" The 2026-07-14 environment run refuted the first. The second turned out to depend on the knee."}</li>
   </ul>
@@ -1930,7 +1936,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/what-synchronism-is-not" style={{ color: 'var(--color-accent-blue)' }}>/what-synchronism-is-not</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision note, &ldquo;Proven&rdquo;</summary>
+  <summary style={{ cursor: 'pointer' }}>Undated revision note: This card used to say \"Site-wide audit total: 6 reparametrizations…</summary>
   <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
     <li>{"This card used to say \"Site-wide audit total: 6 reparametrizations (4 quantum + Born rule + entity criterion)\", a different list from the Honest Assessment scoreboard's 5, which does not include the entity criterion (Honest Assessment badges that criterion Reparametrization in its own card). It also said the wide-binary and resynchronization predictions \"have not been tested\", without noting that the first depends on an unfixed knee and the second is dynamical decoupling as stated."}</li>
   </ul>
@@ -1939,7 +1945,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/what-synchronism-is-not" style={{ color: 'var(--color-accent-blue)' }}>/what-synchronism-is-not</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision note, &ldquo;A Lorentz-invariant theory&rdquo;</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-09-10 revision note: Card added 2026-09-10: this page, whose job is listing what…</summary>
   <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.1rem' }}>
     <li>{"Card added 2026-09-10: this page, whose job is listing what the framework is not, was missing its single largest fine-tuning problem, which a reader had to find on /honest-assessment instead."}</li>
   </ul>
@@ -1951,7 +1957,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/wide-binaries#bbn-absolute-boost" style={{ color: 'var(--color-accent-blue)' }}>/wide-binaries#bbn-absolute-boost</Link></p>
             <details style={{ marginTop: '0.5rem', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-            <summary style={{ cursor: 'pointer' }}>Revision note</summary>
+            <summary style={{ cursor: 'pointer' }}>2026-09-17 revision note: This box was titled “Feasibility Kill — Signal Below Gaia…</summary>
             This box was titled &ldquo;Feasibility Kill &mdash; Signal Below Gaia Systematics&rdquo;. It said solar-neighbourhood
             density sits above &#x03C1;<sub>crit</sub>, giving C&nbsp;&asymp;&nbsp;1, a 0.05&ndash;0.4% Newtonian null, and a signal ~80&times;
             below Gaia&apos;s reach. At the units-hybrid calibration (0.029&middot;V&sup2;, then called &ldquo;published&rdquo;) the density sits far below the knee, so C&nbsp;&asymp;&nbsp;3&times;10&#x207B;&#x2075;
@@ -1963,30 +1969,37 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>/wide-binaries</Link></p>
             <details>
-  <summary style={{ cursor: 'pointer' }}>Revision note (2026-12-10 move)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-10 revision note: Wide Binaries badge: until 2026-12-10 the badge read “Untested” with…</summary>
   <p>Wide Binaries badge: until 2026-12-10 the badge read &ldquo;Untested&rdquo; with a ~45-word sub-label listing exclusions elsewhere; the label now says what is untested (the wide-binary read) and the exclusions sit in a paragraph under it (researcher simulated-visitor persona, 2026-12-10).</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>/wide-binaries</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-11 revision note: Until 2026-11-18 the companion-rate sentence said the rate “is measurable…</summary>
   Until 2026-11-18 the companion-rate sentence said the rate &ldquo;is measurable (RV monitoring; DR4 epoch astrometry)&rdquo;. Until 2026-11-10 the box said &ldquo;&#x03B3; is about 1.5&ndash;1.8 if f &le; 0.1&rdquo;, from a placeholder companion-kick distribution; with physical kicks, f &asymp; 0.07 already gives about 1.2. On 2026-12-11 the sentence gained the separation range of the rate: a simulated-visitor researcher pass (AI) read 0.50 as an all-separation number compared with a hidden-only rate; the model&apos;s rate is all-separation too (explorer script <code>wb_hidden_companions.py</code>), so the comparison stands.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>/wide-binaries</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-11-16 revision note: Removed 2026-11-16: until then the Saad &amp; Ting box described…</summary>
   Removed 2026-11-16: until then the Saad &amp; Ting box described an in-house reproduction of their public code that the authors have not seen; a simulated-visitor researcher pass (AI) judged that any such claim on a public page, ahead of contacting them, takes a side in a live dispute. Until 2026-11-10 the page listed Boufourou 2026 as a DR3 result and among the analyses that lean Newtonian.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/wide-binaries#dr4" style={{ color: 'var(--color-accent-blue)' }}>/wide-binaries#dr4</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-15 revision note: Until 2026-12-15 several pages said no wide-binary analysis of Gaia…</summary>
   Until 2026-12-15 several pages said no wide-binary analysis of Gaia DR4 existed. One had been public since 7 December (Kupferberg 2026). Also on 2026-12-15, &ldquo;pre-registered&rdquo; became &ldquo;registered&rdquo; site-wide for runs on data that already existed, to match the Test Roadmap and Glossary definitions.
 </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/wide-binaries#dr4-decision-status" style={{ color: 'var(--color-accent-blue)' }}>/wide-binaries#dr4-decision-status</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-17 revision note: the pre-release decision status, replaced by one sentence</summary>
+          It was stamped 2026-11-26, six days before Gaia DR4, and set the default that has applied since: if nothing was decided by 2 December, DR4 analyses are read against the key as committed and labelled &ldquo;dated before the data, not adopted&rdquo;. The plan should not be adopted as written: run on DR3, it returned &ldquo;no result&rdquo; on both samples.
+        </details>
           </div>
         </section>
         <section id="from-glossary" style={{ scrollMarginTop: '5rem' }}>
@@ -1994,140 +2007,140 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/glossary#gamma" style={{ color: 'var(--color-accent-blue)' }}>/glossary#gamma</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-06-12 revision note: Corrected 2026-06-12: the entry previously stated the regimes backwards</summary>
   <em>Corrected 2026-06-12:</em> the &gamma; entry previously stated the regimes backwards.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/glossary#a0" style={{ color: 'var(--color-accent-blue)' }}>/glossary#a0</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-07-17 revision note: Rewritten 2026-07-17: an earlier version of the a&amp;#8320; entry called…</summary>
   <em>Rewritten 2026-07-17:</em> an earlier version of the a&#8320; entry called the cH&#8320;/(2&pi;) relation &ldquo;one of Synchronism&apos;s strongest results&rdquo;, which contradicted the landing page and Honest Assessment. The audited verdict is Reparametrization.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/glossary#btfr" style={{ color: 'var(--color-accent-blue)' }}>/glossary#btfr</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-07-17 revision note: Rewritten 2026-07-17: an earlier version of the BTFR entry repeated…</summary>
   <em>Rewritten 2026-07-17:</em> an earlier version of the BTFR entry repeated Session 193&apos;s &ldquo;regime-dependent slope&rdquo; rescue, which the executed TEST-09 run invalidated.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/glossary#kill-criterion" style={{ color: 'var(--color-accent-blue)' }}>/glossary#kill-criterion</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-09-18 revision note: Until 2026-09-18: this entry called a kill criterion “a numerical…</summary>
   <em>Until 2026-09-18:</em> this entry called a kill criterion &ldquo;a numerical threshold&rdquo; and the set of them &ldquo;the framework&apos;s most important methodological contribution&rdquo;. The 2026-09-18 count (2 of 26 well formed, 11 with no number) supports neither.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/glossary#crossover" style={{ color: 'var(--color-accent-blue)' }}>/glossary#crossover</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>Undated revision note: Renamed: the Crossover Regime Visualizer was formerly the “Phase Boundary…</summary>
   <em>Renamed:</em> the Crossover Regime Visualizer was formerly the &ldquo;Phase Boundary Visualizer&rdquo;; the older names claimed a sharp transition the equation does not have.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/glossary#mond" style={{ color: 'var(--color-accent-blue)' }}>/glossary#mond</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>Undated revision note: An earlier version of the MOND entry said Synchronism “derives”…</summary>
   An earlier version of the MOND entry said Synchronism &ldquo;derives&rdquo; a&#8320;; the audit demoted that to a rederivation of a numerical coincidence Milgrom noted in 1983.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/glossary#outcome-words" style={{ color: 'var(--color-accent-blue)' }}>/glossary#outcome-words</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-11-20 revision note: Until 2026-11-20: the landing table said “Inside Bell’s limit” where…</summary>
   <em>Until 2026-11-20:</em> the landing table said &ldquo;Inside Bell&apos;s limit&rdquo; where it now says Excluded by Bell experiments.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/glossary#test-lifecycle-words-failed-refuted-killed-withdrawn" style={{ color: 'var(--color-accent-blue)' }}>/glossary#test-lifecycle-words-failed-refuted-killed-withdrawn</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-01 revision note: Until 2026-12-01: the Test lifecycle words entry listed supersession under…</summary>
   <em>Until 2026-12-01:</em> the Test lifecycle words entry listed supersession under Withdrawn, after the Withdrawn entry had dropped it on 2026-09-25.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/glossary#falsifiability" style={{ color: 'var(--color-accent-blue)' }}>/glossary#falsifiability</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-02 revision note: Until 2026-12-02: the Falsifiability entry said every prediction has a…</summary>
   <em>Until 2026-12-02:</em> the Falsifiability entry said every prediction has a defined kill criterion and that the site documents successful predictions; neither matched the rest of the site.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/glossary#audited-negative-badge" style={{ color: 'var(--color-accent-blue)' }}>/glossary#audited-negative-badge</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-02 revision note: Until 2026-12-02: the RAR = 2 pin was the Audited-Negative…</summary>
   <em>Until 2026-12-02:</em> the RAR &gamma; = 2 pin was the Audited-Negative entry&apos;s second example; it carries the Failed badge as row 3 of the refutation ledger.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/glossary#delta-bic" style={{ color: 'var(--color-accent-blue)' }}>/glossary#delta-bic</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-10-14 revision note: Corrected 2026-10-14: the &amp;Delta;BIC entry used to cite a withdrawn…</summary>
   <em>Corrected 2026-10-14:</em> the &Delta;BIC entry used to cite a withdrawn &ldquo;&ge; +33&rdquo; discount and to call the &gamma; = 2 form rejected whichever figure was used; with the galaxy as the unit it is disfavoured at about 2&sigma;.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/glossary#bic" style={{ color: 'var(--color-accent-blue)' }}>/glossary#bic</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-07-23 revision note: Updated 2026-07-23: an earlier version of the BIC entry said…</summary>
   <em>Updated 2026-07-23:</em> an earlier version of the BIC entry said the compander-family comparison &ldquo;has not yet been run.&rdquo;
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/glossary#compander" style={{ color: 'var(--color-accent-blue)' }}>/glossary#compander</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-11-05 revision note: Corrected 2026-11-05: the Compander entry said -law companding uses tanh…</summary>
   <em>Corrected 2026-11-05:</em> the Compander entry said &mu;-law companding uses tanh; it uses a logarithmic curve.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/glossary#kill-criterion-triggered-operational-state" style={{ color: 'var(--color-accent-blue)' }}>/glossary#kill-criterion-triggered-operational-state</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-11-04 revision note: Until 2026-11-04: the Kill Criterion Triggered entry used TEST-03 (R²…</summary>
   <em>Until 2026-11-04:</em> the Kill Criterion Triggered entry used TEST-03 (R&sup2; = 0.14) and TEST-04a (&asymp; 0.55) as examples; both were reclassified and neither carries the state.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/glossary#withdrawn-operational-state" style={{ color: 'var(--color-accent-blue)' }}>/glossary#withdrawn-operational-state</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-09-25 revision note: Until 2026-09-25: the Withdrawn entry also covered claims replaced by…</summary>
   <em>Until 2026-09-25:</em> the Withdrawn entry also covered claims replaced by a better formulation; that case is the Superseded badge.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/glossary#chsh" style={{ color: 'var(--color-accent-blue)' }}>/glossary#chsh</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-09-15 revision note: Until 2026-09-15: the CHSH entry said “the substrate pays Bell’s…</summary>
   <em>Until 2026-09-15:</em> the CHSH entry said &ldquo;the substrate pays Bell&apos;s cost&rdquo;, class-level wording the site relabelled on 2026-09-14 (with the &ldquo;theorem&rdquo; wording for the Bell/CHSH check); the scope sentence limiting the result to the constructions built was added.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/glossary#tier-test-classification" style={{ color: 'var(--color-accent-blue)' }}>/glossary#tier-test-classification</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-09-11 revision note: Until 2026-09-11: the Tier entry described the wrong classification: it…</summary>
   <em>Until 2026-09-11:</em> the Tier entry described the wrong classification: it called tiers a readiness scale with no Tier 3, while the Test Roadmap has four cost tiers.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/glossary#null-class" style={{ color: 'var(--color-accent-blue)' }}>/glossary#null-class</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-11-05 revision note: Until 2026-11-05: the Null-Class entry gave the chemistry correlations as…</summary>
   <em>Until 2026-11-05:</em> the Null-Class entry gave the chemistry correlations as its example, citing a polynomial-in-Z null that had been run on synthetic curves.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/glossary#template-bias-caveat" style={{ color: 'var(--color-accent-blue)' }}>/glossary#template-bias-caveat</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-10-31 revision note: Corrected 2026-10-31: the Template Bias Caveat entry cited a polynomial-in-Z…</summary>
   <em>Corrected 2026-10-31:</em> the Template Bias Caveat entry cited a polynomial-in-Z null as support; it had been run on synthetic curves, not the chemistry rows.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/glossary" style={{ color: 'var(--color-accent-blue)' }}>/glossary</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-16 revision note: Until 2026-12-16 the BEC entry called a condensate’s placement in…</summary>
   Until 2026-12-16 the BEC entry called a condensate&apos;s placement in the &ldquo;Collective&rdquo; regime correct and said the framework uses &ldquo;Classical&rdquo; to mean high coherence. The formula gives condensates and superconductors a C near 0, which is its known defect.
 </details>
           </div>
@@ -2137,7 +2150,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/coherence-function#how-c-enters-dynamics" style={{ color: 'var(--color-accent-blue)' }}>/coherence-function#how-c-enters-dynamics</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-11 revision note: Coherence Function: definitions and how C enters dynamics The Hill-function…</summary>
   <p style={{ margin: '0.3rem 0 0' }}><strong>Coherence Function: definitions and how C enters dynamics</strong></p>
   <ul style={{ margin: '0.2rem 0 0', paddingLeft: '1.1rem' }}>
     <li>The Hill-function sentence was corrected 2026-09-06 from &ldquo;a two-parameter Hill function&rdquo;.</li>
@@ -2153,7 +2166,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/coherence-function" style={{ color: 'var(--color-accent-blue)' }}>/coherence-function</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-15 revision note: Corrected 2026-12-15 (arithmetic checked). (1) The Hill exponent n and…</summary>
   Corrected 2026-12-15 (arithmetic checked). (1) The Hill exponent n and 2&#x03B3; were called &ldquo;the same quantity&rdquo;; they coincide only at 1. (2) The three &ldquo;refuted&rdquo; forms were rescaled to +1.4, +2.8 and +3.4 by dividing the whole &Delta;BIC, penalty included; scaling only the fit part gives about +6, +7 and +8. The verdict (not refuted) is unchanged. (3) &ldquo;Why log?&rdquo; said the log maps 38 orders of magnitude into something tanh can differentiate between; the rise covers one to two. (4) The bounded output was called an &ldquo;information-theoretically necessary compression&rdquo;; no theorem was given. (5) Crystal lattices were an example of C &rarr; 1, against the &#x03B3; rule on the next page.
 </details>
           </div>
@@ -2163,7 +2176,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/fundamentals" style={{ color: 'var(--color-accent-blue)' }}>/fundamentals</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-15 revision note: Until 2026-12-15 this page said the substrate “is not just…</summary>
   Until 2026-12-15 this page said the substrate &ldquo;is not just described by fluid dynamics &mdash; it is fluid dynamics, all the way up&rdquo;, that saturation gives &ldquo;Navier-Stokes directly &mdash; not by analogy, but by construction&rdquo;, that &ldquo;no preferred spatial direction is introduced by the update rule&rdquo;, and that &ldquo;the ontology is untested, not refuted&rdquo;. The research ledger had listed the Navier-Stokes claim as refuted, and FUNDAMENTALS.md had carried the correction since 2026-11-13; this page was never updated. It listed the mapping I/I<sub>max</sub> = density, J/I = velocity, I<sub>max</sub> &minus; I = pressure, D&middot;R(I) = viscosity, Intent conservation = incompressibility.
 </details>
           </div>
@@ -2173,7 +2186,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/scale-invariance" style={{ color: 'var(--color-accent-blue)' }}>/scale-invariance</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-15 revision note: Until 2026-12-15 this page said “This is not an analogy”…</summary>
   Until 2026-12-15 this page said &ldquo;This is not an analogy&rdquo; and &ldquo;The Intent transfer equation in continuum form IS the incompressible Navier-Stokes equation&rdquo;, with a six-row table naming a density, a pressure and a viscosity for Planck, quantum, classical, neural, social and cosmic scales, and called a match between C &asymp; 0.70 and a critical Reynolds number &ldquo;a testable prediction&rdquo;. All of it rested on the refuted Navier-Stokes claim.
 </details>
           </div>
@@ -2183,7 +2196,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/gamma-parameter" style={{ color: 'var(--color-accent-blue)' }}>/gamma-parameter</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-15 revision note: Removed 2026-12-15: a section “Structural Interpretation: MRH Coupling Density” gave…</summary>
   Removed 2026-12-15: a section &ldquo;Structural Interpretation: MRH Coupling Density&rdquo; gave &#x03B3; &prop; &#x03BB;&middot;K/D, so stronger coupling raised &#x03B3;, and said this &ldquo;naturally explains why emergence thresholds differ across scales&rdquo;. The page&apos;s own law, &#x03B3; = 2/&radic;N<sub>corr</sub>, has the opposite sign. Neither was tested against the other.
 </details>
           </div>
@@ -2193,7 +2206,7 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/consciousness-threshold" style={{ color: 'var(--color-accent-blue)' }}>/consciousness-threshold</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-15 revision note: Until 2026-12-15 this page listed eight approaches (0.48–0.52) that did…</summary>
   Until 2026-12-15 this page listed eight approaches (0.48&ndash;0.52) that did not match the seven on the Consciousness Demo in name or value. It now lists the demo&apos;s seven. A text search of the research archive found neither list. Its section on critical Reynolds numbers was withdrawn with the Navier-Stokes claim.
 </details>
           </div>
@@ -2203,9 +2216,16 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/lunar-ranging-bound" style={{ color: 'var(--color-accent-blue)' }}>/lunar-ranging-bound</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-16 revision note: The lunar-ranging result got its own page on 2026-12-16; it…</summary>
   The lunar-ranging result got its own page on 2026-12-16; it had been item 6 on For Researchers. Until 2026-11-19 the 10 pc end of the bound assumed the density changes by a factor e over the smoothing length and was 25&ndash;50&times; too strong. Until 2026-11-18 it divided by the lunar-ranging central value, which is not an upper limit. Until 2026-12-01 no page said that the Sun&apos;s own mass is inside the smoothed density.
 </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/lunar-ranging-bound" style={{ color: 'var(--color-accent-blue)' }}>/lunar-ranging-bound</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-17 revision note: the count of 68 in 74 scoped to kernels put in by hand</summary>
+          The page opened with &ldquo;That rules out 68 of the 74 such laws&rdquo; with no condition on the kernel, and said nobody on the project had worked out whether a scalar field escapes. The explorer worked it out on 2026-12-16: a field&apos;s Yukawa kernel escapes, and no healthy linear field can supply the smoothing at 1 pc.
+        </details>
           </div>
         </section>
         <section id="from-cosmology-predictions" style={{ scrollMarginTop: '5rem' }}>
@@ -2213,9 +2233,29 @@ export default function Changelog() {
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/cosmology-predictions" style={{ color: 'var(--color-accent-blue)' }}>/cosmology-predictions</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>
+  <summary style={{ cursor: 'pointer' }}>2026-12-16 revision note: Until 2026-12-16 this page called wide binaries “the only live…</summary>
   Until 2026-12-16 this page called wide binaries &ldquo;the only live cosmological discriminator&rdquo; and said the anomaly is &ldquo;stronger in denser stellar fields&rdquo;. Neither was right.
 </details>
+          </div>
+        </section>
+        <section id="from-quantum-predictions" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/quantum-predictions" style={{ color: 'inherit' }}>Quantum Predictions</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/quantum-predictions" style={{ color: 'var(--color-accent-blue)' }}>/quantum-predictions</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-17 revision note: PRL 2024 withdrawn as support for the shared-bath formula</summary>
+          Until this date the page said &ldquo;PRL 2024 reported 10&times; T&#x2082; improvement with c &asymp; 0.90 &hellip; Quantitative match&rdquo; and that arXiv 2405.14685 &ldquo;independently confirmed shared-bath dephasing reduction&rdquo;. Read in full, the first is a single spin with two correlated control errors at c &asymp; 1, and the second is a theory paper. The 0.90 was solved for from the factor of ten.
+        </details>
+          </div>
+        </section>
+        <section id="from-sound-velocity" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/sound-velocity" style={{ color: 'inherit' }}>Sound Velocity</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/sound-velocity" style={{ color: 'var(--color-accent-blue)' }}>/sound-velocity</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-17 revision note: &ldquo;validates the fundamental idea&rdquo; cut</summary>
+          The page argued in its own voice that the r = 0.982 correlation &ldquo;validates the fundamental idea&rdquo;, above a box explaining why it does not. It also gave two different circularity arguments; the one that matches how the number was computed (&#x03B3; = 2T/&#x03B8;<sub>D</sub>) is kept.
+        </details>
           </div>
         </section>
       </section>

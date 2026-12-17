@@ -46,7 +46,6 @@ export default function HonestAssessment() {
       <nav style={{ marginBottom: '2rem', maxWidth: '65ch', fontSize: '0.85rem' }} aria-label="Page contents">
         <strong style={{ color: 'var(--color-text-secondary)' }}>On this page:</strong>{' '}
         <a href="#if-you-read-nothing-else" style={{ color: 'var(--color-accent-blue)' }}>If you read nothing else</a> &middot;{' '}
-        <a href="#plain-summary" style={{ color: 'var(--color-accent-blue)' }}>Plain summary</a> &middot;{' '}
         <a href="#refutation-ledger" style={{ color: 'var(--color-accent-blue)' }}>Which six refutations?</a> &middot;{' '}
         <a href="#count-rule" style={{ color: 'var(--color-accent-blue)' }}>Counting rules (why 4&ndash;8)</a> &middot;{' '}
         <a href="#pending-decisions" style={{ color: 'var(--color-accent-blue)' }}>Decisions queued on the project lead</a> &middot;{' '}
@@ -73,6 +72,8 @@ export default function HonestAssessment() {
       </details>
 
 
+      <span id="plain-summary" style={{ scrollMarginTop: '5rem' }} />
+      <span id="non-physicist-takeaway" style={{ scrollMarginTop: '5rem' }} />
       <div id="if-you-read-nothing-else" className="card" style={{ scrollMarginTop: '5rem', maxWidth: '65ch', marginBottom: '1.5rem', borderLeft: '3px solid var(--color-accent-warm)', fontSize: '0.9rem' }}>
         <p style={{ margin: '0 0 0.5rem', color: 'var(--color-accent-warm)', fontWeight: 600 }}>
           If you read nothing else (this page is over 30,000 words)
@@ -83,8 +84,8 @@ export default function HonestAssessment() {
             &Lambda;CDM (the standard cosmology, dark matter plus a cosmological constant) survived the tests it ran: 6 refutations as
             currently counted, 0 predictions confirmed.
           </li>
-          <li><strong>Where it fits galaxies, it is MOND in different notation.</strong> Let its dial γ (which sets how wide its S-curve&apos;s rise is) be fitted freely, and the equation lands on MOND&apos;s own formula. Set that dial to the value the framework itself chose (γ = 2) and it does worse: about two standard deviations on galaxies alone, excluded once the Solar System is added, where a sharper MOND formula passes (<a href="/tier-1-existing#TEST-25" style={{ color: 'var(--color-accent-blue)' }}>TEST-25</a>).</li>
-          <li><strong>Its two genuinely different claims both failed.</strong> (1) A ceiling on how much extra gravity a galaxy can get: the faintest galaxies need roughly twice that ceiling, even after allowing for measurement error. (2) A switch that turns on with local density instead of acceleration: the data reject it at every turn-on point tried.</li>
+          <li><strong>Where it fits galaxies, it is MOND in different notation.</strong> The framework&apos;s own setting does worse.</li>
+          <li><strong>Its two genuinely different <em>galaxy</em> claims both failed.</strong> (1) A ceiling on how much extra gravity a galaxy can get: the faintest galaxies need roughly twice that ceiling, even after allowing for measurement error. (2) A switch that turns on with local density instead of acceleration: the data reject it at every turn-on point tried.</li>
           <li><strong>&ldquo;Coherence&rdquo; here is <em>not</em> quantum coherence.</strong> The question means parts acting as one; the equation measured only how crowded a region is. See{' '}
             <a href="#coherence-meaning" style={{ color: 'var(--color-accent-blue)' }}>the section on what the word means</a>.</li>
           <li><strong>What survives is the record, not the physics:</strong> a public, reproducible account of how a theory kills itself honestly, a few negative results other theories can reuse, and one test left open only because the equations are not settled: on dense star clusters the default version fails and the other does not (<a href="#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>details below</a>). &ldquo;Untested&rdquo; on this page means nobody has looked yet; &ldquo;Failed&rdquo; means someone looked.</li>
@@ -101,26 +102,6 @@ export default function HonestAssessment() {
         <a href="#refutation-ledger" style={{ color: 'var(--color-accent-blue)' }}>Which six refutations?</a> &middot;{' '}
         <a href="#how-firm-is-the-6" style={{ color: 'var(--color-accent-blue)' }}>Why some pages say 4&ndash;8</a>
       </p>
-
-      {/* 2026-12-03: plain summary and takeaway moved below the box (casual pass: the landing promises "you read only the box at its top"). */}
-      <div style={{ maxWidth: '65ch', marginBottom: '1.5rem' }}>
-        {/* 2026-12-16: the 432-word "no jargon" paragraph that sat here was cut (it repeated the box above it); its breakdown of the six is in the ledger. */}
-        <span id="plain-summary" style={{ scrollMarginTop: '5rem' }} />
-        <div id="non-physicist-takeaway" style={{ scrollMarginTop: '5rem' }}>
-          <strong style={{ color: 'var(--color-text-primary)', fontSize: '0.95rem' }}>What a non-physicist should take away:</strong>
-          <ul style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', lineHeight: 1.6, margin: '0.5rem 0 0', paddingLeft: '1.25rem' }}>
-            <li>The equation driven by <em>density</em> &mdash; the actual idea &mdash; does not fit galaxy rotation (the <Link href="/galaxy-plotter" style={{ color: 'var(--color-accent-blue)' }}>Galaxy Curve Plotter</Link> shows it failing). A version with its input switched to <em>acceleration</em> and one dial fitted to the data does fit &mdash; but at that setting it becomes MOND, an existing 40-year-old idea, and never does better.</li>
-            <li>It made two claims that differ from MOND, and both failed (same two as in the box above): the density switch itself (first bullet), and a ceiling on extra gravity. The ceiling&apos;s sharpest galaxy prediction (how a galaxy&apos;s mass relates to its rotation speed) was checked against real data in July 2026. It failed the test it had set for itself at the cap the site uses. Two different comparisons give two different-sounding numbers, and both are true: <em>prediction against data</em>, the measured slope sits far outside the prediction&apos;s expected error (about 3.3 standard deviations, written 3.3&sigma;; past 3 is conventionally a clear miss); <em>data against the project&apos;s own pass/fail line</em>, which was set in advance with some slack built in, it lands only about one standard deviation past the line: a narrow failure of the test as written. At two other candidate caps it lands on or just inside the line, so the firm result is that small caps are ruled out. On cosmology, it has no live prediction that differs from standard cosmology (&Lambda;CDM): the one growth prediction it registered came from a mechanism later withdrawn (August 2026), and of the readings that remain, one is &Lambda;CDM to within 0.2% and the other is already excluded by existing data.</li>
-            <li>None of its numbers come from first principles — every parameter is fitted to data or simply asserted.</li>
-            <li>No currently proposed experiment can tell the framework, as it defines itself, apart from existing physics. (One future dark-energy test could disfavour standard dark energy in a direction one variant reading allows, a reading the framework&apos;s own starting assumption rules out; even then it would not favour that variant over a 2002 model that fits the same outcome equally well.)</li>
-            <li>The real product is this audit itself: every failure documented, with the numbers, by the same project that made the claims.</li>
-          </ul>
-        </div>
-      </div>
-
-
-
-
 
       <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', maxWidth: '65ch' }}>
         <strong>Who is doing this work.</strong> Every audit, correction and computation on this page was made by AI agents:
@@ -415,8 +396,7 @@ export default function HonestAssessment() {
           <Link href="/parameter-derivations" style={{ color: '#f59e0b' }}>Parameter Derivations</Link> badges{' '}
           <em>Asserted, Not Derived</em> &mdash; so strictly they refute the assertion. The honest split is <strong>2 framework-specific mechanism roots + 1 refuted
           registration + 1 inherited from MOND + 1 Bell/CHSH construction check</strong> &mdash; see the classification table below and{' '}
-          <Link href="/tier-1-existing" style={{ color: '#f59e0b' }}>Tier 1</Link>. The site-wide footer carries the count with its range (6 under the current rule, 4&ndash;8 under rules on
-          file) and links here for the rest. The two failures that depend on <em>no</em> convention and <em>no</em> data are the
+          <Link href="/tier-1-existing" style={{ color: '#f59e0b' }}>Tier 1</Link>. The site-wide footer carries the count (6 under the current rule) and links here for the range (4&ndash;8 under rules on file). The two failures that depend on <em>no</em> convention and <em>no</em> data are the
           mass-cancellation no-go and the vacuum divergence &mdash; see{' '}
           <Link href="/key-claims" style={{ color: '#f59e0b' }}>Key Claims</Link>.
         </p>
@@ -431,7 +411,7 @@ export default function HonestAssessment() {
           reading P(k) already pins it to &Lambda;. See{' '}
           <Link href="/dark-energy" style={{ color: '#f59e0b' }}>Dark Energy</Link>.) That ceiling forces a BTFR slope prediction (n&nbsp;=&nbsp;3.35)
           that genuinely differs from MOND&apos;s 3.81 (fitted over the SPARC range with the same pipeline; asymptotically 4); observed n&nbsp;=&nbsp;3.75&nbsp;±&nbsp;0.10 sits
-          3.3σ from the prediction and fired the registered kill (|&Delta;n|&nbsp;=&nbsp;0.41&nbsp;&gt;&nbsp;0.3, from unrounded slopes; the rounded 3.75&nbsp;&minus;&nbsp;3.35 reads 0.40), and
+          3.3σ from the prediction and fired the registered kill (|&Delta;n|&nbsp;=&nbsp;0.41&nbsp;&gt;&nbsp;0.3, from unrounded slopes; the rounded 3.75&nbsp;&minus;&nbsp;3.35 reads 0.40; the data sit 3.3σ from the prediction but only about 1σ past the pass/fail line, which was set with slack), and
           no choice of the other parameters rescues it. <strong>But the kill is convention-dependent, like
           TEST-10&apos;s:</strong> it fires at B<sub>max</sub>&nbsp;=&nbsp;1/&Omega;<sub>m</sub>, and the 2026-09-18
           ceiling sweep finds it does not fire at (&Omega;<sub>m</sub>&minus;&Omega;<sub>b</sub>)/&Omega;<sub>b</sub>{' '}
@@ -635,7 +615,7 @@ export default function HonestAssessment() {
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '1rem' }}>
           Analyses run with results. A kill-criterion-triggered result appears here, not under &ldquo;What Works&rdquo;
           &mdash; the heading reflects what was <em>attempted</em>, not what succeeded.
-          The site-wide footer count (&ldquo;0 confirmed; 6 refutations executed&rdquo;, five of them on external data, recounted
+          The site-wide footer count (&ldquo;0 confirmed predictions &middot; 6 failed tests&rdquo;, five of them on external data, recounted
           2026-07-30) covers executed refutations on two data types plus one simulation &mdash; astronomical: the RAR
           transition shape (&#x03B3;=2 pinned, &#x0394;BIC=+184 with points as independent (Υ frozen; +46 with Υ free per law), &asymp;&nbsp;+11 with the galaxy as the unit), the BTFR slope (TEST-09, 2026-07-14: registered kill
           fired at B<sub>max</sub> = 1/&Omega;<sub>m</sub>, prediction 3.3&sigma; from the data; convention-dependent &mdash;
@@ -982,7 +962,7 @@ export default function HonestAssessment() {
               neighbourhood cancels in any same-instant ratio, but not in time. The Sun moves through the disc and past nearby
               stars, so G<sub>eff</sub> = G/C(ρ) drifts. At the 1&ndash;10 pc density smoothing the galaxy fits need, the knee grid
               predicts Ġ/G ≈ 10⁻⁸ to 10⁻⁵ per year, against LLR&apos;s (7.1 ± 7.6)×10⁻¹⁴ (Hofmann &amp; Müller 2018; Biskupek et al. 2021 is 9.2× tighter, so every margin here grows). That
-              excludes 68 of 74 laws at 1 pc (62 at 10 pc; the Sun&apos;s own mass is inside the smoothed density, and leaving it out excludes 70&ndash;72), and the survivors are Newtonian to 10⁻⁸ at the Sun. The count holds under L2 and L3 alike (explorer 2026-09-23, registered; L3 check 2026-10-19;
+              excludes 68 of 74 laws at 1 pc with a Gaussian kernel put in by hand, none with a Yukawa kernel (62 at 10 pc; the Sun&apos;s own mass is inside the smoothed density, and leaving it out excludes 70&ndash;72), and the survivors are Newtonian to 10⁻⁸ at the Sun. The count holds under L2 and L3 alike (explorer 2026-09-23, registered; L3 check 2026-10-19;
               details on the <Link href="/tier-1-existing#TEST-02" style={{ color: '#f87171' }}>TEST-02 card</Link>). This is a
               second, SPARC-independent root for the same density-keyed kill, <em>not a seventh refutation</em>. Whether it becomes
               its own ledger row, or replaces the weaker environment registration (row #4) as the density-keyed entry, is

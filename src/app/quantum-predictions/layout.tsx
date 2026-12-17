@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Quantum Predictions',
-  description: '2 consistent with literature, 6 untested protocols',
+  description: 'Two formulas that restate known physics, and 6 protocols (2 run)',
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {

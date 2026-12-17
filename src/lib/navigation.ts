@@ -26,7 +26,7 @@ export const navigationTree: NavigationTree = {
     {
       title: 'First Encounter',
       href: '/first-encounter',
-      desc: '10-minute guided introduction',
+      desc: '7-minute guided introduction',
       keywords: ['tutorial', 'beginner', 'start', 'guided', 'introduction'],
       related: ['/why-synchronism', '/core-idea', '/learning-paths'],
     },
@@ -228,7 +228,7 @@ export const navigationTree: NavigationTree = {
     {
       title: 'Quantum Predictions',
       href: '/quantum-predictions',
-      desc: '2 consistent with literature, 6 untested protocols',
+      desc: 'Two formulas that restate known physics, and 6 protocols (2 run)',
       keywords: ['predictions', 'testable', 'protocols', 'experiments', 'quantum', 'decoherence', 'Bell'],
       prerequisites: ['/measurement-without-observers'],
       related: ['/test-catalog', '/tier-2-pilots', '/key-claims', '/decoherence-mrh'],
@@ -362,7 +362,7 @@ export const navigationTree: NavigationTree = {
     {
       title: 'Superconductivity',
       href: '/superconductivity',
-      desc: '\u03B7 reachability factor = Abrikosov-Gor\'kov pair-breaking',
+      desc: 'A BCS-type formula with an extra factor \u03B7: 6.5\u00D7 wrong for YBCO',
       keywords: ['superconductivity', 'eta', 'reachability', 'pair-breaking', 'Abrikosov'],
       prerequisites: ['/gamma-boundary', '/chemistry-phase-transitions'],
       related: ['/materials-predictions', '/chemistry-limitations'],
@@ -370,7 +370,7 @@ export const navigationTree: NavigationTree = {
     {
       title: 'Materials Predictions',
       href: '/materials-predictions',
-      desc: 'What \u03B3 says about new materials',
+      desc: 'Two proposed design rules, both withdrawn',
       keywords: ['materials', 'predictions', 'design', 'novel', 'optimization'],
       prerequisites: ['/gamma-boundary'],
       related: ['/superconductivity', '/chemistry-limitations'],
@@ -378,7 +378,7 @@ export const navigationTree: NavigationTree = {
     {
       title: 'Chemistry Limitations',
       href: '/chemistry-limitations',
-      desc: 'Melting points (53% error), critical exponents (2\u00D7 off)',
+      desc: 'Melting points (53% error), Hall coefficient, magnetism',
       keywords: ['limitations', 'failure', 'error', 'melting', 'critical', 'exponent'],
       prerequisites: ['/gamma-boundary'],
       related: ['/honest-assessment', '/research-philosophy'],

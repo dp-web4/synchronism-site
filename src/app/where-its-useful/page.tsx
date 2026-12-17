@@ -9,7 +9,7 @@ const applications = [
     where: 'Web4',
     link: 'https://github.com/dp-web4/web4',
     linkLabel: 'github.com/dp-web4/web4',
-    what: 'Fractal context-scoping: relevance and trust bounded by context, implemented as RDF graphs. Same concept, same vocabulary — not an analogy.',
+    what: 'Fractal context-scoping: relevance and trust bounded by context, implemented as RDF graphs. Same word, same structure.',
   },
   {
     concept: 'Coherence / phase-change machinery',
@@ -83,11 +83,10 @@ export default function WhereItsUseful() {
             to this section. MRH is, per its own foundation document, an extension of the Markov blanket: a weighted, typed,
             hierarchical relevance graph. It is a productive synthesis and is genuinely used, but it is not a novel primitive,
             and it works <em>whether or not</em> the physics is true (it fits the Free Energy Principle just as well). So the
-            code below shows that the vocabulary is usable for design. It is not evidence for the physics, and &ldquo;not an
-            analogy&rdquo; below means the software uses the same word and structure, not that the decoherence-interpretation
+            code below shows that the vocabulary is usable for design. It is not evidence for the physics, and &ldquo;same word,
+            same structure&rdquo; below does not mean that the decoherence-interpretation
             MRH of the physics pages and the RDF context-scope have been shown to be one thing. No test distinguishing those
-            two readings has been proposed. (Box added 2026-10-14. The page had carried SPINE&apos;s main text without its
-            precision note, and a simulated-visitor researcher persona read it as the one promotional page on the site.)
+            two readings has been proposed.
           </p>
         </div>
 
@@ -115,16 +114,6 @@ export default function WhereItsUseful() {
             </div>
           ))}
         </div>
-
-        <h2>The canonical equation literally carries MRH</h2>
-        <div className="equation" style={{ fontSize: '1.05rem', margin: '0.75rem 0' }}>
-          Web4 = MCP + RDF + LCT + T3/V3*MRH + ATP/ADP
-        </div>
-        <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-          Web4 is built on Synchronism principles: trust-as-coherence (T3/V3), self-sovereign fractal
-          societies, quantized entities across scales, and ATP/ADP energy metabolism. MRH &mdash; a
-          Synchronism foundational concept &mdash; sits in the equation by name, not by analogy.
-        </p>
 
         <div style={{ padding: '0.85rem 1.1rem', background: 'rgba(167,139,250,0.07)', borderRadius: '6px', borderLeft: '3px solid var(--color-accent-violet)', margin: '1.5rem 0' }}>
           <h3 style={{ marginTop: 0, marginBottom: '0.5rem', fontSize: '1rem', color: 'var(--color-accent-violet)' }}>

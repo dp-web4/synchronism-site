@@ -371,6 +371,15 @@ export default function GalaxyRotation() {
             </table>
             <p style={{ fontSize: '0.8rem', margin: '0.3rem 0 0' }}>The +2843 in this page&apos;s badge is a different comparison: the density-keyed form of the law, not the γ = 2 compander.</p>
           </div>
+          <p id="second-sample" style={{ fontSize: '0.88rem', color: 'var(--color-text-secondary)', borderLeft: '3px solid #38bdf8', paddingLeft: '0.75rem', scrollMarginTop: '5rem' }}>
+            <strong>All of these figures are from one sample, SPARC, and a second sample prefers a different shape.</strong> V&#x103;r&#x103;&#x15F;teanu et al.
+            2026 (arXiv:2608.03576v2) fit 130 HI-selected galaxies with mass-to-light ratios that vary across each disc. They find a sharper turn than SPARC
+            does: &delta; = 4.1 (+1.4/&minus;0.6) with a&#x2080; refit to 1.86&times;10<sup>&minus;10</sup>, in the MOND family where SPARC gives &delta; of about 1. Drawn as curves, the compander closest to theirs is the sharpest one, not
+            &#x03B3; &asymp; &frac12;: the offset is 0.067 dex at &#x03B3; = &frac12;, 0.027 at &#x03B3; = 2 and 0.012 in the &#x03B3; &rarr; &infin; limit. So &ldquo;the fit lands on
+            &#x03B3; &asymp; &frac12;&rdquo; and &ldquo;&#x03B3; = 2 is about 2&sigma; worse&rdquo; are statements about SPARC. No verdict moves. At the larger acceleration scale their galaxies need, &#x03B3; = 2 misses the Cassini
+            measurement by about 16&sigma;, and every compander is a MOND function. This compares published curves, not data; nobody here has fitted their galaxies
+            (<code>maintainer/scripts/mightee2026_delta_vs_compander.py</code>, <code>mightee2026_shape_vs_cassini_q2.py</code>; one AI session).
+          </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem' }}>
             <strong>Verdict: the γ = 2 pin is disfavoured at about 2σ, not refuted.</strong> {GAMMA2_OWN_UPSILON_SENTENCE}{' '} The +184 in the
             table (&Upsilon; frozen at 0.5) would refute it only if the 2,807 points were independent. They are not: they come from 166 rotation curves, and

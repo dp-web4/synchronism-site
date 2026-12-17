@@ -96,9 +96,7 @@ Is this the same "coherence" as quantum coherence? No. This section borrows the 
     title: 'Where It Fails',
     content: `Melting points of solids, predicted from the coherence formula: off by 53% on average. Superconductor Tc (the temperature below which a material superconducts):
     6.5× wrong (607 K predicted for YBCO, a copper-oxide high-temperature superconductor; 93 K actual).
-The takeaway: even where an S-curve like C(ρ) can be fitted to data, it does not replace domain-specific physics
-    (crystal structure and the details of how atoms are arranged and interact: spin-orbit coupling, many-body effects), and in galaxies, where it was tested hardest, the
-    density version loses (see the Galaxy Curve Plotter, next).`,
+In galaxies, where it was tested hardest, the density version loses too. You can see that yourself in the next step.`,
     highlight: 'Honest about limits',
   },
 ];
@@ -147,9 +145,7 @@ export default function FirstEncounter() {
         <p style={{ margin: 0, color: 'var(--color-text-secondary)', lineHeight: 1.7 }}>
           <strong style={{ color: 'var(--color-accent-blue)' }}>Coherence</strong> is how collectively a group of things behaves.
           A marching band moving in lockstep: high coherence. A crowd wandering in a plaza: low coherence.
-          Dense matter in a crystal lattice — every atom locked in step: high coherence.
-          Sparse gas drifting between stars: low coherence.
-          Synchronism asks whether <em>one equation</em> can quantify this transition across all of physics.
+          Synchronism tried to capture this in <em>one equation</em>. The equation measures only crowding; card C shows why that matters.
         </p>
       </div>
 

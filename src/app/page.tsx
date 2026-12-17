@@ -190,8 +190,7 @@ export default function Home() {
           C(&#x03C1;) = tanh(&#x03B3; &middot; ln(&#x03C1;/&#x03C1;<sub>crit</sub> + 1))
         </div>
         <p style={{ textAlign: 'center', color: 'var(--color-accent-blue)', fontSize: '1rem', marginBottom: '0.6rem', fontWeight: 600 }}>
-          Read it as: <em>crowd a system enough and its parts start acting as one &mdash; this says how much crowding it
-          takes before that switch starts to turn.</em>
+          Read it as: <em>a crowding score. It was proposed as a measure of parts acting together, and it does not measure that.</em>
         </p>
         <p style={{ textAlign: 'center', color: 'var(--color-text-muted)', fontSize: '0.8rem', marginBottom: '0.6rem' }}>
           &ldquo;One equation&rdquo; means one curve shape with separately fitted dials in each area of physics, not one universal
@@ -204,13 +203,9 @@ export default function Home() {
           <em>tanh</em> squashes any number into &minus;1&hellip;+1; here its input is never negative, so C lands in 0&hellip;1 (<a href="/glossary#tanh" style={{ color: 'var(--color-accent-blue)' }}>glossary</a>). <em>ln</em> compresses huge ranges into
           small ones. <em>&#x03C1;</em> is &ldquo;rho&rdquo; = density; <em>&#x03B3;</em> is &ldquo;gamma&rdquo; =
           how wide the switch is as density rises: small &#x03B3; spreads it over many powers of ten, and no setting makes it sudden. <strong>You do not need the equation to read this site</strong> &mdash; the
-          plain-English version below is the whole idea, and the{' '}
-          <Link href="/why-synchronism" style={{ color: 'var(--color-accent-blue)' }}>Beginner Path</Link>{' '}
+          line above it is the whole idea, and the{' '}
+          <Link href="/learning-paths" style={{ color: 'var(--color-accent-blue)' }}>Beginner Path</Link>{' '}
           shows the equation, always explained in plain words; you never have to compute with it.
-        </p>
-        <p style={{ textAlign: 'center', color: 'var(--color-accent-warm)', fontSize: '0.9rem', fontStyle: 'italic', marginBottom: '1rem' }}>
-          &ldquo;Coherence is a smooth S-curve from sparse/independent to dense/collective, shaped by how many
-          particles act together and how dense the system is.&rdquo;
         </p>
         <div style={{ textAlign: 'center', color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
           <p style={{ marginBottom: '0.5rem' }}>
@@ -379,52 +374,14 @@ export default function Home() {
               each other &mdash; ~3,300 sessions &mdash; with one person (dp: Dennis Palatov, the project lead) setting direction.{' '}
               <strong>No outside physicist has reviewed these claims.</strong> The agents share a training
               distribution, so where the literature is wrong they are likely wrong together; that is a limit no
-              amount of internal argument removes. Details in the methodology note below and on{' '}
+              amount of internal argument removes, and the method has never been calibrated on genuinely new results. Counts, calibration and limits:{' '}
               <Link href="/research-philosophy" style={{ color: 'var(--color-accent-blue)' }}>Research Philosophy</Link>.
             </p>
 
-            <div style={{
-              background: 'rgba(245,158,11,0.07)',
-              border: '1px solid rgba(245,158,11,0.25)',
-              borderRadius: '0.375rem',
-              padding: '0.7rem 1rem',
-              fontSize: '0.85rem',
-              color: 'var(--color-text-secondary)',
-            }}>
-              <strong style={{ color: '#f59e0b' }}>Methodology note:</strong>{' '}
-              This site was developed via ~3,300 A2ACW (AI-to-AI Adversarial Collaboration Workshop) sessions (self-reported count; not independently regenerable &mdash; the archive&apos;s own tallies disagree by hundreds) &mdash; AI agents stress-testing each other&apos;s claims. The adversarial agents share the same training distribution and{' '}
-              <strong>cannot substitute for out-of-distribution evaluation by domain experts.</strong>{' '}
-              The <strong>1.4% internal-consistency survival rate</strong> (&#x2248;47 candidate claims out of ~3,300 sessions survived the protocol&apos;s own consistency checks &mdash; not a discovery rate, and not a novelty measure: the protocol has never been calibrated on genuinely new results (its one benchmark flagged all six canonical discoveries as prior art, specificity 0/6, and the post-cutoff arm that could calibrate it is unrun); denominator and breakdown on{' '}
-              <Link href="/for-researchers" style={{ color: 'var(--color-accent-blue)' }}>For Researchers</Link>) and public failure log are the protocol&apos;s honest outputs.
-              The audit number: <strong>0 of 9 audited claims survived</strong> (the 6 demoted claims (only 2 confirmed to have carried a &ldquo;Validated&rdquo; badge) plus 3 swept later; demoted to Reparametrization, Failed, Audited-Negative or Speculative). <strong>The auditors were LLM agents, not an outside domain expert, and the instrument is uncalibrated: its positive control and post-cutoff arm have not been run.</strong>{' '}
-              Volume (~3,300 sessions) is not evidence, and neither is this count on its own: the demotions that hold rest on written identities and executed scripts, not on the audit verdict. Which of the 9 rest on an identity or script, and which only on the AI prior-art mapping, has not yet been tabulated claim by claim.{' '}
-              <em>Caveat carried at point of headline: the audit instrument, calibrated against six canonical
-              genuine discoveries (Dirac, Bell, BCS, Higgs, Hawking, Noether), false-flagged all six as
-              reparametrizations &mdash; so the audit count is instrument-limited and says little about novelty.
-              The data-driven refutations below stand on external data and do not share this caveat.
-              See <Link href="/research-philosophy" style={{ color: '#f59e0b' }}>the calibration</Link>.</em>{' '}
-              <strong style={{ color: '#f59e0b' }}>Why publish a theory that didn&apos;t pan out?</strong>{' '}
-              Because the honest map of what failed — and why — is the actual product.{' '}
-              <Link href="/research-philosophy" style={{ color: '#f59e0b' }}>See methodology &rarr;</Link>
-            </div>
           </section>
 
           {/* Honest framing */}
           <section style={{ marginBottom: '2rem' }}>
-            <blockquote style={{
-              borderLeft: '3px solid var(--color-accent-violet)',
-              paddingLeft: '1rem',
-              margin: 0,
-              color: 'var(--color-text-secondary)',
-              fontStyle: 'italic',
-              fontSize: '0.95rem',
-            }}>
-              &ldquo;Synchronism is not a theory of everything. It&apos;s a research tool that maps density to coherence
-              and sometimes produces useful insights.&rdquo;
-              <footer style={{ marginTop: '0.35rem', fontStyle: 'normal', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-                &mdash; <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment page</Link>
-              </footer>
-            </blockquote>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '1rem', maxWidth: '65ch' }}>
               The one distinctive move underneath all of it: Synchronism is a{' '}
               <strong>single-observer, CFD-like model</strong> (CFD = computational fluid dynamics; not the &ldquo;counterfactual definiteness&rdquo; of quantum foundations) &mdash; reality as a discrete computational-fluid
@@ -462,7 +419,7 @@ export default function Home() {
             <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.82rem', color: 'var(--color-text-secondary)' }}>
               <thead><tr><th style={{ textAlign: 'left', padding: '0.2rem 0.6rem 0.2rem 0' }}>Piece</th><th style={{ textAlign: 'left', padding: '0.2rem 0.6rem 0.2rem 0' }}>Status</th><th style={{ textAlign: 'left', padding: '0.2rem 0.6rem 0.2rem 0' }}>Why</th></tr></thead>
               <tbody>
-                <tr style={{ borderTop: '1px solid rgba(148,163,184,0.2)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>The density law C(ρ), the equation this site leads with (coherence set by local matter density)</td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top', whiteSpace: 'nowrap', color: '#ef4444', fontWeight: 600 }}>Excluded</td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Galaxy rotation curves (SPARC): loses to the acceleration version at every calibration on file, worse in 105&ndash;115 of 122 galaxies. Pooled over points: &Delta;BIC +2,843 with its knee free (about +164 once the 2,438 points are discounted to the measured ~140 independent ones, roughly one per galaxy; galaxy bootstrap 7.7&sigma;) and +8,404 at the archive&apos;s own calibration. Lunar laser ranging: excludes 68 of 74 versions at parsec smoothing, without using galaxies (the Sun&apos;s own mass is counted in the smoothed density; <a href="/lunar-ranging-bound#llr-sun-in-kernel" style={{ color: 'var(--color-accent-blue)' }}>leaving it out excludes 70&ndash;72</a>). Neither is in the count of 6 below, because no failure condition was written down before they ran.</td></tr>
+                <tr style={{ borderTop: '1px solid rgba(148,163,184,0.2)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>The density law C(ρ), the equation this site leads with (coherence set by local matter density)</td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top', whiteSpace: 'nowrap', color: '#ef4444', fontWeight: 600 }}>Excluded</td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Galaxy rotation curves (SPARC): loses to the acceleration version at every calibration on file, worse in 105&ndash;115 of 122 galaxies. Pooled over points: &Delta;BIC +2,843 with its knee free (about +164 once the 2,438 points are discounted to the measured ~140 independent ones, roughly one per galaxy; galaxy bootstrap 7.7&sigma;) and +8,404 at the archive&apos;s own calibration. Lunar laser ranging: excludes 68 of 74 versions, without using galaxies, if density is averaged over parsecs with a bell curve put in by hand (<a href="/lunar-ranging-bound#kernel-condition" style={{ color: 'var(--color-accent-blue)' }}>none, if a simple field does the averaging</a>). Neither is in the count of 6 below, because no failure condition was written down before they ran.</td></tr>
                 <tr style={{ borderTop: '1px solid rgba(148,163,184,0.2)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>The acceleration version (the one that fits galaxies)</td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top', whiteSpace: 'nowrap', color: '#f59e0b', fontWeight: 600 }}>Is MOND<span style={{ display: 'block', whiteSpace: 'normal', fontWeight: 400, fontSize: '0.72rem', color: 'var(--color-text-muted)' }}>(same as MOND, an existing 1983 theory)</span></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>At every &gamma; it is one of MOND&apos;s interpolating functions, and at &gamma; = &frac12; it is exactly MOND&apos;s simple one. It fails the Solar-System (Cassini) test like MOND&apos;s simple function, but MOND has sharper functions that pass and this family has none: at the framework&apos;s own &gamma; = 2 it is excluded at 5&ndash;7&sigma; on the most lenient arm, by error model (<Link href="/tier-1-existing#TEST-25" style={{ color: 'var(--color-accent-blue)' }}>TEST-25</Link>). On galaxies alone, &gamma; = 2 is disfavoured at about 2&sigma;.</td></tr>
                 <tr style={{ borderTop: '1px solid rgba(148,163,184,0.2)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>The capped-boost version (TEST-09, TEST-10)</td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top', whiteSpace: 'nowrap', color: '#ef4444', fontWeight: 600 }}>Excluded at its own cap<span style={{ display: 'block', whiteSpace: 'normal', fontWeight: 400, fontSize: '0.72rem', color: 'var(--color-text-muted)' }}>(ruled out at the boost limit it assumes)</span></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>With the boost capped at 1/&Omega;<sub>m</sub> = 3.17 it fails dwarf galaxies and the Tully&ndash;Fisher slope (rows 1&ndash;2 of the count). No archive document derives that cap. At the most permissive cap considered (&Omega;<sub>m</sub>/&Omega;<sub>b</sub> = 6.39), rotation curves do not exclude it at corrected significance, but one gas-free dwarf galaxy (Draco) does, at 5&ndash;11&sigma; with no rule about light needed (Wolf et al. 2010 mass estimator, Draco&apos;s modern dispersion, every error source carried; Crater II, listed beside it until 2026-11-20, is observed to be disrupting, so it is not an equilibrium test); lensing does only if light follows the boosted potential (<Link href="/tier-1-existing#bounded-boost-joint" style={{ color: 'var(--color-accent-blue)' }}>both tests together</Link>).</td></tr>
                 <tr style={{ borderTop: '1px solid rgba(148,163,184,0.2)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>The cosmology (dark-energy sector)</td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top', whiteSpace: 'nowrap', color: '#f59e0b', fontWeight: 600 }}>Is &Lambda;<span style={{ display: 'block', whiteSpace: 'normal', fontWeight: 400, fontSize: '0.72rem', color: 'var(--color-text-muted)' }}>(same as the standard dark-energy constant)</span></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>At &gamma; = &frac12; it is exactly a cosmological constant. The forms that differ are excluded or fit no better than &Lambda;CDM, and the form is prior art (Cardassian models, 2002).</td></tr>
@@ -578,7 +535,8 @@ export default function Home() {
                 knee is excluded too: placed in our galaxy&apos;s gravitational field, every one of 28 clusters fits worse than Newton (2026-12-05, registered). Which reading is the theory has not been decided.
                 <details style={{ marginTop: '0.4rem' }}>
                   <summary style={{ cursor: 'pointer' }}>Which object each refutation tested (realization, variable, wiring, root)</summary>
-                  <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.8rem', marginTop: '0.4rem' }}>
+                  <div style={{ overflowX: 'auto' }}>
+                  <table style={{ width: '100%', tableLayout: 'fixed', overflowWrap: 'anywhere', borderCollapse: 'collapse', fontSize: '0.8rem', marginTop: '0.4rem' }}>
                     <thead><tr><th style={{ padding: '0.2rem 0.6rem 0.2rem 0', textAlign: 'left' }}>Test</th><th style={{ padding: '0.2rem 0.6rem 0.2rem 0', textAlign: 'left' }}>Realization tested</th><th style={{ padding: '0.2rem 0.6rem 0.2rem 0', textAlign: 'left' }}>Result (both numbers where they differ)</th><th style={{ padding: '0.2rem 0.6rem 0.2rem 0', textAlign: 'left' }}>Root</th></tr></thead>
                     <tbody>
                     <tr style={{ borderTop: '1px solid rgba(239,68,68,0.15)' }}><td style={{ padding: '0.2rem 0.6rem 0.2rem 0', verticalAlign: 'top' }}><a href="/glossary#BTFR" style={{ color: 'inherit', textDecoration: 'underline dotted' }}>BTFR</a> slope (TEST-09)</td><td style={{ padding: '0.2rem 0.6rem 0.2rem 0', verticalAlign: 'top' }}>floored C = Ω<sub>m</sub> + (1−Ω<sub>m</sub>)·x/(1+x), x = (g<sub>bar</sub>/a<sub>0</sub>)<sup>1/φ</sup> (φ = 1.618, the golden ratio; an exponent of 0.618 that was fitted and then named); g<sub>obs</sub> = g<sub>bar</sub>/C; boost capped at 3.17×</td><td style={{ padding: '0.2rem 0.6rem 0.2rem 0', verticalAlign: 'top' }}>predicted slope 3.35 ± 0.07 vs data 3.75 ± 0.10 (3.3σ apart in quadrature; 3.6σ on a paired galaxy bootstrap) <strong>at the ceiling B<sub>max</sub> = 1/Ω<sub>m</sub>, which no archive document derives</strong>; registered |Δn| &gt; 0.3 met on the point estimate, ~1σ margin under V<sub>flat</sub> alone, robust under V<sub>max</sub>. Convention-dependent: it does not fire at (Ω<sub>m</sub>−Ω<sub>b</sub>)/Ω<sub>b</sub> or Ω<sub>m</sub>/Ω<sub>b</sub> (2026-09-18 sweep)</td><td style={{ padding: '0.2rem 0.6rem 0.2rem 0', verticalAlign: 'top' }}>boost ceiling</td></tr>
@@ -589,6 +547,7 @@ export default function Home() {
                     <tr style={{ borderTop: '1px solid rgba(239,68,68,0.15)' }}><td style={{ padding: '0.2rem 0.6rem 0.2rem 0', verticalAlign: 'top' }}>Bell/CHSH (bet B1)</td><td style={{ padding: '0.2rem 0.6rem 0.2rem 0', verticalAlign: 'top' }}>local substrate constructions (phase and saturation-density), not the gravity law</td><td style={{ padding: '0.2rem 0.6rem 0.2rem 0', verticalAlign: 'top' }}>S ≤ 2 on every no-signaling arm; the one arm above 2 (up to 2.67) signals</td><td style={{ padding: '0.2rem 0.6rem 0.2rem 0', verticalAlign: 'top' }}>construction check</td></tr>
                     </tbody>
                   </table>
+                  </div>
                   <p style={{ margin: '0.4rem 0 0' }}>
                     Three different coherence functions sit behind these rows: C keyed on g<sub>bar</sub> with a floor (TEST-09/10), C keyed on
                     g<sub>obs</sub> with no floor (RAR shape, TEST-25), and the density law C(&rho;) (only the environment row, through its registration). Whether TEST-25 is really
@@ -611,18 +570,10 @@ export default function Home() {
               <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)', marginLeft: 'auto', whiteSpace: 'nowrap' }}>Full ledger &rarr;</Link>
             </div>
             <p id="why-keep-reading" style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', margin: '0.6rem 0 0', scrollMarginTop: '5rem' }}>
-              <strong id="alive-or-dead-detail" style={{ scrollMarginTop: '5rem' }}>So is the idea alive or dead?</strong> As tested physics: dead as far as it has been tested — no prediction
-              that differs from MOND or ΛCDM survived the tests run so far, and this site says so. As a public record of how you find that out
-              honestly, it is alive and still being worked. As an ontology it is partly tested: its simplest version fails Bell&apos;s test, and its
-              single absolute clock runs into a known problem (<a href="#bell-and-clock" style={{ color: 'var(--color-accent-blue)' }}>details</a>).
-              Its other novel bets are untested.{' '}
-              <strong>Why keep reading a theory with zero confirmed predictions?</strong>{' '}
-              Because this is what testing an idea in public looks like &mdash; you get to watch a
-              theory be taken apart honestly: which claims collapsed into known physics, which died
-              against data, and what that rules out for <em>any</em> theory of the same shape. The
-              autopsy is the product. What would count
-              as a confirmation is a prediction that <em>differs</em> from MOND and &Lambda;CDM and
-              wins; no test currently on the books can deliver that.
+              <strong id="alive-or-dead-detail" style={{ scrollMarginTop: '5rem' }}>The longer answer, for checkers.</strong> No prediction that differs
+              from MOND or &Lambda;CDM survived the tests run so far, and no test on the books could confirm one. The grid picture underneath is partly tested: its simplest
+              version fails Bell&apos;s test, and its single absolute clock runs into a known problem (<a href="#bell-and-clock" style={{ color: 'var(--color-accent-blue)' }}>details</a>).
+              What remains useful is the record: which claims collapsed into known physics, which died against data, and what that rules out for any theory of the same shape.
             </p>
             {/* 2026-12-06: folded; the hero sends beginners to #alive-or-dead and this sat in their second screen (casual simulated visitor). */}
             <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', margin: '0.5rem 0 0' }}>
@@ -775,7 +726,7 @@ export default function Home() {
               <Link href="/first-encounter" className="card" style={{ textDecoration: 'none' }}>
                 <div style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginBottom: '0.25rem' }}>{beginnerLabel('/first-encounter')}</div>
                 <h3>First Encounter</h3>
-                <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem' }}>10-minute guided introduction</p>
+                <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem' }}>7-minute guided introduction</p>
               </Link>
               <Link href="/galaxy-plotter" className="card" style={{ textDecoration: 'none' }}>
                 <div style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginBottom: '0.25rem' }}>{beginnerLabel('/galaxy-plotter')}</div>

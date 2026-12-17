@@ -99,7 +99,7 @@ export default function ConsciousnessThreshold() {
         <p>
           The consciousness threshold sits at the midpoint of the coherence scale.
           The proposal is that below 0.50 there is information processing without experience, and above 0.50 subjective experience
-          arises. Nothing tests this. Whether this threshold is a genuine prediction or a consequence of how the framework
+          arises. Nothing tests this, and the <Link href="/hard-problem#emergence-conflict" style={{ color: 'var(--color-accent-blue)' }}>Hard Problem page says the opposite</Link>. Whether this threshold is a genuine prediction or a consequence of how the framework
           defines C is the open question. The convergence range (0.49&ndash;0.52) is consistent but
           not independently confirmed.
         </p>

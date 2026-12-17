@@ -374,8 +374,8 @@ export default function CouplingExperiment() {
 
         <h2>The p<sub>crit</sub> Question</h2>
         <p>
-          In physics, &#961;<sub>crit</sub> is <strong>derived</strong> from fundamental constants
-          (&#961;<sub>crit</sub> = A &times; V<sub>flat</sub>&sup2;). Can we derive p<sub>crit</sub>{' '}
+          In the galaxy work, &#961;<sub>crit</sub> is calibrated, not derived
+          (0.028&middot;V<sub>flat</sub><sup>0.5</sup>). Can we derive p<sub>crit</sub>{' '}
           from world properties?
         </p>
 

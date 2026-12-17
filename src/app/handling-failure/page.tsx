@@ -12,7 +12,7 @@ const failures = [
   { prediction: 'Coordination Number Z', r: 'r = 0.116', session: '#123', lesson: 'Topology ≠ coherence' },
   { prediction: 'Valence Electron Count', r: 'r = -0.161', session: '#125', lesson: 'Bonding capacity ≠ bonding quality' },
   { prediction: 'Melting Points', r: '53% error', session: 'multiple', lesson: 'Activated processes resist γ framework' },
-  { prediction: 'Critical Exponents', r: '2× off', session: 'multiple', lesson: 'Mean-field fails at phase boundaries' },
+  { prediction: 'Critical Exponents', r: 'none to compare', session: 'multiple', lesson: 'C(ρ) has no exponents; "2× off" was a category error' },
 ];
 
 export default function HandlingFailure() {

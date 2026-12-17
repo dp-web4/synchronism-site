@@ -143,7 +143,7 @@ export default function RootLayout({
           </p>
           <p style={{ marginTop: '0.5rem', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
             All sessions, derivations, and failures are public.{' '}
-            0 confirmed predictions &middot; <strong>6 refutations executed</strong> (4&ndash;8 under rules on file){' '}
+            0 confirmed predictions &middot; <strong>6 failed tests</strong>{' '}
             &rarr;{' '}
             <Link href="/honest-assessment#refutation-ledger" style={{ color: 'var(--color-text-muted)', textDecoration: 'underline' }}>ledger</Link>
             {' \u00B7 '}

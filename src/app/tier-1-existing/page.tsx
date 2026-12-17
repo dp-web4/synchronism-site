@@ -66,7 +66,7 @@ const tests: Test[] = [
     name: 'Wide Binary Density Dependence',
     current: {
       claim: 'Neither branch is waiting on Gaia. The density-keyed branch predicts an identically null wide/close ratio (the boost is shared and cancels), and it already fails lunar laser ranging and SPARC; the acceleration branch\'s wide-binary boost is TEST-25\'s physics. DR4 (released 2 December 2026; one unreviewed wide-binary analysis, Kupferberg 2026, boost 1.103 +0.030/−0.036, which the pre-data key maps to γ ≳ 0.9) can give the acceleration branch a γ interval, not kill anything live.',
-      number: 'Density branch excluded by LLR (68 of 74 laws at 1 pc) and SPARC (ΔBIC +2843). Published DR3 split: Banik et al. 2024 Newtonian (MOND out at 16σ) vs Chae 2024, observed/Newtonian 1.49 (+0.21/−0.19) below ~10⁻¹⁰ m/s².',
+      number: 'Density branch excluded by LLR (68 of 74 laws at 1 pc, Gaussian smoothing put in by hand) and SPARC (ΔBIC +2843). Published DR3 split: Banik et al. 2024 Newtonian (MOND out at 16σ) vs Chae 2024, observed/Newtonian 1.49 (+0.21/−0.19) below ~10⁻¹⁰ m/s².',
       reading: 'Acceleration branch: C_g as a QUMOND interpolating function with the Milky Way\'s external field. Density branch: ambient ρ smoothed on 1–10 pc.',
     },
     badge: 'untested',

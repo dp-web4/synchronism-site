@@ -66,10 +66,9 @@ export default function HardProblem() {
         <h2>What This Means</h2>
         <div className="grid-2" style={{ marginBottom: '1.5rem' }}>
           <div className="card">
-            <h3>Not Emergence</h3>
+            <h3>Not Emergence?</h3>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-              Experience doesn&apos;t &ldquo;emerge&rdquo; from matter at some complexity threshold.
-              It&apos;s not a property that appears when things get sufficiently complex.
+              On this reading experience does not appear as something extra when matter gets complex: it <em>is</em> the pattern.
             </p>
           </div>
           <div className="card">
@@ -94,6 +93,13 @@ export default function HardProblem() {
             </p>
           </div>
         </div>
+
+        <p id="emergence-conflict" style={{ padding: '0.75rem 1rem', background: 'rgba(245,158,11,0.07)', borderLeft: '3px solid #f59e0b', borderRadius: '6px', scrollMarginTop: '5rem' }}>
+          <strong>This page and the front page disagree, and it is not settled.</strong> The front page asks how coherence lets new things emerge at every
+          scale. <Link href="/consciousness-threshold" style={{ color: 'var(--color-accent-blue)' }}>Consciousness Threshold</Link> says experience arises above
+          C &#x2248; 0.50. This older page says it does not emerge at all. One way to reconcile them: the <em>pattern</em> emerges, and experience is that pattern
+          seen from inside. Nobody has argued for that here, and nothing tests it.
+        </p>
 
         <h2>The Consciousness Schema</h2>
         <div className="equation" style={{ marginBottom: '1rem' }}>

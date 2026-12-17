@@ -4,7 +4,6 @@ import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import RelatedConcepts from '@/components/RelatedConcepts';
 import ValidationBadge from '@/components/ValidationBadge';
-import EquationDisplay from '@/components/EquationDisplay';
 
 export default function QuantumComputing() {
   return (
@@ -16,9 +15,8 @@ export default function QuantumComputing() {
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         <p>
           Quantum computing, viewed through Synchronism, is coherence engineering. Gates are
-          coherence operations, speedup is coherent parallelism, and the entire enterprise
-          of error correction is about maintaining the &#x03B3; regime against environmental
-          MRH crossings.
+          coherence operations, and error correction is about maintaining the &#x03B3; regime against environmental
+          MRH crossings. This is a way of describing standard quantum computing; it predicts nothing different.
         </p>
 
         <h2>Gates as Coherence Operations</h2>
@@ -58,21 +56,12 @@ export default function QuantumComputing() {
           </div>
         </div>
 
-        <h2>Speedup = Coherent Parallelism</h2>
-        <EquationDisplay size="md" label="Quantum advantage from coherence">
-          Speedup &#x221D; branches maintained before MRH crossing
-        </EquationDisplay>
+        <h2>Where the Speedup Comes From</h2>
         <p>
-          A classical computer explores one path at a time. A quantum computer maintains
-          coherent superposition across exponentially many paths simultaneously. The
-          &ldquo;quantum advantage&rdquo; is exactly the number of coherent branches that
-          can be maintained and interfered before the system crosses the MRH.
-        </p>
-        <p>
-          Shor&apos;s algorithm works because it maintains coherence across all factor candidates
-          simultaneously, then uses interference (phase pattern manipulation) to amplify the
-          correct answer. Grover&apos;s algorithm amplifies the coherence in the marked state
-          through repeated phase rotations.
+          From interference, not from trying every path at once. Shor&apos;s algorithm finds a period by making wrong answers cancel.
+          Grover&apos;s search runs over a superposition of N items and gains only a factor of about &#x221A;N, so counting branches
+          does not give the speedup. This framework adds nothing here (<Link href="/born-rule" style={{ color: 'var(--color-accent-blue)' }}>Born
+          Rule</Link> says the same).
         </p>
 
         <h2>Error Correction = Maintaining &#x03B3;</h2>

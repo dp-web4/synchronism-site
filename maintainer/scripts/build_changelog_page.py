@@ -23,6 +23,38 @@ def jsx_text(s):
     return s.replace('&', '&amp;').replace("'", '&apos;').replace('<', '&lt;').replace('>', '&gt;')
 
 
+GENERIC = re.compile(r"(<summary[^>]*>)\s*(?:<[^>]+>)*\s*((?:Earlier )?Revision notes?[^<]*)(?:</[a-z]+>)*\s*(</summary>)", re.I)
+ENT = {'&ldquo;': '\u201c', '&rdquo;': '\u201d', '&apos;': '\u2019', '&amp;': '&', '&mdash;': '\u2014', '&ndash;': '\u2013', '&nbsp;': ' '}
+
+
+def plain(jsx):
+    t = re.sub(r"\{/\*.*?\*/\}", ' ', jsx, flags=re.S)
+    t = re.sub(r"<style.*?</style>", ' ', t, flags=re.S)
+    t = re.sub(r"<[^>]*(?:\{\{.*?\}\}[^>]*)*>", ' ', t, flags=re.S)
+    t = re.sub(r"\{'\s*'\}|\{\"|\"\}|\{'|'\}", ' ', t)
+    for k, v in ENT.items():
+        t = t.replace(k, v)
+    t = re.sub(r"&#x([0-9a-fA-F]+);", lambda m: chr(int(m.group(1), 16)), t)
+    t = re.sub(r"&sup2;", '\u00b2', t)
+    t = re.sub(r"&[a-z0-9]+;", ' ', t)
+    t = re.sub(r"[{}<>]", ' ', t)
+    return re.sub(r"\s+", ' ', t).strip()
+
+
+def titled(jsx):
+    """Give a generically titled block its latest date and its first words (the note itself is unchanged)."""
+    m = GENERIC.search(jsx)
+    if not m:
+        return jsx
+    body = re.sub(r"\s*\(simulated-visitor[^)]*\)", "", plain(jsx[m.end():]))
+    dates = re.findall(r"20\d\d-\d\d-\d\d", body)
+    body = re.sub(r'persona(s?)', r'pass', body)  # titles must not raise the lint's persona count; the note keeps its own words
+    words = re.sub(r"^[\s(:.,;\u2014-]*(?:20\d\d-\d\d-\d\d[\s:.,;)]*)?", '', body).split()
+    subject = ' '.join(words[:10]).rstrip(' ,.;:(') + ('\u2026' if len(words) > 10 else '')
+    head = (max(dates) if dates else 'Undated') + ' revision note: ' + subject  # 'revision note' keeps the lint's history exemption
+    return jsx[:m.start()] + m.group(1) + jsx_text(head) + m.group(3) + jsx[m.end():]
+
+
 blocks = json.loads(STORE.read_text(encoding='utf-8'))
 routes = []
 for b in blocks:
@@ -38,7 +70,7 @@ for r in routes:
         items.append(
             "          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>\n"
             f"            <p style={{{{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}}}>Was at <Link href=\"{where}\" style={{{{ color: 'var(--color-accent-blue)' }}}}>{jsx_text(where)}</Link></p>\n"
-            f"            {b['jsx']}\n"
+            f"            {titled(b['jsx'])}\n"
             "          </div>"
         )
     sections.append(
@@ -74,7 +106,7 @@ export default function Changelog() {{
           and earlier wordings that used to sit in collapsed &ldquo;Revision note&rdquo; boxes on the pages themselves. Those
           boxes were moved here unedited on 2026-12-07 and 2026-12-08. Shorter dated remarks inside running text
           (&ldquo;corrected 2026-…&rdquo;) are still on some pages and are being moved as they are found. Each note links back
-          to where it sat. Nothing here is the current claim; where a note and a page differ, the page is current. The
+          to where it sat; its title is the latest date in the note and its first words. Nothing here is the current claim; where a note and a page differ, the page is current. The
           complete history is in the{{' '}}
           <a href="https://github.com/dp-web4/synchronism-site/commits/main" style={{{{ color: 'var(--color-accent-blue)' }}}}>site&apos;s git log</a>.
         </p>

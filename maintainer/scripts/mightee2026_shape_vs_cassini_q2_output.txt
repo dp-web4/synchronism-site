@@ -1,0 +1,13 @@
+delta-family        a0     Q2(1e-27)   z    g_ext
+d= 5.00  a0=1.45      5.98   +2.43  2.48e-10   DHF24 control: 6.0
+d= 1.00  a0=1.50     33.03  +17.46  2.00e-10   MIGHTEE d=1 fit
+d= 4.10  a0=1.86     20.20  +10.33  2.48e-10   MIGHTEE best
+d= 3.42  a0=1.86     24.02  +12.46  2.48e-10   low d
+d= 5.50  a0=1.86     14.76   +7.31  2.48e-10   high d
+d= 5.50  a0=1.80     13.00   +6.33  2.48e-10   high d, low a0
+d= 8.00  a0=1.86      9.65   +4.47  2.48e-10   d = 8
+d=12.00  a0=1.86      6.60   +2.78  2.48e-10   d = 12
+compander at the a0-prime that best matches the MIGHTEE curve
+gamma=0.5 a0p=0.644     30.43  +16.02  2.00e-10
+gamma=2.0 a0p=3.275     30.71  +16.17  2.00e-10
+gamma=3.0 a0p=5.050     30.25  +15.92  2.00e-10

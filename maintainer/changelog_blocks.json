@@ -953,5 +953,30 @@
   "route": "/research-philosophy",
   "anchor": "",
   "jsx": "<details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>\n  <summary style={{ cursor: 'pointer' }}>Revision notes (history; not the current claim)</summary>\n  Until 2026-12-16 the planted-error intervals (0.62&ndash;0.88 and 0.12&ndash;0.38) treated 40 readings of 20 errors as independent.\n</details>"
+ },
+ {
+  "route": "/quantum-predictions",
+  "anchor": "",
+  "jsx": "<details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>\n          <summary style={{ cursor: 'pointer' }}>2026-12-17 revision note: PRL 2024 withdrawn as support for the shared-bath formula</summary>\n          Until this date the page said &ldquo;PRL 2024 reported 10&times; T&#x2082; improvement with c &asymp; 0.90 &hellip; Quantitative match&rdquo; and that arXiv 2405.14685 &ldquo;independently confirmed shared-bath dephasing reduction&rdquo;. Read in full, the first is a single spin with two correlated control errors at c &asymp; 1, and the second is a theory paper. The 0.90 was solved for from the factor of ten.\n        </details>"
+ },
+ {
+  "route": "/lunar-ranging-bound",
+  "anchor": "",
+  "jsx": "<details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>\n          <summary style={{ cursor: 'pointer' }}>2026-12-17 revision note: the count of 68 in 74 scoped to kernels put in by hand</summary>\n          The page opened with &ldquo;That rules out 68 of the 74 such laws&rdquo; with no condition on the kernel, and said nobody on the project had worked out whether a scalar field escapes. The explorer worked it out on 2026-12-16: a field&apos;s Yukawa kernel escapes, and no healthy linear field can supply the smoothing at 1 pc.\n        </details>"
+ },
+ {
+  "route": "/parameter-derivations",
+  "anchor": "",
+  "jsx": "<details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>\n          <summary style={{ cursor: 'pointer' }}>2026-12-17 revision note: MIGHTEE-HI anchor updated</summary>\n          The a&#x2080;(0) table used 1.69 &plusmn; 0.13 (19 galaxies, 2025) and quoted a 69% spread between anchors. The same group&apos;s 2026 paper has 130 galaxies, 1.50 &plusmn; 0.05, and attributes its own earlier hint of evolution mostly to sample selection.\n        </details>"
+ },
+ {
+  "route": "/sound-velocity",
+  "anchor": "",
+  "jsx": "<details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>\n          <summary style={{ cursor: 'pointer' }}>2026-12-17 revision note: &ldquo;validates the fundamental idea&rdquo; cut</summary>\n          The page argued in its own voice that the r = 0.982 correlation &ldquo;validates the fundamental idea&rdquo;, above a box explaining why it does not. It also gave two different circularity arguments; the one that matches how the number was computed (&#x03B3; = 2T/&#x03B8;<sub>D</sub>) is kept.\n        </details>"
+ },
+ {
+  "route": "/wide-binaries",
+  "anchor": "dr4-decision-status",
+  "jsx": "<details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>\n          <summary style={{ cursor: 'pointer' }}>2026-12-17 revision note: the pre-release decision status, replaced by one sentence</summary>\n          It was stamped 2026-11-26, six days before Gaia DR4, and set the default that has applied since: if nothing was decided by 2 December, DR4 analyses are read against the key as committed and labelled &ldquo;dated before the data, not adopted&rdquo;. The plan should not be adopted as written: run on DR3, it returned &ldquo;no result&rdquo; on both samples.\n        </details>"
  }
 ]

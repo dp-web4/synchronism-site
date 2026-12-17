@@ -1,0 +1,44 @@
+target: delta-family curve; rms and max offset in dex over log g_bar = -12.2..-9.3, a0-prime refit each time
+-- d=1 fit: d=1.0, a0=1.5
+   gamma=  0.5  a0p=   0.737  rms=0.0062  max=0.0165
+   gamma=  1.0  a0p=   1.727  rms=0.0202  max=0.0324
+   gamma=  2.0  a0p=   3.752  rms=0.0345  max=0.0578
+   gamma=  3.0  a0p=   5.786  rms=0.0395  max=0.0668
+   gamma=  5.0  a0p=   9.858  rms=0.0435  max=0.0743
+   gamma= 20.0  a0p=  40.419  rms=0.0481  max=0.0829
+   tanh limit    A=   2.037  rms=0.0496
+-- d low edge: d=3.42, a0=1.86
+   gamma=  0.5  a0p=   0.651  rms=0.0640  max=0.1126
+   gamma=  1.0  a0p=   1.523  rms=0.0378  max=0.0685
+   gamma=  2.0  a0p=   3.306  rms=0.0234  max=0.0437
+   gamma=  3.0  a0p=   5.099  rms=0.0185  max=0.0348
+   gamma=  5.0  a0p=   8.690  rms=0.0145  max=0.0276
+   gamma= 20.0  a0p=  35.641  rms=0.0099  max=0.0192
+   tanh limit    A=   1.797  rms=0.0084
+-- d best: d=4.1, a0=1.86
+   gamma=  0.5  a0p=   0.644  rms=0.0672  max=0.1209
+   gamma=  1.0  a0p=   1.509  rms=0.0411  max=0.0770
+   gamma=  2.0  a0p=   3.275  rms=0.0268  max=0.0521
+   gamma=  3.0  a0p=   5.050  rms=0.0219  max=0.0433
+   gamma=  5.0  a0p=   8.606  rms=0.0179  max=0.0359
+   gamma= 20.0  a0p=  35.302  rms=0.0134  max=0.0276
+   tanh limit    A=   1.780  rms=0.0118
+-- d high edge: d=5.5, a0=1.86
+   gamma=  0.5  a0p=   0.638  rms=0.0709  max=0.1314
+   gamma=  1.0  a0p=   1.494  rms=0.0449  max=0.0882
+   gamma=  2.0  a0p=   3.243  rms=0.0306  max=0.0632
+   gamma=  3.0  a0p=   5.002  rms=0.0257  max=0.0544
+   gamma=  5.0  a0p=   8.524  rms=0.0218  max=0.0470
+   gamma= 20.0  a0p=  34.961  rms=0.0173  max=0.0387
+   tanh limit    A=   1.763  rms=0.0158
+
+a0(z) slope, MIGHTEE+LADUMA alone: a1 = -1.60 +/- 2.33, a0(0) = 1.54
+  cH(z) predicts a1 = 0.73: 1.00 sigma;  constant a0: 0.69 sigma
+
+level row, anchor 1.50 +/- 0.05 de-evolved from z_s, against Ciocan 2.38 (+0.061/-0.051 1 sigma)
+  z_s=0.04: branch A at z=1.0: 2.63, offset -2.38 sigma
+  z_s=0.04: branch A at z=0.87: 2.44, offset -0.57 sigma
+  z_s=0.05: branch A at z=1.0: 2.62, offset -2.26 sigma
+  z_s=0.05: branch A at z=0.87: 2.43, offset -0.45 sigma
+  z_s=0.08: branch A at z=1.0: 2.58, offset -1.91 sigma
+  z_s=0.08: branch A at z=0.87: 2.39, offset -0.09 sigma

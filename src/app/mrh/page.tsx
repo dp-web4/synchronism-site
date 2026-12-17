@@ -85,86 +85,6 @@ export default function MRH() {
           </div>
         </div>
 
-        <div style={{
-          background: 'rgba(239,68,68,0.07)',
-          border: '1px solid rgba(239,68,68,0.35)',
-          borderRadius: '0.375rem',
-          padding: '1rem 1.15rem',
-          margin: '1.5rem 0',
-          fontSize: '0.9rem',
-          color: 'var(--color-text-secondary)',
-        }}>
-          <h3 style={{ margin: '0 0 0.6rem', color: '#ef4444', fontSize: '1.05rem' }}>
-            Does the framework respect its own horizon? Not in the galaxy sector.
-          </h3>
-          <p style={{ margin: '0 0 0.6rem' }}>
-            <strong>Added 2026-09-07</strong>, raised by a simulated-visitor researcher persona. This is a{' '}
-            <strong>data-free</strong> self-consistency failure: it needs no SPARC (Spitzer Photometry &amp; Accurate Rotation Curves, 175 disc galaxies) fit, no BTFR
-            (baryonic Tully&ndash;Fisher relation: baryonic mass vs. rotation speed) slope and no &Delta;BIC (Bayesian
-            Information Criterion difference), and it would stand even if every empirical test on the{' '}
-            <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1</Link>{' '}
-            ledger had passed.
-          </p>
-          <p style={{ margin: '0 0 0.6rem' }}>
-            The galaxy sector advertises C as a function of <em>local</em> density &mdash; that is the whole
-            reason it is claimed to be MRH-respecting, and the reason the{' '}
-            <Link href="/for-researchers#locality-no-go" style={{ color: 'var(--color-accent-blue)' }}>local-density no-go</Link>{' '}
-            bites. But look at what the mechanism actually evaluates. Two of its three inputs are imported
-            from outside any local neighborhood:
-          </p>
-          <ul style={{ paddingLeft: '1.2rem', margin: '0 0 0.6rem', display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
-            <li>
-              <strong>&#x03C1;<sub>crit</sub> = A&middot;V<sub>flat</sub><sup>n</sup></strong> (the archive writes 0.028&middot;V<sub>flat</sub><sup>0.5</sup>; the 0.029&middot;V<sub>flat</sub>&sup2; some pages use is a units slip; the argument here holds for any power). V<sub>flat</sub> is the
-              asymptotic rotation speed &mdash; defined in the r &rarr; &infin; limit, and by the BTFR fixed by
-              the galaxy&apos;s <em>total</em> baryonic mass. So C at radius r is not C(&#x03C1;(r)); it is
-              C(&#x03C1;(r), M<sub>total</sub>). A threshold on a local field has been keyed to a global label,
-              which is exactly what <em>Predictive Closure</em> above forbids.
-            </li>
-            <li>
-              <strong>B<sub>max</sub> = 1/&#x03A9;<sub>m</sub> = 3.17</strong> (&#x03A9;<sub>m</sub> = the cosmic matter density as a
-              fraction of the critical density, &#x2248; 0.315). The per-galaxy boost ceiling
-              is set by a <em>cosmological</em> parameter. A galaxy&apos;s relevancy horizon does not contain
-              &#x03A9;<sub>m</sub>. (Flagged independently by a simulated-visitor graduate-physics persona the same day.)
-              Note this objection is stronger than the empirical one it accompanies, because it does not
-              depend on the value: the most dark-matter-dominated SPARC disc sits at B = 13.7 (a sample maximum, not a bound;
-              the 3&sigma; bound from rotation curves is B<sub>max</sub> &asymp; 7.5, &asymp; 5.7 after a trials correction, and dwarf
-              spheroidals push it to &asymp; 11 (Wolf et al. 2010 mass estimator); see the <Link href="/tier-1-existing#TEST-10" style={{ color: 'var(--color-accent-blue)' }}>TEST-10 card</Link>),
-              but even a cosmic ratio that <em>did</em> supply the needed boost would still be an import.
-            </li>
-          </ul>
-          <p style={{ margin: '0 0 0.6rem' }}>
-            <strong>The mechanical consequence.</strong> In the small-x regime SPARC actually samples
-            (median x &#x2248; 7&times;10<sup>&minus;5</sup>), C &#x2248; &#x03B3;&thinsp;x = &#x03B3;&#x03C1;/(A&thinsp;V<sub>flat</sub><sup>n</sup>)
-            &mdash; &#x03B3; and A enter only as the ratio &#x03B3;/A. That is <em>one</em> free number per galaxy,
-            not two, which is what the Fisher correlation &#x03C1;(ln&#x03B3;, lnA) = +1.000000 on{' '}
-            <Link href="/for-researchers" style={{ color: 'var(--color-accent-blue)' }}>For Researchers</Link>{' '}
-            is reporting. The unidentifiability artifact and this locality violation are the same defect seen
-            from two directions: the model is fit per-galaxy against a global label, so the local parameters
-            never get separately measured.
-          </p>
-          <p style={{ margin: 0 }}>
-            <strong>The shape of the whole problem.</strong> The galaxy sector needs one non-local variable it
-            does not have (g<sub>bar</sub>, the enclosed-mass acceleration the RAR is organized by &mdash; that
-            is the local-density no-go), and it silently uses two non-local variables it should not have
-            (V<sub>flat</sub>, &#x03A9;<sub>m</sub>). It is <em>non-local by construction in the sector where it
-            claims locality</em>, and non-local in the wrong variables. This is registered here rather than
-            hidden because it is cheap, structural, and cuts against the framework.
-          </p>
-          <p style={{ margin: '0.6rem 0 0', fontSize: '0.88rem' }}>
-            <strong>A fourth, quantitative instance &mdash; and a correction to the 2026-09-07 framing (explorer
-            2026-09-07, added 2026-09-08).</strong> For a globular cluster, ρ<sub>crit</sub> = A·V² has no obvious V:
-            read with the host galaxy&apos;s 220 km/s the knee sits at ~1 pc (the whole cluster saturated at the
-            floor); read with the cluster&apos;s own dispersion it sits at ~2.5 half-mass radii; the measured
-            velocity-blind knee puts it at 6–8. That is a factor 10⁴ in ρ<sub>crit</sub> and the whole verdict, decided
-            by which non-local label you import. On 2026-09-07 the research notes behind this page called the cluster prediction
-            &ldquo;unformulable.&rdquo; It is not &mdash; it is formulable under every placement, and{' '}
-            <strong>under-determined</strong>, which is worse in a specific way: the internal-locality violation does
-            not make the prediction undefined, it makes it depend on a choice the framework never states. The
-            executed result is on the{' '}
-            <Link href="/honest-assessment#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>.
-          </p>
-        </div>
-
         <h2>MRH and Presence</h2>
         <p>
           Presence (&#x03C1;) &mdash; the compatible structural elements that drive coherence &mdash; is
@@ -265,14 +185,90 @@ export default function MRH() {
         <h2>What&apos;s Untested</h2>
         <p style={{ color: 'var(--color-text-secondary)' }}>
           The MRH as a replacement for &ldquo;wave function collapse&rdquo; is the central untested
-          prediction. Six experiment classes were sketched (Sessions #368-370; none carries a predicted rate, so none is a runnable protocol) but none
+          idea; it is not a prediction until it has a rate. Six experiment classes were sketched (Sessions #368-370; none carries a predicted rate, so none is a runnable protocol) but none
           have been run. The framework asserts decoherence at the MRH boundary but supplies no rate, basis or
-          environment model, so there is nothing yet to measure (sentence replaced 2026-10-27; it read &ldquo;predicts specific
-          decoherence patterns &hellip; that should be measurable&rdquo;, which a researcher persona read against this page&apos;s
-          own zero count). The one concrete direction, intrinsic decoherence &prop; Dk&sup2; (door #3), is a direction, not a
+          environment model, so there is nothing yet to measure. The one concrete direction, intrinsic decoherence &prop; Dk&sup2; (door #3), is a direction, not a
           registered bet, and its natural rate is already excluded by nuclear stability; see{' '}
           <Link href="/for-researchers#distinct-content" style={{ color: 'var(--color-accent-blue)' }}>the register</Link>.
         </p>
+
+        <div style={{
+          background: 'rgba(239,68,68,0.07)',
+          border: '1px solid rgba(239,68,68,0.35)',
+          borderRadius: '0.375rem',
+          padding: '1rem 1.15rem',
+          margin: '1.5rem 0',
+          fontSize: '0.9rem',
+          color: 'var(--color-text-secondary)',
+        }}>
+          <h3 style={{ margin: '0 0 0.6rem', color: '#ef4444', fontSize: '1.05rem' }}>
+            Does the framework respect its own horizon? Not in the galaxy sector.
+          </h3>
+          <p style={{ margin: '0 0 0.6rem' }}>
+            This is a{' '}
+            <strong>data-free</strong> self-consistency failure: it needs no SPARC (Spitzer Photometry &amp; Accurate Rotation Curves, 175 disc galaxies) fit, no BTFR
+            (baryonic Tully&ndash;Fisher relation: baryonic mass vs. rotation speed) slope and no &Delta;BIC (Bayesian
+            Information Criterion difference), and it would stand even if every empirical test on the{' '}
+            <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1</Link>{' '}
+            ledger had passed.
+          </p>
+          <p style={{ margin: '0 0 0.6rem' }}>
+            The galaxy sector advertises C as a function of <em>local</em> density &mdash; that is the whole
+            reason it is claimed to be MRH-respecting, and the reason the{' '}
+            <Link href="/for-researchers#locality-no-go" style={{ color: 'var(--color-accent-blue)' }}>local-density no-go</Link>{' '}
+            bites. But look at what the mechanism actually evaluates. Two of its three inputs are imported
+            from outside any local neighborhood:
+          </p>
+          <ul style={{ paddingLeft: '1.2rem', margin: '0 0 0.6rem', display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
+            <li>
+              <strong>&#x03C1;<sub>crit</sub> = A&middot;V<sub>flat</sub><sup>n</sup></strong> (the archive writes 0.028&middot;V<sub>flat</sub><sup>0.5</sup>; the 0.029&middot;V<sub>flat</sub>&sup2; some pages use is a units slip; the argument here holds for any power). V<sub>flat</sub> is the
+              asymptotic rotation speed &mdash; defined in the r &rarr; &infin; limit, and by the BTFR fixed by
+              the galaxy&apos;s <em>total</em> baryonic mass. So C at radius r is not C(&#x03C1;(r)); it is
+              C(&#x03C1;(r), M<sub>total</sub>). A threshold on a local field has been keyed to a global label,
+              which is exactly what <em>Predictive Closure</em> above forbids.
+            </li>
+            <li>
+              <strong>B<sub>max</sub> = 1/&#x03A9;<sub>m</sub> = 3.17</strong> (&#x03A9;<sub>m</sub> = the cosmic matter density as a
+              fraction of the critical density, &#x2248; 0.315). The per-galaxy boost ceiling
+              is set by a <em>cosmological</em> parameter. A galaxy&apos;s relevancy horizon does not contain
+              &#x03A9;<sub>m</sub>.
+              Note this objection is stronger than the empirical one it accompanies, because it does not
+              depend on the value: the most dark-matter-dominated SPARC disc sits at B = 13.7 (a sample maximum, not a bound;
+              the 3&sigma; bound from rotation curves is B<sub>max</sub> &asymp; 7.5, &asymp; 5.7 after a trials correction, and dwarf
+              spheroidals push it to &asymp; 11 (Wolf et al. 2010 mass estimator); see the <Link href="/tier-1-existing#TEST-10" style={{ color: 'var(--color-accent-blue)' }}>TEST-10 card</Link>),
+              but even a cosmic ratio that <em>did</em> supply the needed boost would still be an import.
+            </li>
+          </ul>
+          <p style={{ margin: '0 0 0.6rem' }}>
+            <strong>The mechanical consequence.</strong> In the small-x regime SPARC actually samples
+            (median x &#x2248; 7&times;10<sup>&minus;5</sup>), C &#x2248; &#x03B3;&thinsp;x = &#x03B3;&#x03C1;/(A&thinsp;V<sub>flat</sub><sup>n</sup>)
+            &mdash; &#x03B3; and A enter only as the ratio &#x03B3;/A. That is <em>one</em> free number per galaxy,
+            not two, which is what the Fisher correlation &#x03C1;(ln&#x03B3;, lnA) = +1.000000 on{' '}
+            <Link href="/for-researchers" style={{ color: 'var(--color-accent-blue)' }}>For Researchers</Link>{' '}
+            is reporting. The unidentifiability artifact and this locality violation are the same defect seen
+            from two directions: the model is fit per-galaxy against a global label, so the local parameters
+            never get separately measured.
+          </p>
+          <p style={{ margin: 0 }}>
+            <strong>The shape of the whole problem.</strong> The galaxy sector needs one non-local variable it
+            does not have (g<sub>bar</sub>, the enclosed-mass acceleration the RAR is organized by &mdash; that
+            is the local-density no-go), and it silently uses two non-local variables it should not have
+            (V<sub>flat</sub>, &#x03A9;<sub>m</sub>). It is <em>non-local by construction in the sector where it
+            claims locality</em>, and non-local in the wrong variables. This is registered here rather than
+            hidden because it is cheap, structural, and cuts against the framework.
+          </p>
+          <p style={{ margin: '0.6rem 0 0', fontSize: '0.88rem' }}>
+            <strong>A worked instance.</strong> For a globular cluster, ρ<sub>crit</sub> = A·V² has no obvious V:
+            read with the host galaxy&apos;s 220 km/s the knee sits at ~1 pc (the whole cluster saturated at the
+            floor); read with the cluster&apos;s own dispersion it sits at ~2.5 half-mass radii; the measured
+            velocity-blind knee puts it at 6–8. That is a factor 10⁴ in ρ<sub>crit</sub> and the whole verdict, decided
+            by which non-local label you import. The cluster prediction can be written down under every placement, and it is{' '}
+            <strong>under-determined</strong>: the internal-locality violation does
+            not make the prediction undefined, it makes it depend on a choice the framework never states. The
+            executed result is on the{' '}
+            <Link href="/honest-assessment#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>.
+          </p>
+        </div>
 
         <div style={{ marginTop: '2rem', display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
           <Link href="/measurement-without-observers" className="btn-primary">

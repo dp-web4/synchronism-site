@@ -51,7 +51,7 @@ export default function GammaBoundary() {
           <strong style={{ color: '#ef4444' }}>Key failures (non-density-monotonic properties):</strong>
           <ul style={{ marginTop: '0.4rem', marginBottom: 0, paddingLeft: '1.2rem' }}>
             <li><strong>Melting point predictions: 53% average error</strong> — melting points are bond-symmetry dominated, not density-monotonic across the periodic table.</li>
-            <li><strong>Superconductor T<sub>c</sub>: 6.5&times; wrong</strong> — T<sub>c</sub> depends on electron-phonon coupling strength, which does not scale with density in the way C(&#x03C1;) assumes.</li>
+            <li><strong>Superconductor T<sub>c</sub>: 6.5&times; wrong</strong> — a BCS-type formula with an extra factor, applied to a cuprate (YBCO). It contains no C or &#x03C1;, so it does not test C(&#x03C1;).</li>
           </ul>
           <p style={{ marginTop: '0.5rem', marginBottom: 0 }}>
             Pattern: the framework &ldquo;works&rdquo; where targets are density-monotonic by construction (sound velocity, electronegativity, atomic volume)

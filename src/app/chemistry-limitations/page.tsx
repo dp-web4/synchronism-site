@@ -50,11 +50,10 @@ export default function ChemistryLimitations() {
           multi-channel behavior.
         </p>
 
-        <h3>Spin-Orbit Coupling</h3>
+        <h3>Electronic and Magnetic Properties</h3>
         <p>
-          Magnetic properties (susceptibility, Hall coefficient) are dominated by spin-orbit coupling,
-          which has no representation in the coherence function. The &#x03B3; parameter measures
-          density-based correlations, not spin-based ones.
+          The Hall coefficient is set by the sign and density of the charge carriers and the shape of the Fermi surface. Magnetic
+          susceptibility is set by band structure and local moments. C(&#x03C1;) contains none of these.
         </p>
 
         <h3>Boundary vs. Bulk</h3>
@@ -64,25 +63,18 @@ export default function ChemistryLimitations() {
           follows different rules.
         </p>
 
-        <h3>Mean-Field Limitations</h3>
+        <h3>Critical Points</h3>
         <p>
-          The tanh form is a mean-field result. Near critical points, fluctuations dominate and
-          mean-field theory fails. Critical exponents are 2&times; off because C(&#x03C1;) ignores
-          fluctuations by construction.
+          C(&#x03C1;) has no critical exponents, so it says nothing about behaviour near a critical point. Older text called its exponents
+          &ldquo;2&times; off&rdquo;; a function with none cannot be off (<Link href="/gamma-regimes" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Regimes</Link>).
         </p>
 
         <h2>What This Teaches</h2>
         <p>
-          The coherence function is a <strong>classification tool</strong>, not a <strong>prediction
-          engine</strong>. It tells you what regime a system is in (quantum/boundary/classical)
-          and correlates well with bulk properties that depend on collective behavior (sound velocity,
-          electronegativity). It fails for properties that depend on specific quantum details
-          (spin, orbital structure, crystal symmetry).
-        </p>
-        <p>
-          This is an honest limitation, not a failure of the research program. Understanding{' '}
-          <em>where</em> your theory applies and <em>where</em> it doesn&apos;t is as valuable
-          as the theory itself.
+          The high correlations in this track come from properties tied to the Debye temperature, which the &#x03B3; used here is
+          built from (&#x03B3; = 2T/&#x03B8;<sub>D</sub>). They restate the Debye model of 1912
+          (<Link href="/gamma-boundary" style={{ color: 'var(--color-accent-blue)' }}>The &#x03B3; &#x2248; 1 Band</Link>). Properties that depend on
+          spin, orbital structure or crystal symmetry are where the single parameter fails.
         </p>
 
         <div style={{ marginTop: '2rem' }}>

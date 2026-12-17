@@ -56,7 +56,7 @@ export default function KeyClaims() {
           <span style={{ fontSize: '0.85rem' }}>
             The rest of this page is written for readers with some physics. If the three sentences are enough, go on with the{' '}
             <Link href="/why-synchronism" style={{ color: 'var(--color-accent-blue)' }}>Beginner Path</Link> or read{' '}
-            <Link href="/honest-assessment#plain-summary" style={{ color: 'var(--color-accent-blue)' }}>what a non-physicist should take away</Link>.
+            <Link href="/honest-assessment#if-you-read-nothing-else" style={{ color: 'var(--color-accent-blue)' }}>the five-point summary</Link>.
           </span>
         </div>
 
@@ -172,22 +172,20 @@ export default function KeyClaims() {
             <div className="card" style={{ padding: '0.75rem 1rem', margin: 0, borderLeft: '2px solid #f59e0b' }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', flexWrap: 'wrap', gap: '0.5rem' }}>
                 <strong style={{ fontSize: '0.9rem' }}>Shared-environment decoherence protection</strong>
-                <span style={{ fontSize: '0.7rem', padding: '0.1rem 0.4rem', borderRadius: '1rem', background: 'rgba(148, 163, 184, 0.15)', color: '#94a3b8' }}>Reparametrization — Post-hoc Fit to PRL 2024</span>
+                <span style={{ fontSize: '0.7rem', padding: '0.1rem 0.4rem', borderRadius: '1rem', background: 'rgba(148, 163, 184, 0.15)', color: '#94a3b8' }}>Reparametrization — textbook correlated dephasing</span>
               </div>
               <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', margin: '0.25rem 0 0' }}>
-                &#x0393; = &#x03BA;&sup2;(1 &minus; c). Entangled pairs in the same noise bath decohere slower.
-                PRL (Physical Review Letters) 2024 (Salhov et al.): 10&times; T&#x2082; improvement at c &asymp; 0.90.
+                &#x0393; = &#x03BA;&sup2;(1 &minus; c). Two qubits in the same noise bath decohere more slowly, in the states |01&#x27E9; &plusmn; |10&#x27E9; only
+                (|00&#x27E9; &plusmn; |11&#x27E9; go as 1 + c, faster).
                 <strong>Audit verdict (Session #581, 2026-02-08):</strong> &#x0393; = &#x03BA;&sup2;(1 &minus; c) is the
                 special case (&#x03BA;<sub>A</sub> = &#x03BA;<sub>B</sub> = &#x03BA;) of the textbook
                 correlated-differential-dephasing variance &#x0393; = (&#x03BA;<sub>A</sub>&sup2; + &#x03BA;<sub>B</sub>&sup2;
                 &minus; 2c&#x03BA;<sub>A</sub>&#x03BA;<sub>B</sub>)/2 (Palma&ndash;Suominen&ndash;Ekert 1996,
-                DFS literature 1998&ndash;2000). The &ldquo;10&times; T&#x2082;&rdquo; match is mechanical
-                single-parameter inversion: c = 1 &minus; 1/R for any reported improvement factor R.
+                DFS literature 1998&ndash;2000). <strong>No experiment supports it here.</strong> The paper once cited (Salhov et al., PRL 2024) is
+                about one spin with two correlated control errors, not an entangled pair, and reports c &asymp; 1; the quoted &ldquo;c &asymp; 0.90&rdquo;
+                was solved for, from c = 1 &minus; 1/R with R = 10.
                 Here &#x03BA; is a <em>noise coupling rate</em> [units 1/&radic;time], a different quantity from
                 the regime parameter &#x03B3; = 2/&radic;N<sub>corr</sub> used everywhere else on this site.
-                {' '}<strong>Citation discipline (2026-07-17):</strong> the PRL result is
-                <em> consistent with, not predicted by</em> this framework — no advance prediction about
-                that experiment was ever registered; the external citation lends no support to the reframe.
               </p>
               
             </div>
@@ -372,8 +370,8 @@ export default function KeyClaims() {
             something.
           </p>
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginBottom: '1rem' }}>
-            Note: &ldquo;coherence&rdquo; here means density-driven collective ordering (0=sparse/independent,
-            1=dense/collective) &mdash; <em>not</em> quantum phase coherence or neural phase synchrony.
+            Note: C is a crowding score (0 = sparse, 1 = dense). It was proposed as a measure of parts acting together and does not measure that;
+            nor is it quantum phase coherence or neural phase synchrony.
             BEC/BCS, which are maximally phase-coherent, sit at <em>low</em> C.
             See <a href="/glossary#Coherence" style={{ color: 'var(--color-accent-blue)' }}>Glossary</a>.
           </p>
@@ -466,7 +464,7 @@ export default function KeyClaims() {
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
             An earlier version of this page proposed &ldquo;EEG phase coherence during anesthesia&rdquo;
             as the kill criterion. That test measures the <em>wrong observable</em>: the framework&apos;s C is
-            density-driven collective ordering, explicitly not phase coherence (BCS, maximally
+            a crowding score, explicitly not phase coherence (BCS, maximally
             phase-coherent, sits at C&nbsp;&#x2248;&nbsp;0) &mdash; so EEG phase synchrony can neither kill nor
             confirm this claim. Deeper: as the{' '}
             <Link href="/consciousness-demo" style={{ color: 'var(--color-accent-blue)' }}>threshold demo</Link>{' '}
@@ -602,8 +600,7 @@ export default function KeyClaims() {
             gradient at the transition from dense/collective to sparse/independent behavior, not missing matter. On test,
             the density-keyed version failed on SPARC, and the version that fits is MOND&apos;s simple &mu; in different notation. Why matching MOND still counts as <em>Failed</em>: fitting the same curves as an existing theory with a renamed formula adds nothing new. A match would only be news if the equation also predicted something MOND does not and that prediction held. It made three such predictions (a cap on how much gravity can be boosted, an effect of a galaxy&apos;s surroundings, and a density knee that grows with rotation speed), and each failed when tested. (The surroundings test that ran is the SPARC environment run, TEST-08; the registered Tully&ndash;Fisher environment test, TEST-03, never ran as registered.)
             <span style={{ color: 'var(--color-text-muted)', fontSize: '0.85em', display: 'block', marginTop: '0.25rem' }}>
-              Note: &ldquo;coherence&rdquo; here means density-driven collective ordering (0=sparse/independent,
-              1=dense/collective) &mdash; not quantum phase coherence. BEC/BCS, which are maximally quantum-coherent,
+              Note: C is a crowding score (0 = sparse, 1 = dense), proposed as a measure of parts acting together; it does not measure that, or quantum phase coherence. BEC/BCS, which are maximally quantum-coherent,
               sit at <em>low</em> C. See <a href="/glossary#Coherence" style={{ color: 'var(--color-accent-blue)' }}>Glossary</a>.
             </span>
           </p>

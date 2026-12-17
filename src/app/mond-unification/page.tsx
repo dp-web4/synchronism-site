@@ -22,8 +22,8 @@ export default function MondUnification() {
         a&#x2080; = cH&#x2080;/2&pi; appears only in the prose; nothing in the operator connects it to MOND&apos;s deep limit g = &radic;(g<sub>N</sub>a&#x2080;) or
         to V&#x2074; &prop; M. A coefficient keyed on &rho; acts as a position-dependent G. MOND phenomenology needs |&nabla;&Phi;|/a&#x2080; inside the
         coefficient, as in AQUAL and QUMOND. That is the acceleration-keyed branch the site&apos;s galaxy fits actually use. The density-keyed
-        version is excluded separately: a knee that tracks a&#x2080; would have to scale as V<sup>&minus;2</sup>, the framework asserts V<sup>+2</sup>, and
-        SPARC shows no velocity exponent (V<sup>+2</sup> excluded at ~11&sigma;, one point per galaxy, N = 129, galaxy bootstrap; see{' '}
+        version is excluded separately: a knee that tracks a&#x2080; would have to scale as V<sup>&minus;2</sup>, the archive&apos;s law is V<sup>+0.5</sup>, and
+        SPARC shows no velocity exponent (&minus;0.16 &plusmn; 0.19, so V<sup>+0.5</sup> is 3.5&sigma; off; one point per galaxy, N = 129, galaxy bootstrap; see{' '}
         <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>). It also loses to the
         acceleration-keyed form on SPARC by &Delta;BIC +2843 with &gamma; and the knee free in both laws (<Link href="/galaxy-rotation#dbic2843-spec" style={{ color: 'var(--color-accent-blue)' }}>comparator, sample and script</Link>; read algebraically, g = g<sub>bar</sub>/C; the field-equation
         class it belongs to, Refracted Gravity, is not excluded by that number, see{' '}
@@ -85,7 +85,7 @@ export default function MondUnification() {
           confidence level; read here as 1&#x03C3;, which puts n = 1 at 2.2&#x03C3; from the bins; if the bars are 95%, it is about 4.4&#x03C3;, and the &ldquo;survives&rdquo; reading below holds only under the 1&#x03C3; convention). Details below. This sentence read &ldquo;disfavored by 2&#x03C3;&ndash;6&#x03C3;&rdquo; for a month after{' '}
           <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>{' '}
           had already revised the verdict: the <em>level</em> deviation depends on the anchor (four published a&#x2080;(0)
-          values disagree by 69%; against the McGaugh+2016 anchor the site uses elsewhere, branch (A) is consistent at
+          values disagree by 50%; against the McGaugh+2016 anchor the site uses elsewhere, branch (A) is consistent at
           0.5&#x03C3;; revised 2026-10-12: the anchor does not enter the slope, the prediction&apos;s own statistic, below),
           and &#x039B;CDM+baryons simulations predict the same growth (Mayer et al. 2023, MNRAS 518, 257). Verdict:{' '}
           <strong>non-discriminating</strong>, not disfavored, and not counted. The coincidence has a second face the

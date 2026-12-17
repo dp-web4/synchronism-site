@@ -353,8 +353,8 @@ export default function ParameterDerivations() {
               only: fitting a&#x2080; &prop; E(z)<sup>n</sup> gives n = 0.0, with branch (A) at the ~2&sigma; edge of the
               galaxy-bootstrap 95% interval (&plusmn;1.0; the formal &plusmn;0.2 understates it). Deciding the row needs
               N &#8819; 170 galaxies and a measured method floor. Del Popolo &amp; Chan 2024 (arXiv:2405.01841) used the
-              same table, with a cruder estimator, and also saw no growth. So the three direct datasets now read three ways:
-              Ciocan rising, Del Popolo flat-to-falling, RC100 flat (explorer finding 2026-10-06). TFR zero points cannot constrain a&#x2080;(z) at all (Milgrom 2017 &sect;4): the
+              same table, with a cruder estimator, and also saw no growth. So the direct high-redshift datasets read three ways:
+              Ciocan rising, Del Popolo flat-to-falling, RC100 flat; below z = 0.09, MIGHTEE-HI/LADUMA 2026 is flat with errors too wide to decide. TFR zero points cannot constrain a&#x2080;(z) at all (Milgrom 2017 &sect;4): the
               modelled branch-(A) lever is &minus;0.125 dex at z &#8776; 0.9 and &minus;0.243 dex at z &#8776; 2.3,
               against a 0.25&ndash;0.35 dex spread between two surveys measuring the same relation at z &#8776; 0.9.{' '}
               This relation is written in H&#x2080; (today&apos;s expansion rate). <strong>Citations:</strong> arXiv:1703.06110 is not Milgrom proposing a&#x2080; ~ cH/2&#x03C0; &mdash; it is
@@ -381,7 +381,7 @@ export default function ParameterDerivations() {
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginTop: '0.5rem' }}>
               <strong>The <em>level</em> deviation depends on the anchor, and the sign flips
               with the anchor.</strong> Branch (A) is a <em>ratio</em> prediction &mdash; converting it to a
-              number at z~1 requires picking a₀(0), and four published values disagree by 69%. The anchor limits
+              number at z~1 requires picking a₀(0), and four published values disagree by 50%. The anchor limits
               this level table only; the prediction&apos;s own statistic is the
               slope (table after this one), and the anchor does not enter the slope. Ciocan&apos;s z~1 value is
               2.38 (+0.12/&minus;0.10), a 95% CI (1&#x03C3; &asymp; 0.06). <strong>Which z?</strong> The paper&apos;s 2.38 is one fit to the whole
@@ -402,20 +402,20 @@ export default function ParameterDerivations() {
                   <tr><td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>Ciocan&apos;s own fitted intercept</td><td style={{ padding: '0.25rem 0.75rem' }}>1.00 &plusmn; 0.02 (1&#x03C3;) = &plusmn; 0.04 (95%)</td><td style={{ padding: '0.25rem 0.75rem' }}>1.79</td><td style={{ padding: '0.25rem 0' }}>~9.4&#x03C3; low (z &asymp; 0.87: ~11.9&#x03C3;)</td></tr>
                   <tr><td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>framework&apos;s own, cH&#x2080;/2&#x03C0;</td><td style={{ padding: '0.25rem 0.75rem' }}>1.04 &plusmn; 0.008 (from H&#x2080; = 67.4 &plusmn; 0.5; without it the row would read ~10.2&#x03C3;)</td><td style={{ padding: '0.25rem 0.75rem' }}>1.86</td><td style={{ padding: '0.25rem 0' }}>~9.8&#x03C3; low (z &asymp; 0.87: ~12.5&#x03C3;)</td></tr>
                   <tr><td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>McGaugh+2016 SPARC (canonical)</td><td style={{ padding: '0.25rem 0.75rem' }}>1.20 &plusmn; 0.24 (&plusmn;0.02 random, &plusmn;0.24 systematic, in quadrature)</td><td style={{ padding: '0.25rem 0.75rem' }}>2.15</td><td style={{ padding: '0.25rem 0', color: '#38bdf8' }}>+0.5&#x03C3; &mdash; CONSISTENT (z &asymp; 0.87: +1.0&#x03C3;)</td></tr>
-                  <tr><td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>V&#x103;r&#x103;&#x15F;teanu+2025 MIGHTEE-HI</td><td style={{ padding: '0.25rem 0.75rem' }}>1.69 &plusmn; 0.13 (at z &asymp; 0.08)</td><td style={{ padding: '0.25rem 0.75rem' }}>2.91 (= 1.69 &times; E(1)/E(0.08))</td><td style={{ padding: '0.25rem 0', color: '#38bdf8' }}>&minus;2.3&#x03C3; &mdash; branch (A) HIGH (z &asymp; 0.87: &minus;1.4&#x03C3;)</td></tr>
+                  <tr><td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>V&#x103;r&#x103;&#x15F;teanu+2026 MIGHTEE-HI/LADUMA (130 galaxies)</td><td style={{ padding: '0.25rem 0.75rem' }}>1.50 &plusmn; 0.05 (0 &lt; z &lt; 0.09; taken at 0.05)</td><td style={{ padding: '0.25rem 0.75rem' }}>2.62 (= 1.50 &times; E(1)/E(0.05))</td><td style={{ padding: '0.25rem 0', color: '#38bdf8' }}>&minus;2.3&#x03C3; &mdash; branch (A) HIGH (z &asymp; 0.87: &minus;0.5&#x03C3;)</td></tr>
                 </tbody>
               </table>
             </div>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginTop: '0.5rem' }}>
               The McGaugh+2016 anchor, the value the site uses as canonical a&#x2080; elsewhere and one sentence
               away in Ciocan&apos;s own paper, reverses the verdict to consistent.
-              Signal (79% predicted growth to z~1) vs. systematic (69% spread among a&#x2080;(0)
-              determinations) is signal/systematic &#8776; 1.15 &mdash; this places the <em>level</em> comparison
+              Signal (79% predicted growth to z~1) vs. systematic (50% spread among a&#x2080;(0)
+              determinations at one interpolating function; the MIGHTEE value alone moves from 1.50 to 1.86 when the function&apos;s shape is fitted) is signal/systematic &#8776; 1 to 1.6 &mdash; this places the <em>level</em> comparison
               in the &ldquo;untestable with foreseeable data&rdquo; category, not &ldquo;disfavoured.&rdquo;{' '}
               <em>(Ciocan&apos;s errors are 95% CIs; the table uses 1&#x03C3; = 0.051 (low side) / 0.061 (high side), with the
               anchor&apos;s &plusmn;0.02 carried in the first row. The rows&apos; branch (A) column
               de-evolves each anchor from its own sample redshift before multiplying by E(1) = 1.79, which is why the
-              MIGHTEE-HI row reads 2.91, not 1.69 &times; 1.79 = 3.03. The signal/systematic sentence is a level statement; on the slope, below, the limit is
+              MIGHTEE-HI row reads 2.62, not 1.50 &times; 1.79 = 2.69. The signal/systematic sentence is a level statement; on the slope, below, the limit is
               the paper&apos;s own estimator spread, a methods question per-galaxy data would settle.)</em>
             </p>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginTop: '0.5rem' }}>
@@ -437,12 +437,18 @@ export default function ParameterDerivations() {
                   <tr><td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>Ciocan, MOND-track refit (App. E)</td><td style={{ padding: '0.25rem 0' }}>0.99</td></tr>
                   <tr><td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>Ciocan, per-galaxy regression (App. E)</td><td style={{ padding: '0.25rem 0' }}>1.04 &plusmn; 0.6</td></tr>
                   <tr><td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>RC100 (explorer 2026-10-06, post-hoc)</td><td style={{ padding: '0.25rem 0' }}>0.0 &plusmn; 0.5</td></tr>
+                  <tr><td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>MIGHTEE-HI/LADUMA 2026 alone, z &lt; 0.09 (their linear slope, a&#8321; = &minus;1.60 &plusmn; 2.33)</td><td style={{ padding: '0.25rem 0' }}>no constraint: n = 1 predicts +0.73 (1.0&#x03C3; away), n = 0 is 0.7&#x03C3; away</td></tr>
                   <tr><td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>Mayer+2023 &Lambda;CDM+baryons (factor &asymp;3 over z = 0&ndash;2)</td><td style={{ padding: '0.25rem 0' }}>0.99</td></tr>
                   <tr><td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>Branch (A), cH(z)/2&#x03C0;</td><td style={{ padding: '0.25rem 0' }}>1</td></tr>
                   <tr><td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>constant a&#x2080; (MOND; the &#x039B; face)</td><td style={{ padding: '0.25rem 0' }}>0</td></tr>
                 </tbody>
               </table>
             </div>
+            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginTop: '0.5rem' }}>
+              <strong>A warning about low-redshift anchors (V&#x103;r&#x103;&#x15F;teanu et al. 2026, arXiv:2608.03576v2, &sect;4.5).</strong> Their own galaxies show
+              no evolution. Add SPARC as the z = 0 anchor and the same fit prefers growth at 5.0&#x03C3;. The authors put that mostly down to the two samples
+              being selected differently, and they say the same of their 2025 hint of evolution, which this table used until 2026-12-17.
+            </p>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginTop: '0.5rem' }}>
               With the normalisation free, constant a&#x2080; (n = 0) is excluded by the bins at about 5&#x03C3; (bars pixel-read from Ciocan&apos;s Fig. 3, which prints no CI level, and read as 1&#x03C3;; about 10&#x03C3; if they are 95%). That is Ciocan&apos;s own headline, an <em>apparent</em> a&#x2080; rising with z. It is not an in-house test of MOND, and it shares the degeneracy with a redshift drift in stellar M/L, gas fraction or pressure-support correction. n = 1 lies between the
               paper&apos;s two estimators, which disagree with each other at 3&#x03C3; (the bins exclude n = 1 at

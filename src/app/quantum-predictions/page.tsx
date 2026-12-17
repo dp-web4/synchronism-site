@@ -12,14 +12,13 @@ export default function QuantumPredictions() {
       <Breadcrumbs currentPath="/quantum-predictions" />
       <PathNav currentPath="/quantum-predictions" />
       <h1>Quantum Predictions</h1>
-      <ValidationBadge status="untested" label="2 post-dictions; 6 protocols: 2 run (both astrophysics), 4 never run" />
+      <ValidationBadge status="untested" label="2 formulas restate known physics; 6 protocols: 2 run (both astrophysics), 4 never run" />
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         <p>
-          Synchronism&apos;s quantum claims are meaningless without testable predictions.
-          The quantum arc (Sessions #228-237) derived specific equations that have since been
-          checked against published experimental literature. Six additional protocols (Sessions #368-370)
-          await testing.
+          The quantum arc (Sessions #228-237) wrote down two formulas and compared them with published papers. Both are
+          standard physics in new notation, and neither paper tests this framework. Six further protocols (Sessions
+          #368-370) were proposed; two have been run.
         </p>
 
         <blockquote style={{
@@ -33,15 +32,11 @@ export default function QuantumPredictions() {
           Measured 2026-09-18, 2 of the 26 listed criteria are specific enough to do that.
         </blockquote>
 
-        <h2>Post-dictions: Consistent with Published Results</h2>
+        <h2>Two formulas compared with published papers</h2>
         <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '1rem' }}>
-          Two results from the quantum arc match published experimental literature. <strong>Important
-          caveat:</strong> these formulas were derived in January 2026 (Sessions #232-235). The confirming
-          experiments were published in 2024-2025. This is <strong>post-diction</strong> &mdash; consistency
-          with existing data, not a prior prediction. The formulas contain adjustable parameters
-          (&#x03B3;, c) that were not fixed before seeing the data. Additionally, standard open quantum
-          systems theory (Breuer &amp; Petruccione 2002) already accounts for correlated noise environments
-          &mdash; these results are consistent with existing physics, not unique to Synchronism.
+          The formulas date from January 2026 and the papers from 2024&ndash;2025, so nothing here was predicted in advance.
+          The adjustable numbers (&#x03BA;, c) were set after seeing the data. Standard open-quantum-systems theory
+          (Breuer &amp; Petruccione 2002) already covers correlated noise.
         </p>
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', marginBottom: '2rem' }}>
@@ -55,24 +50,25 @@ export default function QuantumPredictions() {
             </div>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', textAlign: 'center', marginBottom: '0.75rem' }}>
               Decoherence rate, where c = environmental noise correlation. Here &#x03BA; is a system&ndash;bath coupling
-              strength. The archive writes it &gamma;; it is <em>not</em> the framework&apos;s coherence exponent &gamma; used elsewhere on
-              this site, so this site writes &#x03BA; (renamed here 2026-12-01, as Key Claims did earlier).
+              strength, not the &gamma; used elsewhere on this site.
             </p>
             <p style={{ color: 'var(--color-text-secondary)', marginTop: '0.5rem' }}>
-              Entangled pairs in the same noise environment decohere slower than pairs in independent
-              environments. <strong>PRL 2024</strong> reported 10&times; T&#x2082; improvement with c &asymp; 0.90.
-              The formula predicts T&#x2082; improvement = 1/(1&minus;c) = 10&times;. Quantitative match.
-              <strong> arXiv 2405.14685</strong> independently confirmed shared-bath dephasing reduction.
+              For two qubits dephased by the same noise, this holds for the states |01&#x27E9; &plusmn; |10&#x27E9;, which respond to the
+              <em> difference</em> of the two noises. The other two Bell states, |00&#x27E9; &plusmn; |11&#x27E9;, respond to the sum and
+              go as &#x03BA;&sup2;(1 + c): shared noise makes them decohere <em>faster</em>, twice as fast at c = 1.
+            </p>
+            <p style={{ color: 'var(--color-text-secondary)' }}>
+              <strong>The papers cited for it do not test it.</strong> Salhov et al. (PRL 132, 223601, 2024; arXiv:2312.02267) measured one
+              nitrogen-vacancy spin, not an entangled pair. Their correlated noises are the amplitude errors of two control fields, and they
+              report c &asymp; 1. The &ldquo;c &asymp; 0.90&rdquo; this site used to quote is not in the paper: it is the formula solved backwards
+              from the tenfold improvement (c = 1 &minus; 1/10). Hall et al. (arXiv:2405.14685) is a theory paper on two coupled quantum dots
+              sharing a phonon bath. It finds less dephasing at particular distances, and it has no measurement in it.
             </p>
             <p style={{ color: 'var(--color-accent-warm)', fontSize: '0.85rem' }}>
               <strong>Prior art:</strong> Correlated-noise protection of entanglement is well-established in
               open quantum systems theory (Viola, Knill &amp; Lloyd 1999; Breuer &amp; Petruccione 2002).
-              The 1/(1&minus;c) scaling is a natural consequence of correlated dephasing models.
-              The match confirms Synchronism is consistent with standard physics here, but does not demonstrate
-              novel predictive power. Collective dephasing and decoherence-free subspaces are the standard theory of
-              exactly this effect (Zanardi &amp; Rasetti 1997, PRL 79, 3306; Lidar, Chuang &amp; Whaley 1998, PRL 81,
-              2594), so this card is a reparametrization of that result, not a post-diction the framework earned.
-              (Badge read &ldquo;Post-diction&rdquo; until 2026-10-07; a researcher simulated-visitor persona supplied the prior art.)
+              Collective dephasing and decoherence-free subspaces are the standard theory of exactly this effect (Zanardi &amp;
+              Rasetti 1997, PRL 79, 3306; Lidar, Chuang &amp; Whaley 1998, PRL 81, 2594), so this card restates that result.
             </p>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
               <strong>Kill criterion:</strong> If T&#x2082; does not scale as 1/(1&minus;c) across controlled
@@ -83,7 +79,7 @@ export default function QuantumPredictions() {
           <div className="card" style={{ borderLeft: '3px solid #f59e0b' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', flexWrap: 'wrap', gap: '0.5rem' }}>
               <h3 style={{ color: '#f59e0b', margin: 0 }}>Bell Nonlocality Freezing &amp; Revival</h3>
-              <span style={{ fontSize: '0.75rem', padding: '0.15rem 0.5rem', borderRadius: '1rem', background: 'rgba(245, 158, 11, 0.15)', color: '#f59e0b' }}>Post-diction</span>
+              <span style={{ fontSize: '0.75rem', padding: '0.15rem 0.5rem', borderRadius: '1rem', background: 'rgba(245, 158, 11, 0.15)', color: '#f59e0b' }}>Reparametrization (standing-wave form taken from the literature)</span>
             </div>
             <div className="equation" style={{ margin: '0.75rem 0 0.25rem', fontSize: '0.95rem' }}>
               |S(t)| = S&#x2098;&#x2090;&#x2093; &times; e^(&minus;&#x0393;t), &emsp; c(d) = cos&sup2;(&pi;d/&lambda;&#x2080;)

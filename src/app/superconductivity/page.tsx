@@ -33,7 +33,8 @@ export default function Superconductivity() {
         <p>
           &#x03B7; (eta) was derived as a &ldquo;reachability factor&rdquo; measuring how efficiently
           pair-breaking disrupts superconductivity. It was calculated for cuprates and pnictides,
-          and a material design protocol was proposed.
+          and a material design protocol (minimise &#x03B7;) was proposed. That protocol is not usable: in this formula T<sub>c</sub> grows without
+          limit as &#x03B7; &rarr; 0, and it already overshoots YBCO by 6.5&times;. Reducing pair breaking is standard practice without it.
         </p>
         <p>
           <strong>Why does this page say nothing about C(ρ)?</strong> Because nothing connects them: this formula contains no C, ρ or N<sub>corr</sub>. The archive calls &#x03B7; an Abrikosov&ndash;Gor&apos;kov &ldquo;pair-breaking efficiency&rdquo;. That is a label, and it has not been checked here against Abrikosov&ndash;Gor&apos;kov theory, whose T<sub>c</sub> relation is a digamma equation in a pair-breaking parameter and which lowers T<sub>c</sub>. Taken at face value, &#x03B7; &lt; 1 in the formula above raises T<sub>c</sub>.
@@ -43,7 +44,7 @@ export default function Superconductivity() {
         <div className="card" style={{ marginBottom: '1.5rem', borderLeft: '3px solid var(--color-accent-warm)' }}>
           <h3 style={{ color: 'var(--color-accent-warm)' }}>Session #616 Audit Result</h3>
           <p style={{ color: 'var(--color-text-secondary)' }}>
-            The archive labels &#x03B7; as Abrikosov-Gor&apos;kov pair-breaking efficiency (1960); see the caveat below.
+            The archive labels &#x03B7; as Abrikosov-Gor&apos;kov pair-breaking efficiency (1960); the label was never checked (above).
             The T<sub>c</sub> formula predicts 607K for YBCO; actual T<sub>c</sub> is 93K (6.5&times; wrong).
             <span style={{ display: 'block', marginTop: '0.4rem', fontSize: '0.9em' }}>
               <strong>The inputs, so you can reproduce it:</strong> T<sub>c</sub> = &#x0394;/(1.76 k<sub>B</sub> &#x03B7;) with
@@ -60,19 +61,11 @@ export default function Superconductivity() {
           </p>
         </div>
 
-        <h2>The One Genuine Contribution</h2>
-        <p>
-          Framing pair-breaking efficiency as a <em>materials design optimization target</em> is
-          genuinely useful. Instead of searching for new superconductors by trial and error,
-          optimizing &#x03B7; directly gives a design principle. This is a legitimate contribution
-          even though the physics was already known.
-        </p>
-
         <h2>Lessons Learned</h2>
         <ul style={{ color: 'var(--color-text-secondary)' }}>
           <li>
-            <strong>Check the literature first.</strong> The 1960 Abrikosov-Gor&apos;kov result should
-            have been found before 6 sessions were spent deriving it.
+            <strong>Check the literature first.</strong> Six sessions went into &#x03B7; before anyone compared it with the 1960
+            Abrikosov-Gor&apos;kov theory.
           </li>
           <li>
             <strong>Reparametrization &#x2260; discovery.</strong> Writing known physics in a new

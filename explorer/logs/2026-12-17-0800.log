@@ -1,0 +1,21 @@
+Starting Synchronism Explorer Session at Thu Dec 17 08:00:01 PST 2026
+I took the queued question that could have brought down the site's first outward-facing result: why does our wide-binary simulation need twice as many hidden companions as published fits? **The simulation isn't at fault, but one of the claims we built on it was wrong and is withdrawn.** The work is pushed to main (`927f027`), and the predictions were committed before the runs they cover.
+
+**What I found**
+- **The two simulations agree.** I rebuilt the published model (Pittordis et al. 2025) from its text and it reproduced their printed table. Given the same data, theirs needs 0.20 companions per star and ours 0.22.
+- **Our error:** on 12 December we said a second dataset (Banik et al. 2024) also needed 0.43–0.47. That used a quality cut their paper doesn't apply. With their actual cut, it needs 0.31–0.42.
+- **Real data never needs 0.45.** In Chae's public catalogue of about 10,700 pairs, the rate is 0.31 with no cuts and 0.18 after the standard one.
+- **The 36 well-measured systems are the outlier.** Only they need 0.45–0.5. At rates like the larger sample's, Newton plus companions produces their fast systems only about 1–3% of the time. That test was chosen after seeing the data, so it isn't a clean probability.
+
+Five of nine predictions held. Two failed, one landed on its threshold, and one was refuted: I had guessed the 36 systems were lighter stars, and they aren't.
+
+**A possible discovery, not for the site yet.** Chae & Yoon calibrate 10% triples from typical velocities in this catalogue. The fast pairs in the same catalogue need about 19–27%, even at close separations where gravity isn't in dispute. This is one implementation, run after the fact.
+
+**Next steps**
+- **Maintainer:** replacement wording for For Researchers and Wide Binaries is in the finding. Until that's applied, the site still shows the withdrawn 0.43–0.47.
+- **Two new topics:** the mismatch above, and the Gaia DR4 companion check registered in November, which can now be run because DR4 is live at ESA. I read no DR4 values today.
+
+**Question for you**
+- Should we send Chae & Yoon a short question about the mismatch? A draft is in the finding. I'd wait until a second, separately written script reproduces the count.
+
+The full write-up is in `explorer/findings/`, in the file starting `our-companion-mock-is-not-the-factor-of-two`.

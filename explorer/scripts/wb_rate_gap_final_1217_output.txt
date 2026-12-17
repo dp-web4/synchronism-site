@@ -1,0 +1,17 @@
+
+=== ARM D. Banik+2024 tail P(v~>1.5 | v~<2.5) = 0.08, with RUWE<1.2 (12-12, not in their paper) and with the cut they state
+12-12 hosts              ours         RUWE<1.2 + IPD             F per star by r_sky bin [0.48 0.46 0.48] | predicted share of v~ 2.5-5: [0.033 0.065 0.094] (their data 10.2% overall, chance pairs included)
+12-12 hosts              ours         stated chi2 cut + IPD      F per star by r_sky bin [0.36 0.38 0.42] | predicted share of v~ 2.5-5: [0.057 0.086 0.109] (their data 10.2% overall, chance pairs included)
+12-12 hosts              ours         no astrometric cut + IPD   F per star by r_sky bin [0.3  0.33 0.36] | predicted share of v~ 2.5-5: [0.066 0.092 0.104] (their data 10.2% overall, chance pairs included)
+12-12 hosts              theirs q0.1  RUWE<1.2 + IPD             F per star by r_sky bin [0.43 0.41 0.46] | predicted share of v~ 2.5-5: [0.051 0.079 0.108] (their data 10.2% overall, chance pairs included)
+12-12 hosts              theirs q0.1  stated chi2 cut + IPD      F per star by r_sky bin [0.31 0.34 0.41] | predicted share of v~ 2.5-5: [0.068 0.097 0.122] (their data 10.2% overall, chance pairs included)
+12-12 hosts              theirs q0.1  no astrometric cut + IPD   F per star by r_sky bin [0.25 0.27 0.32] | predicted share of v~ 2.5-5: [0.068 0.093 0.111] (their data 10.2% overall, chance pairs included)
+PSS-like hosts, 250 pc   ours         RUWE<1.2 + IPD             F per star by r_sky bin [0.44 0.42 0.46] | predicted share of v~ 2.5-5: [0.046 0.072 0.101] (their data 10.2% overall, chance pairs included)
+PSS-like hosts, 250 pc   ours         stated chi2 cut + IPD      F per star by r_sky bin [0.35 0.36 0.4 ] | predicted share of v~ 2.5-5: [0.062 0.088 0.103] (their data 10.2% overall, chance pairs included)
+PSS-like hosts, 250 pc   ours         no astrometric cut + IPD   F per star by r_sky bin [0.31 0.32 0.36] | predicted share of v~ 2.5-5: [0.07 0.09 0.1 ] (their data 10.2% overall, chance pairs included)
+PSS-like hosts, 250 pc   theirs q0.1  RUWE<1.2 + IPD             F per star by r_sky bin [0.39 0.38 0.42] | predicted share of v~ 2.5-5: [0.05  0.077 0.103] (their data 10.2% overall, chance pairs included)
+PSS-like hosts, 250 pc   theirs q0.1  stated chi2 cut + IPD      F per star by r_sky bin [0.31 0.33 0.38] | predicted share of v~ 2.5-5: [0.063 0.088 0.109] (their data 10.2% overall, chance pairs included)
+PSS-like hosts, 250 pc   theirs q0.1  no astrometric cut + IPD   F per star by r_sky bin [0.26 0.28 0.31] | predicted share of v~ 2.5-5: [0.063 0.088 0.103] (their data 10.2% overall, chance pairs included)
+
+=== Arm B, our kernel, with p0 = chance a single star passes RUWE<1.2 in our noise model
+p0 = 0.955, F = 0.215 (0.220 with p0 = 1)

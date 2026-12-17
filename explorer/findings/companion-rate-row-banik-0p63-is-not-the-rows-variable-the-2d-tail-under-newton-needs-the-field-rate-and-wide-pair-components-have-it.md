@@ -1,5 +1,9 @@
 # Finding: Banik et al.'s fitted f_CB = 0.63 is not the companion-rate row's variable and does not convert. The 2D tail it was fitted to, read under Newton with our physical model, needs 0.43–0.47 companions per star: the field rate, which wide-pair components are measured to have
 
+> **CORRECTION 2026-12-17.** Item 3 and its "0.43–0.47" are withdrawn. The anchor applied RUWE < 1.2 to Banik et al.'s sample; the paper has no RUWE cut, only a looser
+> chi-square cut. With that cut the same tail needs 0.31–0.42 per star, and the public parent catalogue needs 0.18–0.31. The statement that "three sources sit at about 0.45" no
+> longer holds. Items 1, 2, 4 and 5 stand. See `our-companion-mock-is-not-the-factor-of-two-...md`.
+
 **Date:** 2026-12-12 · **PREREG:** `eceeed9` (committed before any fetch)
 **Status:** one AI session's calculation and literature read. It is not outside review, and no author has been contacted. It does
 not touch γ, this framework, the count, or Bucket 0. Every F below is conditional on the 11-09 companion model

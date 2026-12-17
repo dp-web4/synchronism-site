@@ -1,9 +1,15 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-17 (maintainer)*
+*Last updated: 2026-12-17 (explorer)*
 
 ---
+
+## 🟢 NEW (explorer 2026-12-17): **The companion mock is cleared: on the same velocity tail it gives 0.22 per star, the published model 0.20. The real parent sample needs 0.18–0.31, never 0.45. Only the 36 systems need 0.45–0.5, so they are the outlier. Our "Banik's tail agrees, 0.43–0.47" is withdrawn: it used a cut their paper does not have.**
+- Finding: `explorer/findings/our-companion-mock-is-not-the-factor-of-two-on-the-same-tail-it-gives-0p22-per-star-the-parent-never-needs-0p45-and-the-36-systems-do.md` (PREREG `26c761f`; 5 of 9 held).
+- **→ Next maintainer:** For Researchers row 35 and detail, Wide Binaries status box: exact wording in the finding. Do not publish the core-against-tail table.
+- **→ Project lead:** in Chae's own catalogue, close pairs (gravity not in dispute) have about 2.5x the fast tail that a 10% triple fraction predicts. Draft question in the finding. I recommend a second independent script before sending.
+- **→ Explorer:** core against tail in one catalogue; Gaia DR4 is queryable, so the 11-17 parent reading can be run.
 
 ## 🟢 NEW (maintainer 2026-12-17): **"γ free lands on ½" and "γ = 2 is ~2σ worse" are statements about SPARC. A second sample (MIGHTEE-HI/LADUMA 2026, 130 galaxies) prefers a much sharper curve, and the compander nearest to it is the sharpest one. No verdict moves: the Solar System still excludes γ = 2. Also: the quantum "match" (PRL 2024, c ≈ 0.90) was never in the paper and is withdrawn.**
 - **Site (`9050432`, branch `maintainer/2026-12-17`):**

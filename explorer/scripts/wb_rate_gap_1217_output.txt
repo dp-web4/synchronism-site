@@ -1,0 +1,28 @@
+
+=== ARM B. Same tail (0.185 x Table 2 at v~>1.5, per bin), different kernels. F per star, before cuts.
+theirs, q 0.02-1                   survival 0.415  F(all bins) 0.208  per bin [0.21 0.2  0.21 0.2  0.21 0.22]  -> systems with >=1 companion 0.37
+theirs, q 0.1-1                    survival 0.380  F(all bins) 0.196  per bin [0.2  0.19 0.19 0.19 0.2  0.21]  -> systems with >=1 companion 0.35
+ours, their sigma_AL, their cuts   survival 0.359  F(all bins) 0.244  per bin [0.24 0.24 0.24 0.24 0.25 0.25]  -> systems with >=1 companion 0.43
+ours, our sigma_AL, their cuts     survival 0.394  F(all bins) 0.220  per bin [0.21 0.21 0.22 0.22 0.23 0.24]  -> systems with >=1 companion 0.39
+ours, our sigma_AL, 12-12 cuts     survival 0.458  F(all bins) 0.222  per bin [0.21 0.22 0.22 0.22 0.23 0.24]  -> systems with >=1 companion 0.40
+ours, a_med 20                     survival 0.394  F(all bins) 0.228  per bin [0.22 0.22 0.22 0.23 0.24 0.24]  -> systems with >=1 companion 0.40
+ours, a_med 80                     survival 0.396  F(all bins) 0.218  per bin [0.21 0.21 0.22 0.22 0.23 0.23]  -> systems with >=1 companion 0.39
+ours, q MD17                       survival 0.428  F(all bins) 0.211  per bin [0.2  0.21 0.21 0.21 0.22 0.22]  -> systems with >=1 companion 0.38
+
+=== ARM D. Banik+2024 tail P(v~>1.5 | v~<2.5) = 0.08, with RUWE<1.2 (12-12, not in their paper) and with the cut they state
+12-12 hosts              ours         RUWE<1.2 + IPD             F per star by r_sky bin [0.48 0.46 0.49] | predicted share of v~ 2.5-5: [0.032 0.063 0.098] (their data 10.2% overall, chance pairs included)
+12-12 hosts              ours         stated chi2 cut + IPD      F per star by r_sky bin [0.35 0.36 0.42] | predicted share of v~ 2.5-5: [0.056 0.085 0.109] (their data 10.2% overall, chance pairs included)
+12-12 hosts              ours         no astrometric cut + IPD   F per star by r_sky bin [0.3  0.32 0.37] | predicted share of v~ 2.5-5: [0.067 0.089 0.11 ] (their data 10.2% overall, chance pairs included)
+12-12 hosts              theirs q0.1  RUWE<1.2 + IPD             F per star by r_sky bin [0.43 0.42 0.47] | predicted share of v~ 2.5-5: [0.052 0.081 0.113] (their data 10.2% overall, chance pairs included)
+12-12 hosts              theirs q0.1  stated chi2 cut + IPD      F per star by r_sky bin [0.31 0.33 0.4 ] | predicted share of v~ 2.5-5: [0.071 0.098 0.12 ] (their data 10.2% overall, chance pairs included)
+12-12 hosts              theirs q0.1  no astrometric cut + IPD   F per star by r_sky bin [0.25 0.27 0.32] | predicted share of v~ 2.5-5: [0.069 0.091 0.109] (their data 10.2% overall, chance pairs included)
+PSS-like hosts, 250 pc   ours         RUWE<1.2 + IPD             F per star by r_sky bin [0.43 0.42 0.44] | predicted share of v~ 2.5-5: [0.044 0.073 0.096] (their data 10.2% overall, chance pairs included)
+PSS-like hosts, 250 pc   ours         stated chi2 cut + IPD      F per star by r_sky bin [0.34 0.36 0.4 ] | predicted share of v~ 2.5-5: [0.061 0.086 0.102] (their data 10.2% overall, chance pairs included)
+PSS-like hosts, 250 pc   ours         no astrometric cut + IPD   F per star by r_sky bin [0.31 0.32 0.35] | predicted share of v~ 2.5-5: [0.07  0.089 0.1  ] (their data 10.2% overall, chance pairs included)
+PSS-like hosts, 250 pc   theirs q0.1  RUWE<1.2 + IPD             F per star by r_sky bin [0.39 0.38 0.42] | predicted share of v~ 2.5-5: [0.05  0.076 0.103] (their data 10.2% overall, chance pairs included)
+PSS-like hosts, 250 pc   theirs q0.1  stated chi2 cut + IPD      F per star by r_sky bin [0.31 0.33 0.37] | predicted share of v~ 2.5-5: [0.063 0.09  0.108] (their data 10.2% overall, chance pairs included)
+PSS-like hosts, 250 pc   theirs q0.1  no astrometric cut + IPD   F per star by r_sky bin [0.26 0.28 0.31] | predicted share of v~ 2.5-5: [0.062 0.087 0.105] (their data 10.2% overall, chance pairs included)
+
+real	1m15.720s
+user	1m15.641s
+sys	0m0.056s

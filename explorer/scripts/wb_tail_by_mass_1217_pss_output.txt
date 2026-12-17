@@ -1,0 +1,21 @@
+########## mass split, kernel pss
+no astrometric cut       M_tot 0.3-0.90  tail 277 of 3302  F 0.260 [0.245, 0.274]   published field rate at these masses 0.33
+no astrometric cut       M_tot 0.9-1.20  tail 216 of 3228  F 0.306 [0.287, 0.325]   published field rate at these masses 0.41
+no astrometric cut       M_tot 1.2-1.56  tail 145 of 3308  F 0.330 [0.304, 0.355]   published field rate at these masses 0.47
+Banik chi2 cut + IPD     M_tot 0.3-0.90  tail 181 of 3059  F 0.236 [0.220, 0.251]   published field rate at these masses 0.33
+Banik chi2 cut + IPD     M_tot 0.9-1.20  tail 121 of 2944  F 0.254 [0.233, 0.273]   published field rate at these masses 0.41
+Banik chi2 cut + IPD     M_tot 1.2-1.56  tail  97 of 2980  F 0.330 [0.301, 0.358]   published field rate at these masses 0.47
+RUWE<1.2 + IPD           M_tot 0.3-0.90  tail  70 of 2447  F 0.158 [0.141, 0.175]   published field rate at these masses 0.33
+RUWE<1.2 + IPD           M_tot 0.9-1.20  tail  41 of 2321  F 0.159 [0.136, 0.181]   published field rate at these masses 0.41
+RUWE<1.2 + IPD           M_tot 1.2-1.56  tail  40 of 2289  F 0.265 [0.230, 0.299]   published field rate at these masses 0.47
+
+chance pairs: tail ratio by R_chance limit (no cut; RUWE<1.2+IPD)
+  R<0.01: 0.0649 (639)   0.0214 (151)
+  R<0.001: 0.0629 (593)   0.0210 (143)
+  R<0.0001: 0.0572 (396)   0.0186 (95)
+
+what removes the tail in data and in the model (ratio of T after to T before), model at F=0.3
+  no astrometric cut     -> RUWE<1.2                     data x0.38 (+-0.02)   model x0.64
+  RUWE<1.2               -> RUWE<1.2 + IPD               data x0.87 (+-0.03)   model x0.90
+  RUWE<1.2 + IPD         -> + lobster | model = band     data x0.71 (+-0.07)   model x0.83
+  no astrometric cut     -> RUWE<1.2 + IPD               data x0.33 (+-0.02)   model x0.58

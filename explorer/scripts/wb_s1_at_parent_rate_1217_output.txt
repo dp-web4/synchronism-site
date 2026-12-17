@@ -1,0 +1,11 @@
+real: max eta 1.67; n(eta>1.26) 3; n(eta>1) 6; n(eta>0.8) 11
+q=flat     gamma 1.0 F 0.18 med f 0.036 | max eta med 1.43 [16-84 0.95, 5.55] P(>=real)=0.433 P(<=real)=0.567 | n(>1.26) mean 0.82 P(>=3)=0.043 P(<=3)=0.992 | n(>1) mean 1.42 P(>=real)=0.001 | n(>.8) mean 4.7 P(>=real)=0.005
+q=flat     gamma 1.0 F 0.26 med f 0.057 | max eta med 1.98 [16-84 1.04, 17.17] P(>=real)=0.569 P(<=real)=0.431 | n(>1.26) mean 1.23 P(>=3)=0.126 P(<=3)=0.966 | n(>1) mean 1.90 P(>=real)=0.010 | n(>.8) mean 5.2 P(>=real)=0.013
+q=flat     gamma 1.0 F 0.33 med f 0.078 | max eta med 2.62 [16-84 1.18, 24.46] P(>=real)=0.702 P(<=real)=0.298 | n(>1.26) mean 1.62 P(>=3)=0.212 P(<=3)=0.921 | n(>1) mean 2.38 P(>=real)=0.028 | n(>.8) mean 5.7 P(>=real)=0.020
+q=flat     gamma 1.0 F 0.43 med f 0.114 | max eta med 3.70 [16-84 1.58, 39.88] P(>=real)=0.818 P(<=real)=0.182 | n(>1.26) mean 2.30 P(>=3)=0.407 P(<=3)=0.810 | n(>1) mean 3.22 P(>=real)=0.094 | n(>.8) mean 6.5 P(>=real)=0.042
+q=flat     gamma 1.0 F 0.50 med f 0.146 | max eta med 4.98 [16-84 1.95, 51.59] P(>=real)=0.898 P(<=real)=0.102 | n(>1.26) mean 2.91 P(>=3)=0.567 P(<=3)=0.672 | n(>1) mean 3.91 P(>=real)=0.184 | n(>.8) mean 7.3 P(>=real)=0.101
+q=chae_msc gamma 1.0 F 0.18 med f 0.017 | max eta med 1.14 [16-84 0.92, 4.57] P(>=real)=0.323 P(<=real)=0.677 | n(>1.26) mean 0.54 P(>=3)=0.016 P(<=3)=0.998 | n(>1) mean 1.06 P(>=real)=0.001 | n(>.8) mean 4.3 P(>=real)=0.002
+q=chae_msc gamma 1.0 F 0.26 med f 0.028 | max eta med 1.41 [16-84 0.94, 13.62] P(>=real)=0.447 P(<=real)=0.553 | n(>1.26) mean 0.79 P(>=3)=0.042 P(<=3)=0.992 | n(>1) mean 1.32 P(>=real)=0.001 | n(>.8) mean 4.5 P(>=real)=0.004
+q=chae_msc gamma 1.0 F 0.33 med f 0.038 | max eta med 2.13 [16-84 0.99, 25.99] P(>=real)=0.587 P(<=real)=0.413 | n(>1.26) mean 1.13 P(>=3)=0.100 P(<=3)=0.974 | n(>1) mean 1.71 P(>=real)=0.007 | n(>.8) mean 4.9 P(>=real)=0.006
+q=chae_msc gamma 1.0 F 0.43 med f 0.058 | max eta med 3.28 [16-84 1.13, 39.50] P(>=real)=0.711 P(<=real)=0.289 | n(>1.26) mean 1.57 P(>=3)=0.206 P(<=3)=0.930 | n(>1) mean 2.22 P(>=real)=0.024 | n(>.8) mean 5.4 P(>=real)=0.014
+q=chae_msc gamma 1.0 F 0.50 med f 0.075 | max eta med 4.64 [16-84 1.45, 47.68] P(>=real)=0.803 P(<=real)=0.197 | n(>1.26) mean 1.98 P(>=3)=0.319 P(<=3)=0.865 | n(>1) mean 2.64 P(>=real)=0.043 | n(>.8) mean 5.8 P(>=real)=0.023

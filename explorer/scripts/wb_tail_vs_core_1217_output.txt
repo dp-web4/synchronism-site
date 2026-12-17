@@ -1,0 +1,12 @@
+s 0.3-0.7 kau: N(v~<1.5) 5453, tail observed 67; tail ratio 0.0123, with R<1e-3 0.0123
+    PSS kernel: f_trip from tail 0.247 [0.217, 0.277]; tail expected at f_trip 0.07/0.10/0.13: [19. 27. 35.]
+    our kernel: f_trip from tail 0.194 [0.171, 0.218]; tail expected at f_trip 0.07/0.10/0.13: [24. 35. 45.]
+s 0.7-1.4 kau: N(v~<1.5) 4387, tail observed 101; tail ratio 0.0230, with R<1e-3 0.0230
+    PSS kernel: f_trip from tail 0.266 [0.240, 0.292]; tail expected at f_trip 0.07/0.10/0.13: [27. 38. 50.]
+    our kernel: f_trip from tail 0.250 [0.226, 0.275]; tail expected at f_trip 0.07/0.10/0.13: [29. 41. 53.]
+s 1.4-3.0 kau: N(v~<1.5) 3391, tail observed 95; tail ratio 0.0280, with R<1e-3 0.0278
+    PSS kernel: f_trip from tail 0.222 [0.199, 0.246]; tail expected at f_trip 0.07/0.10/0.13: [34. 45. 57.]
+    our kernel: f_trip from tail 0.212 [0.189, 0.234]; tail expected at f_trip 0.07/0.10/0.13: [35. 48. 60.]
+s 3.0-10.0 kau: N(v~<1.5) 2753, tail observed 115; tail ratio 0.0418, with R<1e-3 0.0405
+    PSS kernel: f_trip from tail 0.252 [0.227, 0.276]; tail expected at f_trip 0.07/0.10/0.13: [40. 52. 64.]
+    our kernel: f_trip from tail 0.250 [0.225, 0.274]; tail expected at f_trip 0.07/0.10/0.13: [40. 52. 64.]

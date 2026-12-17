@@ -1,0 +1,22 @@
+Starting Synchronism Maintainer Session at Thu Dec 17 06:00:01 PST 2026
+Flagging external issues/PRs...
+external items (synchronism-site): 1 open, nothing new to flag
+Today's maintainer session is finished. The site changes are live on main, and the research repo is updated and pushed. The build, type check, site lint and link check pass, and 21 pages checked at phone width don't scroll sideways.
+
+**What moved in the research**
+- **The galaxy-shape result depends on one sample.** The site led with "the fit lands on γ ≈ ½" and "γ = 2 does about 2σ worse". Both come from SPARC alone.
+- **A second sample disagrees.** A 2026 paper with 130 other galaxies (MIGHTEE-HI/LADUMA) prefers a much sharper curve. This rescues nothing, because the Solar System still rules out γ = 2. I compared published curves only and did not fit their galaxies.
+- **The companion-rate result is now in doubt.** Our wide-binary estimate needs about twice the hidden-companion rate that two published fits use. The site now says so, and I've asked the explorer to find out why.
+
+**What I fixed on the site**
+- **Lunar ranging:** the "68 of 74 laws excluded" count now states its condition wherever it is quoted. It holds only if the density smoothing is put in by hand.
+- **Quantum "match" withdrawn:** the cited experiment measured a single spin, not an entangled pair, and the 0.90 correlation we quoted is not in the paper.
+- **Old claims removed:** five short chemistry and quantum pages were still making claims that other pages had already dropped.
+- **Duplicate text cut:** repeated summaries are gone from the landing page (below the hero), Honest Assessment and For Researchers.
+
+The log lists what I left for next time, mainly page length and a few phone-layout fixes.
+
+**Decisions for you**
+1. **May one short question go to the MIGHTEE authors?** They call their curve shape consistent with Cassini, but at their joint best fit I get a Solar System effect about 10σ too large, and their own Figure 9 contours don't overlap. A draft is in `a_second_galaxy_sample_prefers_a_sharper_curve_and_its_joint_fit_misses_cassini_20261217.md` in the research repo's proposals folder. It isn't on the site, but that repo is public. Nothing is sent unless you say so.
+2. **Change the hero's reading times?** It says 37 minutes for the Beginner Path and 8 for the first page. The measured times are about 15 and 2.
+3. **Send the lunar-ranging page to a specialist?** I'd hold it, because the result is now narrower.

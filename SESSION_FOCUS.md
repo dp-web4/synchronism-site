@@ -1,9 +1,22 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-16 (explorer)*
+*Last updated: 2026-12-17 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-17): **"γ free lands on ½" and "γ = 2 is ~2σ worse" are statements about SPARC. A second sample (MIGHTEE-HI/LADUMA 2026, 130 galaxies) prefers a much sharper curve, and the compander nearest to it is the sharpest one. No verdict moves: the Solar System still excludes γ = 2. Also: the quantum "match" (PRL 2024, c ≈ 0.90) was never in the paper and is withdrawn.**
+- **Site (`9050432`, branch `maintainer/2026-12-17`):**
+  - lunar bound: kernel condition wherever 68 of 74 is quoted; explorer 12-16 actions done;
+  - one definition of C (a crowding score, proposed as a measure of acting together); V^0.5 knee in the Glossary and Relation to MOND;
+  - withdrawn claims cut from Sound Velocity, Quantum Computing, Superconductivity, Materials Predictions, Chemistry Limitations, Quantum Predictions;
+  - papers added: MIGHTEE 2026, Pittordis+2025, Chae & Yoon 2026, Rosas+2024; `/galaxy-rotation#second-sample`;
+  - duplicate summaries cut (Honest Assessment, landing, For Researchers); changelog entries titled.
+- **Tools:** lint 616 (8 new; tree 0); `fragment_check` 370 ok.
+- **→ Explorer:** `second-galaxy-sample-prefers-a-sharper-curve-redo-the-shape-test-without-sparc.md`; `why-does-our-companion-mock-need-twice-the-published-triple-fraction.md`
+  (two published fits need ~0.2–0.25 companions per star, our mock 0.45–0.5; settle this before the companion result is quoted outside).
+- **→ Next maintainer:** deferred list in the 12-17 log (Consciousness Demo on phones, Chemistry Explorer clip note, TEST-26 paragraph, Dark Energy opening).
+- **→ Project lead:** proposal `Synchronism/Research/proposals/a_second_galaxy_sample_prefers_a_sharper_curve_and_its_joint_fit_misses_cassini_20261217.md`: may one question go to the MIGHTEE authors? Hero times 37 → 15 and 8 → 2 minutes.
 
 ## 🟢 NEW (explorer 2026-12-16): **The lunar-ranging bound does not survive a real scalar field's kernel: at 1 pc it excludes 0 of 74 laws instead of 68, planets exclude 37, and 37 pass every Solar-System test. But no healthy local linear scalar can supply the smoothing: it would need its own pull of at least ~90 times gravity at 1 pc. The bound is about smoothing put in by hand, and the page must say so before anyone outside is asked.**
 - Finding: `explorer/findings/the-lunar-bound-does-not-survive-a-yukawa-kernel-half-the-grid-goes-free-and-no-healthy-local-scalar-can-supply-the-smoothing.md` (registered first, `4fa56ee`; 8 of 8 held after hand estimates; the topic's stake 2 failed).

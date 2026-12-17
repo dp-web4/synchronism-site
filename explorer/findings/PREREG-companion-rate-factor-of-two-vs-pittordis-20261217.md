@@ -43,3 +43,10 @@ before cuts. Same inner-orbit distribution. Why?
   gravity from this session is out of scope.
 - R4. F is quoted per star, q 0.1–1, all separations allowed by the hierarchy rule, before cuts. Anything else is converted or not compared.
 - R5. I report the systematic spread over kernel variants, not only the counting error.
+
+## Addendum, same day, after Arms A–D and C had run, before any split by mass
+Arms A–C are in: the kernels agree, and the real parent sample gives F of about 0.31 (no cut) falling to 0.18 (RUWE < 1.2). The catalogue's window only admits pairs
+with total mass below about 1.55 Msun (median 1.05). Companion rates rise with host mass, so the solar-type value may be the wrong comparator.
+- **P8 (0.65).** Split the parent by total mass at 0.9 and 1.2. F rises from the lowest to the highest third by at least 1.3x, both with no cut and at RUWE < 1.2 + IPD.
+- **P9 (0.6).** The published rate for the masses of the 36 systems' own stars (companions per star, q > 0.1) averages at most 0.42, not 0.50.
+- This is a post-hoc lead, labelled so. It cannot change R1.

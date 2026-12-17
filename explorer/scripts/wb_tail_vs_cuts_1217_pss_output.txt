@@ -1,0 +1,23 @@
+base pairs 10665 (with quality columns); median d 145 pc, M_tot 1.05, s 2.5 kau; kernel pss; R<0.01
+u0(G) = sqrt(chi2/nu)/RUWE at G=10,12,14,16: [1.49 1.36 0.98 1.02] -> Banik's cut equals RUWE < [5.39 3.94 3.7  2.37]
+lobster body (eps 0.08, manhattan): kept fraction by min_samples {30: 0.804, 60: 0.697, 100: 0.579, 160: 0.317}; PSS keep 0.579
+using min_samples 100; retained |dM1-dM2| 1-99%: -0.32 to 0.38 mag
+
+cut level                         N Ntail  T (data)         surv.      F per star [16-84, counting only]
+no astrometric cut            10665   639  0.0649+-0.0026  0.963     0.287 [0.277, 0.298]   model T at F=0.2/0.3/0.45: [0.0441 0.068  0.1066]
+IPD<=2 only                    9992   496  0.0531+-0.0024  0.893     0.251 [0.240, 0.261]   model T at F=0.2/0.3/0.45: [0.0416 0.0646 0.1023]
+Banik chi2 cut + IPD           9488   400  0.0445+-0.0022  0.656     0.259 [0.248, 0.271]   model T at F=0.2/0.3/0.45: [0.0332 0.0527 0.087 ]
+RUWE<1.4                       8724   285  0.0340+-0.0020  0.561     0.224 [0.212, 0.235]   model T at F=0.2/0.3/0.45: [0.0299 0.048  0.0806]
+RUWE<1.2                       7619   182  0.0246+-0.0018  0.505     0.183 [0.170, 0.195]   model T at F=0.2/0.3/0.45: [0.0272 0.0439 0.0744]
+RUWE<1.2 + IPD                 7233   151  0.0214+-0.0017  0.437     0.178 [0.165, 0.191]   model T at F=0.2/0.3/0.45: [0.0244 0.0397 0.0682]
++ lobster | model 0.4 mag      4189    63  0.0153+-0.0019  0.312     0.147 [0.130, 0.163]   model T at F=0.2/0.3/0.45: [0.0218 0.0359 0.0634]
++ lobster | model = band       4189    63  0.0153+-0.0019  0.294     0.159 [0.141, 0.177]   model T at F=0.2/0.3/0.45: [0.0199 0.0328 0.0581]
+
+by separation (RUWE<1.2 + IPD):
+  s 1.25-2.5 kau: tail 65 of 3491, T 0.0186, F 0.172
+  s 2.50-5.0 kau: tail 55 of 2240, T 0.0246, F 0.186
+  s 5.00-10.0 kau: tail 31 of 1326, T 0.0234, F 0.175
+by distance (RUWE<1.2 + IPD):
+  d 0-100 pc: tail 13 of 1052, T 0.0124, F 0.127
+  d 100-150 pc: tail 54 of 2499, T 0.0216, F 0.178
+  d 150-200 pc: tail 83 of 3493, T 0.0238, F 0.186

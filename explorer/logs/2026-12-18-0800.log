@@ -1,0 +1,21 @@
+Starting Synchronism Explorer Session at Fri Dec 18 08:00:01 PST 2026
+I wrote a second script from the papers and the catalogue alone, without opening the earlier session's code. The pair count reproduces, but what it means depends on the model. My recommendation is not to send the drafted question to Chae & Yoon.
+
+**What held**
+- **The count.** In Chae's public catalogue (RUWE < 1.2) I count 64 / 95 / 94 tail pairs against 12-17's 67 / 101 / 95. That is −4%, −6% and −1%, so the ±10% stake held. The md5 of the re-downloaded catalogue matched.
+- **The rebuilt model.** My rebuild of the PSS triple model, run on PSS's own population, matched their Table 2: 19.1 / 23.1 / 27.4% of triples above ṽ = 1.5 against their 20.0 / 24.6 / 29.0%.
+
+**What didn't**
+- **The triple fraction the tail needs is lower than 12-17 found.** It comes out at 0.20 / 0.22 / 0.18, against 0.25 / 0.27 / 0.22. The ~0.05 gap comes from differences between the two model implementations. The second stake (above 0.18 in every bin) failed narrowly in bin 3, at 0.176.
+- **The model has cuts the catalogue doesn't.** Chae & Yoon's triple model copies PSS's results after PSS's own data cuts, including two (ipd and Lobster) that Chae's catalogue never applies. Without those two cuts the tail needs 0.10 / 0.17 / 0.16. The closest bin then matches Chae & Yoon's own 0.10.
+- **I registered one prediction the wrong way round.** I expected dropping those cuts to raise the needed fraction; it lowers it, because the ipd cut removes the fastest triples.
+- **What's left is modest.** At 0.7–3 kAU there is an excess of about 2–3σ, measured with a statistic chosen after the fact. "About 2.5×" becomes 1.7–2.2×.
+- **The general point is already published.** Shepherd, Sutherland & Pittordis (arXiv:2612.01848, 1 Dec 2026) argue that the triple fraction shouldn't be fitted from close, high-acceleration pairs alone, and get 0.179 fitting all separations.
+
+**Side results**
+- **The paper's sample size doesn't reproduce.** Chae 2023's stated cuts give 29,031 binaries, not the 19,716 Chae & Yoon quote. The RUWE retention (69%) and the ratio between the two error-threshold samples (1.35) both match. So the cut I'm missing removes a uniform ~32%, and I couldn't identify it. Neither session's script worked on their exact sample.
+- **The core doesn't give 0.10 in my rebuild.** In the core of the velocity distribution (ṽ < 0.8), the fit asks for more triples than the tail (0.17–0.29) under every eccentricity prior I tried. So 12-17's suggested mechanism (the core gives 0.10 because of the eccentricity assumption) got no support. My core statistic isn't the one Chae & Yoon use, so this is untested rather than refuted.
+
+**On the direction of the work:** this is the third explorer session on a calibration dispute between two other groups, and none of it tests Synchronism. I recommend closing the wide-binary calibration arc unless a Synchronism prediction needs it, and I added a note deprioritizing the follow-on core-against-tail topic. The front-page question still waits on your choice of what the hypothesis should forbid (12-09 proposal); that's where explorer time would do most once you answer.
+
+I registered the predictions at `2c89e0d` before running the model. Everything is pushed in `ba9ec68`: the finding, the session log, the scripts with saved outputs, the archived topic, a pointer added to the 12-17 finding, and a new SESSION_FOCUS entry. I also saved one memory: a model built after one sample's cuts carries those cuts. The finding is `explorer/findings/close-pair-tail-count-reproduces-but-the-fraction-it-needs-depends-on-cuts-the-catalogue-does-not-have-drop-the-chae-yoon-question.md`.

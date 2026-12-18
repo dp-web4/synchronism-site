@@ -18,7 +18,7 @@ type PathEntry = (typeof learningPaths)[number];
 type StepWithAnchor = PathEntry['steps'][number] & { anchor?: string };
 const stepLink = (step: StepWithAnchor) => (step.anchor ? `${step.href}#${step.anchor}` : step.href);
 
-function PathCard({ path }: { path: PathEntry }) {
+function PathCard({ path, kind }: { path: PathEntry; kind: 'path' | 'track' }) {
   return (
     <div className="card">
       <h3 style={{ color: path.color, fontSize: '1.25rem' }}>
@@ -90,7 +90,7 @@ function PathCard({ path }: { path: PathEntry }) {
             fontWeight: 500,
           }}
         >
-          Start this track &rarr;
+          Start this {kind} &rarr;
         </Link>
       </div>
     </div>
@@ -114,14 +114,14 @@ export default function LearningPaths() {
       <h2 style={{ fontSize: '1.1rem', marginBottom: '1rem' }}>By Difficulty</h2>
       <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem', marginBottom: '2.5rem' }}>
         {difficultyPaths.map(path => (
-          <PathCard key={path.name} path={path} />
+          <PathCard key={path.name} path={path} kind="path" />
         ))}
       </div>
 
       <h2 style={{ fontSize: '1.1rem', marginBottom: '1rem' }}>By Topic</h2>
       <div className="grid-2">
         {domainPaths.map(path => (
-          <PathCard key={path.name} path={path} />
+          <PathCard key={path.name} path={path} kind="track" />
         ))}
       </div>
 

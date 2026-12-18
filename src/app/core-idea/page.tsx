@@ -58,9 +58,9 @@ export default function CoreIdea() {
 
       <section className="section content-width">
         <p style={{ color: 'var(--color-text-secondary)', marginBottom: '1.25rem', fontSize: '1.05rem' }}>
-          Think of it as a <strong>dimmer switch</strong> from sparse/independent to dense/collective.
-          Feed it the local density of a system, and it outputs a number between 0 (sparse/independent)
-          and 1 (dense/collective). The proposal was that the same switch, on the same scale, works for a single atom and
+          Think of it as a <strong>dimmer switch</strong> from sparse to densely packed.
+          Feed it the local density of a system, and it outputs a crowding score between 0 (sparse)
+          and 1 (densely packed), proposed as a measure of how collectively the parts behave. The proposal was that the same switch, on the same scale, works for a single atom and
           a galaxy cluster &mdash; that is what was tested, and where it broke is below.
         </p>
         <p style={{ color: 'var(--color-text-secondary)', marginBottom: '1.25rem', fontSize: '0.95rem' }}>
@@ -153,7 +153,7 @@ export default function CoreIdea() {
           <div className="card" style={{ textAlign: 'center' }}>
             <div style={{ fontSize: '1.5rem', color: 'var(--color-accent-violet)', fontFamily: 'serif', fontStyle: 'italic' }}>C</div>
             <div style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem' }}>
-              Coherence: 0 = sparse/independent, 1 = dense/collective.{' '}
+              The crowding score, proposed as coherence: 0 = sparse, 1 = densely packed.{' '}
               <span style={{ color: 'var(--color-text-muted)' }}>⚠ Not quantum coherence — superconductors score <em>low</em> here.</span>{' '}
               <span style={{ color: 'var(--color-text-muted)', display: 'block', marginTop: '0.35rem', fontSize: '0.95em' }}>
                 Why: here C depends only on density (relative to &#x03C1;<sub>crit</sub>) and the &#x03B3; dial, and
@@ -213,7 +213,7 @@ export default function CoreIdea() {
         <h3>Why tanh?</h3>
         <p>
           tanh is an S-shaped curve that smoothly transitions from 0 to 1 &mdash; think of it as a
-          dimmer switch from sparse/independent to dense/collective. The function
+          dimmer switch from sparse to densely packed. The function
           must be bounded [0, 1], monotonic, and smooth. tanh&apos;s form recalls the{' '}
           <Link href="/glossary#mean-field-theory" style={{ color: 'var(--color-accent-blue)' }}>Ising model</Link>{' '}
           (the textbook model of a magnet, where each spin lines up with its neighbours) self-consistency equation m = tanh(&beta;Jzm), but the resemblance is only visual: C(&#x03C1;) has no

@@ -82,7 +82,7 @@ export default function CoherenceExplorer() {
       </p>
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
-        <div className="card ce-chart-card" style={{ marginBottom: '1.5rem' }}>
+        <div className="card ce-chart-card" style={{ marginBottom: '0.75rem' }}>
           <svg className="ce-chart" viewBox={`0 0 ${svgW} ${svgH}`} style={{ width: '100%', height: 'auto', display: 'block' }}>
             {/* Grid lines */}
             {[0, 0.25, 0.5, 0.75, 1.0].map(v => {
@@ -123,21 +123,9 @@ export default function CoherenceExplorer() {
             {/* Curve */}
             <path d={pathD} fill="none" stroke="#8b5cf6" strokeWidth="2.5" />
           </svg>
-          <p style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', margin: '0.5rem 0 0', lineHeight: 1.6 }}>
-            Up: C(&#x03C1;), from 0 to 1.{' '}
-            {logScale ? (
-              <>
-                <span style={{ display: 'block' }}>&larr; Left: sparse, far below the knee (at the archive knee a typical disc point sits ~10× below it; some bright centres cross it).</span>
-                <span style={{ display: 'block' }}>Right: far above the knee: dense, parts act together &rarr;</span>
-                {kneeOnChart && (
-                  <span style={{ display: 'block' }}>Vertical dotted line: &rho; = &rho;<sub>crit</sub> (reference scale), where C = {Math.tanh(gamma * Math.LN2).toFixed(2)} at this &#x03B3;. Orange horizontal line: C = 0.50, halfway.</span>
-                )}
-              </>
-            ) : 'Across: density, linear scale.'}
-          </p>
         </div>
 
-        {/* Controls sit directly under the chart (phone visitor 2026-12-11: the γ slider was ~640 px below the curve). */}
+        {/* Controls sit directly under the chart (phone visitor 2026-12-11: the γ slider was ~640 px below the curve; 2026-12-18: chart captions moved below the controls so curve and slider share one phone screen). */}
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '1rem', marginBottom: '1.5rem' }}>
           <div className="card">
             <label style={{ display: 'block', marginBottom: '0.5rem', fontSize: '0.9rem' }}>
@@ -189,6 +177,20 @@ export default function CoherenceExplorer() {
             </p>
           </div>
         </div>
+
+        <p style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', margin: '0 0 1.5rem', lineHeight: 1.6 }}>
+            <strong>Reading the chart.</strong>{' '}
+            Up: C(&#x03C1;), from 0 to 1.{' '}
+            {logScale ? (
+              <>
+                <span style={{ display: 'block' }}>&larr; Left: sparse, far below the knee.</span>
+                <span style={{ display: 'block' }}>Right: far above the knee: densely packed &rarr;</span>
+                {kneeOnChart && (
+                  <span style={{ display: 'block' }}>Vertical dotted line: &rho; = &rho;<sub>crit</sub> (reference scale), where C = {Math.tanh(gamma * Math.LN2).toFixed(2)} at this &#x03B3;. Orange horizontal line: C = 0.50, halfway.</span>
+                )}
+              </>
+            ) : 'Across: density, linear scale.'}
+        </p>
 
         <div style={{ display: 'flex', gap: '0.5rem', alignItems: 'center', marginBottom: '1rem' }}>
           <button
@@ -362,8 +364,8 @@ export default function CoherenceExplorer() {
           </p>
           <p style={{ color: 'var(--color-text-secondary)', marginBottom: '0.5rem' }}>
             This tool plots the coherence function &mdash; the single equation at the heart of Synchronism.
-            It takes a density (&#x03C1;) and returns a coherence value between 0 (sparse/independent)
-            and 1 (dense).
+            It takes a density (&#x03C1;) and returns a crowding score between 0 (sparse)
+            and 1 (densely packed), proposed as a measure of coherence.
           </p>
           <p style={{ color: 'var(--color-accent-warm)', fontSize: '0.95rem', marginBottom: '0.5rem' }}>
             After trying &#x03B3;, move &#x03C1;<sub>crit</sub>: it slides the curve sideways without changing its shape.

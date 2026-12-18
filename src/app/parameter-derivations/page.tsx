@@ -341,6 +341,14 @@ export default function ParameterDerivations() {
               produce an acceleration &mdash; cH&#x2080; is not a Synchronism-specific derivation.
               Classified as dimensional analysis / reparametrization on the honest assessment page.
             </p>
+            <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '0.5rem' }}>
+              <strong>Its testable part, in two sentences.</strong> If the scale tracks the expansion rate, a&#x2080; grows with redshift as
+              H(z) (branch A, n = 1 in a&#x2080; &prop; E(z)<sup>n</sup>). The data do not decide it (Ciocan et al. 2026&apos;s bins give
+              n = 0.71 &plusmn; 0.13, RC100 n = 0.0 with a 95% range of &plusmn;1.0), and &Lambda;CDM with baryons predicts n &asymp; 0.99 too (Mayer et al. 2023), so a
+              pass would not favour this framework.
+            </p>
+            <details style={{ marginTop: '0.5rem' }}>
+              <summary style={{ cursor: 'pointer', color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>The a&#x2080;(z) evidence in full: branches, anchors, slopes and sources (about 2,000 words)</summary>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginTop: '0.5rem' }}>
               <strong>The epoch fork: branch (A) follows if the emergent scale tracks H(z), and every high-z test of it so far is
               non-discriminating (current state 2026-09-19).</strong>{' '}
@@ -512,6 +520,7 @@ export default function ParameterDerivations() {
               for the general pattern this row is an instance of: stated conclusions get read, buried ones get
               re-derived wrong.
             </p>
+            </details>
           </div>
 
           <div className="card">

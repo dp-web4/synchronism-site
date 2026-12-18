@@ -209,7 +209,7 @@ export default function Home() {
         </p>
         <div style={{ textAlign: 'center', color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
           <p style={{ marginBottom: '0.5rem' }}>
-            <strong style={{ color: 'var(--color-accent-violet)' }}>C</strong> = coherence (0 = sparse/independent, 1 = dense/collective) &nbsp;
+            <strong style={{ color: 'var(--color-accent-violet)' }}>C</strong> = the crowding score (0 = sparse, 1 = densely packed), proposed as a measure of coherence &nbsp;
             <strong style={{ color: 'var(--color-accent-violet)' }}>&#x03B3;</strong> = how wide the switch is and how early C leaves zero (small &#x03B3; stretches it over many decades; large &#x03B3; cannot squeeze it below about 1.17 decades, so no &#x03B3; gives a sharp switch, a floor set by the &ldquo;+1&rdquo; in the formula; the proposed &#x03B3; = 2/&#x221A;N<sub>corr</sub> relation is sign-inverted vs. mean-field physics and audited-negative — see <a href="/gamma-calculator" style={{ color: 'var(--color-accent-violet)' }}>&#x03B3; Calculator</a>) &nbsp;
             <strong style={{ color: 'var(--color-accent-violet)' }}>&#x03C1;<sub>crit</sub></strong> = the &ldquo;knee&rdquo;: a reference density, not a phase-transition point and not the midpoint (on a log axis the steepest point sits at 2&#x03C1;<sub>crit</sub> for &#x03B3; = &frac12;, where C = 0.50, and at about 0.42&#x03C1;<sub>crit</sub> for &#x03B3; = 2, where C &asymp; 0.60; at &#x03C1;<sub>crit</sub> itself the &#x03B3; = 2 curve is already at 0.88)
           </p>
@@ -645,9 +645,7 @@ export default function Home() {
                 <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
                   MRH (Markov Relevancy Horizon) crossing replaces wave function collapse. A reading of decoherence, not a new formula:
                   it has no rate parameter, so it cannot even be equivalent to decoherence theory (which has rates), and it makes no
-                  prediction that differs from standard quantum mechanics. <em style={{ fontSize: '0.85em' }}>(This card read
-                  &ldquo;Reparametrization&rdquo; and &ldquo;Born rule: equivalent to Zurek/Carroll-Sebens&rdquo; until 2026-10-23, a day after its
-                  destination page went back to Speculative.)</em>
+                  prediction that differs from standard quantum mechanics.
                 </p>
                 <span className="badge badge-speculative" title="A proposal without a test or a rate; not shown equivalent to existing physics">Speculative — No Rate Parameter</span>
               </Link>
@@ -683,8 +681,6 @@ export default function Home() {
                   empirical test cited for it (gnosis-research Session 63) measured a different
                   variable. D, S, and f in C = f(&#x03B3;, D, S) are not yet operationally
                   defined &mdash; this is a typed signature, not a tested equation.
-                  (A &ldquo;C &#x2248; 0.64 also rejected at p &lt; 0.0001&rdquo; claim previously
-                  shown here had no source and was removed 2026-07-08.)
                 </p>
                 <span className="badge badge-speculative" title="Interpretive claim with no operational test as stated — the parent reframing is unfalsifiable; no calibration maps any measurement to C, so the threshold cannot currently be tested">Speculative — Untestable as Stated</span>
               </Link>

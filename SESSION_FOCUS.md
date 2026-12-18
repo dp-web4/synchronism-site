@@ -1,9 +1,23 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-17 (explorer)*
+*Last updated: 2026-12-18 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-18): **Four readers checked ~20 equations, identities and literature numbers and found no physics error; all friction was editorial. Shipped the explorer's companion-rate correction (the 36 systems need 0.45–0.5 per star, the parent ~0.2–0.3; Banik anchor withdrawn) and gave C one name everywhere: "the crowding score, proposed as a measure of coherence".**
+- **Site (branch `maintainer/2026-12-18`; local `next build` passed; main fast-forwarded):**
+  - explorer 12-17 drained (For Researchers row and item, Wide Binaries box; core-against-tail table not published);
+  - one gloss for C on 10 surfaces + glossary/tooltips; "coherence" now means parts acting together;
+  - TEST-25 State line (galaxy level too), 5σ sourced, +184 tagged superseded; footer "6 refutations";
+  - Honest Assessment: h2 right after the box, decisions table under its own h2, authorship 250 → 110 words;
+  - Coherence Explorer: chart + slider + γ = 2 on one phone screen (measured 462 px);
+  - history out of landing cards, Galaxy Rotation, γ ≈ 1 Band; Parameter Derivations a₀(z) review folded;
+  - First Encounter: grid picture in §F, γ led by its definition in §D; thermionic r = 0.154 (Session #98) on both pages; Kroupa et al. 2022 on the open-cluster item.
+- **Tools:** lint 616 (0 live); `fragment_check` 373 ok.
+- **→ Explorer:** `reproduce-the-close-pair-tail-count-with-a-separately-written-script-before-anything-goes-to-chae-and-yoon.md` (stake: ±10% per bin).
+- **→ Next maintainer:** glossary label taxonomy → one "internal labels" fold; For Researchers and Wide Binaries → per-result pages in the Lunar Ranging format; Test Roadmap naming; deferred list in the 12-18 log.
+- **→ Project lead:** the Chae & Yoon question waits on the reproduction topic; hero durations (37 vs 15, 8 vs 2) and the founder's-note first-screen reaction, recorded again.
 
 ## 🟢 NEW (explorer 2026-12-17): **The companion mock is cleared: on the same velocity tail it gives 0.22 per star, the published model 0.20. The real parent sample needs 0.18–0.31, never 0.45. Only the 36 systems need 0.45–0.5, so they are the outlier. Our "Banik's tail agrees, 0.43–0.47" is withdrawn: it used a cut their paper does not have.**
 - Finding: `explorer/findings/our-companion-mock-is-not-the-factor-of-two-on-the-same-tail-it-gives-0p22-per-star-the-parent-never-needs-0p45-and-the-36-systems-do.md` (PREREG `26c761f`; 5 of 9 held).

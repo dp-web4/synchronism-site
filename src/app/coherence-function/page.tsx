@@ -268,9 +268,9 @@ export default function CoherenceFunction() {
         </div>
 
         <p>
-          This maps <strong>presence</strong> to <strong>coherence</strong>{' '}
-          (a dimensionless number between 0 and 1 that measures how collectively elements behave
-          &mdash; from sparse/independent (C&nbsp;&asymp;&nbsp;0) to dense/collective (C&nbsp;&asymp;&nbsp;1)).
+          This maps <strong>presence</strong> to <strong>C</strong>, a dimensionless number between 0 and 1.
+          It was proposed as a measure of how collectively elements behave; what it scores is crowding,
+          from sparse (C&nbsp;&asymp;&nbsp;0) to densely packed (C&nbsp;&asymp;&nbsp;1).
         </p>
         <details style={{ marginBottom: '0.5rem' }}>
           <summary style={{ fontSize: '0.82rem', color: 'var(--color-text-muted)', cursor: 'pointer' }}>Expert note (physicist terminology)</summary>
@@ -295,7 +295,7 @@ export default function CoherenceFunction() {
           <div className="card" style={{ textAlign: 'center' }}>
             <div style={{ fontFamily: 'serif', fontStyle: 'italic', fontSize: '1.3rem', color: 'var(--color-accent-violet)' }}>C</div>
             <div style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
-              <strong>Output:</strong> coherence (0 = sparse/independent, 1 = dense/collective)
+              <strong>Output:</strong> C, the crowding score (0 = sparse, 1 = densely packed), proposed as coherence
             </div>
           </div>
           <div className="card" style={{ textAlign: 'center' }}>

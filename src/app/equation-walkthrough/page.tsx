@@ -41,8 +41,8 @@ const steps = [
   },
   {
     title: 'Step 6: Interpret the output',
-    equation: 'C = 0 (no coherence) → C → 1 (full coherence, approached but never reached)',
-    explanation: 'C = 0: no collective order — the sparse/independent regime. C → 1: full collective coherence, approached at high density but never reached — the dense/collective regime. The same output tells you different things in different domains. Note on consciousness: C ≈ 0.50 was the proposed consciousness threshold — it is untestable as stated: no calibration maps any measurement to C, and the one cited test, in a companion AI-agent project, measured a different variable: a hand-coded salience score of AI agents, not neural coherence. A prior "C ≈ 0.64 also rejected" claim had no source and was removed 2026-07-08.',
+    equation: 'C = 0 (sparse) → C → 1 (densely packed, approached but never reached)',
+    explanation: 'C is a crowding score. C = 0: sparse. C → 1: densely packed, approached at high density but never reached. The proposal read these ends as no collective order and full coherence; crowding is not the same thing as acting together, which is why the site calls C a crowding score. The same output tells you different things in different domains. Note on consciousness: C ≈ 0.50 was the proposed consciousness threshold — it is untestable as stated: no calibration maps any measurement to C, and the one cited test, in a companion AI-agent project, measured a different variable: a hand-coded salience score of AI agents, not neural coherence. A prior "C ≈ 0.64 also rejected" claim had no source and was removed 2026-07-08.',
     key: 'One function, universal interpretation, domain-specific consequences — but the consciousness threshold is untestable as stated.',
   },
   {

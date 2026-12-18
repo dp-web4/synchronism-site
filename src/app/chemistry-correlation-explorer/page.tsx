@@ -34,7 +34,7 @@ const phenomena: { name: string; note?: string; r: number | null; category: stri
   { name: 'Melting point', note: 'not found; the archive has 0.948 for Richard’s rule (#77), a different quantity. Cited #98 is thermionic emission', r: null, category: 'Phase transition', regime: 3, session: '#98', trace: 'untraced' },
   { name: 'Magnetic anisotropy (RE)', note: 'cited #130 is an exciton session', r: null, category: 'Magnetic', regime: 2, session: '#130', trace: 'untraced' },
   { name: 'SC penetration depth', r: 0.280, category: 'Superconductivity', regime: 1, session: '#105', trace: 'traced' },
-  { name: 'Thermionic emission', note: 'thermionic emission is session #98; cited #115 is electronegativity', r: null, category: 'Barrier', regime: 3, session: '#115', trace: 'untraced' },
+  { name: 'Thermionic emission', note: 'Session #98: Richardson constant A against γ_phonon itself gives r = 0.154 (weak; the work function dominates). Not printed in the r column, which is against 1/γ_phonon. The table cited #115 (electronegativity) until 2026-12-18', r: null, category: 'Barrier', regime: 3, session: '#98', trace: 'untraced' },
   { name: 'Coordination number CN', r: 0.116, category: 'Topology', regime: 0, session: '#123', trace: 'traced' },
   { name: 'Hall coefficient R_H', note: 'no correlation: Failed (same result as /gamma-boundary; not a counting property)', r: 0.001, category: 'Transport', regime: 0, session: '#102', trace: 'traced' },
   { name: 'Valence electron count', r: -0.161, category: 'Counting', regime: 0, session: '#125', trace: 'traced' },

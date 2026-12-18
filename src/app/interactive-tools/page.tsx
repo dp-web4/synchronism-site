@@ -179,7 +179,7 @@ export default function InteractiveTools() {
 
       <div style={{ marginTop: '2rem', padding: '1rem', borderRadius: '8px', background: 'rgba(56, 189, 248, 0.05)', border: '1px solid rgba(56, 189, 248, 0.15)', marginBottom: '2rem' }}>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', margin: 0 }}>
-          <strong>Where to start:</strong> Coherence Explorer → Galaxy Plotter → Honest Assessment. No tool here certifies the model as correct.
+          <strong>Where to start:</strong> Galaxy Plotter (step 3 of the Beginner Path), then Honest Assessment; the Coherence Explorer is there if you want to play with the curve. No tool here certifies the model as correct.
           The tools above illustrate the framework&apos;s core equation and its known reparametrizations, including the parts that failed.
         </p>
       </div>

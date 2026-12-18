@@ -95,25 +95,13 @@ export default function GalaxyRotation() {
           hand-tuned radius stand-in is that no-go showing through in a single demo.
         </p>
 
-        <div style={{ background: 'rgba(239,68,68,0.06)', border: '1px solid rgba(239,68,68,0.28)', borderRadius: '0.375rem', padding: '0.75rem 1rem', marginBottom: '1rem', fontSize: '0.9rem', color: 'var(--color-text-secondary)' }}>
-          <strong style={{ color: '#ef4444' }}>C-convention note (2026-08-04):</strong> the site ran
-          three mutually exclusive readings of the substitution above: the Galaxy Curve Plotter originally coded
-          v² = v<sub>b</sub>² + (V<sub>flat</sub>·C)² (since its 2026-10-08 rewire that is the dashed curve; the solid
-          curve is floored division, below), i.e. g<sub>obs</sub> = C·g<sub>bar</sub> shifted into an
-          amplitude term; the f<sub>DM</sub> = 1 − C identity on{' '}
-          <Link href="/tier-1-existing" style={{ color: '#ef4444' }}>Tier 1</Link> implies
-          g<sub>obs</sub> = g<sub>bar</sub>/C; and{' '}
-          <Link href="/mond-unification" style={{ color: '#ef4444' }}>Relation to MOND</Link>&apos;s prose then said
-          g<sub>obs</sub> = C·g<sub>bar</sub> directly &mdash; since corrected there to g<sub>bar</sub>/C, so{' '}
-          <strong>two readings are live today</strong>: the plotter&apos;s amplitude term and g<sub>bar</sub>/C, whose
-          field-equation form (and where the two part company in a disc) is written out on{' '}
-          <Link href="/coherence-function#how-c-enters-dynamics" style={{ color: '#ef4444' }}>Coherence Function</Link>. On the site&apos;s own five plotter galaxies these three
-          laws miss the observed curve in three different directions &mdash; roughly 10²&ndash;10³× high,
-          converging on Newtonian, and 10²&ndash;10³× low &mdash; and no calibration reconciles them, because the
-          disagreement is a functional-form mismatch (delivered boost falls exponentially with radius under an
-          exponential disk; a flat curve needs it to rise roughly linearly), not an amplitude one. This plotter
-          shows the amplitude reading only; it is not necessarily the framework&apos;s asserted one.
-        </div>
+        <p style={{ fontSize: '0.9rem', color: 'var(--color-text-secondary)' }}>
+          <strong>Two wirings of C are live.</strong> The Galaxy Curve Plotter&apos;s dashed curve adds an amplitude term,
+          v&sup2; = v<sub>b</sub>&sup2; + (V<sub>flat</sub>&middot;C)&sup2;; its solid curve and the fits use floored division,
+          g<sub>obs</sub> = g<sub>bar</sub>/C, whose field-equation form (and where the two part company in a disc) is on{' '}
+          <Link href="/coherence-function#how-c-enters-dynamics" style={{ color: 'var(--color-accent-blue)' }}>Coherence Function</Link>.
+          A third reading, g<sub>obs</sub> = C&middot;g<sub>bar</sub>, is retired (<Link href="/changelog" style={{ color: 'var(--color-accent-blue)' }}>changelog</Link>).
+        </p>
 
         <div id="vflat-twice" style={{ background: 'rgba(245,158,11,0.07)', border: '1px solid rgba(245,158,11,0.3)', borderRadius: '0.375rem', padding: '0.75rem 1rem', marginBottom: '1rem', fontSize: '0.9rem', color: 'var(--color-text-secondary)', scrollMarginTop: '5rem' }}>
           <strong style={{ color: '#f59e0b' }}>The published density law is handed V<sub>flat</sub> twice, so it cannot predict a flat curve.</strong>{' '}

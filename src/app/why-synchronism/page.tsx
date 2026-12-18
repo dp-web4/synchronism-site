@@ -118,7 +118,7 @@ export default function WhySynchronism() {
           </summary>
         <p style={{ marginTop: '0.75rem' }}>
           Synchronism proposes a coherence function: <span className="equation-inline">C(&#x03C1;) = tanh(&#x03B3; &middot; ln(&#x03C1;/&#x03C1;<sub>crit</sub> + 1))</span>.
-          It takes one input (density) and returns one output (coherence: 0 = sparse/independent, 1 = dense/collective).{' '}
+          It takes one input (density) and returns one output: a crowding score from 0 (sparse) to 1 (densely packed), proposed as a measure of coherence.{' '}
           <span style={{ fontSize: '0.9em', color: 'var(--color-text-muted)' }}>⚠ &ldquo;Coherence&rdquo; here is <em>not</em> quantum coherence — superconductors and ultra-cold atom clouds (Bose&ndash;Einstein condensates), the textbook quantum-coherent materials, score <em>low</em> on this scale. In plain words: the formula γ&nbsp;=&nbsp;2/√N<sub>corr</sub> gives a system with <em>more</em> parts moving together a <em>flatter</em> curve, so the most collective materials score lowest. Real superconductors switch on sharply, the opposite. So the low score is not a subtle definition; it is the formula getting collective systems backwards, and it is why that formula is marked audited-negative (<Link href="/gamma-regimes" style={{ color: 'var(--color-accent-blue)' }}>γ regimes</Link>).</span>
         </p>
         <p style={{ color: 'var(--color-text-secondary)' }}>

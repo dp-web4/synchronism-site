@@ -18,7 +18,7 @@ const topCorrelations = [
 const failures = [
   { property: 'Hall coefficient', r: '< 0.2', status: 'failed' as const },
   { property: 'Magnetic susceptibility', r: '< 0.2', status: 'failed' as const },
-  { property: 'Thermionic emission', r: '0.2-0.4', status: 'failed' as const },
+  { property: 'Thermionic emission', r: '0.15 (Richardson A vs γ_phonon, Session #98)', status: 'failed' as const },
   { property: 'Piezoelectricity', note: 'γ backward', status: 'failed' as const },
 ];
 
@@ -152,10 +152,9 @@ export default function GammaBoundary() {
             <Link href="/consciousness-demo" style={{ color: 'var(--color-accent-blue)' }}>Consciousness Demo</Link>
             {' '}(&ldquo;the slope dC/dρ is maximized at ρ&nbsp;=&nbsp;0 … there is no inflection point in this
             specific function for ρ&nbsp;≥&nbsp;0&rdquo;) &mdash; one click from the page asserting its
-            negation. Fixing one page and not sweeping for the same error elsewhere is the site&apos;s most
-            frequent failure mode; the identical sentence on{' '}
+            negation. The same sentence on{' '}
             <Link href="/gamma-regimes" style={{ color: 'var(--color-accent-blue)' }}>γ Regimes (crossovers, not phase transitions)</Link>
-            {' '}was corrected in the same pass.
+            {' '}was corrected too.
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
             <strong>What this costs:</strong> the γ&nbsp;≈&nbsp;1 clustering below is left as a bare empirical

@@ -114,7 +114,7 @@ export default function WhatSynchronismIsNot() {
       {/* Beginner exit added 2026-09-27 (visitor: densest jargon on the Beginner path, and unlike
           /core-idea and /honest-assessment it had no stop-here box). Markup copied from /core-idea. */}
       <div className="content-width" style={{ fontSize: '0.92rem', color: 'var(--color-text-secondary)', margin: '1.25rem 0 1.25rem', padding: '0.75rem 1rem', border: '1px solid rgba(16,185,129,0.45)', background: 'rgba(16,185,129,0.07)', borderRadius: '0.5rem', lineHeight: 1.7 }}>
-        <strong style={{ color: '#10b981' }}>In plain words &mdash; beginner? This box is enough for this step; skip the cards below and go on to the Honest Assessment&apos;s short box.</strong> Synchronism is
+        <strong style={{ color: '#10b981' }}>In plain words &mdash; beginner? This box is enough for this step; skip everything below it and go on to the Honest Assessment&apos;s short box.</strong> Synchronism is
         not a theory of everything. It does not replace relativity or quantum mechanics, and it is not established. Its
         galaxy formula turned out to be an existing idea (MOND) in disguise, and the specific things it added on top failed
         where they were tested (most have not been tested yet). What remains is an interpretation &mdash; a way of reading known physics &mdash; plus an openly
@@ -124,12 +124,6 @@ export default function WhatSynchronismIsNot() {
       </div>
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
-        <p>
-          Setting clear boundaries on what this framework claims &mdash; and doesn&apos;t claim &mdash;
-          is essential for honest engagement. Overclaiming is dishonest. But so is underclaiming.
-          Both distort what&apos;s actually here.
-        </p>
-
         {/* Plain summary added 2026-09-15: this page is Beginner Path step 4, and a first-time visitor
             met QFT, GR, ΛCDM, EFE, A2ACW and Abrikosov-Gor'kov below with no explanation. The detail
             cards are unchanged; this box restates their headings in plain words. */}
@@ -146,8 +140,7 @@ export default function WhatSynchronismIsNot() {
             <Link href="/glossary#%CE%9BCDM" style={{ color: 'inherit', textDecoration: 'underline dotted' }}>ΛCDM</Link>, <Link href="/glossary#CMB" style={{ color: 'inherit', textDecoration: 'underline dotted' }}>CMB</Link>, <Link href="/glossary#EFE" style={{ color: 'inherit', textDecoration: 'underline dotted' }}>EFE</Link>, <Link href="/glossary#MOND" style={{ color: 'inherit', textDecoration: 'underline dotted' }}>MOND</Link>, <Link href="/glossary#RAR" style={{ color: 'inherit', textDecoration: 'underline dotted' }}>RAR</Link>, <Link href="/glossary#SPARC" style={{ color: 'inherit', textDecoration: 'underline dotted' }}>SPARC</Link>,{' '}
             <Link href="/glossary#Decoherence" style={{ color: 'inherit', textDecoration: 'underline dotted' }}>decoherence</Link>, <Link href="/glossary#CHSH" style={{ color: 'inherit', textDecoration: 'underline dotted' }}>CHSH</Link>, <Link href="/glossary#A2ACW" style={{ color: 'inherit', textDecoration: 'underline dotted' }}>A2ACW</Link>, &ldquo;compander,&rdquo;
             Lorentz invariance&hellip;). Each is defined in the{' '}
-            <Link href="/glossary" style={{ color: 'var(--color-accent-blue)' }}>Glossary</Link>; you can skip them and
-            keep the box and the two points above.
+            <Link href="/glossary" style={{ color: 'var(--color-accent-blue)' }}>Glossary</Link>.
           </p>
         </div>
 

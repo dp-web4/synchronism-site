@@ -27,10 +27,9 @@ Synchronism calls that bubble of neighbours the MRH. Density, measured inside th
 The symbol γ (gamma) is a dial for how wide the switch is; the next section is about it, and you can read this one without it. ρ_crit is the reference density where the switch is partway on.
 What tanh does, in plain words: it is an S-shaped curve, like a dimmer switch — flat at first, then rising, then levelling off near 1. Feed it a small number and it outputs nearly 0; feed it a large number and it outputs nearly 1, with no abrupt jump.
 What ln does, in plain words: it squashes huge ranges, so 10×, 100× and 1000× the reference density become evenly spaced steps. That lets one dimmer switch cover densities that differ by many factors of ten.
-Out comes a number between 0 and 1. Zero means sparse and independent — few neighbors, each element acting on its own.
-One means dense and collective — everything interacting, behavior dominated by the crowd.
-This formula only sees crowding, not marching: C depends only on how densely matter is packed.`,
-    highlight: 'C = 0 (sparse) → C = 1 (collective)',
+Out comes a number between 0 and 1, a crowding score. Zero means sparse: few neighbours. One means densely packed: everything interacting.
+It was proposed as a measure of parts acting together, but it only sees crowding, not marching: C depends only on how densely matter is packed.`,
+    highlight: 'C = 0 (sparse) → C = 1 (densely packed)',
   },
   {
     // 2026-12-15: the beginner path never returned to the front page's first example (casual persona, two days running).
@@ -52,7 +51,7 @@ The equation does worse. It sees only crowding, and ice is less crowded than wat
 MOND is a 40-year-old rival idea: gravity itself gets stronger than Newton predicts in very weak fields, so no dark matter is needed. The next section says more.`,
     more: `γ in three lines:
 (1) The proposed formula, γ = 2/√N_corr (N_corr: how many particles move together as a unit): failed. Where it made a checkable prediction, the sign came out backwards (below).
-(2) γ = 2, the framework's own choice for galaxies: slightly worse than MOND on real rotation curves (a close call), and ruled out by Solar System tracking.
+(2) γ = 2, the framework's own choice for galaxies: slightly worse than MOND on real rotation curves (a close call), and ruled out by Solar System tracking: the small extra pull it predicts across the Solar System would have shown up in radio tracking of the Cassini spacecraft at Saturn, and it did not.
 (3) γ fitted freely ≈ 0.5: exactly MOND's own formula, so nothing new survives.
 
 "Predicted" means the number was fixed before looking at the data; "fitted" means a knob was turned until the curve matched. A fitted match is not evidence, and here the tuned knob lands on an older, already-known theory.
@@ -63,7 +62,7 @@ Two details: the turn never gets narrower than about a factor of 15 in density, 
 
 When γ was fitted material by material in chemistry, most values landed near 1. They were fitted, not predicted, and nothing in the curve singles out γ ≈ 1.`,
     numbers: `Predicted correlation +0.55, measured −0.55: the same size, opposite sign. The 0.55 is the correlation between the formula's γ and how far each galaxy sits from the standard galaxy rotation relation.`,
-    highlight: 'γ is the setting on the dial. We tried three ways to set it. A rule for predicting it failed. The value we first chose did a little worse than an older theory, MOND, on galaxies, and the Solar System rules it out. The value that fits galaxies best turns the equation into MOND.',
+    highlight: 'γ is the setting on the dial: how early and how gradually C turns on. None of three ways of setting it survived.',
   },
   {
     title: 'Scale Up: Galaxies',
@@ -82,7 +81,8 @@ Synchronism tried a third answer: where matter is thin, gravity gets a boost, an
   },
   {
     title: 'Scale Down: Quantum Measurement',
-    content: `What if "wave function collapse" isn't a special event? What if it's just a system
+    content: `Underneath, Synchronism pictures the universe as one grid of cells that all update together, tick by tick, on one clock. A particle, or an observer, is a pattern that keeps repeating on that grid.
+What if "wave function collapse" isn't a special event? What if it's just a system
     crossing the MRH — the Markov Relevancy Horizon — where correlations decay below the noise floor?
     No observer needed. No consciousness required. Just a boundary crossing.
     (A whisper in a loud room is still there, but nobody can pick it out.)
@@ -145,7 +145,7 @@ export default function FirstEncounter() {
         <p style={{ margin: 0, color: 'var(--color-text-secondary)', lineHeight: 1.7 }}>
           <strong style={{ color: 'var(--color-accent-blue)' }}>Coherence</strong> is how collectively a group of things behaves.
           A marching band moving in lockstep: high coherence. A crowd wandering in a plaza: low coherence.
-          Synchronism tried to capture this in <em>one equation</em>. The equation measures only crowding; card C shows why that matters.
+          Synchronism tried to capture this in <em>one equation</em>. The equation measures only crowding; Section C shows why that matters.
         </p>
       </div>
 

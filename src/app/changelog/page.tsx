@@ -178,6 +178,13 @@ export default function Changelog() {
   Until 2026-12-16 the Bell row said every local substrate is excluded by data. That holds only if the measurement settings are freely chosen, as the same cell said further down.
 </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/" style={{ color: 'var(--color-accent-blue)' }}>/</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-18 revision note: history notes cut from the Quantum and Consciousness topic cards</summary>
+          The Quantum Physics card ended: &ldquo;(This card read &lsquo;Reparametrization&rsquo; and &lsquo;Born rule: equivalent to Zurek/Carroll-Sebens&rsquo; until 2026-10-23, a day after its destination page went back to Speculative.)&rdquo; The Consciousness card ended: &ldquo;(A &lsquo;C &asymp; 0.64 also rejected at p &lt; 0.0001&rsquo; claim previously shown here had no source and was removed 2026-07-08.)&rdquo; Both are history, not the cards&apos; current status.
+        </details>
+          </div>
         </section>
         <section id="from-honest-assessment" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/honest-assessment" style={{ color: 'inherit' }}>Honest Assessment</Link></h2>
@@ -404,6 +411,13 @@ export default function Changelog() {
   <summary style={{ cursor: 'pointer' }}>2026-12-16 revision note: Until 2026-12-16 a 432-word paragraph headed “What failed, in one…</summary>
   Until 2026-12-16 a 432-word paragraph headed &ldquo;What failed, in one paragraph &mdash; no jargon&rdquo; sat here. It repeated the box above it. Its count of the six refutations by kind (two on the framework&apos;s own content, one that disfavours it at about 2&sigma;, one unmeetable registration, one inherited from MOND, one Bell construction check) is in the ledger. The velocity-exponent paragraph lower down led with V<sup>+2</sup>, an &ldquo;inverted&rdquo; exponent, and a magnitude 240&times;&ndash;300,000&times; too high (withdrawn 2026-08-28).
 </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#if-you-read-nothing-else" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#if-you-read-nothing-else</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-18 revision note: the authorship paragraph shortened; the decisions table moved under its own heading</summary>
+          The &ldquo;Who is doing this work&rdquo; paragraph above the first heading ran to about 250 words and carried a history note: until 2026-11-11 five notes on the site said &ldquo;expert review&rdquo; or &ldquo;independent reviews&rdquo;, and all five were simulated-visitor personas. The paragraph now states who does the work in about 110 words. The 13-row table of decisions queued on the project lead, which sat right after the beginner box, now has its own heading (Decisions Pending on the Project Lead) below the count and the refutation ledger; its anchor <code>#pending-decisions</code> is unchanged.
+        </details>
           </div>
         </section>
         <section id="from-for-researchers" style={{ scrollMarginTop: '5rem' }}>
@@ -731,6 +745,13 @@ export default function Changelog() {
   <summary style={{ cursor: 'pointer' }}>2026-12-16 revision note: Until 2026-12-16 this card and Honest Assessment said quadratic Lorentz…</summary>
   Until 2026-12-16 this card and Honest Assessment said quadratic Lorentz violation is &ldquo;generic to LQG and causal-set models&rdquo;. Causal sets are discrete without violating Lorentz invariance.
 </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers#ot-wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers#ot-wide-binaries</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-18 revision note: the Banik et al. 2024 velocity-tail reading withdrawn</summary>
+          Until 2026-12-18 this item and the Wide Binaries status box said that, read under Newton with our model, the velocity tail Banik et al. 2024 fitted needs 0.43&ndash;0.47 companions per star, and the table row said 0.45&ndash;0.5 &ldquo;matches&rdquo; that tail. We had applied a RUWE cut the paper does not use; with its own chi-square cut the tail needs 0.31&ndash;0.42 (explorer 2026-12-17, PREREG <code>26c761f</code>). The item also said &ldquo;Why our mock needs twice that is not known; it may be the mock.&rdquo; Given the same tail, our mock and Pittordis et al.&apos;s agree, so it was not the mock.
+        </details>
           </div>
         </section>
         <section id="from-tier-1-existing" style={{ scrollMarginTop: '5rem' }}>
@@ -1391,6 +1412,31 @@ export default function Changelog() {
   <summary style={{ cursor: 'pointer' }}>2026-12-16 revision note: Until 2026-12-16 the wide-binary section said the framework predicts a…</summary>
   Until 2026-12-16 the wide-binary section said the framework predicts a &ldquo;stronger anomaly in denser stellar fields&rdquo;. The sign was wrong (the boost falls as density rises), and the density version predicts no signal in that test at all. The page also said the tanh-log family maps onto itself under the action-derived dynamics; that is approximate, and fails for &gamma; &gt; 1. From 2026-10-24 to 2026-11-06 the TEST-25 paragraph said the galaxy-level intersection with Cassini was &ldquo;narrow, not empty&rdquo;; that relied on a pass computed with a&#x2080; held fixed.
 </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-rotation" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-rotation</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-18 revision note: the 2026-08-04 C-convention box, replaced by one paragraph</summary>
+          <div style={{ background: 'rgba(239,68,68,0.06)', border: '1px solid rgba(239,68,68,0.28)', borderRadius: '0.375rem', padding: '0.75rem 1rem', marginBottom: '1rem', fontSize: '0.9rem', color: 'var(--color-text-secondary)' }}>
+          <strong style={{ color: '#ef4444' }}>C-convention note (2026-08-04):</strong> the site ran
+          three mutually exclusive readings of the substitution above: the Galaxy Curve Plotter originally coded
+          v² = v<sub>b</sub>² + (V<sub>flat</sub>·C)² (since its 2026-10-08 rewire that is the dashed curve; the solid
+          curve is floored division, below), i.e. g<sub>obs</sub> = C·g<sub>bar</sub> shifted into an
+          amplitude term; the f<sub>DM</sub> = 1 − C identity on{' '}
+          <Link href="/tier-1-existing" style={{ color: '#ef4444' }}>Tier 1</Link> implies
+          g<sub>obs</sub> = g<sub>bar</sub>/C; and{' '}
+          <Link href="/mond-unification" style={{ color: '#ef4444' }}>Relation to MOND</Link>&apos;s prose then said
+          g<sub>obs</sub> = C·g<sub>bar</sub> directly &mdash; since corrected there to g<sub>bar</sub>/C, so{' '}
+          <strong>two readings are live today</strong>: the plotter&apos;s amplitude term and g<sub>bar</sub>/C, whose
+          field-equation form (and where the two part company in a disc) is written out on{' '}
+          <Link href="/coherence-function#how-c-enters-dynamics" style={{ color: '#ef4444' }}>Coherence Function</Link>. On the site&apos;s own five plotter galaxies these three
+          laws miss the observed curve in three different directions &mdash; roughly 10²&ndash;10³× high,
+          converging on Newtonian, and 10²&ndash;10³× low &mdash; and no calibration reconciles them, because the
+          disagreement is a functional-form mismatch (delivered boost falls exponentially with radius under an
+          exponential disk; a flat curve needs it to rise roughly linearly), not an amplitude one. This plotter
+          shows the amplitude reading only; it is not necessarily the framework&apos;s asserted one.
+        </div>
+        </details>
           </div>
         </section>
         <section id="from-mond-unification" style={{ scrollMarginTop: '5rem' }}>

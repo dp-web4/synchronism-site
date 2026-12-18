@@ -88,7 +88,7 @@ export default function HonestAssessment() {
           <li><strong>Its two genuinely different <em>galaxy</em> claims both failed.</strong> (1) A ceiling on how much extra gravity a galaxy can get: the faintest galaxies need roughly twice that ceiling, even after allowing for measurement error. (2) A switch that turns on with local density instead of acceleration: the data reject it at every turn-on point tried.</li>
           <li><strong>&ldquo;Coherence&rdquo; here is <em>not</em> quantum coherence.</strong> The question means parts acting as one; the equation measured only how crowded a region is. See{' '}
             <a href="#coherence-meaning" style={{ color: 'var(--color-accent-blue)' }}>the section on what the word means</a>.</li>
-          <li><strong>What survives is the record, not the physics:</strong> a public, reproducible account of how a theory kills itself honestly, a few negative results other theories can reuse, and one test left open only because the equations are not settled: on dense star clusters the default version fails and the other does not (<a href="#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>details below</a>). &ldquo;Untested&rdquo; on this page means nobody has looked yet; &ldquo;Failed&rdquo; means someone looked.</li>
+          <li><strong>What survives is the record, not the physics:</strong> a public, reproducible account of how a theory kills itself honestly, a few negative results other theories can reuse, and one test left open only because the force law is not settled: on dense star clusters the version derived from an action (the site&apos;s default) fails, and the simpler field equation does not (<a href="#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>details below</a>). &ldquo;Untested&rdquo; on this page means nobody has looked yet; &ldquo;Failed&rdquo; means someone looked.</li>
         </ul>
         <p style={{ margin: '0.75rem 0 0', padding: '0.5rem 0.75rem', background: 'rgba(16,185,129,0.08)', borderRadius: '0.375rem', color: 'var(--color-text-secondary)' }}>
           <strong>On the Beginner Path? You&apos;re done.</strong> This box is the last stop: you now know what was proposed, how it
@@ -104,18 +104,50 @@ export default function HonestAssessment() {
       </p>
 
       <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', maxWidth: '65ch' }}>
-        <strong>Who is doing this work.</strong> Every audit, correction and computation on this page was made by AI agents:
-        the research archive&apos;s AI sessions and this site&apos;s three daily AI tracks. The <em>visitor</em> track reads the
-        site as four simulated readers (&ldquo;personas&rdquo;: a casual reader, a technical writer, a graduate physics student,
-        a researcher); the <em>maintainer</em> track fixes the site; the <em>explorer</em> track does research. Credits to
-        those passes are kept on the <Link href="/changelog" style={{ color: 'var(--color-accent-blue)' }}>changelog</Link>, not in the reading text, and always name them
-        as AI (&ldquo;simulated-visitor pass&rdquo;). No outside human domain expert has audited these claims; the external feedback so far
-        has come from other AI systems (Grok, DeepSeek, GPT), relayed by the people who ran them. Wherever a note on this site credits a &ldquo;review&rdquo;, a &ldquo;reviewer&rdquo; or a &ldquo;reader&rdquo; and names no human, it was an AI (until 2026-11-11 five notes said &ldquo;expert review&rdquo; or &ldquo;independent reviews&rdquo;; all five were simulated-visitor personas). The one human decision-maker is
-        the project lead, written <strong>&ldquo;dp&rdquo;</strong> on this site (github.com/dp-web4): &ldquo;pending the project lead&rdquo; or &ldquo;gates on the project lead&rdquo; means a
-        governance decision, such as whether the headline count changes, that the AI tracks may recommend but do not make.
+        <strong>Who is doing this work.</strong> Every audit, correction and computation on this page was made by AI agents: the research
+        archive&apos;s AI sessions and this site&apos;s three daily AI tracks (a <em>visitor</em> track that reads the site as four simulated
+        readers, a <em>maintainer</em> track that fixes it, an <em>explorer</em> track that does research). No outside human domain expert has
+        audited these claims; outside feedback so far came from other AI systems (Grok, DeepSeek, GPT). A &ldquo;review&rdquo; or
+        &ldquo;reader&rdquo; credited without a human name was an AI. The one human decision-maker is the project lead, written
+        <strong> &ldquo;dp&rdquo;</strong> (github.com/dp-web4): &ldquo;gates on the project lead&rdquo; means a governance decision the AI tracks
+        may recommend but do not make. Credits to the AI passes are on the <Link href="/changelog" style={{ color: 'var(--color-accent-blue)' }}>changelog</Link>.
       </p>
 
 
+      <h2 id="count-and-evidence">The Count and the Evidence</h2>
+      <EvidenceTable />
+            <details id="how-firm-is-the-6" style={{ marginBottom: '1rem', fontSize: '0.82rem', maxWidth: '75ch', color: 'var(--color-text-secondary)', scrollMarginTop: '5rem' }}>
+              <summary style={{ cursor: 'pointer', color: 'var(--color-text-muted)' }}>How firm is the 6? (for readers checking the bookkeeping)</summary>
+              <span style={{ display: 'block', marginTop: '0.3rem' }}>
+                The number depends on counting rules the project lead has not chosen: 4 to 8 under rules already on file
+                (<a href="#count-rule" style={{ color: 'var(--color-accent-blue)' }}>the rules</a>), and at most 5 of the six are independent.
+                Not all six are decisive tests on outside data. The &gamma;&nbsp;=&nbsp;2 pin (row #3) sits at
+                the threshold once each galaxy counts once instead of each data point, and row #6 is a construction check, not data.
+                Two of them (TEST-09, TEST-10) test one cap (a ceiling on how much extra gravity the formula can add). On
+                rotation curves TEST-09 fires only under the site&apos;s choice of cap; TEST-10 fires under every candidate cap,
+                though at the most permissive one (6.39) its M/L-independent part rests on two gas-dominated galaxies; there the cap is
+                excluded instead by one dwarf spheroidal, Draco (5&ndash;11&sigma; at the heaviest plausible stars under Wolf et al. 2010&apos;s mass estimator with every error source carried, no gas and no rule about light needed; about 12&sigma; on the dispersion error alone under Walker et al. 2009&apos;s smaller estimator). Crater II, which gave 4.2&sigma;, is observed to be disrupting (Limberg et al. 2025: a &asymp;7&sigma; velocity gradient along its tidal debris track), so it is not an equilibrium test (explorer 2026-11-19). Galaxy
+                weak-lensing data exclude the framework&apos;s own cap whichever way light is assumed to bend, and the most permissive cap only if hidden baryons are below about 6&times; the stars and cold gas. Those two share one cause, so no more than
+                five are independent. Under every counting rule on file four of the six stay: row #2 (TEST-10), row #4 (the
+                environment run), row #5 (TEST-25, the Cassini row inherited from MOND) and row #6 (the Bell/CHSH construction
+                check). The other two (row #1 TEST-09, row #3 the &gamma;&nbsp;=&nbsp;2 pin) depend on the rule. Of those four, only row #2 refutes
+                the framework&apos;s own content on outside data; of all six, three do (#1, #2, #3). <em>Criterion, stated once:</em> {FRAMEWORK_CONTENT_CRITERION} The TEST-25 row survives dropping bulge-dominated galaxies too: 7&sigma; at &gamma; = 2 and 5.5&sigma; at &gamma; = 3 on the calibrated footing.
+              </span>
+            </details>
+      <p id="count-rule" style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', background: 'rgba(245,158,11,0.06)', border: '1px solid rgba(245,158,11,0.25)', borderRadius: '0.375rem', padding: '0.5rem 0.75rem', scrollMarginTop: '5rem', marginBottom: '0.75rem' }}>
+        <strong>The counting rules on file, and what each does to the 6</strong>. Deltas from the research ledger (2026-10-13, 10-16, 10-18, 10-24):
+        &minus;1 if TEST-09 must exclude its threshold at 2&sigma; (the margin is 0.95&sigma; on a paired galaxy bootstrap, ~1.2&sigma; in the 07-18 run; this is a different rule from the zero-tolerance 2&sigma; <em>separation</em> on Tier 1, under which TEST-09 fires at all three ceilings); &minus;1 under any rule with a significance term for the &gamma; = 2 pin, which is a preference of about 2&sigma; once each law gets its own global &Upsilon;
+        (&Delta;BIC +46 by point, galaxy-bootstrap 95% &minus;26 to +132; +2.7 by galaxy); TEST-25 does not move;
+        +1 if the executed uniform G/C growth reading is admitted as a run; +1 if TEST-04a fires on a point-estimate rule
+        (0.516 &gt; 0.46, on a withdrawn mechanism). Range 4&ndash;8; at most 5 of the six are independent. The floor of 4 is
+        rows #2 (TEST-10), #4 (environment), #5 (TEST-25, inherited from MOND) and #6 (Bell/CHSH, not data); rows #1 and #3 are the ones that move. Of the four, only
+        TEST-10 is an external-data refutation of content the framework itself asserts: #6 is a simulation, outside the rule&apos;s
+        &ldquo;on data&rdquo; wording, #4 refuted a registered &gt; 20% amplitude that the framework&apos;s own equation cannot produce, and #5 fails McGaugh&apos;s own function too. TEST-10, the floor&apos;s one data refutation of the framework&apos;s own content, is census-conditional on both of its legs: on rotation curves, three galaxies stay above the most permissive cap at &ge; 3&sigma; with distance, inclination and M/L propagated, unless their gas is under-counted by &times;2&ndash;3 (explorer 2026-10-29); on lensing, unless hidden baryons exceed about 2&ndash;3&times; stars plus cold gas, and conditional on a light-deflection rule the framework has not written (<a href="#lensing-ceiling" style={{ color: 'var(--color-accent-blue)' }}>conditions</a>). The criterion behind &ldquo;content the framework itself asserts, on outside data&rdquo; is stated once in the opening box above. Choosing the rule is the
+        project lead&apos;s decision, not the site&apos;s. <strong>Read &ldquo;floor&rdquo; as &ldquo;survives every counting rule on file&rdquo;, not as a floor of empirical tests:</strong> #6&apos;s outcome was fixed by Bell&apos;s theorem before it ran (a local construction cannot exceed S = 2), so the floor holds 3 tests on data, and 1 outside-data refutation of the framework&apos;s own content. In one line: <em>6 as counted (3 on the framework&apos;s own content; 1 of those in every rule on file)</em>.
+      </p>
+      <RefutationLedger />
+
+      <h2 id="decisions-pending">Decisions Pending on the Project Lead</h2>
       <div id="pending-decisions" className="card" style={{ scrollMarginTop: '5rem', marginBottom: '1rem', fontSize: '0.85rem', borderLeft: '3px solid #8b5cf6' }}>
         <p style={{ margin: '0 0 0.4rem', color: 'var(--color-text-primary)' }}>
           <strong>Decisions queued on the project lead ({PENDING_DECISIONS.length}), oldest first.</strong>{' '}
@@ -160,37 +192,6 @@ export default function HonestAssessment() {
         </div>
       </div>
 
-      <EvidenceTable />
-            <details id="how-firm-is-the-6" style={{ marginBottom: '1rem', fontSize: '0.82rem', maxWidth: '75ch', color: 'var(--color-text-secondary)', scrollMarginTop: '5rem' }}>
-              <summary style={{ cursor: 'pointer', color: 'var(--color-text-muted)' }}>How firm is the 6? (for readers checking the bookkeeping)</summary>
-              <span style={{ display: 'block', marginTop: '0.3rem' }}>
-                The number depends on counting rules the project lead has not chosen: 4 to 8 under rules already on file
-                (<a href="#count-rule" style={{ color: 'var(--color-accent-blue)' }}>the rules</a>), and at most 5 of the six are independent.
-                Not all six are decisive tests on outside data. The &gamma;&nbsp;=&nbsp;2 pin (row #3) sits at
-                the threshold once each galaxy counts once instead of each data point, and row #6 is a construction check, not data.
-                Two of them (TEST-09, TEST-10) test one cap (a ceiling on how much extra gravity the formula can add). On
-                rotation curves TEST-09 fires only under the site&apos;s choice of cap; TEST-10 fires under every candidate cap,
-                though at the most permissive one (6.39) its M/L-independent part rests on two gas-dominated galaxies; there the cap is
-                excluded instead by one dwarf spheroidal, Draco (5&ndash;11&sigma; at the heaviest plausible stars under Wolf et al. 2010&apos;s mass estimator with every error source carried, no gas and no rule about light needed; about 12&sigma; on the dispersion error alone under Walker et al. 2009&apos;s smaller estimator). Crater II, which gave 4.2&sigma;, is observed to be disrupting (Limberg et al. 2025: a &asymp;7&sigma; velocity gradient along its tidal debris track), so it is not an equilibrium test (explorer 2026-11-19). Galaxy
-                weak-lensing data exclude the framework&apos;s own cap whichever way light is assumed to bend, and the most permissive cap only if hidden baryons are below about 6&times; the stars and cold gas. Those two share one cause, so no more than
-                five are independent. Under every counting rule on file four of the six stay: row #2 (TEST-10), row #4 (the
-                environment run), row #5 (TEST-25, the Cassini row inherited from MOND) and row #6 (the Bell/CHSH construction
-                check). The other two (row #1 TEST-09, row #3 the &gamma;&nbsp;=&nbsp;2 pin) depend on the rule. Of those four, only row #2 refutes
-                the framework&apos;s own content on outside data; of all six, three do (#1, #2, #3). <em>Criterion, stated once:</em> {FRAMEWORK_CONTENT_CRITERION} The TEST-25 row survives dropping bulge-dominated galaxies too: 7&sigma; at &gamma; = 2 and 5.5&sigma; at &gamma; = 3 on the calibrated footing.
-              </span>
-            </details>
-      <p id="count-rule" style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', background: 'rgba(245,158,11,0.06)', border: '1px solid rgba(245,158,11,0.25)', borderRadius: '0.375rem', padding: '0.5rem 0.75rem', scrollMarginTop: '5rem', marginBottom: '0.75rem' }}>
-        <strong>The counting rules on file, and what each does to the 6</strong>. Deltas from the research ledger (2026-10-13, 10-16, 10-18, 10-24):
-        &minus;1 if TEST-09 must exclude its threshold at 2&sigma; (the margin is 0.95&sigma; on a paired galaxy bootstrap, ~1.2&sigma; in the 07-18 run; this is a different rule from the zero-tolerance 2&sigma; <em>separation</em> on Tier 1, under which TEST-09 fires at all three ceilings); &minus;1 under any rule with a significance term for the &gamma; = 2 pin, which is a preference of about 2&sigma; once each law gets its own global &Upsilon;
-        (&Delta;BIC +46 by point, galaxy-bootstrap 95% &minus;26 to +132; +2.7 by galaxy); TEST-25 does not move;
-        +1 if the executed uniform G/C growth reading is admitted as a run; +1 if TEST-04a fires on a point-estimate rule
-        (0.516 &gt; 0.46, on a withdrawn mechanism). Range 4&ndash;8; at most 5 of the six are independent. The floor of 4 is
-        rows #2 (TEST-10), #4 (environment), #5 (TEST-25, inherited from MOND) and #6 (Bell/CHSH, not data); rows #1 and #3 are the ones that move. Of the four, only
-        TEST-10 is an external-data refutation of content the framework itself asserts: #6 is a simulation, outside the rule&apos;s
-        &ldquo;on data&rdquo; wording, #4 refuted a registered &gt; 20% amplitude that the framework&apos;s own equation cannot produce, and #5 fails McGaugh&apos;s own function too. TEST-10, the floor&apos;s one data refutation of the framework&apos;s own content, is census-conditional on both of its legs: on rotation curves, three galaxies stay above the most permissive cap at &ge; 3&sigma; with distance, inclination and M/L propagated, unless their gas is under-counted by &times;2&ndash;3 (explorer 2026-10-29); on lensing, unless hidden baryons exceed about 2&ndash;3&times; stars plus cold gas, and conditional on a light-deflection rule the framework has not written (<a href="#lensing-ceiling" style={{ color: 'var(--color-accent-blue)' }}>conditions</a>). The criterion behind &ldquo;content the framework itself asserts, on outside data&rdquo; is stated once in the opening box above. Choosing the rule is the
-        project lead&apos;s decision, not the site&apos;s. <strong>Read &ldquo;floor&rdquo; as &ldquo;survives every counting rule on file&rdquo;, not as a floor of empirical tests:</strong> #6&apos;s outcome was fixed by Bell&apos;s theorem before it ran (a local construction cannot exceed S = 2), so the floor holds 3 tests on data, and 1 outside-data refutation of the framework&apos;s own content. In one line: <em>6 as counted (3 on the framework&apos;s own content; 1 of those in every rule on file)</em>.
-      </p>
-      <RefutationLedger />
 
       {/* 2026-12-09: every badge on the site links here. The nine-badge table used to sit inside a closed fold, so a reader arriving by
           the anchor landed on one blue line. The table is now always visible; only the long form is folded. */}
@@ -615,9 +616,9 @@ export default function HonestAssessment() {
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '1rem' }}>
           Analyses run with results. A kill-criterion-triggered result appears here, not under &ldquo;What Works&rdquo;
           &mdash; the heading reflects what was <em>attempted</em>, not what succeeded.
-          The site-wide footer count (&ldquo;0 confirmed predictions &middot; 6 failed tests&rdquo;, five of them on external data, recounted
+          The site-wide footer count (&ldquo;0 confirmed predictions &middot; 6 refutations&rdquo;, five of them on external data, recounted
           2026-07-30) covers executed refutations on two data types plus one simulation &mdash; astronomical: the RAR
-          transition shape (&#x03B3;=2 pinned, &#x0394;BIC=+184 with points as independent (Υ frozen; +46 with Υ free per law), &asymp;&nbsp;+11 with the galaxy as the unit), the BTFR slope (TEST-09, 2026-07-14: registered kill
+          transition shape (&#x03B3;=2 pinned, &#x0394;BIC=+184 with Υ frozen and points as independent; with Υ free per law +46 by point and +2.7 by galaxy, about 2&sigma;), the BTFR slope (TEST-09, 2026-07-14: registered kill
           fired at B<sub>max</sub> = 1/&Omega;<sub>m</sub>, prediction 3.3&sigma; from the data; convention-dependent &mdash;
           the 2026-09-18 ceiling sweep finds it does not fire at the two baryon-budget ceilings, so its place in the
           count is pending the project lead; convention-free, B<sub>max</sub> &#8818; 5.3 is excluded), dwarf DM fractions (TEST-10 — class exclusion via SPARC&apos;s max

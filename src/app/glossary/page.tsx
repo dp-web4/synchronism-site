@@ -58,7 +58,7 @@ export default function Glossary() {
         <strong>New here? Start with these ten.</strong> One line each; the name links to the full entry.
         <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.2rem', display: 'flex', flexDirection: 'column', gap: '0.2rem' }}>
           {([
-            ['Coherence', 'a score from 0 (parts act independently) to 1 (parts act together). On this site read it as a crowdedness score; it is not the “quantum coherence” of popular science.'],
+            ['Coherence', 'parts acting together, like a marching band. The site’s question is about this. The tested equation’s C was proposed as a measure of it but scores only crowding. Not the “quantum coherence” of popular science.'],
             ['Density (ρ)', 'how much stuff is packed into a volume. It is the input the equation was written for.'],
             ['γ', 'a dial that sets how early and how gradually the equation’s S-shaped switch turns on.'],
             ['tanh', 'an S-shaped curve that rises from 0 and levels off at 1.'],
@@ -67,7 +67,7 @@ export default function Glossary() {
             ['Reparametrization', 'a result that turns out to be existing physics written in different symbols, so it predicts nothing new.'],
             ['Refutation (executed)', 'a test with a stated failure condition that was actually run, and that the idea failed.'],
             ['σ (statistical)', 'how many standard deviations a result sits from what was expected. About 2σ is weak; 5σ is the usual bar for a discovery.'],
-            ['MRH', 'the bubble of surroundings that matter for a thing. An atom does not feel the Andromeda galaxy.'],
+            ['MRH', 'Markov Relevancy Horizon: the bubble of surroundings that matter for a thing. An atom does not feel the Andromeda galaxy.'],
           ] as [string, string][]).map(([t, d]) => (
             <li key={t}><a href={`#${encodeURIComponent(t)}`} style={{ color: 'var(--color-accent-blue)' }}>{t}</a>: {d}</li>
           ))}

@@ -1,0 +1,9 @@
+alpha=1.0 bin 0.3-0.7: data core 0.759, binaries 0.815 | pss: core f=+0.249 tail f=0.204 | pss_ruweonly: core f=+0.175 tail f=0.103 |
+alpha=1.0 bin 0.7-1.4: data core 0.754, binaries 0.813 | pss: core f=+0.212 tail f=0.194 | pss_ruweonly: core f=+0.171 tail f=0.177 |
+alpha=1.0 bin 1.4-3.0: data core 0.726, binaries 0.810 | pss: core f=+0.268 tail f=0.177 | pss_ruweonly: core f=+0.227 tail f=0.168 |
+alpha=1.3 bin 0.3-0.7: data core 0.759, binaries 0.818 | pss: core f=+0.264 tail f=0.188 | pss_ruweonly: core f=+0.178 tail f=0.105 |
+alpha=1.3 bin 0.7-1.4: data core 0.754, binaries 0.821 | pss: core f=+0.248 tail f=0.217 | pss_ruweonly: core f=+0.193 tail f=0.170 |
+alpha=1.3 bin 1.4-3.0: data core 0.726, binaries 0.814 | pss: core f=+0.273 tail f=0.171 | pss_ruweonly: core f=+0.232 tail f=0.160 |
+alpha=1.7 bin 0.3-0.7: data core 0.759, binaries 0.826 | pss: core f=+0.290 tail f=0.188 | pss_ruweonly: core f=+0.201 tail f=0.096 |
+alpha=1.7 bin 0.7-1.4: data core 0.754, binaries 0.826 | pss: core f=+0.263 tail f=0.210 | pss_ruweonly: core f=+0.198 tail f=0.153 |
+alpha=1.7 bin 1.4-3.0: data core 0.726, binaries 0.817 | pss: core f=+0.292 tail f=0.181 | pss_ruweonly: core f=+0.243 tail f=0.166 |

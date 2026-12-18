@@ -1,0 +1,19 @@
+parent=pm005  NSIM=400000
+
+bin 0.3-0.7 kau: N=5933 observed tail T=64  (T/N=0.0108)
+  pure-binary window fraction Pb=0.00009 -> leakage 0.5 pairs (0.9% of tail); no mass error: 0.7
+  kernel pss           Pt=0.0541  expected at f=0.10:  32.6   f needed: 0.198
+  kernel pss_ruweonly  Pt=0.1027  expected at f=0.10:  61.4   f needed: 0.104
+  kernel cy            Pt=0.0491  expected at f=0.10:  29.6   f needed: 0.218
+
+bin 0.7-1.4 kau: N=4907 observed tail T=95  (T/N=0.0194)
+  pure-binary window fraction Pb=0.00022 -> leakage 1.1 pairs (1.2% of tail); no mass error: 1.2
+  kernel pss           Pt=0.0873  expected at f=0.10:  43.8   f needed: 0.220
+  kernel pss_ruweonly  Pt=0.1136  expected at f=0.10:  56.7   f needed: 0.169
+  kernel cy            Pt=0.0889  expected at f=0.10:  44.6   f needed: 0.216
+
+bin 1.4-3.0 kau: N=3803 observed tail T=94  (T/N=0.0247)
+  pure-binary window fraction Pb=0.00118 -> leakage 4.5 pairs (4.8% of tail); no mass error: 3.4
+  kernel pss           Pt=0.1348  expected at f=0.10:  55.3   f needed: 0.176
+  kernel pss_ruweonly  Pt=0.1450  expected at f=0.10:  59.2   f needed: 0.164
+  kernel cy            Pt=0.1334  expected at f=0.10:  54.8   f needed: 0.178

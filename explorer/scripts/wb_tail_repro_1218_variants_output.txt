@@ -1,0 +1,6 @@
+mine (Chae chain)                norm=all   T= 64 N= 5933 f=0.209  T= 95 N= 4907 f=0.210  T= 94 N= 3803 f=0.191
+mine (Chae chain)                norm=lt1.5 T= 64 N= 5864 f=0.189  T= 95 N= 4802 f=0.206  T= 94 N= 3691 f=0.155
+mine + d>50 + mass gate          norm=all   T= 60 N= 5252 f=0.207  T= 94 N= 4309 f=0.241  T= 90 N= 3298 f=0.184
+mine + d>50 + mass gate          norm=lt1.5 T= 60 N= 5187 f=0.209  T= 94 N= 4205 f=0.196  T= 90 N= 3195 f=0.158
+12-17 sample (R,PM,d>50,gate)    norm=all   T= 65 N= 5467 f=0.226  T= 96 N= 4430 f=0.202  T= 94 N= 3428 f=0.181
+12-17 sample (R,PM,d>50,gate)    norm=lt1.5 T= 65 N= 5397 f=0.186  T= 96 N= 4323 f=0.196  T= 94 N= 3320 f=0.166

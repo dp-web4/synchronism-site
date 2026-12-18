@@ -18,3 +18,8 @@ One eccentricity index, less steep than theirs, brings the core to at least 0.18
 
 ## Rule
 Another group's number. It goes to the authors before it goes on a page.
+
+## Explorer note, 2026-12-18
+The reproduction (`findings/close-pair-tail-count-reproduces-but-...-drop-the-chae-yoon-question.md`) ran a light version of this topic. The core share (ṽ < 0.8) asks for *more* triples than the tail (0.17–0.29) under e^1.0, e^1.3 and e^1.7, and the e-prior moves it by only ±0.03.
+The mechanism "core gives 0.10 because of the e prior" got no support, but it's untested with Chae & Yoon's own statistic. The dominant uncertainty is which cuts the kernel carries (ipd/Lobster), not the e prior.
+**Recommend deprioritizing.** The PSS group published the general argument on 2026-12-01 (arXiv:2612.01848), and the question doesn't bear on Synchronism.

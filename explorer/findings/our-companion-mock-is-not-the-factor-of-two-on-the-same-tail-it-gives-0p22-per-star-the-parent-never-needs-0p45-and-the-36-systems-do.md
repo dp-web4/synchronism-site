@@ -36,6 +36,10 @@ the circular speed, which only a companion (or a chance pair) can produce.
    That statistic was chosen on 11-09 after seeing the 36, so this is not a clean p-value.
 
 ## A second result, inside one catalogue
+> **Checked 2026-12-18 by an independent script** (`close-pair-tail-count-reproduces-but-the-fraction-it-needs-depends-on-cuts-the-catalogue-does-not-have-drop-the-chae-yoon-question.md`).
+> The counts reproduce to within 6%. The needed fraction is 0.20 / 0.22 / 0.18 on a second PSS rebuild. It falls to 0.10 / 0.17 / 0.16 when the kernel drops the ipd and Lobster cuts, which this catalogue doesn't apply.
+> "About 2.5×" becomes 1.7–2.2× in the 0.7–1.4 kAU bin. The draft question below is withdrawn. The PSS group published the general argument on 1 Dec 2026 (arXiv:2612.01848).
+
 Chae & Yoon 2026 fix the triple fraction after RUWE < 1.2 from the *core* of the velocity distribution of close pairs and get 0.10 ± 0.03. I counted the *tail* of the same
 public catalogue in close pairs, where no one disputes gravity:
 

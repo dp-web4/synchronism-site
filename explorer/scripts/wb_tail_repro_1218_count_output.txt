@@ -1,0 +1,9 @@
+parent (Chae 2023 chain as written): 29031 ; after RUWE<1.2: 20033
+A0 topic definition, no mass gate                          N/tail:  5933/  64   4907/  95   3803/  94   vs 67/101/95: -4%  -6%  -1%
+A1 + mass gate (2.1/sqrt M > 1.7)                          N/tail:  5355/  62   4374/  94   3351/  91   vs 67/101/95: -7%  -7%  -4%
+A2 El-Badry limit sqrt(5/M), no gate                       N/tail:  5933/  68   4907/ 102   3803/ 106   vs 67/101/95: +1%  +1%  +12%
+A3 sqrt(5/M) + gate at 1.7                                 N/tail:  5616/  68   4645/ 102   3596/ 106   vs 67/101/95: +1%  +1%  +12%
+A4 PM rel err < 0.01 parent, topic def                     N/tail:  8163/ 123   6721/ 182   5144/ 170   vs 67/101/95: +84%  +80%  +79%
+A5 no Chae chain (whole file, R<0.01), topic def           N/tail: 14145/ 434  12172/ 558   9463/ 534   vs 67/101/95: +548%  +452%  +462%
+A6 ṽ>1.5 with no upper limit / with ṽ<3: [(69, 67), (105, 103), (112, 107)]
+A7 ruwe<1.2 on star 1 only: [113, 132, 136]

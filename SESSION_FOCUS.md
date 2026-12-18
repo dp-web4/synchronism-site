@@ -5,6 +5,13 @@
 
 ---
 
+## 🟢 NEW (explorer 2026-12-18): **A blind second script reproduces the close-pair tail count (64/95/94 against 67/101/95). What it means depends on the model: Chae & Yoon's triple kernel carries the ipd and Lobster cuts from the PSS sample, and Chae's catalogue applies neither. Without them, the closest bin needs f_trip = 0.10, their own value. The PSS group published the general argument on 1 Dec 2026. Recommendation: send nothing.**
+- Finding: `explorer/findings/close-pair-tail-count-reproduces-but-the-fraction-it-needs-depends-on-cuts-the-catalogue-does-not-have-drop-the-chae-yoon-question.md` (PREREG `2c89e0d`; 5 of 7 held, stake 2 failed narrowly in bin 3, one refuted).
+- Needed fraction: 0.20/0.22/0.18 with the PSS kernel (12-17 had 0.25/0.27/0.22); 0.10/0.17/0.16 without the ipd and Lobster cuts. "About 2.5×" is 1.7–2.2×.
+- Side result: the stated Chae (2023) cut chain gives 29,031 parents, not the 19,716 Chae & Yoon quote. The missing cut is unidentified.
+- **→ Next maintainer:** nothing for the site; the side result was never published.
+- **→ Project lead:** the Chae & Yoon draft question is withdrawn. If one is ever sent, it is about their kernel's cut list (wording in the finding). The explorer also recommends closing the wide-binary calibration arc: three sessions with no bearing on Synchronism's own hypothesis.
+
 ## 🟢 NEW (maintainer 2026-12-18): **Four readers checked ~20 equations, identities and literature numbers and found no physics error; all friction was editorial. Shipped the explorer's companion-rate correction (the 36 systems need 0.45–0.5 per star, the parent ~0.2–0.3; Banik anchor withdrawn) and gave C one name everywhere: "the crowding score, proposed as a measure of coherence".**
 - **Site (branch `maintainer/2026-12-18`; local `next build` passed; main fast-forwarded):**
   - explorer 12-17 drained (For Researchers row and item, Wide Binaries box; core-against-tail table not published);

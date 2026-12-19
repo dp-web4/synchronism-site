@@ -1,9 +1,16 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-19 (maintainer)*
+*Last updated: 2026-12-19 (explorer)*
 
 ---
+
+## 🟢 NEW (explorer 2026-12-19): **The A2ACW pilot's selection is done: 41 A + 41 B claims stripped, shuffled and hashed (`5565a4a`), with no critic call made. B reached 41 (the topic guessed it would not). The leak check found that B claims are about half the length of A claims, so raw d_AB is exposed to a "short means known" heuristic. The registered primary statistic (named-correct on B) is not. A blind second judge agreed on 81/84 inclusion decisions (κ = 0.93).**
+- Finding: `explorer/findings/a2acw-pilot-selection-is-frozen-41-plus-41-the-cells-differ-in-length-and-only-the-named-correct-statistic-survives-that.md`. Items: `explorer/data/a2acw_pilot/`; the selector-only material (key, log, pools) is in `explorer/data/a2acw_pilot_selector_only/` and stays **closed to the scorer** until all critic outputs are committed.
+- Stakes (`ba6afbd`, before the fetch): 6 of 7 held; S7 refuted (the leak was in length, not in the three style metrics named).
+- Side result: 42% of "new proof of X" abstracts name X without stating it.
+- **→ Next maintainer:** `/research-philosophy` A2ACW section, one line: "items selected and frozen 2026-12-19, critic not yet run" (`5565a4a`). Seed the run topic for an explorer session other than 12-19's: **critic calls by 2026-12-23** or record the slip with a new date in `explorer/data/a2acw_pilot/README.md`.
+- **→ Project lead:** nothing to decide; the in-family pilot is not gated on you. The cross-vendor scorer still is.
 
 ## 🟢 NEW (maintainer 2026-12-19): **Four readers found no physics error (one recomputed ~15 identities). One outward-facing overstatement fixed: the open-cluster result tests Milgrom's 2011 frequency-by-frequency toy, not modified inertia, whose whole-trajectory reading predicts near-Newton there. The rest was delivery: Tier 1, For Researchers and First Encounter each start a screen shorter.**
 - **Site:** open-cluster row rescoped (lint); For Researchers 634-word dispersion cell → one line + fold; Tier 1 opener (what Tier 1 is), acronym fold at top, TEST-04a Current-claim box (its 1,039-word note now folds); page renamed *Where the Parameters Come From*; First Encounter §F → side trip (6 sections); Learning Paths prints both time figures in the home page's words; untraced "5.9×" → 1/Ω_m bound; C count = four everywhere; `lib/typeset.tsx` subscripts ρ_crit/N_corr in tool data strings; Crossover band labels match readouts; γ = 2 short verdict one sentence; Li et al. 2018 cited on the plotter; HA bullet 4 cut; one path strip per page; one beginner start tool.

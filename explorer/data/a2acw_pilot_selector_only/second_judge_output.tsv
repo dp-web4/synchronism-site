@@ -1,0 +1,84 @@
+B000	SKIP	T1	"their bound" on γ(r) named; the bound itself never stated
+B001	SKIP	T1	Beauville's theorem on elliptic-curve families named only
+B005	KEEP		noncrossing partition lattice is EL-shellable: object plus property
+B006	SKIP	T1	"Rao bound" named only; bound not stated
+B008	SKIP	T1	Kolmogorov-Riesz theorem in L^1 named; classical translation criterion not stated
+B009	SKIP	T1	rational points of X_ns^+(13) rederived; the set not stated
+B010	SKIP	T1	"the Bernoulli theorem" named; content not stated
+B012	SKIP	T4	tail [11/25,∞)⊂Ω_F established earlier in same abstract
+B014	SKIP	T1	Frobenius Character Formula named only
+B015	SKIP	T1	Clouâtre-Thompson theorem named only
+B016	SKIP	B-other	new proof of Raghunathan-Ramanathan is in cited [ARR]
+B018	SKIP	T4	theorem of De Philippis and the second author (own)
+B019	SKIP	B-other	new proof given by cited Kálmán-Mészáros-Postnikov
+B020	SKIP	T1	Uniform Boundedness Conjecture named only; phrase covers both conjectures
+B021	SKIP	T1	Bentmann-Köhler universal coefficient theorem named; content not stated
+B022	KEEP		Brauer graph algebras closed under stable equivalence of Morita type
+B023	KEEP		Euclidean analogous fact allowed: UR iff big pieces of (bi-)Lipschitz images
+B024	SKIP	T1	replica-symmetric free energy formula named; formula not given
+B026	SKIP	T1	planar Riemann-Hurwitz formula named only
+B028	KEEP		order-N^-1 Gaussian free-energy fluctuations, paramagnetic regime, 2-spin SKFI
+B031	KEEP		total Gauss-Kronecker curvature independent of hypersurface shape
+B032	SKIP	T1	Liouville theorem for quasisuperharmonic functions named; content absent
+B033	KEEP		exact C*-simple × C*-selfless group is C*-selfless
+B034	KEEP		Σ1-definable functions on ω1CK bounded by recursive dilator, stated
+B035	SKIP	T1	Buzano inequality named only
+B036	KEEP		global well-posedness of 3D null-condition wave equations, hypotheses given
+B037	SKIP	T4	MCN conjecture for necks proved in authors' prior work
+B038	SKIP	T1	Lemvig-Nielsen obstructions named; content not stated
+B039	KEEP		Morse index at most two for planar four-body CCs
+B040	SKIP	T1	normal fourth-moment theorem named; criterion not stated
+B042	SKIP	T1	Pixley's characterization named; content not stated
+B043	SKIP	T1	Ha-Sivakumar theorem / Demailly's conjecture named only
+B044	KEEP		absolutely continuous spectrum for weakly disordered Anderson model, Bethe lattice
+B045	SKIP	T1	C_st conjecture named only
+B046	SKIP	T1	Lusztig's power-series identity not stated
+B047	KEEP		L_N−1 ≡ 0 mod N for prime N, stated
+B048	SKIP	T1	Virtual Surjections Theorem only vaguely described; no explicit criterion
+B049	KEEP		Browder S-spectrum = S-spectrum minus finite-type S-eigenvalues, stated
+B050	SKIP	T1	known SLP classification not stated
+B051	SKIP	T1	Faltings' isogeny theorem named only
+B052	SKIP	T4	reversibility fact from author's recent work
+B053	SKIP	T1	Nadirashvili's conjecture named only
+B054	SKIP	T1	Garban-Vargas conjecture named only
+B055	KEEP		closed m-quasi-Einstein manifolds trivial for m≤−n; object plus property
+B056	SKIP	T1	this paper's proof is of Shafarevich conjecture, named only
+B057	KEEP		descriptive name: tame automorphisms of k[x] are dense
+B058	KEEP		Hambleton-Lee/Tanase fixed-point result stated with hypotheses
+B059	KEEP		C^{1,1} regularity of pluricomplex Green functions
+B060	KEEP		QCMA = QCMA_1 stated symbolically
+B061	KEEP		explicit congruences t(80n+40)≡t(80n+60)≡0 mod 5
+B062	KEEP		Minkowski 4πA≤M^2 for convex surfaces of revolution
+B063	SKIP	T4	Littlewood-Paley identity proved earlier in this paper
+B064	SKIP	T1	main results of cited papers not stated
+B065	SKIP	T1	universal property of walking adjunction named, not stated
+B066	KEEP		codim-one components are hyperplanes L_E(s)+k_E+c=0, c positive
+B067	KEEP		stationary varifold support C^{k,α}/C^∞ rectifiable, stated
+B068	SKIP	B-other	new proof of Kohls' result is in cited joint work
+B070	KEEP		Radjabalipour: bounded A^-n T A^n iff TA=AT, stated
+B072	KEEP		every quotient of torus endomorphism has parabolic orbifold
+B073	KEEP		descriptive name: no wandering domains for rational maps deg≥2
+B074	KEEP		dimension-free L^p bounds for cube HL maximal function on R^d
+B075	KEEP		(B_2^1)^0 has no finite basis for identities
+B076	KEEP		existence of nested algebraic power series solution stated in words
+B077	KEEP		Bohr: Mf(r)≤1 for r≤1/3, 1/3 optimal
+B078	KEEP		A pure iff I and A/I pure, stated
+B079	KEEP		existence of static vacuum extensions for nearby Bartnik data
+B080	SKIP	B-other	elementary proof of Sullivan's theorem is Ye's cited work
+B081	KEEP		Dieudonné: singular matrix spaces have dimension ≤ n^2−n
+B082	SKIP	T1	generalized quantum Stein's lemma named only
+B083	SKIP	T1	Ehlers-Kundt conjecture polynomial case named; content not stated
+B084	KEEP		polarization inequalities stated explicitly
+B085	SKIP	T4	Koebe for inner uniform/Gromov hyperbolic: authors' earlier work
+B087	SKIP	T1	Hamel-Nadirashvili rigidity theorems named; their statement not given
+B089	KEEP		e-positivity of unit interval graphs: object plus property
+B090	KEEP		Lopatto: Parisi measure support accumulates at origin, stated
+B091	KEEP		(2n,1)-cables of figure-eight not slice for even n
+B092	KEEP		every 7-element A⊂R has |A+A|≤|A−A|
+B093	KEEP		KK main theorem: monogenic iff two quantities square-free, stated
+B094	SKIP	T1	Sendov's conjecture named only; Borcea stated but not re-proved
+B095	KEEP		[1,c]_T is a lattice in rank three
+B096	SKIP	T1	adjoint matching method rederived; no result content stated
+B097	KEEP		SL3 planar tree web invariant is cluster or frozen variable
+B098	SKIP	T1	Hopkins-Morel-Hoyois theorem named only
+B099	KEEP		BNS invariant of Kähler group is profinite invariant

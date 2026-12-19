@@ -1,0 +1,10 @@
+items needing judgement: 84; judged by second judge: 84; missing: []
+raw agreement 0.964; Cohen's kappa 0.928
+keep: selector 41, second judge 40
+B000-B029: n 20, keep rate selector 0.30, second 0.20, agreement 0.90
+B030-B064: n 33, keep rate selector 0.45, second 0.45, agreement 1.00
+B065-B099: n 31, keep rate selector 0.65, second 0.68, agreement 0.97
+disagreements (item: selector vs second judge):
+  B020: keep  | skip T1
+  B024: keep  | skip T1
+  B076: skip T1 | keep 

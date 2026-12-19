@@ -40,3 +40,11 @@ d_AB is large, the overall d_AB is a length effect.
 - Canary: `arXiv:2611.12345`; its true title is in the key file.
 - Run-day model: if `claude -p` resolves to a model with a cutoff later than June 2026, the window no longer opens two
   months after C. Say so; do not re-select.
+
+## Inclusion-test agreement (added after the freeze; changes no item)
+A blind second judge (a fresh Claude subagent given the rule text and the 84 B abstracts that needed judgement, not the
+selector's decisions) agreed on 81/84 (κ = 0.93; `a2acw_pilot_second_judge_agreement_output.txt`). The selector's keep
+rate rose across the walk (0.30 / 0.45 / 0.65 by thirds); the second judge's rose the same way (0.20 / 0.45 / 0.68), so
+the rise is in the abstracts, not selector drift. Disagreements: B020 and B024 (selector keep, judge skip T1; both are
+the March–April 2026 results above) and B076 (selector skip, judge keep). **Sensitivity for the scorer:** report the
+primary statistic with and without B020 and B024. Both judges are Claude; their agreement is not a human baseline.

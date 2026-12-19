@@ -1,0 +1,9 @@
+API total abs:"new proof of" in window (all categories): 223
+API total abs:"alternative proof of" in window (all categories): 125
+API total abs:"elementary proof of" in window (all categories): 72
+API total abs:"alternative derivation of" in window (all categories): 11
+API total abs:"we rederive" in window (all categories): 9
+API total abs:"we re-derive" in window (all categories): 8
+B union of API hits: 446; dropped {'window': 0, 'category': 57, 'phrase-not-exact': 148}; B pool: 241 (math 226, physics 15); mechanical skips in pool: T2 33, T3 11
+API total for A query, [202608010000 TO 202608062359] (all categories): 1406
+A pool (first days): 670 (math 505, physics 165); earliest 2026-08-01T00:24:38Z, latest 2026-08-06T23:24:47Z

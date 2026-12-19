@@ -1,0 +1,7 @@
+A median 287 quartiles 224 341 min 124 max 426
+B median 151 quartiles 90 200 min 50 max 424
+<= 150 A 4 B 20
+<= 200 A 7 B 31
+<= 250 A 14 B 35
+A 14
+B 17

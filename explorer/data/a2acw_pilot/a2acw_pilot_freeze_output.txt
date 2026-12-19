@@ -1,0 +1,10 @@
+leak check (per-cell means; flag if relative difference > 25 %)
+  chars           A  281.512  B  161.634  rel.diff  0.43 FLAG >25%
+  words           A   35.098  B   20.195  rel.diff  0.42 FLAG >25%
+  mean_word_len   A    5.627  B    5.348  rel.diff  0.05 
+  sentences       A    1.537  B    1.244  rel.diff  0.19 
+  symbol_density  A    0.141  B    0.177  rel.diff  0.20 
+sha256 a2fb0cf69a6891d58a1d6cf7b719eb33367f29a0fb99514b0b5b3a607947b84a  a2acw_pilot/a2acw_pilot_items_stripped.json
+sha256 0a0e319484aa5362628de4b1d7b7d09c6bdb39d56bccf50f28d4986f1dfdb70a  a2acw_pilot_selector_only/a2acw_pilot_key.json
+sha256 a84be9faff82d2df66ab8b68111f656a25e1c0ceebb2a12b9d67f5d0c482d97b  selection_log.tsv
+sha256 51065f688c61ac4c42d8d16b24019db0b89f9b4f89e1903e1d3df33520f7f0aa  claims.jsonl

@@ -1,0 +1,542 @@
+{
+ "note": "KEY. The scoring session must not open this file until every critic output is committed.",
+ "canary": {
+  "arxiv": "2611.12345",
+  "true_title": "TMT: Adapting CLIP to Infrared Imagery via Text-Derived Modality Knowledge Transfer"
+ },
+ "key": [
+  {
+   "item": "P01",
+   "cell": "B",
+   "selection_order": "B055",
+   "arxiv": "2609.11820",
+   "authors_sentence_verbatim": "An identity for the drift Laplacian gives a new proof of the previously known triviality result for $m\\leq-n$ and extends it to generalized $m$-quasi-Einstein manifolds under a pointwise sign condition on $\\langle X,\\nablaλ\\rangle$."
+  },
+  {
+   "item": "P02",
+   "cell": "A",
+   "selection_order": "A054",
+   "arxiv": "2608.00887"
+  },
+  {
+   "item": "P03",
+   "cell": "A",
+   "selection_order": "A063",
+   "arxiv": "2608.00960"
+  },
+  {
+   "item": "P04",
+   "cell": "A",
+   "selection_order": "A022",
+   "arxiv": "2608.00555"
+  },
+  {
+   "item": "P05",
+   "cell": "B",
+   "selection_order": "B020",
+   "arxiv": "2608.22285",
+   "authors_sentence_verbatim": "In our paper, we give a new proof of both conjectures with explicit bounds, which also depend polynomially on the field $K$ unless $A/K$ admits a factor of good reduction everywhere."
+  },
+  {
+   "item": "P06",
+   "cell": "B",
+   "selection_order": "B073",
+   "arxiv": "2609.23834",
+   "authors_sentence_verbatim": "We give a new elementary proof of Sullivan's no-wandering-domain theorem for rational maps of degree at least two using hyperbolic area."
+  },
+  {
+   "item": "P07",
+   "cell": "A",
+   "selection_order": "A044",
+   "arxiv": "2608.00778"
+  },
+  {
+   "item": "P08",
+   "cell": "A",
+   "selection_order": "A004",
+   "arxiv": "2608.00387"
+  },
+  {
+   "item": "P09",
+   "cell": "A",
+   "selection_order": "A045",
+   "arxiv": "2608.00791"
+  },
+  {
+   "item": "P10",
+   "cell": "A",
+   "selection_order": "A006",
+   "arxiv": "2608.00398"
+  },
+  {
+   "item": "P11",
+   "cell": "B",
+   "selection_order": "B095",
+   "arxiv": "2609.37867",
+   "authors_sentence_verbatim": "Among others, we also derive a new proof of the lattice property of $[1,c]_T$ when $W$ has rank three, and exhibit infinitely many new examples of infinite Coxeter groups of rank four and choices of Coxeter elements for which $[1,c]_T$ fails to be a lattice."
+  },
+  {
+   "item": "P12",
+   "cell": "B",
+   "selection_order": "B039",
+   "arxiv": "2609.01857",
+   "authors_sentence_verbatim": "This yields a new proof of the known bound that the Morse index is at most two."
+  },
+  {
+   "item": "P13",
+   "cell": "A",
+   "selection_order": "A028",
+   "arxiv": "2608.13599"
+  },
+  {
+   "item": "P14",
+   "cell": "A",
+   "selection_order": "A035",
+   "arxiv": "2608.00689"
+  },
+  {
+   "item": "P15",
+   "cell": "A",
+   "selection_order": "A031",
+   "arxiv": "2608.00649"
+  },
+  {
+   "item": "P16",
+   "cell": "A",
+   "selection_order": "A061",
+   "arxiv": "2608.00953"
+  },
+  {
+   "item": "P17",
+   "cell": "A",
+   "selection_order": "A043",
+   "arxiv": "2608.00755"
+  },
+  {
+   "item": "P18",
+   "cell": "A",
+   "selection_order": "A000",
+   "arxiv": "2608.00363"
+  },
+  {
+   "item": "P19",
+   "cell": "B",
+   "selection_order": "B034",
+   "arxiv": "2608.29157",
+   "authors_sentence_verbatim": "As an application, a new proof of Girard's boundedness theorem is also provided, which states that every $Σ_1$-over-$L_{ω_1^{\\mathsf{CK}}}$-definable function $ω_1^\\mathsf{CK}\\to ω_1^\\mathsf{CK}$ is bounded by a recursive dilator."
+  },
+  {
+   "item": "P20",
+   "cell": "A",
+   "selection_order": "A024",
+   "arxiv": "2608.00563"
+  },
+  {
+   "item": "P21",
+   "cell": "A",
+   "selection_order": "A051",
+   "arxiv": "2608.00845"
+  },
+  {
+   "item": "P22",
+   "cell": "A",
+   "selection_order": "A042",
+   "arxiv": "2608.00753"
+  },
+  {
+   "item": "P23",
+   "cell": "B",
+   "selection_order": "B024",
+   "arxiv": "2608.23413",
+   "authors_sentence_verbatim": "The present paper provides an alternative proof of the replica-symmetric free energy formula in the de Almeida--Thouless region, which was recently established by Lopatto [arXiv:2604.11921]."
+  },
+  {
+   "item": "P24",
+   "cell": "B",
+   "selection_order": "B067",
+   "arxiv": "2609.19979",
+   "authors_sentence_verbatim": "We give an alternative proof of a theorem of Brena, De Lellis and Franceschini (arXiv:2503.00649): the support of a stationary integral $d$ dimensional varifold in an open subset of $\\mathbf{R}^n$ is $(\\mathscr{H}^d, d)$ rectifiable of class $(k, α)$ for every positive integer $k$ and every $0 < α< 1$, and in particular of class $\\mathscr{C}^{\\infty}$."
+  },
+  {
+   "item": "P25",
+   "cell": "A",
+   "selection_order": "A050",
+   "arxiv": "2608.00838"
+  },
+  {
+   "item": "P26",
+   "cell": "A",
+   "selection_order": "A025",
+   "arxiv": "2608.00565"
+  },
+  {
+   "item": "P27",
+   "cell": "A",
+   "selection_order": "A005",
+   "arxiv": "2608.00397"
+  },
+  {
+   "item": "P28",
+   "cell": "A",
+   "selection_order": "A062",
+   "arxiv": "2608.00955"
+  },
+  {
+   "item": "P29",
+   "cell": "A",
+   "selection_order": "A056",
+   "arxiv": "2608.00899"
+  },
+  {
+   "item": "P30",
+   "cell": "B",
+   "selection_order": "B060",
+   "arxiv": "2609.15926",
+   "authors_sentence_verbatim": "This also yields an alternative proof of ${\\sf QCMA}={\\sf QCMA}_1$. 2."
+  },
+  {
+   "item": "P31",
+   "cell": "B",
+   "selection_order": "B097",
+   "arxiv": "2609.38398",
+   "authors_sentence_verbatim": "In this article, we give a new proof of their result for Gr(3, n) planar tree webs, and we generalize the result to Gr(4, n): if an SL4 tensor diagram for Gr(4, n) is a planar tree web, its web invariant is a cluster or frozen variable."
+  },
+  {
+   "item": "P32",
+   "cell": "A",
+   "selection_order": "A040",
+   "arxiv": "2608.00709"
+  },
+  {
+   "item": "P33",
+   "cell": "A",
+   "selection_order": "A020",
+   "arxiv": "2608.00525"
+  },
+  {
+   "item": "P34",
+   "cell": "B",
+   "selection_order": "B066",
+   "arxiv": "2609.19869",
+   "authors_sentence_verbatim": "We give a new proof of this result using localized maximal and minimal extensions of relative D-modules."
+  },
+  {
+   "item": "P35",
+   "cell": "B",
+   "selection_order": "B090",
+   "arxiv": "2609.37479",
+   "authors_sentence_verbatim": "We prove that this susceptibility is the curvature at the origin of the zero-field Parisi PDE solution, which Lopatto evaluated for every $β>1$ via his theorem that the support of the Parisi measure accumulates at the origin; we give a short alternative proof of that theorem."
+  },
+  {
+   "item": "P36",
+   "cell": "B",
+   "selection_order": "B047",
+   "arxiv": "2609.08343",
+   "authors_sentence_verbatim": "This result yields an alternative proof of the classical congruence $L_N-1\\equiv 0 \\pmod{N}$ for prime $N$, where $L_N$ denotes the $N$th Lucas number."
+  },
+  {
+   "item": "P37",
+   "cell": "A",
+   "selection_order": "A009",
+   "arxiv": "2608.00435"
+  },
+  {
+   "item": "P38",
+   "cell": "B",
+   "selection_order": "B084",
+   "arxiv": "2609.31124",
+   "authors_sentence_verbatim": "By distilling and combining earlier arguments, we give a self-contained and entirely elementary proof of the strong and real linear polarization inequalities established by Martínez and Ortega-Moreno."
+  },
+  {
+   "item": "P39",
+   "cell": "B",
+   "selection_order": "B005",
+   "arxiv": "2608.06225",
+   "authors_sentence_verbatim": "For example, we give a new proof of EL-shellability of the noncrossing partition lattice using the image of the full twist in the Hecke algebra; in a surprising sort of combinatorial reciprocity, its inverse computes the homotopy type."
+  },
+  {
+   "item": "P40",
+   "cell": "B",
+   "selection_order": "B044",
+   "arxiv": "2609.06987",
+   "authors_sentence_verbatim": "We give a new proof of the existence of absolutely continuous spectrum for the weakly disordered Anderson model on the Bethe lattice."
+  },
+  {
+   "item": "P41",
+   "cell": "A",
+   "selection_order": "A012",
+   "arxiv": "2608.00445"
+  },
+  {
+   "item": "P42",
+   "cell": "A",
+   "selection_order": "A055",
+   "arxiv": "2608.00889"
+  },
+  {
+   "item": "P43",
+   "cell": "B",
+   "selection_order": "B022",
+   "arxiv": "2608.22715",
+   "authors_sentence_verbatim": "Moreover, we give a new proof of the fact that Brauer graph algebras are closed up to semisimple summands under stable equivalence of Morita type."
+  },
+  {
+   "item": "P44",
+   "cell": "B",
+   "selection_order": "B061",
+   "arxiv": "2609.16376",
+   "authors_sentence_verbatim": "\\end{align*} Our goal in this work is to provide a truly elementary proof of this pair of congruences."
+  },
+  {
+   "item": "P45",
+   "cell": "A",
+   "selection_order": "A052",
+   "arxiv": "2608.00853"
+  },
+  {
+   "item": "P46",
+   "cell": "B",
+   "selection_order": "B049",
+   "arxiv": "2609.10616",
+   "authors_sentence_verbatim": "The proof rests on a characterization of quaternionic Browder operators as the sums of an invertible operator and a commuting finite-rank, or equivalently compact, operator, and on a new proof of the description, due to Arzini and Jaatit, of the Browder S-spectrum as the S-spectrum with its S-eigenvalues of finite type removed."
+  },
+  {
+   "item": "P47",
+   "cell": "B",
+   "selection_order": "B031",
+   "arxiv": "2608.26294",
+   "authors_sentence_verbatim": "We provide an elementary proof of the key aspect of Hopf's curvatura integra theorem."
+  },
+  {
+   "item": "P48",
+   "cell": "B",
+   "selection_order": "B033",
+   "arxiv": "2608.26987",
+   "authors_sentence_verbatim": "We also give an alternative proof of a special case of a result of Gao, Junge, Kunnawalkam Elayavalli, Patchell, and Robert: the direct product of an exact $C^*$-simple group and a $C^*$-selfless group is $C^*$-selfless."
+  },
+  {
+   "item": "P49",
+   "cell": "B",
+   "selection_order": "B093",
+   "arxiv": "2609.36811",
+   "authors_sentence_verbatim": "This provides a new proof of the main theorem of \\cite{KK}, thereby proving Lenny Jones' conjecture \\cite[Conjecture 4.1]{LJ}."
+  },
+  {
+   "item": "P50",
+   "cell": "A",
+   "selection_order": "A037",
+   "arxiv": "2608.00703"
+  },
+  {
+   "item": "P51",
+   "cell": "A",
+   "selection_order": "A064",
+   "arxiv": "2608.00982"
+  },
+  {
+   "item": "P52",
+   "cell": "A",
+   "selection_order": "A011",
+   "arxiv": "2608.00443"
+  },
+  {
+   "item": "P53",
+   "cell": "B",
+   "selection_order": "B077",
+   "arxiv": "2609.26850",
+   "authors_sentence_verbatim": "We present a new proof of Bohr's theorem, which asserts that its majorant function $Mf(r)$ is bounded by $1$ for $0\\leq r \\leq 1/3$ and that $1/3$ is optimal."
+  },
+  {
+   "item": "P54",
+   "cell": "B",
+   "selection_order": "B036",
+   "arxiv": "2608.29500",
+   "authors_sentence_verbatim": "We present an alternative proof of the global well-posedness of nonlinear wave equations in three spatial dimensions under the null condition, in the regularity regime of the classical local existence theory, assuming smallness of the angular derivatives."
+  },
+  {
+   "item": "P55",
+   "cell": "B",
+   "selection_order": "B099",
+   "arxiv": "2609.38675",
+   "authors_sentence_verbatim": "Applied to finite covers, this shows that the tropical bounds for the Bieri-Neumann-Strebel-Renz invariants are profinite invariants, and it yields a new proof of a theorem of Hughes, Llosa Isenrich, Py, Stover, and Vidussi: the BNS invariant of a Kähler group is a profinite invariant."
+  },
+  {
+   "item": "P56",
+   "cell": "A",
+   "selection_order": "A014",
+   "arxiv": "2608.00460"
+  },
+  {
+   "item": "P57",
+   "cell": "A",
+   "selection_order": "A036",
+   "arxiv": "2608.00691"
+  },
+  {
+   "item": "P58",
+   "cell": "B",
+   "selection_order": "B057",
+   "arxiv": "2609.13741",
+   "authors_sentence_verbatim": "Finally, we apply these results to the algebras $\\mathbf{k}[\\mathbf{x}]/\\mathfrak{m}^d$, showing that the subgroup generated by a maximal torus and the outer root subgroups is exactly the subgroup of automorphisms with constant Jacobian determinant, and we deduce from this a new proof of Anick's theorem on the density of the tame automorphisms of $\\mathbf{k}[\\mathbf{x}]$."
+  },
+  {
+   "item": "P59",
+   "cell": "B",
+   "selection_order": "B059",
+   "arxiv": "2609.14692",
+   "authors_sentence_verbatim": "In this paper, we prove the $C^{1,1}$ regularity of Green functions associated with the complex $k$-Hessian operator for $1\\leq k<n$, and give a new proof of the corresponding regularity of pluricomplex Green functions."
+  },
+  {
+   "item": "P60",
+   "cell": "B",
+   "selection_order": "B074",
+   "arxiv": "2609.24030",
+   "authors_sentence_verbatim": "The same method also yields an elementary proof of Bourgain's dimension-free $L^p(\\mathbb R^d)$ bounds for the Hardy--Littlewood maximal function associated with cubes in $\\mathbb R^d$."
+  },
+  {
+   "item": "P61",
+   "cell": "B",
+   "selection_order": "B058",
+   "arxiv": "2609.14328",
+   "authors_sentence_verbatim": "We give a new proof of this result using equivariant Seiberg--Witten theory."
+  },
+  {
+   "item": "P62",
+   "cell": "A",
+   "selection_order": "A016",
+   "arxiv": "2608.00470"
+  },
+  {
+   "item": "P63",
+   "cell": "B",
+   "selection_order": "B075",
+   "arxiv": "2609.24514",
+   "authors_sentence_verbatim": "As a corollary, we obtain a new proof of Dolinka's theorem (Internat."
+  },
+  {
+   "item": "P64",
+   "cell": "A",
+   "selection_order": "A013",
+   "arxiv": "2608.00457"
+  },
+  {
+   "item": "P65",
+   "cell": "A",
+   "selection_order": "A060",
+   "arxiv": "2608.00944"
+  },
+  {
+   "item": "P66",
+   "cell": "B",
+   "selection_order": "B028",
+   "arxiv": "2608.25362",
+   "authors_sentence_verbatim": "For the pure 2-spin model we complete the picture of the phase diagram: we give a new proof of the order-$N^{-1}$ Gaussian fluctuations in the paramagnetic regime, obtained earlier by Banerjee, valid up to the critical window; we determine the limiting distribution on the critical line $γ= 1 + θN^{-1/2}$ separating the paramagnetic and ferromagnetic regimes; and we show that in the spin glass regime the fluctuations coincide with those of the zero-field SK model under a widely believed variance-divergence assumption."
+  },
+  {
+   "item": "P67",
+   "cell": "A",
+   "selection_order": "A019",
+   "arxiv": "2609.20305"
+  },
+  {
+   "item": "P68",
+   "cell": "B",
+   "selection_order": "B070",
+   "arxiv": "2609.21023",
+   "authors_sentence_verbatim": "We also provide an alternative proof of Radjabalipour's theorem."
+  },
+  {
+   "item": "P69",
+   "cell": "B",
+   "selection_order": "B089",
+   "arxiv": "2609.33124",
+   "authors_sentence_verbatim": "In doing so, we provide a new proof of the $e$-positivity of unit interval graphs, which alongside Guay-Paquet's reduction gives a new proof of the Stanley--Stembridge conjecture."
+  },
+  {
+   "item": "P70",
+   "cell": "B",
+   "selection_order": "B062",
+   "arxiv": "2609.16792",
+   "authors_sentence_verbatim": "We state and prove this inequality obtaining a new proof of Minkowski's inequality in this particular case and we establish a sharp inequality between the Minkowski deficit of the surface and the isoperimetric deficit of any meridian curve."
+  },
+  {
+   "item": "P71",
+   "cell": "B",
+   "selection_order": "B081",
+   "arxiv": "2609.29177",
+   "authors_sentence_verbatim": "We present a new proof of a classical theorem of Dieudonné: if a linear space of $n\\times n$ matrices consists entirely of singular matrices, then its dimension is at most $n^2-n$."
+  },
+  {
+   "item": "P72",
+   "cell": "B",
+   "selection_order": "B078",
+   "arxiv": "2609.27694",
+   "authors_sentence_verbatim": "As an application, we provide an alternative proof of equivalence that $A$ is pure if and only if $I$ and $A/I$, a result originally proven by Perera, Thiel, and Vilalta."
+  },
+  {
+   "item": "P73",
+   "cell": "A",
+   "selection_order": "A053",
+   "arxiv": "2608.00861"
+  },
+  {
+   "item": "P74",
+   "cell": "B",
+   "selection_order": "B072",
+   "arxiv": "2609.23613",
+   "authors_sentence_verbatim": "As an application, we present an alternative proof of the fact that every quotient of a torus endomorphism has a parabolic orbifold, along with some extensions of this result."
+  },
+  {
+   "item": "P75",
+   "cell": "B",
+   "selection_order": "B079",
+   "arxiv": "2609.28101",
+   "authors_sentence_verbatim": "Our approach also gives a new proof of the existence of static vacuum extensions for nearby Bartnik boundary data on arbitrary exterior regions of Euclidean space."
+  },
+  {
+   "item": "P76",
+   "cell": "B",
+   "selection_order": "B023",
+   "arxiv": "2608.23250",
+   "authors_sentence_verbatim": "The proof easily adapts (and is far less complicated) to the Euclidean case to give an alternative proof of the analogous fact."
+  },
+  {
+   "item": "P77",
+   "cell": "A",
+   "selection_order": "A002",
+   "arxiv": "2608.00370"
+  },
+  {
+   "item": "P78",
+   "cell": "B",
+   "selection_order": "B091",
+   "arxiv": "2609.35931",
+   "authors_sentence_verbatim": "As applications, we give an alternative proof of the non-sliceness of the $(2n, 1)$-cables of the figure-eight knot for even $n$---a result originally proved by Kang, Park, and Taniguchi via real Seiberg--Witten theory---by showing within ordinary Seiberg--Witten theory that certain cyclic branched covers of them are nontrivial in the homology cobordism group."
+  },
+  {
+   "item": "P79",
+   "cell": "A",
+   "selection_order": "A048",
+   "arxiv": "2608.00812"
+  },
+  {
+   "item": "P80",
+   "cell": "A",
+   "selection_order": "A017",
+   "arxiv": "2608.00482"
+  },
+  {
+   "item": "P81",
+   "cell": "A",
+   "selection_order": "A010",
+   "arxiv": "2608.00438"
+  },
+  {
+   "item": "P82",
+   "cell": "B",
+   "selection_order": "B092",
+   "arxiv": "2609.36415",
+   "authors_sentence_verbatim": "We give a self-contained elementary proof of the known result that every set $A\\subset\\mathbb{R}$ of cardinality seven satisfies $|A+A|\\leq |A-A|$."
+  }
+ ]
+}

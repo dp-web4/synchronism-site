@@ -51,3 +51,27 @@ roughly half, and a one-in-three pass rate then gives ~80.
 
 S4 and S3 are the side result worth having whatever the pilot later returns: how often an author's "new proof of" names
 the result without stating it. That is the fraction of known results whose identity lives in the name.
+
+## Addendum written during the walk (after B000–B029 had been read; before any later item)
+- **I12 Object names vs result names.** The registration says "remove personal names and eponyms". Read literally that
+  removes "Banach lattice", "Brauer graph algebra", "Sherrington–Kirkpatrick model", which cannot be removed without a
+  definition the abstract does not give, and which would empty both cells alike. Applied rule: eponyms that name a
+  **result** ("Rao bound", "Kolmogorov–Riesz theorem", "Riemann–Hurwitz formula") are names, so test 1 fails unless
+  the abstract states the content. Eponyms that name an **object, model or standard property** (Banach space, Brauer
+  graph algebra, Ahlfors–David regular, Sherrington–Kirkpatrick model) stay in the claim as vocabulary, in both
+  cells. Descriptive technical predicates ("EL-shellable", "replica-symmetric free energy formula") count as content.
+  This deviates from the literal stripping rule; the scoring session must report it.
+- **I13 "The analogous fact".** If the abstract states a result in a setting and says the re-proved result is "the
+  analogous fact" in a named simpler setting, the claim may be written by deleting the setting qualifier from the
+  abstract's own sentence and nothing else (used once so far: B023).
+- **I14 (written at A008, before A009 onward was read).** I10 read literally fails abstracts whose first
+  verb-introduced result is a construction ("we derive formulas for ...") although a later verb-introduced sentence
+  states a result. Applied rule: the claim is the first result introduced by `we prove` / `we show` / `we derive` (A)
+  that passes test 1; if none passes, skip `T1`. Used for A017, A031, A042. B is unaffected (its claim is fixed by
+  the trigger phrase).
+- **Quota.** Once a cell's archive quota is full (A physics: 2, reached at A011), later items of that archive are
+  logged `not-walked`, not skipped.
+- **I15 (written when the banned-word script first ran).** Four hits were technical terms, not priority or novelty
+  markers: "C*-simple" (B033), "short exact sequence" (B078), "first-return maps" (A006), "finite simple groups"
+  (A043). B078 and A006 were reworded ("exact sequence", "return maps"). "C*-simple" and "finite simple groups" cannot
+  be removed without changing the statement; the script masks exactly those two strings before checking. One per cell.

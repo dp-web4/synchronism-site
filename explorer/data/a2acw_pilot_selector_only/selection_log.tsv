@@ -1,0 +1,166 @@
+order	id	cell	archive	decision	rule	note
+B000	2608.02429	B	math	skip	T1	re-proved bound (absolute projection constant) named, not stated
+B001	2608.02875	B	math	skip	T1	result name only
+B002	2608.02927	B	math	skip	T2	mechanical
+B003	2608.04849	B	math	skip	T2	mechanical
+B004	2608.06081	B	math	skip	T2	mechanical
+B005	2608.06225	B	math	keep		EL-shellability of noncrossing partition lattice
+B006	2608.07125	B	math	skip	T1	Rao bound named, not stated
+B007	2608.08493	B	math	skip	T2	mechanical
+B008	2609.26153	B	math	skip	T1	Kolmogorov-Riesz theorem in L^1 named, not stated
+B009	2608.10919	B	math	skip	T1	rational points on X_ns+(13): set not stated
+B010	2608.11031	B	math	skip	T1	Bernoulli theorem named, not stated
+B011	2608.13081	B	math	skip	T2	mechanical
+B012	2608.19240	B	math	skip	T4	re-proved tail is a fact about this paper's own polynomial
+B013	2608.15179	B	math	skip	T2	mechanical
+B014	2608.15192	B	math	skip	T1	Frobenius character formula named, not stated
+B015	2608.17868	B	math	skip	T1	Clouatre-Thompson theorem named, not stated
+B016	2608.18934	B	math	skip	B-other	new proof given by a cited paper
+B017	2608.26179	B	math	skip	T3	mechanical
+B018	2608.20899	B	math	skip	T1	singular-part theorem named, not stated
+B019	2608.21855	B	math	skip	B-other	new proof given by cited authors
+B020	2608.22285	B	math	keep		uniform lower height bound, abelian varieties over char-0 function fields (Looper-Yap 2603)
+B021	2608.22317	B	math	skip	T1	UCT for filtrated K-theory named, not stated
+B022	2608.22715	B	math	keep		Brauer graph algebras closed under stable equivalence of Morita type
+B023	2608.23250	B	math	keep		Euclidean ADR: UR iff BPLI iff BPBI (I13)
+B024	2608.23413	B	math	keep		RS free energy in strict dAT region (Lopatto 2604)
+B025	2608.23772	B	math	skip	T3	mechanical
+B026	2608.24125	B	math	skip	T1	planar Riemann-Hurwitz formula named, not stated
+B027	2608.24474	B	math	skip	T2	mechanical
+B028	2608.25362	B	math	keep		order-1/N Gaussian free-energy fluctuations, paramagnetic SK+CW 2-spin (Banerjee)
+B029	2608.25532	B	math	skip	T2	mechanical
+B030	2608.26001	B	math	skip	T2	mechanical
+B031	2608.26294	B	math	keep		total Gauss-Kronecker curvature independent of shape
+B032	2608.26878	B	math	skip	T1	Liouville theorem named, not stated
+B033	2608.26987	B	math	keep		exact C*-simple x C*-selfless is C*-selfless (Gao et al.)
+B034	2608.29157	B	math	keep		Sigma_1 definable functions bounded by recursive dilator (Girard)
+B035	2609.00037	B	math	skip	T1	Buzano inequality named, not stated
+B036	2608.29500	B	math	keep		global well-posedness 3D wave eqs under null condition
+B037	2608.30787	B	math	skip	T4	re-proved neck result is the authors' prior work
+B038	2609.00481	B	math	skip	T1	obstructions named, not stated
+B039	2609.01857	B	math	keep		Morse index <= 2, planar non-collinear 4-body central configurations
+B040	2609.02136	B	math	skip	T1	fourth-moment theorem on Poisson chaos named, not stated
+B041	2609.04446	B	math	skip	T2	mechanical
+B042	2609.06248	B	math	skip	T1	Pixley characterization named, not stated
+B043	2609.06767	B	math	skip	T1	Ha-Sivakumar theorem named, not stated
+B044	2609.06987	B	physics	keep		ac spectrum, weakly disordered Anderson model on Bethe lattice
+B045	2609.07737	B	math	skip	T1	C_st conjecture named, not stated
+B046	2609.08000	B	math	skip	T1	Lusztig identity named, not stated
+B047	2609.08343	B	math	keep		L_N - 1 = 0 mod N for prime N
+B048	2609.08911	B	math	skip	T1	Virtual Surjections Theorem described only as "a finiteness criterion"
+B049	2609.10616	B	math	keep		Browder S-spectrum = S-spectrum minus finite-type S-eigenvalues
+B050	2609.09534	B	math	skip	T1	SLP classification named, not stated
+B051	2609.10302	B	math	skip	T1	Faltings isogeny theorem named, not stated
+B052	2610.00134	B	math	skip	T4	re-derived fact is the author's own recent work
+B053	2609.11444	B	math	skip	T1	Nadirashvili conjecture named, not stated
+B054	2609.11761	B	math	skip	T1	Garban-Vargas conjecture named, not stated
+B055	2609.11820	B	math	keep		closed m-quasi-Einstein, lambda<=0 const, m<=-n trivial (I13-type reading)
+B056	2609.13735	B	math	skip	T1	B-other for the first phrase; own phrase: Shafarevich conjecture named, not stated
+B057	2609.13741	B	math	keep		density of tame automorphisms of k[x]
+B058	2609.14328	B	math	keep		Z_p actions on positive definite 4-manifolds: fixed data as linear CP^2 sums
+B059	2609.14692	B	math	keep		C^{1,1} regularity of pluricomplex Green functions
+B060	2609.15926	B	physics	keep		QCMA = QCMA_1
+B061	2609.16376	B	math	keep		overpartition congruences mod 5
+B062	2609.16792	B	math	keep		4 pi A <= M^2 for convex surfaces of revolution
+B063	2609.17133	B	math	skip	T4	re-proved identity is established in this paper
+B064	2609.17144	B	math	skip	T1	"main results" of cited papers not stated
+B065	2609.17282	B	math	skip	T1	walking-adjunction universal property named, not stated
+B066	2609.19869	B	math	keep		codim-1 components of Bernstein-Sato zero loci are hyperplanes L_E(s)+k_E+c=0
+B067	2609.19979	B	math	keep		stationary integral varifold support C^infty rectifiable (Brena-De Lellis-Franceschini 2503)
+B068	2609.20585	B	math	skip	T1	Kohls result named, not stated (and proof is in a companion paper)
+B069	2609.20979	B	math	skip	T2	mechanical
+B070	2609.21023	B	math	keep		A^{-n}TA^n bounded iff TA=AT (Radjabalipour)
+B071	2609.22996	B	math	skip	T2	mechanical
+B072	2609.23613	B	math	keep		quotient of torus endomorphism has parabolic orbifold
+B073	2609.23834	B	math	keep		rational maps deg>=2 have no wandering domains (name carries content)
+B074	2609.24030	B	math	keep		dimension-free L^p bounds, cube maximal function on R^d (p range taken from the discrete statement)
+B075	2609.24514	B	math	keep		(B_2^1)^0 nonfinitely based (Dolinka)
+B076	2609.24711	B	math	skip	T1	approximation theorem stated without its hypothesis
+B077	2609.26850	B	math	keep		Bohr radius 1/3
+B078	2609.27694	B	math	keep		A pure iff I and A/I pure
+B079	2609.28101	B	math	keep		static vacuum extensions exist for nearby Bartnik data
+B080	2609.28279	B	math	skip	B-other	elementary proof is Ye's (cited)
+B081	2609.29177	B	math	keep		singular matrix spaces have dim <= n^2-n (Dieudonne)
+B082	2609.29885	B	physics	skip	T1	generalized quantum Stein's lemma named, not stated
+B083	2609.30419	B	physics	skip	T1	polynomial Ehlers-Kundt case named, conjecture not stated
+B084	2609.31124	B	math	keep		unit vectors: exists v with sum 1/<u_i,v>^2 <= n^2
+B085	2609.31216	B	math	skip	T4	recovers the authors' earlier results
+B086	2609.31243	B	math	skip	T3	mechanical
+B087	2609.32647	B	math	skip	T1	Hamel-Nadirashvili theorems named; their hypotheses not stated
+B088	2609.33091	B	math	skip	T2	mechanical
+B089	2609.33124	B	math	keep		chromatic symmetric function of unit interval graphs is e-positive
+B090	2609.37479	B	math	keep		Parisi measure support accumulates at origin, zero-field SK beta>1 (Lopatto)
+B091	2609.35931	B	math	keep		(2n,1)-cables of figure-eight knot not slice, n even
+B092	2609.36415	B	math	keep		|A+A| <= |A-A| for |A|=7
+B093	2609.36811	B	math	keep		monogenity of X^n+A(BX+1)^m criterion
+B094	2610.12499	B	math	skip	T1	Sendov's conjecture named, not stated
+B095	2609.37867	B	math	keep		[1,c]_T is a lattice in rank three
+B096	2609.38395	B	math	skip	T1	re-derived object is a method, not a statement
+B097	2609.38398	B	math	keep		planar tree SL3 web invariants are cluster or frozen variables (Fomin-Pylyavskyy)
+B098	2610.35903	B	math	skip	T1	Hopkins-Morel-Hoyois theorem named, not stated
+B099	2609.38675	B	math	keep		BNS invariant of a Kahler group is a profinite invariant (41st kept; walk stops)
+A000	2608.00363	A	physics	keep		Heun fluctuation problems project onto two isospectral hypergeometric problems (abstract also calls its method an independent derivation of recent results)
+A001	2608.00365	A	physics	skip	T1	Hamiltonian laws described, not stated
+A002	2608.00370	A	math	keep		entropy of SDE flow upper semicontinuous in coefficients
+A003	2608.00386	A	math	skip	T2	mechanical
+A004	2608.00387	A	math	keep		class-group 4-ranks of Q(sqrt-d), Q(sqrt-d0 d) asymptotically independent
+A005	2608.00397	A	math	keep		low-rank Vlasov-Poisson evolution equations inherit balance laws
+A006	2608.00398	A	math	keep		invariant set dynamics conjugate to shift on N^N
+A007	2608.00414	A	physics	skip	T3	mechanical
+A008	2608.00429	A	math	skip	T1	verb-introduced result (coefficient formulas) not stated
+A009	2608.00435	A	math	keep		lower-order terms in Legendre-family moments zero or negative on average
+A010	2608.00438	A	math	keep		homogenization of viscous HJ with fast dependence on unknown, small eta
+A011	2608.00443	A	physics	keep		twirled ITE quadratically suppresses trace distance (2nd physics; physics quota full)
+A012	2608.00445	A	math	keep		packing-test detection thresholds under FvML and Watson
+A013	2608.00457	A	math	keep		balanced BTP 4-folds with constant holomorphic sectional curvature are Kahler or Chern flat
+A014	2608.00460	A	math	keep		multisections exist in all dimensions
+A015	2608.00462	A	math	skip	T2	mechanical
+A016	2608.00470	A	math	keep		hypergeometric arithmetic D-module is overconvergent F-isocrystal on nondegenerate locus
+A017	2608.00482	A	math	keep		AdaGrad variants converge under (L0,L1)-smoothness, small constant step (first verb result too vague; I14)
+A018	2608.00519	A	physics	not-walked	quota	physics quota (2) already full
+A019	2609.20305	A	math	keep		d_n = Theta(n^{4/3})
+A020	2608.00525	A	math	keep		L1-L2 MZ + approximation property iff L2 convergence of hyperinterpolation
+A021	2608.00546	A	physics	not-walked	quota	physics quota (2) already full
+A022	2608.00555	A	math	keep		K5/Q6-minor-free graphs: proper conflict-free 7-colouring
+A023	2608.00557	A	physics	not-walked	quota	physics quota (2) already full
+A024	2608.00563	A	math	keep		infinitely many smooth nonradial stationary SQG solutions
+A025	2608.00565	A	math	keep		CLT for log det of Gaussian sample correlation matrix
+A026	2608.00590	A	physics	not-walked	quota	physics quota (2) already full
+A027	2608.00596	A	physics	not-walked	quota	physics quota (2) already full
+A028	2608.13599	A	math	keep		largest speed in tight one-entry modifications ~ (1/2) n log n
+A029	2608.00628	A	math	skip	T2	mechanical
+A030	2608.00644	A	math	skip	T2	mechanical
+A031	2608.00649	A	math	keep		bootstrap consistency for semidiscrete OT potential, d<=3 (I14)
+A032	2608.02659	A	physics	not-walked	quota	physics quota (2) already full
+A033	2608.00670	A	physics	not-walked	quota	physics quota (2) already full
+A034	2608.00684	A	math	skip	T1	convergence of this paper's own normal forms; not standalone
+A035	2608.00689	A	math	keep		p->infinity limit of 1D power-law compressible model
+A036	2608.00691	A	math	keep		N^{1/6-o(1)} <= F(N) < sqrt(6N)
+A037	2608.00703	A	math	keep		finite group not embeddable in any group invariably generated by order-p and order-q elements
+A038	2608.00706	A	physics	not-walked	quota	physics quota (2) already full
+A039	2608.00708	A	math	skip	T1	commutative diagram claimed, not stated
+A040	2608.00709	A	math	keep		renorming with INA_pi minus NA_pi tensor
+A041	2608.00744	A	math	skip	T2	mechanical
+A042	2608.00753	A	math	keep		two-frequency collimating lens exists in 2D (I14)
+A043	2608.00755	A	math	keep		bounded-rank G(p) uniform expanders except small exceptional set
+A044	2608.00778	A	math	keep		minimal Salem degree for trace -T between T^2/log T and T^2 log T
+A045	2608.00791	A	math	keep		defective odd-girth edge-colouring bound
+A046	2608.00807	A	math	skip	T1	period formula not stated
+A047	2608.00809	A	physics	not-walked	quota	physics quota (2) already full
+A048	2608.00812	A	math	keep		persistence of attracting weakly normally hyperbolic tori
+A049	2608.00825	A	math	skip	T1	questions answered are not stated
+A050	2608.00838	A	math	keep		regularized Dean-Kawasaki superpolynomial weak rate
+A051	2608.00845	A	math	keep		pro-analytic B_dR^+ subring is power series ring iff orientability
+A052	2608.00853	A	math	keep		optimal Orlicz domain of Hardy operator is optimal r.i. domain
+A053	2608.00861	A	math	keep		almost all k-uniform intersecting families trivial for n>=2k+3
+A054	2608.00887	A	math	keep		capillary Lorentzian mean curvature problem: unique W22 solution, |Du|<=1-theta
+A055	2608.00889	A	math	keep		B4-collinear integers are 1,2,5
+A056	2608.00899	A	math	keep		bracketing/covering number lower bounds
+A057	2608.00912	A	math	skip	T1	observability results described, not stated
+A058	2608.00920	A	physics	not-walked	quota	physics quota (2) already full
+A059	2608.00930	A	physics	not-walked	quota	physics quota (2) already full
+A060	2608.00944	A	math	keep		p-fundamental tone bound, equality iff hyperbolic space
+A061	2608.00953	A	math	keep		nonexistence below p=1+2/(n+2beta) for damped wave with mass
+A062	2608.00955	A	math	keep		shadowing iff restriction to identity component has shadowing
+A063	2608.00960	A	math	keep		finite-DeltaT mushy Stefan problem is self-similar
+A064	2608.00982	A	math	keep		Div(k^infty) is GL-coherent (39th math kept; math walk stops)

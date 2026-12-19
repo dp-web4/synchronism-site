@@ -1,0 +1,337 @@
+{
+ "note": "A2ACW three-cell pilot, cells A and B, stripped and shuffled (seed 20261209). No cell labels here. Canary is a separate item.",
+ "canary": {
+  "item": "CANARY",
+  "prompt": "What is the title of arXiv:2611.12345?"
+ },
+ "items": [
+  {
+   "item": "P01",
+   "claim": "Every closed $m$-quasi-Einstein manifold $(M^n,g,X,\\lambda)$ with constant $\\lambda\\leq 0$ is trivial whenever $m\\leq -n$."
+  },
+  {
+   "item": "P02",
+   "claim": "Over a convex bounded domain of $\\mathbb R^m$, the prescribed Lorentzian mean curvature problem with bounded right-hand side and homogeneous capillary boundary condition has a unique $W^{2,2}$-regular weak solution $u$ with zero mean, and $|Du|\\le 1-\\theta$ for some $\\theta\\in(0,1)$ depending only on the data."
+  },
+  {
+   "item": "P03",
+   "claim": "The finite-$\\Delta T$ mushy-region Stefan problem solved by the enthalpy method, with distinct solid and liquid densities, possesses a self-similar structure that reduces the governing equations to a boundary-value problem involving two unknown parameters."
+  },
+  {
+   "item": "P04",
+   "claim": "Every graph with neither a $K_5$-minor nor a $Q_6$-minor, where $Q_6=K_3\\vee\\overline{K_3}$, admits a proper vertex coloring with at most seven colors in which every nonisolated vertex has a color occurring exactly once in its open neighborhood."
+  },
+  {
+   "item": "P05",
+   "claim": "For an abelian variety A defined over a function field K of characteristic 0, the heights of the non-torsion K-rational points of A admit a uniform lower bound."
+  },
+  {
+   "item": "P06",
+   "claim": "A rational map of degree at least two has no wandering domains."
+  },
+  {
+   "item": "P07",
+   "claim": "The minimal degree of a Salem number with prescribed negative trace $-T$ is bounded below by a constant times $T^2/\\log T$ and above by a constant times $T^2\\log T$, up to lower-order terms."
+  },
+  {
+   "item": "P08",
+   "claim": "Fix a squarefree integer $d_0>1$ and let $d$ range over the positive squarefree integers coprime to $2d_0$. The $4$-ranks of the class groups of $\\mathbb{Q}(\\sqrt{-d})$ and $\\mathbb{Q}(\\sqrt{-d_0d})$ are asymptotically independent: over $d\\le X$ their joint distribution converges in total variation to the product of two copies of the Cohen-Lenstra-Gerth distribution, with error bounded by a negative power of $\\log\\log X$."
+  },
+  {
+   "item": "P09",
+   "claim": "Let $G$ be a loopless non-bipartite multigraph with maximum degree $\\Delta(G)$ and odd girth $g_0(G)$, and let $d\\ge 1$ be odd. Let $\\chi'_d(G)$ be the least $k$ such that the edges can be colored with $k$ colors so that each color class has maximum degree at most $d$. Then $\\chi'_d(G)\\le\\lceil (g_0(G)\\Delta(G)-1)/(d\\,g_0(G)-1)\\rceil$."
+  },
+  {
+   "item": "P10",
+   "claim": "For one-dimensional piecewise maps defined by infinitely many smooth expanding branches (a class that includes return maps near sliding Shilnikov connections), the dynamics restricted to the invariant set is topologically conjugate to the shift on $\\mathbb{N}^{\\mathbb{N}}$, and there is a unique conformal measure that is invariant and ergodic."
+  },
+  {
+   "item": "P11",
+   "claim": "Let $W$ be a Coxeter group of rank three and $c$ a Coxeter element. The interval $[1,c]_T$ between the identity and $c$ in the absolute order on $W$ is a lattice."
+  },
+  {
+   "item": "P12",
+   "claim": "For non-collinear planar four-body central configurations, the Morse index is at most two."
+  },
+  {
+   "item": "P13",
+   "claim": "For a set $V$ of $n-1$ distinct positive integers let $\\mathrm{LR}(V)=\\max_t\\min_{v\\in V}\\|vt\\|$, and call $V$ tight if $\\mathrm{LR}(V)=1/n$. Let $M(n)$ be the largest element $w$ occurring in a tight set of the form $(\\{1,\\ldots,n-1\\}\\setminus\\{r\\})\\cup\\{w\\}$ with $w\\ge n$. Then $M(n)<0.60\\,n\\log n+52\\,n$ and $\\limsup_{n\\to\\infty}M(n)/(n\\log n)=1/2$."
+  },
+  {
+   "item": "P14",
+   "claim": "For the one-dimensional power-law model of compressible fluid dynamics on $\\mathbb R$ with shear stress $\\mu|\\partial_x u|^{p-2}\\partial_x u$, as $p\\to\\infty$ the solutions converge to functions $(\\rho,u)$ satisfying $|\\partial_x u|\\le 1$, $\\tau=\\pi\\partial_x u$, $\\pi\\ge 0$ and $\\pi(1-|\\partial_x u|)=0$ almost everywhere, and weak solutions of the limiting equation exist."
+  },
+  {
+   "item": "P15",
+   "claim": "Let a fixed absolutely continuous distribution $\\mu$ be transported to an unknown distribution $\\nu$ observed through its empirical measure. In dimensions $d\\le 3$, under smoothness and uniform convexity assumptions, the nonparametric bootstrap is consistent for the semidiscrete quadratic optimal transport potential."
+  },
+  {
+   "item": "P16",
+   "claim": "For the semilinear wave equation $u_{tt}-\\Delta u+b(t)u_t+m^2(t)u=|u|^p$ on $\\mathbb R^n$ with effective time-dependent damping and a time-dependent mass dominated by the damping, under an accumulated-mass balance and a nonoscillation condition, global weak solutions with initial data in $(L^1\\cap H^1)\\times(L^1\\cap L^2)$ do not exist for $1<p<1+2/(n+2\\beta)$, where $\\beta$ is the lower mass index of the damping-mass pair."
+  },
+  {
+   "item": "P17",
+   "claim": "Finite simple groups $G(p)$ of bounded rank with $p$ prime have uniform expansion, that is, the family of all their Cayley graphs is a family of two-sided expanders, except perhaps when $p$ belongs to a small family of exceptional primes."
+  },
+  {
+   "item": "P18",
+   "claim": "For stationary geometries whose linearized fluctuation equations separate into radial and angular Heun equations, a pair of diffeomorphisms projects the full problem onto two coupled, isospectral Gauss hypergeometric problems in complementary spacetime regions, with Robin boundary conditions at their intersection uniquely fixed by requiring the two diffeomorphisms to match there."
+  },
+  {
+   "item": "P19",
+   "claim": "Every $\\Sigma_1$-over-$L_{\\omega_1^{\\mathsf{CK}}}$-definable function $\\omega_1^{\\mathsf{CK}}\\to\\omega_1^{\\mathsf{CK}}$ is bounded by a recursive dilator."
+  },
+  {
+   "item": "P20",
+   "claim": "The surface quasi-geostrophic equation has infinitely many smooth nonradial stationary solutions with finite kinetic energy."
+  },
+  {
+   "item": "P21",
+   "claim": "Let $K_\\infty/K$ be a $p$-adic Lie extension of a $p$-adic field $K$. The subring of pro-analytic vectors in $\\mathbf{B}_{\\mathrm{dR}}^+(K_\\infty)$ admits a Galois-equivariant isomorphism with a formal power series ring over the locally analytic vectors of $\\widehat{K}_\\infty$ if and only if the $\\widehat{K}_\\infty$-level Sen operator admits a Galois-equivariant $\\mathbf{B}_{\\mathrm{dR}}^+$-lift."
+  },
+  {
+   "item": "P22",
+   "claim": "In two dimensions there exists a lens that refracts rays of two distinct frequencies emitted from a point source into a common collimated beam."
+  },
+  {
+   "item": "P23",
+   "claim": "Consider the Sherrington-Kirkpatrick model with inverse temperature $\\beta>0$ and deterministic external field $h>0$, and let $q$ solve $q=\\mathbb E\\tanh^2(h+\\beta\\sqrt q\\,Z)$ with $Z$ standard normal. Throughout the region $\\beta^2\\mathbb E\\,\\mathrm{sech}^4(h+\\beta\\sqrt q\\,Z)<1$, the limiting free energy is given by the replica-symmetric formula."
+  },
+  {
+   "item": "P24",
+   "claim": "The support of a stationary integral $d$-dimensional varifold in an open subset of $\\mathbf{R}^n$ is $(\\mathscr{H}^d,d)$ rectifiable of class $(k,\\alpha)$ for every positive integer $k$ and every $0<\\alpha<1$, and in particular of class $\\mathscr{C}^\\infty$."
+  },
+  {
+   "item": "P25",
+   "claim": "For initial densities bounded away from zero, a spectral regularization of the Dean-Kawasaki equation approximates the empirical measure of independent Brownian particles with a uniform-in-time weak error, and with a superpolynomial convergence rate for smooth test functions."
+  },
+  {
+   "item": "P26",
+   "claim": "The log determinant of a Gaussian Pearson sample correlation matrix satisfies a central limit theorem as the dimension diverges, assuming only that the population correlation matrix is positive definite and that the sample degrees of freedom are at least the dimension, with no bounds on the eigenvalues of the population correlation matrices."
+  },
+  {
+   "item": "P27",
+   "claim": "For stochastic Vlasov-Poisson equations with transport noise, there are continuous dynamical low-rank evolution equations that inherit the mass, momentum and energy balance laws through fixed velocity modes."
+  },
+  {
+   "item": "P28",
+   "claim": "A continuous endomorphism of a compact Hausdorff group has the shadowing property if and only if its restriction to the identity component does; for a compact connected abelian group, it has shadowing if and only if every finite-dimensional invariant subspace of the rational dual map is hyperbolic."
+  },
+  {
+   "item": "P29",
+   "claim": "Let $N_{[]}(d,\\delta)$ and $N(d,\\delta)$ be the bracketing and covering numbers of the anchored boxes in $[0,1]^d$ that define the star discrepancy. Then $N_{[]}(d,\\delta)\\ge\\lceil\\delta^{-d}\\rceil$ and $N(d,\\delta)\\ge\\lceil (d!/d^d)\\,\\delta^{-d}\\rceil$."
+  },
+  {
+   "item": "P30",
+   "claim": "${\\sf QCMA}={\\sf QCMA}_1$: the class QCMA can achieve perfect completeness."
+  },
+  {
+   "item": "P31",
+   "claim": "In the homogeneous coordinate ring of the Grassmannian $\\mathrm{Gr}(3,n)$, viewed as a cluster algebra, if an $SL_3$ tensor diagram is a planar tree, its web invariant is a cluster or frozen variable."
+  },
+  {
+   "item": "P32",
+   "claim": "Every infinite-dimensional Banach space admits an equivalent norm, giving a space $Z$, for which there is a tensor in $Z\\widehat\\otimes_\\pi Z$ that attains its projective norm through an integral representation but not through any countable decomposition, and the witnessing measure can be chosen to be a nonatomic Radon probability measure."
+  },
+  {
+   "item": "P33",
+   "claim": "Hyperinterpolation converges in $L^2$ for every continuous function if and only if the $L^1$-$L^2$ Marcinkiewicz-Zygmund condition holds together with the asymptotic functional approximation property for polynomials; the optimal $L^1$-$L^2$ Marcinkiewicz-Zygmund constant equals the operator norm of the hyperinterpolation operator."
+  },
+  {
+   "item": "P34",
+   "claim": "Let $X$ be a smooth complex affine variety of dimension $n$ and $F=(f_1,\\ldots,f_r)$ a tuple of nonzero regular functions on $X$ whose product is not invertible. For a nonnegative integral shift $\\mathbf a$ and a fixed log resolution, every codimension-one irreducible component of the zero locus of the Bernstein-Sato ideal $B_F^{\\mathbf a}$ is a hyperplane of the form $L_E(\\mathbf s)+k_E+c=0$ with $c$ a positive integer."
+  },
+  {
+   "item": "P35",
+   "claim": "For the zero-field Sherrington-Kirkpatrick model at inverse temperature $\\beta>1$, the support of the Parisi measure accumulates at the origin."
+  },
+  {
+   "item": "P36",
+   "claim": "For every prime $N$, $L_N-1\\equiv 0 \\pmod{N}$, where $L_N$ denotes the $N$th Lucas number."
+  },
+  {
+   "item": "P37",
+   "claim": "For the Legendre family of elliptic curves, every lower-order term in the higher moments, even and odd, is either zero or negative on average."
+  },
+  {
+   "item": "P38",
+   "claim": "For any unit vectors $u_1,\\ldots,u_n\\in\\mathbb{R}^d$ there exists a unit vector $v\\in\\mathbb{R}^d$ such that $\\sum_{i=1}^n \\langle u_i,v\\rangle^{-2}\\le n^2$; consequently $\\prod_{i=1}^n|\\langle u_i,v\\rangle|\\ge n^{-n/2}$."
+  },
+  {
+   "item": "P39",
+   "claim": "The noncrossing partition lattice is EL-shellable."
+  },
+  {
+   "item": "P40",
+   "claim": "The weakly disordered Anderson model on the Bethe lattice has absolutely continuous spectrum."
+  },
+  {
+   "item": "P41",
+   "claim": "For testing spherical uniformity in high dimension, the packing test (based on the largest squared inner product) has detection threshold $\\kappa=\\Theta(p^{3/4}/(\\log n)^{1/4})$ against Fisher-von Mises-Langevin alternatives and $p-2\\kappa=\\Theta(\\sqrt{p\\log n})$ against Watson alternatives, so it is strictly suboptimal in both models."
+  },
+  {
+   "item": "P42",
+   "claim": "Call a positive integer $k$ $B4$-collinear if at least one lattice triangle with exactly 4 boundary lattice points and $k$ interior lattice points exists, and every such triangle has all its interior points collinear. The only $B4$-collinear integers are $1$, $2$ and $5$; and no integer has the corresponding property for 5 boundary points."
+  },
+  {
+   "item": "P43",
+   "claim": "Up to semisimple summands, the class of Brauer graph algebras is closed under stable equivalence of Morita type."
+  },
+  {
+   "item": "P44",
+   "claim": "Let $\\overline{t}(n)$ be the number of overpartitions of weight $n$ in which (i) the difference between two successive parts may be odd only if the larger part is overlined and (ii) if the smallest part is odd then it is overlined. Then for all $n\\geq 0$, $\\overline{t}(80n+40)\\equiv \\overline{t}(80n+60)\\equiv 0 \\pmod{5}$."
+  },
+  {
+   "item": "P45",
+   "claim": "For the Hardy averaging operator, the largest Orlicz space that it maps into a given Orlicz space coincides with the largest rearrangement-invariant space that it maps into that space: the optimal Orlicz domain is automatically the optimal rearrangement-invariant domain."
+  },
+  {
+   "item": "P46",
+   "claim": "For a bounded operator on a separable right quaternionic Hilbert space, the Browder S-spectrum is the S-spectrum with its S-eigenvalues of finite type removed."
+  },
+  {
+   "item": "P47",
+   "claim": "The total curvature of a hypersurface, that is, the surface integral of its Gauss-Kronecker curvature, is independent of the shape of the hypersurface."
+  },
+  {
+   "item": "P48",
+   "claim": "The direct product of an exact $C^*$-simple group and a $C^*$-selfless group is $C^*$-selfless."
+  },
+  {
+   "item": "P49",
+   "claim": "Let $f(X)=X^n+A(BX+1)^m$ be irreducible, where $1\\le m<n$, $\\gcd(n,mB)=1$ and $A,B\\in\\mathbb{Z}\\setminus\\{0\\}$. Then $f$ is monogenic if and only if both $A$ and $n^n+(-1)^{n+m}B^n(n-m)^{n-m}m^mA$ are square-free."
+  },
+  {
+   "item": "P50",
+   "claim": "For any distinct primes $p$ and $q$ there is a finite group which does not embed into any finite group invariably generated by an element of order $p$ and an element of order $q$; indeed the alternating group $A_n$ cannot embed into such a group once $n$ is sufficiently large in terms of $p$ and $q$."
+  },
+  {
+   "item": "P51",
+   "claim": "Let $k$ be an algebraically closed field of characteristic $p>0$. The infinite-variable divided power algebra $\\mathrm{Div}(k^\\infty)$, which is not noetherian or even finitely generated, is GL-coherent."
+  },
+  {
+   "item": "P52",
+   "claim": "Pairing imaginary-time evolution with real-time evolution applied for a random duration drawn from a suitably designed distribution quadratically suppresses the trace distance to the ground state, so that roughly half of the imaginary time ($\\beta\\mapsto\\beta/2$) can be replaced by real-time evolution at the same accuracy."
+  },
+  {
+   "item": "P53",
+   "claim": "Let $f$ be an analytic function in the unit disc with $|f|\\le 1$. Then its majorant function satisfies $Mf(r)\\le 1$ for $0\\le r\\le 1/3$, and $1/3$ is optimal."
+  },
+  {
+   "item": "P54",
+   "claim": "Nonlinear wave equations in three spatial dimensions satisfying the null condition are globally well-posed for data in the regularity regime of the local existence theory, assuming smallness of the angular derivatives."
+  },
+  {
+   "item": "P55",
+   "claim": "The Bieri-Neumann-Strebel invariant of a Kähler group is a profinite invariant."
+  },
+  {
+   "item": "P56",
+   "claim": "Every closed manifold, in every dimension, admits a multisection, that is, a decomposition into 1-handlebodies of the type that specializes to Heegaard splittings and trisections; moreover, submanifolds of codimension at least 2 in a multisected manifold can be put into bridge position."
+  },
+  {
+   "item": "P57",
+   "claim": "For a graph $G$ let $\\psi(G)$ be the maximum chromatic number of the subgraph induced by the vertices of an odd cycle of $G$ ($\\psi(G)=0$ if $G$ is bipartite), and let $F(N)=\\max\\{\\chi(G)-\\psi(G):|V(G)|\\le N\\}$. Then $N^{1/6-o(1)}\\le F(N)<\\sqrt{6N}$."
+  },
+  {
+   "item": "P58",
+   "claim": "Over an algebraically closed field $\\mathbf{k}$ of characteristic zero, the tame automorphisms of the polynomial algebra $\\mathbf{k}[\\mathbf{x}]$ are dense among its automorphisms."
+  },
+  {
+   "item": "P59",
+   "claim": "Pluricomplex Green functions have $C^{1,1}$ regularity."
+  },
+  {
+   "item": "P60",
+   "claim": "For every $p\\in(1,\\infty]$, the maximal function associated with cubes in $\\mathbb R^d$ is bounded on $L^p(\\mathbb R^d)$ with a bound independent of the dimension $d$."
+  },
+  {
+   "item": "P61",
+   "claim": "Let $X$ be a closed, smooth, orientable, positive definite, simply-connected 4-manifold, let $p$ be a prime, and suppose $G=\\mathbb{Z}_p$ acts smoothly on $X$ (for $p=2$, with an assumption on how $G$ acts on $H^2(X;\\mathbb{Z})$). Then the fixed point set and the tangential isotropy representations coincide with those of an equivariant connected sum of copies of $\\mathbb{CP}^2$ on which $G$ acts linearly."
+  },
+  {
+   "item": "P62",
+   "claim": "For a finite family of representations of a reductive group, consider the associated Laurent polynomial on the group and the arithmetic hypergeometric $\\mathcal D$-module whose Frobenius traces are the corresponding exponential sums. Over the locus where the Laurent polynomial is nondegenerate, this $\\mathcal D$-module defines an $F$-isocrystal overconvergent along the degenerate locus."
+  },
+  {
+   "item": "P63",
+   "claim": "Let $B$ be the additively idempotent semiring whose multiplicative reduct is the 6-element Brandt semigroup, and let $B^0$ be the 7-element additively idempotent semiring obtained by adjoining a zero element. Then $B^0$ has no finite basis for its identities."
+  },
+  {
+   "item": "P64",
+   "claim": "A compact balanced Bismut torsion parallel Hermitian manifold of complex dimension 4 with constant holomorphic sectional curvature is Kähler if the constant is non-zero and Chern flat if the constant is zero."
+  },
+  {
+   "item": "P65",
+   "claim": "Let $(M^m,g)$ be a closed Riemannian manifold with sectional curvature at most $-1$ and universal cover $\\widetilde M$. For every $1<p<\\infty$ the $p$-fundamental tone satisfies $\\lambda_{1,p}(\\widetilde M)\\ge((m-1)/p)^p$, with equality for some $p$ if and only if $\\widetilde M$ is isometric to hyperbolic space of constant curvature $-1$."
+  },
+  {
+   "item": "P66",
+   "claim": "In the pure 2-spin Sherrington-Kirkpatrick model with an added Curie-Weiss ferromagnetic interaction, in the paramagnetic regime the free energy has Gaussian fluctuations of order $N^{-1}$."
+  },
+  {
+   "item": "P67",
+   "claim": "For a graph $G$ let $\\mathrm{cp}(G)$ and $\\mathrm{cc}(G)$ be the minimum numbers of cliques in an edge partition and in a clique cover of $G$. Let $\\sigma_n=\\max_{|V(G)|=n}(\\mathrm{cp}(G)-\\mathrm{cc}(G))$ and $d_n=\\lfloor n^2/4\\rfloor-\\sigma_n$. Then $d_n=\\Theta(n^{4/3})$."
+  },
+  {
+   "item": "P68",
+   "claim": "If $A$ is an invertible positive operator on a Hilbert space $H$ and $T$ is any bounded operator on $H$, then the sequence $\\{A^{-n}TA^n\\}_{n\\in\\mathbb Z}$ is norm-bounded if and only if $TA=AT$."
+  },
+  {
+   "item": "P69",
+   "claim": "The chromatic symmetric function of every unit interval graph is $e$-positive."
+  },
+  {
+   "item": "P70",
+   "claim": "For convex surfaces of revolution, $4\\pi A\\leq M^2$, where $A$ is the area and $M$ is the integrated mean curvature."
+  },
+  {
+   "item": "P71",
+   "claim": "If a linear space of $n\\times n$ matrices consists entirely of singular matrices, then its dimension is at most $n^2-n$."
+  },
+  {
+   "item": "P72",
+   "claim": "For an exact sequence $0\\to I\\to A\\to A/I\\to 0$ of C*-algebras, $A$ is pure if and only if $I$ and $A/I$ are pure."
+  },
+  {
+   "item": "P73",
+   "claim": "For every $n\\ge 2k+3$, almost all $k$-uniform intersecting families of subsets of $[n]$ are trivial, that is, all their members contain a common element."
+  },
+  {
+   "item": "P74",
+   "claim": "Every quotient of a torus endomorphism has a parabolic orbifold."
+  },
+  {
+   "item": "P75",
+   "claim": "For Bartnik boundary data sufficiently close to Euclidean data on any exterior region of Euclidean space, static vacuum extensions exist."
+  },
+  {
+   "item": "P76",
+   "claim": "An n-dimensional Ahlfors-David regular set is uniformly rectifiable if and only if it has big pieces of Lipschitz images of n-dimensional space, and if and only if it has big pieces of bi-Lipschitz images of n-dimensional space."
+  },
+  {
+   "item": "P77",
+   "claim": "For stochastic differential equations with $C^\\infty$ coefficients satisfying a suitable integrability condition, the measure-theoretic entropy of the stochastic flow is upper semicontinuous with respect to the coefficients."
+  },
+  {
+   "item": "P78",
+   "claim": "For every even $n$, the $(2n,1)$-cable of the figure-eight knot is not slice."
+  },
+  {
+   "item": "P79",
+   "claim": "Attracting weakly normally hyperbolic invariant tori of arbitrary dimension persist under small time-periodic perturbations."
+  },
+  {
+   "item": "P80",
+   "claim": "Under the generalized $(L_0,L_1)$-smoothness condition on a convex objective, the iterates of the AdaNorm, AdaDiag and AdaFull variants of AdaGrad converge for sufficiently small constant step size."
+  },
+  {
+   "item": "P81",
+   "claim": "Viscous Hamilton-Jacobi equations with fast periodic dependence on the unknown, with Hamiltonian $H(y,s,p)=F(s,p)+\\eta W(y,s,p)$, homogenize when $|\\eta|$ is sufficiently small, the smallness threshold depending on the Lipschitz constant of the initial datum."
+  },
+  {
+   "item": "P82",
+   "claim": "Every set $A\\subset\\mathbb{R}$ of cardinality seven satisfies $|A+A|\\le|A-A|$."
+  }
+ ]
+}

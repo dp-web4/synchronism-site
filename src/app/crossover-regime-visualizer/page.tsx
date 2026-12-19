@@ -5,8 +5,9 @@ import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import RelatedConcepts from '@/components/RelatedConcepts';
 import ValidationBadge from '@/components/ValidationBadge';
-import { GAMMA2_VERDICT_SHORT, NCORR_FORMULA_BADGE_LABEL } from '@/lib/ledger';
+import { GAMMA2_VERDICT_SHORT, GAMMA2_VERDICT_DETAIL, NCORR_FORMULA_BADGE_LABEL } from '@/lib/ledger';
 import { GAMMA_BANDS, gammaBand } from '@/lib/gammaBands';
+import { typeset } from '@/lib/typeset';
 
 const regions = [
   {
@@ -34,7 +35,7 @@ const regions = [
     range: [1.4, 2.0],
     systems: ['Ideal gases', 'Single atoms', 'Few-particle systems', 'Uncorrelated matter'],
     physics: 'Few correlated particles (small N_corr, large γ) — the single-particle / uncorrelated regime. Individual behavior dominates; the parts act independently. γ = 2 (N_corr = 1) is the value the framework asserts for galaxies — but on the SPARC RAR ensemble γ = 2 is ' + GAMMA2_VERDICT_SHORT + '; the free fit gives γ ≈ 0.49, which back-implies N_corr ≈ 17 and contradicts the N_corr = 1 premise. The galaxy marker below is shown at the asserted value with that verdict flagged.',
-    realityCheck: 'Reality check: an ideal classical gas has no phase transition at all (an ideal Bose gas does: it condenses, sharply, which this family cannot draw at any γ) — yet the formula gives it the steepest start on the map. And the galaxies the framework pins here at γ = 2 are disfavoured on SPARC data at about 2σ, a close call (ΔBIC +2.7 by galaxy and +46 by point with each law’s own Υ; the often-quoted +184 needs Υ frozen and the points treated as independent).',
+    realityCheck: 'Reality check: an ideal classical gas has no phase transition at all (an ideal Bose gas does: it condenses, sharply, which this family cannot draw at any γ) — yet the formula gives it the steepest start on the map. And the galaxies the framework pins here at γ = 2 fail once the Solar System is counted (see above).',
   },
 ];
 
@@ -109,7 +110,7 @@ export default function PhaseBoundaryVisualizer() {
         </div>
 
         <p style={{ textAlign: 'center', fontWeight: 600, color: activeRegion.color, margin: '0 0 0.4rem' }}>
-          &#x03B3; = {gamma.toFixed(2)} &middot; N<sub>corr</sub> = {gamma > 0 ? (4 / (gamma * gamma)).toFixed(gamma < 0.2 ? 0 : 1) : '\u221E'}
+          &#x03B3; = {gamma.toFixed(2)} &middot; N<sub>corr</sub> = {gamma > 0 ? (4 / (gamma * gamma)).toFixed(gamma < 0.2 ? 0 : 2) : '\u221E'}
         </p>
         <input
           type="range" min="0" max="2.0" step="0.01" value={gamma}
@@ -133,12 +134,12 @@ export default function PhaseBoundaryVisualizer() {
         </p>
 
         <div className="card card-highlight" style={{ marginBottom: '1.5rem', borderLeft: `3px solid ${activeRegion.color}` }}>
-          <h3 style={{ color: activeRegion.color }}>{activeRegion.label}</h3>
+          <h3 style={{ color: activeRegion.color }}>{typeset(activeRegion.label)}</h3>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '0.5rem' }}>
-            {activeRegion.physics}
+            {typeset(activeRegion.physics)}
           </p>
           <p style={{ color: '#ef4444', fontSize: '0.9rem', fontWeight: 600, marginBottom: '0.5rem', padding: '0.5rem 0.75rem', background: 'rgba(239,68,68,0.08)', borderRadius: '4px' }}>
-            {activeRegion.realityCheck}
+            {typeset(activeRegion.realityCheck)}
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem' }}>
             {activeRegion.systems.map(s => (
@@ -215,7 +216,7 @@ export default function PhaseBoundaryVisualizer() {
           is not a condensed-matter reading of them in either direction. The{' '}
           <a href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Calculator</a>{' '}
           and{' '}
-          <a href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</a>{' '}
+          <a href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</a>{' '}
           (&ldquo;that sharpness is in temperature while C&apos;s axis is density&rdquo;) say the same.
           <p style={{ marginTop: '0.5rem', marginBottom: 0 }}>
             <strong>Secondary note, the sign.</strong> Even granting the cross-variable comparison, the direction is
@@ -234,7 +235,7 @@ export default function PhaseBoundaryVisualizer() {
             Gi ~ (T<sub>c</sub>/E<sub>F</sub>)<sup>4</sup> ~ (k<sub>F</sub>&#x03BE;<sub>0</sub>)<sup>&#x2212;4</sup> &#x221D;
             N<sub>&#x03BE;</sub><sup>&#x2212;4/3</sup>: the real width falls steeply with N<sub>&#x03BE;</sub>, while
             &#x03B3; = 2/&#x221A;N makes high-N curves flatter. The exponent does not match either (1/2 against 4/3
-            for BCS). As Parameter Derivations puts it: the direction survives; &ldquo;exact&rdquo; did not.
+            for BCS). As Where the Parameters Come From puts it: the direction survives; &ldquo;exact&rdquo; did not.
           </p>
           <p style={{ marginTop: '0.5rem', marginBottom: 0 }}>
             Also note the axis itself: the quoted BCS value
@@ -263,7 +264,7 @@ export default function PhaseBoundaryVisualizer() {
             When two physically unrelated systems produce the same &#x03B3;, &#x03B3; is classifying the <em>counting method</em>, not the system.
             Until a scale-invariant N<sub>corr</sub> recipe is established, every cross-scale &#x03B3; comparison is method-dependent.
             BCS superconductor placement uses N<sub>corr</sub> = 10<sup>7</sup> (&#x03B3; = 2/&#x221A;10<sup>7</sup> &#x2248; 6&#xD7;10<sup>&#x2212;4</sup>, matching the &#x03B3; Calculator preset); physical counts run from about 10<sup>3</sup> to 10<sup>12</sup>, depending on the counting convention and the metal.
-            <strong>Galaxy placement (2026-06-11):</strong> the asserted &#x03B3; = 2 (N<sub>corr</sub> = 1) is {GAMMA2_VERDICT_SHORT} on the SPARC RAR ensemble; the free fit gives &#x03B3; &#x2248; 0.49 &#x2192; N<sub>corr</sub> &#x2248; 17, contradicting the independent-stars premise. Both markers are shown so the verdict is visible, not hidden.
+            <strong>Galaxy placement (2026-06-11):</strong> the asserted &#x03B3; = 2 (N<sub>corr</sub> = 1) is {GAMMA2_VERDICT_SHORT} on the SPARC RAR ensemble (detail: {GAMMA2_VERDICT_DETAIL}); the free fit gives &#x03B3; &#x2248; 0.49 &#x2192; N<sub>corr</sub> &#x2248; 17, contradicting the independent-stars premise. Both markers are shown so the verdict is visible, not hidden.
             <strong> Which law:</strong> the +184 (Υ frozen at 0.5; +46 by point and +2.7 by galaxy with each law&apos;s own Υ) and the 0.49 both come from the formula keyed on
             <em> acceleration</em> (MOND&apos;s variable), while this axis is the density-keyed law&apos;s &#x03B3; = 2/&radic;N<sub>corr</sub>.
             Fitted in density, the galaxy law goes to &#x03B3; &rarr; 0.046 (N<sub>corr</sub> &asymp; 1.9&times;10&sup3;) and is refuted at
@@ -281,7 +282,7 @@ export default function PhaseBoundaryVisualizer() {
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
           {regions.map(r => (
             <div key={r.id} className="card" style={{ borderLeft: `3px solid ${r.color}` }}>
-              <h3 style={{ color: r.color, fontSize: '0.95rem' }}>{r.label}</h3>
+              <h3 style={{ color: r.color, fontSize: '0.95rem' }}>{typeset(r.label)}</h3>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem' }}>
                 {r.systems.map(s => (
                   <span key={s} style={{ background: 'rgba(255,255,255,0.05)', border: `1px solid ${r.color}`, borderRadius: '12px', padding: '0.15rem 0.5rem', fontSize: '0.8rem', color: r.color }}>

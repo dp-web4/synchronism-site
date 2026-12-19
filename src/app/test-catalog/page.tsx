@@ -257,7 +257,7 @@ export default function TestCatalog() {
             <strong>Update (2026-07-08): the zero-cost Tier 1 recommendations have all been run or
             closed.</strong> (Scoped to this box&apos;s three recommendations — it does not mean no further
             $0 analysis exists; see the a&#x2080;(z) epoch fork on{' '}
-            <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>,
+            <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</Link>,
             added 2026-07-29. Its evolving-ceiling reading, f<sub>DM</sub> &le; 1 &minus; &Omega;<sub>m</sub>(z), has
             since been executed on published z &ge; 1.5 disc kinematics (N = 21; Price+2021 and Genzel+2020) and
             is refuted as a reading across &gamma;<sub>DE</sub> &isin; [0.43, 0.56]. The earlier closure by argument

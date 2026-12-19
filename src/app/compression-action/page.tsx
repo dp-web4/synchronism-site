@@ -80,7 +80,7 @@ export default function CompressionAction() {
           and it is called an &ldquo;action&rdquo; with no functional, Lagrangian or variation behind the name.
           The same 1/&#x03C6; exponent is badged Audited-Negative (Fitted-Then-Named; 0 of 8 comparator scalings
           have &#x03C6; exponents) on{' '}
-          <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>;
+          <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</Link>;
           until 2026-09-19 this page carried &ldquo;Speculative&rdquo; for the same object.
         </p>
 

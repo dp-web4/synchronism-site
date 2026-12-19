@@ -120,7 +120,7 @@ export const navigationTree: NavigationTree = {
       related: ['/gamma-parameter', '/parameter-derivations'],
     },
     {
-      title: 'Parameter Derivations',
+      title: 'Where the Parameters Come From',
       href: '/parameter-derivations',
       desc: 'Status of every parameter: motivated choices, dimensional fits, reparametrizations',
       keywords: ['derivation', 'first principles', 'parameters', 'A', 'a0'],

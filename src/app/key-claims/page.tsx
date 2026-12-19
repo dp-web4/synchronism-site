@@ -549,7 +549,7 @@ export default function KeyClaims() {
             <strong>Same error budget at both epochs:</strong> against the random error alone the offset is 8&#x03C3;.
             At z&nbsp;&asymp;&nbsp;1 the same anchor scaled by E(z) is 1.86 against Ciocan&apos;s measured 2.38: about
             10&#x03C3; on the measurement error alone (~12.5&#x03C3; if the 2.38 belongs at z &asymp; 0.87, where the paper&apos;s own line puts it) (the figure on{' '}
-            <a href="/parameter-derivations" style={{ color: 'var(--color-accent)' }}>Parameter Derivations</a>), about
+            <a href="/parameter-derivations" style={{ color: 'var(--color-accent)' }}>Where the Parameters Come From</a>), about
             1&#x03C3; with the same 20% systematic carried. So the relation is consistent at both epochs once systematics are
             carried and excluded at both without them. Quoting 0.7&#x03C3; here and ~10&#x03C3; there mixes the two budgets.
             <br />
@@ -596,7 +596,7 @@ export default function KeyClaims() {
           <p style={{ fontWeight: 500, marginBottom: '0.75rem' }}>
             <em>The claim as proposed (it failed; see the badge):</em> dark matter effects would arise where density falls into
             the sparse/independent (low&nbsp;C) regime; the MOND acceleration scale a&#x2080; would come from the coherence
-            transition (on audit, the relation is posited, not derived; see <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>); and the &ldquo;dark matter&rdquo; would be the coherence
+            transition (on audit, the relation is posited, not derived; see <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</Link>); and the &ldquo;dark matter&rdquo; would be the coherence
             gradient at the transition from dense/collective to sparse/independent behavior, not missing matter. On test,
             the density-keyed version failed on SPARC, and the version that fits is MOND&apos;s simple &mu; in different notation. Why matching MOND still counts as <em>Failed</em>: fitting the same curves as an existing theory with a renamed formula adds nothing new. A match would only be news if the equation also predicted something MOND does not and that prediction held. It made three such predictions (a cap on how much gravity can be boosted, an effect of a galaxy&apos;s surroundings, and a density knee that grows with rotation speed), and each failed when tested. (The surroundings test that ran is the SPARC environment run, TEST-08; the registered Tully&ndash;Fisher environment test, TEST-03, never ran as registered.)
             <span style={{ color: 'var(--color-text-muted)', fontSize: '0.85em', display: 'block', marginTop: '0.25rem' }}>
@@ -619,7 +619,7 @@ export default function KeyClaims() {
             sentence used to say &ldquo;no galaxy disk, of any mass, crosses the coherence knee at the published calibration&rdquo;, because with
             &#x03C1;<sub>crit</sub> &#x221D; V&sup2; mass cancels out of &#x03C1;/&#x03C1;<sub>crit</sub>. That holds only for 0.029&middot;V&sup2;, which puts the archive&apos;s
             V<sup>0.5</sup> coefficient on the Jeans exponent (a units slip; see{' '}
-            <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>). Under V<sup>0.5</sup> mass does not cancel
+            <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</Link>). Under V<sup>0.5</sup> mass does not cancel
             (log max x rises with log V<sub>flat</sub> at slope +2.42). The verdict stood; the reason given for it depended on the slip. Milgrom&apos;s
             locality no-go (a local-density function cannot reproduce an acceleration-space law) remains the general argument.{' '}
             Mass cancels from ρ/ρ<sub>crit</sub>;
@@ -702,7 +702,7 @@ export default function KeyClaims() {
             site-standard H&#x2080; = 67.4 km/s/Mpc &mdash; consistent with Freeman&apos;s observed normalization
             within the factor-of-~2 mass-to-light systematic, which is all the observable supports (sub-percent
             &ldquo;match&rdquo; percentages retired 2026-07-17; not independent of a&#x2080;&apos;s gap &mdash; see{' '}
-            <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>).
+            <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</Link>).
           </p>
 
           <div style={{

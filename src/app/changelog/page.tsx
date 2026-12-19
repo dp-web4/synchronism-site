@@ -29,7 +29,7 @@ export default function Changelog() {
           <li><a href="#from-for-researchers" style={{ color: 'var(--color-accent-blue)' }}>For Researchers: What You Can Reuse</a></li>
           <li><a href="#from-tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1: Existing Data</a></li>
           <li><a href="#from-key-claims" style={{ color: 'var(--color-accent-blue)' }}>Key Claims</a></li>
-          <li><a href="#from-parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</a></li>
+          <li><a href="#from-parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From (previously Parameter Derivations)</a></li>
           <li><a href="#from-galaxy-rotation" style={{ color: 'var(--color-accent-blue)' }}>Galaxy Rotation Curves</a></li>
           <li><a href="#from-mond-unification" style={{ color: 'var(--color-accent-blue)' }}>Relation to MOND</a></li>
           <li><a href="#from-gamma-regimes" style={{ color: 'var(--color-accent-blue)' }}>γ Regimes: Crossovers, Not Phase Transitions</a></li>
@@ -1135,7 +1135,7 @@ export default function Changelog() {
           </div>
         </section>
         <section id="from-parameter-derivations" style={{ scrollMarginTop: '5rem' }}>
-          <h2><Link href="/parameter-derivations" style={{ color: 'inherit' }}>Parameter Derivations</Link></h2>
+          <h2><Link href="/parameter-derivations" style={{ color: 'inherit' }}>Where the Parameters Come From (previously Parameter Derivations)</Link></h2>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/parameter-derivations#knee-which-density" style={{ color: 'var(--color-accent-blue)' }}>/parameter-derivations#knee-which-density</Link></p>
             <details style={{ margin: '2rem 0', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>

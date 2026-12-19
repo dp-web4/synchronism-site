@@ -34,7 +34,7 @@ export const GAMMA_BANDS: Record<GammaBandId, GammaBand> = {
     id: 'single',
     name: 'Single-particle band',
     range: 'γ > 1.4',
-    ncorr: 'N_corr = 1 or 2',
+    ncorr: 'N_corr < 2.04 (whole counts 1 or 2)',
     color: '#8b5cf6',
   },
   crossover: {
@@ -48,7 +48,7 @@ export const GAMMA_BANDS: Record<GammaBandId, GammaBand> = {
     id: 'collective',
     name: 'Collective band',
     range: 'γ < 0.6',
-    ncorr: 'N_corr ≥ 12',
+    ncorr: 'N_corr > 11.1 (whole counts ≥ 12)',
     color: '#10b981',
   },
 };

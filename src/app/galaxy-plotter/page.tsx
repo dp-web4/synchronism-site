@@ -178,7 +178,7 @@ function midplaneDensity(r: number, vflat: number, rd: number): number {
 // The framework's density-keyed coherence function at γ = 2, with a selectable knee (2026-11-14).
 // 'archive': ρ_crit = 0.028·V^0.5 (Sessions 52/62/64/65, the archive's own form; default since 2026-11-14).
 // 'hybrid':  ρ_crit = 0.029·V², the site's former default: the archive's coefficient on the Jeans exponent, a units
-//            slip (Parameter Derivations). At it C_ρ < 0.01 on every disc, so the violet curve is the Ω_m ceiling.
+//            slip (Where the Parameters Come From). At it C_ρ < 0.01 on every disc, so the violet curve is the Ω_m ceiling.
 // A graduate-physics simulated-visitor persona (2026-11-14) pointed out the plotter drew only the hybrid.
 type Calib = 'archive' | 'hybrid';
 function rhoCritOf(vflat: number, calib: Calib): number {
@@ -572,7 +572,7 @@ export default function GalaxyPlotter() {
                 the boost in gravity is the same 3.17&times; at every radius, so in speed the curve is the gray line scaled up by &radic;3.17 &asymp; 1.78&times;. It overshoots the inner points and
                 still falls at the edge, where the dots stay flat &mdash; that is the failure. This holds on every galaxy in the menu:
                 with &#x03C1;<sub>crit</sub> = 0.029&middot;V<sub>flat</sub>&sup2;, C<sub>&#x03C1;</sub> stays below 0.01 everywhere on
-                every shipped disc (below 0.004 on SPARC surface densities since 2026-11-17; 0.0004&ndash;0.008 on the toy disc before that, and &ldquo;about 0.001&rdquo; before the 2026-10-26 switch to real SPARC rows), so the violet curve is the floor&apos;s constant boost, never the tanh&apos;s S-shape. In plain terms: on these discs the violet curve is the gray line times 1/&radic;&Omega;<sub>m</sub>, and &gamma; has no effect on it at all. What keeps the knee out of the discs is the calibration A = 0.029 in &#x03C1;<sub>crit</sub> = A&middot;V<sub>flat</sub>&sup2;. That A is about 600&times; larger than its own Jeans formula gives (4.6&times;10&#x207B;&#x2075;; <a href="/parameter-derivations" style={{ color: '#c4b5fd' }}>Parameter Derivations</a>). With the formula&apos;s value, &#x03C1;<sub>crit</sub> &asymp; 0.8 M&#x2609;/pc&sup3; at 130 km/s, disc midplanes sit at about a tenth of the knee, and the curve&apos;s shape would start to matter (the archive&apos;s own 0.028&middot;V<sup>0.5</sup> knee is what the chart draws by default). The tool never
+                every shipped disc (below 0.004 on SPARC surface densities since 2026-11-17; 0.0004&ndash;0.008 on the toy disc before that, and &ldquo;about 0.001&rdquo; before the 2026-10-26 switch to real SPARC rows), so the violet curve is the floor&apos;s constant boost, never the tanh&apos;s S-shape. In plain terms: on these discs the violet curve is the gray line times 1/&radic;&Omega;<sub>m</sub>, and &gamma; has no effect on it at all. What keeps the knee out of the discs is the calibration A = 0.029 in &#x03C1;<sub>crit</sub> = A&middot;V<sub>flat</sub>&sup2;. That A is about 600&times; larger than its own Jeans formula gives (4.6&times;10&#x207B;&#x2075;; <a href="/parameter-derivations" style={{ color: '#c4b5fd' }}>Where the Parameters Come From</a>). With the formula&apos;s value, &#x03C1;<sub>crit</sub> &asymp; 0.8 M&#x2609;/pc&sup3; at 130 km/s, disc midplanes sit at about a tenth of the knee, and the curve&apos;s shape would start to matter (the archive&apos;s own 0.028&middot;V<sup>0.5</sup> knee is what the chart draws by default). The tool never
                 exercises the curve&apos;s shape on a real galaxy, and that is the actual reason it fails. The <strong style={{ color: '#c4b5fd' }}>light violet
                 dashed line</strong> (off by default; checkbox below) is the same C wired the other way (added on top). Under the units-hybrid setting it does nothing; at the default knee it jumps to about V<sub>flat</sub> in bright centres, where C is near 1 (on this galaxy, at this setting, up to {maxQuadGap.toFixed(0)}&nbsp;km/s above the gray line). The two wirings fail in
                 opposite places; without the floor, the division wiring would run up to {maxRawRatio.toFixed(0)}&times; above the gray line, far off the chart.</li>
@@ -677,7 +677,7 @@ export default function GalaxyPlotter() {
                 ? <>In plain words: on this galaxy the switch sits inside the disc, so the violet line hugs the gray one near the centre (C<sub>&rho;</sub> near 1, little boost) and climbs toward the 1.78&times; speed ceiling (3.17&times; in gravity) toward the edge.</>
                 : <>In plain words: this galaxy is too faint for the switch to turn on anywhere (C<sub>&rho;</sub> never passes {maxC.toFixed(2)}), so the violet line is boosted everywhere: {(1 / Math.sqrt(0.315 + 0.685 * maxC)).toFixed(2)}&times; in speed at the disc&apos;s densest point, rising to the 1.78&times; speed ceiling (3.17&times; in gravity) where it thins out.</>}
               {' '}That is the right <em>direction</em> (more boost where matter is thin), but it stops at the ceiling while the dots need more. On 122 SPARC galaxies this form loses to the acceleration law by &Delta;BIC +8,404 and is worse in 115 of them (2026-11-12).</>
-            : <>In plain words: this setting puts the switch hundreds of times above any disc&apos;s density, so C<sub>&rho;</sub> stays near 0 and the violet line is just the 1.78&times; ceiling at every radius. It shows the ceiling failing, not the shape of the density law. The 0.029 belongs to the archive&apos;s V<sup>0.5</sup> law; putting it on V&sup2; was a units slip (<Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>).</>}
+            : <>In plain words: this setting puts the switch hundreds of times above any disc&apos;s density, so C<sub>&rho;</sub> stays near 0 and the violet line is just the 1.78&times; ceiling at every radius. It shows the ceiling failing, not the shape of the density law. The 0.029 belongs to the archive&apos;s V<sup>0.5</sup> law; putting it on V&sup2; was a units slip (<Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</Link>).</>}
           <details style={{ marginTop: '0.3rem', fontSize: '0.8rem' }}>
             <summary style={{ cursor: 'pointer' }}>Detail for physicists</summary>
             The units-hybrid form was this page&apos;s only curve until 2026-11-14, when the archive&apos;s form became the default.
@@ -759,7 +759,7 @@ export default function GalaxyPlotter() {
           the archive&apos;s coefficient on the Jeans exponent; see <Link href="/critical-density#knee-laws-in-use" style={{ color: 'var(--color-accent-blue)' }}>knee laws in use</Link>)
           &mdash; an a&#x2080;-tracking knee would need &rho;<sub>crit</sub>&nbsp;&prop;&nbsp;V<sup>&minus;2</sup>, and the knee
           measured on SPARC has no velocity dependence at all (V<sup>&minus;0.16 &plusmn; 0.19</sup>, median 0.161&nbsp;M<sub>&#x2609;</sub>/pc&sup3;), so
-          V<sup>+2</sup> is a <em>wrong exponent</em>, excluded at ~11&sigma; at galaxy level (<Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>).
+          V<sup>+2</sup> is a <em>wrong exponent</em>, excluded at ~11&sigma; at galaxy level (<Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</Link>).
           The &ldquo;240&ndash;300,000&times;&rdquo; magnitude this line used to quote was withdrawn 2026-08-28: it applied the V&sup2; law to
           a coefficient derived for V<sup>0.5</sup>.
           <br />&bull; <strong>Per-system normalization</strong> &mdash; keying the knee to V<sub>flat</sub> makes it a
@@ -971,7 +971,7 @@ export default function GalaxyPlotter() {
           The 2026-07-02 audit also showed the &#x03C1;<sub>crit</sub> = A&middot;V&sup2; scaling itself is
           sign-inverted: MOND-matching forces the knee density to <em>fall</em> as V<sup>&minus;2</sup>{' '}
           (BTFR envelope), while the framework makes it rise as V<sup>+2</sup> — see{' '}
-          <a href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</a>.
+          <a href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</a>.
           The stand-in is forced, not incidental: C(&#x03C1;) is a function of <em>local</em> density, while the
           rotation curve it needs to reproduce is organized by g<sub>bar</sub>, a <em>non-local</em>{' '}
           enclosed-mass acceleration — see the{' '}
@@ -1010,7 +1010,7 @@ export default function GalaxyPlotter() {
           <ul style={{ margin: '0.35rem 0 0', paddingLeft: '1.2rem' }}>
             <li>Where the solid line sits is a property of the knee calibration, not of the equation&apos;s form. At the default (the archive&apos;s
               0.028&middot;V<sub>flat</sub><sup>0.5</sup>) bright disc centres cross the knee; under the units-hybrid 0.029&middot;V<sub>flat</sub>&sup2; no disc does.
-              <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link> records that A = 0.029 in &#x03C1;<sub>crit</sub> = A&middot;V&sup2;
+              <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</Link> records that A = 0.029 in &#x03C1;<sub>crit</sub> = A&middot;V&sup2;
               does not follow from its own stated formula, which gives
               A &asymp; 4.6&times;10<sup>&minus;5</sup> M<sub>&#x2609;</sub>&nbsp;pc<sup>&minus;3</sup>&nbsp;(km/s)<sup>&minus;2</sup>; at that value the knee sits inside dwarf-disc densities
               (a rough estimate, not computed on this page, puts C &asymp; 0.5 near the DDO&nbsp;154 midplane). The chart draws the archive knee and the
@@ -1048,7 +1048,7 @@ export default function GalaxyPlotter() {
             scale a&#x2080; &#x2248; 1.2&times;10&#x207B;&#xB9;&#x2070; m/s&sup2;, applied to SPARC&apos;s measured baryons (gas, disc and bulge at the slider&apos;s
             &Upsilon;<sub>disk</sub>). Nothing in it is read off the galaxy&apos;s rotation curve, so it is a prediction for each galaxy, with no external field
             and no distance or inclination freedom. The violet curves run on the same SPARC baryons and the same &Upsilon;<sub>disk</sub>, so the two laws
-            are compared like for like. MOND does not fit every galaxy here exactly: on DDO 154 at the default &Upsilon;<sub>disk</sub> = 0.5 it runs 2&ndash;8&nbsp;km/s above every point (about 15% on average; &chi;&sup2; &asymp; 1,080 on SPARC&apos;s errors), and 2&ndash;4&nbsp;km/s at 0.2, since the galaxy is mostly gas. Published MOND fits that let distance and inclination float within their errors do better; this page holds both fixed (recomputed from this page&apos;s arrays 2026-11-25; no specific published fit checked). The stand-in the framework needed to look like MOND is what the site labels a <em>reparametrization</em>; the
+            are compared like for like. MOND does not fit every galaxy here exactly: on DDO 154 at the default &Upsilon;<sub>disk</sub> = 0.5 it runs 2&ndash;8&nbsp;km/s above every point (about 15% on average; &chi;&sup2; &asymp; 1,080 on SPARC&apos;s errors), and 2&ndash;4&nbsp;km/s at 0.2, since the galaxy is mostly gas. Published MOND fits that let distance and inclination float within their errors do better; this page holds both fixed (recomputed from this page&apos;s arrays 2026-11-25). The standard published comparison is Li, Lelli, McGaugh &amp; Schombert 2018 (A&amp;A 615, A3), which fits every SPARC galaxy with the radial acceleration relation, M/L, distance and inclination free within priors; its DDO&nbsp;154 fit has not been compared with this page. The stand-in the framework needed to look like MOND is what the site labels a <em>reparametrization</em>; the
             density-keyed equation, given the same inputs, stops at its ceiling where the dots keep rising.
           </p>
           

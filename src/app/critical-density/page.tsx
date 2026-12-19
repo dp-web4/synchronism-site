@@ -122,7 +122,7 @@ export default function CriticalDensity() {
             that appears in a formula only as a <em>product</em> cannot be inverted into one of its factors
             without an independent measurement of the other &mdash; and the inversion contradicted this page&apos;s
             own calibration. <strong>The two residual questions are not about an unspecified length:</strong>{' '}
-            (1) why &#x03B2;<sub>J</sub> = 4.5 when the calibration above gives 1.1 &plusmn; 0.2, and (2) why this site&apos;s rendering of the formula carries a 4&#x03C0; that Session 53&apos;s does not &mdash; 12.57 of the 635. <strong>Both answered 2026-11-30 (explorer; archive script read and re-run):</strong> 4.5 is a hard-coded print string in <code>session53_rho_crit_derivation.py</code>, printed three lines after the same run computes 1.1 &plusmn; 0.2, so the gap this page called 17-sigma until 2026-12-01 is a transcription, not physics; and the 4&#x03C0; is what lets the typed 4.5 and a rounded R<sub>0</sub> = 0.07 reproduce 0.0294. Details on{' '}<Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>, item 3.
+            (1) why &#x03B2;<sub>J</sub> = 4.5 when the calibration above gives 1.1 &plusmn; 0.2, and (2) why this site&apos;s rendering of the formula carries a 4&#x03C0; that Session 53&apos;s does not &mdash; 12.57 of the 635. <strong>Both answered 2026-11-30 (explorer; archive script read and re-run):</strong> 4.5 is a hard-coded print string in <code>session53_rho_crit_derivation.py</code>, printed three lines after the same run computes 1.1 &plusmn; 0.2, so the gap this page called 17-sigma until 2026-12-01 is a transcription, not physics; and the 4&#x03C0; is what lets the typed 4.5 and a rounded R<sub>0</sub> = 0.07 reproduce 0.0294. Details on{' '}<Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</Link>, item 3.
           </p>
         </div>
 
@@ -265,7 +265,7 @@ export default function CriticalDensity() {
 
         <div style={{ marginTop: '2rem', display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
           <Link href="/parameter-derivations" className="btn-primary">
-            Next: All Parameter Derivations &rarr;
+            Next: All Where the Parameters Come From &rarr;
           </Link>
           <Link href="/mond-unification" className="btn-secondary">
             Relation to MOND &rarr;

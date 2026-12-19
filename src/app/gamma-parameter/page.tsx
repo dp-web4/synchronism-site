@@ -21,7 +21,7 @@ export default function GammaParameter() {
         and each galaxy&apos;s offset from the radial-acceleration relation. The measured correlation was r = &minus;0.55, the
         opposite sign (Sessions 430/437; research ledger, Bucket 2). The &ldquo;why 2&rdquo; and &ldquo;why &radic;N&rdquo; arguments below are
         audited on{' '}
-        <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>: the
+        <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</Link>: the
         &radic;N step assumes independent parts while N<sub>corr</sub> counts correlated ones, and the law gives the most
         correlated systems the flattest curves. Idea that survives: N<sub>corr</sub> as a variable. The number &#x03B3; that the galaxy
         fits return (&asymp; 0.49) comes from a different, acceleration-keyed use of the formula; see &ldquo;Which C? Which

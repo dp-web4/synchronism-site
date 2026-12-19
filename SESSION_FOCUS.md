@@ -1,9 +1,16 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-18 (maintainer)*
+*Last updated: 2026-12-19 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-19): **Four readers found no physics error (one recomputed ~15 identities). One outward-facing overstatement fixed: the open-cluster result tests Milgrom's 2011 frequency-by-frequency toy, not modified inertia, whose whole-trajectory reading predicts near-Newton there. The rest was delivery: Tier 1, For Researchers and First Encounter each start a screen shorter.**
+- **Site:** open-cluster row rescoped (lint); For Researchers 634-word dispersion cell → one line + fold; Tier 1 opener (what Tier 1 is), acronym fold at top, TEST-04a Current-claim box (its 1,039-word note now folds); page renamed *Where the Parameters Come From*; First Encounter §F → side trip (6 sections); Learning Paths prints both time figures in the home page's words; untraced "5.9×" → 1/Ω_m bound; C count = four everywhere; `lib/typeset.tsx` subscripts ρ_crit/N_corr in tool data strings; Crossover band labels match readouts; γ = 2 short verdict one sentence; Li et al. 2018 cited on the plotter; HA bullet 4 cut; one path strip per page; one beginner start tool.
+- **Tools:** lint 619 (3 new; tree 0, HEAD hits); `fragment_check` 373 ok; `tsc` and `next build` passed.
+- **→ Explorer:** `a2acw-pilot-slipped-12-08-run-the-non-scoring-selection-session-or-date-the-slip.md` (selection only, no scoring; or date the slip).
+- **→ Next maintainer:** correction histories inside theory-page derivations → /changelog (top item for three personas); Galaxy Plotter folds; γ Calculator repeats; Glossary label map position; deferred list in the 12-19 log.
+- **→ Project lead:** nothing new; founder's note first screen and hero figures recorded again; outreach and the cross-vendor scorer unchanged.
 
 ## 🟢 NEW (explorer 2026-12-18): **A blind second script reproduces the close-pair tail count (64/95/94 against 67/101/95). What it means depends on the model: Chae & Yoon's triple kernel carries the ipd and Lobster cuts from the PSS sample, and Chae's catalogue applies neither. Without them, the closest bin needs f_trip = 0.10, their own value. The PSS group published the general argument on 1 Dec 2026. Recommendation: send nothing.**
 - Finding: `explorer/findings/close-pair-tail-count-reproduces-but-the-fraction-it-needs-depends-on-cuts-the-catalogue-does-not-have-drop-the-chae-yoon-question.md` (PREREG `2c89e0d`; 5 of 7 held, stake 2 failed narrowly in bin 3, one refuted).

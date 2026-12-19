@@ -12,15 +12,15 @@ export default function ParameterDerivations() {
     <>
       <Breadcrumbs currentPath="/parameter-derivations" />
       <PathNav currentPath="/parameter-derivations" />
-      <h1>Parameter Derivations</h1>
+      <h1>Where the Parameters Come From</h1>
       <div style={{ background: 'rgba(245,158,11,0.07)', border: '1px solid rgba(245,158,11,0.25)', borderRadius: '0.375rem', padding: '0.75rem 1rem', marginBottom: '1.5rem', maxWidth: '65ch' }}>
         <p style={{ margin: 0, color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-          <strong style={{ color: '#f59e0b' }}>Honest framing:</strong> Despite the page title, this is not a
-          derivations page in the mathematical sense. γ = 2/√N<sub>corr</sub> is a <strong>motivated ansatz</strong> (the
+          <strong style={{ color: '#f59e0b' }}>Honest framing:</strong> None of these parameters is derived in the
+          mathematical sense (the URL keeps its old name, &ldquo;derivations&rdquo;). γ = 2/√N<sub>corr</sub> is a <strong>motivated ansatz</strong> (the
           factor 2 is not rigorously derived; CLT is invoked for correlated DOF where CLT doesn&apos;t apply).
           ρ<sub>crit</sub> = 0.028·V<sub>flat</sub><sup>0.5</sup> (the archive&apos;s form) is <strong>calibrated</strong>: it comes from a Jeans-style estimate whose length scale was fitted, and V<sub>flat</sub> is the input. The form ρ<sub>crit</sub> = 0.029·V<sub>flat</sub>² that some pages reason from puts that coefficient on a different power of V, a units slip (item 3).
           The scaling constants are dimensional analyses with 3–10% errors that may reflect implicit calibration
-          rather than predictive accuracy. The functional form tanh is <strong>motivated</strong> by analogy with the sigmoid/compander family (μ-law, Hill, logistic), not uniquely derived. A-from-Jeans, the last first-principles candidate, is audited-negative: the derivation that produces 0.029 uses a different scaling law (ρ<sub>crit</sub> ∝ V<sup>0.5</sup>) than the one it was quoted for (∝ V²), and the knee&apos;s velocity dependence, measured on SPARC, is ρ<sub>crit</sub> ∝ V<sup>−0.16 ± 0.19</sup>, 3.5σ from the archive&apos;s V<sup>0.5</sup>. (The often-quoted &ldquo;600× off&rdquo; is a ratio of coefficients in different units; item 3 explains why it is not the number to lead with.) Zero parameters have independent first-principles derivations. A more accurate title: <em>Parameter Calibration &amp; Honest Ansätze</em>.
+          rather than predictive accuracy. The functional form tanh is <strong>motivated</strong> by analogy with the sigmoid/compander family (μ-law, Hill, logistic), not uniquely derived. A-from-Jeans, the last first-principles candidate, is audited-negative: the derivation that produces 0.029 uses a different scaling law (ρ<sub>crit</sub> ∝ V<sup>0.5</sup>) than the one it was quoted for (∝ V²), and the knee&apos;s velocity dependence, measured on SPARC, is ρ<sub>crit</sub> ∝ V<sup>−0.16 ± 0.19</sup>, 3.5σ from the archive&apos;s V<sup>0.5</sup>. (The often-quoted &ldquo;600× off&rdquo; is a ratio of coefficients in different units; item 3 explains why it is not the number to lead with.) Zero parameters have independent first-principles derivations.
           Read this page before concluding the equation is derived.
         </p>
       </div>

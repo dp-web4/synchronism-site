@@ -55,8 +55,10 @@ export default function CoherenceFunction() {
           (an 8-step tour with the same symbols in plain language).
         </div>
 
-        <h2 id="which-c" style={{ scrollMarginTop: '5rem' }}>Which C? Three functions share the symbol</h2>
-        <p style={{ fontSize: '0.9rem' }}>Most galaxy numbers on this site did not use the equation above. This table says which result used which.</p>
+        <h2 id="which-c" style={{ scrollMarginTop: '5rem' }}>Which C? Four functions share the symbol</h2>
+        <p style={{ fontSize: '0.9rem' }}>Most galaxy numbers on this site did not use the equation above. This table says which result used which.
+          The fourth is a floored copy of the first, C<sub>f</sub> = &Omega;<sub>m</sub> + (1 &minus; &Omega;<sub>m</sub>)&middot;C<sub>&#x03C1;</sub>, used by the
+          Galaxy Plotter&apos;s violet line and the lunar-ranging item; it is not listed separately below. (A fifth C, on the consciousness pages, is never defined.)</p>
           <div style={{ overflowX: 'auto' }}>
             <table style={{ borderCollapse: 'collapse', fontSize: '0.82rem', width: '100%' }}>
               <thead>
@@ -163,9 +165,9 @@ export default function CoherenceFunction() {
               bounds it from above (see the{' '}
               <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>).
               Refracted Gravity&apos;s floor &#x03B5;<sub>0</sub> is its answer to the same question.
-              In a thin disc the &nabla;C&middot;&nabla;&Phi; term refracts field lines and the two differ by up to 5.9&times;
-              (bounded by the ceiling) once the knee sits inside the disc. At the units-hybrid knee 0.029&middot;V², which never enters
-              a disc, they coincide; at the archive&apos;s own 0.028&middot;V<sup>0.5</sup>, 45 of 122 SPARC galaxies have points above the knee (bright centres; <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>, item 1), so there the two forms differ. Form (b) is <strong>Refracted Gravity&apos;s field equation</strong> (Matsakos &amp; Diaferio
+              In a thin disc the &nabla;C&middot;&nabla;&Phi; term refracts field lines and the two can differ by up to the ceiling,
+              1/&Omega;<sub>m</sub> &asymp; 3.17 (Gauss&apos;s law averages C over the enclosing sphere; archive ledger, 2026-08-26), once the knee sits inside the disc. At the units-hybrid knee 0.029&middot;V², which never enters
+              a disc, they coincide; at the archive&apos;s own 0.028&middot;V<sup>0.5</sup>, 45 of 122 SPARC galaxies have points above the knee (bright centres; <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</Link>, item 1), so there the two forms differ. Form (b) is <strong>Refracted Gravity&apos;s field equation</strong> (Matsakos &amp; Diaferio
               2016). RG&apos;s permittivity is a floored Hill switch, &#x03B5; = &#x03B5;<sub>0</sub> + (1&minus;&#x03B5;<sub>0</sub>)&middot;y<sup>p</sup>/(1+y<sup>p</sup>)
               with y = &#x03C1;/&#x03C1;<sub>c</sub>. That is identical in closed form to the archive&apos;s floored Hill form C<sub>&#x03A9;</sub>, but{' '}
               <em>not</em> to the headline tanh(&#x03B3;&middot;ln(1+x)) on this page. The two coincide only at &#x03B3; = &frac12; (Hill p = 1,
@@ -248,7 +250,7 @@ export default function CoherenceFunction() {
           the data reach x of order 0.1 or more. Whether they do depends on the knee: at the retired units-hybrid 0.029&middot;V&sup2;,
           SPARC discs sit near x&nbsp;&asymp;&nbsp;10<sup>&minus;4</sup> and only the ratio is seen; at the archive&apos;s 0.028&middot;V<sup>0.5</sup> or
           with a free global knee, discs reach the curved part and the two separate (correlation +0.89,{' '}
-          <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link> item 1).
+          <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</Link> item 1).
           (&#x03B3;(2&#x03B3;&minus;1) is not the degeneracy-breaking term: &#x03B3;(2&#x03B3;&minus;1)x&sup2;/2
           is how far the shape departs from &#x03B3;x/(1+&#x03B3;x), MOND&apos;s simple form, and it vanishes at &#x03B3;&nbsp;=&nbsp;&frac12;.) Any fitted
           &#x03B3; should be quoted with the knee it was fit with. (The &#x03B3;&nbsp;&asymp;&nbsp;0.489 quoted elsewhere is from the acceleration-keyed fit,
@@ -363,7 +365,7 @@ export default function CoherenceFunction() {
           <strong>Empirical caveat:</strong> mean-field (Landau) critical exponents miss the measured 3D ones (&#x03B2; 0.5 vs 0.326, &#x03BD; 0.5 vs 0.630, &#x03B4; 3 vs 4.79: factors of 1.3&ndash;1.6; mean-field &#x03B1; and &#x03B7; are zero, so no ratio applies), and C(&#x03C1;) has no exponents at all (until 2026-11-24 this read &ldquo;off by ~2&times;&rdquo;) — the Landau analogy
           is motivational, not an accurate prediction of universality class. See{' '}
           <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>. See{' '}
-          <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>{' '}
+          <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</Link>{' '}
           for the complete derivation vs. motivation distinction.
         </p>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
@@ -495,7 +497,7 @@ export default function CoherenceFunction() {
         <div style={{ padding: '0.75rem 1rem', background: 'rgba(56,189,248,0.07)', border: '1px solid rgba(56,189,248,0.2)', borderRadius: '6px', marginBottom: '1rem', fontSize: '0.9rem' }}>
           <p style={{ margin: 0 }}>
             <strong>C(ρ) is a <em>compander</em> — a logarithmic companding function</strong>, not an order parameter.
-            This is the settled self-identification used on the <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link> page
+            This is the settled self-identification used on the <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</Link> page
             and in the <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>.
           </p>
           <p style={{ margin: '0.5rem 0 0', color: 'var(--color-text-secondary)', fontSize: '0.85rem' }}>
@@ -626,7 +628,7 @@ export default function CoherenceFunction() {
 
         <h2>Derivation History</h2>
         <ul style={{ color: 'var(--color-text-secondary)' }}>
-          <li><strong>Session #64-65</strong>: &#x03B3; = 2.0 <em>motivated</em> by 6D phase space degrees of freedom &mdash; see <a href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</a> for why &ldquo;motivated, not derived&rdquo; is the correct framing</li>
+          <li><strong>Session #64-65</strong>: &#x03B3; = 2.0 <em>motivated</em> by 6D phase space degrees of freedom &mdash; see <a href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</a> for why &ldquo;motivated, not derived&rdquo; is the correct framing</li>
           <li><strong>Session #66</strong>: tanh form <em>motivated</em> by the Ising self-consistency equation (tanh appears in the fixed-point, not as a derivation from it)</li>
           <li><strong>Session #67</strong>: Information-theoretic compression argument</li>
           <li><strong>Session #87-91</strong>: Connected to cosmological parameters (a&#x2080;, &#x03A3;&#x2080;)</li>

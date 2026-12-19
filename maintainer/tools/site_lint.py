@@ -24,6 +24,10 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    # Added 2026-12-19 (visitor log 2026-12-19).
+    (r"no external-field escape", "2026-12-19", "open clusters test Milgrom's 2011 frequency-by-frequency rule only; whole-trajectory modified inertia predicts near-Newton there", True),
+    (r"Parameter Derivations", "2026-12-19", "page renamed 'Where the Parameters Come From' (its own first sentence retracted 'Derivations')", False),
+    (r"READ THIS FIRST", "2026-12-19", "a 1,000-word 'read this first' cannot be read first; summarise in a Current-claim box", True),
     # Added 2026-12-17 (visitor log 2026-12-17: withdrawn claims surviving on short pages; the lunar count's kernel).
     (r"Quantitative match|independently confirmed shared-bath", "2026-12-17", "Salhov et al. 2024 is one NV spin with two correlated drive errors at c = 1; Hall et al. 2024 is theory", True),
     (r"validates the fundamental idea", "2026-12-17", "r = 0.982 is the Debye relation (gamma = 2T/theta_D; Session 669)", True),

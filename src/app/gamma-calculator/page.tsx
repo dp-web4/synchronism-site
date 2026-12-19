@@ -8,6 +8,7 @@ import ValidationBadge from '@/components/ValidationBadge';
 import { GAMMA2_VERDICT_SHORT } from '@/lib/ledger';
 import { GAMMA_BANDS, GAMMA_DEEP_COLLECTIVE_EDGE } from '@/lib/gammaBands';
 import { GAMMA_PRESETS, gammaFromNcorr, GALAXY_PIN_GAMMA, GALAXY_SPARC_GAMMA } from '@/lib/gammaPresets';
+import { typeset } from '@/lib/typeset';
 
 function regimeInfo(g: number): { label: string; color: string; desc: string } {
   if (g > 1.4) return { label: `${GAMMA_BANDS.single.name} (${GAMMA_BANDS.single.range}: earliest rise)`, color: GAMMA_BANDS.single.color, desc: 'Few correlated particles; large γ makes C(ρ) rise earliest (the knee moves to about 0.77 ρ_crit/γ), but no steeper: the 10–90% width falls only from 1.50 dex at γ = 1 toward a 1.17-dex limit, so the family has no sharp member. Note: per Caveat 2, γ assigns the earliest rise to the least collective systems, opposite to condensed-matter intuition.' };
@@ -193,12 +194,12 @@ export default function GammaCalculator() {
             C(&#x03C1;<sub>crit</sub>) = {Math.tanh(gamma * Math.log(2)).toFixed(gamma < 0.01 ? 4 : 2)}
           </p>
           <p style={{ color: regime.color, fontSize: '1rem', fontWeight: 'bold' }}>
-            {regime.label}{' '}
+            {typeset(regime.label)}{' '}
             <span style={{ fontSize: '0.75rem', fontWeight: 'normal', color: 'var(--color-text-muted)' }}>
               — a label per the inverted formula (Caveat 2, below), not a physical classification
             </span>
           </p>
-          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '0.5rem' }}>{regime.desc}</p>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '0.5rem' }}>{typeset(regime.desc)}</p>
           {touched && presets.find(p => p.ncorr === ncorr) && (
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '0.75rem', textAlign: 'left', borderTop: '1px solid var(--color-border)', paddingTop: '0.75rem' }}>
               <strong style={{ color: 'var(--color-accent-violet)' }}>What just changed, and why it matters:</strong>{' '}
@@ -243,10 +244,10 @@ export default function GammaCalculator() {
           <ol style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', paddingLeft: '1.25rem', margin: 0, lineHeight: 1.7 }}>
             <li>
               <strong>&#x03B3; = 2/&#x221A;N<sub>corr</sub> is motivated, not rigorously derived.</strong> The 1/&#x221A;N scaling is a dimensional ansatz inspired by fluctuation theory — <em>not</em> a consequence of the central limit theorem (CLT), which governs sample-mean fluctuation, not transition sharpness. The factor of 2 is not derived from first principles.
-              {' '}<a href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)', fontSize: '0.85rem' }}>See Parameter Derivations for what is and isn&apos;t derived &rarr;</a>
+              {' '}<a href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)', fontSize: '0.85rem' }}>See Where the Parameters Come From for what is and isn&apos;t derived &rarr;</a>
             </li>
             <li>
-              <strong>The direction of the N<sub>corr</sub>→sharpness mapping is inverted relative to the stated analogy (2026-06-06).</strong> In fluctuation theory, 1/&#x221A;N is a <em>width</em> — more correlation &#x2192; smaller width &#x2192; sharper transition. But in &#x03B3; = 2/&#x221A;N<sub>corr</sub>, more correlation &#x2192; larger N<sub>corr</sub> &#x2192; smaller &#x03B3; &#x2192; <em>flatter</em> tanh. This assigns the earliest, steepest-starting rise this family allows (&#x03B3;=2; no member of the family is a sharp switch) to the least-correlated system (ideal gas, no real phase transition) and the flattest (&#x03B3;&#x2248;6&#xD7;10<sup>&#x2212;4</sup>) to the most-correlated (BCS superconductor, which has a real sharp T<sub>c</sub>). The sign of the analogy is inverted — a structural issue independent of the prefactor. See <a href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</a> and research proposal <a href="https://github.com/dp-web4/Synchronism/blob/main/Research/proposals/gamma_ncorr_sign_inversion_sharpness.md" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-accent-blue)' }}><code>gamma_ncorr_sign_inversion_sharpness.md</code></a>.
+              <strong>The direction of the N<sub>corr</sub>→sharpness mapping is inverted relative to the stated analogy (2026-06-06).</strong> In fluctuation theory, 1/&#x221A;N is a <em>width</em> — more correlation &#x2192; smaller width &#x2192; sharper transition. But in &#x03B3; = 2/&#x221A;N<sub>corr</sub>, more correlation &#x2192; larger N<sub>corr</sub> &#x2192; smaller &#x03B3; &#x2192; <em>flatter</em> tanh. This assigns the earliest, steepest-starting rise this family allows (&#x03B3;=2; no member of the family is a sharp switch) to the least-correlated system (ideal gas, no real phase transition) and the flattest (&#x03B3;&#x2248;6&#xD7;10<sup>&#x2212;4</sup>) to the most-correlated (BCS superconductor, which has a real sharp T<sub>c</sub>). The sign of the analogy is inverted — a structural issue independent of the prefactor. See <a href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</a> and research proposal <a href="https://github.com/dp-web4/Synchronism/blob/main/Research/proposals/gamma_ncorr_sign_inversion_sharpness.md" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-accent-blue)' }}><code>gamma_ncorr_sign_inversion_sharpness.md</code></a>.
             </li>
             <li>
               <strong>Preset N<sub>corr</sub> values are back-fits, not measurements.</strong> For BCS superconductors, the physical count is about 10<sup>3</sup>–10<sup>12</sup>, depending on the counting convention and the metal; the preset uses N<sub>corr</sub> = 10<sup>7</sup>, within that range — fitted to produce a plausible γ (6.32×10<sup>−4</sup>), not derived from the Hamiltonian (the energy function that sets the dynamics). No protocol exists for converting a system&apos;s Hamiltonian into N<sub>corr</sub> without first fitting γ to observed behavior. Every γ &ldquo;prediction&rdquo; is therefore a consistency check on a back-fitted parameter, not a first-principles result.
@@ -347,8 +348,8 @@ export default function GammaCalculator() {
                     <td style={{ padding: '0.4rem', fontFamily: 'monospace', color: 'var(--color-accent-violet)' }}>
                       {g < 0.01 ? g.toExponential(2) : g.toFixed(3)}
                     </td>
-                    <td style={{ padding: '0.4rem', color: r.color }}>{r.label}</td>
-                    <td style={{ padding: '0.4rem', color: 'var(--color-text-muted)' }}>{p.label}</td>
+                    <td style={{ padding: '0.4rem', color: r.color }}>{typeset(r.label)}</td>
+                    <td style={{ padding: '0.4rem', color: 'var(--color-text-muted)' }}>{typeset(p.label)}</td>
                   </tr>
                 );
               })}

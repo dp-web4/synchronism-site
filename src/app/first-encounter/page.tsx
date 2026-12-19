@@ -46,7 +46,7 @@ The equation does worse. It sees only crowding, and ice is less crowded than wat
   },
   {
     title: 'The γ Parameter — the original idea, and what happened to it',
-    content: `γ is a setting on the dial C: how early and how gradually it turns on. Small γ: the change from 0 to 1 is spread over many powers of ten in density. Large γ: it turns on earlier, but never as a sudden switch.
+    content: `γ is a knob on the S-curve C: it sets how early and how gradually C turns on. Small γ: the change from 0 to 1 is spread over many powers of ten in density. Large γ: it turns on earlier, but never as a sudden switch.
 
 MOND is a 40-year-old rival idea: gravity itself gets stronger than Newton predicts in very weak fields, so no dark matter is needed. The next section says more.`,
     more: `γ in three lines:
@@ -62,7 +62,7 @@ Two details: the turn never gets narrower than about a factor of 15 in density, 
 
 When γ was fitted material by material in chemistry, most values landed near 1. They were fitted, not predicted, and nothing in the curve singles out γ ≈ 1.`,
     numbers: `Predicted correlation +0.55, measured −0.55: the same size, opposite sign. The 0.55 is the correlation between the formula's γ and how far each galaxy sits from the standard galaxy rotation relation.`,
-    highlight: 'γ is the setting on the dial: how early and how gradually C turns on. None of three ways of setting it survived.',
+    highlight: 'γ is a knob on the S-curve. Predicted, pinned at 2, or fitted: none of the three survived.',
   },
   {
     title: 'Scale Up: Galaxies',
@@ -80,6 +80,17 @@ Synchronism tried a third answer: where matter is thin, gravity gets a boost, an
     highlight: 'Outer stars orbit too fast',
   },
   {
+    title: 'Where It Fails',
+    content: `Melting points of solids, predicted from the coherence formula: off by 53% on average. Superconductor Tc (the temperature below which a material superconducts):
+    6.5× wrong (607 K predicted for YBCO, a copper-oxide high-temperature superconductor; 93 K actual).
+In galaxies, where it was tested hardest, the density version loses too. You can see that yourself in the next step.`,
+    highlight: 'Honest about limits',
+  },
+];
+
+// Taken off the beginner stepper 2026-12-19 (visitor log: a second big idea, the grid and MRH, in the middle of a story
+// about one equation). It stays on the page as a side trip after the six sections.
+const sideTrip = {
     title: 'Scale Down: Quantum Measurement',
     content: `Underneath, Synchronism pictures the universe as one grid of cells that all update together, tick by tick, on one clock. A particle, or an observer, is a pattern that keeps repeating on that grid.
 What if "wave function collapse" isn't a special event? What if it's just a system
@@ -91,15 +102,7 @@ Status, in one line: an interpretation; it predicts the same as standard quantum
 
 Is this the same "coherence" as quantum coherence? No. This section borrows the word. The C in the S-curve is a number computed from density alone. It has no temperature in it, so it cannot see a superconductor switch on. The BEC (Bose–Einstein condensate) and superconductor presets in the tools are there because they are famous collective systems, not because C measures their quantum state.`,
     highlight: 'Measurement = MRH crossing (an interpretation; same predictions as standard QM)',
-  },
-  {
-    title: 'Where It Fails',
-    content: `Melting points of solids, predicted from the coherence formula: off by 53% on average. Superconductor Tc (the temperature below which a material superconducts):
-    6.5× wrong (607 K predicted for YBCO, a copper-oxide high-temperature superconductor; 93 K actual).
-In galaxies, where it was tested hardest, the density version loses too. You can see that yourself in the next step.`,
-    highlight: 'Honest about limits',
-  },
-];
+  };
 
 export default function FirstEncounter() {
   const [step, setStep] = useState(0);
@@ -150,10 +153,10 @@ export default function FirstEncounter() {
       </div>
 
       <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '2rem' }}>
-        7 short sections, about 7 minutes in all.
+        6 short sections, about 6 minutes in all.
       </p>
 
-      {/* All parts are in the server HTML (crawlers and no-JS readers get A–G); the stepper only
+      {/* All parts are in the server HTML (crawlers and no-JS readers get A–F); the stepper only
           toggles which one is displayed. Without JS, the noscript rule shows every part and hides the
           stepper controls, which would do nothing. */}
       <noscript>
@@ -249,7 +252,7 @@ export default function FirstEncounter() {
             <div style={{ marginTop: '1rem', padding: '0.6rem 1rem', background: 'rgba(56,189,248,0.07)', borderRadius: '0.375rem', fontSize: '0.85rem' }}>
               <strong>Try it: </strong>
               <Link href="/coherence-explorer" style={{ color: 'var(--color-accent-blue)' }}>Coherence Explorer</Link>
-              {' '}— drag two sliders and watch C(ρ) change in real time. Best hands-on intro on the site.
+              {' '}— drag two sliders and watch C(ρ) change in real time (optional; the path&apos;s tool is the Galaxy Plotter, after Section F).
             </div>
             <details style={{ marginTop: '0.75rem' }}>
               <summary style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', cursor: 'pointer' }}>Expert note (physicist terminology)</summary>
@@ -306,6 +309,22 @@ export default function FirstEncounter() {
         </Link>
       </div>
       )}
+
+      <details id="side-trip-quantum" className="card" style={{ marginBottom: '2rem', scrollMarginTop: '5rem' }}>
+        <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)' }}>
+          Side trip, not part of the six sections: {sideTrip.title}
+        </summary>
+        <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.5rem' }}>
+          A separate idea from the equation above: the picture of the universe the framework starts from, and what it says about measurement.
+        </p>
+        <p style={{ color: 'var(--color-text-secondary)', lineHeight: 1.8, whiteSpace: 'pre-line' }}>{prose(sideTrip.content)}</p>
+        <details style={{ marginTop: '0.75rem' }}>
+          <summary style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', cursor: 'pointer' }}>More detail (optional)</summary>
+          <span style={{ display: 'block', marginTop: '0.35rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)', lineHeight: 1.7, whiteSpace: 'pre-line' }}>
+            {prose(sideTrip.more)}
+          </span>
+        </details>
+      </details>
 
       <RelatedConcepts currentPath="/first-encounter" />
     </>

@@ -152,7 +152,7 @@ export default function ResearchPhilosophy() {
 
         <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '1.5rem' }}>
           Two inline notes are not badges: <strong>post-diction</strong> (an amber label: the formula was written after the result it matches, so it shows
-          consistency, not prediction) and the <strong>sub-types of Speculative</strong> on Parameter Derivations (how a parameter was set, e.g. &ldquo;Motivated Ansatz&rdquo;
+          consistency, not prediction) and the <strong>sub-types of Speculative</strong> on Where the Parameters Come From (how a parameter was set, e.g. &ldquo;Motivated Ansatz&rdquo;
           or &ldquo;Dimensional Analysis&rdquo;). Neither adds predictive content.
         </p>
 

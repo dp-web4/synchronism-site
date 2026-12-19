@@ -27,7 +27,7 @@ export default function MeasurementWithoutObservers() {
         &#x03B3;&nbsp;=&nbsp;2/&#x221A;N<sub>corr</sub>, which is <strong>audited-negative</strong>: the N<sub>corr</sub>&nbsp;&rarr;&nbsp;&#x03B3;
         ladder has no anchored rung, the relation inverts the sign of the correlation-to-sharpness mapping, and no calibration maps a
         real apparatus to &#x03B3; or N<sub>corr</sub>. Read them as what the framework would predict <em>if</em> the ladder were anchored
-        (<Link href="/parameter-derivations" style={{ color: '#ef4444' }}>Parameter Derivations</Link>). The badge is Speculative, not
+        (<Link href="/parameter-derivations" style={{ color: '#ef4444' }}>Where the Parameters Come From</Link>). The badge is Speculative, not
         Reparametrization, because a mechanism with no rate cannot be equivalent to decoherence theory, which has rates.
       </p>
 

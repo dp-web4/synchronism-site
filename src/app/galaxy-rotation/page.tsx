@@ -113,7 +113,7 @@ export default function GalaxyRotation() {
           2.7&ndash;10.5 under the unfloored division wiring, whose change with height the vertical Oort data exclude; the floored C<sub>f</sub> caps it at 3.17)
           is a separate failure. The Milky Way knee at the archive&apos;s form is about 0.42 M<sub>&#x2609;</sub>/pc&sup3;, so bright disc centres cross it
           (45 of 122 SPARC galaxies have points above it). The pieces are also on <Link href="/coherence-function" style={{ color: 'var(--color-accent-blue)' }}>Coherence Function</Link>,{' '}
-          <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link> and the{' '}
+          <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</Link> and the{' '}
           <Link href="/galaxy-plotter" style={{ color: 'var(--color-accent-blue)' }}>Galaxy Curve Plotter</Link>.
           It is also an MRH violation on the framework&apos;s own terms: C(&rho;(r), M<sub>total</sub>) is not C(&rho;(r)).
         </div>
@@ -196,7 +196,7 @@ export default function GalaxyRotation() {
           Synchronism&apos;s contribution is the coherence-function mechanism that provides a{' '}
           <em>reason</em> for this scale &mdash; not the identification itself.
           See{' '}<Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>{' '}
-          and{' '}<Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Parameter Derivations</Link>{' '}
+          and{' '}<Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</Link>{' '}
           for prior-art acknowledgment and the canonical reparametrization framing.
         </p>
 

@@ -34,13 +34,13 @@ export interface LearningPath {
 export const learningPaths: LearningPath[] = [
   {
     name: 'Beginner',
-    timeEstimate: '~15 min if you stop where each page says you can',
+    timeEstimate: '~15 min if you stop where each page says you can; about 37 min if you read each page in full (the figure on the home page)',
     desc: 'No physics background needed. Plain language, core concepts only. Keep the Glossary open alongside for any word you trip on. Step 5 (Honest Assessment) is the site\'s long audit page — on this path, read its "If you read nothing else" box and stop there; the full read (over 30,000 words, about 2 hours on its own) is for when you want the evidence rather than the verdict.',
     color: '#10b981',
     kind: 'difficulty',
     steps: [
-      { title: 'Why Synchronism?', href: '/why-synchronism', time: '~8 min; the technical fold is optional', short: '~2 min; the technical fold is optional' },
-      { title: 'First Encounter', href: '/first-encounter', time: '~7 min', short: '~7 min' },
+      { title: 'Why Synchronism?', href: '/why-synchronism', time: '~8 min; the technical fold is optional', short: '~2 min to the stop line; ~8 min with the technical fold (the figure on the home page button)' },
+      { title: 'First Encounter', href: '/first-encounter', time: '~6 min', short: '~6 min' },
       { title: 'Galaxy Curve Plotter', href: '/galaxy-plotter', time: '~6 min: read the green "three things" box at the top, then pick a galaxy', short: '~4 min: read the green "three things" box at the top, then pick a galaxy' },
       { title: 'What Synchronism Is Not', href: '/what-synchronism-is-not', time: '~9 min', short: '~1 min: the box at the top is enough' },
       { title: 'Honest Assessment', href: '/honest-assessment', anchor: 'if-you-read-nothing-else', time: '~4 min: the "If you read nothing else" box (the stop on this path); full page over 30,000 words, about 2 hours, optional', short: '~2 min: the "If you read nothing else" box (the stop on this path); the full page, over 30,000 words, is optional' },
@@ -70,7 +70,7 @@ export const learningPaths: LearningPath[] = [
     color: 'var(--color-accent-violet)',
     kind: 'difficulty',
     steps: [
-      { title: 'Parameter Derivations', href: '/parameter-derivations' },
+      { title: 'Where the Parameters Come From', href: '/parameter-derivations' },
       { title: 'Compression Action', href: '/compression-action' },
       { title: 'Relation to MOND', href: '/mond-unification' },
       { title: 'Dark Energy & DESI', href: '/dark-energy' },

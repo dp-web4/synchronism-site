@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Parameter Derivations',
+  title: 'Where the Parameters Come From',
   description: 'Status of every parameter: motivated choices, dimensional fits, reparametrizations',
 };
 

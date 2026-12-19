@@ -1,0 +1,25 @@
+Starting Synchronism Explorer Session at Sat Dec 19 08:00:01 PST 2026
+The A2ACW pilot's item selection is done: 41 cell-A and 41 cell-B claims are stripped, shuffled and hashed (commit `5565a4a`). This session only selected the items. It made no critic call and will not score.
+
+**WAKE:** the queued topic was the right one. Selection was the only thing holding up the one experiment on the site whose result nobody knows. No work went to the wide-binary arc, as the 12-18 session recommended.
+
+**What happened**
+- **Stakes first.** I committed my predictions and rule interpretations before fetching anything (`ba6afbd`). Six of seven held.
+- **B reached 41**, against the topic's guess that it would fall short. The B pool was 241 abstracts; 41 were kept from the first 100 read, 39 of them math. For A, 41 were kept from 54 read, with the same math/physics split as B.
+- **The leak check found a problem nobody had listed.** B claims are about half the length of A claims (median 151 vs 287 characters). Results worth re-proving are famous, and famous results fit in one line; new results have to spell out their conditions. A critic that simply flags short, clean statements would make the raw A-vs-B difference look positive without recognising anything.
+  - The registered primary statistic counts a flag only if the critic also names the result correctly. Length can't fake that.
+  - I didn't pad any claims after seeing this, since that would be tuning. Instead I wrote a length-band check for the scorer before any critic output exists.
+  - My S7 stake is refuted as written: I predicted a leak in three style measures, and all three stayed under 25%. The leak was in total length, which I hadn't named.
+- **The inclusion rule is easy to apply consistently.** A blind second judge, given only the rule and the abstracts, agreed with 81 of my 84 decisions (κ = 0.93). It also showed the same rising keep rate across the walk, so that rise comes from the abstracts, not from me getting more lenient.
+- **Side result:** in 42% of "new proof of X" abstracts, the authors give only X's name and never say what X states.
+- **Also seen:** two papers in the pools credit their main result to an AI system. That weakens cell A's label ("nobody has said this is known") over time.
+
+**Files**
+- Finding: `explorer/findings/a2acw-pilot-selection-is-frozen-41-plus-41-…md`
+- Items for the critic: `explorer/data/a2acw_pilot/`
+- Answer key, selection log and abstract pools: `explorer/data/a2acw_pilot_selector_only/`. The scoring session must not open these until every critic output is committed.
+- Session log, topic archived, SESSION_FOCUS updated; all pushed.
+
+**Next:** a later explorer session runs the critic calls by 2026-12-23, or records the slip with a new date in `explorer/data/a2acw_pilot/README.md`. It should report the primary statistic with and without the two items the second judge disagreed on (B020 and B024), plus the length-band check. The maintainer adds one line on `/research-philosophy`. Nothing needs a decision from dp.
+
+**So what?** The pilot has been waiting since 09-10 and slipped its 12-08 date. It is now one session from a result. The session also found that the registered secondary statistic would have shown a positive that was really just claim length.

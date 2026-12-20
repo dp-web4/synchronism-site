@@ -241,7 +241,7 @@ function synchronismVel(r: number, vflat: number): number {
 }
 
 export default function GalaxyPlotter() {
-  const [selected, setSelected] = useState(0);
+  const [selected, setSelected] = useState(1); // NGC 2403: the gap between the curves shows at a glance (2026-12-20)
   const [showStandIn, setShowStandIn] = useState(false);
   const [showQuad, setShowQuad] = useState(false);
   const [calib, setCalib] = useState<Calib>('archive');
@@ -314,7 +314,7 @@ export default function GalaxyPlotter() {
           <li><strong>Green and violet, the two equations.</strong> Green is MOND, an existing theory from 1983 in which gravity gets slightly stronger than Newton predicts where it is very weak, as at the far edges of galaxies. It comes much closer to the dots, with no per-galaxy tuning. <strong>Solid violet</strong> is this framework&apos;s equation as written. It does not follow them: it still falls where the dots stay flat. <strong>The only version of this framework&apos;s equation that fits these dots is MOND&apos;s formula written differently</strong>, so it has no line of its own; it is the green one.</li>
         </ul>
         <p id="beginner-stop" style={{ margin: '0.5rem 0 0', padding: '0.45rem 0.7rem', background: 'rgba(16,185,129,0.12)', borderRadius: '0.3rem', scrollMarginTop: '5rem' }}>
-          <strong>On the Beginner Path? That is all you need from this page</strong> (about 4 minutes with the chart). Try one thing if you like: switch between NGC&nbsp;2403 and UGC&nbsp;128, two galaxies with the same top speed and very different brightness. The dimmer one (UGC&nbsp;128) needs more extra gravity. Watch whether green and violet both rise to its dots: green does, violet stops at about 60% of the measured speed at the edge. Then go to step 4:{' '}
+          <strong>On the Beginner Path? That is all you need from this page</strong> (about 4 minutes with the chart). Try one thing if you like: switch between NGC&nbsp;2403 and UGC&nbsp;128, two galaxies with the same top speed and very different brightness. The dimmer one (UGC&nbsp;128) needs more extra gravity. Watch whether green and violet both rise to its dots: green does, overshooting by about 11% at the edge; violet stops at about 60% of the measured speed there. Then go to step 4:{' '}
           <Link href="/what-synchronism-is-not" style={{ color: 'var(--color-accent-blue)' }}>What Synchronism Is Not &rarr;</Link>{' '}
           Everything else on this page is for people checking the work, and most of it is folded.
         </p>
@@ -339,7 +339,7 @@ export default function GalaxyPlotter() {
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
 
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '1rem' }}>
+        <div id="chart" style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '1rem', scrollMarginTop: '5rem' }}>
           {galaxies.map((g, i) => (
             <button
               key={g.name}
@@ -366,7 +366,7 @@ export default function GalaxyPlotter() {
           <input id="upsd" type="range" min="0.2" max="1.0" step="0.05" value={upsD} onChange={e => setUpsD(parseFloat(e.target.value))} style={{ width: '100%' }} />
         </div>
 
-        <div id="chart" className="card" style={{ marginBottom: '1.5rem', scrollMarginTop: '5rem' }}>
+        <div className="card" style={{ marginBottom: '1.5rem' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '0.5rem', flexWrap: 'wrap', gap: '0.5rem' }}>
             <span style={{ color: 'var(--color-text-primary)', fontWeight: 'bold' }}>{galaxy.name}</span>
             <span style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>

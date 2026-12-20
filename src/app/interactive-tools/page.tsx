@@ -27,7 +27,7 @@ const coreTools = [
   {
     title: 'Coherence Explorer',
     href: '/coherence-explorer',
-    desc: 'Drag γ and ρ_crit sliders and watch the C(ρ) curve update live. See how γ moves the rise earlier or later and makes it steeper or flatter at the start (no setting gives a sharp switch). For playing with the curve; the Beginner Path starts with the Galaxy Plotter.',
+    desc: 'Drag γ and ρ_crit sliders and watch the C(ρ) curve update live. See how γ moves the rise earlier or later and makes it steeper or flatter at the start (no setting gives a sharp switch). For playing with the curve; the Beginner Path uses the Galaxy Plotter (step 3).',
     level: 'Beginner',
     state: 'none (a shape demonstration, not a failure lesson)',
     epistemic: 'core' as EpistemicStatus,

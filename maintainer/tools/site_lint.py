@@ -24,6 +24,16 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    # Added 2026-12-20 (visitor log 2026-12-20).
+    (r"caught 0 of 6|in-loop catch 0 of 6|catch rate can still be", "2026-12-20", "the six were selected for having passed; no catch rate exists", True),
+    (r"survival rate can be as\s+high as|positive predictive value 0/9", "2026-12-20", "six of the nine were chosen because they were demoted; a tally, no interval", True),
+    (r"c<sub>GW</sub> = c by construction", "2026-12-20", "no covariant form and no rule for either speed (TEST-15 card)", True),
+    (r"and cannot test it\)", "2026-12-20", "SPARC only; Varasteanu et al. 2026 prefer delta = 4.1, width 1.06 dex, below the 1.17 floor", True),
+    (r"no sharper member escapes|and this family has none", "2026-12-20", "no finite gamma tested passes; the gamma -> infinity limit sits at 2.2 sigma", True),
+    (r"3000&times; below", "2026-12-20", "0.3% / 1e-5 = 300", True),
+    (r"inherits those bounds", "2026-12-20", "the CSL plane does not apply to a diffusion in position; the binding limit is matter stability", True),
+    (r"2411\.12021, published April 2024|DESI DR1 (was )?published April 2024", "2026-12-20", "full-shape posted 2024-11-18; April 2024 was the BAO release", True),
+    (r"\+10\.9 at N_eff", "2026-12-20", "184 x 150/2807 = 9.8; 10.9 is N = 166", True),
     # Added 2026-12-19 (visitor log 2026-12-19).
     (r"no external-field escape", "2026-12-19", "open clusters test Milgrom's 2011 frequency-by-frequency rule only; whole-trajectory modified inertia predicts near-Newton there", True),
     (r"Parameter Derivations", "2026-12-19", "page renamed 'Where the Parameters Come From' (its own first sentence retracted 'Derivations')", False),

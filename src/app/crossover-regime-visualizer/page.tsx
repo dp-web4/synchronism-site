@@ -59,7 +59,7 @@ export default function PhaseBoundaryVisualizer() {
       </div>
       {/* 2026-12-11 (technical-writer visitor): one sentence, then the bar and slider; the caveats follow the controls. */}
       <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.95rem', marginTop: '0.5rem' }}>
-        This animates a refuted formula; watch it be wrong at each stop.
+        The bar is a scale of &#x03B3; from 0 to 2, not a curve. It animates a refuted formula; watch it be wrong at each stop.
       </p>
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>

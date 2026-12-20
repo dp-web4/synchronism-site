@@ -18,6 +18,11 @@ export const DR4_STATUS_PLAIN =
 
 export const DR4_LOG: { date: string; entry: string }[] = [
   {
+    date: '2026-12-20',
+    entry:
+      'Correction to the last sentence of the 15 December entry; no status moves. \u201cEvery \u03b3 the key allows is already excluded by Cassini\u201d is too strong, because DR4 sets no upper limit on \u03b3 in that reading. Cassini excludes every \u03b3 the framework\u2019s own rule allows (2 or less), and \u03b3 = 3 at 5.5\u03c3. Only the \u03b3 \u2192 \u221e end is left, at 2.2\u03c3, and there \u03b3 has dropped out of the formula.',
+  },
+  {
     date: '2026-12-16',
     entry:
       'Three additions to the entry below; no status moves. (1) Relative to its own high-acceleration control bin (1.035 at 200 pc, 1.027 at 250 pc), the 1.103 boost is about 1.07 \u00b1 0.04, which is 1.7\u03c3 to 2.5\u03c3 from Newton, and the key\u2019s lower limit becomes \u03b3 \u2273 1.0. The division is ours; the repository does not make it, and our note does not record whether the control bin\u2019s own uncertainty went into the \u00b10.04. If it did not, 1.7\u03c3 to 2.5\u03c3 is an upper estimate. (2) The repository\u2019s own checks show how much rests on hidden companions: without the DR4 multiple-star vetoes the fitted amplitude doubles, from +0.138 to +0.275 (5.4\u03c3 from Newton), and subtracting DR4\u2019s tentative parallax bias takes it to +0.050 (+0.068/\u22120.053). (3) A new preprint (arXiv:2612.21015, abstract read) finds that wide pairs in which both stars are astrometric binaries are 1.37 (1.13 to 1.62) times commoner than chance in 18,172 pairs, though not under every check. The in-house companion estimate on this page draws the two stars\u2019 companions independently, so it would need redoing if that holds. Also new and not yet read beyond the abstract: a 346-page MOND white paper by 125 authors (arXiv:2612.15663).',
@@ -57,7 +62,7 @@ export default function Dr4Glance() {
     >
       <strong style={{ color: '#38bdf8' }}>Gaia DR4 at a glance</strong>{' '}
       <p style={{ ...row, background: 'rgba(16,185,129,0.08)', border: '1px solid rgba(16,185,129,0.3)', borderRadius: '0.375rem', padding: '0.45rem 0.7rem' }}>
-        <strong>Status, 15 December 2026.</strong> {DR4_STATUS_PLAIN} The numbers are in the first entry of the log at the bottom of this box.
+        <strong>Status, 20 December 2026.</strong> {DR4_STATUS_PLAIN} The numbers are in the first entry of the log at the bottom of this box.
       </p>
       <p style={row}>
         <strong>What it cannot show.</strong> Nothing in DR4 can confirm a new prediction of this framework. Every

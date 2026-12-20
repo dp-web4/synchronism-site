@@ -59,6 +59,7 @@ export default function Glossary() {
         <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.2rem', display: 'flex', flexDirection: 'column', gap: '0.2rem' }}>
           {([
             ['Coherence', 'parts acting together, like a marching band. The site’s question is about this. The tested equation’s C was proposed as a measure of it but scores only crowding. Not the “quantum coherence” of popular science.'],
+            ['Emergence', 'when parts hold together and the whole gets behaviour of its own: molecules become a crystal, cells become a body, people become a city.'],
             ['Density (ρ)', 'how much stuff is packed into a volume. It is the input the equation was written for.'],
             ['γ', 'a dial that sets how early and how gradually the equation’s S-shaped switch turns on.'],
             ['tanh', 'an S-shaped curve that rises from 0 and levels off at 1.'],
@@ -66,7 +67,6 @@ export default function Glossary() {
             ['Dark matter', 'unseen mass proposed to explain why the outer parts of galaxies orbit so fast.'],
             ['Reparametrization', 'a result that turns out to be existing physics written in different symbols, so it predicts nothing new.'],
             ['Refutation (executed)', 'a test with a stated failure condition that was actually run, and that the idea failed.'],
-            ['σ (statistical)', 'how many standard deviations a result sits from what was expected. About 2σ is weak; 5σ is the usual bar for a discovery.'],
             ['MRH', 'Markov Relevancy Horizon: the bubble of surroundings that matter for a thing. An atom does not feel the Andromeda galaxy.'],
           ] as [string, string][]).map(([t, d]) => (
             <li key={t}><a href={`#${encodeURIComponent(t)}`} style={{ color: 'var(--color-accent-blue)' }}>{t}</a>: {d}</li>

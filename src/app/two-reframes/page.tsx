@@ -29,7 +29,7 @@ export default function TwoReframes() {
         <p>
           Synchronism proposes a shift analogous to heliocentrism. Anthropocentric physics places
           the observer at the center &mdash; measurement &ldquo;collapses&rdquo; quantum states,
-          simultaneity is observer-dependent, and some readings of quantum mechanics give consciousness a special role. Like epicycles, the math
+          and some readings of quantum mechanics give consciousness a special role. Like epicycles, the math
           works, but the framing creates mysteries that may not exist.
         </p>
         <p>
@@ -199,7 +199,7 @@ export default function TwoReframes() {
         <h4>This Pays Bell&apos;s Theorem &mdash; It Does Not Avoid It</h4>
         <p>
           Bell&apos;s theorem (1964) is a <strong>trilemma</strong>, not a single constraint: any model
-          reproducing the quantum correlations must be nonlocal, superdeterministic, or retrocausal.
+          with single definite outcomes that reproduces the quantum correlations must be nonlocal, superdeterministic, or retrocausal.
           Declaring the substrate &ldquo;nonlocal by construction&rdquo; does not <em>evade</em> Bell &mdash;
           it <em>chooses the nonlocal horn</em>, the same horn Bohmian mechanics sits on. That is a legitimate
           position, but it is not a free one, and an earlier version of this page implied it was.

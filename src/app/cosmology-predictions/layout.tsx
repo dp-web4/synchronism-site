@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Cosmology Predictions',
-  description: 'BAO modulation, GW-DM correlation',
+  description: 'Five cosmology and survey predictions and what became of each',
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {

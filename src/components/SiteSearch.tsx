@@ -41,7 +41,10 @@ export default function SiteSearch() {
     if (query.length >= 2) {
       const q = normalize(query);
       const tests = testResult(query);
-      const words = glossary.filter(t => normalize(t.title).includes(q))
+      // Short queries must start a word: "ice" is not a hit in "choice" (2026-12-20).
+      const hit = (title: string) => q.length >= 4 ? normalize(title).includes(q)
+        : normalize(title).startsWith(q) || title.split(/[\s:(),/-]+/).some(w => normalize(w).startsWith(q));
+      const words = glossary.filter(t => hit(t.title))
         .sort((a, b) => Number(normalize(b.title).startsWith(q)) - Number(normalize(a.title).startsWith(q)) || a.title.length - b.title.length)
         .slice(0, 4);
       setResults([...tests, ...searchPages(query).slice(0, 8 - tests.length - words.length), ...words]);

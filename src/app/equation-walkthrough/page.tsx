@@ -31,7 +31,7 @@ const steps = [
   {
     title: 'Step 4: Multiply by γ',
     equation: 'γ × ln(ρ/ρ_crit + 1) — scaled by γ, the switch-width setting',
-    explanation: 'γ = 2/√N_corr controls how steeply coherence rises with density. For uncorrelated systems (N_corr = 1, γ = 2), coherence rises fast. For highly correlated systems (large N_corr, γ → 0), the curve goes FLAT — C stays low at every physical density. This is the inversion the site warns about: the most collective systems (BCS superconductors, BECs) get the flattest curves and land at C ≈ 0, not high C. See the Audited-Negative honesty note below — the formula has a sign problem and a self-contradictory CLT motivation.',
+    explanation: 'γ sets how gradual the rise is. Today it is fitted to data. The original rule for it, γ = 2/√N_corr, failed. That rule gives single uncorrelated particles (N_corr = 1) γ = 2, an early rise, and highly correlated systems (large N_corr, γ → 0) a curve so FLAT that C stays low at every physical density. This is the inversion the site warns about: the most collective systems (BCS superconductors, BECs) get the flattest curves and land at C ≈ 0, not high C. See the Audited-Negative honesty note below — the formula has a sign problem and a self-contradictory CLT motivation.',
     key: 'γ is the only "knob" — Audited-Negative. Sign inverted vs. mean-field physics. The γ Calculator shows the BCS reductio directly.',
   },
   {
@@ -103,9 +103,10 @@ export default function EquationWalkthrough() {
 
         {/* Variable glossary — teach before walking */}
         <div className="card" style={{ marginBottom: '1.5rem', borderLeft: '3px solid var(--color-accent-violet)' }}>
-          <p style={{ fontWeight: 600, marginBottom: '0.5rem', fontSize: '0.9rem', color: 'var(--color-text-secondary)' }}>
-            Variables in this equation — defined before we start:
-          </p>
+          <details>
+          <summary style={{ cursor: 'pointer', fontSize: '0.9rem', color: 'var(--color-text-secondary)' }}>
+            All the symbols in one table (the steps below introduce them one at a time)
+          </summary>
           <table style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', borderCollapse: 'collapse', width: '100%' }}>
             <tbody>
               <tr><td style={{ padding: '0.2rem 0.5rem 0.2rem 0', fontFamily: 'monospace', color: 'var(--color-accent-violet)', whiteSpace: 'nowrap' }}>C(&#x03C1;)</td><td>The output: a crowding score from 0 (sparse) to 1 (dense). It was <em>proposed</em> as a measure of parts acting together, and it does not measure that. <span style={{ color: 'rgba(239,68,68,0.8)', fontSize: '0.8em' }}>⚠ Nor is it quantum phase coherence: BEC/BCS condensates get a low C.</span></td></tr>
@@ -116,6 +117,7 @@ export default function EquationWalkthrough() {
               <tr><td style={{ padding: '0.2rem 0.5rem 0.2rem 0', fontFamily: 'monospace', color: 'var(--color-accent-violet)', whiteSpace: 'nowrap' }}>tanh</td><td>Hyperbolic tangent — an S-shaped saturation function mapping any real number to (−1, +1); with this equation&apos;s argument (always ≥ 0) the output C stays in [0, 1). Like a dimmer switch: input near 0 → output near 0; input very large → output near 1.</td></tr>
             </tbody>
           </table>
+          </details>
           
         </div>
 

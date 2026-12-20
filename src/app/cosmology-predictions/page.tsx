@@ -4,216 +4,90 @@ import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import RelatedConcepts from '@/components/RelatedConcepts';
 import ValidationBadge from '@/components/ValidationBadge';
-import { TEST04A_BADGE, TEST04A_BADGE_LABEL, TEST04A_SIGMA_SENTENCE } from '@/lib/ledger';
+import { TEST04A_SIGMA_SENTENCE } from '@/lib/ledger';
 
 export default function CosmologyPredictions() {
   return (
     <>
       <Breadcrumbs currentPath="/cosmology-predictions" />
       <h1>Cosmology Predictions</h1>
-      <ValidationBadge status={TEST04A_BADGE} label={'TEST-04a: ' + TEST04A_BADGE_LABEL} />
 
-      {/* TEST-04a kill — most important cosmological result */}
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
-        <div style={{
-          background: 'rgba(239, 68, 68, 0.08)',
-          border: '2px solid #ef4444',
-          borderRadius: '0.5rem',
-          padding: '1.25rem 1.5rem',
-          marginBottom: '2rem',
-        }}>
-          <h2 style={{ color: '#ef4444', marginTop: 0, marginBottom: '0.5rem' }}>
-            TEST-04a: DESI DR1 fσ₈ — Post-hoc Retrodiction, Disfavored 2.4σ on σ₈ Amplitude;
-            the Registered fσ₈ Kill Was NOT Met
-          </h2>
-          <p style={{ color: 'var(--color-text-secondary)', marginBottom: '0.75rem' }}>
-            The framework&apos;s primary cosmological test compared against DESI DR1 full-shape (arXiv:2411.12021).
-            {' '}{TEST04A_SIGMA_SENTENCE} (This page&apos;s badge read &ldquo;Kill Triggered&rdquo; until 2026-11-20.)
-          </p>
-          <div style={{ background: 'rgba(251,191,36,0.07)', border: '1px solid rgba(251,191,36,0.3)', borderRadius: '0.375rem', padding: '0.75rem 1rem', marginBottom: '0.75rem', fontSize: '0.85rem' }}>
-            <strong style={{ color: '#fbbf24' }}>Which DESI data product — this is the whole of whether the registration is stale.</strong>{' '}
-            Three different DESI things get called &ldquo;DESI DR2&rdquo; on this site and they are not interchangeable:
-            <br />• <strong>DR1 full-shape</strong> (arXiv:2411.12021, published April 2024) — what this card is adjudicated against.
-            <br />• <strong>DR2 BAO</strong> (arXiv:2503.14738, published March 2025) — <em>published, and already used</em>{' '}
-            by this program: the 2026-08-12 dark-energy likelihood fit is DR2 BAO + Planck priors + Dovekie SN. It constrains
-            <em> expansion</em>, not growth, so it cannot adjudicate an fσ₈ criterion.
-            <br />• <strong>DR2 full-shape</strong> — the <em>registered</em> statistic (fσ₈ at z ≈ 0.51).
-            Formal parameter papers are <strong>not published</strong> (expected ~Spring 2027); preliminary results
-            were presented April 2026 (PIRSA:26040071). <strong>The registered trigger has not fired</strong>, so this
-            verdict is frozen at DR1 by data availability, not by neglect.
-            <br />• There is <strong>no DESI DR3</strong>. DR3 appears on this site only as the ~2027–2028 venue
-            <em> proposed</em> for TEST-26. <em>(Clarifier added 2026-09-10: a researcher-persona reader concluded
-            from this site in one pass that a registered criterion was two data releases overdue. It is not — but the
-            site gave them every reason to think so, which on a site whose method is pre-registration is the more
-            damaging error.)</em>
-          </div>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '1rem', marginBottom: '0.75rem' }}>
-            <div style={{ background: 'rgba(239, 68, 68, 0.05)', borderRadius: '0.375rem', padding: '0.75rem' }}>
-              <div style={{ fontSize: '0.75rem', color: 'var(--color-text-muted)', marginBottom: '0.25rem' }}>Synchronism predicted</div>
-              <div style={{ fontWeight: 700, color: '#ef4444' }}>fσ₈(z=0.51) ≈ 0.418</div>
-              <div style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>12% <em>below</em> ΛCDM; σ₈ ≈ 0.76</div>
-            </div>
-            <div style={{ background: 'rgba(239, 68, 68, 0.08)', borderRadius: '0.375rem', padding: '0.75rem' }}>
-              <div style={{ fontSize: '0.75rem', color: 'var(--color-text-muted)', marginBottom: '0.25rem' }}>DESI DR1 full-shape (arXiv:2411.12021)</div>
-              <div style={{ fontWeight: 700, color: '#ef4444' }}>LRG1 fσ₈/(fσ₈)_fid = 1.09 (+0.12/−0.14)</div>
-              <div style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Above the fiducial by ~0.6σ (Table 9, ShapeFit+BAO; this box read 1.16 ± 0.13, the QSO row, until 2026-10-10); σ₈ = 0.841 ± 0.034 — 2.4σ from the predicted 0.76, which was calibrated to lensing S8, so it does not test the framework</div>
-            </div>
-          </div>
-          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '0.5rem' }}>
-            <strong>The registered kill criterion (fσ₈(z=0.51)&nbsp;&gt;&nbsp;0.46 ruling out at &gt;3σ) was NOT met</strong>{' '}
-            (corrected 2026-07-14; this page said &ldquo;triggered&rdquo; until 2026-09-10). Computed directly:
-            LRG1 fσ₈ = 0.4733&nbsp;×&nbsp;(1.09 +0.12/−0.14) = 0.516 (+0.057/−0.066) — above 0.46 by only
-            ~0.9σ (corrected 2026-10-10 from 0.550 ± 0.062 and ~1.5σ, which used the QSO row&apos;s ratio), short of the &gt;3σ the criterion demands (it does clear the weaker &gt;2σ
-            &ldquo;disfavors&rdquo; clause at 0.45). What carries the 2.4σ is σ₈, a <em>different</em>,
-            GR-conditioned statistic. Suppression not observed; data is ΛCDM-consistent. The LRG1 &ldquo;enhancement&rdquo; is a
-            single ~0.6σ bin — the ensemble growth index (γ_growth ≈ 0.58 ± 0.11) leans mildly toward
-            suppression, so the load-bearing failure is the σ₈ amplitude, not direction.
-            A 2026-05-25 &ldquo;correction&rdquo; claiming kill not triggered was itself an error:
-            0.4497&nbsp;±&nbsp;0.0548 belongs to arXiv:2512.03230 (DESI Peculiar Velocity Survey, z≈0.07),
-            misattributed to the z=0.51 full-shape slot.
-            Honest verdict: <strong>post-hoc retrodiction — disfavored 2.4σ on σ₈ amplitude; suppression mechanism not supported.</strong>
-          </p>
-          <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: 0 }}>
-            <strong>Post-hoc note:</strong> Session 107 was committed December 2025; DESI DR1 was
-            published April 2024. The &ldquo;mechanism-class transferable contribution&rdquo; is NOT restored — it over-reaches for a post-hoc test.{' '}
-            <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Full TEST-04a documentation →</Link>
-          </p>
-        </div>
-
         <p>
-          After TEST-04a, the surviving cosmological predictions are those not yet tested by existing
-          data. TEST-03 (RAR scatter) and TEST-04a (DESI RSD) have now both been adjudicated.
-          The remaining predictions below await analysis.
+          <strong>Nothing on this page can still select this framework.</strong> Five cosmology and survey predictions were made. One was run on a
+          substitute sample and failed, one is too weak to decide anything, one was withdrawn, one was never a test, and one can only
+          inform MOND. The dark-energy sector has its own page: <Link href="/dark-energy" style={{ color: 'var(--color-accent-blue)' }}>Dark Energy &amp; DESI</Link>.
         </p>
-
-        <h2>Prediction 1: BAO Modulation (TEST-04 — Withdrawn)</h2>
-        <div className="card" style={{ margin: '1rem 0', borderLeft: '3px solid #f59e0b' }}>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
-            <h3>Density-Dependent BAO Peak Shifts</h3>
-            <ValidationBadge status="failed" label="Withdrawn" />
-          </div>
-          <p style={{ color: 'var(--color-text-secondary)' }}>
-            The BAO peak position should shift slightly depending on local survey volume density.
-            Overdense regions should show a compressed BAO scale; underdense regions an expanded scale.
-            Predicted shift: ~10<sup>−4</sup>, roughly 600× smaller than the standard non-linear
-            BAO shifts already measured by DESI (~0.5–1%).
-          </p>
-          <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
-            <strong>Status — Withdrawn:</strong> Three independent failures: (1) the predicted amplitude
-            is 600× smaller than standard non-linear BAO shifts, making it undetectable even at DESI
-            precision; (2) the estimator (density-split cross-correlation) was never specified;
-            (3) Session 107 explicitly contradicts TEST-04&apos;s derivation. The prediction is
-            archived, not active.{' '}
-            <Link href="/bao-coherence-modulation" style={{ color: '#f59e0b' }}>See derivation stub →</Link>
-          </p>
-        </div>
-
-        <h2>Prediction 2: GW-DM Correlation (TEST, untested)</h2>
-        <div className="card" style={{ margin: '1rem 0' }}>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
-            <h3>Gravitational Wave &ndash; Dark Matter Halo Correlation</h3>
-            <ValidationBadge status="untested" />
-          </div>
-          <p style={{ color: 'var(--color-text-secondary)' }}>
-            If both gravitational dynamics and &ldquo;dark matter&rdquo; effects emerge from the
-            coherence field, then GW merger rates, signal amplitudes, and waveform characteristics
-            should show systematic correlations with the host galaxy&apos;s dark matter halo mass.
-            Mergers in high-density environments should show subtly different dynamics than those in voids.
-          </p>
-          <p style={{ color: 'var(--color-text-secondary)' }}>
-            <strong>Kill criterion:</strong> with ~1,000 well-localized LIGO/Virgo/KAGRA events, a
-            null correlation falsifies this prediction.
-          </p>
-          <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
-            <strong>GW170817 constraint:</strong> The binary neutron star merger GW170817 constrained
-            |c<sub>GW</sub> − c|/c &lt; 10<sup>−15</sup>, killing TeVeS and most scalar-tensor theories.
-            Synchronism does not introduce a tensor-vector-scalar structure and therefore preserves
-            c<sub>GW</sub> = c by construction — it should not be killed by this constraint.
-            However, an explicit statement that the coherence field has no derivative coupling to
-            the metric at GW propagation scales has not been derived. This is an open gap.
-          </p>
-        </div>
-
-        <h2>Prediction 3: Environment-Dependent RAR Scatter (TEST-03/05 — Corrected 2026-07-09)</h2>
-        <div className="card" style={{ margin: '1rem 0', borderLeft: '3px solid #f59e0b' }}>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
-            <h3>RAR Scatter Varies with Local Density</h3>
-            <ValidationBadge status="untested" label="TEST-03 Never Run — TEST-05 Tie Dissolved 2026-07-15 (discriminator, never run as registered)" />
-          </div>
-          <p style={{ color: 'var(--color-text-secondary)' }}>
-            On the ALFALFA-SDSS cross-match: σ<sub>int</sub> = 0.086 dex (not a BTFR scatter: it is independent of V (shuffling V across galaxies gives 0.0870 vs 0.0864; explorer 2026-10-23), the residual of an in-sample photometric mass model, so it carries no CDM verdict; corrected 2026-10-24, it read &ldquo;CDM-consistency suspended&rdquo;) — a figure that
-            belongs to the <em>optimal quality cut, N = 677</em>, not the full sample (N = 14,435 full-sample
-            value is 0.118 dex; sample splice corrected 2026-07-10). The
-            p = 5×10<sup>−6</sup>, R² = 0.14 environment-detection figure previously shown here is not a
-            valid statistic for this sample — it belongs to SPARC scale (N≈130–175, TEST-05&apos;s sample).
-          </p>
-          <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
-            <strong>Corrected:</strong> at N = 14,585, R² = 0.14 implies p of order 10<sup>−500</sup>, not
-            5×10<sup>−6</sup> — the two numbers cannot describe the same measurement. TEST-03&apos;s registered
-            environment-density test on this sample was never run. The (R²=0.14, p=5×10⁻⁶) result is a SPARC
-            Hubble-type (morphology) effect, not an environment measurement; the environment run on SPARC gives
-            r² = 0.0001 (N = 141), a null. (Until 2026-10-21 this note called the pair TEST-05&apos;s met criterion,
-            &ldquo;non-discriminating against MOND&apos;s External Field Effect&rdquo;.) Full trace:{' '}
-            <Link href="/tier-1-existing#TEST-03" style={{ color: 'var(--color-accent-blue)' }}>Tier 1: TEST-03/TEST-05 →</Link>
-          </p>
-        </div>
-
-        <h2>Summary Table</h2>
         <div style={{ overflowX: 'auto', margin: '1.5rem 0' }}>
           <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.9rem' }}>
             <thead>
-              <tr style={{ borderBottom: '2px solid var(--color-dark-border)' }}>
-                <th style={{ padding: '0.75rem', textAlign: 'left', color: 'var(--color-text-secondary)' }}>Prediction</th>
-                <th style={{ padding: '0.75rem', textAlign: 'left', color: 'var(--color-text-secondary)' }}>Status</th>
-                <th style={{ padding: '0.75rem', textAlign: 'left', color: 'var(--color-text-secondary)' }}>Data Source</th>
-                <th style={{ padding: '0.75rem', textAlign: 'left', color: 'var(--color-text-secondary)' }}>Verdict</th>
+              <tr style={{ borderBottom: '2px solid var(--color-dark-border)', textAlign: 'left', color: 'var(--color-text-secondary)' }}>
+                <th style={{ padding: '0.6rem' }}>Prediction</th>
+                <th style={{ padding: '0.6rem' }}>Status</th>
+                <th style={{ padding: '0.6rem' }}>Why</th>
               </tr>
             </thead>
             <tbody>
-              <tr style={{ borderBottom: '1px solid var(--color-dark-border)', background: 'rgba(245,158,11,0.04)' }}>
-                <td style={{ padding: '0.75rem' }}>DESI RSD fσ₈ (TEST-04a)</td>
-                <td style={{ padding: '0.75rem' }}><ValidationBadge status="failed" label="Disfavored 2.4σ — σ₈ Amplitude" /></td>
-                <td style={{ padding: '0.75rem', color: 'var(--color-text-secondary)' }}>DESI DR1</td>
-                <td style={{ padding: '0.75rem', color: '#ef4444', fontSize: '0.85rem' }}>Post-hoc; registered kill not met (~1.5σ on fσ₈, underpowered as registered); σ₈=0.841 vs a lensing-calibrated 0.76 (2.4σ). This cell read &ldquo;kill triggered&rdquo; until 2026-10-04</td>
-              </tr>
-              <tr style={{ borderBottom: '1px solid var(--color-dark-border)', background: 'rgba(239,68,68,0.04)' }}>
-                <td style={{ padding: '0.75rem' }}>RAR env. scatter (TEST-03/05)</td>
-                <td style={{ padding: '0.75rem' }}><ValidationBadge status="untested" label="Never Run / Tie Dissolved 07-15" /></td>
-                <td style={{ padding: '0.75rem', color: 'var(--color-text-secondary)' }}>ALFALFA-SDSS / SPARC</td>
-                <td style={{ padding: '0.75rem', color: '#f59e0b', fontSize: '0.85rem' }}>TEST-03 stat was TEST-05&apos;s (corrected 07-09)</td>
+              <tr style={{ borderBottom: '1px solid var(--color-dark-border)' }}>
+                <td style={{ padding: '0.6rem', verticalAlign: 'top' }}><a href="#test-04a" style={{ color: 'var(--color-accent-blue)' }}>TEST-04a</a>: galaxies cluster more slowly than &Lambda;CDM says (DESI)</td>
+                <td style={{ padding: '0.6rem', verticalAlign: 'top' }}><ValidationBadge status="untested" label="underpowered as registered; not counted" /></td>
+                <td style={{ padding: '0.6rem', verticalAlign: 'top' }}>The data sit past the failure threshold by only ~0.9&sigma;, against a demand of 3&sigma;, and the mechanism was withdrawn.</td>
               </tr>
               <tr style={{ borderBottom: '1px solid var(--color-dark-border)' }}>
-                <td style={{ padding: '0.75rem' }}>BAO modulation (TEST-04)</td>
-                <td style={{ padding: '0.75rem' }}><ValidationBadge status="failed" label="Withdrawn" /></td>
-                <td style={{ padding: '0.75rem', color: 'var(--color-text-secondary)' }}>DESI</td>
-                <td style={{ padding: '0.75rem', color: '#f59e0b', fontSize: '0.85rem' }}>Amplitude 600× too small; estimator unspecified</td>
+                <td style={{ padding: '0.6rem', verticalAlign: 'top' }}><a href="#rar-environment" style={{ color: 'var(--color-accent-blue)' }}>TEST-03 / TEST-05</a>: scatter in galaxy rotation depends on surroundings</td>
+                <td style={{ padding: '0.6rem', verticalAlign: 'top' }}><ValidationBadge status="failed" label="on the substitute run, TEST-03s; the registered ALFALFA&ndash;SDSS run was never done" /></td>
+                <td style={{ padding: '0.6rem', verticalAlign: 'top' }}>141 SPARC galaxies: r&sup2; = 0.0001, where more than 20% was predicted.</td>
               </tr>
               <tr style={{ borderBottom: '1px solid var(--color-dark-border)' }}>
-                <td style={{ padding: '0.75rem' }}>GW-DM correlation</td>
-                <td style={{ padding: '0.75rem' }}><ValidationBadge status="untested" /></td>
-                <td style={{ padding: '0.75rem', color: 'var(--color-text-secondary)' }}>LIGO/Virgo/KAGRA</td>
-                <td style={{ padding: '0.75rem', color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>Awaiting ~1,000 localized events</td>
+                <td style={{ padding: '0.6rem', verticalAlign: 'top' }}><Link href="/bao-coherence-modulation" style={{ color: 'var(--color-accent-blue)' }}>TEST-04</Link>: the BAO ruler changes length with density</td>
+                <td style={{ padding: '0.6rem', verticalAlign: 'top' }}><span style={{ fontSize: '0.75rem', color: 'var(--color-text-muted)', border: '1px dashed var(--color-dark-border)', borderRadius: '0.25rem', padding: '0.1rem 0.45rem' }}>Withdrawn, no badge</span></td>
+                <td style={{ padding: '0.6rem', verticalAlign: 'top' }}>The framework&apos;s own forecast says it does not, and nothing derived the size. Never run.</td>
               </tr>
               <tr style={{ borderBottom: '1px solid var(--color-dark-border)' }}>
-                <td style={{ padding: '0.75rem' }}>Wide binary anomaly (TEST-02)</td>
-                <td style={{ padding: '0.75rem' }}><ValidationBadge status="untested" label="Gaia DR3" /></td>
-                <td style={{ padding: '0.75rem', color: 'var(--color-text-secondary)' }}>Gaia</td>
-                <td style={{ padding: '0.75rem', color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>Cannot select the framework: no signal on the density version, MOND&apos;s on the acceleration version</td>
+                <td style={{ padding: '0.6rem', verticalAlign: 'top' }}>Gravitational-wave mergers track dark-matter halo mass (no test number)</td>
+                <td style={{ padding: '0.6rem', verticalAlign: 'top' }}><span style={{ fontSize: '0.75rem', color: 'var(--color-text-muted)', border: '1px dashed var(--color-dark-border)', borderRadius: '0.25rem', padding: '0.1rem 0.45rem' }}>Closed, no badge</span></td>
+                <td style={{ padding: '0.6rem', verticalAlign: 'top' }}>Never a test: merger rates depend on halo mass in ordinary astrophysics, so finding the correlation would show nothing. The registered gravitational-wave test is <Link href="/tier-3-major#TEST-15" style={{ color: 'var(--color-accent-blue)' }}>TEST-15</Link>, and <a href="#gw-speed" style={{ color: 'var(--color-accent-blue)' }}>others have already answered it</a>.</td>
+              </tr>
+              <tr style={{ borderBottom: '1px solid var(--color-dark-border)' }}>
+                <td style={{ padding: '0.6rem', verticalAlign: 'top' }}><Link href="/wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>TEST-02</Link>: widely separated star pairs (Gaia)</td>
+                <td style={{ padding: '0.6rem', verticalAlign: 'top' }}><ValidationBadge status="untested" label="can only inform MOND" /></td>
+                <td style={{ padding: '0.6rem', verticalAlign: 'top' }}>The density version predicts no signal and is excluded by other data; the acceleration version predicts MOND&apos;s.</td>
               </tr>
             </tbody>
           </table>
         </div>
 
-        <h2>What Remains Live</h2>
-        <p>
-          Nothing here can still select this framework. Wide binaries (TEST-02) were the last candidate. On the density version the
-          boost is shared by close and wide pairs and cancels in the ratio the test measures, so it predicts no signal, and lunar ranging
-          and galaxy rotation exclude that version independently. On the acceleration version the prediction is MOND&apos;s.
+        <h2 id="test-04a" style={{ scrollMarginTop: '5rem' }}>TEST-04a: the growth rate in DESI</h2>
+        <p>{TEST04A_SIGMA_SENTENCE}</p>
+        <ul style={{ color: 'var(--color-text-secondary)' }}>
+          <li><strong>Predicted:</strong> f&sigma;&#8328;(z = 0.51) &asymp; 0.418, 12% below &Lambda;CDM, with &sigma;&#8328; &asymp; 0.76.</li>
+          <li><strong>Measured</strong> (DESI DR1 full-shape, arXiv:2411.12021, posted November 2024): the LRG1 bin is 1.09 (+0.12/&minus;0.14) times the
+            fiducial 0.4733 (Table 9), so f&sigma;&#8328; = 0.516 (+0.057/&minus;0.066). &sigma;&#8328; = 0.841 &plusmn; 0.034.</li>
+          <li><strong>Post-hoc.</strong> The prediction was committed in December 2025, a year after those data, and its &sigma;&#8328; was
+            set to match weak-lensing surveys, so the &sigma;&#8328; miss does not test the framework.</li>
+          <li><strong>No suppression is seen,</strong> and the mechanism that predicted it was withdrawn in August 2026.</li>
+        </ul>
+        <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
+          <strong>Is the test overdue?</strong> No. Its next data are the DESI DR2 <em>full-shape</em> parameter papers (expected about spring 2027). The DR2
+          results already out (arXiv:2503.14738, March 2025) are BAO: they measure expansion, not growth, and cannot decide
+          an f&sigma;&#8328; criterion. Full record:{' '}
+          <Link href="/tier-1-existing#TEST-04a" style={{ color: 'var(--color-accent-blue)' }}>Tier 1, TEST-04a</Link>.
         </p>
-        <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
-          See{' '}
-          <Link href="/wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>Wide Binaries</Link>{' '}
-          for the current state of the observational controversy.
+
+        <h2 id="rar-environment" style={{ scrollMarginTop: '5rem' }}>TEST-03 / TEST-05: does the neighbourhood matter?</h2>
+        <p>
+          The framework said a galaxy&apos;s surroundings should explain more than 20% of the scatter in the radial acceleration relation. Run on 141
+          SPARC galaxies against measured ambient density, the answer is none: r&sup2; = 0.0001 (p = 0.89). The larger ALFALFA&ndash;SDSS
+          test as registered was never run. An older figure, R&sup2; = 0.14, is a galaxy-type effect, not an environment
+          one. Details: <Link href="/tier-1-existing#TEST-03" style={{ color: 'var(--color-accent-blue)' }}>Tier 1, TEST-03</Link>.
+        </p>
+
+        <h2 id="gw-speed" style={{ scrollMarginTop: '5rem' }}>Gravitational waves: a constraint, not a prediction</h2>
+        <p>
+          The merger GW170817 showed that gravitational waves and light arrive together to about one part in 10<sup>15</sup>. This framework has no
+          working covariant form and no rule for the speed of either, so it has not passed that test; it has not taken it. Boran, Desai, Kahya &amp;
+          Woodard (2018, Phys. Rev. D 97, 041501) used the same event to rule out theories without dark matter in which only light and ordinary
+          matter feel the boosted gravity. Any completion of this framework has to avoid that.
         </p>
 
         <div style={{ marginTop: '2rem', display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>

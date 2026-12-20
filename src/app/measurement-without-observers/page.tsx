@@ -175,15 +175,16 @@ export default function MeasurementWithoutObservers() {
         </p>
         <p style={{ color: 'var(--color-text-secondary)' }}>
           Six experiment classes were sketched (Sessions #368-370) to test whether
-          decoherence patterns at the MRH boundary match Synchronism&apos;s predictions. Two have since been run, both
-          astrophysics checks on existing data (wide binaries and the SPARC environment run), neither about decoherence; none of the
-          other four has been run, and none can be as written: a protocol needs a predicted <em>rate</em>, and the MRH-crossing
+          decoherence patterns at the MRH boundary match Synchronism&apos;s predictions. One has been run (the SPARC environment check) and one closed without running (wide binaries); both are
+          astrophysics, neither about decoherence. None of the other four has been run, and none can be as written: a protocol needs a predicted <em>rate</em>, and the MRH-crossing
           mechanism has no rate parameter, so they are experiment classes, not protocols (relabelled 2026-09-29). The theory asserts scaling relationships between N<sub>corr</sub>,
           decoherence timescales, and how sharply C saturates, with no rung of the N<sub>corr</sub> ladder anchored to
           an apparatus. The one rate the framework&apos;s own substrate suggests, intrinsic decoherence from Planck-scale diffusion, was checked
           against the heat budget of ordinary matter (explorer, 2026-09-27): at that diffusion constant a hydrogen atom would be heated at
           2&times;10⁻⁴ eV/s, so the bound-state limit is 15&ndash;38 orders of magnitude below the natural value (15&ndash;30 from electrons via that heat budget; 15&ndash;38 once nucleons are included through Borexino&apos;s &sup1;&sup1;C rate, D/D<sub>Pl</sub> &lt; 4&times;10<sup>&minus;39</sup>, explorer 2026-10-26; prior art: Pearle &amp; Squires 1994;
-          Donadi et al. 2021), which is where CSL and Di&oacute;si&ndash;Penrose bounds bite. This is the same logic used to bound collapse models: GRW/CSL predict spontaneous heating of matter, and the absence of that heating limits their rates (see Bassi et al. 2013, Rev. Mod. Phys. 85, 471). Any rate assigned here inherits those bounds.
+          Donadi et al. 2021). The logic is the one used to bound collapse models: GRW and CSL predict that matter heats spontaneously, and the
+          absence of that heating limits their rates (Bassi et al. 2013, Rev. Mod. Phys. 85, 471). The published CSL exclusion plot itself does not apply
+          here, because this diffusion acts in position (<a href="#door3-basis" style={{ color: 'var(--color-accent-blue)' }}>above</a>): the binding limit is matter stability.
         </p>
 
         <div style={{ marginTop: '2rem', display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
@@ -191,7 +192,7 @@ export default function MeasurementWithoutObservers() {
             Next: The Observer Problem &rarr;
           </Link>
           <Link href="/quantum-predictions" className="btn-secondary">
-            See the 6 proposed tests (2 run, 4 never run)
+            See the 6 proposed tests (1 run, 1 closed, 4 never run)
           </Link>
         </div>
       </section>

@@ -114,12 +114,13 @@ export default function WhatSynchronismIsNot() {
       {/* Beginner exit added 2026-09-27 (visitor: densest jargon on the Beginner path, and unlike
           /core-idea and /honest-assessment it had no stop-here box). Markup copied from /core-idea. */}
       <div className="content-width" style={{ fontSize: '0.92rem', color: 'var(--color-text-secondary)', margin: '1.25rem 0 1.25rem', padding: '0.75rem 1rem', border: '1px solid rgba(16,185,129,0.45)', background: 'rgba(16,185,129,0.07)', borderRadius: '0.5rem', lineHeight: 1.7 }}>
-        <strong style={{ color: '#10b981' }}>In plain words &mdash; beginner? This box is enough for this step; skip everything below it and go on to the Honest Assessment&apos;s short box.</strong> Synchronism is
-        not a theory of everything. It does not replace relativity or quantum mechanics, and it is not established. Its
-        galaxy formula turned out to be an existing idea (MOND) in disguise, and the specific things it added on top failed
-        where they were tested (most have not been tested yet). What remains is an interpretation &mdash; a way of reading known physics &mdash; plus an openly
-        kept record of what failed. The cards below give the technical detail and are optional &mdash; next on the
-        Beginner path:{' '}
+        <strong style={{ color: '#10b981' }}>On the Beginner Path? This box is enough; skip the rest of the page.</strong>
+        <ul style={{ margin: '0.4rem 0 0.5rem', paddingLeft: '1.2rem', listStyle: 'disc' }}>
+          <li>It is not a theory of everything. Relativity and quantum mechanics stay as they are.</li>
+          <li>It is not established. Nothing it predicted has been confirmed.</li>
+          <li>Its galaxy formula was not new: it was MOND in different symbols.</li>
+        </ul>
+        Last step:{' '}
         <Link href="/honest-assessment#if-you-read-nothing-else" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment (the &ldquo;If you read nothing else&rdquo; box) &rarr;</Link>
       </div>
 

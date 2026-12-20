@@ -87,8 +87,8 @@ export default function CosmicHorizons() {
           <div className="card">
             <h3>BAO Modulation</h3>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-              If cosmic horizons are MRH boundaries, baryon acoustic oscillation peak positions
-              should show density-dependent shifts. This is testable with DESI survey data.
+              Once listed as a prediction: the baryon acoustic peak shifting with density. Withdrawn: the framework&apos;s own
+              forecast says it does not shift, and nothing derived the size.
             </p>
             <Link href="/cosmology-predictions" style={{ color: 'var(--color-accent-blue)', fontSize: '0.9rem' }}>
               See prediction details &rarr;
@@ -97,8 +97,8 @@ export default function CosmicHorizons() {
           <div className="card">
             <h3>GW-DM Correlation</h3>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-              Gravitational wave signals should correlate with dark matter halo predictions in
-              specific ways if both emerge from the coherence field. Testable with LIGO/Virgo data.
+              Once listed as a prediction: gravitational-wave signals tracking dark-matter halos. Closed, because merger
+              rates depend on halo mass in ordinary astrophysics, so a correlation would show nothing.
             </p>
             <Link href="/cosmology-predictions" style={{ color: 'var(--color-accent-blue)', fontSize: '0.9rem' }}>
               See prediction details &rarr;

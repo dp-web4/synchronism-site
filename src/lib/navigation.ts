@@ -26,8 +26,8 @@ export const navigationTree: NavigationTree = {
     {
       title: 'First Encounter',
       href: '/first-encounter',
-      desc: '7-minute guided introduction',
-      keywords: ['tutorial', 'beginner', 'start', 'guided', 'introduction'],
+      desc: 'A guided walk through the idea and the equation, starting with ice',
+      keywords: ['ice', 'water', 'freezing', 'crystal', 'marching band', 'emergence', 'tutorial', 'beginner', 'start', 'guided', 'introduction'],
       related: ['/why-synchronism', '/core-idea', '/learning-paths'],
     },
     {
@@ -228,7 +228,7 @@ export const navigationTree: NavigationTree = {
     {
       title: 'Quantum Predictions',
       href: '/quantum-predictions',
-      desc: 'Two formulas that restate known physics, and 6 protocols (2 run)',
+      desc: 'Two formulas that restate known physics, and 6 protocols (1 run, 1 closed)',
       keywords: ['predictions', 'testable', 'protocols', 'experiments', 'quantum', 'decoherence', 'Bell'],
       prerequisites: ['/measurement-without-observers'],
       related: ['/test-catalog', '/tier-2-pilots', '/key-claims', '/decoherence-mrh'],
@@ -311,7 +311,7 @@ export const navigationTree: NavigationTree = {
     {
       title: 'Cosmology Predictions',
       href: '/cosmology-predictions',
-      desc: 'BAO modulation, GW-DM correlation',
+      desc: 'Five cosmology and survey predictions and what became of each',
       keywords: ['predictions', 'BAO', 'gravitational', 'wave', 'testable'],
       prerequisites: ['/galaxy-rotation'],
       related: ['/test-catalog', '/top-5-tests'],
@@ -725,26 +725,50 @@ export function getPrerequisites(href: string): NavItem[] {
 }
 
 // Search pages by query (relevance-scored)
+// Anchors that answer the front page's own words but are not pages of their own (2026-12-20: "emergence" found only
+// "Decoherence at the MRH", and "water" and "feedback" found nothing).
+const SEARCH_ANCHORS: NavItem[] = [
+  {
+    title: 'The hypothesis behind the question',
+    href: '/#hypothesis',
+    desc: 'How coherence might enable emergence, with ice as the example',
+    keywords: ['emergence', 'feedback', 'local preference', 'ice', 'water', 'freezing', 'crystal', 'cells', 'cities', 'city'],
+  },
+  {
+    title: 'Is this just Landau, RG or Haken?',
+    href: '/for-researchers#prior-art',
+    desc: 'Prior art for the front-page question',
+    keywords: ['emergence', 'feedback', 'synergetics', 'Haken', 'Landau', 'renormalization', 'causal emergence', 'prior art'],
+  },
+];
+
+/** 3 = a whole word of the text, 2 = the start of a word, 1 = only inside a word ("ice" in "device"), 0 = no match. */
+function matchLevel(text: string, q: string): number {
+  const t = text.toLowerCase().replace(/γ/g, 'gamma');
+  const isLetter = (c: string | undefined) => c !== undefined && /[\p{L}\p{N}]/u.test(c);
+  let best = 0;
+  for (let i = t.indexOf(q); i !== -1; i = t.indexOf(q, i + 1)) {
+    const startsWord = !isLetter(t[i - 1]);
+    best = Math.max(best, startsWord ? (isLetter(t[i + q.length]) ? 2 : 3) : 1);
+  }
+  return best;
+}
+
+// Search pages by query. Matches inside a word count only when nothing matches at a word's start.
 export function searchPages(query: string): NavItem[] {
-  const q = query.toLowerCase();
-  const all = getAllPages();
-
-  const scored = all.map(page => {
-    let score = 0;
-    const title = page.title.toLowerCase();
-    const desc = page.desc.toLowerCase();
-    const keywords = (page.keywords || []).map(k => k.toLowerCase());
-
-    if (title.includes(q)) score += 100;
-    if (title.startsWith(q)) score += 50;
-    if (keywords.some(k => k.includes(q))) score += 30;
-    if (desc.includes(q)) score += 10;
-
-    return { page, score };
+  const q = query.trim().toLowerCase();
+  if (!q) return [];
+  const weight = [0, 0.1, 0.8, 1];
+  const scored = [...getAllPages(), ...SEARCH_ANCHORS].map(page => {
+    const title = matchLevel(page.title, q);
+    const keyword = Math.max(0, ...(page.keywords || []).map(k => matchLevel(k, q)));
+    const desc = matchLevel(page.desc, q);
+    const score = 100 * weight[title] + (page.title.toLowerCase().startsWith(q) ? 50 : 0)
+      + 30 * weight[keyword] + 10 * weight[desc];
+    return { page, score, level: Math.max(title, keyword, desc) };
   });
-
-  return scored
-    .filter(s => s.score > 0)
+  const atWordStart = scored.filter(s => s.level >= 2);
+  return (atWordStart.length > 0 ? atWordStart : scored.filter(s => s.level === 1))
     .sort((a, b) => b.score - a.score)
     .map(s => s.page);
 }

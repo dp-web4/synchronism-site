@@ -188,6 +188,26 @@ export const terms: Record<string, TermDefinition> = {
     educationalNote: '\u26A0 Physicist terminology note: Synchronism "coherence" is NOT quantum phase coherence. In condensed matter, quantum-coherent systems (BEC, BCS superconductors) are maximally quantum-coherent \u2014 but they have large N_corr \u2192 small \u03B3 \u2192 LOW C in this framework. C=0 does not mean "incoherent" in the CM sense; it means sparsely interacting. C measures density-driven collective behavior, a different axis from quantum coherence (not its opposite). In plain words: the formula gives systems with more parts moving together a flatter curve, which is the audited sign inversion (see \u03B3 Calculator), not a subtle definitional point. See also: C(\u03C1) entry, Mean-Field Theory entry.',
     learnMore: '/coherence-function',
   },
+  'emergence': {
+    term: 'Emergence',
+    fullName: 'Something new from many parts',
+    brief: 'When parts hold together long enough that the whole has behaviour of its own: molecules become a crystal, cells become a body, people become a city. The front-page question asks whether one process is behind all of these.',
+    explanation: 'This project\u2019s working definition: an organisation counts as an entity at the next scale once it persists long enough to have recognisable dynamics and bulk properties. Its hypothesis adds that the new whole then changes what its parts favour. That is a hypothesis, not a result. For ice, textbook physics already covers every step, and nothing specific to this project has been tested on any other case. Nearest established work: phase transitions and the renormalization group in physics, Haken\u2019s synergetics, and causal emergence (Hoel).',
+    learnMore: '/for-researchers#prior-art',
+  },
+  'local-preference': {
+    term: 'Local preference',
+    fullName: 'Some behaviours are more likely than others',
+    brief: 'In the front-page hypothesis: each part responds only to what is near it, and some responses are more likely or last longer than others. A water molecule below 0 \u00b0C more often joins ice than leaves it. It does not mean the part wants anything.',
+    learnMore: '/first-encounter',
+  },
+  'cross-scale-feedback': {
+    term: 'Cross-scale feedback',
+    fullName: 'The whole acts back on its parts',
+    brief: 'In the front-page hypothesis: once parts have formed something larger, it changes what those parts do next. A growing crystal guides where the next molecules settle. Physics has a name for this loop already: Haken\u2019s \u201ccircular causality\u201d.',
+    explanation: 'The hypothesis says this loop is general. It has no measure attached and does not yet forbid anything, so it has not been tested. The density equation C(\u03C1) has no such loop in it.',
+    learnMore: '/for-researchers#prior-art',
+  },
   'phase transition': {
     term: 'Phase Transition',
     fullName: 'Abrupt Change in System Behavior',
@@ -459,7 +479,7 @@ export const terms: Record<string, TermDefinition> = {
   'badge-audited-negative': {
     term: 'Audited-Negative (badge)',
     fullName: 'MRH-Relationship Badge: Audited-Negative',
-    brief: 'Closed audit finding on a historical track; durable negative result; does not move.',
+    brief: 'Checked and found wrong. The result is final, and the track stays listed as a record.',
     explanation: 'Audited-Negative is a closure badge: it records that an audit was done and what it found, not how strong the evidence is (a 600× miss and a wrong sign can both carry it; the strength is in the label text). It means an explicit audit found the claim false, contradicted by data, or internally inconsistent — and this finding is a permanent part of the record. Examples: A-from-Jeans (closed 2026-06-07: Session 66 script gives A≈4.6×10⁻⁵, 600× off under the framework\'s own scaling); γ = 2/√N_corr (the sign is inverted against finite-size scaling, and its input has no measurement protocol). The RAR γ = 2 pin is not an example: it is row 3 of the refutation ledger and carries the Failed badge, with its strength in the row (ΔBIC +184 with points as independent and Υ frozen; ≈ +11 with the galaxy as the unit: disfavoured at about 2σ).',
     learnMore: '/honest-assessment#validation-badge-definitions',
   },

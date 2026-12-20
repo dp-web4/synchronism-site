@@ -20,12 +20,12 @@ export default function A2ACW() {
           <strong style={{ color: 'var(--color-accent-blue)' }}>What this program&apos;s record says about AI self-play (the citable part of this page):</strong>{' '}
           about 3,300 AI debate sessions produced zero refutations of the physics on their own. Five of the six refutations on the
           scoreboard came from executing code against external data (SPARC, Cosmicflows-4, Cassini; the unmeetable registration is one of the five, run on
-          Cosmicflows-4); the sixth is a construction check whose oracle is a theorem. <strong>The one in-loop number with ground truth:</strong> the
-          adversarial loop passed all six claims whose badges a later audit demoted, so it caught 0 of 6 (its catch rate can still be as high as
-          0.46, Clopper&ndash;Pearson two-sided 95%). A coded pilot of 92 ledger corrections found that reading the program&apos;s own documents changed
+          Cosmicflows-4); the sixth is a construction check whose oracle is a theorem. <strong>It has no measured catch rate.</strong> Six claims that passed
+          the adversarial loop were demoted by a later audit, so the loop misses some. That gives no rate: the six were picked because they had passed,
+          and nobody has counted the claims the loop rejected. A coded pilot of 92 ledger corrections found that reading the program&apos;s own documents changed
           verdicts only about the record (what was tested, which row), never about the world. So on this evidence A2ACW is
           not a generator of physics. Its working filter was the external oracle. What has not been measured is whether the
-          protocol can recognise a genuinely novel result at all: that needs the post-cutoff arm, which has not been run. If it will not be run, this audit stays uncalibrated.{' '}
+          protocol can recognise a genuinely novel result at all: that needs the post-cutoff arm, which has not been run. The items for a small in-house pilot were selected and frozen on 2026-12-19; no critic has seen them yet.{' '}
           <a href="#oracle-thesis" style={{ color: 'var(--color-accent-blue)' }}>Details below &darr;</a>
         </div>
 
@@ -280,8 +280,8 @@ export default function A2ACW() {
           <ul style={{ margin: '0.5rem 0 0', paddingLeft: '1.2rem', lineHeight: 1.6 }}>
             <li><strong>Audited claims: 0 of 9 survived</strong> (the 6 demoted claims (only 2 confirmed to have carried a &ldquo;Validated&rdquo; badge) plus the top 3 of ~47 candidates). The
               auditors were LLM agents, not an external human expert, so this count is <em>instrument-uncalibrated</em> (post-cutoff arm not run; the verdict re-run pilot reports run-to-run agreement 0.86 and cross-vendor agreement 0.41&ndash;0.52, no &kappa;; the &kappa; = 0.58 on For Researchers is a different pilot, the oracle-trail coding of 92 units). The adversarial
-              loop itself had passed all six badges; the demotions came from a later audit. With 0 of 9 the true survival rate can be as
-              high as 0.34 (Clopper&ndash;Pearson, two-sided 95%).</li>
+              loop itself had passed all six badges; the demotions came from a later audit. The nine are a tally, not a
+              sample: six are on the list because they were demoted, three because they ranked highest. So 0 of 9 has no survival rate or interval behind it.</li>
             <li><strong>Designed benchmark</strong> (positive class = &ldquo;is a reparametrization&rdquo;): 3 external reparametrizations and 6
               canonical discoveries, scored by one model that knew every answer. Under the literal rule sensitivity is 3/3 and specificity
               0/6, so J &isin; [&minus;0.71, +0.46] (two marginal Clopper&ndash;Pearson 95% intervals, 3/3 &ge; 0.292 and 0/6 &le; 0.459;

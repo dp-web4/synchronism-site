@@ -13,7 +13,19 @@ const prose = (t: string) => t.replace(/\n[ \t]+/g, ' ');
 
 const steps = [
   {
-    title: 'Start with Density',
+    // 2026-12-20: ice opens the walk (casual readers, several days running: the front page's question vanished behind the formula).
+    title: 'Start with Ice',
+    content: `Water freezing is the front page's first example. Here is the idea, step by step.
+
+Below 0 °C, each molecule slightly prefers joining ice to leaving it. Neighbours line up. If an ordered patch grows big enough, it survives as a crystal: something new has emerged. The crystal then guides where the next molecules settle, so the whole acts back on its parts.
+
+Every step is real, and physics already explains each one. So for ice, the idea is a way of describing what happens. It predicts nothing new.
+
+Synchronism went further and tried to write the idea as one equation. The next two sections build it.`,
+    highlight: 'Parts make a whole; the whole guides its parts',
+  },
+  {
+    title: 'Add Density',
     content: `A single electron floating in a vacuum: almost nothing around it to interact with. The core of a neutron star: matter packed 10¹⁴× denser than lead, everything interacting with everything. That difference is density (ρ): how much stuff is packed into a given space.
 
 But which stuff counts? Only the neighbours close enough to matter. A single atom doesn’t “feel” the Andromeda galaxy; it responds to what is immediately around it.
@@ -24,49 +36,18 @@ Synchronism calls that bubble of neighbours the MRH. Density, measured inside th
   {
     title: 'The Coherence Function',
     content: `Feed that density into: C(ρ) = tanh(γ · ln(ρ/ρ_crit + 1)).
-The symbol γ (gamma) is a dial for how wide the switch is; the next section is about it, and you can read this one without it. ρ_crit is the reference density where the switch is partway on.
+The symbol γ (gamma) is a dial for how gradual the switch is (there is an optional note on it at the bottom of this page). ρ_crit is the reference density where the switch is partway on.
 What tanh does, in plain words: it is an S-shaped curve, like a dimmer switch — flat at first, then rising, then levelling off near 1. Feed it a small number and it outputs nearly 0; feed it a large number and it outputs nearly 1, with no abrupt jump.
 What ln does, in plain words: it squashes huge ranges, so 10×, 100× and 1000× the reference density become evenly spaced steps. That lets one dimmer switch cover densities that differ by many factors of ten.
 Out comes a number between 0 and 1, a crowding score. Zero means sparse: few neighbours. One means densely packed: everything interacting.
-It was proposed as a measure of parts acting together, but it only sees crowding, not marching: C depends only on how densely matter is packed.`,
-    highlight: 'C = 0 (sparse) → C = 1 (densely packed)',
-  },
-  {
-    // 2026-12-15: the beginner path never returned to the front page's first example (casual persona, two days running).
-    // Source: explorer/findings/the-card-on-freezing-water-... (2026-12-14). Paid for by cuts in sections B, E and F.
-    title: 'Try It on Ice',
-    content: `Water freezing is the front page's first example. Here is the idea, step by step.
+It was proposed as a measure of parts acting together, but it only sees crowding, not marching.
 
-Below 0 °C, each molecule slightly prefers joining ice to leaving it. Neighbours line up. If an ordered patch grows big enough, it survives as a crystal: something new has emerged. The crystal then guides where the next molecules settle, so the whole acts back on its parts.
-
-Every step is real, and physics already explains each one. So for ice, the idea is a way of describing what happens. It predicts nothing new.
-
-The equation does worse. It sees only crowding, and ice is less crowded than water, which is why it floats. So it scores ice as less coherent than water. That is backwards. What makes ice is how the molecules are arranged, not how tightly they are packed.`,
-    highlight: 'The idea describes ice; the equation gets it backwards',
-  },
-  {
-    title: 'The γ Parameter — the original idea, and what happened to it',
-    content: `γ is a knob on the S-curve C: it sets how early and how gradually C turns on. Small γ: the change from 0 to 1 is spread over many powers of ten in density. Large γ: it turns on earlier, but never as a sudden switch.
-
-MOND is a 40-year-old rival idea: gravity itself gets stronger than Newton predicts in very weak fields, so no dark matter is needed. The next section says more.`,
-    more: `γ in three lines:
-(1) The proposed formula, γ = 2/√N_corr (N_corr: how many particles move together as a unit): failed. Where it made a checkable prediction, the sign came out backwards (below).
-(2) γ = 2, the framework's own choice for galaxies: slightly worse than MOND on real rotation curves (a close call), and ruled out by Solar System tracking: the small extra pull it predicts across the Solar System would have shown up in radio tracking of the Cassini spacecraft at Saturn, and it did not.
-(3) γ fitted freely ≈ 0.5: exactly MOND's own formula, so nothing new survives.
-
-"Predicted" means the number was fixed before looking at the data; "fitted" means a knob was turned until the curve matched. A fitted match is not evidence, and here the tuned knob lands on an older, already-known theory.
-
-The backwards sign, in plain words: the formula said galaxies with fewer stars moving together should sit further above the standard galaxy rotation relation, and the real galaxies did the reverse. N_corr also had to be defined differently in every field to make it work.
-
-Two details: the turn never gets narrower than about a factor of 15 in density, at any γ, and the close call for γ = 2 is what you get when whole galaxies, not individual data points, are counted.
-
-When γ was fitted material by material in chemistry, most values landed near 1. They were fitted, not predicted, and nothing in the curve singles out γ ≈ 1.`,
-    numbers: `Predicted correlation +0.55, measured −0.55: the same size, opposite sign. The 0.55 is the correlation between the formula's γ and how far each galaxy sits from the standard galaxy rotation relation.`,
-    highlight: 'γ is a knob on the S-curve. Predicted, pinned at 2, or fitted: none of the three survived.',
+So it gets ice backwards. Ice is less crowded than water, which is why it floats, and the equation scores it as less coherent than water. What makes ice is how the molecules are arranged, not how tightly they are packed.`,
+    highlight: 'It sees crowding, so it gets ice backwards',
   },
   {
     title: 'Scale Up: Galaxies',
-    content: `Galaxies have a puzzle. Stars far from the centre orbit too fast: the matter we can see does not pull hard enough to hold them. Most astronomers add unseen dark matter. MOND changes gravity instead.
+    content: `Galaxies have a puzzle. Stars far from the centre orbit too fast: the matter we can see does not pull hard enough to hold them. Most astronomers add unseen dark matter. MOND, an idea from 1983, makes gravity slightly stronger where it is very weak.
 
 Synchronism tried a third answer: where matter is thin, gravity gets a boost, and the equation says how big. You can see how that did on real galaxies in the Galaxy Curve Plotter, the next step on this path.`,
     numbers: `Stars are treated as individual, uncorrelated particles (N_corr = 1, so γ = 2). The archive writes the switch-over density as ρ_crit = 0.028 × V_flat^0.5 (V_flat is the steady top speed of stars far from a galaxy's centre; 0.028 is a calibrated constant: it comes out of a rough estimate whose length scale was fitted, so it is not derived from first principles).`,
@@ -88,8 +69,27 @@ In galaxies, where it was tested hardest, the density version loses too. You can
   },
 ];
 
+// Taken off the stepper 2026-12-20: a beginner never uses γ again on the path, and the section was a list of three failures.
+const gammaTrip = {
+    title: 'The γ dial, and what happened to it',
+    content: `γ sets how early and how gradually C turns on. Small γ: the change from 0 to 1 is spread over many powers of ten in density. Large γ: it turns on earlier, but never as a sudden switch.`,
+    more: `γ in three lines:
+(1) The proposed formula, γ = 2/√N_corr (N_corr: how many particles move together as a unit): failed. Where it made a checkable prediction, the sign came out backwards (below).
+(2) γ = 2, the framework's own choice for galaxies: slightly worse than MOND on real rotation curves (a close call), and ruled out by Solar System tracking: the small extra pull it predicts across the Solar System would have shown up in radio tracking of the Cassini spacecraft at Saturn, and it did not.
+(3) γ fitted freely ≈ 0.5: exactly MOND's own formula, so nothing new survives.
+
+"Predicted" means the number was fixed before looking at the data; "fitted" means a knob was turned until the curve matched. A fitted match is not evidence, and here the tuned knob lands on an older, already-known theory.
+
+The backwards sign, in plain words: the formula said galaxies with fewer stars moving together should sit further above the standard galaxy rotation relation, and the real galaxies did the reverse. N_corr also had to be defined differently in every field to make it work.
+
+Two details: the turn never gets narrower than about a factor of 15 in density, at any γ, and the close call for γ = 2 is what you get when whole galaxies, not individual data points, are counted.
+
+When γ was fitted material by material in chemistry, most values landed near 1. They were fitted, not predicted, and nothing in the curve singles out γ ≈ 1.`,
+    numbers: `Predicted correlation +0.55, measured −0.55: the same size, opposite sign. The 0.55 is the correlation between the formula's γ and how far each galaxy sits from the standard galaxy rotation relation.`,
+  };
+
 // Taken off the beginner stepper 2026-12-19 (visitor log: a second big idea, the grid and MRH, in the middle of a story
-// about one equation). It stays on the page as a side trip after the six sections.
+// about one equation). It stays on the page as a side trip after the sections.
 const sideTrip = {
     title: 'Scale Down: Quantum Measurement',
     content: `Underneath, Synchronism pictures the universe as one grid of cells that all update together, tick by tick, on one clock. A particle, or an observer, is a pattern that keeps repeating on that grid.
@@ -153,10 +153,10 @@ export default function FirstEncounter() {
       </div>
 
       <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '2rem' }}>
-        6 short sections, about 6 minutes in all.
+        5 short sections, about 6 minutes in all.
       </p>
 
-      {/* All parts are in the server HTML (crawlers and no-JS readers get A–F); the stepper only
+      {/* All parts are in the server HTML (crawlers and no-JS readers get all of them); the stepper only
           toggles which one is displayed. Without JS, the noscript rule shows every part and hides the
           stepper controls, which would do nothing. */}
       <noscript>
@@ -231,14 +231,6 @@ export default function FirstEncounter() {
             </span>
           </details>
         )}
-        {'more' in part && part.more && (
-          <details style={{ marginTop: '0.75rem' }}>
-            <summary style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', cursor: 'pointer' }}>More detail (optional)</summary>
-            <span style={{ display: 'block', marginTop: '0.35rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)', lineHeight: 1.7, whiteSpace: 'pre-line' }}>
-              {prose(part.more)}
-            </span>
-          </details>
-        )}
         {'curious' in part && part.curious && (
           <details style={{ marginTop: '0.75rem' }}>
             <summary style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', cursor: 'pointer' }}>For the curious: where a₀ &asymp; cH₀/(2&pi;) comes from</summary>
@@ -247,12 +239,12 @@ export default function FirstEncounter() {
             </span>
           </details>
         )}
-        {i === 1 && (
+        {i === 2 && (
           <>
             <div style={{ marginTop: '1rem', padding: '0.6rem 1rem', background: 'rgba(56,189,248,0.07)', borderRadius: '0.375rem', fontSize: '0.85rem' }}>
               <strong>Try it: </strong>
               <Link href="/coherence-explorer" style={{ color: 'var(--color-accent-blue)' }}>Coherence Explorer</Link>
-              {' '}— drag two sliders and watch C(ρ) change in real time (optional; the path&apos;s tool is the Galaxy Plotter, after Section F).
+              {' '}— drag two sliders and watch C(ρ) change in real time (optional; the path&apos;s tool is the Galaxy Plotter, after Section E).
             </div>
             <details style={{ marginTop: '0.75rem' }}>
               <summary style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', cursor: 'pointer' }}>Expert note (physicist terminology)</summary>
@@ -261,13 +253,6 @@ export default function FirstEncounter() {
               </span>
             </details>
           </>
-        )}
-        {i === 3 && (
-          <div style={{ marginTop: '1rem', padding: '0.6rem 1rem', background: 'rgba(56,189,248,0.07)', borderRadius: '0.375rem', fontSize: '0.85rem' }}>
-            <strong>Try it: </strong>
-            <Link href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>γ Calculator</Link>
-            {' '}— click any preset (Ideal Gas, Water, BEC) to see γ and its regime.
-          </div>
         )}
       </section>
       ))}
@@ -310,9 +295,21 @@ export default function FirstEncounter() {
       </div>
       )}
 
+      <details id="gamma-dial" className="card" style={{ marginBottom: '1rem', scrollMarginTop: '5rem' }}>
+        <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)' }}>
+          Side trip, not part of the path: {gammaTrip.title}
+        </summary>
+        <p style={{ color: 'var(--color-text-secondary)', lineHeight: 1.8, whiteSpace: 'pre-line', marginTop: '0.5rem' }}>{prose(gammaTrip.content)}</p>
+        <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', lineHeight: 1.7, whiteSpace: 'pre-line' }}>{prose(gammaTrip.more)}</p>
+        <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', lineHeight: 1.7 }}>For physicists: {prose(gammaTrip.numbers)}</p>
+        <p style={{ fontSize: '0.85rem' }}>
+          Try it: <Link href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>γ Calculator</Link>
+        </p>
+      </details>
+
       <details id="side-trip-quantum" className="card" style={{ marginBottom: '2rem', scrollMarginTop: '5rem' }}>
         <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)' }}>
-          Side trip, not part of the six sections: {sideTrip.title}
+          Side trip, not part of the path: {sideTrip.title}
         </summary>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.5rem' }}>
           A separate idea from the equation above: the picture of the universe the framework starts from, and what it says about measurement.

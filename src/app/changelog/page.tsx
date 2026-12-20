@@ -29,7 +29,7 @@ export default function Changelog() {
           <li><a href="#from-for-researchers" style={{ color: 'var(--color-accent-blue)' }}>For Researchers: What You Can Reuse</a></li>
           <li><a href="#from-tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1: Existing Data</a></li>
           <li><a href="#from-key-claims" style={{ color: 'var(--color-accent-blue)' }}>Key Claims</a></li>
-          <li><a href="#from-parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From (previously Parameter Derivations)</a></li>
+          <li><a href="#from-parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</a></li>
           <li><a href="#from-galaxy-rotation" style={{ color: 'var(--color-accent-blue)' }}>Galaxy Rotation Curves</a></li>
           <li><a href="#from-mond-unification" style={{ color: 'var(--color-accent-blue)' }}>Relation to MOND</a></li>
           <li><a href="#from-gamma-regimes" style={{ color: 'var(--color-accent-blue)' }}>γ Regimes: Crossovers, Not Phase Transitions</a></li>
@@ -60,6 +60,8 @@ export default function Changelog() {
           <li><a href="#from-cosmology-predictions" style={{ color: 'var(--color-accent-blue)' }}>Cosmology Predictions</a></li>
           <li><a href="#from-quantum-predictions" style={{ color: 'var(--color-accent-blue)' }}>Quantum Predictions</a></li>
           <li><a href="#from-sound-velocity" style={{ color: 'var(--color-accent-blue)' }}>Sound Velocity</a></li>
+          <li><a href="#from-bao-coherence-modulation" style={{ color: 'var(--color-accent-blue)' }}>BAO Coherence Modulation (TEST-04)</a></li>
+          <li><a href="#from-first-encounter" style={{ color: 'var(--color-accent-blue)' }}>First Encounter</a></li>
         </ul>
         <section id="from-home" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/" style={{ color: 'inherit' }}>Home (landing page)</Link></h2>
@@ -1135,7 +1137,7 @@ export default function Changelog() {
           </div>
         </section>
         <section id="from-parameter-derivations" style={{ scrollMarginTop: '5rem' }}>
-          <h2><Link href="/parameter-derivations" style={{ color: 'inherit' }}>Where the Parameters Come From (previously Parameter Derivations)</Link></h2>
+          <h2><Link href="/parameter-derivations" style={{ color: 'inherit' }}>Where the Parameters Come From</Link></h2>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/parameter-derivations#knee-which-density" style={{ color: 'var(--color-accent-blue)' }}>/parameter-derivations#knee-which-density</Link></p>
             <details style={{ margin: '2rem 0', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
@@ -1726,6 +1728,13 @@ export default function Changelog() {
           </p>
         </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/a2acw" style={{ color: 'var(--color-accent-blue)' }}>/a2acw</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-20 revision note: the catch rate that was not one</summary>
+          Until 2026-12-20 three pages gave the adversarial loop an &ldquo;in-loop catch&rdquo; of 0 of 6, with a 95% upper limit of 0.46, and gave 0 of 9 audited claims an upper limit of 0.34. Both intervals are withdrawn. The six claims were on the list because they had passed the loop and were demoted later, so a claim the loop had caught could never have been among them. Six of the nine were chosen the same way. The counts stand as tallies. No number on file says how often the loop rejected a claim, or how often it was right to.
+        </details>
+          </div>
         </section>
         <section id="from-coherence-explorer" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/coherence-explorer" style={{ color: 'inherit' }}>Coherence Explorer</Link></h2>
@@ -2047,6 +2056,13 @@ export default function Changelog() {
           It was stamped 2026-11-26, six days before Gaia DR4, and set the default that has applied since: if nothing was decided by 2 December, DR4 analyses are read against the key as committed and labelled &ldquo;dated before the data, not adopted&rdquo;. The plan should not be adopted as written: run on DR3, it returned &ldquo;no result&rdquo; on both samples.
         </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>/wide-binaries</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-20 revision note: papers added, one paragraph folded, one note moved</summary>
+          Cookson et al. 2026 and Yoon, Tian &amp; Chae 2025 were missing from the list, one from each side. The Saglia and Pasquini papers were listed without locators. The companion-rate estimate is now in a fold. The box also carried this note: (Removed 2026-12-02: until then this box printed an in-house recomputation of one of Chae et al.&apos;s published statistics that differed from theirs. The session that made it called it the one number that could be its own error, and their combination script is not public, so there was nothing to check it against. A question about a group&apos;s own number goes to the authors before it goes on a public page; this site applied that rule to Saad &amp; Ting&apos;s code on 2026-11-16 and had not applied it here. Whether to write to either group has been queued on the project lead since 2026-10-14; a draft note is now attached to that request. The companion-rate estimate above is a model of what the cuts could miss, not a statement about anyone&apos;s analysis, and stays, labelled as in-house.)
+        </details>
+          </div>
         </section>
         <section id="from-glossary" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/glossary" style={{ color: 'inherit' }}>Glossary</Link></h2>
@@ -2283,6 +2299,13 @@ export default function Changelog() {
   Until 2026-12-16 this page called wide binaries &ldquo;the only live cosmological discriminator&rdquo; and said the anomaly is &ldquo;stronger in denser stellar fields&rdquo;. Neither was right.
 </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/cosmology-predictions" style={{ color: 'var(--color-accent-blue)' }}>/cosmology-predictions</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-20 revision note: the page was rebuilt around one status table</summary>
+          Removed or changed: (1) a card listing a gravitational-wave / dark-matter-halo correlation as Untested, which had no test number, could not have shown anything, and said the speed of gravitational waves was preserved &ldquo;by construction&rdquo; (no rule for it has been written); (2) a mechanism text for the withdrawn BAO shift whose sign was opposite to the BAO page&apos;s; (3) TEST-04a shown as Failed in the table and Untested at the top (it is Untested, underpowered as registered); (4) the date of DESI&apos;s full-shape paper, given as April 2024 (that was the BAO release; the full-shape paper was posted on 18 November 2024); (5) a &ldquo;600&times; smaller&rdquo; comparison attached to the wrong number. Earlier corrections this page carried: the LRG1 ratio was quoted as 1.16 &plusmn; 0.13, the quasar row, until 2026-10-10; and a 2026-05-25 note used 0.4497 &plusmn; 0.0548, which belongs to the DESI peculiar-velocity survey at z &asymp; 0.07 (arXiv:2512.03230).
+        </details>
+          </div>
         </section>
         <section id="from-quantum-predictions" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/quantum-predictions" style={{ color: 'inherit' }}>Quantum Predictions</Link></h2>
@@ -2293,6 +2316,13 @@ export default function Changelog() {
           Until this date the page said &ldquo;PRL 2024 reported 10&times; T&#x2082; improvement with c &asymp; 0.90 &hellip; Quantitative match&rdquo; and that arXiv 2405.14685 &ldquo;independently confirmed shared-bath dephasing reduction&rdquo;. Read in full, the first is a single spin with two correlated control errors at c &asymp; 1, and the second is a theory paper. The 0.90 was solved for from the factor of ten.
         </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/quantum-predictions" style={{ color: 'var(--color-accent-blue)' }}>/quantum-predictions</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-20 revision note: six protocol cards and their prices became one table</summary>
+          The page had called two protocols &ldquo;run&rdquo;. One was: the SPARC environment check. The other, wide binaries, was closed without being run, as its own page says. The cost figures ($5K to $500K) for the four that were never run are in the research archive.
+        </details>
+          </div>
         </section>
         <section id="from-sound-velocity" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/sound-velocity" style={{ color: 'inherit' }}>Sound Velocity</Link></h2>
@@ -2301,6 +2331,26 @@ export default function Changelog() {
             <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
           <summary style={{ cursor: 'pointer' }}>2026-12-17 revision note: &ldquo;validates the fundamental idea&rdquo; cut</summary>
           The page argued in its own voice that the r = 0.982 correlation &ldquo;validates the fundamental idea&rdquo;, above a box explaining why it does not. It also gave two different circularity arguments; the one that matches how the number was computed (&#x03B3; = 2T/&#x03B8;<sub>D</sub>) is kept.
+        </details>
+          </div>
+        </section>
+        <section id="from-bao-coherence-modulation" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/bao-coherence-modulation" style={{ color: 'inherit' }}>BAO Coherence Modulation (TEST-04)</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/bao-coherence-modulation" style={{ color: 'var(--color-accent-blue)' }}>/bao-coherence-modulation</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-20 revision note: cut to the withdrawal box</summary>
+          The rest of the page still argued for the prediction withdrawn on 2026-05-04. It said environment-dependent BAO is &ldquo;not a prediction of any standard cosmological model&rdquo;, while the box above it called the subject an active subfield of standard cosmology. The box&apos;s own &ldquo;3000&times; below&rdquo; was an arithmetic slip for 300&times; (0.3% against 10<sup>&minus;5</sup>).
+        </details>
+          </div>
+        </section>
+        <section id="from-first-encounter" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/first-encounter" style={{ color: 'inherit' }}>First Encounter</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/first-encounter" style={{ color: 'var(--color-accent-blue)' }}>/first-encounter</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-20 revision note: the walk starts with ice</summary>
+          Until 2026-12-20 the order was density, the equation, ice, the &gamma; dial, galaxies, failures. Ice now comes first, and the &gamma; section is a side trip at the bottom of the page.
         </details>
           </div>
         </section>

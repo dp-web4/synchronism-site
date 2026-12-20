@@ -80,7 +80,7 @@ export default function DarkEnergy() {
           degree of freedom &mdash; the <strong>Cardassian</strong> class (Freese &amp; Lewis 2002, Phys. Lett. B 540, 1;
           modified-polytropic form, Gondolo &amp; Freese 2002–03). Exactly: at &gamma;&nbsp;=&nbsp;&frac12; it is
           1/C&nbsp;=&nbsp;1&nbsp;+&nbsp;2&rho;<sub>crit</sub>/&rho;<sub>m</sub>, i.e. &Lambda;CDM <em>(notation warning, added 2026-10-08 for cosmologists: on this page &rho;<sub>crit</sub> is the framework&apos;s coherence <strong>knee</strong>, a free parameter, not the critical density 3H&sup2;/8&pi;G. Calibrated so that C<sub>0</sub> = &Omega;<sub>m</sub>, it equals &rho;<sub>&Lambda;</sub>/2, so &ldquo;&rho;<sub>DE</sub> = 2&rho;<sub>crit</sub>&rdquo; means &rho;<sub>DE</sub> = &rho;<sub>&Lambda;</sub>, not &Omega;<sub>DE</sub> = 2)</em>; at high density it
-          tends to the modified-polytropic Cardassian with q&nbsp;=&nbsp;1 and n&nbsp;=&nbsp;1&minus;2&gamma; at low
+          tends to the modified-polytropic Cardassian with q&nbsp;=&nbsp;1 and n&nbsp;=&nbsp;1&minus;2&gamma;; at low
           density it tends to a constant &rho;<sub>DE</sub>&nbsp;=&nbsp;&rho;<sub>crit</sub>/&gamma; (a &Lambda;-like
           future, which the Cardassian family does not have unless n&nbsp;=&nbsp;0). At DR3 precision it is
           observationally indistinguishable from the original constant-w Cardassian (&Delta;&chi;&sup2;&nbsp;&le;&nbsp;0.42,

@@ -65,8 +65,20 @@ export default function ForResearchers() {
             better than the loop-free formula and fails the same kills, because C is still set by local density. So the missing loop is not why the density equation failed.
             The acceleration law that fits, g<sub>obs</sub>&middot;C(g<sub>obs</sub>/a&#x2080;) = g<sub>bar</sub>, is also a fixed point, and it is MOND&apos;s.
           </p>
+          <p id="prior-art" style={{ margin: '0 0 0.4rem', scrollMarginTop: '5rem' }}>
+            <strong>Isn&apos;t this just Landau, the renormalization group or Haken?</strong> So far, yes: the hypothesis is, for now, a vocabulary for
+            synergetics. For condensed matter, symmetry breaking and the renormalization group answer the question in detail. That a collective pattern
+            then steers the parts that made it is Haken&apos;s &ldquo;circular causality&rdquo; (the slaving principle). Two current programmes measure
+            what this one only names: Hoel and colleagues&apos; causal emergence asks when a coarse description has more causal power
+            than the fine one, and Rosas et al. 2024 (arXiv:2402.09090) define when a larger-scale process runs on its own terms. This
+            hypothesis adds no quantity to any of them.
+          </p>
+          <p style={{ margin: '0 0 0.4rem' }}>
+            <strong>What it lacks is something it forbids.</strong> Its sentences say what <em>can</em> happen, so no observation can separate it from
+            these rivals (checked 2026-12-08). What it should forbid, or whether it stays a framing, is with the project lead.
+          </p>
           <details>
-          <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)' }}>Three toy runs returned standard synchronization physics, and what the hypothesis would need to forbid</summary>
+          <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)' }}>Three toy runs on the question returned standard synchronization physics</summary>
           <p style={{ margin: '0.4rem 0 0.4rem' }}>
             Three pre-registered toy runs aim at the question itself, on a two-level lattice of coupled oscillators (blocks of 16, grouped
             into super-blocks). R&#x2081; is how locked the oscillators in a block are (0 random, 1 in step). A level is <em>closed</em> when
@@ -78,18 +90,9 @@ export default function ForResearchers() {
             (R&#x2081; &asymp; 0.33&ndash;0.54), never while they were pure noise; by the registration&apos;s letter that stake failed, because R&#x2081; also counted the block phase locked from above. Both orders are standard synchronization physics (Haken&apos;s
             slaving principle; coupled-population Kuramoto models), so neither tests anything specific to this project.
           </p>
-          <p style={{ margin: '0 0 0.4rem' }}>
-            <strong>The nearest rivals already define the question.</strong> Hoel and colleagues&apos; causal emergence asks when a coarse description has more
-            causal power than the fine one. Rosas et al. 2024 (arXiv:2402.09090) define informational, causal and computational closure: when a larger-scale process
-            runs on its own terms, and what it computes. For condensed matter, symmetry breaking and the renormalization group answer it in detail. This project&apos;s
-            hypothesis adds no quantity to any of these. Its extra sentence, that the larger level then changes what its parts favour, has no measure attached yet.
-          </p>
           <p style={{ margin: 0 }}>
-            <strong>Checked (2026-12-08):</strong> the landing card&apos;s sentences say what <em>can</em> happen, so they rule out nothing a
-            rival allows, and no separating configuration can be written from them. Its one definite sentence, that emergence feeds back
-            on the parts, is Haken&apos;s &ldquo;circular causality&rdquo;. A cross-level reading of &ldquo;the ceiling becomes the next floor&rdquo; was
-            tested and lost to the standard picture (one correlation length). So the hypothesis is, for now, a vocabulary for synergetics.
-            For the question to have a test, the hypothesis has to forbid something; what it should forbid, or whether it stays a framing, is with the project lead. One candidate, the sign of the feedback, was set aside at the desk: it flips with the level and time window scored, and SPINE already declines it. Runs and registrations:{' '}
+            A cross-level reading of &ldquo;the ceiling becomes the next floor&rdquo; was
+            tested and lost to the standard picture (one correlation length). One candidate for what the hypothesis forbids, the sign of the feedback, was set aside at the desk: it flips with the level and time window scored, and SPINE already declines it. Runs and registrations:{' '}
             <a href="https://github.com/dp-web4/synchronism-site/tree/main/explorer/findings" style={{ color: 'var(--color-accent-blue)' }}>findings</a> (2026-12-06 to 2026-12-09).
           </p>
           </details>
@@ -1236,8 +1239,8 @@ export default function ForResearchers() {
                 <strong>Program-level count.</strong> 3,308 sessions &rarr; ~47 internally consistent candidates. Across all
                 audited claims the count is <strong>0 of 9</strong> (auditor uncalibrated: positive control and post-cutoff arm not run): the 6 demoted claims (only 2 confirmed to have carried a &ldquo;Validated&rdquo; badge) plus the top 3
                 of the ~47, swept 2026-07-03. The rest are ~47 candidates not yet individually audited, an open count rather than
-                an outcome. <strong>The adversarial loop itself passed all six badges (in-loop catch 0 of 6, the best-grounded A2ACW number on file);</strong> the demotions came from the later audit. With 0 of 9
-                the true survival rate can be as high as 0.34 (Clopper&ndash;Pearson, two-sided 95%; 0.46 on the six alone).
+                an outcome. <strong>The adversarial loop itself passed all six badges;</strong> the demotions came from the later audit. That shows the loop misses some claims. It is not a catch rate, because the six were picked for having
+                passed and then failed, and the claims the loop rejected were never counted. For the same reason 0 of 9 is a tally, not a survival rate, and no interval goes with it.
               </li>
               <li>
                 <strong>Who audited.</strong> LLM agents, not an external human domain expert: the archive&apos;s autonomous AI

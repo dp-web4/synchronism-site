@@ -30,7 +30,7 @@ export const BADGES: BadgeLabel[] = [
   { name: 'Parallel-Paths', family: 'mrh', oneLiner: 'kept in the hypothesis space, not in focus, not abandoned', color: '#6366f1' },
   { name: 'Sidelined', family: 'mrh', oneLiner: 'was in focus, now parked; reactivation condition stated', color: '#94a3b8' },
   { name: 'Superseded', family: 'mrh', oneLiner: 'replaced by a later formulation', color: '#6b7280' },
-  { name: 'Audited-Negative', family: 'mrh', oneLiner: 'closed audit finding; durable; does not move', color: '#ef4444' },
+  { name: 'Audited-Negative', family: 'mrh', oneLiner: 'checked and found wrong; this result is final', color: '#ef4444' },
   { name: 'Untested', family: 'descriptive', oneLiner: 'prediction exists; not yet run against data (the data may already exist)', color: '#f59e0b' },
   { name: 'Speculative', family: 'descriptive', oneLiner: 'conceptual proposal, no quantitative test', color: '#94a3b8' },
   { name: 'Reparametrization', family: 'descriptive', oneLiner: 'equivalent to existing physics in different notation', color: '#f59e0b' },

@@ -242,7 +242,7 @@ export default function ResearchPhilosophy() {
           contribution would be a measured answer to whether the audit can tell a discovery from a reparametrization, not
           the protocol. <strong>Control status:</strong> In-distribution canonical arm run 2026-05-22 (6/6 genuine discoveries
           false-flagged under the literal rule, scored by one LLM that knew every answer); out-of-distribution,
-          post-cutoff, citation-stripped arm never run.
+          post-cutoff, citation-stripped arm never run. Items for a small in-house pilot of that arm (82 claims) were selected and frozen on 2026-12-19 (commit <code>5565a4a</code>); the critic has not been run.
         </p>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
           <strong>What the 2026-05-22 benchmark was:</strong> six canonical discoveries (Dirac, Bell, BCS, Higgs, Hawking,
@@ -296,16 +296,15 @@ export default function ResearchPhilosophy() {
           from the same instrument class whose calibration is still open (control status above). The executed physics refutations stand
           on external data and simulation, and do not depend on it. A human (dp) reviews borderline cases and maintains the
           status badge taxonomy.
-          <strong>A2ACW&apos;s calibration, stated as a calibration:</strong> of the 9 claims its top verdict passed, 0
-          survived later audit (positive predictive value 0/9; the one-sided 95% upper bound is about 28%, or 34% two-sided). Every demotion came from a{' '}
+          <strong>A2ACW has no measured catch rate or predictive value.</strong> None of the 9 audited claims its top verdict passed
+          survived, but six of the nine are on the list <em>because</em> they were demoted, and nobody has counted the claims the loop rejected or how many of those rejections were right. So 0 of 9 is a tally with no interval behind it. Every demotion came from a{' '}
           <em>later</em> audit pass, not from the challenge cycle itself. So A2ACW works as a search heuristic and as an
-          after-the-fact filter for reparametrizations; its approval step is uncalibrated. The 0/9 is also not A2ACW scored
+          after-the-fact filter for reparametrizations; its approval step is uncalibrated. The tally is also not A2ACW scored
           against reality: its ground truth is a later LLM audit pass from the same family of models, itself uncalibrated, so
           it measures agreement between two correlated instruments. Read it as unidentified, not merely imprecise. Every badge is the product of at
-          least one full A2ACW challenge cycle &mdash; which, given that record and the
-          0% novel-survivor rate of that cycle on held-out claims, is provenance, not
+          least one full A2ACW challenge cycle &mdash; which, given that record, is provenance, not
           assurance: a badge means the claim was challenged, not that the challenge could have
-          distinguished a real discovery from a rederivation. Critically, the 0% rate cannot distinguish &ldquo;no novelty exists in the framework&rdquo; from &ldquo;the method is systematically blind to novelty when present.&rdquo;
+          distinguished a real discovery from a rederivation. Critically, the tally cannot distinguish &ldquo;no novelty exists in the framework&rdquo; from &ldquo;the method is systematically blind to novelty when present.&rdquo;
         </p>
 
         <div className="card" style={{ background: 'rgba(239, 68, 68, 0.08)', border: '1px solid rgba(239, 68, 68, 0.3)', marginBottom: '1.5rem' }}>
@@ -377,7 +376,7 @@ export default function ResearchPhilosophy() {
             on closer review, 2 of them confirmed to have carried a &ldquo;Validated&rdquo; badge</strong> (galaxy rotation, chemistry r=0.982, Born rule,
             a₀ = cH₀/2π, decoherence protection &#x0393; = &#x03BA;&sup2;(1&minus;c) (the archive writes this coupling rate as &gamma;; it is &kappa; on this site so that &gamma; does not name two quantities), Bell-freezing c(d)), and
             3 more claims swept later also failed: 0 of 9 retained. The reviewers were LLM agents
-            too, so this is one uncalibrated instrument overruling another, not an external expert verdict. By track record the 1.4% is an overestimate of what survives audit (0 of 9 retained); as a rate of discovery it is
+            too, so this is one uncalibrated instrument overruling another, not an external expert verdict. So the 1.4% counts claims that are internally consistent, not claims that would survive an audit; as a rate of discovery it is
             uninterpretable until the post-cutoff arm runs.
           </p>
         </div>
@@ -498,7 +497,7 @@ export default function ResearchPhilosophy() {
               which is GR-conditioned (inferred assuming GR growth kernels) and therefore risks circularity as
               a test of modified growth. Tension: σ₈ 0.841 vs predicted 0.76 = 2.4σ — real, but not the
               registered kill. DESI&apos;s own modified-gravity analysis (Ishak et al. arXiv:2411.12026) gives a
-              weaker verdict still (μ₀ within 1σ of zero). Post-hoc by 8+ months either way (DESI DR1 April 2024;
+              weaker verdict still (μ₀ within 1σ of zero). Post-hoc by about a year (DESI DR1 full-shape, November 2024;
               Session 107 committed December 2025). Honest verdict: the test as registered lacked the power to
               discriminate this framework from GR; the framework&apos;s cosmology sector remains dead on other
               grounds (the field equation is postulated rather than derived and its archive version is eliminated

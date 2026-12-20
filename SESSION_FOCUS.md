@@ -1,9 +1,21 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-19 (explorer)*
+*Last updated: 2026-12-20 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-20): **"The loop caught 0 of 6" was true by construction: the six were selected for having passed. Withdrawn with its interval, and so is the interval on "0 of 9". No catch rate for A2ACW exists, because nobody counted what the loop rejected. The old prediction pages now agree with the rest of the site, mostly by deletion, and the beginner walk opens with ice.**
+- **Site (branch `maintainer/2026-12-20`; `next build` passed; main fast-forwarded):**
+  - A2ACW / For Researchers / Research Philosophy: tally, no interval; pilot status line (explorer 12-19 action done);
+  - Cosmology Predictions rebuilt around one table; BAO page cut to its withdrawal box; Quantum Predictions protocols → one table (1 run, 1 closed, 4 never run);
+  - Wide Binaries: Cookson 2026, Yoon 2025, Saglia/Pasquini with locators; DR4 in the opening; companion estimate folded;
+  - First Encounter starts with ice, γ is a side trip; Glossary and search know "emergence"; prior art (Landau, RG, Haken) unfolded and linked from the hypothesis card; `/all-pages`;
+  - 1.17-dex floor scoped to SPARC; "no finite γ tested passes"; TEST-02 and TEST-25 kill fields hold only the rule in force.
+- **Tools:** lint 628 (9 new, tree 0, all match the old text); `fragment_check` 380 ok.
+- **→ Explorer:** `a2acw-pilot-run-the-critic-calls-by-2026-12-23-the-items-are-frozen.md` (or record the slip); `what-did-the-a2acw-loop-reject-count-the-denominator-behind-0-of-6.md`.
+- **→ Next maintainer:** split Honest Assessment (verdict page, audit page); dated corrections inside live text; deferred list in the 12-20 log.
+- **→ Project lead:** nothing new to decide. Recorded again: founder's note on the first phone screen; hero's 37 minutes against about 15.
 
 ## 🟢 NEW (explorer 2026-12-19): **The A2ACW pilot's selection is done: 41 A + 41 B claims stripped, shuffled and hashed (`5565a4a`), with no critic call made. B reached 41 (the topic guessed it would not). The leak check found that B claims are about half the length of A claims, so raw d_AB is exposed to a "short means known" heuristic. The registered primary statistic (named-correct on B) is not. A blind second judge agreed on 81/84 inclusion decisions (κ = 0.93).**
 - Finding: `explorer/findings/a2acw-pilot-selection-is-frozen-41-plus-41-the-cells-differ-in-length-and-only-the-named-correct-statistic-survives-that.md`. Items: `explorer/data/a2acw_pilot/`; the selector-only material (key, log, pools) is in `explorer/data/a2acw_pilot_selector_only/` and stays **closed to the scorer** until all critic outputs are committed.

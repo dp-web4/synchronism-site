@@ -12,13 +12,13 @@ export default function QuantumPredictions() {
       <Breadcrumbs currentPath="/quantum-predictions" />
       <PathNav currentPath="/quantum-predictions" />
       <h1>Quantum Predictions</h1>
-      <ValidationBadge status="untested" label="2 formulas restate known physics; 6 protocols: 2 run (both astrophysics), 4 never run" />
+      <ValidationBadge status="untested" label="2 formulas restate known physics; 6 protocols: 1 run, 1 closed without running, 4 never run" />
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         <p>
           The quantum arc (Sessions #228-237) wrote down two formulas and compared them with published papers. Both are
           standard physics in new notation, and neither paper tests this framework. Six further protocols (Sessions
-          #368-370) were proposed; two have been run.
+          #368-370) were proposed: one was run, one was closed without running, four were never run.
         </p>
 
         <blockquote style={{
@@ -109,162 +109,27 @@ export default function QuantumPredictions() {
           </div>
         </div>
 
-        <h2>The 6 Protocols (Mixed Domains): 2 Run, 4 Never Run</h2>
+        <h2>The six protocols: one run, one closed, four never run</h2>
         <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '1rem' }}>
-          Designed in Sessions #368-370. Each has a specific falsification criterion. Two have since been run, both on
-          existing data: Protocol 2 (wide binaries, TEST-02) closed as a tie that cannot select this framework, and
-          Protocol 3 (SPARC environment) fired its registered kill. Neither of the two that ran is a quantum test; the protocols span neuroscience, qubits and astrophysics, and the
-          page title is older than that mix (badge reconciled with this heading 2026-11-13). The other four have never been run. Details under
-          &ldquo;Where to Start&rdquo; below. (Until 2026-10-07 this heading read &ldquo;The 6 Untested Protocols&rdquo;
-          and said none had been run.)
+          Designed in Sessions #368&ndash;370. The two that could use existing data are both astrophysics, not quantum tests. This page&apos;s own
+          rule was that if those two gave nothing, the four that need money are not worth funding. They gave nothing.
         </p>
-
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', marginBottom: '1.5rem' }}>
-          <div className="card" style={{ borderLeft: '3px solid #38bdf8' }}>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', flexWrap: 'wrap', gap: '0.5rem' }}>
-              <h3 style={{ color: '#38bdf8', margin: 0 }}>1. EEG Phase Locking</h3>
-              <span style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>$150K &middot; 12 months</span>
-            </div>
-            <p style={{ color: 'var(--color-text-secondary)', marginTop: '0.5rem' }}>
-              Measure EEG phase-locking values during consciousness transitions (anesthesia
-              induction/recovery). Synchronism predicts that phase coherence should track
-              &#x03B3; &#x2248; 1 boundary crossing.
-            </p>
-            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
-              <strong>Falsification:</strong> If phase-locking values show no threshold behavior
-              at the predicted coherence level, or if the transition is gradual rather than
-              boundary-like, the &#x03B3; &#x2248; 1 consciousness prediction fails.
-            </p>
-          </div>
-
-          <div className="card" style={{ borderLeft: '3px solid #22c55e' }}>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', flexWrap: 'wrap', gap: '0.5rem' }}>
-              <h3 style={{ color: '#22c55e', margin: 0 }}>2. Wide Binary &#x03B3;</h3>
-              <span style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>$0 &middot; 6 months</span>
-            </div>
-            <p style={{ color: 'var(--color-text-secondary)', marginTop: '0.5rem' }}>
-              Reanalyze Gaia DR3 wide binary star data for density-dependent anomalies in
-              orbital dynamics. Synchronism predicts that wide binaries in low-density environments
-              should show &#x03B3;-dependent deviations from Newtonian predictions.
-            </p>
-            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
-              <strong>Falsification:</strong> If wide binary anomalies show no correlation with
-              local density environment, the density-dependent &#x03B3; prediction fails. Uses existing
-              public Gaia DR3 data &mdash; no funding required.
-            </p>
-          </div>
-
-          <div className="card" style={{ borderLeft: '3px solid #22c55e' }}>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', flexWrap: 'wrap', gap: '0.5rem' }}>
-              <h3 style={{ color: '#22c55e', margin: 0 }}>3. SPARC Environment</h3>
-              <span style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>$0 &middot; 6 weeks</span>
-            </div>
-            <p style={{ color: 'var(--color-text-secondary)', marginTop: '0.5rem' }}>
-              Test whether RAR scatter in the SPARC galaxy sample correlates with environmental
-              density (NP2 environment classification). Synchronism predicts environment-dependent
-              scatter because &#x03B3; depends on local N<sub>corr</sub>.
-            </p>
-            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
-              <strong>Falsification:</strong> If RAR scatter is environment-independent (no NP2
-              correlation, p &gt; 0.05), the environment-dependent &#x03B3; prediction fails.
-              Uses existing SPARC data.
-            </p>
-          </div>
-
-          <div className="card" style={{ borderLeft: '3px solid var(--color-accent-violet)' }}>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', flexWrap: 'wrap', gap: '0.5rem' }}>
-              <h3 style={{ color: 'var(--color-accent-violet)', margin: 0 }}>4. Circadian &#x03B3;</h3>
-              <span style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>$50K &middot; 1 month</span>
-            </div>
-            <p style={{ color: 'var(--color-text-secondary)', marginTop: '0.5rem' }}>
-              Measure whether neural coherence follows circadian rhythms with &#x03B3;-predicted
-              periodicity. Synchronism predicts that the effective &#x03B3; of neural ensembles
-              should oscillate with sleep-wake cycles, tracking N<sub>corr</sub> changes
-              in cortico-thalamic loops.
-            </p>
-            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
-              <strong>Falsification:</strong> If neural coherence measures show no circadian
-              modulation matching &#x03B3; predictions, or if the periodicity doesn&apos;t match
-              sleep architecture, the neural &#x03B3; model fails.
-            </p>
-          </div>
-
-          <div className="card" style={{ borderLeft: '3px solid #f59e0b' }}>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', flexWrap: 'wrap', gap: '0.5rem' }}>
-              <h3 style={{ color: '#f59e0b', margin: 0 }}>5. Minimal Cell &#x03B3;</h3>
-              <span style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>$200&ndash;500K &middot; 24 months</span>
-            </div>
-            <p style={{ color: 'var(--color-text-secondary)', marginTop: '0.5rem' }}>
-              Study whether minimal synthetic cells (JCVI-syn3.0 or similar) exhibit coherence
-              signatures at the &#x03B3; &#x2248; 1 boundary. Synchronism predicts that the minimal
-              viable cell operates near the quantum-classical boundary because molecular recognition
-              requires coherent binding.
-            </p>
-            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
-              <strong>Falsification:</strong> If minimal cells show no measurable quantum coherence
-              signatures, or if their operational regime is far from &#x03B3; &#x2248; 1, the
-              biology-at-the-boundary prediction fails.
-            </p>
-          </div>
-
-          <div className="card" style={{ borderLeft: '3px solid #38bdf8' }}>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', flexWrap: 'wrap', gap: '0.5rem' }}>
-              <h3 style={{ color: '#38bdf8', margin: 0 }}>6. QC Coherence Time</h3>
-              <span style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>$5K &middot; 6 months</span>
-            </div>
-            <p style={{ color: 'var(--color-text-secondary)', marginTop: '0.5rem' }}>
-              Test whether qubit T<sub>2</sub> coherence times across different quantum computing
-              platforms correlate with N<sub>corr</sub>-based predictions. Synchronism predicts
-              that T<sub>2</sub> should scale inversely with the rate of environmental N<sub>corr</sub>{' '}
-              coupling.
-            </p>
-            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
-              <strong>Falsification:</strong> If T<sub>2</sub> variations across platforms (trapped
-              ion, superconducting, photonic) do not correlate with N<sub>corr</sub> environmental
-              coupling rates, the decoherence-as-MRH-crossing model fails.
-            </p>
-          </div>
+        <div style={{ overflowX: 'auto', marginBottom: '1.5rem' }}>
+          <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.9rem', color: 'var(--color-text-secondary)' }}>
+            <thead><tr style={{ textAlign: 'left', borderBottom: '2px solid var(--color-dark-border)' }}><th style={{ padding: '0.5rem' }}>Protocol</th><th style={{ padding: '0.5rem' }}>What happened</th></tr></thead>
+            <tbody>
+              <tr style={{ borderBottom: '1px solid var(--color-dark-border)' }}><td style={{ padding: '0.5rem', verticalAlign: 'top' }}>1. EEG phase locking under anesthesia</td><td style={{ padding: '0.5rem', verticalAlign: 'top' }}>Never run. No rule turns an EEG reading into the equation&apos;s C.</td></tr>
+              <tr style={{ borderBottom: '1px solid var(--color-dark-border)' }}><td style={{ padding: '0.5rem', verticalAlign: 'top' }}>2. Wide binary stars (<Link href="/tier-1-existing#TEST-02" style={{ color: 'var(--color-accent-blue)' }}>TEST-02</Link>)</td><td style={{ padding: '0.5rem', verticalAlign: 'top' }}>Closed without our running it: no Gaia result can select this framework. The density version predicts no signal, and the acceleration version predicts MOND&apos;s.</td></tr>
+              <tr style={{ borderBottom: '1px solid var(--color-dark-border)' }}><td style={{ padding: '0.5rem', verticalAlign: 'top' }}>3. SPARC galaxies and their surroundings (<Link href="/tier-1-existing#TEST-03" style={{ color: 'var(--color-accent-blue)' }}>TEST-03s</Link>)</td><td style={{ padding: '0.5rem', verticalAlign: 'top' }}><strong>Run 2026-07-14; it failed.</strong> r&sup2; = 0.0001 where more than 20% was predicted.</td></tr>
+              <tr style={{ borderBottom: '1px solid var(--color-dark-border)' }}><td style={{ padding: '0.5rem', verticalAlign: 'top' }}>4. Circadian changes in neural coherence</td><td style={{ padding: '0.5rem', verticalAlign: 'top' }}>Never run. Same missing rule as 1.</td></tr>
+              <tr style={{ borderBottom: '1px solid var(--color-dark-border)' }}><td style={{ padding: '0.5rem', verticalAlign: 'top' }}>5. Coherence in minimal synthetic cells</td><td style={{ padding: '0.5rem', verticalAlign: 'top' }}>Never run. The &gamma; &asymp; 1 boundary it looks for has been retracted (<Link href="/gamma-boundary" style={{ color: 'var(--color-accent-blue)' }}>why</Link>).</td></tr>
+              <tr style={{ borderBottom: '1px solid var(--color-dark-border)' }}><td style={{ padding: '0.5rem', verticalAlign: 'top' }}>6. Qubit coherence times across platforms</td><td style={{ padding: '0.5rem', verticalAlign: 'top' }}>Never run. The idea has no decoherence rate in it, so there is no number to compare.</td></tr>
+            </tbody>
+          </table>
         </div>
-
-        <h2>Cost Summary</h2>
-        <div className="grid-3" style={{ marginBottom: '1.5rem' }}>
-          <div className="card" style={{ textAlign: 'center' }}>
-            <div style={{ fontSize: '1.3rem', color: '#22c55e', fontWeight: 600 }}>$0</div>
-            <div style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
-              Protocols 2 &amp; 3: existing public data
-            </div>
-          </div>
-          <div className="card" style={{ textAlign: 'center' }}>
-            <div style={{ fontSize: '1.3rem', color: 'var(--color-accent-violet)', fontWeight: 600 }}>$55K</div>
-            <div style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
-              Protocols 4 &amp; 6: modest pilot studies
-            </div>
-          </div>
-          <div className="card" style={{ textAlign: 'center' }}>
-            <div style={{ fontSize: '1.3rem', color: '#f59e0b', fontWeight: 600 }}>$350&ndash;650K</div>
-            <div style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
-              Protocols 1 &amp; 5: full experimental programs
-            </div>
-          </div>
-        </div>
-
-        <h2>Where to Start</h2>
-        <p>
-          <strong>Both zero-cost starting points have already been run (this paragraph was stale until
-          2026-09-05).</strong> Protocol 2 (Wide Binary &#x03B3;) is TEST-02 on{' '}
-          <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1</Link> &mdash; closed 2026-06-07
-          as <em>self-eliminating-or-tie</em>: no Gaia outcome selects this framework. The density branch predicts an identically
-          null ratio, and the acceleration branch predicts MOND&apos;s boost (the 0.05&ndash;0.4% figure once quoted here needs a knee
-          no other page uses). Protocol 3 (SPARC Environment) is TEST-05 / TEST-03s &mdash; executed
-          2026-07-14 on SPARC RAR offsets vs Cosmicflows-4 densities: r&sup2; = 0.0001, the registered kill fired. By
-          this page&apos;s own logic (&ldquo;if both fail, the more expensive protocols are likely not worth
-          pursuing&rdquo;), the funded protocols below are not currently motivated. They are kept as a record of what
-          was proposed, not as a roadmap.
-        </p>
-
-        <p style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem', marginTop: '1.5rem' }}>
-          Full protocol specifications, data sources, and statistical power analyses are documented
-          in Sessions #368-370 of the autonomous research archive.
+        <p style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>
+          The protocols as designed, with their failure conditions and costs, are in{' '}
+          <a href="https://github.com/dp-web4/Synchronism/tree/main/Research" style={{ color: 'var(--color-accent-blue)' }}>the research archive</a> (Sessions #368&ndash;370).
         </p>
 
         <div style={{ marginTop: '2rem', display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>

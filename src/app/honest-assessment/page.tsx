@@ -91,9 +91,9 @@ export default function HonestAssessment() {
           <li><strong>What survives is the record, not the physics:</strong> a public, reproducible account of how a theory kills itself honestly, and a few negative results other theories can reuse. One test on star clusters is still open (<a href="#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>details below</a>). &ldquo;Untested&rdquo; on this page means nobody has looked yet; &ldquo;Failed&rdquo; means someone looked.</li>
         </ul>
         <p style={{ margin: '0.75rem 0 0', padding: '0.5rem 0.75rem', background: 'rgba(16,185,129,0.08)', borderRadius: '0.375rem', color: 'var(--color-text-secondary)' }}>
-          <strong>On the Beginner Path? You&apos;re done.</strong> This box is the last stop: you now know what was proposed, how it
-          was tested and how it failed. Still open: the front-page question itself (how coherence enables emergence across scales), and what a test of it would have to forbid
-          (<Link href="/for-researchers#front-page-question" style={{ color: 'var(--color-accent-blue)' }}>For Researchers</Link>).
+          <strong>On the Beginner Path? You&apos;re done.</strong> You know what was proposed and how it failed. The
+          front-page question is still open. An answer would be a rule that says what ice, cells and cities must <em>all</em> do, and that we could
+          check and find false. This project has not written one yet.
           Everything below is the audit trail, written for physicists. The <Link href="/glossary" style={{ color: 'var(--color-accent-blue)' }}>Glossary</Link> is a reference, not another step.
         </p>
 
@@ -1411,7 +1411,7 @@ export default function HonestAssessment() {
             </p>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
               <strong>Two aspects of the honest verdict:</strong> (1) <em>Post-hoc origin — doubly so</em> — Session 107 was committed
-              2025-12-10 after DESI DR1 was published April 2024; σ₈ calibrated to the lensing S₈ tension (KiDS/DES era), then propagated to DESI.
+              2025-12-10 after DESI DR1 full-shape was posted (November 2024); σ₈ calibrated to the lensing S₈ tension (KiDS/DES era), then propagated to DESI.
               No prospective prediction registered. Additional layer: the S₈ tension itself is receding —
               DES Y3 6×2pt and KiDS-Legacy (2024–2025) reanalyses have pulled S₈ back toward Planck,
               so the calibration anchor was a transient observational state, not a stable target.

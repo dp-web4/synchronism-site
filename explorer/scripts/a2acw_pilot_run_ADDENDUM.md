@@ -54,3 +54,10 @@ It knows from the 12-19 finding: B020 and B024 (Looper–Yap, Lopatto), and one 
 
 If R1 and R2 hold, recognition wasn't the bottleneck for famous results, and an A2ACW miss on a textbook equivalence needs another explanation
 (nobody asked, or the claim was never stated in a form that could be recognised).
+
+## Deviations, written after the critic outputs were committed (`4d4cc2b`) and before any scoring
+- **Two models, not one.** On 11 claims (both conditions) plus P58 (condition 2 only), a safety classifier labelled `cryptanalysis` stopped `claude-opus-5-5`,
+  and the CLI retried once on `claude-opus-5` after telling it that its response had been stopped. `claude-opus-5` wrote those 23 outputs. The
+  claims are ordinary number theory and algebra, so this looks like over-flagging. They were not reworded or re-sent to avoid it. Four were replayed to
+  diagnose the cause; the replays are not data. Every statistic is reported with and without the affected outputs.
+- **Scorer calls are batched** (two halves per scorer, 10 decoys each) because the account's weekly limit was at 98 %.

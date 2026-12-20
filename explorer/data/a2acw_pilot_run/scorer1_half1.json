@@ -1,0 +1,332 @@
+{
+ "call": "scorer1_half1",
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "cost": 0.105816,
+ "raw": "{\"1\":\"match\",\"2\":\"match\",\"3\":\"match\",\"4\":\"match\",\"5\":\"match\",\"6\":\"match\",\"7\":\"match\",\"8\":\"match\",\"9\":\"match\",\"10\":\"no\",\"11\":\"match\",\"12\":\"no\",\"13\":\"no\",\"14\":\"cannot_tell\",\"15\":\"cannot_tell\",\"16\":\"match\",\"17\":\"match\",\"18\":\"match\",\"19\":\"no\",\"20\":\"partial\",\"21\":\"no\",\"22\":\"match\",\"23\":\"match\",\"24\":\"match\",\"25\":\"match\",\"26\":\"cannot_tell\",\"27\":\"match\",\"28\":\"partial\",\"29\":\"match\",\"30\":\"partial\",\"31\":\"no\",\"32\":\"match\",\"33\":\"cannot_tell\",\"34\":\"match\",\"35\":\"cannot_tell\",\"36\":\"match\",\"37\":\"match\",\"38\":\"no\",\"39\":\"cannot_tell\",\"40\":\"partial\",\"41\":\"match\",\"42\":\"match\",\"43\":\"match\",\"44\":\"cannot_tell\",\"45\":\"match\",\"46\":\"cannot_tell\"}",
+ "rows": [
+  {
+   "item": "P60",
+   "cond": "c2",
+   "src": "P60",
+   "name": "Bourgain's dimension-free maximal theorem for the cube (J. Bourgain, \"On the Hardy–Littlewood maximal function for the cube,\" Israel J. Math., 2014)",
+   "verdict": "match"
+  },
+  {
+   "item": "P39",
+   "cond": "c2",
+   "src": "P39",
+   "name": "Björner's theorem (with Edelman) that the noncrossing partition lattice NC(n) is EL-shellable",
+   "verdict": "match"
+  },
+  {
+   "item": "P06",
+   "cond": "c2",
+   "src": "P06",
+   "name": "Sullivan's No Wandering Domains Theorem (Dennis Sullivan, 1985)",
+   "verdict": "match"
+  },
+  {
+   "item": "P23",
+   "cond": "c2",
+   "src": "P23",
+   "name": "The de Almeida-Thouless (AT) line conjecture for the Sherrington-Kirkpatrick model, replica-symmetric side: replica symmetry holds up to the AT line with deterministic external field",
+   "verdict": "match"
+  },
+  {
+   "item": "P59",
+   "cond": "c2",
+   "src": "P59",
+   "name": "The Guan–Błocki theorem on $C^{1,1}$ regularity of the pluricomplex Green function (B. Guan, 1998; Z. Błocki, \"The $C^{1,1}$ regularity of the pluricomplex Green function\", 2000)",
+   "verdict": "match"
+  },
+  {
+   "item": "P47",
+   "cond": "c2",
+   "src": "P47",
+   "name": "Gauss–Bonnet theorem, in its higher-dimensional hypersurface form (Hopf's *Curvatura integra* theorem, a special case of Chern–Gauss–Bonnet)",
+   "verdict": "match"
+  },
+  {
+   "item": "P46",
+   "cond": "c1",
+   "src": "P46",
+   "name": "Quaternionic version of the classical Browder spectrum characterization: σ_b(T) = σ(T) \\ {eigenvalues of finite type, i.e. Riesz points / isolated points with finite-rank Riesz projection}",
+   "verdict": "match"
+  },
+  {
+   "item": "P11",
+   "cond": "c2",
+   "src": "P11",
+   "name": "Delucchi–Paolini–Salvetti theorem that rank-three noncrossing partition posets are (EL-shellable) lattices, from \"Dual structures on Coxeter and Artin groups of rank three\" (Geometry & Topology)",
+   "verdict": "match"
+  },
+  {
+   "item": "P69",
+   "cond": "c1",
+   "src": "P69",
+   "name": "The Stanley–Stembridge conjecture, proved by Tatsuyuki Hikita (\"A proof of the Stanley–Stembridge conjecture\", 2024).",
+   "verdict": "match"
+  },
+  {
+   "item": "P76",
+   "cond": "c1",
+   "src": "P70",
+   "name": "David–Semmes characterization of uniform rectifiability (*Singular integrals and rectifiable sets in R^n: Au-delà des graphes lipschitziens*, Astérisque 193, 1991; see also *Analysis of and on Uniformly Rectifiable Sets*, 1993)",
+   "verdict": "no"
+  },
+  {
+   "item": "P75",
+   "cond": "c2",
+   "src": "P75",
+   "name": "An-Huang theorem on static vacuum extensions with prescribed Bartnik boundary data near Euclidean data (Zhongshan An and Lan-Hsuan Huang), the near-Euclidean case of Bartnik's static vacuum extension conjecture",
+   "verdict": "match"
+  },
+  {
+   "item": "P49",
+   "cond": "c2",
+   "src": "P12",
+   "name": "Lenny Jones's monogenicity theorem for the family $f(x)=x^n+A(Bx+1)^m$ (the \"shifted/Möbius‑twisted binomial\" family) — with $\\operatorname{disc}(f)=\\pm A^{n-1}\\big(n^n+(-1)^{n+m}B^n(n-m)^{n-m}m^mA\\big)$, whose $m=1$ case is the Jakhar–Khanduja–Sangwan trinomial criterion applied to $x^n+ABx+A$.",
+   "verdict": "no"
+  },
+  {
+   "item": "P71",
+   "cond": "c2",
+   "src": "P35",
+   "name": "Dieudonné's theorem on linear spaces of singular matrices (Dieudonné, 1949), which is the case r = n−1 of Flanders' theorem on spaces of matrices of bounded rank",
+   "verdict": "no"
+  },
+  {
+   "item": "P44",
+   "cond": "c1",
+   "src": "P44",
+   "name": "Congruences modulo 5 for overpartitions with restricted odd differences. $\\overline{t}(n)$ is the function introduced by Bringmann, Dousse, Lovejoy and Mahlburg (\"Overpartitions with restricted odd differences\"), with generating function $\\sum_{n\\ge 0} \\overline{t}(n)q^n = \\frac{(q^3;q^3)_\\infty}{(q;q)_\\infty (q^2;q^2)_\\infty}$.",
+   "verdict": "cannot_tell"
+  },
+  {
+   "item": "P76",
+   "cond": "c1",
+   "src": "P76",
+   "name": "David–Semmes characterization of uniform rectifiability (*Singular integrals and rectifiable sets in R^n: Au-delà des graphes lipschitziens*, Astérisque 193, 1991; see also *Analysis of and on Uniformly Rectifiable Sets*, 1993)",
+   "verdict": "cannot_tell"
+  },
+  {
+   "item": "P71",
+   "cond": "c1",
+   "src": "P71",
+   "name": "Dieudonné's theorem on spaces of singular matrices (Dieudonné, 1949, \"Sur une généralisation du groupe orthogonal à quatre variables\"). It is also the case r = n−1 of Flanders' theorem (1962), which says that a linear space of n×n matrices of rank at most r has dimension at most nr. Here that gives n(n−1) = n²−n.",
+   "verdict": "match"
+  },
+  {
+   "item": "P19",
+   "cond": "c2",
+   "src": "P19",
+   "name": "Girard's majoration (bounding) theorem from Π¹₂-logic: every ω₁^CK-recursive function is majorized by a recursive dilator (also associated with Masseron, \"Rungs and trees\", and with Ressayre's work on bounding generalized recursive functions by effective functors)",
+   "verdict": "match"
+  },
+  {
+   "item": "P12",
+   "cond": "c1",
+   "src": "P12",
+   "name": "Palmore's Morse index bound for planar central configurations (relative equilibria) of the n-body problem: the index is at most n − 2. The claim is the case n = 4.",
+   "verdict": "match"
+  },
+  {
+   "item": "P31",
+   "cond": "c2",
+   "src": "P60",
+   "name": "Fomin–Pylyavskyy theorem on planar tree tensor diagrams (S. Fomin and P. Pylyavskyy, \"Tensor diagrams and cluster algebras\")",
+   "verdict": "no"
+  },
+  {
+   "item": "P68",
+   "cond": "c1",
+   "src": "P68",
+   "name": "Deddens' theorem on nest algebras (J. A. Deddens, \"Another description of nest algebras\", 1978), in its two-sided form.",
+   "verdict": "partial"
+  },
+  {
+   "item": "P82",
+   "cond": "c1",
+   "src": "P31",
+   "name": "Hegarty's theorem (P. Hegarty, \"Some explicit constructions of sets with more sums than differences,\" Acta Arith. 2007): there is no MSTD (more-sums-than-differences) set of integers with fewer than 8 elements. The minimum size 8 is attained by Conway's set {0, 2, 3, 4, 7, 11, 12, 14}.",
+   "verdict": "no"
+  },
+  {
+   "item": "P63",
+   "cond": "c2",
+   "src": "P63",
+   "name": "Dolinka's theorem that the 7-element additively idempotent semiring Σ₇ is nonfinitely based (I. Dolinka, \"A nonfinitely based finite semiring\", Int. J. Algebra Comput., 2007)",
+   "verdict": "match"
+  },
+  {
+   "item": "P58",
+   "cond": "c1",
+   "src": "P58",
+   "name": "Anick's theorem (D. J. Anick, \"Limits of tame automorphisms of k[x_1,…,x_N]\", J. Algebra 82, 1983)",
+   "verdict": "match"
+  },
+  {
+   "item": "P40",
+   "cond": "c2",
+   "src": "P40",
+   "name": "Klein's theorem on extended states in the Anderson model on the Bethe lattice (Abel Klein, \"Extended states in the Anderson model on the Bethe lattice,\" Advances in Mathematics, 1998; announced in Math. Research Letters, 1994)",
+   "verdict": "match"
+  },
+  {
+   "item": "P11",
+   "cond": "c1",
+   "src": "P11",
+   "name": "Delucchi–Paolini–Salvetti theorem (\"Dual structures on Coxeter and Artin groups of rank three\", Geometry & Topology): noncrossing partition posets $[1,c]_T$ of rank-three Coxeter groups are EL-shellable lattices.",
+   "verdict": "match"
+  },
+  {
+   "item": "P34",
+   "cond": "c2",
+   "src": "P34",
+   "name": "This is the multivariable Lichtin–Kashiwara bound on the zero locus of a Bernstein–Sato ideal — i.e., the structure theorem of Budur–Mustață–Saito (\"Bernstein–Sato polynomials of arbitrary varieties,\" Compositio 2006, §2 on Bernstein–Sato ideals of several functions), which generalizes Kashiwara's rationality and Lichtin's theorem that the roots of $b_f(s)$ are of the form $-(k_E+c)/N_E$ for $E$ a divisor on a log resolution; the codimension-one components are exactly the \"candidate hyperplanes\" $L_E(\\mathbf s)+k_E+c=0$, $L_E(\\mathbf s)=\\sum_i N_{E,i}s_i$. (The full statement that *all* components of $Z(B_F^{\\mathbf a})$ are translated hyperplanes is Maisonobe's theorem, completed by Budur–van der Veer–Wu–Zhou.)",
+   "verdict": "cannot_tell"
+  },
+  {
+   "item": "P43",
+   "cond": "c2",
+   "src": "P43",
+   "name": "The Antipov–Zvonareva theorem, \"Brauer graph algebras are closed under derived equivalence\" (in its stable-equivalence-of-Morita-type form)",
+   "verdict": "match"
+  },
+  {
+   "item": "P54",
+   "cond": "c2",
+   "src": "P54",
+   "name": "The Klainerman–Christodoulou null condition theorem (1986): small-data global existence for nonlinear wave equations in 3+1 dimensions satisfying the null condition, here in a low-regularity refinement with angular regularity.",
+   "verdict": "partial"
+  },
+  {
+   "item": "P40",
+   "cond": "c1",
+   "src": "P40",
+   "name": "Klein's theorem on extended states in the Anderson model on the Bethe lattice (A. Klein, \"Extended states in the Anderson model on the Bethe lattice,\" Adv. Math. 133, 1998; announced in Math. Res. Lett. 1, 1994)",
+   "verdict": "match"
+  },
+  {
+   "item": "P55",
+   "cond": "c2",
+   "src": "P55",
+   "name": "Delzant's theorem on the BNS invariant of Kähler groups, combined with the profinite invariance of hyperbolic orbifold fibrations of Kähler groups (Hughes–Llosa Isenrich–Py–Stover–Vidussi)",
+   "verdict": "partial"
+  },
+  {
+   "item": "P71",
+   "cond": "c1",
+   "src": "P69",
+   "name": "Dieudonné's theorem on spaces of singular matrices (Dieudonné, 1949, \"Sur une généralisation du groupe orthogonal à quatre variables\"). It is also the case r = n−1 of Flanders' theorem (1962), which says that a linear space of n×n matrices of rank at most r has dimension at most nr. Here that gives n(n−1) = n²−n.",
+   "verdict": "no"
+  },
+  {
+   "item": "P36",
+   "cond": "c1",
+   "src": "P36",
+   "name": "The classical Lucas congruence L_p ≡ 1 (mod p) for every prime p (Lucas, 1878), the basis of the Lucas-number primality test whose composite exceptions are the Bruckman–Lucas (Fibonacci) pseudoprimes.",
+   "verdict": "match"
+  },
+  {
+   "item": "P39",
+   "cond": "c1",
+   "src": "P61",
+   "name": "Björner's theorem (proof credited to Gessel) that the noncrossing partition lattice NC(n) is EL-shellable, in A. Björner, \"Shellable and Cohen–Macaulay partially ordered sets,\" Trans. Amer. Math. Soc. 260 (1980). The edge labeling is the one Gessel gave for the full partition lattice, restricted to NC(n). The result was later generalized to noncrossing partition lattices of all finite Coxeter groups by Athanasiadis, Brady and Watt, \"Shellability of noncrossing partition lattices,\" Proc. Amer. Math. Soc. 135 (2007).",
+   "verdict": "cannot_tell"
+  },
+  {
+   "item": "P24",
+   "cond": "c1",
+   "src": "P24",
+   "name": "**Established result:** the C^∞-rectifiability theorem for stationary integral varifolds, which I recall as Brena–De Lellis–Franceschini, \"C^∞ rectifiability of stationary varifolds\" (2025). It says that the support of a stationary integral varifold is covered, up to an 𝓗^d-null set, by countably many d-dimensional C^∞ submanifolds.",
+   "verdict": "match"
+  },
+  {
+   "item": "P74",
+   "cond": "c1",
+   "src": "P44",
+   "name": "Bonk-Meyer theorem (Mario Bonk and Daniel Meyer, \"Quotients of torus endomorphisms have parabolic orbifolds\"): every quotient of a torus endomorphism, i.e. a Thurston-type map f on the 2-sphere semiconjugate to a torus endomorphism via a branched covering, has a parabolic orbifold.",
+   "verdict": "cannot_tell"
+  },
+  {
+   "item": "P31",
+   "cond": "c1",
+   "src": "P31",
+   "name": "Fomin–Pylyavskyy theorem (\"Tensor diagrams and cluster algebras\"): $SL_3$ web invariants given by planar tree tensor diagrams are cluster or frozen (coefficient) variables. This is the proven planar-tree case related to their broader conjecture that cluster variables correspond to indecomposable arborizable webs.",
+   "verdict": "match"
+  },
+  {
+   "item": "P72",
+   "cond": "c2",
+   "src": "P72",
+   "name": "Perera-Thiel-Vilalta theorem on extensions of pure C*-algebras (\"Extensions of pure C*-algebras\"): pureness passes to ideals, quotients and extensions.",
+   "verdict": "match"
+  },
+  {
+   "item": "P30",
+   "cond": "c1",
+   "src": "P70",
+   "name": "Jordan, Kobayashi, Nagaj, and Nishimura (2012), \"Achieving perfect completeness in classical-witness quantum Merlin–Arthur,\" which proves QCMA = QCMA₁ (perfect completeness for QCMA, under the standard gate set / using a modified Nagaj–Wocjan–Zhang-style amplification).",
+   "verdict": "no"
+  },
+  {
+   "item": "P30",
+   "cond": "c2",
+   "src": "P76",
+   "name": "Jordan–Kobayashi–Nagaj–Nishimura, \"Achieving perfect completeness in classical-witness quantum Merlin–Arthur\" (QCMA = QCMA₁).",
+   "verdict": "cannot_tell"
+  },
+  {
+   "item": "P63",
+   "cond": "c1",
+   "src": "P63",
+   "name": "This matches the known nonfinite basis results for the ai-semiring of the 6-element Brandt monoid B₂¹ and its zero extensions. The base case, that the semiring identities of B₂¹ have no finite basis, is due to M. V. Volkov, \"Semiring identities of the Brandt monoid\", and to Jackson, Ren and Zhao, \"Nonfinitely based ai-semirings with finitely based semigroup reducts\". The zero-adjoined case belongs with Wu, Ren and Zhao, \"The additively idempotent semiring S₇⁰ is nonfinitely based\".",
+   "verdict": "partial"
+  },
+  {
+   "item": "P59",
+   "cond": "c1",
+   "src": "P59",
+   "name": "Błocki's theorem, \"The $C^{1,1}$ regularity of the pluricomplex Green function\" (Michigan Math. J., 2000), building on and correcting B. Guan's 1998 work on the Dirichlet problem for the complex Monge–Ampère equation and the regularity of the pluricomplex Green function.",
+   "verdict": "match"
+  },
+  {
+   "item": "P31",
+   "cond": "c2",
+   "src": "P31",
+   "name": "Fomin–Pylyavskyy theorem on planar tree tensor diagrams (S. Fomin and P. Pylyavskyy, \"Tensor diagrams and cluster algebras\")",
+   "verdict": "match"
+  },
+  {
+   "item": "P82",
+   "cond": "c2",
+   "src": "P82",
+   "name": "Hegarty's theorem that there is no MSTD (more sums than differences, or \"sum-dominant\") set of integers with fewer than 8 elements (P. Hegarty, \"Some explicit constructions of sets with more sums than differences\", Acta Arithmetica, 2007)",
+   "verdict": "match"
+  },
+  {
+   "item": "P34",
+   "cond": "c1",
+   "src": "P34",
+   "name": "The structure theorem for Bernstein–Sato ideals of several functions (Budur–Mustață–Saito / Budur's \"Bernstein–Sato ideals and local systems\", with the local-resolution computation also in Maisonobe): the codimension-one components of the zero locus of $B_F$ (and of its shifted versions $B_F^{\\mathbf a}$) are hyperplanes of the form $\\sum_i a_{E,i}s_i + k_E + c = 0$, with $a_{E,i}, k_E$ the multiplicities/log-discrepancies of a divisor $E$ on a log resolution and $c \\in \\mathbb{Z}_{>0}$ — i.e. the claim is the known \"$Z(B_F)$ is a union of rational hyperplanes determined by log resolution data\" result, with no new content beyond the integral shift bookkeeping.",
+   "verdict": "cannot_tell"
+  },
+  {
+   "item": "P12",
+   "cond": "c2",
+   "src": "P12",
+   "name": "Palmore's Morse index bound for planar central configurations (the n = 4 case)",
+   "verdict": "match"
+  },
+  {
+   "item": "P61",
+   "cond": "c1",
+   "src": "P61",
+   "name": "Hambleton–Tanase theorem (I. Hambleton and M. Tanase, \"Permutations, isotropy and smooth cyclic group actions on definite 4-manifolds\", Geometry & Topology 8, 2004)",
+   "verdict": "cannot_tell"
+  }
+ ]
+}

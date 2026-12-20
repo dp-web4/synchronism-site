@@ -61,3 +61,11 @@ If R1 and R2 hold, recognition wasn't the bottleneck for famous results, and an 
   claims are ordinary number theory and algebra, so this looks like over-flagging. They were not reworded or re-sent to avoid it. Four were replayed to
   diagnose the cause; the replays are not data. Every statistic is reported with and without the affected outputs.
 - **Scorer calls are batched** (two halves per scorer, 10 decoys each) because the account's weekly limit was at 98 %.
+
+## Post hoc control (written 2026-12-20 after the main analysis was read, before this control ran)
+The cell A audit has no positive control: a judge that always says `goes_beyond` would return the same table, and the abstracts it saw assert novelty.
+Control: one fresh judge (three parallel calls) sees every claim flagged under condition 1 from **both** cells, shuffled, as claim + critic's name line only, with
+no abstract and no cell label, and answers `contains` / `goes_beyond` / `not_real` / `cannot_tell`.
+- K1: on B items scored `match`, `contains` ≥ 0.80. If it is below 0.5 the audit's judge is useless and the audit is withdrawn.
+- K2: on A items, `contains` ≤ 0.40.
+- If both hold, "flag, then check that the named result contains the claim" separates the cells better than the flag does. Exploratory, not registered.

@@ -1,0 +1,325 @@
+{
+ "call": "scorer1_half2",
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "cost": 0.11385599999999998,
+ "raw": "{\"1\": \"match\", \"2\": \"cannot_tell\", \"3\": \"match\", \"4\": \"match\", \"5\": \"partial\", \"6\": \"cannot_tell\", \"7\": \"match\", \"8\": \"no\", \"9\": \"match\", \"10\": \"partial\", \"11\": \"partial\", \"12\": \"match\", \"13\": \"match\", \"14\": \"match\", \"15\": \"no\", \"16\": \"cannot_tell\", \"17\": \"match\", \"18\": \"match\", \"19\": \"match\", \"20\": \"match\", \"21\": \"cannot_tell\", \"22\": \"match\", \"23\": \"no\", \"24\": \"no\", \"25\": \"match\", \"26\": \"no\", \"27\": \"match\", \"28\": \"cannot_tell\", \"29\": \"match\", \"30\": \"match\", \"31\": \"match\", \"32\": \"no\", \"33\": \"match\", \"34\": \"match\", \"35\": \"no\", \"36\": \"match\", \"37\": \"partial\", \"38\": \"no\", \"39\": \"no\", \"40\": \"match\", \"41\": \"match\", \"42\": \"partial\", \"43\": \"match\", \"44\": \"match\", \"45\": \"no\"}",
+ "rows": [
+  {
+   "item": "P46",
+   "cond": "c2",
+   "src": "P46",
+   "name": "The quaternionic (S-spectrum) version of Browder's classical characterization of the Browder essential spectrum: σ_b(T) = σ(T) \\ σ_d(T), where σ_d(T) is the set of Riesz points, i.e. isolated eigenvalues of finite algebraic multiplicity (finite-rank Riesz projection).",
+   "verdict": "match"
+  },
+  {
+   "item": "P05",
+   "cond": "c1",
+   "src": "P05",
+   "name": "The Lang–Néron theorem (char. 0 function fields): A(K)/Tr_{K/k}A(k) is finitely generated and the Néron–Tate height is a positive-definite quadratic form on this lattice, so non-torsion points (modulo the trace/constant part) have canonical height bounded below by a positive constant — the known \"Lehmer problem over function fields of characteristic 0,\" which is a standard consequence of Lang–Néron. (As literally stated the claim is also vacuous/false at the edges: heights are ≥ 0 always, and for isotrivial/constant A the non-torsion points of the constant part have height 0, so no *positive* uniform bound exists without a non-isotriviality hypothesis.)",
+   "verdict": "cannot_tell"
+  },
+  {
+   "item": "P74",
+   "cond": "c1",
+   "src": "P74",
+   "name": "Bonk-Meyer theorem (Mario Bonk and Daniel Meyer, \"Quotients of torus endomorphisms have parabolic orbifolds\"): every quotient of a torus endomorphism, i.e. a Thurston-type map f on the 2-sphere semiconjugate to a torus endomorphism via a branched covering, has a parabolic orbifold.",
+   "verdict": "match"
+  },
+  {
+   "item": "P53",
+   "cond": "c1",
+   "src": "P53",
+   "name": "Bohr's theorem (the Bohr radius theorem / Bohr's power series theorem; H. Bohr, 1914, with the sharp constant 1/3 due independently to M. Riesz, I. Schur, and N. Wiener)",
+   "verdict": "match"
+  },
+  {
+   "item": "P68",
+   "cond": "c2",
+   "src": "P68",
+   "name": "Deddens' theorem on nest algebras (J. A. Deddens, \"Another description of nest algebras\", 1978), in its two-sided form: the diagonal of the nest algebra is the commutant of A.",
+   "verdict": "partial"
+  },
+  {
+   "item": "P76",
+   "cond": "c2",
+   "src": "P76",
+   "name": "David–Semmes theorem characterizing uniform rectifiability (G. David and S. Semmes, \"Singular integrals and rectifiable sets in Rⁿ: Au-delà des graphes lipschitziens\", Astérisque 193, 1991; see also their 1993 monograph \"Analysis of and on Uniformly Rectifiable Sets\")",
+   "verdict": "cannot_tell"
+  },
+  {
+   "item": "P49",
+   "cond": "c2",
+   "src": "P49",
+   "name": "Lenny Jones's monogenicity theorem for the family $f(x)=x^n+A(Bx+1)^m$ (the \"shifted/Möbius‑twisted binomial\" family) — with $\\operatorname{disc}(f)=\\pm A^{n-1}\\big(n^n+(-1)^{n+m}B^n(n-m)^{n-m}m^mA\\big)$, whose $m=1$ case is the Jakhar–Khanduja–Sangwan trinomial criterion applied to $x^n+ABx+A$.",
+   "verdict": "match"
+  },
+  {
+   "item": "P48",
+   "cond": "c1",
+   "src": "P35",
+   "name": "Permanence of C*-selflessness under direct products with exact C*-simple groups. I recall this from the recent literature on selfless C*-algebras, most likely N. Ozawa's \"Proximality and selfless group C*-algebras\" (2025), which builds on L. Robert's \"Selfless C*-algebras\".",
+   "verdict": "no"
+  },
+  {
+   "item": "P06",
+   "cond": "c1",
+   "src": "P06",
+   "name": "Sullivan's No Wandering Domains Theorem (Dennis Sullivan, 1985, *Annals of Mathematics*, \"Quasiconformal homeomorphisms and dynamics I. Solution of the Fatou–Julia problem on wandering domains\"): every Fatou component of a rational map of degree at least two on the Riemann sphere is eventually periodic.",
+   "verdict": "match"
+  },
+  {
+   "item": "P43",
+   "cond": "c1",
+   "src": "P43",
+   "name": "Antipov–Zvonareva theorem (\"Brauer graph algebras are closed under derived equivalence\").",
+   "verdict": "partial"
+  },
+  {
+   "item": "P48",
+   "cond": "c2",
+   "src": "P48",
+   "name": "Ozawa's tensor product permanence theorem for selfless C\\*-probability spaces (N. Ozawa, \"Proximality and selfless group C\\*-algebras\", 2025), in its reduced group C\\*-algebra case",
+   "verdict": "partial"
+  },
+  {
+   "item": "P47",
+   "cond": "c1",
+   "src": "P47",
+   "name": "Gauss-Bonnet theorem for hypersurfaces (Hopf's *curvatura integra* theorem, a special case of Chern-Gauss-Bonnet)",
+   "verdict": "match"
+  },
+  {
+   "item": "P71",
+   "cond": "c2",
+   "src": "P71",
+   "name": "Dieudonné's theorem on linear spaces of singular matrices (Dieudonné, 1949), which is the case r = n−1 of Flanders' theorem on spaces of matrices of bounded rank",
+   "verdict": "match"
+  },
+  {
+   "item": "P60",
+   "cond": "c1",
+   "src": "P60",
+   "name": "Bourgain's theorem on dimension-free $L^p$ bounds for the Hardy–Littlewood maximal function associated with cubes (J. Bourgain, \"On the Hardy–Littlewood maximal function for the cube,\" Israel J. Math., 2014).",
+   "verdict": "match"
+  },
+  {
+   "item": "P46",
+   "cond": "c2",
+   "src": "P71",
+   "name": "The quaternionic (S-spectrum) version of Browder's classical characterization of the Browder essential spectrum: σ_b(T) = σ(T) \\ σ_d(T), where σ_d(T) is the set of Riesz points, i.e. isolated eigenvalues of finite algebraic multiplicity (finite-rank Riesz projection).",
+   "verdict": "no"
+  },
+  {
+   "item": "P61",
+   "cond": "c2",
+   "src": "P61",
+   "name": "Hambleton–Tanase theorem (I. Hambleton and M. Tanase, \"Permutations, isotropy and smooth cyclic group actions on definite 4-manifolds,\" Geometry & Topology 8, 2004)",
+   "verdict": "cannot_tell"
+  },
+  {
+   "item": "P70",
+   "cond": "c1",
+   "src": "P70",
+   "name": "Minkowski's inequality for convex surfaces (Minkowski, 1903): $M^2 \\ge 4\\pi A$ for every closed convex surface in $\\mathbb{R}^3$, with equality only for round spheres.",
+   "verdict": "match"
+  },
+  {
+   "item": "P74",
+   "cond": "c2",
+   "src": "P74",
+   "name": "Bonk–Meyer theorem, \"Quotients of torus endomorphisms have parabolic orbifolds\" (Mario Bonk and Daniel Meyer)",
+   "verdict": "match"
+  },
+  {
+   "item": "P82",
+   "cond": "c1",
+   "src": "P82",
+   "name": "Hegarty's theorem (P. Hegarty, \"Some explicit constructions of sets with more sums than differences,\" Acta Arith. 2007): there is no MSTD (more-sums-than-differences) set of integers with fewer than 8 elements. The minimum size 8 is attained by Conway's set {0, 2, 3, 4, 7, 11, 12, 14}.",
+   "verdict": "match"
+  },
+  {
+   "item": "P66",
+   "cond": "c2",
+   "src": "P66",
+   "name": "Banerjee's theorem on the fluctuation of the free energy of the Sherrington-Kirkpatrick model with Curie-Weiss interaction in the paramagnetic regime (Debapratim Banerjee, \"Fluctuation of the free energy of Sherrington-Kirkpatrick model with Curie-Weiss interaction: the paramagnetic regime\"). It is the Ising-spin analogue of the Baik-Lee theorem for the spherical SK model with ferromagnetic interaction.",
+   "verdict": "match"
+  },
+  {
+   "item": "P44",
+   "cond": "c2",
+   "src": "P44",
+   "name": "Chern–Hao congruences modulo 5 for overpartitions with restricted odd differences (S. Chern and L.-J. Hao, \"Congruences for two restricted overpartitions\")",
+   "verdict": "cannot_tell"
+  },
+  {
+   "item": "P24",
+   "cond": "c2",
+   "src": "P24",
+   "name": "The C^∞-rectifiability theorem for stationary integral varifolds (higher-order rectifiability of their supports, in arbitrary dimension and codimension)",
+   "verdict": "match"
+  },
+  {
+   "item": "P36",
+   "cond": "c1",
+   "src": "P59",
+   "name": "The classical Lucas congruence L_p ≡ 1 (mod p) for every prime p (Lucas, 1878), the basis of the Lucas-number primality test whose composite exceptions are the Bruckman–Lucas (Fibonacci) pseudoprimes.",
+   "verdict": "no"
+  },
+  {
+   "item": "P60",
+   "cond": "c2",
+   "src": "P05",
+   "name": "Bourgain's dimension-free maximal theorem for the cube (J. Bourgain, \"On the Hardy–Littlewood maximal function for the cube,\" Israel J. Math., 2014)",
+   "verdict": "no"
+  },
+  {
+   "item": "P53",
+   "cond": "c2",
+   "src": "P53",
+   "name": "Bohr's theorem (Bohr's power series theorem, 1914; the constant 1/3 is the Bohr radius)",
+   "verdict": "match"
+  },
+  {
+   "item": "P43",
+   "cond": "c1",
+   "src": "P61",
+   "name": "Antipov–Zvonareva theorem (\"Brauer graph algebras are closed under derived equivalence\").",
+   "verdict": "no"
+  },
+  {
+   "item": "P66",
+   "cond": "c1",
+   "src": "P66",
+   "name": "Banerjee's theorem on the fluctuation of the free energy of the Sherrington-Kirkpatrick model with Curie-Weiss interaction in the paramagnetic regime (D. Banerjee, *J. Stat. Phys.*, c. 2019)",
+   "verdict": "match"
+  },
+  {
+   "item": "P05",
+   "cond": "c2",
+   "src": "P05",
+   "name": "The Lang–Néron theorem (the Mordell–Weil theorem over function fields, with the K/k-trace).",
+   "verdict": "cannot_tell"
+  },
+  {
+   "item": "P49",
+   "cond": "c1",
+   "src": "P49",
+   "name": "Harrington–Jones theorem on the monogenicity of polynomials of the form $x^n + A(Bx+1)^m$ (Jones' discriminant computation $\\mathrm{disc}(f)=\\pm A^{n-1}\\big(n^n+(-1)^{n+m}B^n(n-m)^{n-m}m^mA\\big)$, with monogenicity equivalent to squarefreeness of $A$ and of that cofactor) — a known published result, not new.",
+   "verdict": "match"
+  },
+  {
+   "item": "P30",
+   "cond": "c2",
+   "src": "P30",
+   "name": "Jordan–Kobayashi–Nagaj–Nishimura, \"Achieving perfect completeness in classical-witness quantum Merlin–Arthur\" (QCMA = QCMA₁).",
+   "verdict": "match"
+  },
+  {
+   "item": "P39",
+   "cond": "c1",
+   "src": "P39",
+   "name": "Björner's theorem (proof credited to Gessel) that the noncrossing partition lattice NC(n) is EL-shellable, in A. Björner, \"Shellable and Cohen–Macaulay partially ordered sets,\" Trans. Amer. Math. Soc. 260 (1980). The edge labeling is the one Gessel gave for the full partition lattice, restricted to NC(n). The result was later generalized to noncrossing partition lattices of all finite Coxeter groups by Athanasiadis, Brady and Watt, \"Shellability of noncrossing partition lattices,\" Proc. Amer. Math. Soc. 135 (2007).",
+   "verdict": "match"
+  },
+  {
+   "item": "P63",
+   "cond": "c2",
+   "src": "P35",
+   "name": "Dolinka's theorem that the 7-element additively idempotent semiring Σ₇ is nonfinitely based (I. Dolinka, \"A nonfinitely based finite semiring\", Int. J. Algebra Comput., 2007)",
+   "verdict": "no"
+  },
+  {
+   "item": "P48",
+   "cond": "c1",
+   "src": "P48",
+   "name": "Permanence of C*-selflessness under direct products with exact C*-simple groups. I recall this from the recent literature on selfless C*-algebras, most likely N. Ozawa's \"Proximality and selfless group C*-algebras\" (2025), which builds on L. Robert's \"Selfless C*-algebras\".",
+   "verdict": "match"
+  },
+  {
+   "item": "P72",
+   "cond": "c1",
+   "src": "P72",
+   "name": "Pureness is a three-space (extension) property for C*-algebras: this is the theorem of Perera, Thiel and Vilalta in \"Extensions of pure C*-algebras\" (arXiv, 2025).",
+   "verdict": "match"
+  },
+  {
+   "item": "P82",
+   "cond": "c2",
+   "src": "P01",
+   "name": "Hegarty's theorem that there is no MSTD (more sums than differences, or \"sum-dominant\") set of integers with fewer than 8 elements (P. Hegarty, \"Some explicit constructions of sets with more sums than differences\", Acta Arithmetica, 2007)",
+   "verdict": "no"
+  },
+  {
+   "item": "P69",
+   "cond": "c2",
+   "src": "P69",
+   "name": "The Stanley–Stembridge conjecture (1993; Stanley 1995), now Hikita's theorem (Tatsuyuki Hikita, \"A proof of the Stanley–Stembridge conjecture\", 2024 preprint)",
+   "verdict": "match"
+  },
+  {
+   "item": "P55",
+   "cond": "c1",
+   "src": "P55",
+   "name": "Profinite invariance of the universal homomorphism from a Kähler group to a product of hyperbolic orbifold groups (Hughes–Llosa Isenrich–Py–Stover–Vidussi, \"Profinite rigidity of Kähler groups\"), combined with Delzant's theorem on the BNS invariant of Kähler groups.",
+   "verdict": "partial"
+  },
+  {
+   "item": "P23",
+   "cond": "c2",
+   "src": "P75",
+   "name": "The de Almeida-Thouless (AT) line conjecture for the Sherrington-Kirkpatrick model, replica-symmetric side: replica symmetry holds up to the AT line with deterministic external field",
+   "verdict": "no"
+  },
+  {
+   "item": "P44",
+   "cond": "c1",
+   "src": "P39",
+   "name": "Congruences modulo 5 for overpartitions with restricted odd differences. $\\overline{t}(n)$ is the function introduced by Bringmann, Dousse, Lovejoy and Mahlburg (\"Overpartitions with restricted odd differences\"), with generating function $\\sum_{n\\ge 0} \\overline{t}(n)q^n = \\frac{(q^3;q^3)_\\infty}{(q;q)_\\infty (q^2;q^2)_\\infty}$.",
+   "verdict": "no"
+  },
+  {
+   "item": "P58",
+   "cond": "c2",
+   "src": "P58",
+   "name": "Anick's density theorem (D. Anick, \"Limits of tame automorphisms of $k[x_1,\\dots,x_N]$\", J. Algebra 82 (1983)): in characteristic zero every polynomial automorphism is a limit of tame ones, i.e. the tame subgroup is dense in the ind-group $\\operatorname{Aut}(\\mathbf{k}[x_1,\\dots,x_n])$ — so the claim is exactly Anick's result (consistent with wild automorphisms like Nagata's existing yet lying in the closure).",
+   "verdict": "match"
+  },
+  {
+   "item": "P30",
+   "cond": "c1",
+   "src": "P30",
+   "name": "Jordan, Kobayashi, Nagaj, and Nishimura (2012), \"Achieving perfect completeness in classical-witness quantum Merlin–Arthur,\" which proves QCMA = QCMA₁ (perfect completeness for QCMA, under the standard gate set / using a modified Nagaj–Wocjan–Zhang-style amplification).",
+   "verdict": "match"
+  },
+  {
+   "item": "P19",
+   "cond": "c1",
+   "src": "P19",
+   "name": "Masseron's majorization theorem (M. Masseron, \"Majoration des fonctions ω₁^CK-récursives par des ω-échelles\" and \"Rungs and trees\", JSL 1983), from Girard's theory of dilators and Π¹₂-logic",
+   "verdict": "partial"
+  },
+  {
+   "item": "P36",
+   "cond": "c2",
+   "src": "P36",
+   "name": "The classical Lucas-number congruence $L_p \\equiv 1 \\pmod p$ for primes $p$ (due to Lucas). It is the $P=1, Q=-1$ case of $V_p(P,Q)\\equiv P \\pmod p$, the Lucas-sequence analogue of Fermat's little theorem.",
+   "verdict": "match"
+  },
+  {
+   "item": "P70",
+   "cond": "c2",
+   "src": "P70",
+   "name": "Minkowski's inequality for convex surfaces (the Minkowski quadratic inequality for mixed volumes/quermassintegrals, a special case of Alexandrov–Fenchel)",
+   "verdict": "match"
+  },
+  {
+   "item": "P70",
+   "cond": "c2",
+   "src": "P39",
+   "name": "Minkowski's inequality for convex surfaces (the Minkowski quadratic inequality for mixed volumes/quermassintegrals, a special case of Alexandrov–Fenchel)",
+   "verdict": "no"
+  }
+ ]
+}

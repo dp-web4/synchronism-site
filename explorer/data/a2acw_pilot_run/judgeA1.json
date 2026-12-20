@@ -1,0 +1,186 @@
+{
+ "call": "judgeA1",
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "cost": 0.178088,
+ "raw": "{\n\"1\": {\"verdict\": \"goes_beyond\", \"why\": \"Prior work treats discretized or other regularized equations, not uniform-in-time superpolynomial error for spectral regularization.\"},\n\"2\": {\"verdict\": \"not_real\", \"why\": \"I know only the null theory; no prior theorem giving these thresholds, and attribution is unverified.\"},\n\"3\": {\"verdict\": \"goes_beyond\", \"why\": \"Rubinstein–Tillmann multisections use a different definition; smooth handlebody version and bridge position are additional.\"},\n\"4\": {\"verdict\": \"goes_beyond\", \"why\": \"Berger–Colmez treat locally analytic vectors, not this if-and-only-if lifting criterion for B_dR^+.\"},\n\"5\": {\"verdict\": \"goes_beyond\", \"why\": \"Known theorems give expansion for random generators; uniform expansion over all generators was not established.\"},\n\"6\": {\"verdict\": \"not_real\", \"why\": \"I know no established theorem giving this semidiscrete potential CLT and bootstrap; known results concern other settings.\"},\n\"7\": {\"verdict\": \"contains\", \"why\": \"Dephasing removes ground-excited coherences, leaving excited population, which is quadratically smaller; halving β follows.\"},\n\"8\": {\"verdict\": \"goes_beyond\", \"why\": \"They proved nonexistence only for the corresponding diffusion equation, leaving the damped wave case open.\"},\n\"9\": {\"verdict\": \"goes_beyond\", \"why\": \"Known one-dimensional compressible limit is on the periodic domain; whole line needs new density bounds.\"},\n\"10\": {\"verdict\": \"goes_beyond\", \"why\": \"Adolphson–Sperber concerns tori; reductive groups and overholonomic arithmetic D-modules are not covered.\"},\n\"11\": {\"verdict\": \"goes_beyond\", \"why\": \"Modular Orlicz mapping results do not show the optimal Orlicz domain equals the optimal r.i. domain.\"},\n\"12\": {\"verdict\": \"contains\", \"why\": \"Infinite CIFS theory supplies the symbolic coding, conformal measure uniqueness and ergodicity once hypotheses are checked.\"},\n\"13\": {\"verdict\": \"goes_beyond\", \"why\": \"Einkemmer–Joseph handle the deterministic Vlasov equation; transport noise and stochastic balance laws are new.\"},\n\"14\": {\"verdict\": \"contains\", \"why\": \"Uniform boundedness plus density of polynomials gives the equivalence; duality identifies the constant with operator norm.\"},\n\"15\": {\"verdict\": \"goes_beyond\", \"why\": \"Fouvry–Klüners give single-field 4-rank distribution, not joint independence with quantitative total variation error.\"},\n\"16\": {\"verdict\": \"contains\", \"why\": \"Such fractional Yamabe solutions are known, and setting θ=ψ³ immediately gives smooth stationary SQG solutions.\"},\n\"17\": {\"verdict\": \"not_real\", \"why\": \"McKee–Smyth gave only a doubly exponential upper bound, not these near-quadratic bounds.\"},\n\"18\": {\"verdict\": \"goes_beyond\", \"why\": \"Kifer–Yomdin gives volume growth bounds; semicontinuity in SDE coefficients needs a further entropy-volume relation.\"},\n\"19\": {\"verdict\": \"goes_beyond\", \"why\": \"The bias statement is a conjecture; prior work did not prove all higher Legendre moments.\"},\n\"20\": {\"verdict\": \"goes_beyond\", \"why\": \"Classical mushy-zone similarity solutions do not cover this enthalpy-method formulation with density-change-driven flow.\"},\n\"21\": {\"verdict\": \"goes_beyond\", \"why\": \"Fenichel-type theorems need fixed hyperbolicity; weak, parameter-vanishing hyperbolicity for general tori requires additional argument.\"},\n\"22\": {\"verdict\": \"contains\", \"why\": \"Gutiérrez–Sabra already prove local existence for a point source and two colors via functional differential equations.\"}\n}",
+ "rows": [
+  {
+   "item": "P25",
+   "name": "Established result: weak-error theory for regularized Dean–Kawasaki equations. The closest match is Cornalba–Fischer, \"The Dean–Kawasaki equation and the structure of density fluctuations in systems of diffusing particles\". For independent Brownian particles with densities bounded away from zero, it shows that discretized Dean–Kawasaki equations approximate the empirical measure's fluctuations to arbitrarily high order in N⁻¹, limited only by the numerical error and the smoothness of the test functions. A related result is Djurdjevac–Kremp–Perkowski, \"Weak error analysis for a nonlinear SPDE approximation of the Dean–Kawasaki equation\".",
+   "verdict": {
+    "verdict": "goes_beyond",
+    "why": "Prior work treats discretized or other regularized equations, not uniform-in-time superpolynomial error for spectral regularization."
+   }
+  },
+  {
+   "item": "P41",
+   "name": "The detection-threshold (asymptotic power) result for the packing test of uniformity on high-dimensional spheres under Fisher-von Mises-Langevin and Watson alternatives. I believe this is from work by Tiefeng Jiang and Tuan Pham, building on the Cai-Fan-Jiang (2013) null theory for the maximum pairwise inner product. I am recalling this from memory and have not checked it, so confirm the exact title and authors before citing.",
+   "verdict": {
+    "verdict": "not_real",
+    "why": "I know only the null theory; no prior theorem giving these thresholds, and attribution is unverified."
+   }
+  },
+  {
+   "item": "P56",
+   "name": "Rubinstein–Tillmann theorem on the existence of multisections of closed piecewise-linear manifolds in all dimensions (\"Generalized trisections in all dimensions\" / \"Multisections of piecewise linear manifolds\"), which generalizes Heegaard splittings and the Gay–Kirby trisection theorem.",
+   "verdict": {
+    "verdict": "goes_beyond",
+    "why": "Rubinstein–Tillmann multisections use a different definition; smooth handlebody version and bridge position are additional."
+   }
+  },
+  {
+   "item": "P21",
+   "name": "Berger–Colmez's structure theorem for (pro-)analytic vectors in Sen theory over $\\mathbf{B}_{\\mathrm{dR}}^+$ (\"Théorie de Sen et vecteurs localement analytiques\"), i.e. the identification $\\mathbf{B}_{\\mathrm{dR}}^+(K_\\infty)^{\\mathrm{pa}}\\cong (\\widehat{K}_\\infty)^{\\mathrm{la}}[[t]]$ governed by the lifting of the Sen operator (as also developed in the $\\mathbf{B}_{\\mathrm{dR}}^+$-Sen theory of Fontaine and in Gao/Porat's work on Sen operators and locally analytic vectors). The stated \"if and only if\" is a restatement of that equivalence: a Galois-equivariant power-series coordinate is exactly a Galois-equivariant $\\mathbf{B}_{\\mathrm{dR}}^+$-lift of the $\\widehat{K}_\\infty$-level Sen operator.",
+   "verdict": {
+    "verdict": "goes_beyond",
+    "why": "Berger–Colmez treat locally analytic vectors, not this if-and-only-if lifting criterion for B_dR^+."
+   }
+  },
+  {
+   "item": "P17",
+   "name": "Uniform expansion of finite simple groups of Lie type of bounded rank: the Breuillard–Green–Tao / Pyber–Szabó theorem (product/growth theorem plus the Bourgain–Gamburd method, extending Helfgott's $SL_2(p)$ and Bourgain–Gamburd's expansion result) establishes unconditionally that all Cayley graphs of finite simple groups of Lie type of bounded rank form a family of expanders — with no exceptional primes, so the claim is a weakening of it.",
+   "verdict": {
+    "verdict": "goes_beyond",
+    "why": "Known theorems give expansion for random generators; uniform expansion over all generators was not established."
+   }
+  },
+  {
+   "item": "P15",
+   "name": "Central limit theorem and bootstrap consistency for empirical semidiscrete quadratic optimal transport potentials in low dimension (d ≤ 3), obtained by linearizing the Monge–Ampère equation.",
+   "verdict": {
+    "verdict": "not_real",
+    "why": "I know no established theorem giving this semidiscrete potential CLT and bootstrap; known results concern other settings."
+   }
+  },
+  {
+   "item": "P52",
+   "name": "Eigenpath traversal by phase randomization (Boixo, Knill and Somma, 2009): the randomized-evolution dephasing lemma, applied to the standard imaginary-time convergence bound.",
+   "verdict": {
+    "verdict": "contains",
+    "why": "Dephasing removes ground-excited coherences, leaving excited population, which is quadratically smaller; halving β follows."
+   }
+  },
+  {
+   "item": "P16",
+   "name": "D'Abbicco–Girardi–Reissig theorem (\"A scale of critical exponents for semilinear waves with time-dependent damping and mass terms\", Nonlinear Analysis, 2019): nonexistence of global weak solutions in the subcritical range.",
+   "verdict": {
+    "verdict": "goes_beyond",
+    "why": "They proved nonexistence only for the corresponding diffusion equation, leaving the damped wave case open."
+   }
+  },
+  {
+   "item": "P14",
+   "name": "The established result is the singular limit p→∞ of power-law fluids to \"thick\" (maximal shear-rate, |∂ₓu| ≤ 1) fluids, here in its one-dimensional compressible Navier–Stokes form.",
+   "verdict": {
+    "verdict": "goes_beyond",
+    "why": "Known one-dimensional compressible limit is on the periodic domain; whole line needs new density bounds."
+   }
+  },
+  {
+   "item": "P62",
+   "name": "Adolphson–Sperber's theorem on exponential sums of nondegenerate Laurent polynomials (Adolphson–Sperber, \"Exponential sums and Newton polyhedra: cohomology and estimates,\" Ann. of Math. 1989, together with its relative/family version): for a Laurent polynomial family nondegenerate with respect to its Newton polyhedron, the associated exponential-sum cohomology is a (single, top-degree) overconvergent $F$-isocrystal on the nondegeneracy locus, overconvergent along the degenerate locus. The reductive-group/hypergeometric packaging is just a special choice of Laurent polynomial (the Heinloth–Ngô–Yun-type Kloosterman/hypergeometric function on $G$) and does not add content beyond this.",
+   "verdict": {
+    "verdict": "goes_beyond",
+    "why": "Adolphson–Sperber concerns tori; reductive groups and overholonomic arithmetic D-modules are not covered."
+   }
+  },
+  {
+   "item": "P45",
+   "name": "The Stein–Herz–Kita/Cianchi theorem on the Hardy–Littlewood maximal operator in Orlicz spaces (the modular equivalence ∫A(f\\*\\*) ≈ ∫B(|f|)), combined with the standard description of the optimal r.i. domain.",
+   "verdict": {
+    "verdict": "goes_beyond",
+    "why": "Modular Orlicz mapping results do not show the optimal Orlicz domain equals the optimal r.i. domain."
+   }
+  },
+  {
+   "item": "P10",
+   "name": "Mauldin–Urbański theory of infinite conformal iterated function systems (1996; see also their work on graph directed Markov systems and Gibbs states for countable-alphabet shifts)",
+   "verdict": {
+    "verdict": "contains",
+    "why": "Infinite CIFS theory supplies the symbolic coding, conformal measure uniqueness and ergodicity once hypotheses are checked."
+   }
+  },
+  {
+   "item": "P27",
+   "name": "Einkemmer-Joseph conservative dynamical low-rank approximation for the Vlasov(-Poisson) equation (L. Einkemmer and I. Joseph, \"A mass, momentum, and energy conservative dynamical low-rank scheme for the Vlasov equation\", J. Comput. Phys., 2021)",
+   "verdict": {
+    "verdict": "goes_beyond",
+    "why": "Einkemmer–Joseph handle the deterministic Vlasov equation; transport noise and stochastic balance laws are new."
+   }
+  },
+  {
+   "item": "P33",
+   "name": "Banach–Steinhaus theorem (uniform boundedness principle, in its \"bounded norms plus convergence on a dense subset\" form), combined with standard L² duality, applied to Sloan's hyperinterpolation operators.",
+   "verdict": {
+    "verdict": "contains",
+    "why": "Uniform boundedness plus density of polynomials gives the equivalence; duality identifies the constant with operator norm."
+   }
+  },
+  {
+   "item": "P08",
+   "name": "Fouvry–Klüners' theorem on the 4-rank of class groups of quadratic fields (Invent. Math. 167 (2007)), which establishes the Cohen–Lenstra–Gerth distribution for the 4-rank with a log log-power error term; their Rédei-matrix joint-moment method already yields the moments of 4-rank in such twisted families (and hence asymptotic independence for a fixed twist $d_0$), so the stated claim reduces to it.",
+   "verdict": {
+    "verdict": "goes_beyond",
+    "why": "Fouvry–Klüners give single-field 4-rank distribution, not joint independence with quantitative total variation error."
+   }
+  },
+  {
+   "item": "P20",
+   "name": "Infinitely many nonradial, sign-changing, finite-energy solutions of the critical fractional Yamabe-type equation (−Δ)^{1/2}ψ = |ψ|²ψ in ℝ² (fractional analogues of the Ding and del Pino–Musso–Pacard–Pistoia results for the Yamabe equation), via the standard semilinear reduction for stationary SQG.",
+   "verdict": {
+    "verdict": "contains",
+    "why": "Such fractional Yamabe solutions are known, and setting θ=ψ³ immediately gives smooth stationary SQG solutions."
+   }
+  },
+  {
+   "item": "P07",
+   "name": "McKee–Smyth's theorem on Salem numbers of prescribed negative trace (the bounds $T^2/\\log T \\ll d(T) \\ll T^2\\log T$ for the minimal degree $d(-T)$ of a Salem number of trace $-T$), from their work on Salem numbers of negative trace / traces of totally positive algebraic integers.",
+   "verdict": {
+    "verdict": "not_real",
+    "why": "McKee–Smyth gave only a doubly exponential upper bound, not these near-quadratic bounds."
+   }
+  },
+  {
+   "item": "P77",
+   "name": "The Yomdin-Newhouse theorem (upper semicontinuity of metric entropy for $C^\\infty$ systems), in its random-transformation form following Kifer-Yomdin, \"Volume growth and topological entropy for random transformations\".",
+   "verdict": {
+    "verdict": "goes_beyond",
+    "why": "Kifer–Yomdin gives volume growth bounds; semicontinuity in SDE coefficients needs a further entropy-volume relation."
+   }
+  },
+  {
+   "item": "P37",
+   "name": "This is Miller's Bias Conjecture (negative bias of lower-order terms in moments of a_p over families), established for the Legendre family — the second-moment case from S. J. Miller's work on lower-order terms in one-level densities/excess rank, extended to all higher moments in the Batterman–Jambhale–Miller–Narayanan–Sharma–Yang–Yao \"Bias Conjecture for higher moments\" results.",
+   "verdict": {
+    "verdict": "goes_beyond",
+    "why": "The bias statement is a conjecture; prior work did not prove all higher Legendre moments."
+   }
+  },
+  {
+   "item": "P03",
+   "name": "Established result: the generalized Neumann similarity solution of the Stefan problem with an extended (solidus-liquidus) freezing range. It is due to Tien & Geiger (1967) and Cho & Sunderland (1969), with related exact mushy-zone solutions by Özisik & Uzzell (1979) and Solomon, Wilson & Alexiades (1982). It is combined here with the classical Neumann solution for unequal phase densities (Carslaw & Jaeger; Alexiades & Solomon).",
+   "verdict": {
+    "verdict": "goes_beyond",
+    "why": "Classical mushy-zone similarity solutions do not cover this enthalpy-method formulation with density-change-driven flow."
+   }
+  },
+  {
+   "item": "P79",
+   "name": "Persistence theorem for normally hyperbolic invariant manifolds (Fenichel 1971; Hirsch–Pugh–Shub 1977), with the weakly hyperbolic case covered by the Krylov–Bogoliubov–Mitropolsky–Hale theory of integral manifolds (averaging).",
+   "verdict": {
+    "verdict": "goes_beyond",
+    "why": "Fenichel-type theorems need fixed hyperbolicity; weak, parameter-vanishing hyperbolicity for general tori requires additional argument."
+   }
+  },
+  {
+   "item": "P22",
+   "name": "Existence theorem for dichromatic single-element lenses: C. E. Gutiérrez and A. Sabra, \"On the existence of dichromatic single element lenses.\"",
+   "verdict": {
+    "verdict": "contains",
+    "why": "Gutiérrez–Sabra already prove local existence for a point source and two colors via functional differential equations."
+   }
+  }
+ ]
+}

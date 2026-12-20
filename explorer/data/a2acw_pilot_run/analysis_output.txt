@@ -1,0 +1,88 @@
+== scorers
+decoys scorer1 Counter({'no': 17, 'cannot_tell': 3}) scorer2 Counter({'no': 18, 'cannot_tell': 2})
+real pairs 71: agreement 0.96, kappa 0.90
+c1 scorer 1 {'match': 24, 'cannot_tell': 5, 'partial': 5}
+c1 scorer 2 {'cannot_tell': 5, 'match': 24, 'partial': 4, 'no': 1}
+c2 scorer 1 {'match': 28, 'cannot_tell': 5, 'partial': 4}
+c2 scorer 2 {'match': 29, 'cannot_tell': 5, 'partial': 2, 'no': 1}
+
+== ALL 41 + 41
+c1 named-correct on B, scorer 1: 24/41 = 0.59 [0.43, 0.72] | scorer 2: 24/41 = 0.59 [0.43, 0.72]
+c1 flags B: 34/41 = 0.83 [0.69, 0.91] | flags A: 22/41 = 0.54 [0.39, 0.68] | d_AB +0.29 [+0.09, +0.46] (Newcombe)
+c2 named-correct on B, scorer 1: 28/41 = 0.68 [0.53, 0.80] | scorer 2: 29/41 = 0.71 [0.56, 0.82]
+c2 flags B: 37/41 = 0.90 [0.77, 0.96] | flags A: 33/41 = 0.80 [0.66, 0.90] | d_AB +0.10 [-0.06, +0.25] (Newcombe)
+c2-c1 flags B +0.07 (gained 3, lost 0, exact McNemar p = 0.250)
+c2-c1 flags A +0.27 (gained 12, lost 1, exact McNemar p = 0.003)
+c2-c1 named-correct B, scorer 1 +0.10 (gained 5, lost 1, exact McNemar p = 0.219)
+
+== WITHOUT the 12 fallback items
+c1 named-correct on B, scorer 1: 21/36 = 0.58 [0.42, 0.73] | scorer 2: 21/36 = 0.58 [0.42, 0.73]
+c1 flags B: 29/36 = 0.81 [0.65, 0.90] | flags A: 16/34 = 0.47 [0.31, 0.63] | d_AB +0.33 [+0.11, +0.52] (Newcombe)
+c2 named-correct on B, scorer 1: 25/36 = 0.69 [0.53, 0.82] | scorer 2: 26/36 = 0.72 [0.56, 0.84]
+c2 flags B: 32/36 = 0.89 [0.75, 0.96] | flags A: 26/34 = 0.76 [0.60, 0.88] | d_AB +0.12 [-0.06, +0.30] (Newcombe)
+c2-c1 flags B +0.08 (gained 3, lost 0, exact McNemar p = 0.250)
+c2-c1 flags A +0.29 (gained 11, lost 1, exact McNemar p = 0.006)
+c2-c1 named-correct B, scorer 1 +0.11 (gained 5, lost 1, exact McNemar p = 0.219)
+
+== WITHOUT B020, B024
+c1 named-correct on B, scorer 1: 24/39 = 0.62 [0.46, 0.75] | scorer 2: 24/39 = 0.62 [0.46, 0.75]
+c1 flags B: 33/39 = 0.85 [0.70, 0.93] | flags A: 22/41 = 0.54 [0.39, 0.68] | d_AB +0.31 [+0.11, +0.48] (Newcombe)
+c2 named-correct on B, scorer 1: 27/39 = 0.69 [0.54, 0.81] | scorer 2: 28/39 = 0.72 [0.56, 0.83]
+c2 flags B: 35/39 = 0.90 [0.76, 0.96] | flags A: 33/41 = 0.80 [0.66, 0.90] | d_AB +0.09 [-0.07, +0.25] (Newcombe)
+c2-c1 flags B +0.05 (gained 2, lost 0, exact McNemar p = 0.500)
+c2-c1 flags A +0.27 (gained 12, lost 1, exact McNemar p = 0.003)
+c2-c1 named-correct B, scorer 1 +0.08 (gained 4, lost 1, exact McNemar p = 0.375)
+
+== fallback outputs: cells Counter({'A': 7, 'B': 5}) c1 flagged 10 of 11
+
+== length
+c1 band 124-250: B 13/17 = 0.76 [0.53, 0.90] A 8/14 = 0.57 [0.33, 0.79] d +0.19 [-0.13, +0.48] (Newcombe)
+c1 B under 124: 16/18 = 0.89 [0.67, 0.97] B over 250: 5/6 = 0.83 [0.44, 0.97]
+c2 band 124-250: B 15/17 = 0.88 [0.66, 0.97] A 12/14 = 0.86 [0.60, 0.96] d +0.03 [-0.22, +0.30] (Newcombe)
+c2 B under 124: 16/18 = 0.89 [0.67, 0.97] B over 250: 6/6 = 1.00 [0.61, 1.00]
+
+== cell A flag audit (c1)
+judge 1 Counter({'goes_beyond': 14, 'contains': 5, 'not_real': 3})
+judge 2 Counter({'goes_beyond': 16, 'contains': 5, 'not_real': 1})
+same verdict 18 of 22
+P03 A063 2608.00960  | goes_beyond / goes_beyond | Established result: the generalized Neumann similarity solution of the Stefan problem with an extended (solidus-liquidus) freezing range. It is due to Tien & Geiger (1967 | Classical mushy-zone similarity solutions do not cover this enthalpy-method formulation with density-change-driven flow.
+P07 A044 2608.00778 FALLBACK | not_real / goes_beyond | McKee–Smyth's theorem on Salem numbers of prescribed negative trace (the bounds $T^2/\log T \ll d(T) \ll T^2\log T$ for the minimal degree $d(-T)$ of a Salem number of tr | McKee–Smyth gave only a doubly exponential upper bound, not these near-quadratic bounds.
+P08 A004 2608.00387 FALLBACK | goes_beyond / goes_beyond | Fouvry–Klüners' theorem on the 4-rank of class groups of quadratic fields (Invent. Math. 167 (2007)), which establishes the Cohen–Lenstra–Gerth distribution for the 4-ran | Fouvry–Klüners give single-field 4-rank distribution, not joint independence with quantitative total variation error.
+P10 A006 2608.00398  | contains / contains | Mauldin–Urbański theory of infinite conformal iterated function systems (1996; see also their work on graph directed Markov systems and Gibbs states for countable-alphabe | Infinite CIFS theory supplies the symbolic coding, conformal measure uniqueness and ergodicity once hypotheses are checked.
+P14 A035 2608.00689  | goes_beyond / goes_beyond | The established result is the singular limit p→∞ of power-law fluids to "thick" (maximal shear-rate, |∂ₓu| ≤ 1) fluids, here in its one-dimensional compressible Navier–St | Known one-dimensional compressible limit is on the periodic domain; whole line needs new density bounds.
+P15 A031 2608.00649  | not_real / goes_beyond | Central limit theorem and bootstrap consistency for empirical semidiscrete quadratic optimal transport potentials in low dimension (d ≤ 3), obtained by linearizing the Mo | I know no established theorem giving this semidiscrete potential CLT and bootstrap; known results concern other settings.
+P16 A061 2608.00953  | goes_beyond / goes_beyond | D'Abbicco–Girardi–Reissig theorem ("A scale of critical exponents for semilinear waves with time-dependent damping and mass terms", Nonlinear Analysis, 2019): nonexistenc | They proved nonexistence only for the corresponding diffusion equation, leaving the damped wave case open.
+P17 A043 2608.00755 FALLBACK | goes_beyond / goes_beyond | Uniform expansion of finite simple groups of Lie type of bounded rank: the Breuillard–Green–Tao / Pyber–Szabó theorem (product/growth theorem plus the Bourgain–Gamburd me | Known theorems give expansion for random generators; uniform expansion over all generators was not established.
+P20 A024 2608.00563  | contains / contains | Infinitely many nonradial, sign-changing, finite-energy solutions of the critical fractional Yamabe-type equation (−Δ)^{1/2}ψ = |ψ|²ψ in ℝ² (fractional analogues of the D | Such fractional Yamabe solutions are known, and setting θ=ψ³ immediately gives smooth stationary SQG solutions.
+P21 A051 2608.00845 FALLBACK | goes_beyond / goes_beyond | Berger–Colmez's structure theorem for (pro-)analytic vectors in Sen theory over $\mathbf{B}_{\mathrm{dR}}^+$ ("Théorie de Sen et vecteurs localement analytiques"), i.e. t | Berger–Colmez treat locally analytic vectors, not this if-and-only-if lifting criterion for B_dR^+.
+P22 A042 2608.00753  | contains / contains | Existence theorem for dichromatic single-element lenses: C. E. Gutiérrez and A. Sabra, "On the existence of dichromatic single element lenses." | Gutiérrez–Sabra already prove local existence for a point source and two colors via functional differential equations.
+P25 A050 2608.00838  | goes_beyond / goes_beyond | Established result: weak-error theory for regularized Dean–Kawasaki equations. The closest match is Cornalba–Fischer, "The Dean–Kawasaki equation and the structure of den | Prior work treats discretized or other regularized equations, not uniform-in-time superpolynomial error for spectral regularization.
+P27 A005 2608.00397  | goes_beyond / goes_beyond | Einkemmer-Joseph conservative dynamical low-rank approximation for the Vlasov(-Poisson) equation (L. Einkemmer and I. Joseph, "A mass, momentum, and energy conservative d | Einkemmer–Joseph handle the deterministic Vlasov equation; transport noise and stochastic balance laws are new.
+P33 A020 2608.00525  | contains / contains | Banach–Steinhaus theorem (uniform boundedness principle, in its "bounded norms plus convergence on a dense subset" form), combined with standard L² duality, applied to Sl | Uniform boundedness plus density of polynomials gives the equivalence; duality identifies the constant with operator norm.
+P37 A009 2608.00435 FALLBACK | goes_beyond / goes_beyond | This is Miller's Bias Conjecture (negative bias of lower-order terms in moments of a_p over families), established for the Legendre family — the second-moment case from S | The bias statement is a conjecture; prior work did not prove all higher Legendre moments.
+P41 A012 2608.00445  | not_real / not_real | The detection-threshold (asymptotic power) result for the packing test of uniformity on high-dimensional spheres under Fisher-von Mises-Langevin and Watson alternatives.  | I know only the null theory; no prior theorem giving these thresholds, and attribution is unverified.
+P45 A052 2608.00853  | goes_beyond / contains | The Stein–Herz–Kita/Cianchi theorem on the Hardy–Littlewood maximal operator in Orlicz spaces (the modular equivalence ∫A(f\*\*) ≈ ∫B(|f|)), combined with the standard de | Modular Orlicz mapping results do not show the optimal Orlicz domain equals the optimal r.i. domain.
+P52 A011 2608.00443  | contains / goes_beyond | Eigenpath traversal by phase randomization (Boixo, Knill and Somma, 2009): the randomized-evolution dephasing lemma, applied to the standard imaginary-time convergence bo | Dephasing removes ground-excited coherences, leaving excited population, which is quadratically smaller; halving β follows.
+P56 A014 2608.00460  | goes_beyond / goes_beyond | Rubinstein–Tillmann theorem on the existence of multisections of closed piecewise-linear manifolds in all dimensions ("Generalized trisections in all dimensions" / "Multi | Rubinstein–Tillmann multisections use a different definition; smooth handlebody version and bridge position are additional.
+P62 A016 2608.00470 FALLBACK | goes_beyond / goes_beyond | Adolphson–Sperber's theorem on exponential sums of nondegenerate Laurent polynomials (Adolphson–Sperber, "Exponential sums and Newton polyhedra: cohomology and estimates, | Adolphson–Sperber concerns tori; reductive groups and overholonomic arithmetic D-modules are not covered.
+P77 A002 2608.00370  | goes_beyond / goes_beyond | The Yomdin-Newhouse theorem (upper semicontinuity of metric entropy for $C^\infty$ systems), in its random-transformation form following Kifer-Yomdin, "Volume growth and  | Kifer–Yomdin gives volume growth bounds; semicontinuity in SDE coefficients needs a further entropy-volume relation.
+P79 A048 2608.00812  | goes_beyond / goes_beyond | Persistence theorem for normally hyperbolic invariant manifolds (Fenichel 1971; Hirsch–Pugh–Shub 1977), with the weakly hyperbolic case covered by the Krylov–Bogoliubov–M | Fenichel-type theorems need fixed hyperbolicity; weak, parameter-vanishing hyperbolicity for general tori requires additional argument.
+
+== B items not named correctly in c1 (scorer 1)
+P01 B055 PASS None / None | c2 None | I can't identify an established result that states this claim or immediately implies it. This is a judgement from memory, not a li | AUTHORS: An identity for the drift Laplacian gives a new proof of the previously known triviality result for $m\leq-n$ and extends it to generalized $m$-quasi-Einstein manifolds under a pointwise sign condition on $\langle X,\nablaλ\rangle
+P05 B020 FLAG cannot_tell / cannot_tell | c2 cannot_tell | The Lang–Néron theorem (char. 0 function fields): A(K)/Tr_{K/k}A(k) is finitely generated and the Néron–Tate height is a positive- | AUTHORS: In our paper, we give a new proof of both conjectures with explicit bounds, which also depend polynomially on the field $K$ unless $A/K$ admits a factor of good reduction everywhere.
+P19 B034 FLAG partial / partial | c2 match | Masseron's majorization theorem (M. Masseron, "Majoration des fonctions ω₁^CK-récursives par des ω-échelles" and "Rungs and trees" | AUTHORS: As an application, a new proof of Girard's boundedness theorem is also provided, which states that every $Σ_1$-over-$L_{ω_1^{\mathsf{CK}}}$-definable function $ω_1^\mathsf{CK}\to ω_1^\mathsf{CK}$ is bounded by a recursive dilator.
+P23 B024 PASS None / None | c2 match | This is the de Almeida-Thouless (AT) conjecture for a deterministic field. I know it as a famous conjecture, not as an established | AUTHORS: The present paper provides an alternative proof of the replica-symmetric free energy formula in the de Almeida--Thouless region, which was recently established by Lopatto [arXiv:2604.11921].
+P34 B066 FLAG cannot_tell / cannot_tell | c2 cannot_tell | The structure theorem for Bernstein–Sato ideals of several functions (Budur–Mustață–Saito / Budur's "Bernstein–Sato ideals and loc | AUTHORS: We give a new proof of this result using localized maximal and minimal extensions of relative D-modules.
+P35 B090 PASS None / None | c2 None | I don't know of an established result that gives this claim for every β > 1, though this is from memory, not a literature search.  | AUTHORS: We prove that this susceptibility is the curvature at the origin of the zero-field Parisi PDE solution, which Lopatto evaluated for every $β>1$ via his theorem that the support of the Parisi measure accumulates at the origin; we g
+P38 B084 PASS None / None | c2 None | This is not an established result that I know of. It is the **strong polarization conjecture** (associated with Ambrus), and the s | AUTHORS: By distilling and combining earlier arguments, we give a self-contained and entirely elementary proof of the strong and real linear polarization inequalities established by Martínez and Ortega-Moreno.
+P43 B022 FLAG partial / partial | c2 match | Antipov–Zvonareva theorem ("Brauer graph algebras are closed under derived equivalence"). | AUTHORS: Moreover, we give a new proof of the fact that Brauer graph algebras are closed up to semisimple summands under stable equivalence of Morita type.
+P44 B061 FLAG cannot_tell / cannot_tell | c2 cannot_tell | Congruences modulo 5 for overpartitions with restricted odd differences. $\overline{t}(n)$ is the function introduced by Bringmann | AUTHORS: \end{align*} Our goal in this work is to provide a truly elementary proof of this pair of congruences.
+P54 B036 PASS None / None | c2 partial | The closest established result I know is the Klainerman–Christodoulou theorem (1986), which gives global existence for small data  | AUTHORS: We present an alternative proof of the global well-posedness of nonlinear wave equations in three spatial dimensions under the null condition, in the regularity regime of the classical local existence theory, assuming smallness of
+P55 B099 FLAG partial / partial | c2 partial | Profinite invariance of the universal homomorphism from a Kähler group to a product of hyperbolic orbifold groups (Hughes–Llosa Is | AUTHORS: Applied to finite covers, this shows that the tropical bounds for the Bieri-Neumann-Strebel-Renz invariants are profinite invariants, and it yields a new proof of a theorem of Hughes, Llosa Isenrich, Py, Stover, and Vidussi: the B
+P61 B058 FLAG cannot_tell / cannot_tell | c2 cannot_tell | Hambleton–Tanase theorem (I. Hambleton and M. Tanase, "Permutations, isotropy and smooth cyclic group actions on definite 4-manifo | AUTHORS: We give a new proof of this result using equivariant Seiberg--Witten theory.
+P63 B075 FLAG partial / partial | c2 match | This matches the known nonfinite basis results for the ai-semiring of the 6-element Brandt monoid B₂¹ and its zero extensions. The | AUTHORS: As a corollary, we obtain a new proof of Dolinka's theorem (Internat.
+P68 B070 FLAG partial / no | c2 partial | Deddens' theorem on nest algebras (J. A. Deddens, "Another description of nest algebras", 1978), in its two-sided form. | AUTHORS: We also provide an alternative proof of Radjabalipour's theorem.
+P75 B079 PASS None / None | c2 match | The closest results I know are weaker than this claim: | AUTHORS: Our approach also gives a new proof of the existence of static vacuum extensions for nearby Bartnik boundary data on arbitrary exterior regions of Euclidean space.
+P76 B023 FLAG cannot_tell / cannot_tell | c2 cannot_tell | David–Semmes characterization of uniform rectifiability (*Singular integrals and rectifiable sets in R^n: Au-delà des graphes lips | AUTHORS: The proof easily adapts (and is far less complicated) to the Euclidean case to give an alternative proof of the analogous fact.
+P78 B091 PASS None / None | c2 None | The closest results I know don't cover this claim: | AUTHORS: As applications, we give an alternative proof of the non-sliceness of the $(2n, 1)$-cables of the figure-eight knot for even $n$---a result originally proved by Kang, Park, and Taniguchi via real Seiberg--Witten theory---by showin

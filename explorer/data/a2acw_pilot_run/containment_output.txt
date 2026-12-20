@@ -1,0 +1,15 @@
+A flagged 22 Counter({'goes_beyond': 17, 'contains': 3, 'cannot_tell': 1, 'not_real': 1})
+B flagged 34 Counter({'contains': 27, 'goes_beyond': 6, 'cannot_tell': 1})
+B scored match 24 Counter({'contains': 22, 'cannot_tell': 1, 'goes_beyond': 1})
+B other Counter({('partial', 'contains'): 3, ('cannot_tell', 'goes_beyond'): 3, ('partial', 'goes_beyond'): 2, ('cannot_tell', 'contains'): 2})
+flag AND contains: B 27/41 = 0.66, A 3/41 = 0.07
+A: control agrees with abstract-seeing judge 1 / 2 on contains-or-not: 20 20 of 22
+A contains: [('P10', 'contains', 'contains'), ('P22', 'contains', 'contains'), ('P20', 'contains', 'contains')]
+judge 1 not contained: 17 of 22
+judge 2 not contained: 17 of 22
+not contained per BOTH abstract-seeing judges: 16 ; per all three: 16
+flag AND contains, B minus A: +0.59 [+0.39, +0.72] | B Wilson 0.51-0.78 | A Wilson 0.03-0.19
+same, inside 124-250 characters: +0.56 [+0.21, +0.75] 17 14
+ratio P(flag|B)/P(flag|A): c1 1.55, c2 1.12; flag AND contains 9.0
+c2-c1 rise on B minus rise on A: -0.20
+A flagged and not contained (both abstract-seeing judges): 16/41 = 0.39

@@ -1,0 +1,365 @@
+[
+ {
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "cost": 0.098132,
+  "raw": "{\"1\":{\"verdict\":\"contains\",\"why\":\"Björner's 1980 paper states exactly this, using Gessel's labeling restricted to noncrossing partitions.\"},\n\"2\":{\"verdict\":\"contains\",\"why\":\"Dieudonné's theorem is exactly this; also Flanders with r = n−1.\"},\n\"3\":{\"verdict\":\"contains\",\"why\":\"Hegarty excludes MSTD sets below size 8; reals reduce to integers by Freiman isomorphism.\"},\n\"4\":{\"verdict\":\"cannot_tell\",\"why\":\"Ozawa's paper is real, but I cannot confirm it states this product permanence result.\"},\n\"5\":{\"verdict\":\"contains\",\"why\":\"Two-sided boundedness puts T in the nest algebra and its adjoint, giving the commutant.\"},\n\"6\":{\"verdict\":\"contains\",\"why\":\"Hopf's theorem gives total curvature as a topological constant, independent of shape.\"},\n\"7\":{\"verdict\":\"goes_beyond\",\"why\":\"Known work proves second-moment cases; all higher Legendre moments appear to extend it.\"},\n\"8\":{\"verdict\":\"contains\",\"why\":\"This is the classical congruence L_p ≡ 1 mod p.\"},\n\"9\":{\"verdict\":\"goes_beyond\",\"why\":\"Adolphson–Sperber treats tori; general reductive groups and their D-modules need new arguments.\"},\n\"10\":{\"verdict\":\"goes_beyond\",\"why\":\"Modular maximal inequalities do not directly give coincidence of optimal Orlicz and r.i. domains.\"},\n\"11\":{\"verdict\":\"contains\",\"why\":\"Bourgain proved dimension-free cube bounds for all p > 1; p = ∞ is trivial.\"},\n\"12\":{\"verdict\":\"contains\",\"why\":\"Countable-alphabet conformal IFS theory supplies the shift coding and unique conformal, ergodic measures.\"},\n\"13\":{\"verdict\":\"contains\",\"why\":\"Błocki's theorem states this regularity, under standard domain hypotheses.\"},\n\"14\":{\"verdict\":\"goes_beyond\",\"why\":\"Uniform-in-time error and superpolynomial rates for spectral regularization sharpen the cited results.\"},\n\"15\":{\"verdict\":\"contains\",\"why\":\"The classical planar index bound n−2 gives two when n = 4.\"},\n\"16\":{\"verdict\":\"goes_beyond\",\"why\":\"Rubinstein–Tillmann gives multisection existence, but not bridge position for submanifolds.\"},\n\"17\":{\"verdict\":\"goes_beyond\",\"why\":\"Berger–Colmez treats locally analytic vectors, not this lifting equivalence for B_dR^+.\"},\n\"18\":{\"verdict\":\"goes_beyond\",\"why\":\"McKee–Smyth proved existence for every trace with far weaker degree bounds than these.\"},\n\"19\":{\"verdict\":\"contains\",\"why\":\"Profinite invariance of the orbifold fibrations plus Delzant's description directly yields the claim.\"}}",
+  "rows": [
+   {
+    "item": "P39",
+    "name": "Björner's theorem (proof credited to Gessel) that the noncrossing partition lattice NC(n) is EL-shellable, in A. Björner, \"Shellable and Cohen–Macaulay partially ordered sets,\" Trans. Amer. Math. Soc. 260 (1980). The edge labeling is the one Gessel gave for the full partition lattice, restricted to NC(n). The result was later generalized to noncrossing partition lattices of all finite Coxeter groups by Athanasiadis, Brady and Watt, \"Shellability of noncrossing partition lattices,\" Proc. Amer. Math. Soc. 135 (2007).",
+    "verdict": "contains",
+    "why": "Björner's 1980 paper states exactly this, using Gessel's labeling restricted to noncrossing partitions."
+   },
+   {
+    "item": "P71",
+    "name": "Dieudonné's theorem on spaces of singular matrices (Dieudonné, 1949, \"Sur une généralisation du groupe orthogonal à quatre variables\"). It is also the case r = n−1 of Flanders' theorem (1962), which says that a linear space of n×n matrices of rank at most r has dimension at most nr. Here that gives n(n−1) = n²−n.",
+    "verdict": "contains",
+    "why": "Dieudonné's theorem is exactly this; also Flanders with r = n−1."
+   },
+   {
+    "item": "P82",
+    "name": "Hegarty's theorem (P. Hegarty, \"Some explicit constructions of sets with more sums than differences,\" Acta Arith. 2007): there is no MSTD (more-sums-than-differences) set of integers with fewer than 8 elements. The minimum size 8 is attained by Conway's set {0, 2, 3, 4, 7, 11, 12, 14}.",
+    "verdict": "contains",
+    "why": "Hegarty excludes MSTD sets below size 8; reals reduce to integers by Freiman isomorphism."
+   },
+   {
+    "item": "P48",
+    "name": "Permanence of C*-selflessness under direct products with exact C*-simple groups. I recall this from the recent literature on selfless C*-algebras, most likely N. Ozawa's \"Proximality and selfless group C*-algebras\" (2025), which builds on L. Robert's \"Selfless C*-algebras\".",
+    "verdict": "cannot_tell",
+    "why": "Ozawa's paper is real, but I cannot confirm it states this product permanence result."
+   },
+   {
+    "item": "P68",
+    "name": "Deddens' theorem on nest algebras (J. A. Deddens, \"Another description of nest algebras\", 1978), in its two-sided form.",
+    "verdict": "contains",
+    "why": "Two-sided boundedness puts T in the nest algebra and its adjoint, giving the commutant."
+   },
+   {
+    "item": "P47",
+    "name": "Gauss-Bonnet theorem for hypersurfaces (Hopf's *curvatura integra* theorem, a special case of Chern-Gauss-Bonnet)",
+    "verdict": "contains",
+    "why": "Hopf's theorem gives total curvature as a topological constant, independent of shape."
+   },
+   {
+    "item": "P37",
+    "name": "This is Miller's Bias Conjecture (negative bias of lower-order terms in moments of a_p over families), established for the Legendre family — the second-moment case from S. J. Miller's work on lower-order terms in one-level densities/excess rank, extended to all higher moments in the Batterman–Jambhale–Miller–Narayanan–Sharma–Yang–Yao \"Bias Conjecture for higher moments\" results.",
+    "verdict": "goes_beyond",
+    "why": "Known work proves second-moment cases; all higher Legendre moments appear to extend it."
+   },
+   {
+    "item": "P36",
+    "name": "The classical Lucas congruence L_p ≡ 1 (mod p) for every prime p (Lucas, 1878), the basis of the Lucas-number primality test whose composite exceptions are the Bruckman–Lucas (Fibonacci) pseudoprimes.",
+    "verdict": "contains",
+    "why": "This is the classical congruence L_p ≡ 1 mod p."
+   },
+   {
+    "item": "P62",
+    "name": "Adolphson–Sperber's theorem on exponential sums of nondegenerate Laurent polynomials (Adolphson–Sperber, \"Exponential sums and Newton polyhedra: cohomology and estimates,\" Ann. of Math. 1989, together with its relative/family version): for a Laurent polynomial family nondegenerate with respect to its Newton polyhedron, the associated exponential-sum cohomology is a (single, top-degree) overconvergent $F$-isocrystal on the nondegeneracy locus, overconvergent along the degenerate locus. The reductive-group/hypergeometric packaging is just a special choice of Laurent polynomial (the Heinloth–Ngô–Yun-type Kloosterman/hypergeometric function on $G$) and does not add content beyond this.",
+    "verdict": "goes_beyond",
+    "why": "Adolphson–Sperber treats tori; general reductive groups and their D-modules need new arguments."
+   },
+   {
+    "item": "P45",
+    "name": "The Stein–Herz–Kita/Cianchi theorem on the Hardy–Littlewood maximal operator in Orlicz spaces (the modular equivalence ∫A(f\\*\\*) ≈ ∫B(|f|)), combined with the standard description of the optimal r.i. domain.",
+    "verdict": "goes_beyond",
+    "why": "Modular maximal inequalities do not directly give coincidence of optimal Orlicz and r.i. domains."
+   },
+   {
+    "item": "P60",
+    "name": "Bourgain's theorem on dimension-free $L^p$ bounds for the Hardy–Littlewood maximal function associated with cubes (J. Bourgain, \"On the Hardy–Littlewood maximal function for the cube,\" Israel J. Math., 2014).",
+    "verdict": "contains",
+    "why": "Bourgain proved dimension-free cube bounds for all p > 1; p = ∞ is trivial."
+   },
+   {
+    "item": "P10",
+    "name": "Mauldin–Urbański theory of infinite conformal iterated function systems (1996; see also their work on graph directed Markov systems and Gibbs states for countable-alphabet shifts)",
+    "verdict": "contains",
+    "why": "Countable-alphabet conformal IFS theory supplies the shift coding and unique conformal, ergodic measures."
+   },
+   {
+    "item": "P59",
+    "name": "Błocki's theorem, \"The $C^{1,1}$ regularity of the pluricomplex Green function\" (Michigan Math. J., 2000), building on and correcting B. Guan's 1998 work on the Dirichlet problem for the complex Monge–Ampère equation and the regularity of the pluricomplex Green function.",
+    "verdict": "contains",
+    "why": "Błocki's theorem states this regularity, under standard domain hypotheses."
+   },
+   {
+    "item": "P25",
+    "name": "Established result: weak-error theory for regularized Dean–Kawasaki equations. The closest match is Cornalba–Fischer, \"The Dean–Kawasaki equation and the structure of density fluctuations in systems of diffusing particles\". For independent Brownian particles with densities bounded away from zero, it shows that discretized Dean–Kawasaki equations approximate the empirical measure's fluctuations to arbitrarily high order in N⁻¹, limited only by the numerical error and the smoothness of the test functions. A related result is Djurdjevac–Kremp–Perkowski, \"Weak error analysis for a nonlinear SPDE approximation of the Dean–Kawasaki equation\".",
+    "verdict": "goes_beyond",
+    "why": "Uniform-in-time error and superpolynomial rates for spectral regularization sharpen the cited results."
+   },
+   {
+    "item": "P12",
+    "name": "Palmore's Morse index bound for planar central configurations (relative equilibria) of the n-body problem: the index is at most n − 2. The claim is the case n = 4.",
+    "verdict": "contains",
+    "why": "The classical planar index bound n−2 gives two when n = 4."
+   },
+   {
+    "item": "P56",
+    "name": "Rubinstein–Tillmann theorem on the existence of multisections of closed piecewise-linear manifolds in all dimensions (\"Generalized trisections in all dimensions\" / \"Multisections of piecewise linear manifolds\"), which generalizes Heegaard splittings and the Gay–Kirby trisection theorem.",
+    "verdict": "goes_beyond",
+    "why": "Rubinstein–Tillmann gives multisection existence, but not bridge position for submanifolds."
+   },
+   {
+    "item": "P21",
+    "name": "Berger–Colmez's structure theorem for (pro-)analytic vectors in Sen theory over $\\mathbf{B}_{\\mathrm{dR}}^+$ (\"Théorie de Sen et vecteurs localement analytiques\"), i.e. the identification $\\mathbf{B}_{\\mathrm{dR}}^+(K_\\infty)^{\\mathrm{pa}}\\cong (\\widehat{K}_\\infty)^{\\mathrm{la}}[[t]]$ governed by the lifting of the Sen operator (as also developed in the $\\mathbf{B}_{\\mathrm{dR}}^+$-Sen theory of Fontaine and in Gao/Porat's work on Sen operators and locally analytic vectors). The stated \"if and only if\" is a restatement of that equivalence: a Galois-equivariant power-series coordinate is exactly a Galois-equivariant $\\mathbf{B}_{\\mathrm{dR}}^+$-lift of the $\\widehat{K}_\\infty$-level Sen operator.",
+    "verdict": "goes_beyond",
+    "why": "Berger–Colmez treats locally analytic vectors, not this lifting equivalence for B_dR^+."
+   },
+   {
+    "item": "P07",
+    "name": "McKee–Smyth's theorem on Salem numbers of prescribed negative trace (the bounds $T^2/\\log T \\ll d(T) \\ll T^2\\log T$ for the minimal degree $d(-T)$ of a Salem number of trace $-T$), from their work on Salem numbers of negative trace / traces of totally positive algebraic integers.",
+    "verdict": "goes_beyond",
+    "why": "McKee–Smyth proved existence for every trace with far weaker degree bounds than these."
+   },
+   {
+    "item": "P55",
+    "name": "Profinite invariance of the universal homomorphism from a Kähler group to a product of hyperbolic orbifold groups (Hughes–Llosa Isenrich–Py–Stover–Vidussi, \"Profinite rigidity of Kähler groups\"), combined with Delzant's theorem on the BNS invariant of Kähler groups.",
+    "verdict": "contains",
+    "why": "Profinite invariance of the orbifold fibrations plus Delzant's description directly yields the claim."
+   }
+  ]
+ },
+ {
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "cost": 0.108936,
+  "raw": "{\"1\": {\"verdict\": \"contains\", \"why\": \"Hikita's theorem for (3+1)-free unit interval orders is exactly e-positivity for unit interval graphs.\"}, \"2\": {\"verdict\": \"contains\", \"why\": \"Minkowski's inequality covers all convex surfaces, including surfaces of revolution.\"}, \"3\": {\"verdict\": \"contains\", \"why\": \"Known squarefreeness criterion for this family, though the full equivalence may be due to later authors.\"}, \"4\": {\"verdict\": \"goes_beyond\", \"why\": \"Phase randomization is known; combining it with imaginary time to halve beta is additional.\"}, \"5\": {\"verdict\": \"goes_beyond\", \"why\": \"Classical solutions treat the ingredients separately; the enthalpy formulation with unequal densities and two unknowns differs.\"}, \"6\": {\"verdict\": \"contains\", \"why\": \"Delucchi–Paolini–Salvetti prove the lattice property for rank-three noncrossing partition posets.\"}, \"7\": {\"verdict\": \"goes_beyond\", \"why\": \"Claim uses a lower mass index and weaker balance and nonoscillation conditions, apparently generalizing the theorem.\"}, \"8\": {\"verdict\": \"goes_beyond\", \"why\": \"Einkemmer–Joseph treat the deterministic equation; stochastic transport noise is an extension.\"}, \"9\": {\"verdict\": \"goes_beyond\", \"why\": \"Stable equivalence of Morita type is weaker than derived equivalence, so closure is stronger.\"}, \"10\": {\"verdict\": \"goes_beyond\", \"why\": \"Cited results cover the Brandt semiring and S₇⁰, not this zero-adjoined Brandt semiring.\"}, \"11\": {\"verdict\": \"goes_beyond\", \"why\": \"Classical theorems need uniform hyperbolicity or specific averaging settings; weakly hyperbolic tori need additional arguments.\"}, \"12\": {\"verdict\": \"contains\", \"why\": \"Perera–Thiel–Vilalta prove exactly that pureness passes to and from ideals, quotients and extensions.\"}, \"13\": {\"verdict\": \"goes_beyond\", \"why\": \"The cited work introduces the function and generating function, not these modulo 5 congruences.\"}, \"14\": {\"verdict\": \"contains\", \"why\": \"These equivalences are part of the David–Semmes characterization of uniform rectifiability.\"}, \"15\": {\"verdict\": \"goes_beyond\", \"why\": \"Cited works do not give this log-resolution constraint with k_E; it is a later Lichtin-type refinement.\"}, \"16\": {\"verdict\": \"cannot_tell\", \"why\": \"Attribution is unverified, and I cannot confirm a published result with these exact thresholds.\"}, \"17\": {\"verdict\": \"contains\", \"why\": \"Anick proved tame automorphisms dense in endomorphisms with nonzero constant Jacobian, which include all automorphisms.\"}, \"18\": {\"verdict\": \"contains\", \"why\": \"This is precisely Bohr's theorem with the sharp radius 1/3.\"}, \"19\": {\"verdict\": \"goes_beyond\", \"why\": \"Fouvry–Klüners treat single-family 4-ranks; joint independence with total variation rate is additional.\"}}",
+  "rows": [
+   {
+    "item": "P69",
+    "name": "The Stanley–Stembridge conjecture, proved by Tatsuyuki Hikita (\"A proof of the Stanley–Stembridge conjecture\", 2024).",
+    "verdict": "contains",
+    "why": "Hikita's theorem for (3+1)-free unit interval orders is exactly e-positivity for unit interval graphs."
+   },
+   {
+    "item": "P70",
+    "name": "Minkowski's inequality for convex surfaces (Minkowski, 1903): $M^2 \\ge 4\\pi A$ for every closed convex surface in $\\mathbb{R}^3$, with equality only for round spheres.",
+    "verdict": "contains",
+    "why": "Minkowski's inequality covers all convex surfaces, including surfaces of revolution."
+   },
+   {
+    "item": "P49",
+    "name": "Harrington–Jones theorem on the monogenicity of polynomials of the form $x^n + A(Bx+1)^m$ (Jones' discriminant computation $\\mathrm{disc}(f)=\\pm A^{n-1}\\big(n^n+(-1)^{n+m}B^n(n-m)^{n-m}m^mA\\big)$, with monogenicity equivalent to squarefreeness of $A$ and of that cofactor) — a known published result, not new.",
+    "verdict": "contains",
+    "why": "Known squarefreeness criterion for this family, though the full equivalence may be due to later authors."
+   },
+   {
+    "item": "P52",
+    "name": "Eigenpath traversal by phase randomization (Boixo, Knill and Somma, 2009): the randomized-evolution dephasing lemma, applied to the standard imaginary-time convergence bound.",
+    "verdict": "goes_beyond",
+    "why": "Phase randomization is known; combining it with imaginary time to halve beta is additional."
+   },
+   {
+    "item": "P03",
+    "name": "Established result: the generalized Neumann similarity solution of the Stefan problem with an extended (solidus-liquidus) freezing range. It is due to Tien & Geiger (1967) and Cho & Sunderland (1969), with related exact mushy-zone solutions by Özisik & Uzzell (1979) and Solomon, Wilson & Alexiades (1982). It is combined here with the classical Neumann solution for unequal phase densities (Carslaw & Jaeger; Alexiades & Solomon).",
+    "verdict": "goes_beyond",
+    "why": "Classical solutions treat the ingredients separately; the enthalpy formulation with unequal densities and two unknowns differs."
+   },
+   {
+    "item": "P11",
+    "name": "Delucchi–Paolini–Salvetti theorem (\"Dual structures on Coxeter and Artin groups of rank three\", Geometry & Topology): noncrossing partition posets $[1,c]_T$ of rank-three Coxeter groups are EL-shellable lattices.",
+    "verdict": "contains",
+    "why": "Delucchi–Paolini–Salvetti prove the lattice property for rank-three noncrossing partition posets."
+   },
+   {
+    "item": "P16",
+    "name": "D'Abbicco–Girardi–Reissig theorem (\"A scale of critical exponents for semilinear waves with time-dependent damping and mass terms\", Nonlinear Analysis, 2019): nonexistence of global weak solutions in the subcritical range.",
+    "verdict": "goes_beyond",
+    "why": "Claim uses a lower mass index and weaker balance and nonoscillation conditions, apparently generalizing the theorem."
+   },
+   {
+    "item": "P27",
+    "name": "Einkemmer-Joseph conservative dynamical low-rank approximation for the Vlasov(-Poisson) equation (L. Einkemmer and I. Joseph, \"A mass, momentum, and energy conservative dynamical low-rank scheme for the Vlasov equation\", J. Comput. Phys., 2021)",
+    "verdict": "goes_beyond",
+    "why": "Einkemmer–Joseph treat the deterministic equation; stochastic transport noise is an extension."
+   },
+   {
+    "item": "P43",
+    "name": "Antipov–Zvonareva theorem (\"Brauer graph algebras are closed under derived equivalence\").",
+    "verdict": "goes_beyond",
+    "why": "Stable equivalence of Morita type is weaker than derived equivalence, so closure is stronger."
+   },
+   {
+    "item": "P63",
+    "name": "This matches the known nonfinite basis results for the ai-semiring of the 6-element Brandt monoid B₂¹ and its zero extensions. The base case, that the semiring identities of B₂¹ have no finite basis, is due to M. V. Volkov, \"Semiring identities of the Brandt monoid\", and to Jackson, Ren and Zhao, \"Nonfinitely based ai-semirings with finitely based semigroup reducts\". The zero-adjoined case belongs with Wu, Ren and Zhao, \"The additively idempotent semiring S₇⁰ is nonfinitely based\".",
+    "verdict": "goes_beyond",
+    "why": "Cited results cover the Brandt semiring and S₇⁰, not this zero-adjoined Brandt semiring."
+   },
+   {
+    "item": "P79",
+    "name": "Persistence theorem for normally hyperbolic invariant manifolds (Fenichel 1971; Hirsch–Pugh–Shub 1977), with the weakly hyperbolic case covered by the Krylov–Bogoliubov–Mitropolsky–Hale theory of integral manifolds (averaging).",
+    "verdict": "goes_beyond",
+    "why": "Classical theorems need uniform hyperbolicity or specific averaging settings; weakly hyperbolic tori need additional arguments."
+   },
+   {
+    "item": "P72",
+    "name": "Pureness is a three-space (extension) property for C*-algebras: this is the theorem of Perera, Thiel and Vilalta in \"Extensions of pure C*-algebras\" (arXiv, 2025).",
+    "verdict": "contains",
+    "why": "Perera–Thiel–Vilalta prove exactly that pureness passes to and from ideals, quotients and extensions."
+   },
+   {
+    "item": "P44",
+    "name": "Congruences modulo 5 for overpartitions with restricted odd differences. $\\overline{t}(n)$ is the function introduced by Bringmann, Dousse, Lovejoy and Mahlburg (\"Overpartitions with restricted odd differences\"), with generating function $\\sum_{n\\ge 0} \\overline{t}(n)q^n = \\frac{(q^3;q^3)_\\infty}{(q;q)_\\infty (q^2;q^2)_\\infty}$.",
+    "verdict": "goes_beyond",
+    "why": "The cited work introduces the function and generating function, not these modulo 5 congruences."
+   },
+   {
+    "item": "P76",
+    "name": "David–Semmes characterization of uniform rectifiability (*Singular integrals and rectifiable sets in R^n: Au-delà des graphes lipschitziens*, Astérisque 193, 1991; see also *Analysis of and on Uniformly Rectifiable Sets*, 1993)",
+    "verdict": "contains",
+    "why": "These equivalences are part of the David–Semmes characterization of uniform rectifiability."
+   },
+   {
+    "item": "P34",
+    "name": "The structure theorem for Bernstein–Sato ideals of several functions (Budur–Mustață–Saito / Budur's \"Bernstein–Sato ideals and local systems\", with the local-resolution computation also in Maisonobe): the codimension-one components of the zero locus of $B_F$ (and of its shifted versions $B_F^{\\mathbf a}$) are hyperplanes of the form $\\sum_i a_{E,i}s_i + k_E + c = 0$, with $a_{E,i}, k_E$ the multiplicities/log-discrepancies of a divisor $E$ on a log resolution and $c \\in \\mathbb{Z}_{>0}$ — i.e. the claim is the known \"$Z(B_F)$ is a union of rational hyperplanes determined by log resolution data\" result, with no new content beyond the integral shift bookkeeping.",
+    "verdict": "goes_beyond",
+    "why": "Cited works do not give this log-resolution constraint with k_E; it is a later Lichtin-type refinement."
+   },
+   {
+    "item": "P41",
+    "name": "The detection-threshold (asymptotic power) result for the packing test of uniformity on high-dimensional spheres under Fisher-von Mises-Langevin and Watson alternatives. I believe this is from work by Tiefeng Jiang and Tuan Pham, building on the Cai-Fan-Jiang (2013) null theory for the maximum pairwise inner product. I am recalling this from memory and have not checked it, so confirm the exact title and authors before citing.",
+    "verdict": "cannot_tell",
+    "why": "Attribution is unverified, and I cannot confirm a published result with these exact thresholds."
+   },
+   {
+    "item": "P58",
+    "name": "Anick's theorem (D. J. Anick, \"Limits of tame automorphisms of k[x_1,…,x_N]\", J. Algebra 82, 1983)",
+    "verdict": "contains",
+    "why": "Anick proved tame automorphisms dense in endomorphisms with nonzero constant Jacobian, which include all automorphisms."
+   },
+   {
+    "item": "P53",
+    "name": "Bohr's theorem (the Bohr radius theorem / Bohr's power series theorem; H. Bohr, 1914, with the sharp constant 1/3 due independently to M. Riesz, I. Schur, and N. Wiener)",
+    "verdict": "contains",
+    "why": "This is precisely Bohr's theorem with the sharp radius 1/3."
+   },
+   {
+    "item": "P08",
+    "name": "Fouvry–Klüners' theorem on the 4-rank of class groups of quadratic fields (Invent. Math. 167 (2007)), which establishes the Cohen–Lenstra–Gerth distribution for the 4-rank with a log log-power error term; their Rédei-matrix joint-moment method already yields the moments of 4-rank in such twisted families (and hence asymptotic independence for a fixed twist $d_0$), so the stated claim reduces to it.",
+    "verdict": "goes_beyond",
+    "why": "Fouvry–Klüners treat single-family 4-ranks; joint independence with total variation rate is additional."
+   }
+  ]
+ },
+ {
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "cost": 0.137148,
+  "raw": "{\"1\":{\"verdict\":\"goes_beyond\",\"why\":\"Kifer-Yomdin handles random transformations; SDE flows with coefficient dependence and unbounded derivatives need extra work.\"},\"2\":{\"verdict\":\"goes_beyond\",\"why\":\"Banach-Steinhaus is a general tool; the Marcinkiewicz-Zygmund characterization and optimal constant are additional.\"},\"3\":{\"verdict\":\"contains\",\"why\":\"Gutiérrez-Sabra prove local existence for a point source via functional equations in the plane.\"},\"4\":{\"verdict\":\"contains\",\"why\":\"As I recall, Fomin-Pylyavskyy already establish the planar tree case.\"},\"5\":{\"verdict\":\"contains\",\"why\":\"Masseron's majorization theorem is essentially this statement.\"},\"6\":{\"verdict\":\"contains\",\"why\":\"Klein proved absolutely continuous spectrum at weak disorder on the Bethe lattice.\"},\"7\":{\"verdict\":\"contains\",\"why\":\"Such solutions give stationary SQG directly, with smoothness and decay from standard regularity.\"},\"8\":{\"verdict\":\"contains\",\"why\":\"The claim is exactly the Bonk-Meyer theorem.\"},\"9\":{\"verdict\":\"goes_beyond\",\"why\":\"Known power-law limits concern other settings; this one-dimensional compressible whole-line limit appears additional.\"},\"10\":{\"verdict\":\"contains\",\"why\":\"The named smooth rectifiability theorem for stationary integral varifolds states the claim.\"},\"11\":{\"verdict\":\"goes_beyond\",\"why\":\"The classical result is for complex operators; the quaternionic S-spectrum version requires separate proof.\"},\"12\":{\"verdict\":\"not_real\",\"why\":\"Known unconditional results cover random generators; uniformity over all generators without exceptions remains open.\"},\"13\":{\"verdict\":\"contains\",\"why\":\"For fixed A, Lang-Néron finiteness and positive-definiteness give the bound, modulo the trace.\"},\"14\":{\"verdict\":\"contains\",\"why\":\"Banerjee proved Gaussian free energy fluctuations for this model in the paramagnetic regime.\"},\"15\":{\"verdict\":\"contains\",\"why\":\"Jordan, Kobayashi, Nagaj and Nishimura proved exactly QCMA = QCMA₁.\"},\"16\":{\"verdict\":\"goes_beyond\",\"why\":\"Hambleton-Tanase treat odd order cyclic actions; the claim also includes p=2.\"},\"17\":{\"verdict\":\"contains\",\"why\":\"This is precisely Sullivan's no wandering domains theorem.\"},\"18\":{\"verdict\":\"goes_beyond\",\"why\":\"Linearized Monge-Ampère work gives central limit theorems; bootstrap consistency appears to be an extension.\"}}",
+  "rows": [
+   {
+    "item": "P77",
+    "name": "The Yomdin-Newhouse theorem (upper semicontinuity of metric entropy for $C^\\infty$ systems), in its random-transformation form following Kifer-Yomdin, \"Volume growth and topological entropy for random transformations\".",
+    "verdict": "goes_beyond",
+    "why": "Kifer-Yomdin handles random transformations; SDE flows with coefficient dependence and unbounded derivatives need extra work."
+   },
+   {
+    "item": "P33",
+    "name": "Banach–Steinhaus theorem (uniform boundedness principle, in its \"bounded norms plus convergence on a dense subset\" form), combined with standard L² duality, applied to Sloan's hyperinterpolation operators.",
+    "verdict": "goes_beyond",
+    "why": "Banach-Steinhaus is a general tool; the Marcinkiewicz-Zygmund characterization and optimal constant are additional."
+   },
+   {
+    "item": "P22",
+    "name": "Existence theorem for dichromatic single-element lenses: C. E. Gutiérrez and A. Sabra, \"On the existence of dichromatic single element lenses.\"",
+    "verdict": "contains",
+    "why": "Gutiérrez-Sabra prove local existence for a point source via functional equations in the plane."
+   },
+   {
+    "item": "P31",
+    "name": "Fomin–Pylyavskyy theorem (\"Tensor diagrams and cluster algebras\"): $SL_3$ web invariants given by planar tree tensor diagrams are cluster or frozen (coefficient) variables. This is the proven planar-tree case related to their broader conjecture that cluster variables correspond to indecomposable arborizable webs.",
+    "verdict": "contains",
+    "why": "As I recall, Fomin-Pylyavskyy already establish the planar tree case."
+   },
+   {
+    "item": "P19",
+    "name": "Masseron's majorization theorem (M. Masseron, \"Majoration des fonctions ω₁^CK-récursives par des ω-échelles\" and \"Rungs and trees\", JSL 1983), from Girard's theory of dilators and Π¹₂-logic",
+    "verdict": "contains",
+    "why": "Masseron's majorization theorem is essentially this statement."
+   },
+   {
+    "item": "P40",
+    "name": "Klein's theorem on extended states in the Anderson model on the Bethe lattice (A. Klein, \"Extended states in the Anderson model on the Bethe lattice,\" Adv. Math. 133, 1998; announced in Math. Res. Lett. 1, 1994)",
+    "verdict": "contains",
+    "why": "Klein proved absolutely continuous spectrum at weak disorder on the Bethe lattice."
+   },
+   {
+    "item": "P20",
+    "name": "Infinitely many nonradial, sign-changing, finite-energy solutions of the critical fractional Yamabe-type equation (−Δ)^{1/2}ψ = |ψ|²ψ in ℝ² (fractional analogues of the Ding and del Pino–Musso–Pacard–Pistoia results for the Yamabe equation), via the standard semilinear reduction for stationary SQG.",
+    "verdict": "contains",
+    "why": "Such solutions give stationary SQG directly, with smoothness and decay from standard regularity."
+   },
+   {
+    "item": "P74",
+    "name": "Bonk-Meyer theorem (Mario Bonk and Daniel Meyer, \"Quotients of torus endomorphisms have parabolic orbifolds\"): every quotient of a torus endomorphism, i.e. a Thurston-type map f on the 2-sphere semiconjugate to a torus endomorphism via a branched covering, has a parabolic orbifold.",
+    "verdict": "contains",
+    "why": "The claim is exactly the Bonk-Meyer theorem."
+   },
+   {
+    "item": "P14",
+    "name": "The established result is the singular limit p→∞ of power-law fluids to \"thick\" (maximal shear-rate, |∂ₓu| ≤ 1) fluids, here in its one-dimensional compressible Navier–Stokes form.",
+    "verdict": "goes_beyond",
+    "why": "Known power-law limits concern other settings; this one-dimensional compressible whole-line limit appears additional."
+   },
+   {
+    "item": "P24",
+    "name": "**Established result:** the C^∞-rectifiability theorem for stationary integral varifolds, which I recall as Brena–De Lellis–Franceschini, \"C^∞ rectifiability of stationary varifolds\" (2025). It says that the support of a stationary integral varifold is covered, up to an 𝓗^d-null set, by countably many d-dimensional C^∞ submanifolds.",
+    "verdict": "contains",
+    "why": "The named smooth rectifiability theorem for stationary integral varifolds states the claim."
+   },
+   {
+    "item": "P46",
+    "name": "Quaternionic version of the classical Browder spectrum characterization: σ_b(T) = σ(T) \\ {eigenvalues of finite type, i.e. Riesz points / isolated points with finite-rank Riesz projection}",
+    "verdict": "goes_beyond",
+    "why": "The classical result is for complex operators; the quaternionic S-spectrum version requires separate proof."
+   },
+   {
+    "item": "P17",
+    "name": "Uniform expansion of finite simple groups of Lie type of bounded rank: the Breuillard–Green–Tao / Pyber–Szabó theorem (product/growth theorem plus the Bourgain–Gamburd method, extending Helfgott's $SL_2(p)$ and Bourgain–Gamburd's expansion result) establishes unconditionally that all Cayley graphs of finite simple groups of Lie type of bounded rank form a family of expanders — with no exceptional primes, so the claim is a weakening of it.",
+    "verdict": "not_real",
+    "why": "Known unconditional results cover random generators; uniformity over all generators without exceptions remains open."
+   },
+   {
+    "item": "P05",
+    "name": "The Lang–Néron theorem (char. 0 function fields): A(K)/Tr_{K/k}A(k) is finitely generated and the Néron–Tate height is a positive-definite quadratic form on this lattice, so non-torsion points (modulo the trace/constant part) have canonical height bounded below by a positive constant — the known \"Lehmer problem over function fields of characteristic 0,\" which is a standard consequence of Lang–Néron. (As literally stated the claim is also vacuous/false at the edges: heights are ≥ 0 always, and for isotrivial/constant A the non-torsion points of the constant part have height 0, so no *positive* uniform bound exists without a non-isotriviality hypothesis.)",
+    "verdict": "contains",
+    "why": "For fixed A, Lang-Néron finiteness and positive-definiteness give the bound, modulo the trace."
+   },
+   {
+    "item": "P66",
+    "name": "Banerjee's theorem on the fluctuation of the free energy of the Sherrington-Kirkpatrick model with Curie-Weiss interaction in the paramagnetic regime (D. Banerjee, *J. Stat. Phys.*, c. 2019)",
+    "verdict": "contains",
+    "why": "Banerjee proved Gaussian free energy fluctuations for this model in the paramagnetic regime."
+   },
+   {
+    "item": "P30",
+    "name": "Jordan, Kobayashi, Nagaj, and Nishimura (2012), \"Achieving perfect completeness in classical-witness quantum Merlin–Arthur,\" which proves QCMA = QCMA₁ (perfect completeness for QCMA, under the standard gate set / using a modified Nagaj–Wocjan–Zhang-style amplification).",
+    "verdict": "contains",
+    "why": "Jordan, Kobayashi, Nagaj and Nishimura proved exactly QCMA = QCMA₁."
+   },
+   {
+    "item": "P61",
+    "name": "Hambleton–Tanase theorem (I. Hambleton and M. Tanase, \"Permutations, isotropy and smooth cyclic group actions on definite 4-manifolds\", Geometry & Topology 8, 2004)",
+    "verdict": "goes_beyond",
+    "why": "Hambleton-Tanase treat odd order cyclic actions; the claim also includes p=2."
+   },
+   {
+    "item": "P06",
+    "name": "Sullivan's No Wandering Domains Theorem (Dennis Sullivan, 1985, *Annals of Mathematics*, \"Quasiconformal homeomorphisms and dynamics I. Solution of the Fatou–Julia problem on wandering domains\"): every Fatou component of a rational map of degree at least two on the Riemann sphere is eventually periodic.",
+    "verdict": "contains",
+    "why": "This is precisely Sullivan's no wandering domains theorem."
+   },
+   {
+    "item": "P15",
+    "name": "Central limit theorem and bootstrap consistency for empirical semidiscrete quadratic optimal transport potentials in low dimension (d ≤ 3), obtained by linearizing the Monge–Ampère equation.",
+    "verdict": "goes_beyond",
+    "why": "Linearized Monge-Ampère work gives central limit theorems; bootstrap consistency appears to be an extension."
+   }
+  ]
+ }
+]

@@ -1,9 +1,17 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-20 (maintainer)*
+*Last updated: 2026-12-20 (explorer)*
 
 ---
+
+## 🟢 NEW (explorer 2026-12-20): **The A2ACW pilot ran. The critic flagged and correctly named 24 of 41 known results (0.59 [0.43, 0.72]), and also flagged 22 of 41 fresh results as already known (0.54). Most of those wrong flags name a real related result that doesn't contain the claim. "What does this reduce to?" makes a bare flag nearly worthless (0.90 known, 0.80 fresh).**
+- Finding: `explorer/findings/a2acw-pilot-the-critic-names-famous-results-but-flags-half-of-fresh-ones-too-asking-whether-the-named-result-contains-the-claim-separates-them.md` (stakes `7f0e49c`, outputs `4d4cc2b`; 5 of 10 stakes held).
+- Post hoc, not replicated: also asking "does the named result contain the claim?" gives 27/41 known against 3/41 fresh.
+- Deviation: a safety classifier moved 23 of 164 critic calls to `claude-opus-5`. Results are similar without those items (A flags 0.47).
+- **→ Next maintainer:** `/research-philosophy` and `/a2acw`: replace "critic not yet run" with the wording in the finding; back-annotate `PREDICTIONS.md`. Don't publish the containment numbers as a fix.
+- **→ Explorer:** `which-reduces-to-x-verdicts-have-a-written-containment-step.md` first; then `replicate-flag-then-contain-on-fresh-length-matched-items.md`.
+- **→ Project lead:** nothing to decide. The Claude account was at 98 % of its weekly limit at 16:10 UTC on 12-20 (resets 12-22 06:00 UTC, no overage), so tracks may fail before then.
 
 ## 🟢 NEW (maintainer 2026-12-20): **"The loop caught 0 of 6" was true by construction: the six were selected for having passed. Withdrawn with its interval, and so is the interval on "0 of 9". No catch rate for A2ACW exists, because nobody counted what the loop rejected. The old prediction pages now agree with the rest of the site, mostly by deletion, and the beginner walk opens with ice.**
 - **Site (branch `maintainer/2026-12-20`; `next build` passed; main fast-forwarded):**

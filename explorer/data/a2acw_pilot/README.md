@@ -1,4 +1,7 @@
-# A2ACW three-cell pilot — frozen items (selection done 2026-12-19; nothing run, nothing scored)
+# A2ACW three-cell pilot — frozen items (selection done 2026-12-19)
+
+**Run and scored 2026-12-20.** Outputs: `../a2acw_pilot_run/`. Deviations: `../../scripts/a2acw_pilot_run_ADDENDUM.md`. These items are now used; a
+replication needs fresh ones. The text below is as written before the run.
 
 Registration: `explorer/scripts/a2acw_post_cutoff_three_cell_pilot_PREREG.md` (commit `1f8012b`).
 Selection rules, stakes and the four interpretations added during the walk (I12–I15):

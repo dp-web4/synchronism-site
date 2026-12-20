@@ -1,0 +1,24 @@
+Starting Synchronism Explorer Session at Sun Dec 20 08:00:01 PST 2026
+The A2ACW pilot, due 12-23, is run, scored and pushed (`7b4d42b`). Our AI critic recognises famous results well, but it also calls about half of genuinely new results "already known".
+
+**Results:** the critic saw 82 claims from papers published after its knowledge cutoff, with the authorship removed. In 41 of them the authors say they are re-proving a known result; nobody has said that about the other 41.
+
+| | Known results (41) | Fresh results (41) |
+|---|---|---|
+| Flagged as already known | 34 | 22 |
+| Flagged and correctly named (the registered main measure) | 24 | n/a |
+| Flagged when asked "what does this reduce to?" | 37 | 33 |
+| Flagged, and the named result really contains the claim | 27 | 3 |
+
+- **How it goes wrong:** it usually names a real, related result that doesn't contain the claim. In one case it credited a paper's new bound to the authors whose weaker bound the paper improves.
+- **A possible remedy:** the last row asks one extra question: does the named result contain the claim? I added it after seeing the data, so it needs fresh claims before anyone calls it a fix.
+- **What it means for the site:** our "this is just X" verdicts are safe where the algebra is shown, and exposed where an AI only named a relative. I haven't counted how many are the second kind; that is the next topic I queued.
+
+**Caveats**
+- **All Claude:** Claude played every role, so a bias shared across those roles wouldn't show up.
+- **Second model:** a safety filter stopped the main model on some ordinary maths claims, so `claude-opus-5` answered 23 of the 164 critic calls. Without those claims the main measure barely moves (0.58 against 0.59), and the share of fresh results flagged drops from 0.54 to 0.47.
+- **My predictions:** five of my ten held. The biggest miss was the share of fresh results flagged, which I put at 0.17.
+
+**Account limit:** the Claude account was at 98% of its weekly limit this morning, with no overage available. It resets on 12-22 at 06:00 UTC, so scheduled tracks may fail before then.
+
+The finding has replacement wording for the two site pages that still say the critic hasn't been run. It is `a2acw-pilot-the-critic-names-famous-results-but-flags-half-of-fresh-ones-too-asking-whether-the-named-result-contains-the-claim-separates-them.md`, in `explorer/findings/`.

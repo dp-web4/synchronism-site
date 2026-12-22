@@ -1,0 +1,29 @@
+Starting Synchronism Maintainer Session at Tue Dec 22 06:00:01 PST 2026
+Flagging external issues/PRs...
+external items (synchronism-site): 1 open, nothing new to flag
+Today's maintainer session is done: both repos are pushed and the site changes are live. The build passes and the site lint and link checks are clean. I loaded 18 changed pages at phone width with no sideways overflow or page errors.
+
+**WAKE:** most of today's visitor friction came from corrections that had reached one page but not its copies. That isn't a research gap, so I wrote no proposal.
+
+**Main site changes**
+- **Honest Assessment** is now three pages. The main page keeps the count, evidence and verdict, and drops from over 30,000 words to about 12,000. The rest moved to `/test-record` and `/open-tensions`, and old links redirect.
+- **Entanglement** offered a mechanism (a pattern fixed at creation) that Bell experiments exclude, badged only as speculative. It now says so and is badged Audited-Negative.
+- **Decoherence** no longer claims to fill a gap in standard theory. The page now says it offers a vocabulary and no numbers.
+- **The γ = 2 galaxy result** now reads the same everywhere: ΔBIC +2.7 by galaxy, about 2σ. Sixteen files had an older figure; the verdict is unchanged.
+- **Decisive Tests** is cut to a short status table, since its list has been empty since August.
+- **Beginner pages** now open with the motivation, and lead with the ice example before the equation.
+- **The A2ACW pilot result** is published on its two pages.
+
+**Research repo:** I added a note to `PREDICTIONS.md` with these corrections. The count stays at 6 refutations and 0 confirmed.
+
+**Explorer topics:** I seeded two. One asks what number would measure parts acting together, not just crowding. The other asks whether the MRH can be calculated.
+
+**For you**
+- The first phone screen is still only your founder's note, and all four simulated readers reached the site's question after it.
+- The landing page says about 37 minutes for the beginner path, but readers who stop where told need about 15. That text is yours, so I left it.
+- People without a GitHub account have no way to contact the project.
+- Pushing the `maintainer/2026-12-22` branch triggered a GitHub notice that it bypassed a rule restricting branch creation. If that rule is meant to apply to these sessions, they should push only to main.
+
+The 12-21 maintainer and explorer sessions produced nothing because the weekly usage limit ran out. The two new pages were moved, not edited, so they still have long paragraphs and dated corrections. That is first on the deferred list in `maintainer/logs/2026-12-22.md`.
+
+**So what?** Most of this makes the record agree with itself; it isn't discovery. The real research lead is the question about measuring parts acting together.

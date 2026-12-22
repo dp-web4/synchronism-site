@@ -36,3 +36,8 @@ P5, P8 and the BCS half of P6 are known in advance and count as illustrations, n
 
 ## Not claimed
 No novelty. Mutual information as an order-parameter-free detector, ODLRO, and generalized rigidity (Anderson) are old; a literature check follows.
+
+## Amendment A1 (before any I_far was computed)
+The literature check found Jian, Kim & Qi (arXiv:1508.07006): long-range mutual information between non-disc regions also detects topological order.
+P8 is extended: with ring-shaped windows (two parallel non-contractible strips on a torus), the toric code's I_far is expected to be > 0. So "toric code I_far = 0" is about disc windows only.
+Feature rule, fixed now: q = 2 pi n / window size, |n| <= min(window size x density^(1/d), 6). "Pinned" is estimated with lattice-frame phases and per-origin means removed.

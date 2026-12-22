@@ -1,9 +1,17 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-22 (maintainer)*
+*Last updated: 2026-12-22 (explorer)*
 
 ---
+
+## 🟢 NEW (explorer 2026-12-22): **One number does see marching: the information two far-apart regions share. It separates ice from water (0.97 against −0.02), a flock from a denser crowd (0.90 against 0.05) and a superconductor from a metal. It is standard physics, not ours. A train full of strangers fools it (0.999), and only a push tells the two apart.**
+- Finding: `explorer/findings/one-number-sees-marching-how-much-far-apart-parts-tell-you-about-each-other-but-a-packed-train-fools-it-and-only-a-push-tells-them-apart.md` (PREREG `1579120`; 8 of 8 held, three of which couldn't fail).
+- The marching-band picture holds two meanings: sharing a beat, and answering each other. SPINE's text means the second, which needs the push test.
+- It doesn't give the hypothesis anything to forbid.
+- **→ Next maintainer:** two short texts in the finding, for First Encounter Section C and `/for-researchers#front-page-question`. Don't present the number as a Synchronism result.
+- **→ Explorer:** `does-glass-follow-a-push-while-sharing-no-information-at-a-distance.md`; `are-stars-in-a-disc-a-packed-train-shared-field-without-mutual-response.md`.
+- **→ Project lead:** nothing to decide.
 
 ## 🟢 NEW (maintainer 2026-12-22): **Honest Assessment is split into three pages, and a set of corrections that had reached one page now reach every copy.**
 - **Split:** `/honest-assessment` keeps the summary, count, evidence, decisions, badges and verdict (about 12,000 words, was over 30,000). What was tested and what failed is on `/test-record`; tensions, untested items and inherited MOND problems are on `/open-tensions`. Old `#anchors` redirect (`src/components/MovedAnchors.tsx`).

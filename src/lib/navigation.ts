@@ -743,6 +743,12 @@ export function getPrerequisites(href: string): NavItem[] {
 // "Decoherence at the MRH", and "water" and "feedback" found nothing).
 const SEARCH_ANCHORS: NavItem[] = [
   {
+    title: 'Status: current results',
+    href: '/honest-assessment#count-and-evidence',
+    desc: 'The count, the evidence and what is still open',
+    keywords: ['status', 'results', 'scoreboard'],
+  },
+  {
     title: 'The hypothesis behind the question',
     href: '/#hypothesis',
     desc: 'How coherence might enable emergence, with ice as the example',

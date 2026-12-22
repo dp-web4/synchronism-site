@@ -16,6 +16,10 @@ export default function WhySynchronism() {
 
       <h1>Start Here: Why Synchronism?</h1>
       <section className="section content-width">
+        <p>
+          Physics uses one set of rules for the very small and another for the very large, and chemistry has rules of its own.
+          Each works well where it applies. Synchronism asks whether one principle could connect them.
+        </p>
         <div style={{ background: 'rgba(16,185,129,0.07)', border: '1px solid rgba(16,185,129,0.25)', borderRadius: '0.5rem', padding: '1rem 1.25rem', marginBottom: '1.5rem' }}>
           <p style={{ margin: '0 0 0.5rem 0' }}><strong>What happened, in three lines</strong></p>
           {/* Numbered and spaced (casual visitor 2026-12-11: Tailwind's preflight strips list markers, so on a phone the three
@@ -56,11 +60,6 @@ export default function WhySynchronism() {
         </p>
       </section>
 
-      <p className="hero-subtitle" style={{ marginBottom: '0.5rem' }}>
-        Physics has a fragmentation problem: quantum rules for the very small, gravity for the very large, and no one equation for both. Synchronism asks whether one principle
-        could connect what we currently treat as separate domains.
-      </p>
-
       <section className="section content-width">
         <div style={{ background: 'rgba(139,92,246,0.07)', border: '1px solid rgba(139,92,246,0.2)', borderRadius: '0.5rem', padding: '1rem 1.25rem', marginBottom: '1.5rem' }}>
           <p style={{ margin: 0, color: 'var(--color-text-secondary)', fontSize: '0.95rem' }}>
@@ -73,16 +72,7 @@ export default function WhySynchronism() {
 
       <section className="section content-width">
         <h2>The Problem</h2>
-        <p>
-          Modern physics uses different equations for different scales.
-          Quantum mechanics governs the small. General relativity governs the large.
-          Chemistry sits in between with its own empirical rules.
-          Consciousness has no physics at all.
-        </p>
-        <p>
-          This isn&apos;t necessarily wrong &mdash; specialized models work brilliantly in their domains.
-          But it raises a question:
-        </p>
+        <p>Having separate rules for each scale isn&apos;t necessarily wrong. But it raises a question:</p>
         <blockquote style={{
           borderLeft: '3px solid var(--color-accent-violet)',
           paddingLeft: '1rem',
@@ -97,9 +87,9 @@ export default function WhySynchronism() {
           The picture to hold onto (you&apos;ll see it again on{' '}
           <Link href="/first-encounter" style={{ color: 'var(--color-accent-blue)' }}>First Encounter</Link>,
           the next step): a crowd milling around a plaza behaves like independent individuals; a marching band
-          behaves like one organism. Synchronism&apos;s bet is that <em>how densely packed</em> the
-          parts are is what moves a system from crowd-like to band-like &mdash; and that one
-          dimmer-switch curve describes that shift everywhere, from electrons to galaxies.
+          behaves like one organism. Synchronism&apos;s bet was that <em>how densely packed</em> the
+          parts are is what moves a system from crowd-like to band-like, and that one
+          dimmer-switch curve describes that shift everywhere. It turned out that crowding isn&apos;t marching.
         </p>
       </section>
 

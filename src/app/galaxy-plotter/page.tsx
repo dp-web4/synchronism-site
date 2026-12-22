@@ -751,7 +751,7 @@ export default function GalaxyPlotter() {
           The curve is honestly computed &mdash; nothing is fitted to the dots &mdash; but every parameter in it is
           one the site elsewhere marks as failed:
           <br />&bull; <strong>&gamma;&nbsp;=&nbsp;2</strong> &mdash; the pin is <strong>disfavoured at about 2&sigma;</strong> on the RAR, not refuted:
-          &Delta;BIC&nbsp;=&nbsp;+184 by point with Υ frozen, &asymp;&nbsp;+11 by galaxy, and +46 by point / +2.7 by galaxy with Υ free per law
+          &Delta;BIC&nbsp;=&nbsp;+184 by point with Υ frozen, and +46 by point / +2.7 by galaxy with Υ free per law
           (galaxy-block bootstrap 95% &minus;26 to +132) &mdash; strictly, that fit used the acceleration-keyed C<sub>g</sub> (keyed on g<sub>obs</sub>, no floor; not the floored C<sub>a</sub> of TEST-09/10); the density-keyed
           C<sub>&#x03C1;</sub> drawn here lost its own head-to-head by &Delta;BIC&nbsp;+2843 even with &gamma; free (<Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>).
           <br />&bull; <strong>&rho;<sub>crit</sub> = 0.028&middot;V<sub>flat</sub><sup>0.5</sup></strong> (default since 2026-11-14; the archive&apos;s own form,
@@ -821,8 +821,8 @@ export default function GalaxyPlotter() {
           three models fit about equally well, which the chart beside it contradicts.) Fitting alone would
           not settle much anyway &mdash; what matters is whether a model makes a <em>different, testable
           prediction</em>, and the ensemble test
-          (SPARC RAR, ΔBIC=+184 with points as independent, ≈ +11 with the galaxy as the unit — a fit in <em>acceleration</em>, MOND&apos;s own variable, not in the density this
-          plotter uses; see <a href="/honest-assessment#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</a> for which
+          (SPARC RAR, ΔBIC=+184 with Υ frozen and points as independent, +2.7 by galaxy with Υ free per law — a fit in <em>acceleration</em>, MOND&apos;s own variable, not in the density this
+          plotter uses; see <a href="/test-record#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</a> for which
           test kills which version) shows Synchronism collapses to MOND when γ is freed — curve-equivalence
           at fitted γ only, not theory-equivalence. (Corrected 2026-08-09: this read &ldquo;the framework has no
           action, no Lagrangian, and no dynamics.&rdquo; It has all three, postulated in Appendix D of the
@@ -831,7 +831,7 @@ export default function GalaxyPlotter() {
           <a href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</a>.)
           The violet curves on this plotter are two display wirings of C<sub>&#x03C1;</sub> (division and quadrature), not
           solutions of any field equation — see the formula box below. See{' '}
-          <a href="/honest-assessment#test04a" style={{ color: 'var(--color-accent-blue)' }}>what the tests actually say →</a>
+          <a href="/test-record#test04a" style={{ color: 'var(--color-accent-blue)' }}>what the tests actually say →</a>
         </p>
         <div style={{
           background: 'rgba(245, 158, 11, 0.08)',
@@ -852,7 +852,7 @@ export default function GalaxyPlotter() {
           Any fixed A, including 4.6×10⁻⁵ at &gamma; = 2, is a point inside that search, so its likelihood can only be worse. The sizes, executed 2026-11-02 (explorer): at the formula&apos;s A = 4.6×10⁻⁵ with &gamma; free the best curve <em>is Newton&apos;s</em> (C &#x2248; 1 at the median point), &Delta;BIC +6593 against the acceleration law, with Newton alone at +6636; at &gamma; = 2 and that A it is +10 372; at the published A = 0.029 and &gamma; = 2, +16 486. The density law loses at every calibration tried, its own formula&apos;s included.
           The two fixed parameters save about 16 BIC units, which does not change the verdict. What the fit did not cover is the
           field-equation wiring with a floor; that is the separate knee-grid result on{' '}
-          <a href="/honest-assessment#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</a>. Source:{' '}
+          <a href="/test-record#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</a>. Source:{' '}
           <code style={{ fontSize: '0.78rem' }}>explorer/findings/the-argument-of-C-three-functions-each-killed-by-its-own-distinguishing-feature.md</code>, Result 3. V<sub>flat</sub> is taken from existing SPARC/MOND fits, not independently predicted. See <a href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>parameter derivations</a> for full accounting.
           <br /><br />
           <strong style={{ color: '#f59e0b' }}>γ note:</strong> the violet curve pins γ=2, which via γ=2/√N<sub>corr</sub> implies N<sub>corr</sub>=1 — stars treated as uncorrelated. No galaxy satisfies that; the data-preferred fit (γ≈0.49, ΔBIC=+7 vs +184 for γ=2, Υ frozen) implies N<sub>corr</sub>≈17, still not a physical correlated-star count. See <a href="/galaxy-rotation" style={{ color: 'var(--color-accent-blue)' }}>Galaxy Rotation</a> for the full both-directions contradiction.
@@ -881,7 +881,7 @@ export default function GalaxyPlotter() {
           <strong style={{ color: '#ef4444' }}>Why the stand-in misled (kept for the record):</strong>{' '}
           <em>(Precision 2026-09-15: the drawn stand-in, now dotted amber, contains no &#x03B3; and no &#x03C1;<sub>crit</sub> &mdash;
           see the formula box. The argument below is about the per-galaxy SPARC fits that stand-in was imitating.)</em>{' '}
-          Those per-galaxy fits use the same parametrization (&#x03B3;=2) that the RAR ensemble test <strong>disfavoured at ΔBIC=+184</strong> (Υ frozen; +46 with Υ free per law; points as independent; &asymp;&nbsp;+11, disfavoured at the threshold, with the galaxy as the unit). They still overlap MOND per-galaxy because &#x03C1;<sub>crit</sub> = A&middot;V<sub>flat</sub>&sup2; is <em>refit to each galaxy&apos;s own flat velocity</em> — that degree of freedom absorbs the shape mismatch one galaxy at a time. The ensemble RAR (all 2,807 SPARC data points — 175 galaxies — plotted together in acceleration space) is where &#x03B3;=2 dies: free-&#x03B3; converges to &#x03B3;&#x2248;0.49 with RMS identical to McGaugh-MOND to four digits. Per-galaxy shape recovery is not the same test as ensemble shape rejection.{' '}
+          Those per-galaxy fits use the same parametrization (&#x03B3;=2) that the RAR ensemble test <strong>disfavoured at ΔBIC=+184</strong> (Υ frozen, points as independent; with Υ free per law, +46 by point and +2.7 by galaxy, about 2&sigma;). They still overlap MOND per-galaxy because &#x03C1;<sub>crit</sub> = A&middot;V<sub>flat</sub>&sup2; is <em>refit to each galaxy&apos;s own flat velocity</em> — that degree of freedom absorbs the shape mismatch one galaxy at a time. The ensemble RAR (all 2,807 SPARC data points — 175 galaxies — plotted together in acceleration space) is where &#x03B3;=2 dies: free-&#x03B3; converges to &#x03B3;&#x2248;0.49 with RMS identical to McGaugh-MOND to four digits. Per-galaxy shape recovery is not the same test as ensemble shape rejection.{' '}
           <strong>Cross-system failure (locality no-go):</strong> a single global ρ<sub>crit</sub>(V<sub>flat</sub>) — no per-galaxy refit — exposes a ~1.7 dex offset between the local volumetric density ρ(r) and the observed g<sub>bar</sub> that MOND tracks. That cross-system gap is the reason local-density frameworks fail where MOND succeeds; the per-galaxy overlap you see here hides it by refitting ρ<sub>crit</sub> independently for each galaxy.
         </div>
         </details>
@@ -975,7 +975,7 @@ export default function GalaxyPlotter() {
           The stand-in is forced, not incidental: C(&#x03C1;) is a function of <em>local</em> density, while the
           rotation curve it needs to reproduce is organized by g<sub>bar</sub>, a <em>non-local</em>{' '}
           enclosed-mass acceleration — see the{' '}
-          <a href="/honest-assessment#structural-tensions" style={{ color: 'var(--color-accent-blue)' }}>
+          <a href="/open-tensions#structural-tensions" style={{ color: 'var(--color-accent-blue)' }}>
             local-vs-non-local structural no-go
           </a>{' '}
           for why a pointwise density map cannot in general reproduce an acceleration-space relation without
@@ -1024,8 +1024,8 @@ export default function GalaxyPlotter() {
         </div>
         </details>
 
-        <div className="card" style={{ marginBottom: '1.5rem' }}>
-          <h3>What You&apos;re Seeing</h3>
+        <details className="card" style={{ marginBottom: '1.5rem' }}>
+          <summary style={{ cursor: 'pointer', fontWeight: 600 }}>What each line is, in detail</summary>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
             The <span style={{ color: '#6b7280' }}>dashed line</span> is what rotation curves
             should look like with only visible matter (stars + gas). The
@@ -1051,8 +1051,7 @@ export default function GalaxyPlotter() {
             are compared like for like. MOND does not fit every galaxy here exactly: on DDO 154 at the default &Upsilon;<sub>disk</sub> = 0.5 it runs 2&ndash;8&nbsp;km/s above every point (about 15% on average; &chi;&sup2; &asymp; 1,080 on SPARC&apos;s errors), and 2&ndash;4&nbsp;km/s at 0.2, since the galaxy is mostly gas. Published MOND fits that let distance and inclination float within their errors do better; this page holds both fixed (recomputed from this page&apos;s arrays 2026-11-25). The standard published comparison is Li, Lelli, McGaugh &amp; Schombert 2018 (A&amp;A 615, A3), which fits every SPARC galaxy with the radial acceleration relation, M/L, distance and inclination free within priors; its DDO&nbsp;154 fit has not been compared with this page. The stand-in the framework needed to look like MOND is what the site labels a <em>reparametrization</em>; the
             density-keyed equation, given the same inputs, stops at its ceiling where the dots keep rising.
           </p>
-          
-        </div>
+        </details>
 
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>
           Note: the points and the gray line are SPARC&apos;s own tables (since 2026-10-26 and 2026-11-10). The MOND line uses one a&#x2080; = 1.2&times;10<sup>&minus;10</sup> m/s&sup2; and the simple interpolating function for every galaxy, with no external field and no distance or inclination uncertainty. The fits quoted elsewhere on the site vary those; this chart does not.

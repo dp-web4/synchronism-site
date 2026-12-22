@@ -272,12 +272,12 @@ export const REFUTATION_ROWS: RefutationRow[] = [
   },
   {
     n: 3,
-    what: 'RAR transition shape at the framework\'s own γ = 2 (ΔBIC = +184 by point, ≈ +11 by galaxy, both at Υ = 0.5; +46 and +2.7 with each law\'s own global Υ)',
+    what: 'RAR transition shape at the framework\'s own γ = 2 (ΔBIC = +46 by point and +2.7 by galaxy with each law\'s own global Υ; +184 by point with Υ frozen at 0.5)',
     ids: 'unnumbered (closed 2026-05-21)',
     root: 'The γ = 2 pin',
     whichC: 'C_g, keyed on observed acceleration',
     data: 'SPARC radial acceleration relation (2,807 points)',
-    convention: 'Effective-N. The +184 treats 2,807 points as independent; with the galaxy as the unit (measured N_eff ≈ 150, 2026-09-29) it is ΔBIC ≈ +11, 1.6σ with Υ, D, i frozen and 1.9–2.3σ with them refitted per galaxy under Li+2018 priors (explorer 2026-09-29): disfavoured at the threshold, not decisive. Refitting the nuisances does not narrow the galaxy-level interval. Both numbers hold Υ_disk = 0.5 for both laws. With one global Υ per law (γ = 2 best at 0.61, McGaugh at 0.54; same parameter count), ΔBIC is +46 by point (galaxy-block bootstrap 95%: −26 to +132) and +2.7 by galaxy. A noise-free twin puts a McGaugh world at +44 and a γ = 2 world at −43, so the data sit about 2σ from a γ = 2 world, in line with the 1.9–2.3σ from per-galaxy nuisances. Read this row as disfavoured at about 2σ. Every γ is itself a MOND μ, so this row selects among MOND\'s functions. With γ free at Υ = 0.5 the fit lands on MOND\'s simple μ (a reparametrization, not a refutation).',
+    convention: 'Effective-N. The +184 treats 2,807 points as independent and holds Υ_disk = 0.5 for both laws. With one global Υ per law (γ = 2 best at 0.61, McGaugh at 0.54; same parameter count), ΔBIC is +46 by point (galaxy-block bootstrap 95%: −26 to +132) and +2.7 by galaxy. A noise-free twin puts a McGaugh world at +44 and a γ = 2 world at −43, so the data sit about 2σ from a γ = 2 world, in line with the 1.9–2.3σ from per-galaxy nuisances. Read this row as disfavoured at about 2σ. Every γ is itself a MOND μ, so this row selects among MOND\'s functions. With γ free at Υ = 0.5 the fit lands on MOND\'s simple μ (a reparametrization, not a refutation).',
   },
   {
     n: 4,

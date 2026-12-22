@@ -9,7 +9,7 @@ type Status = 'all' | 'untested' | 'failed' | 'reparametrization' | 'speculative
 
 const predictions = [
   { domain: 'Cosmology', name: 'SPARC rotation curves (175 galaxies) — fit only with γ free and keyed on acceleration, where C(ρ) becomes MOND\'s interpolating function (ledger Bucket 3)', status: 'reparametrization' as const },
-  { domain: 'Cosmology', name: 'RAR transition shape with γ pinned at 2 (the framework\'s registered value) — lost to MOND on SPARC, ΔBIC = +184 with points as independent, ≈ +11 (1.6–2.2σ) with the galaxy as the unit: disfavoured at the threshold; recount pending the project lead (ledger Bucket 2)', status: 'failed' as const },
+  { domain: 'Cosmology', name: 'RAR transition shape with γ pinned at 2 (the framework\'s registered value) — lost to MOND on SPARC, ΔBIC = +2.7 by galaxy and +46 by point with each law\'s own Υ (+184 with Υ frozen): disfavoured at about 2σ; recount pending the project lead (ledger Bucket 2)', status: 'failed' as const },
   { domain: 'Cosmology', name: 'ALFALFA-SDSS TFR scatter (14,585 galaxies) — registered test (TEST-03) never run; the substitute SPARC environment run (TEST-03s) failed', status: 'untested' as const },
   { domain: 'Cosmology', name: 'CDM σ_int = 0.086 dex: not a BTFR scatter, it is independent of V (shuffled-V 0.0870 vs 0.0864), so no CDM verdict; like-for-like 0.073 dex in log V vs abundance matching 0.064 (corrected 2026-10-24; read "suspended" from 2026-10-09)', status: 'reparametrization' as const },
   { domain: 'Cosmology', name: 'a₀ = cH₀/(2π) — restates Milgrom\'s 1983 a₀ ~ cH₀ coincidence; the named calculation gives cH₀/2 (ledger Bucket 3)', status: 'reparametrization' as const },

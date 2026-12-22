@@ -183,7 +183,7 @@ export default function ChemistryCorrelationExplorer() {
           0/3 novel; the archive&apos;s later sessions demoted the remainder, and the count itself is a
           flagged ~57% overcount). What remains true is narrower: none was run against <em>this page&apos;s
           polynomial null specifically</em>. See the{' '}
-          <a href="/honest-assessment#research-outputs" style={{ color: 'var(--color-accent-blue)' }}>Research
+          <a href="/open-tensions#research-outputs" style={{ color: 'var(--color-accent-blue)' }}>Research
           Outputs audit</a> for the operative verdict.
         </div>
 

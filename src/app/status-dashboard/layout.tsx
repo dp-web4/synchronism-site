@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Status Dashboard',
-  description: 'Live tracking of prediction outcomes',
+  description: 'February 2026 snapshot, kept as history; current status is on Honest Assessment',
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {

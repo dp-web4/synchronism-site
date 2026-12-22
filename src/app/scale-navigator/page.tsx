@@ -132,9 +132,7 @@ export default function ScaleNavigator() {
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.95rem', margin: 0 }}>
             <strong>The claim:</strong> the same equation C(&#x03C1;) = tanh(&#x03B3; &middot; ln(&#x03C1;/&#x03C1;<sub>crit</sub> + 1))
             applies at every one of these scales. One function, 80 orders of magnitude, from Planck
-            to cosmic. Whether that claim survives testing is what the{' '}
-            <Link href="/top-5-tests" style={{ color: 'var(--color-accent-blue)' }}>top 5 tests</Link> are for.
-            One structural part is already answered, and the answer is no: a tanh of a log does its whole switch within
+            to cosmic. One structural part is already answered, and the answer is no: a tanh of a log does its whole switch within
             one to two decades of density (C from 0.1 to 0.9 spans 1.3 decades of &#x03C1;/&#x03C1;<sub>crit</sub> at
             &#x03B3; = 2 and 1.9 at &#x03B3; = 0.49), so a single switch cannot be doing work across 80. Each scale needs
             its own &#x03C1;<sub>crit</sub>, which is what the archive ledger records as refuted (S633).
@@ -147,7 +145,7 @@ export default function ScaleNavigator() {
             The framework asserts stars are <strong>uncorrelated</strong> (N<sub>corr</sub> = 1, &#x03B3; = 2),
             the same &#x03B3; as an ideal gas, and applies C(&#x03C1;) at this value to predict rotation
             curves. <strong style={{ color: '#ef4444' }}>However, &#x03B3;=2 is rejected on SPARC
-            RAR at &#x394;BIC=+184 with points as independent (Υ frozen; +46 with Υ free per law) (&asymp;&nbsp;+11, 1.6&ndash;2.2&sigma;, with the galaxy as the unit)</strong> — the data-preferred
+            RAR at &#x394;BIC=+184 with points as independent (Υ frozen; with Υ free per law, +46 by point and +2.7 by galaxy, about 2&sigma;)</strong> — the data-preferred
             free &#x03B3;&#x2248;0.49 equals MOND. Furthermore, &#x03B3;&#x2248;0.49 back-implies
             N<sub>corr</sub>&#x2248;17 (&ldquo;stars correlated in units of ~17&rdquo;), directly
             contradicting the N<sub>corr</sub>=1 independent-stars premise.

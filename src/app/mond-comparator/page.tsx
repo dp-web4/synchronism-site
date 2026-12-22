@@ -90,7 +90,7 @@ export default function MondComparator() {
         <div className="card card-highlight" style={{ marginBottom: '1.5rem' }}>
           <p style={{ color: 'var(--color-text-secondary)' }}>
             This page used to call wide-binary density dependence (TEST-02) &ldquo;the decisive discriminator&rdquo;. It
-            isn&apos;t. The density-keyed signal is too small for Gaia DR3, and the acceleration-keyed reading is MOND.
+            isn&apos;t. The density-keyed ratio is exactly 1, so no survey can see it, and the acceleration-keyed reading is MOND.
             The framework&apos;s two genuinely non-MOND features were the density keying and the bounded boost. The
             density keying fails on data (the environment test, and the locality argument on{' '}
             <Link href="/key-claims">Key Claims</Link>). The bounded boost fails the BTFR slope for caps

@@ -47,10 +47,12 @@ export default function Changelog() {
           <li><a href="#from-equation-walkthrough" style={{ color: 'var(--color-accent-blue)' }}>Equation Anatomy</a></li>
           <li><a href="#from-galaxy-plotter" style={{ color: 'var(--color-accent-blue)' }}>Galaxy Curve Plotter</a></li>
           <li><a href="#from-gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>γ Calculator</a></li>
+          <li><a href="#from-test-record" style={{ color: 'var(--color-accent-blue)' }}>Test Record</a></li>
           <li><a href="#from-measurement-without-observers" style={{ color: 'var(--color-accent-blue)' }}>Measurement Without Observers</a></li>
           <li><a href="#from-what-synchronism-is-not" style={{ color: 'var(--color-accent-blue)' }}>What Synchronism Is Not</a></li>
           <li><a href="#from-wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>Wide Binaries</a></li>
           <li><a href="#from-glossary" style={{ color: 'var(--color-accent-blue)' }}>Glossary</a></li>
+          <li><a href="#from-open-tensions" style={{ color: 'var(--color-accent-blue)' }}>Open Tensions</a></li>
           <li><a href="#from-coherence-function" style={{ color: 'var(--color-accent-blue)' }}>The Coherence Function</a></li>
           <li><a href="#from-fundamentals" style={{ color: 'var(--color-accent-blue)' }}>Fundamentals</a></li>
           <li><a href="#from-scale-invariance" style={{ color: 'var(--color-accent-blue)' }}>Scale Invariance</a></li>
@@ -62,6 +64,10 @@ export default function Changelog() {
           <li><a href="#from-sound-velocity" style={{ color: 'var(--color-accent-blue)' }}>Sound Velocity</a></li>
           <li><a href="#from-bao-coherence-modulation" style={{ color: 'var(--color-accent-blue)' }}>BAO Coherence Modulation (TEST-04)</a></li>
           <li><a href="#from-first-encounter" style={{ color: 'var(--color-accent-blue)' }}>First Encounter</a></li>
+          <li><a href="#from-entanglement-coherence" style={{ color: 'var(--color-accent-blue)' }}>Entanglement as Coherence</a></li>
+          <li><a href="#from-decoherence-mrh" style={{ color: 'var(--color-accent-blue)' }}>Decoherence at the MRH</a></li>
+          <li><a href="#from-top-5-tests" style={{ color: 'var(--color-accent-blue)' }}>Decisive Tests: Status</a></li>
+          <li><a href="#from-chemistry-phase-transitions" style={{ color: 'var(--color-accent-blue)' }}>Phase Transitions in Chemistry</a></li>
         </ul>
         <section id="from-home" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/" style={{ color: 'inherit' }}>Home (landing page)</Link></h2>
@@ -128,14 +134,14 @@ export default function Changelog() {
               environment null refuted a registered amplitude the framework&apos;s own mechanism puts
               ~10<sup>&minus;3</sup> dex below the kill bar. What survives as framework-specific: the
               boost ceiling and the γ=2 pin &mdash; and the second refutes a parameter that was never
-              derived. Full list — BTFR slope (TEST-09, registered kill fired 2026-07-14: prediction 3.3σ from the data, kill line crossed by about 1σ), dwarf DM fractions (TEST-10, SPARC&apos;s maximum observed f<sub>DM</sub> = 0.927 demands a boost of 13.7 at face value (about 7.5 survives at 3σ once distance, inclination, M/L and gas are propagated) that no candidate cosmic ratio supplies, 2026-07-15 &mdash; lead corrected 2026-08-10 from &ldquo;69% of SPARC above the 68.5% ceiling,&rdquo; which holds only under the underived convention B<sub>max</sub> = 1/Ω<sub>m</sub>; under Ω<sub>m</sub>/Ω<sub>b</sub> ≈ 6.40 the SPARC median passes), environment null (registered run r²=0.0001 vs &gt;20% claim), RAR shape (γ=2, ΔBIC=+184 at frozen Υ, by point; conservative ≥+33; free-γ→MOND (Modified Newtonian Dynamics) &mdash; <em>target corrected 2026-09-08</em>: this kills the γ=2 pin in the <strong>acceleration-keyed</strong> realization the fit actually ran (C used as an implicit μ on g<sub>obs</sub>); the framework&apos;s stated <strong>density-keyed</strong> law C(ρ) is refuted separately &mdash; head-to-head on SPARC at ΔBIC +2843 with free γ, by the boost ceiling, and at the solar Oort limit &mdash; and its one registered per-object test (globular clusters, γ=2) came back a <em>fork</em>, not a kill; see <Link href="/honest-assessment#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>), Cassini/SPARC joint squeeze (TEST-25, 13.8σ fiducial on the calibrated footing, empty intersection between the SPARC-preferred γ and the Solar System bound), Bell/CHSH substrate test (Bet B1, refuted on both no-signaling arms) &mdash; the last two added 2026-07-30 after two simulated-visitor personas independently found them executed and badged Failed elsewhere on the site but missing from this count, with no stated reason</span>
+              derived. Full list — BTFR slope (TEST-09, registered kill fired 2026-07-14: prediction 3.3σ from the data, kill line crossed by about 1σ), dwarf DM fractions (TEST-10, SPARC&apos;s maximum observed f<sub>DM</sub> = 0.927 demands a boost of 13.7 at face value (about 7.5 survives at 3σ once distance, inclination, M/L and gas are propagated) that no candidate cosmic ratio supplies, 2026-07-15 &mdash; lead corrected 2026-08-10 from &ldquo;69% of SPARC above the 68.5% ceiling,&rdquo; which holds only under the underived convention B<sub>max</sub> = 1/Ω<sub>m</sub>; under Ω<sub>m</sub>/Ω<sub>b</sub> ≈ 6.40 the SPARC median passes), environment null (registered run r²=0.0001 vs &gt;20% claim), RAR shape (γ=2, ΔBIC=+184 at frozen Υ, by point; conservative ≥+33; free-γ→MOND (Modified Newtonian Dynamics) &mdash; <em>target corrected 2026-09-08</em>: this kills the γ=2 pin in the <strong>acceleration-keyed</strong> realization the fit actually ran (C used as an implicit μ on g<sub>obs</sub>); the framework&apos;s stated <strong>density-keyed</strong> law C(ρ) is refuted separately &mdash; head-to-head on SPARC at ΔBIC +2843 with free γ, by the boost ceiling, and at the solar Oort limit &mdash; and its one registered per-object test (globular clusters, γ=2) came back a <em>fork</em>, not a kill; see <Link href="/test-record#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>), Cassini/SPARC joint squeeze (TEST-25, 13.8σ fiducial on the calibrated footing, empty intersection between the SPARC-preferred γ and the Solar System bound), Bell/CHSH substrate test (Bet B1, refuted on both no-signaling arms) &mdash; the last two added 2026-07-30 after two simulated-visitor personas independently found them executed and badged Failed elsewhere on the site but missing from this count, with no stated reason</span>
                   </div>
                 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/#terms-on-this-page" style={{ color: 'var(--color-accent-blue)' }}>/#terms-on-this-page</Link></p>
             <details><summary style={{ cursor: 'pointer' }}>2026-09-23 revision note: the “So this count is not evidence against the claims”…</summary>2026-09-23: the &ldquo;So this count is not evidence against the claims&rdquo; clause added after graduate-physics and researcher visitor
-                personas both made the point. 2026-09-15: auditor named and the calibration statement corrected after a researcher visitor found /research-philosophy saying &ldquo;external domain-expert audit&rdquo; and &ldquo;the control was run&rdquo; while /for-researchers said it never was; the archive record shows LLM auditors and one self-scored in-distribution arm. The cell as it read before: &ldquo;Validated&rdquo; claims surviving audit: <strong style={{ color: 'var(--color-text-secondary)' }}>0 of 6</strong> — all demoted (current ledger: 5 reparametrizations; the sixth, the BTFR slope, moved to the refutation column 2026-07-14). Across <em>all</em> audited claims the canonical count is <strong>0 of 9</strong> (6 demoted claims, of which only 2 are confirmed to have carried a &ldquo;Validated&rdquo; badge, plus 3 swept later &mdash; see the <Link href="/honest-assessment#research-outputs" style={{ color: 'var(--color-accent-blue)' }}>Research Outputs</Link> section; this cell quoted only the 6-claim subtotal until 2026-09-08). Instrument-limited: the same audit false-flags 6/6 genuine discoveries as reparametrizations — kept in a separate cell from the data-driven refutations for that reason</details>
+                personas both made the point. 2026-09-15: auditor named and the calibration statement corrected after a researcher visitor found /research-philosophy saying &ldquo;external domain-expert audit&rdquo; and &ldquo;the control was run&rdquo; while /for-researchers said it never was; the archive record shows LLM auditors and one self-scored in-distribution arm. The cell as it read before: &ldquo;Validated&rdquo; claims surviving audit: <strong style={{ color: 'var(--color-text-secondary)' }}>0 of 6</strong> — all demoted (current ledger: 5 reparametrizations; the sixth, the BTFR slope, moved to the refutation column 2026-07-14). Across <em>all</em> audited claims the canonical count is <strong>0 of 9</strong> (6 demoted claims, of which only 2 are confirmed to have carried a &ldquo;Validated&rdquo; badge, plus 3 swept later &mdash; see the <Link href="/open-tensions#research-outputs" style={{ color: 'var(--color-accent-blue)' }}>Research Outputs</Link> section; this cell quoted only the 6-claim subtotal until 2026-09-08). Instrument-limited: the same audit false-flags 6/6 genuine discoveries as reparametrizations — kept in a separate cell from the data-driven refutations for that reason</details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/#alive-or-dead" style={{ color: 'var(--color-accent-blue)' }}>/#alive-or-dead</Link></p>
@@ -273,20 +279,6 @@ export default function Changelog() {
       </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
-            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#gc-fork</Link></p>
-            <details style={{ marginTop: '0.35rem' }}>
-                <summary style={{ cursor: 'pointer' }}>2026-10-31 revision note: The 2026-10-30 version scored paired per-cluster differences of residuals between…</summary>
-                The 2026-10-30 version scored paired per-cluster differences of residuals between two laws. For two laws A and B the
-                difference is (s<sub>obs</sub> − s<sub>A</sub>) − (s<sub>obs</sub> − s<sub>B</sub>) = s<sub>B</sub> − s<sub>A</sub>: the observed slope cancels
-                exactly. Shuffling the observed slopes across clusters reproduces every difference and its bootstrap width to the last
-                printed digit. So its numbers (Newton ahead of MOND+EFE at 8σ, of γ&nbsp;=&nbsp;2 at 4.4σ, the external-field-free corner
-                10.6σ behind MOND+EFE, and the rows separated at 6.6σ or more) measured how far apart the models are, cluster by
-                cluster, not which one the data prefer. Caught independently by the explorer (2026-10-30) and a researcher
-                simulated-visitor persona (2026-10-31). The arithmetic in{' '}
-                <code style={{ fontSize: '0.75rem' }}>maintainer/scripts/gc_row_differences_cluster_bootstrap.py</code> is right; the statistic was the error.
-              </details>
-          </div>
-          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment</Link></p>
             <details>
   <summary style={{ cursor: 'pointer' }}>2026-09-22 revision note: “construction nulls” read “theorem” until 2026-09-14. Until 2026-09-05 this line…</summary>
@@ -373,41 +365,6 @@ export default function Changelog() {
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
-            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#what-was-tested" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#what-was-tested</Link></p>
-            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>2026-09-05 revision note: Until 2026-09-05 the environment row of the classification table read…</summary>
-  <p>Until 2026-09-05 the environment row of the classification table read &ldquo;the cleanest kill on the list&rdquo;; it was reclassified as registration-specific once the equation&apos;s own ambient-density lever was computed.</p>
-</details>
-          </div>
-          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
-            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#what-was-tested" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#what-was-tested</Link></p>
-            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>2026-10-12 revision note: The a₀(z) row of the classification table previously read “anchor-dominated”…</summary>
-  <p>The a&#x2080;(z) row of the classification table previously read &ldquo;anchor-dominated&rdquo;, &ldquo;no anchor-independent number&rdquo; and &ldquo;RC100 says the opposite&rdquo;; the counting rule was stated 2026-10-10 and the slope and CI level added 2026-10-12.</p>
-</details>
-          </div>
-          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
-            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#density-form-free-null" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#density-form-free-null</Link></p>
-            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>Undated revision note: The density-adds-nothing result sat in the explorer’s findings for three…</summary>
-  <p>The density-adds-nothing result sat in the explorer&apos;s findings for three months without reaching this page.</p>
-</details>
-          </div>
-          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
-            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#gc-fork</Link></p>
-            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>2026-10-08 revision note: The globular-cluster decision rule was first stated beside the table…</summary>
-  <p>The globular-cluster decision rule was first stated beside the table on 2026-10-08; until then the table carried verdicts with no rule.</p>
-</details>
-          </div>
-          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
-            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#landscape" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#landscape</Link></p>
-            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>2026-08-09 revision note: This field-equation note dates from 2026-07-14 and was corrected 2026-08-09…</summary>
-  <p>This field-equation note dates from 2026-07-14 and was corrected 2026-08-09, after the explorer found Appendix D on 2026-08-08 and AI simulated-visitor passes flagged the AQUAL/TEST-25 contradiction.</p>
-</details>
-          </div>
-          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#plain-summary" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#plain-summary</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
   <summary style={{ cursor: 'pointer' }}>2026-12-16 revision note: Until 2026-12-16 a 432-word paragraph headed “What failed, in one…</summary>
@@ -419,6 +376,13 @@ export default function Changelog() {
             <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
           <summary style={{ cursor: 'pointer' }}>2026-12-18 revision note: the authorship paragraph shortened; the decisions table moved under its own heading</summary>
           The &ldquo;Who is doing this work&rdquo; paragraph above the first heading ran to about 250 words and carried a history note: until 2026-11-11 five notes on the site said &ldquo;expert review&rdquo; or &ldquo;independent reviews&rdquo;, and all five were simulated-visitor personas. The paragraph now states who does the work in about 110 words. The 13-row table of decisions queued on the project lead, which sat right after the beginner box, now has its own heading (Decisions Pending on the Project Lead) below the count and the refutation ledger; its anchor <code>#pending-decisions</code> is unchanged.
+        </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-22 revision note: page split in three</summary>
+          The page had grown past 30,000 words. The sections from What Was Tested to TEST-04a moved to Test Record, and those from Is &gamma; universal? to the A2ACW self-audit moved to Open Tensions. The text moved unchanged apart from cross-references, one corrected figure (next notes) and the galaxy-level &Delta;BIC. Old links to moved sections redirect.
         </details>
           </div>
         </section>
@@ -1440,6 +1404,13 @@ export default function Changelog() {
         </div>
         </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-rotation" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-rotation</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-22 revision note: one galaxy-level figure for the &gamma; = 2 pin</summary>
+          Sixteen source files quoted &Delta;BIC &asymp; +11 (1.6&ndash;2.2&sigma;) with the galaxy as the unit. That number (1.6&sigma; with &Upsilon;, D and i frozen, measured N<sub>eff</sub> &asymp; 150) held &Upsilon; at 0.5 for both laws. With each law&apos;s own &Upsilon; it is +2.7, about 2&sigma;, and the pages now quote that. The verdict (disfavoured, not decisive) is unchanged. The note saying TEST-05 was never run as registered was also stale: its environment prediction was run and failed.
+        </details>
+          </div>
         </section>
         <section id="from-mond-unification" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/mond-unification" style={{ color: 'inherit' }}>Relation to MOND</Link></h2>
@@ -1932,6 +1903,51 @@ export default function Changelog() {
 </details>
           </div>
         </section>
+        <section id="from-test-record" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/test-record" style={{ color: 'inherit' }}>Test Record</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/test-record#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>/test-record#gc-fork</Link></p>
+            <details style={{ marginTop: '0.35rem' }}>
+                <summary style={{ cursor: 'pointer' }}>2026-10-31 revision note: The 2026-10-30 version scored paired per-cluster differences of residuals between…</summary>
+                The 2026-10-30 version scored paired per-cluster differences of residuals between two laws. For two laws A and B the
+                difference is (s<sub>obs</sub> − s<sub>A</sub>) − (s<sub>obs</sub> − s<sub>B</sub>) = s<sub>B</sub> − s<sub>A</sub>: the observed slope cancels
+                exactly. Shuffling the observed slopes across clusters reproduces every difference and its bootstrap width to the last
+                printed digit. So its numbers (Newton ahead of MOND+EFE at 8σ, of γ&nbsp;=&nbsp;2 at 4.4σ, the external-field-free corner
+                10.6σ behind MOND+EFE, and the rows separated at 6.6σ or more) measured how far apart the models are, cluster by
+                cluster, not which one the data prefer. Caught independently by the explorer (2026-10-30) and a researcher
+                simulated-visitor persona (2026-10-31). The arithmetic in{' '}
+                <code style={{ fontSize: '0.75rem' }}>maintainer/scripts/gc_row_differences_cluster_bootstrap.py</code> is right; the statistic was the error.
+              </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/test-record#what-was-tested" style={{ color: 'var(--color-accent-blue)' }}>/test-record#what-was-tested</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
+  <summary style={{ cursor: 'pointer' }}>2026-09-05 revision note: Until 2026-09-05 the environment row of the classification table read…</summary>
+  <p>Until 2026-09-05 the environment row of the classification table read &ldquo;the cleanest kill on the list&rdquo;; it was reclassified as registration-specific once the equation&apos;s own ambient-density lever was computed.</p>
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/test-record#what-was-tested" style={{ color: 'var(--color-accent-blue)' }}>/test-record#what-was-tested</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
+  <summary style={{ cursor: 'pointer' }}>2026-10-12 revision note: The a₀(z) row of the classification table previously read “anchor-dominated”…</summary>
+  <p>The a&#x2080;(z) row of the classification table previously read &ldquo;anchor-dominated&rdquo;, &ldquo;no anchor-independent number&rdquo; and &ldquo;RC100 says the opposite&rdquo;; the counting rule was stated 2026-10-10 and the slope and CI level added 2026-10-12.</p>
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/test-record#density-form-free-null" style={{ color: 'var(--color-accent-blue)' }}>/test-record#density-form-free-null</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
+  <summary style={{ cursor: 'pointer' }}>Undated revision note: The density-adds-nothing result sat in the explorer’s findings for three…</summary>
+  <p>The density-adds-nothing result sat in the explorer&apos;s findings for three months without reaching this page.</p>
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/test-record#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>/test-record#gc-fork</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
+  <summary style={{ cursor: 'pointer' }}>2026-10-08 revision note: The globular-cluster decision rule was first stated beside the table…</summary>
+  <p>The globular-cluster decision rule was first stated beside the table on 2026-10-08; until then the table carried verdicts with no rule.</p>
+</details>
+          </div>
+        </section>
         <section id="from-measurement-without-observers" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/measurement-without-observers" style={{ color: 'inherit' }}>Measurement Without Observers</Link></h2>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
@@ -2207,6 +2223,16 @@ export default function Changelog() {
 </details>
           </div>
         </section>
+        <section id="from-open-tensions" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/open-tensions" style={{ color: 'inherit' }}>Open Tensions</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/open-tensions#landscape" style={{ color: 'var(--color-accent-blue)' }}>/open-tensions#landscape</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
+  <summary style={{ cursor: 'pointer' }}>2026-08-09 revision note: This field-equation note dates from 2026-07-14 and was corrected 2026-08-09…</summary>
+  <p>This field-equation note dates from 2026-07-14 and was corrected 2026-08-09, after the explorer found Appendix D on 2026-08-08 and AI simulated-visitor passes flagged the AQUAL/TEST-25 contradiction.</p>
+</details>
+          </div>
+        </section>
         <section id="from-coherence-function" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/coherence-function" style={{ color: 'inherit' }}>The Coherence Function</Link></h2>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
@@ -2231,6 +2257,13 @@ export default function Changelog() {
   <summary style={{ cursor: 'pointer' }}>2026-12-15 revision note: Corrected 2026-12-15 (arithmetic checked). (1) The Hill exponent n and…</summary>
   Corrected 2026-12-15 (arithmetic checked). (1) The Hill exponent n and 2&#x03B3; were called &ldquo;the same quantity&rdquo;; they coincide only at 1. (2) The three &ldquo;refuted&rdquo; forms were rescaled to +1.4, +2.8 and +3.4 by dividing the whole &Delta;BIC, penalty included; scaling only the fit part gives about +6, +7 and +8. The verdict (not refuted) is unchanged. (3) &ldquo;Why log?&rdquo; said the log maps 38 orders of magnitude into something tanh can differentiate between; the rise covers one to two. (4) The bounded output was called an &ldquo;information-theoretically necessary compression&rdquo;; no theorem was given. (5) Crystal lattices were an example of C &rarr; 1, against the &#x03B3; rule on the next page.
 </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/coherence-function" style={{ color: 'var(--color-accent-blue)' }}>/coherence-function</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-22 revision note: two stale figures</summary>
+          The box on the g<sub>bar</sub>-keyed reading gave an excess of 0.8&ndash;1.8 dex and said it could never reach 0.1437 dex RMS. The excess at the fitted a&#x2080;&prime; is 0.47&ndash;1.48 dex, and the RMS statement was a comparison that had not been run. The Cassini lines said only &delta; = 6 passes; on the calibrated footing &delta; = 3 passes at 1.3&sigma;.
+        </details>
           </div>
         </section>
         <section id="from-fundamentals" style={{ scrollMarginTop: '5rem' }}>
@@ -2351,6 +2384,53 @@ export default function Changelog() {
             <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
           <summary style={{ cursor: 'pointer' }}>2026-12-20 revision note: the walk starts with ice</summary>
           Until 2026-12-20 the order was density, the equation, ice, the &gamma; dial, galaxies, failures. Ice now comes first, and the &gamma; section is a side trip at the bottom of the page.
+        </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/first-encounter" style={{ color: 'var(--color-accent-blue)' }}>/first-encounter</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-22 revision note: equation folded</summary>
+          The formula, &gamma;, tanh and ln moved from the text of Section C into an optional fold.
+        </details>
+          </div>
+        </section>
+        <section id="from-entanglement-coherence" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/entanglement-coherence" style={{ color: 'inherit' }}>Entanglement as Coherence</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/entanglement-coherence" style={{ color: 'var(--color-accent-blue)' }}>/entanglement-coherence</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-22 revision note: the mechanism is marked as excluded</summary>
+          The page explained Bell correlations by a phase pattern &ldquo;established at creation&rdquo; that both particles sample. That is a common cause, which Bell experiments exclude. The badge was Speculative. A list renaming quantum-information operations and an N<sub>corr</sub>(A, B) equation were cut.
+        </details>
+          </div>
+        </section>
+        <section id="from-decoherence-mrh" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/decoherence-mrh" style={{ color: 'inherit' }}>Decoherence at the MRH</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/decoherence-mrh" style={{ color: 'var(--color-accent-blue)' }}>/decoherence-mrh</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-22 revision note: claims the page could not support removed</summary>
+          The page said the MRH &ldquo;fills this gap&rdquo; in decoherence theory with a quantitative framework, and gave a threshold on &gamma;. It has no rate of its own, and the &gamma; formula is audited-negative.
+        </details>
+          </div>
+        </section>
+        <section id="from-top-5-tests" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/top-5-tests" style={{ color: 'inherit' }}>Decisive Tests: Status</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/top-5-tests" style={{ color: 'var(--color-accent-blue)' }}>/top-5-tests</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-22 revision note: cut to a short status page</summary>
+          The ranked list has been empty since August 2026. The long cards were removed; each test&apos;s record is on its tier page, and the dark-energy detail is on Dark Energy &amp; DESI.
+        </details>
+          </div>
+        </section>
+        <section id="from-chemistry-phase-transitions" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/chemistry-phase-transitions" style={{ color: 'inherit' }}>Phase Transitions in Chemistry</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/chemistry-phase-transitions" style={{ color: 'var(--color-accent-blue)' }}>/chemistry-phase-transitions</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-22 revision note: no exponents, rather than exponents 2&times; off</summary>
+          The page said C(&rho;) misses critical exponents by about 2&times;. It has no critical point, so it predicts none; the 2&times; compared mean-field theory with experiment.
         </details>
           </div>
         </section>

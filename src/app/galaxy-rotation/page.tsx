@@ -77,7 +77,7 @@ export default function GalaxyRotation() {
             γ = ½ that is Milgrom&apos;s simple μ with a₀ = 2a₀′. It was <em>not</em> evaluated explicitly on
             g<sub>bar</sub> (which would give an additive floor g<sub>bar</sub> + 2a₀′, not MOND), and not on ρ.
             So every quantitative galaxy fit on this page is a fit in MOND&apos;s own variable; the density-keyed law is
-            tested on the <Link href="/honest-assessment#gc-fork" style={{ color: '#ef4444' }}>Honest Assessment</Link>{' '}
+            tested on the <Link href="/test-record#gc-fork" style={{ color: '#ef4444' }}>Honest Assessment</Link>{' '}
             (head-to-head ΔBIC +2843, the Oort limit, and the globular-cluster fork).
           </span>
         </div>
@@ -88,7 +88,7 @@ export default function GalaxyRotation() {
           enclosed-mass acceleration. A pointwise map cannot in general reproduce an acceleration-space
           relation across systems with different mass geometries except by per-system calibration &mdash; see
           the{' '}
-          <Link href="/honest-assessment#structural-tensions" style={{ color: 'var(--color-accent-blue)' }}>
+          <Link href="/open-tensions#structural-tensions" style={{ color: 'var(--color-accent-blue)' }}>
             local-vs-non-local structural no-go
           </Link>. The{' '}
           <Link href="/galaxy-plotter" style={{ color: 'var(--color-accent-blue)' }}>Galaxy Curve Plotter</Link>&apos;s
@@ -280,10 +280,8 @@ export default function GalaxyRotation() {
             sample and did not trip TEST-03&apos;s kill criterion: at N = 14,585, R² = 0.14 implies p of order 10<sup>&minus;500</sup>, not
             5&times;10<sup>&minus;6</sup> — the pair is self-consistent only at SPARC scale, TEST-05&apos;s sample.
             TEST-03&apos;s actual environment-density result on this sample was never computed as registered.
-            TEST-05, which does own this statistic on its registered terms, met its own criterion (rejecting
-            independence), and the result is not MOND-shared: the two frameworks&apos; environment levers differ by ~50&times;&ndash;5,000&times; (local
-            density vs external acceleration), so the axis discriminates; honest status is &ldquo;never run as
-            registered.&rdquo; Full trace on{' '}
+            TEST-05 is <strong>Failed</strong>: its environment prediction was run (r&sup2; = 0.0001 against a claim of more than 20%).{' '}
+            Full trace on{' '}
             <Link href="/tier-1-existing#TEST-03" style={{ color: 'var(--color-accent-blue)' }}>Tier 1: TEST-03</Link>{' '}
             and <Link href="/tier-1-existing#TEST-05" style={{ color: 'var(--color-accent-blue)' }}>TEST-05</Link>.
           </p>
@@ -421,7 +419,7 @@ export default function GalaxyRotation() {
             reparametrization of the RAR, buying Δχ² &lt; 1 for one degree of freedom. (Bookkeeping:
             a₀ is floated in both arms, so Δk = 1 — McGaugh&apos;s ν is fitted with k = 1 (a₀), the free-γ
             compander with k = 2 (a₀, γ); see <code style={{ fontSize: '0.78rem' }}>explorer/scripts/rar_transition_shape_real_sparc.py</code>,
-            where the BIC is computed as <code style={{ fontSize: '0.78rem' }}>bic(ssr_F,2) &minus; bic(ssr_M,1)</code>.) Note the contrast with the γ=2 row: ΔBIC = +184 there (points as independent; &asymp;&nbsp;+11 with the galaxy as the unit) is <em>pure likelihood</em>{' '}
+            where the BIC is computed as <code style={{ fontSize: '0.78rem' }}>bic(ssr_F,2) &minus; bic(ssr_M,1)</code>.) Note the contrast with the γ=2 row: ΔBIC = +184 there (points as independent, Υ frozen; +2.7 by galaxy with Υ free per law) is <em>pure likelihood</em>{' '}
             (Δk = 0). The two numbers do different work and are not one ladder. Every γ is a MOND interpolating function: C &asymp; γx in the deep regime, so a₀ = a₀′/γ, and γ only picks the transition shape and the return exponent q = 2γ. So there is no γ at which the compander is distinct from MOND in kind. The γ = 2 result selects among MOND&apos;s functions (disfavoured at about 2σ once each law has its own Υ), and free γ at Υ = 0.5 lands near the simple μ.
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem' }}>
@@ -535,7 +533,7 @@ export default function GalaxyRotation() {
             (−9,576 vs −0.32 ± 0.47 mas/cy). That empties the point-level SPARC intersection without the quadrupole
             (ΔBIC +59 to reach 0.87). At galaxy level it does not: the published-nuisance interval reaches 0.95, so a reading
             with no external-field effect survives at γ ≈ 0.87–0.95 for about 1.2σ of SPARC cost, less than the ~2σ the
-            Q₂-passing γ ≳ 1.5 was thought to need (with SPARC&apos;s a₀ at each γ no γ up to 3 passes Q₂, 2026-11-06). For readings with no external field, the binding Solar-System number is 0.87, not 1.5. <strong>In one line:</strong> the &#x03B3; SPARC prefers (0.489 &plusmn; 0.11) sits about 3.5&sigma; below that floor on statistical error alone, which is the known failure of MOND&apos;s simple &mu; in the inner Solar System; with an external field (QUMOND) no &#x03B3; from 0.3 to 3 passes Cassini at stellar-population M/L; without one, the window is &#x03B3; &asymp; 0.87&ndash;0.95 on a reading that still needs a rule for which acceleration enters C. <strong>Globular clusters disfavour that corner at about 3σ; they do not close it</strong> (explorer 2026-10-30, registered): refit per law with a photometric tidal-radius prior, the compander at γ = 0.9 with no external field costs Δχ² = +54 ± 19 against Newton (cluster bootstrap; +93 ± 32 with tangential-or-isotropic orbits), conditional on the mass model. The statistic sits in the deep regime, where only a₀′/γ enters, so this is MOND-without-EFE&apos;s disfavouring, inherited. (<Link href="/honest-assessment#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>GC table</Link>).
+            Q₂-passing γ ≳ 1.5 was thought to need (with SPARC&apos;s a₀ at each γ no γ up to 3 passes Q₂, 2026-11-06). For readings with no external field, the binding Solar-System number is 0.87, not 1.5. <strong>In one line:</strong> the &#x03B3; SPARC prefers (0.489 &plusmn; 0.11) sits about 3.5&sigma; below that floor on statistical error alone, which is the known failure of MOND&apos;s simple &mu; in the inner Solar System; with an external field (QUMOND) no &#x03B3; from 0.3 to 3 passes Cassini at stellar-population M/L; without one, the window is &#x03B3; &asymp; 0.87&ndash;0.95 on a reading that still needs a rule for which acceleration enters C. <strong>Globular clusters disfavour that corner at about 3σ; they do not close it</strong> (explorer 2026-10-30, registered): refit per law with a photometric tidal-radius prior, the compander at γ = 0.9 with no external field costs Δχ² = +54 ± 19 against Newton (cluster bootstrap; +93 ± 32 with tangential-or-isotropic orbits), conditional on the mass model. The statistic sits in the deep regime, where only a₀′/γ enters, so this is MOND-without-EFE&apos;s disfavouring, inherited. (<Link href="/test-record#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>GC table</Link>).
             It is also inherited, not framework-specific &mdash; at γ = &frac12; the compander <em>is</em> simple μ.{' '}
             <strong>Two Solar-System bounds, two observables.</strong> The compander returns to Newton as a power law,
             1 &minus; C &asymp; 2x<sup>&minus;2γ</sup>, and that tail is what the perihelion bound (γ &lt; 0.87 excluded) probes.

@@ -1088,6 +1088,17 @@ RETIRED = [
     (r">Genuine Contributions<|>Discovery Rate<", "2026-11-14", "47 / 1.4% are internal-consistency survivors, not discoveries (landing)"),
     (r"First working AI-to-AI adversarial peer review|First sustained autonomous AI research program", "2026-11-14",
      "unsurveyed priority claim; the audit's measured specificity is 0/6"),
+    # Added 2026-12-22: corrections had reached one page and not the copies.
+    (r"disfavou?red at the threshold(,| rather than| \(|,? not)", "2026-12-22", "the ~+11 (1.6-2.2 sigma) galaxy-level figure froze Upsilon; quote +2.7 by galaxy with each law's own Upsilon, about 2 sigma"),
+    (r"(≈|&asymp;)(&nbsp;| )\+11(,| by galaxy| with the galaxy| \(1\.6| scored by)", "2026-12-22", "galaxy-level Delta BIC is +2.7 with each law's own Upsilon (about 2 sigma)"),
+    (r"both particles sample the same|phase pattern\s+that was established at creation", "2026-12-22", "a pattern fixed at creation is a common cause; Bell experiments exclude it"),
+    (r"MRH fills this gap|the boundary that decoherence theory lacks", "2026-12-22", "the MRH supplies no rate and no derived threshold"),
+    (r"never reach 0\.1437", "2026-12-22", "that comparison was never run; best RMS distance from the RAR curve alone is ~0.12 dex"),
+    (r"only the sharp end|&delta; = 6 passes with M/L free", "2026-12-22", "calibrated footing: delta = 3 passes Cassini at 1.3 sigma (bulges removed, M/L free)"),
+    (r"no critic has seen them yet|the critic has not been run", "2026-12-22", "the A2ACW pilot ran 2026-12-20: 24/41 known named, 22/41 fresh also flagged"),
+    (r"Live tracking of prediction outcomes", "2026-12-22", "Status Dashboard is a February 2026 snapshot"),
+    (r"TEST-05, which does own this statistic", "2026-12-22", "TEST-05's environment prediction was run and failed"),
+    (r"over 30,000 words", "2026-12-22", "Honest Assessment was split; it is about 12,000 words"),
 ]
 
 # Numbers that may appear only with their qualifier nearby (within CONTEXT_LINES lines either side).

@@ -35,14 +35,18 @@ Synchronism calls that bubble of neighbours the MRH. Density, measured inside th
   },
   {
     title: 'The Coherence Function',
-    content: `Feed that density into: C(ρ) = tanh(γ · ln(ρ/ρ_crit + 1)).
-The symbol γ (gamma) is a dial for how gradual the switch is (there is an optional note on it at the bottom of this page). ρ_crit is the reference density where the switch is partway on.
-What tanh does, in plain words: it is an S-shaped curve, like a dimmer switch — flat at first, then rising, then levelling off near 1. Feed it a small number and it outputs nearly 0; feed it a large number and it outputs nearly 1, with no abrupt jump.
-What ln does, in plain words: it squashes huge ranges, so 10×, 100× and 1000× the reference density become evenly spaced steps. That lets one dimmer switch cover densities that differ by many factors of ten.
-Out comes a number between 0 and 1, a crowding score. Zero means sparse: few neighbours. One means densely packed: everything interacting.
-It was proposed as a measure of parts acting together, but it only sees crowding, not marching.
+    content: `Put that density into the equation and out comes a number between 0 and 1: a crowding score. Near 0 means sparse, with few neighbours. Near 1 means densely packed.
+
+The score was meant to measure parts acting together. But it only sees crowding, not marching.
 
 So it gets ice backwards. Ice is less crowded than water, which is why it floats, and the equation scores it as less coherent than water. What makes ice is how the molecules are arranged, not how tightly they are packed.`,
+    equation: `C(ρ) = tanh(γ · ln(ρ/ρ_crit + 1))
+
+ρ_crit is the reference density where the switch is partway on. γ (gamma) is a dial for how gradual the switch is; there is an optional note on it at the bottom of this page.
+
+What tanh does: it is an S-shaped curve, like a dimmer switch. A small number in gives nearly 0; a large number gives nearly 1, with no abrupt jump.
+
+What ln does: it squashes huge ranges, so 10×, 100× and 1000× the reference density become evenly spaced steps. That lets one switch cover densities that differ by many factors of ten.`,
     highlight: 'It sees crowding, so it gets ice backwards',
   },
   {
@@ -64,7 +68,9 @@ Synchronism tried a third answer: where matter is thin, gravity gets a boost, an
     title: 'Where It Fails',
     content: `Melting points of solids, predicted from the coherence formula: off by 53% on average. Superconductor Tc (the temperature below which a material superconducts):
     6.5× wrong (607 K predicted for YBCO, a copper-oxide high-temperature superconductor; 93 K actual).
-In galaxies, where it was tested hardest, the density version loses too. You can see that yourself in the next step.`,
+In galaxies, where it was tested hardest, the density version loses too. You can see that yourself in the next step.
+
+The question is still open: is there a rule that says what ice, cells and cities must all do, one that could turn out to be false?`,
     highlight: 'Honest about limits',
   },
 ];
@@ -223,6 +229,14 @@ export default function FirstEncounter() {
         <p style={{ color: 'var(--color-text-secondary)', lineHeight: 1.8, whiteSpace: 'pre-line' }}>
           {prose(part.content)}
         </p>
+        {'equation' in part && part.equation && (
+          <details style={{ marginTop: '0.75rem' }}>
+            <summary style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', cursor: 'pointer' }}>Show the equation (optional)</summary>
+            <span style={{ display: 'block', marginTop: '0.35rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)', lineHeight: 1.7, whiteSpace: 'pre-line' }}>
+              {prose(part.equation)}
+            </span>
+          </details>
+        )}
         {'numbers' in part && part.numbers && (
           <details style={{ marginTop: '0.75rem' }}>
             <summary style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', cursor: 'pointer' }}>For physicists: the numbers</summary>

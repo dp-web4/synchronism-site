@@ -16,6 +16,14 @@ export default function HardProblem() {
       <ValidationBadge status="speculative" label="Proposed Reframing — not a finding" />
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
+        <p>
+          David Chalmers&apos; &ldquo;hard problem of consciousness&rdquo; asks: why does subjective
+          experience exist at all? Why isn&apos;t there just information processing without any
+          &ldquo;what it&apos;s like&rdquo; to be that processor?
+        </p>
+        <p>
+          Synchronism offers an answer. It is an idea, not a result, and nobody can test it yet.
+        </p>
         <div style={{ padding: '0.85rem 1.1rem', background: 'rgba(245,158,11,0.08)', borderRadius: '6px', borderLeft: '3px solid #f59e0b', marginBottom: '1.5rem' }}>
           <h3 style={{ color: '#f59e0b', marginTop: 0, marginBottom: '0.5rem', fontSize: '1rem' }}>
             What this page is, and isn&apos;t
@@ -30,16 +38,11 @@ export default function HardProblem() {
             <li><strong>The convergence has a dependency problem.</strong> The seven approaches (the Consciousness Demo draws an eighth row hollow: it has no critical point) share underlying assumptions, so they agree on the threshold by construction &mdash; an internal consistency check, not independent confirmation.</li>
             <li><strong>The threshold has never been tested against C.</strong> The one cited test ({' '}
               <a href="https://github.com/dp-web4/gnosis-research" style={{ color: 'var(--color-accent-blue)' }}>gnosis-research</a>{' '}
-              Session 63) measured SNARC salience &mdash; a different variable with no calibration to C &mdash;
+              Session 63) measured SNARC salience (an attention score built from surprise, novelty, arousal, conflict and reward) &mdash; a different variable with no calibration to C &mdash;
               so the C&nbsp;&#x2248;&nbsp;0.50 threshold is untestable as stated, not empirically refuted. See{' '}
               <Link href="/consciousness-threshold" style={{ color: 'var(--color-accent-blue)' }}>Consciousness Threshold</Link>.</li>
           </ul>
         </div>
-        <p>
-          David Chalmers&apos; &ldquo;hard problem of consciousness&rdquo; asks: why does subjective
-          experience exist at all? Why isn&apos;t there just information processing without any
-          &ldquo;what it&apos;s like&rdquo; to be that processor?
-        </p>
         <p>
           Synchronism&apos;s answer: the question dissolves when you stop assuming experience is
           separate from the physical process.

@@ -241,8 +241,8 @@ export default function ResearchPhilosophy() {
           structure from CAMEL/MetaGPT, failure modes from the multi-agent-systems literature. The
           contribution would be a measured answer to whether the audit can tell a discovery from a reparametrization, not
           the protocol. <strong>Control status:</strong> In-distribution canonical arm run 2026-05-22 (6/6 genuine discoveries
-          false-flagged under the literal rule, scored by one LLM that knew every answer); out-of-distribution,
-          post-cutoff, citation-stripped arm never run. Items for a small in-house pilot of that arm (82 claims) were selected and frozen on 2026-12-19 (commit <code>5565a4a</code>); the critic has not been run.
+          false-flagged under the literal rule, scored by one LLM that knew every answer); the full out-of-distribution,
+          post-cutoff, citation-stripped arm, with more than one vendor, has not been run. A small in-house pilot of it ran on 2026-12-20, with Claude in every role and 82 claims published after the model&apos;s training cutoff. The critic flagged and correctly named 24 of 41 known results. It also flagged 22 of 41 fresh results as already known, usually by naming a related result that doesn&apos;t contain the claim. So &ldquo;this is just X&rdquo; from our critic counts only once someone shows that X contains the claim.
         </p>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
           <strong>What the 2026-05-22 benchmark was:</strong> six canonical discoveries (Dirac, Bell, BCS, Higgs, Hawking,
@@ -288,7 +288,7 @@ export default function ResearchPhilosophy() {
           audited claims, 0 of 9 survived</strong> (the 6 demoted claims (only 2 confirmed to have carried a &ldquo;Validated&rdquo; badge) plus the top 3 of the ~47,
           swept 2026-07-03; auditor uncalibrated: positive control and post-cutoff arm not run). <strong>The nine were not a random draw:</strong> the six are the claims that had been promoted and later demoted, and the three are the ones ranked highest; so 0 of 9 describes the archive&apos;s most visible claims, not the method&apos;s yield on a typical session; each resolved as a reparametrization of known physics, an internal-consistency finding, or a null
           result. The rest are ~47 candidates not yet individually audited &mdash; an open count, not an outcome (see{' '}
-          <a href="/honest-assessment#research-outputs" style={{ color: 'var(--color-accent-blue)' }}>honest assessment</a>{' '}
+          <a href="/open-tensions#research-outputs" style={{ color: 'var(--color-accent-blue)' }}>honest assessment</a>{' '}
           for the audited-vs-pending breakdown). <strong>Who audited:</strong> LLM agents, not an external human domain
           expert &mdash; the archive&apos;s autonomous AI research sessions (e.g. Session #581) and this site&apos;s AI explorer
           and maintainer tracks, often acting on AI simulated-visitor-persona reports. No record of an outside physicist reviewing these

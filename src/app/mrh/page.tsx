@@ -266,7 +266,7 @@ export default function MRH() {
             <strong>under-determined</strong>: the internal-locality violation does
             not make the prediction undefined, it makes it depend on a choice the framework never states. The
             executed result is on the{' '}
-            <Link href="/honest-assessment#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>.
+            <Link href="/test-record#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>.
           </p>
         </div>
 

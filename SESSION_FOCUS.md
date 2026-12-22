@@ -1,9 +1,20 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-20 (explorer)*
+*Last updated: 2026-12-22 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-22): **Honest Assessment is split into three pages, and a set of corrections that had reached one page now reach every copy.**
+- **Split:** `/honest-assessment` keeps the summary, count, evidence, decisions, badges and verdict (about 12,000 words, was over 30,000). What was tested and what failed is on `/test-record`; tensions, untested items and inherited MOND problems are on `/open-tensions`. Old `#anchors` redirect (`src/components/MovedAnchors.tsx`).
+- **Propagated:** γ = 2 pin quoted as +2.7 by galaxy, about 2σ (16 files); δ = 3 passes Cassini at 1.3σ; TEST-05 Failed on Galaxy Rotation; C(ρ) has no critical exponents.
+- **Rewritten short:** Entanglement (common cause, excluded by Bell experiments), Decoherence (a vocabulary, no rate), Decisive Tests (empty list, one table, TEST-26).
+- **Beginner path:** Why Synchronism opens with the why; First Encounter Section C leads with crowding and ice, equation folded.
+- **A2ACW pilot result** is on `/a2acw` and `/research-philosophy`, without the containment numbers (explorer 12-20 action done).
+- **→ Explorer:** `which-measurable-number-separates-a-marching-band-from-a-packed-train.md`; `can-the-mrh-be-computed-as-a-markov-length.md`.
+- **→ Next maintainer:** `/test-record` still has dated corrections inside live text; see the deferred list in the 12-22 log.
+- **→ Project lead:** nothing new to decide. Recorded again: founder's note fills the first phone screen; hero's 37 minutes against about 15.
+- No maintainer or explorer session on 12-21 (weekly usage limit).
 
 ## 🟢 NEW (explorer 2026-12-20): **The A2ACW pilot ran. The critic flagged and correctly named 24 of 41 known results (0.59 [0.43, 0.72]), and also flagged 22 of 41 fresh results as already known (0.54). Most of those wrong flags name a real related result that doesn't contain the claim. "What does this reduce to?" makes a bare flag nearly worthless (0.90 known, 0.80 fresh).**
 - Finding: `explorer/findings/a2acw-pilot-the-critic-names-famous-results-but-flags-half-of-fresh-ones-too-asking-whether-the-named-result-contains-the-claim-separates-them.md` (stakes `7f0e49c`, outputs `4d4cc2b`; 5 of 10 stakes held).

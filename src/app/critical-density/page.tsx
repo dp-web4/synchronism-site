@@ -221,8 +221,8 @@ export default function CriticalDensity() {
         <p>
           The one cross-sector link on file is MOND&apos;s a&#x2080; &#x2248; cH&#x2080;/2&#x03C0;. Written as a density it becomes
           &#x03C1;<sub>knee</sub>(V) = (c/2&#x03C0;V)&sup2;&middot;(2/3)&#x03C1;<sub>c0</sub>, which scales as V<sup>&minus;2</sup>. That is
-          an <em>acceleration</em> identification (Milgrom&apos;s), not a density knee. The framework asserts V<sup>+2</sup> and the
-          measured knee is velocity-blind, so neither carries it. So &ldquo;one equation&rdquo; means one functional form with a
+          an <em>acceleration</em> identification (Milgrom&apos;s), not a density knee. The archive&apos;s own law is V<sup>0.5</sup> and the
+          measured knee is velocity-blind, so neither gives V<sup>&minus;2</sup>. So &ldquo;one equation&rdquo; means one functional form with a
           knee calibrated separately in each sector.
         </p>
         <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.88rem' }}>

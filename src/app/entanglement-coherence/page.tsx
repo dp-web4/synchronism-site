@@ -4,102 +4,53 @@ import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import RelatedConcepts from '@/components/RelatedConcepts';
 import ValidationBadge from '@/components/ValidationBadge';
-import EquationDisplay from '@/components/EquationDisplay';
 
 export default function EntanglementCoherence() {
   return (
     <>
       <Breadcrumbs currentPath="/entanglement-coherence" />
       <h1>Entanglement as Coherence</h1>
-      <ValidationBadge status="speculative" />
+      <ValidationBadge status="audited-negative" label="Mechanism excluded by Bell experiments" />
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         <p>
-          Quantum entanglement &mdash; the &ldquo;spooky action at a distance&rdquo; that troubled
-          Einstein &mdash; is reframed in Synchronism as <strong>shared coherence</strong>. Two
-          entangled particles don&apos;t communicate faster than light. They share a &#x03B3; parameter
-          because their N<sub>corr</sub> values are correlated from the moment of creation.
+          The archive&apos;s idea was that two entangled particles share a phase pattern set when they were created, and
+          that measuring them reads that shared pattern. No signal passes between them; they agree because they started
+          out the same.
         </p>
-
-        <h2>The Mechanism</h2>
         <p>
-          When two particles are created in an entangled state (e.g., parametric down-conversion
-          producing correlated photon pairs), they share a common phase pattern. In Synchronism&apos;s
-          language:
+          <strong>Experiments rule this out.</strong> A pattern fixed at creation is what physicists call a common cause,
+          and Bell showed in 1964 that common causes have a ceiling. In the usual test, a number called S can be at most 2
+          if the particles only carry shared instructions, nothing travels faster than light, and the measurement
+          settings are chosen independently of the pair.
         </p>
-        <EquationDisplay size="md" label="Entangled pair: correlated N_corr">
-          N<sub>corr</sub>(A, B) = N<sub>corr</sub>(A) + N<sub>corr</sub>(B) &minus; N<sub>shared</sub>
-        </EquationDisplay>
         <p>
-          The shared correlations (N<sub>shared</sub>) mean that particle A&apos;s &#x03B3; parameter
-          is not independent of particle B&apos;s. They are part of the same coherence unit. Measuring
-          one doesn&apos;t &ldquo;signal&rdquo; the other &mdash; it resolves a shared phase pattern
-          that was established at creation.
+          Quantum mechanics allows S up to 2.83. The first loophole-free experiment measured S = 2.42 &plusmn; 0.20{' '}
+          (<a href="https://arxiv.org/abs/1508.05949" style={{ color: 'var(--color-accent-blue)' }}>Hensen et al. 2015</a>), and later ones agree with far better
+          statistics. So the shared pattern, on its own, cannot be how entanglement works.
         </p>
 
-        <h2>Non-Locality Without Signaling</h2>
-        <div className="grid-2" style={{ marginBottom: '1.5rem' }}>
-          <div className="card">
-            <h3 style={{ color: '#38bdf8' }}>What Entanglement IS</h3>
-            <ul style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-              <li>Correlated &#x03B3; parameters from shared origin</li>
-              <li>Phase patterns that span spatial separation</li>
-              <li>Statistical correlations in measurement outcomes</li>
-              <li>A coherence bond between subsystems</li>
-            </ul>
-          </div>
-          <div className="card">
-            <h3 style={{ color: 'var(--color-accent-violet)' }}>What Entanglement IS NOT</h3>
-            <ul style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-              <li>Faster-than-light communication</li>
-              <li>A physical &ldquo;link&rdquo; through space</li>
-              <li>Something that requires consciousness to resolve</li>
-              <li>A violation of relativistic causality</li>
-            </ul>
-          </div>
-        </div>
-
-        <h2>Breaking Entanglement = MRH Crossing</h2>
-        <p>
-          Entanglement is famously fragile. Any interaction with the environment &ldquo;destroys&rdquo;
-          it. In Synchronism, this has a precise meaning:
+        <h2>What would get around it</h2>
+        <p style={{ color: 'var(--color-text-secondary)' }}>
+          A local account has to drop one of Bell&apos;s assumptions. The one usually named is that the settings are
+          independent of the particles; dropping it is called superdeterminism. The archive has no model that does this and
+          gets the quantum correlations out. Calling the shared pattern &ldquo;non-local&rdquo; does not help either, unless
+          something says how it produces S above 2, and nothing here does.
         </p>
-        <div className="card card-highlight" style={{ margin: '1rem 0' }}>
-          <p style={{ fontSize: '1.05rem', color: 'var(--color-text-primary)' }}>
-            <strong>Decoherence of entanglement = MRH crossing between the entangled subsystems.</strong>
-          </p>
-          <p style={{ color: 'var(--color-text-secondary)', marginBottom: '0.5rem' }}>
-            When environment interactions increase N<sub>corr</sub> for one particle, its &#x03B3;
-            drops. The shared coherence between the pair weakens until the correlations between
-            A and B fall below the noise floor. They have crossed each other&apos;s MRH. The
-            entanglement is &ldquo;broken&rdquo; &mdash; not by observation, but by loss of
-            shared coherence.
-          </p>
-        </div>
-
-        <h2>Bell Inequalities</h2>
-        <p>
-          Bell&apos;s theorem proves that no local hidden variable theory can reproduce quantum
-          correlations. Synchronism does not dispute this. Shared &#x03B3; is not a local hidden
-          variable &mdash; it is a non-local coherence parameter established at creation and maintained
-          until MRH crossing. The Bell correlations arise because both particles sample the same
-          phase pattern, not because they communicate.
+        <p style={{ color: 'var(--color-text-secondary)' }}>
+          The idea also has a single clock that updates the whole grid, which raises its own Bell question. That one is
+          discussed under <Link href="/#bell-and-clock" style={{ color: 'var(--color-accent-blue)' }}>Bell and the clock</Link>.
         </p>
 
-        <h2>Implications for Quantum Information</h2>
-        <p>
-          If entanglement is shared coherence, then:
+        <h2>What is left</h2>
+        <p style={{ color: 'var(--color-text-secondary)' }}>
+          A vocabulary. Entanglement swapping, distillation and entropy can all be redescribed as moving or concentrating
+          &ldquo;shared coherence&rdquo;, but the descriptions predict nothing that standard quantum information theory
+          doesn&apos;t already predict.
         </p>
-        <ul style={{ color: 'var(--color-text-secondary)' }}>
-          <li><strong>Entanglement swapping</strong> = transferring shared &#x03B3; to a new pair</li>
-          <li><strong>Quantum teleportation</strong> = using shared coherence to reconstruct a phase pattern</li>
-          <li><strong>Entanglement distillation</strong> = concentrating shared N<sub>corr</sub></li>
-          <li><strong>Entanglement entropy</strong> = a measure of how much &#x03B3; is shared vs. individual</li>
-        </ul>
-
-        <p style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem', marginTop: '1.5rem' }}>
-          These reframings do not yet produce quantitatively different predictions from standard
-          quantum information theory. They are a conceptual mapping, not a new formalism.
+        <p style={{ color: 'var(--color-text-secondary)' }}>
+          <strong>Open question:</strong> is there a rule on a local grid, with its assumption about settings stated, that
+          reaches S = 2.83 and stops there? A rule that did would be worth testing. None has been written.
         </p>
 
         <div style={{ marginTop: '2rem', display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
@@ -107,7 +58,7 @@ export default function EntanglementCoherence() {
             Next: Born Rule: An Equivalent Formulation &rarr;
           </Link>
           <Link href="/quantum-predictions" className="btn-secondary">
-            Testable Predictions
+            Quantum Predictions
           </Link>
         </div>
       </section>

@@ -151,7 +151,7 @@ export default function ForResearchers() {
           knee in 28 of 28 clusters): on the registered Wilson profile every cluster fits worse than Newton, &Sigma;&chi;&sup2; 435,974 against 358 (explorer
           2026-12-05, PREREG <code>4c8395c</code>; the registered bootstrap z = 2.96 misses its threshold of 3 by letter, a statistic that falls as the effect grows; the earlier
           isolated-cluster runs, 1.9&sigma; hard-edged and 3.6&sigma; King post hoc, are superseded),{' '}
-          <a href="/honest-assessment#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>details</a>). So the last cell the site calls open is open only on the
+          <a href="/test-record#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>details</a>). So the last cell the site calls open is open only on the
           non-conservative reading, and closed on the other (the self-force identity is in the 2026-09-17 ledger block). Until the project lead rules,
           &ldquo;C(&rho;)&rdquo; names a family of interpolating functions with two candidate dynamics, not a theory with one
           set of predictions. Which one, if either, the framework means is the next research question, ahead of any new
@@ -255,7 +255,7 @@ export default function ForResearchers() {
           The galaxy-sector form of this is stated above: no galaxy-scale prediction that differs from MOND exists on a surviving
           branch of <em>this framework</em>. (The external-field-free corner, γ&nbsp;≈&nbsp;0.87–0.95, is not a defined model until a rule says which acceleration enters C; read on a system&apos;s internal acceleration it differs from MOND-with-EFE only
           the way MOND without its external field does; globular clusters disfavour it at about 3σ, conditional on the mass model, and its trend is wrong at both ends of Chae 2023&apos;s two published wide-binary points (<Link href="/wide-binaries#efe-free-corner" style={{ color: 'var(--color-accent-blue)' }}>Wide Binaries</Link>),
-          <Link href="/honest-assessment#gc-fork" style={{ color: 'var(--color-accent-blue)' }}> GC table</Link>.)
+          <Link href="/test-record#gc-fork" style={{ color: 'var(--color-accent-blue)' }}> GC table</Link>.)
           The one live distinct thread nearby, refraction, belongs to Refracted Gravity.
         </div>
         <div id="relativistic-gaps" style={{ fontSize: '0.9rem', color: 'var(--color-text-secondary)', borderLeft: '3px solid #ef4444', paddingLeft: '0.75rem', margin: '0 0 1rem' }}>
@@ -305,7 +305,7 @@ export default function ForResearchers() {
           planets.{' '}
           <strong>C<sub>g</sub></strong> = tanh(&gamma;&nbsp;ln(1 + g<sub>obs</sub>/a&#x2080;&prime;)), the same shape keyed on
           observed acceleration as an implicit &mu;: the RAR shape fit (&gamma; = 0.489; &Delta;BIC +184 by point at
-          &gamma; = 2, &asymp; +11 by galaxy, both at &Upsilon; = 0.5; +46 and +2.7 with each law&apos;s own global &Upsilon;) and the Cassini squeeze (TEST-25).{' '}
+          &gamma; = 2, at &Upsilon; = 0.5; +46 by point and +2.7 by galaxy with each law&apos;s own global &Upsilon;) and the Cassini squeeze (TEST-25).{' '}
           <strong>C<sub>a</sub></strong> = &Omega;<sub>m</sub> + (1 &minus; &Omega;<sub>m</sub>)&middot;x/(1+x),
           x = (g<sub>bar</sub>/a&#x2080;)<sup>1/&phi;</sup> (&phi; = 1.618, the golden ratio; the exponent 0.618 was fitted and then named), evaluated explicitly at g<sub>bar</sub>: a floored simple-&mu;
           with an asserted exponent that no archive document derives (the 2026-09-17 check found the TEST-09 kill does not
@@ -1112,7 +1112,7 @@ export default function ForResearchers() {
             statistical only. Quote the residuals, not ratios to the Newtonian residual: under a Plummer profile Newton&apos;s own
             residual is +0.021 ± 0.027, consistent with zero, so ratios to it swing from 3.7× to 9× while the density residual stays
             put (corrected 2026-09-24; this line previously said the opposite, and{' '}
-            <Link href="/honest-assessment#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link> had the right form).{' '}
+            <Link href="/test-record#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link> had the right form).{' '}
             <strong>Tides and the contested clusters:</strong> dispersion bins beyond 0.98 of the catalogue tidal radius (a model-computed column: Baumgardt &amp; Hilker tabulate Jacobi radii from Webb et al. 2013 eq. 8 using the N-body mass and a Newtonian Galactic potential, so the cut inherits Newtonian tides; source stated 2026-10-10) were
             cut, and constant anisotropy was scanned (β from −0.6 to +0.8). Tidal heating and unbound extra-tidal stars inside
             r<sub>t</sub> were <em>not</em> modelled. The ≥ 10-bin cut leaves 42 clusters at R<sub>GC</sub> ≤ 22 kpc. That
@@ -1124,7 +1124,7 @@ export default function ForResearchers() {
             ρ<sub>c</sub> ∈ 0.0039–0.0079 M<sub>☉</sub>/pc³ (γ = 0.489) and 0.0735–0.078 (γ = 2), sliding as
             e<sup>1/γ</sup> between them. <strong>Quote this window with its γ attached; it is meaningless without one.</strong> Full result,
             robustness table and the γ fork it opens for this framework specifically:{' '}
-            <Link href="/honest-assessment#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>.
+            <Link href="/test-record#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>.
           </p>
 
         </div>

@@ -486,7 +486,7 @@ export default function TwoReframes() {
             mechanism-dependence a real instrument-effect claim would need to show. This reframe is not free:
             it is the same absolute-time interpretation that produces the
             15&ndash;27 order-of-magnitude Lorentz-violation naturalness gap documented on{' '}
-            <Link href="/honest-assessment#structural-tensions" style={{ color: 'var(--color-accent-blue)' }}>
+            <Link href="/open-tensions#structural-tensions" style={{ color: 'var(--color-accent-blue)' }}>
               Honest Assessment
             </Link>. The only place mechanism-dependence could still show up is relocated, not open: a
             discrete substrate sampled slightly differently by different patterns, at the LIV order &mdash;

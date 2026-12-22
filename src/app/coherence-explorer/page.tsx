@@ -142,7 +142,7 @@ export default function CoherenceExplorer() {
               {PRESET_CAPTIONS.map(p => (
                 <button key={p.g} type="button" onClick={() => setGamma(p.g)} title={p.label}
                   style={{ fontSize: '0.72rem', padding: '0.2rem 0.5rem', borderRadius: '0.3rem', cursor: 'pointer',
-                    border: `1px solid ${Math.abs(gamma - p.g) < 0.005 ? '#8b5cf6' : 'var(--color-border)'}`,
+                    border: `1px solid ${Math.abs(gamma - p.g) < 0.005 ? '#8b5cf6' : '#64748b'}`,
                     background: Math.abs(gamma - p.g) < 0.005 ? 'rgba(139,92,246,0.18)' : 'transparent',
                     color: 'var(--color-text-secondary)' }}>
                   {p.short}

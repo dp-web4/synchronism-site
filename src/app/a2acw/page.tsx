@@ -25,7 +25,7 @@ export default function A2ACW() {
           and nobody has counted the claims the loop rejected. A coded pilot of 92 ledger corrections found that reading the program&apos;s own documents changed
           verdicts only about the record (what was tested, which row), never about the world. So on this evidence A2ACW is
           not a generator of physics. Its working filter was the external oracle. What has not been measured is whether the
-          protocol can recognise a genuinely novel result at all: that needs the post-cutoff arm, which has not been run. The items for a small in-house pilot were selected and frozen on 2026-12-19; no critic has seen them yet.{' '}
+          protocol can recognise a genuinely novel result at all: that needs results published after the model&apos;s training cutoff, and the full test, with more than one vendor&apos;s model, has not been run. A small in-house pilot of it ran on 2026-12-20, with Claude in every role and 82 claims published after the model&apos;s training cutoff. The critic flagged and correctly named 24 of 41 known results. It also flagged 22 of 41 fresh results as already known, usually by naming a related result that doesn&apos;t contain the claim. So &ldquo;this is just X&rdquo; from our critic counts only once someone shows that X contains the claim.{' '}
           <a href="#oracle-thesis" style={{ color: 'var(--color-accent-blue)' }}>Details below &darr;</a>
         </div>
 
@@ -226,7 +226,7 @@ export default function A2ACW() {
             public archive; a representative one is{' '}
             <a href="https://github.com/dp-web4/Synchronism/blob/main/Research/Session611_Stellar_Markov_Blankets.md" style={{ color: 'var(--color-accent-blue)' }}>Session 611 (Stellar Markov Blankets)</a>,
             whose prediction P611.2 was executed seven months later &mdash; see the{' '}
-            <Link href="/honest-assessment#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>globular-cluster fork</Link>.
+            <Link href="/test-record#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>globular-cluster fork</Link>.
           </p>
           <p style={{ fontFamily: 'monospace', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
             CCH = (AFR &times; 0.25) + (CF &times; 0.25) + (EVR &times; 0.30) + (FDI &times; 0.20)

@@ -649,7 +649,7 @@ export default function ParameterDerivations() {
               which divides every cluster&apos;s stellar M/L<sub>V</sub> by 3.175 and pushes 96% of 167 clusters below
               M/L<sub>V</sub> = 1.2, beneath any 12 Gyr metal-poor population. So this row&apos;s parameter is refuted on
               SPARC by its <em>value</em> and on clusters by its <em>mass budget</em>; item 3&apos;s A is refuted on clusters by
-              its <em>location</em>. Full result: <Link href="/honest-assessment#gc-fork" style={{ color: '#f59e0b' }}>Honest Assessment</Link>.
+              its <em>location</em>. Full result: <Link href="/test-record#gc-fork" style={{ color: '#f59e0b' }}>Honest Assessment</Link>.
             </p>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', background: 'rgba(245,158,11,0.07)', border: '1px solid rgba(245,158,11,0.35)', borderRadius: '0.375rem', padding: '0.5rem 0.75rem' }}>
               <strong style={{ color: '#f59e0b' }}>And freeing this parameter does not repair the galaxy sector &mdash; it makes it
@@ -663,7 +663,7 @@ export default function ParameterDerivations() {
               none. So this row&apos;s number is refuted, but replacing it with a better number does not rescue anything: the
               failure is that a switch keyed to <em>local density</em> turns on inside the baryonic disc. The ceiling is a symptom;
               the argument of C is the disease. See{' '}
-              <Link href="/honest-assessment#gc-fork" style={{ color: '#f59e0b' }}>Honest Assessment</Link> for the table.
+              <Link href="/test-record#gc-fork" style={{ color: '#f59e0b' }}>Honest Assessment</Link> for the table.
             </p>
             <p style={{ color: 'var(--color-text-secondary)' }}>
               <a href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</a> calls

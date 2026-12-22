@@ -70,7 +70,21 @@ export const navigationTree: NavigationTree = {
       href: '/honest-assessment',
       desc: 'What works, what failed, what we don\'t know',
       keywords: ['honest', 'failures', 'limitations', 'status', 'assessment', 'transparency'],
-      related: ['/why-synchronism', '/chemistry-limitations', '/research-philosophy', '/what-synchronism-is-not'],
+      related: ['/test-record', '/open-tensions', '/why-synchronism', '/research-philosophy', '/what-synchronism-is-not'],
+    },
+    {
+      title: 'Test Record',
+      href: '/test-record',
+      desc: 'Every test that was run and what failed, in full: the detail behind Honest Assessment',
+      keywords: ['tested', 'failed', 'failures', 'results', 'globular clusters', 'TEST-04a', 'gc-fork'],
+      related: ['/honest-assessment', '/open-tensions', '/tier-1-existing', '/test-catalog'],
+    },
+    {
+      title: 'Open Tensions',
+      href: '/open-tensions',
+      desc: 'Where the framework strains, what is untested, and the problems it inherits from MOND',
+      keywords: ['tensions', 'untested', 'Hubble tension', 'H0', 'landscape', 'inherited problems', 'research outputs'],
+      related: ['/honest-assessment', '/test-record', '/dark-energy', '/mond-unification'],
     },
     {
       title: 'Key Claims',
@@ -592,8 +606,8 @@ export const navigationTree: NavigationTree = {
     {
       title: 'Status Dashboard',
       href: '/status-dashboard',
-      desc: 'Live tracking of prediction outcomes',
-      keywords: ['status', 'dashboard', 'tracking', 'outcome', 'prediction'],
+      desc: 'February 2026 snapshot, kept as history; current status is on Honest Assessment',
+      keywords: ['dashboard', 'snapshot', 'history'],
       related: ['/publication-roadmap', '/honest-assessment'],
     },
     {
@@ -609,7 +623,7 @@ export const navigationTree: NavigationTree = {
     {
       title: 'Interactive Tools',
       href: '/interactive-tools',
-      desc: 'Index of all tools: Coherence Explorer, Galaxy Plotter, γ Calculator, and more',
+      desc: 'Index of the main tools: Coherence Explorer, Galaxy Plotter, γ Calculator, and more',
       keywords: ['interactive', 'tools', 'index', 'explorer', 'plotter', 'calculator'],
       related: ['/coherence-explorer', '/galaxy-plotter', '/gamma-calculator'],
     },

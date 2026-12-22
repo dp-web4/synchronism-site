@@ -90,8 +90,7 @@ export default function QuantumPredictions() {
             <p style={{ color: 'var(--color-text-secondary)', marginTop: '0.5rem' }}>
               CHSH Bell violation decays exponentially but revives at specific distances
               determined by environmental geometry. <strong>arXiv 2508.07046</strong> (&ldquo;Geometry-Controlled
-              Freezing and Revival of Bell Nonlocality&rdquo;) matches this pattern directly. The oscillatory
-              revival at distance nodes is confirmed by multiple sources.
+              Freezing and Revival of Bell Nonlocality&rdquo;) describes this pattern. That is one paper, and its existence does not test this framework.
             </p>
             <p style={{ color: 'var(--color-accent-warm)', fontSize: '0.85rem' }}>
               <strong>Prior art:</strong> Non-monotonic Bell violation behavior in structured environments

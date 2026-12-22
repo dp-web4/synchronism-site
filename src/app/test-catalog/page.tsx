@@ -393,7 +393,7 @@ export default function TestCatalog() {
             S = 1.98, nonlocal-grid arm S = 2.0, the framework&apos;s own density substrate S = 1.85. <strong>Refuted</strong> (a
             construction check, not data; see{' '}
             <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>).</li>
-          <li>B2 RAR transition shape at &#x03B3; = 2 (refuted under the registered point-level criterion, &Delta;BIC +184; &asymp;&nbsp;+11 with the galaxy as the unit; +46 and +2.7 with each law&apos;s own global &Upsilon;: disfavoured at about 2&sigma;, recount pending the project lead) &middot; B3 consciousness threshold C &asymp; 0.50
+          <li>B2 RAR transition shape at &#x03B3; = 2 (refuted under the registered point-level criterion, &Delta;BIC +184 with points as independent and &Upsilon; frozen; +46 and +2.7 with each law&apos;s own global &Upsilon;: disfavoured at about 2&sigma;, recount pending the project lead) &middot; B3 consciousness threshold C &asymp; 0.50
             (untested; the one test ran on a different variable) &middot; B4 compatibility scaling (heterogeneous case run 2026-09-25: refuted as stated;
             the surviving 1/&lang;C&rang; holds by construction, so reparametrization) &middot; B5 f(N) reconstruction rate (not yet derived) &middot; B6 non-monogamous entanglement (gated on B1,
             which failed) &middot; B7 vacuum Umklapp (Planck-suppressed).</li>

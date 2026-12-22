@@ -32,13 +32,6 @@ export default function GammaParameter() {
         <EquationDisplay size="lg" label="Proposed as a transition sharpness; it sets the initial slope and the tail exponent 2γ (a Hill exponent only in 1 + x)">
           &#x03B3; = 2 / &#x221A;N<sub>corr</sub>
         </EquationDisplay>
-        <p style={{ color: 'var(--color-text-muted)', fontSize: '0.82rem' }}>
-          Corrected 2026-07-27: this label previously read &ldquo;coupling strength&rdquo; &mdash; the wrong
-          <em> kind</em> of quantity. The Hill identity on{' '}
-          <Link href="/coherence-function" style={{ color: 'var(--color-accent-blue)' }}>Coherence Function</Link>{' '}
-          makes γ a log-log slope (Hill index n = 2γ), not a coupling.
-        </p>
-
         <p>
           In the proposal, &#x03B3; (gamma) was the single parameter that determines which regime a system is in,
           and it depended on only one thing: <strong>N<sub>corr</sub></strong>, the number of particles
@@ -145,7 +138,7 @@ export default function GammaParameter() {
         <p style={{ color: 'var(--color-text-secondary)' }}>
           The galaxy rung &mdash; the only one tested quantitatively &mdash; refutes the premise from both
           directions: pinning &#x03B3; = 2 (from N<sub>corr</sub> = 1) is rejected on the SPARC RAR at
-          &#x0394;BIC = +184 (Υ frozen; +46 with Υ free per law; with the 2,807 points treated as independent; scored by galaxy, 2026-09-29, the margin is ΔBIC ≈ +11, 1.6–2.2σ: disfavoured at the threshold, not decisive), and the data-preferred &#x03B3; &#x2248; 0.49 back-implies
+          &#x0394;BIC = +184 (Υ frozen, 2,807 points treated as independent; with Υ free per law, +46 by point and +2.7 by galaxy, about 2σ, not decisive), and the data-preferred &#x03B3; &#x2248; 0.49 back-implies
           N<sub>corr</sub> &#x2248; 17, contradicting the independent-stars premise that licensed
           N<sub>corr</sub> = 1 in the first place. On the chemistry rung, N<sub>corr</sub> is read backward
           from &#x03B3;. Across all 17 scales, the formula has never <em>predicted</em> an

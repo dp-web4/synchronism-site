@@ -20,8 +20,8 @@ export default function ChemistryPhaseTransitions() {
           Does coherence tell you <em>where</em> a material changes phase? The archive&apos;s answer was yes, at the
           &#x03B3;&nbsp;&#x2248;&nbsp;1 boundary. The audit found that about 86% of that &ldquo;89% validation&rdquo; restates the
           Debye temperature &theta;<sub>D</sub> (1912) in new notation. That makes it a reparametrization, not a
-          prediction. The framework also fails to predict <em>how</em> transitions unfold (critical exponents about
-          2&times; off), and melting points are 53% off on average. The per-material &#x03B3; values below come from
+          prediction. The framework also says nothing about <em>how</em> transitions unfold (its curve has no critical point, so it
+          gives no critical exponents), and melting points are 53% off on average. The per-material &#x03B3; values below come from
           &#x03B3;&nbsp;=&nbsp;2/&#x221A;N<sub>corr</sub>, a formula that is{' '}
           <Link href="/gamma-calculator">audited-negative</Link> (its sign is inverted for collective systems). Read
           them as the archive&apos;s original picture, not current results.
@@ -40,7 +40,7 @@ export default function ChemistryPhaseTransitions() {
           <div className="card">
             <h3>Superconductivity</h3>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-              Cooper pairs represent 2-body correlations (N<sub>corr</sub> = 2, &#x03B3; = &#x221A;2).
+              Cooper pairs represent 2-body correlations (N<sub>corr</sub> = 2, &#x03B3; = &#x221A;2). The γ Calculator uses 10&#x2077; for the same system; N<sub>corr</sub> has no counting rule.
               The transition to superconductivity is a coherence phase transition.
             </p>
           </div>
@@ -62,17 +62,15 @@ export default function ChemistryPhaseTransitions() {
 
         <h2>What It Gets Wrong</h2>
         <div className="card" style={{ marginBottom: '1.5rem' }}>
-          <h3 style={{ color: 'var(--color-accent-warm)' }}>Critical Exponents: 2&times; Off</h3>
+          <h3 style={{ color: 'var(--color-accent-warm)' }}>Critical Exponents: None to Compare</h3>
           <p style={{ color: 'var(--color-text-secondary)' }}>
             Real phase transitions belong to universality classes with specific critical exponents
-            (&#x03B2;, &#x03B3;, &#x03B4;, etc.). The tanh form gives mean-field exponents, which
-            differ from observed values by ~2&times;. This is a known limitation of any mean-field
-            theory &mdash; fluctuations near the critical point matter, and C(&#x03C1;) doesn&apos;t
-            account for them. Strictly, C(&#x03C1;) has no critical point at all (it is not a self-consistent
-            mean-field equation; see <Link href="/coherence-function">Coherence Function</Link>), so it produces no
-            exponents of its own. The 2&times; figure compares observed exponents with mean-field ones.
+            (&#x03B2;, &#x03B3;, &#x03B4;, etc.). C(&#x03C1;) is a smooth curve with no critical point, so it
+            predicts no exponents at all. That is a bigger gap than a wrong value: the function cannot
+            describe what happens at a phase transition. See{' '}
+            <Link href="/coherence-function">Coherence Function</Link>.
           </p>
-          <ValidationBadge status="failed" label="Mean-Field Limitation" />
+          <ValidationBadge status="failed" label="No Critical Point" />
         </div>
 
         <div className="card" style={{ marginBottom: '1.5rem' }}>

@@ -300,14 +300,11 @@ export default function KeyClaims() {
           </p>
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.82rem' }}>
             <strong>Specification gap:</strong> this kill criterion is not yet operationalized at the
-            level required to run the experiment. Two established physics regimes already satisfy
+            level required to run the experiment. Established physics already satisfies
             &ldquo;resynchronization outperforms isolation&rdquo; without any Synchronism machinery:
-            (1) <strong>Dynamical decoupling (DD)</strong> — Viola-Knill-Lloyd 1999, UDD, CPMG —
-            demonstrates that periodic pulse sequences beat passive isolation in non-Markovian baths;
-            (2) <strong>Environment-assisted quantum transport (ENAQT)</strong> and engineered-bath
-            resynchronization, where a structured environment restores coherence the system cannot
-            hold in isolation (Plenio &amp; Huelga 2008; Mohseni et al. 2008).
-            If &ldquo;resync&rdquo; reduces to either of these, the prediction is known physics, not a novel test.
+            <strong> dynamical decoupling (DD)</strong> — Viola-Knill-Lloyd 1999, UDD, CPMG —
+            demonstrates that periodic pulse sequences beat passive isolation in non-Markovian baths.
+            If &ldquo;resync&rdquo; reduces to that, the prediction is known physics, not a novel test.
             A discriminating criterion requires specifying a bath spectral density, pulse sequence,
             and T₂ ratio where the MRH-based protocol departs from the filter-function prediction —
             something none of the existing Synchronism claims specify.
@@ -578,7 +575,7 @@ export default function KeyClaims() {
           </div>
           <div style={{ background: 'rgba(239, 68, 68, 0.06)', border: '1px solid rgba(239, 68, 68, 0.25)', borderRadius: '0.375rem', padding: '0.7rem 1rem', fontSize: '0.82rem', color: 'var(--color-text-secondary)', marginBottom: '1rem' }}>
             <strong>The framework does make an H&#x2080; statement — an unflattering one.</strong>{' '}
-            <a href="/honest-assessment#h0-tension" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</a>{' '}
+            <a href="/open-tensions#h0-tension" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</a>{' '}
             said &ldquo;Synchronism makes no statement on H&#x2080;&rdquo; until 2026-10-16 while this claim carries
             a&#x2080; = cH&#x2080;/(2&#x03C0;); its H&#x2080; card now says the relation ties a&#x2080; to H&#x2080; but offers no
             resolution of the tension. Invert the relation with the measured
@@ -628,7 +625,7 @@ export default function KeyClaims() {
             Under the <em>measured</em> velocity-blind knee of 0.161 M<sub>☉</sub>/pc³ (2026-08-27) the densest 1% of SPARC
             midplane points do cross it &mdash; and <strong>globular clusters cross it wholesale</strong>, which is why they are
             the one place the density law has now been tested at its own knee: see the{' '}
-            <Link href="/honest-assessment#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>globular-cluster fork</Link>.
+            <Link href="/test-record#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>globular-cluster fork</Link>.
           </p>
           <div className="card" style={{ borderLeft: '3px solid #ef4444', margin: '0.75rem 0', padding: '0.75rem 1rem' }}>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', margin: 0 }}>

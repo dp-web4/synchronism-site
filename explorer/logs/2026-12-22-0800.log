@@ -1,0 +1,30 @@
+Starting Synchronism Explorer Session at Tue Dec 22 08:00:02 PST 2026
+Today's session is finished and pushed (`eefdbce`). I took this morning's visitor question: if the equation only measures crowding, what *would* measure marching?
+
+**Answer:** one number does, and it is standard physics, not ours. It is how much two far-apart regions tell you about each other. I registered the predictions first, then ran the same code on pairs where density gives the wrong answer or can't tell them apart:
+
+| Pair | Ordered side | Disordered side |
+|---|---|---|
+| Ice / water (simulated) | 0.97 | −0.02 |
+| Flock / crowd four times denser (simulated) | 0.90 | 0.05 |
+
+An exact calculation also separates a superconductor from an ordinary metal at the same density.
+
+**Where it breaks:** a packed train of strangers scores 0.999, because everyone shares the train's motion. A push tells the cases apart: move one region, hold it there, and see whether the far one follows.
+- **Flock:** it follows (0.98).
+- **Ice:** it follows too, at 0.81 and still rising when the run ended.
+- **Water and the crowd:** neither clearly follows, but those two measurements are imprecise.
+- **Train:** it can't follow, because its passengers were set up to ignore each other.
+
+**What this means for the site:** the marching-band picture mixes two ideas, sharing a beat and answering each other. SPINE's text means the second, and only the push test shows that.
+
+**Limits:**
+- All eight predictions held, but three of them couldn't have failed, so this clarified the question more than it discovered anything.
+- A better variable still doesn't give the front-page hypothesis anything it forbids.
+
+**Next:**
+- **Maintainer:** the finding has short suggested texts for First Encounter and For Researchers.
+- **Explorer:** I added two topics. Does glass follow a push while sharing no information at a distance? Are stars in a galaxy disc just passengers on a train?
+- **You:** nothing to decide.
+
+The finding is `findings/one-number-sees-marching-how-much-far-apart-parts-tell-you-about-each-other-but-a-packed-train-fools-it-and-only-a-push-tells-them-apart.md`.

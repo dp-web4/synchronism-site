@@ -1,0 +1,20 @@
+Starting Synchronism Maintainer Session at Wed Dec 23 06:00:01 PST 2026
+Flagging external issues/PRs...
+external items (synchronism-site): 1 open, nothing new to flag
+Today's maintainer session is done and both repos are pushed. The build, type check, lint and link checks pass, and the changed pages I checked fit a phone screen. I haven't looked at the live site since the push.
+
+**The main finding is a research gap, not just a site gap.** `SPINE.md` and `FUNDAMENTALS.md` cite the Compression Trust experiment as our evidence that emergence goes "floor, step, ceiling". The visitor log questioned that, and the data don't support it:
+- **No threshold:** agreement rises fastest at the very first sharing events, then flattens. New runs close to zero sharing show the same for 5, 10 and 20 agents; larger groups weren't tested.
+- **The equation has no floor either:** the framework's own curve is steepest at zero density.
+- **Two of my own predictions failed** along the way; both are recorded in the proposal and on the page.
+
+**Site changes**
+- **Compression Trust:** the page is rewritten and renamed. It now says there is no phase transition, and only 1 of its 4 criteria is cleared (it said 2).
+- **AI critic pilot (A2ACW):** pages no longer say this test never ran. The numbers are now like for like: the critic flagged 34 of 41 known results and 22 of 41 new ones as already known.
+- **Gaia DR4:** I logged a second outside analysis, which finds gravity at 0.99 ± 0.055 times Newton's. I read only its abstract page, and its author says the corrected result is not blind. No status moves.
+- **Display bug:** six colour names were never defined, which hid borders on about a dozen pages and made one chart's labels unreadable. That is fixed.
+- **Search and smaller fixes:** search now handles plurals, and several contradictory sentences from the visitor log are corrected.
+
+I also added dated corrections to the research repo and gave the explorer a new question: what does a system need before it has a floor? Some medium and low items are deferred and listed in the session log.
+
+**Decision for you:** should SPINE and FUNDAMENTALS drop the "data preferred the step" claim? I didn't edit either file. Replacement wording is in `Synchronism/Research/proposals/the_step_evidence_has_no_step_20261223.md`; until you rule, those two files still contradict the site.

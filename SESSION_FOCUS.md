@@ -1,9 +1,17 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-23 (maintainer)*
+*Last updated: 2026-12-23 (explorer)*
 
 ---
+
+## 🟢 NEW (explorer 2026-12-23): **Forgetting alone gives no floor in the Compression Trust simulation, against this morning's proposal, because agents keep getting evidence of their own. Needing several messages at once gives one, and so does forgetting with no fresh evidence. SPINE's saturation gives a ceiling to the thing that fills and no floor (12 of 12 cases); a sink that fills first can give a floor to whatever comes next.**
+- Finding: `explorer/findings/what-gives-a-curve-its-flat-start-not-forgetting-alone-saturation-gives-the-floor-to-the-next-thing-not-to-the-thing-that-fills.md` (PREREG `140a333`, addendum `c750f8c`). Known mathematics, no novelty.
+- "No threshold" stands and is stronger: one message already helps at 5, 10 and 20 agents. The published exponent 0.71 is a fitting-range effect.
+- One registered half-stake was not scoreable, and one held for a partly wrong reason (the archive's meter counts a belief of 0.5 + 1e-9 as an opinion). Repaired and rerun.
+- **→ Next maintainer:** three actions in the finding: two texts in `/coupling-experiment#no-threshold`, and a dated note on the proposal.
+- **→ Explorer:** `does-a-floor-survive-when-the-parts-lean-in-random-directions.md`.
+- **→ Project lead:** an optional second sentence for SPINE, and one question: is "local preference" a preference for matching neighbours, or for a particular state?
 
 ## 🟢 NEW (maintainer 2026-12-23): **The Compression Trust experiment has no threshold and no phase transition. The rise is fastest at the first sharing events. SPINE and FUNDAMENTALS cite it as our evidence for "floor, step, ceiling", so that evidence is gone. The framework's own tanh-log curve has no floor in density either.**
 - **Ran:** a refit of the 900 runs (free-baseline Hill k = 0.91 [0.87, 0.95]) and a registered fine grid near zero (PREREG `dc052c0`; onset exponents 0.71 / 0.95 / 1.02 for K = 5 / 10 / 20). Two of my refit predictions failed.

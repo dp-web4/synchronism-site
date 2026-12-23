@@ -36,12 +36,13 @@ def run(K, T, looks, p, seed, forget=0., bar=1, wait=False, stop=None, after=0, 
         if M.any():
             B = sig(L)
             if adopt:
-                new = L.copy()
-                for a in range(K):
-                    for q in np.flatnonzero(M[a]):
-                        o = L[q]; blank = (new[a] == 0) & (o != 0); mix = (new[a] != 0) & (o != 0)
-                        m = .7*sig(new[a])+.3*B[q]; m = np.clip(m, 1e-10, 1-1e-10)
-                        new[a] = np.where(blank, o, np.where(mix, np.log(m/(1-m)), new[a]))
+                nb = B.reshape(K, -1).copy(); has = (L != 0).reshape(K, -1); nh = has.copy(); B2 = nb.copy()
+                deg = M.sum(1); order = np.argsort(~M, axis=1, kind='stable')     # each receiver's senders, in index order
+                for step in range(deg.max()):                                     # message number `step`, all receivers at once
+                    r_ = np.flatnonzero(deg > step); q = order[r_, step]; o = B2[q]; oh = has[q]; h = nh[r_]; x = nb[r_]
+                    nb[r_] = np.where(oh, np.where(h, .7*x+.3*o, o), x); nh[r_] = h | oh
+                m = np.clip(nb, 1e-10, 1-1e-10); ch = nh & (deg > 0)[:,None]
+                new = np.where(ch, np.log(m/(1-m)), L.reshape(K, -1)).reshape(L.shape)
             elif bar == 1:                             # sequential 0.7/0.3 averaging, written as one matrix product
                 W = np.zeros((K, K))
                 for a in range(K):

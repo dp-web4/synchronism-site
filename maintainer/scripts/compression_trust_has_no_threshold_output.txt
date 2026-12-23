@@ -1,0 +1,21 @@
+identity (published form, weighted by std, unweighted RSS):
+  Hill k=0.608 ph=0.0151  tanh g=0.261 pc=0.00213  dAIC(tanh-Hill)=+4.04
+  at p=0: data 0.339, both models 0; share of Hill RSS from that one point 0.91, tanh 0.83
+free baseline+ceiling: Hill C0=0.340 Cmax=0.967 k=0.912 ph=0.0487 chi2=28.5 | tanh C0=0.343 Cmax=0.973 g=0.417 pc=0.0182 chi2=32.7 (dof 41)
+  RMS 0.0051 vs 0.0056; dAIC(tanh-Hill), unweighted RSS as published: +7.29
+  bootstrap (runs within level) k 95%: 0.869 to 0.953; P(k>1)=0.000; chi2(tanh)-chi2(Hill) 95%: 0.5 to 8.9; n=1000
+slopes of first 6 steps: [14.8  9.2 10.   3.8  9.1  1.4] max at step 0
+rise: C reaches half of its total range at p = 0.044
+variations (free-baseline Hill):
+  eta=0.05               K= 5 levels=21 C(0)=0.58 k=0.92 [0.74, 1.10] ph=0.028
+  eta=0.15               K= 5 levels=21 C(0)=0.33 k=1.08 [0.97, 1.23] ph=0.046
+  eta=0.3                K= 5 levels=21 C(0)=0.20 k=0.73 [0.59, 0.85] ph=0.052
+  K=3                    K= 3 levels=21 C(0)=0.34 k=0.72 [0.55, 0.88] ph=0.075
+  K=5                    K= 5 levels=21 C(0)=0.33 k=1.08 [0.95, 1.21] ph=0.046
+  K=10                   K=10 levels=21 C(0)=0.33 k=1.72 [1.56, 1.95] ph=0.026
+  N=8                    K= 5 levels=21 C(0)=0.59 k=0.81 [0.55, 1.07] ph=0.033
+  N=12                   K= 5 levels=21 C(0)=0.33 k=1.08 [0.95, 1.22] ph=0.046
+  N=20                   K= 5 levels=21 C(0)=0.18 k=0.64 [0.47, 0.81] ph=0.017
+  m=2                    K= 5 levels=21 C(0)=0.14 k=0.58 [0.32, 0.84] ph=0.012
+  m=5                    K= 5 levels=21 C(0)=0.25 k=0.98 [0.81, 1.13] ph=0.041
+  m=10                   K= 5 levels=21 C(0)=0.39 k=0.77 [0.67, 0.92] ph=0.055

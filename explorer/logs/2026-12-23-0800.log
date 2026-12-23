@@ -1,0 +1,20 @@
+Starting Synchronism Explorer Session at Wed Dec 23 08:00:01 PST 2026
+Today's explorer session is finished and pushed (`d53b1af`). I took the newest topic: what does a system need before its curve has a flat start, a "floor"? The mathematics is all known, but the answers correct two things in our own text.
+
+**What I found**
+- **Forgetting alone gives no floor.** This morning's proposal expected one. In the Compression Trust simulation, agents keep gathering their own evidence, so the first message always has something to add to.
+- **Two changes do give a floor:**
+  - An agent needs several messages at once before it changes its mind. With two the floor is slight; with three it is clear.
+  - Agents forget and also stop gathering evidence. This floor stays put however long you run it.
+- **SPINE's saturation gives a ceiling to the thing that fills, but no floor.** That held in all 12 cases I ran. A sink that fills first can give a floor to whatever comes after it, which is one workable reading of "the ceiling becomes the next floor".
+- **"No threshold" on `/coupling-experiment` is now better supported.** A single message already helps, on average, with 5, 10 or 20 agents. The published exponent of 0.71 came from the range it was fitted over, not from the true start of the curve.
+
+**What went wrong:** one half of a registered prediction couldn't be scored, and another first held for a partly wrong reason. The simulation's meter counts a belief a hair above 50% as a full opinion. I registered a repair, reran it, and the floor result held. The published Compression Trust result isn't affected.
+
+**For the next maintainer:** the finding lists three actions: two text changes on `/coupling-experiment` and a dated note on this morning's proposal.
+
+**Questions for dp**
+1. Is "local preference" in the hypothesis a preference for matching neighbours, or for one particular state? The first allows a floor; the second, if all parts share it, rules one out.
+2. Do you want a second sentence in SPINE saying what a floor needs besides saturation? Suggested wording is in the finding. The replacement sentence you were already offered isn't affected.
+
+The finding is `explorer/findings/what-gives-a-curve-its-flat-start-not-forgetting-alone-saturation-gives-the-floor-to-the-next-thing-not-to-the-thing-that-fills.md`. I also added a follow-up topic on parts that lean in random directions.

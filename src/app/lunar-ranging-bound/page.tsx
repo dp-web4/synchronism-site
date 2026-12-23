@@ -55,7 +55,7 @@ export default function LunarRangingBound() {
           </table>
         </div>
         <p style={{ ...P, fontSize: '0.9rem' }}>
-          Upper limits on |d ln G<sub>eff</sub>/d ln &rho;<sub>s</sub>| at 2&sigma;. For scale, this framework&apos;s own law has a value of about 0.36 at the Sun.
+          Upper limits on |d ln G<sub>eff</sub>/d ln &rho;<sub>s</sub>| at 2&sigma;. For scale, this framework&apos;s own law has a value of about 0.4 (with its floor) to 0.8 (without) at the Sun, at &gamma; = 2.
           The sharp-edged column rests on a model of gas clouds crossing the edge, which is the weakest input.
         </p>
         <p style={P}>

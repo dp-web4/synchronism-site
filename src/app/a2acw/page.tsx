@@ -25,7 +25,7 @@ export default function A2ACW() {
           and nobody has counted the claims the loop rejected. A coded pilot of 92 ledger corrections found that reading the program&apos;s own documents changed
           verdicts only about the record (what was tested, which row), never about the world. So on this evidence A2ACW is
           not a generator of physics. Its working filter was the external oracle. What has not been measured is whether the
-          protocol can recognise a genuinely novel result at all: that needs results published after the model&apos;s training cutoff, and the full test, with more than one vendor&apos;s model, has not been run. A small in-house pilot of it ran on 2026-12-20, with Claude in every role and 82 claims published after the model&apos;s training cutoff. The critic flagged and correctly named 24 of 41 known results. It also flagged 22 of 41 fresh results as already known, usually by naming a related result that doesn&apos;t contain the claim. So &ldquo;this is just X&rdquo; from our critic counts only once someone shows that X contains the claim.{' '}
+          protocol can recognise a genuinely novel result at all: that needs results published after the model&apos;s training cutoff, and the full test, with more than one vendor&apos;s model, has not been run. A small in-house pilot of it ran on 2026-12-20, with Claude in every role and 82 claims published after the model&apos;s training cutoff. The critic called 34 of 41 known results already known, and also 22 of 41 fresh ones, so a flag on its own is weak evidence. It named the right earlier result for 24 of the 41 known ones. Its wrong flags usually named a related result that doesn&apos;t contain the claim. So &ldquo;this is just X&rdquo; from our critic counts only once someone shows that X contains the claim.{' '}
           <a href="#oracle-thesis" style={{ color: 'var(--color-accent-blue)' }}>Details below &darr;</a>
         </div>
 
@@ -279,7 +279,7 @@ export default function A2ACW() {
           <Link href="/for-researchers" style={{ color: 'var(--color-accent-blue)' }}>For Researchers, &ldquo;Current state&rdquo;</Link>. In short:
           <ul style={{ margin: '0.5rem 0 0', paddingLeft: '1.2rem', lineHeight: 1.6 }}>
             <li><strong>Audited claims: 0 of 9 survived</strong> (the 6 demoted claims (only 2 confirmed to have carried a &ldquo;Validated&rdquo; badge) plus the top 3 of ~47 candidates). The
-              auditors were LLM agents, not an external human expert, so this count is <em>instrument-uncalibrated</em> (post-cutoff arm not run; the verdict re-run pilot reports run-to-run agreement 0.86 and cross-vendor agreement 0.41&ndash;0.52, no &kappa;; the &kappa; = 0.58 on For Researchers is a different pilot, the oracle-trail coding of 92 units). The adversarial
+              auditors were LLM agents, not an external human expert, so this count is <em>instrument-uncalibrated</em> (full post-cutoff arm not run; the verdict re-run pilot reports run-to-run agreement 0.86 and cross-vendor agreement 0.41&ndash;0.52, no &kappa;; the &kappa; = 0.58 on For Researchers is a different pilot, the oracle-trail coding of 92 units). The adversarial
               loop itself had passed all six badges; the demotions came from a later audit. The nine are a tally, not a
               sample: six are on the list because they were demoted, three because they ranked highest. So 0 of 9 has no survival rate or interval behind it.</li>
             <li><strong>Designed benchmark</strong> (positive class = &ldquo;is a reparametrization&rdquo;): 3 external reparametrizations and 6
@@ -300,9 +300,9 @@ export default function A2ACW() {
             <li><strong>The six demoted claims are not a positive arm.</strong> Their ground truth came from the audit class under
               evaluation, so the earlier &ldquo;sensitivity 6/6&rdquo; is circular.</li>
             <li><strong>The question it cannot yet answer.</strong> H1: the framework contained nothing novel. H2: an LLM rewarded for
-              finding prior art maps almost anything onto its corpus, real discoveries included. Nothing measured so far separates them.
+              finding prior art maps almost anything onto its corpus, real discoveries included. The small pilot of 2026-12-20 leans toward H2 without settling it: the critic flagged 22 of 41 fresh results.
               The design that would is a post-training-cutoff arm: modest-novelty results published after the models&apos; cutoff, scored
-              blind. It has not been run (routed to the project lead since 2026-09-10).</li>
+              blind, with more than one vendor&apos;s model. That full arm has not been run (routed to the project lead since 2026-09-10).</li>
             <li><strong>The temporal-asymmetry &ldquo;0/6&rdquo; (2026-05-18) was a desk counterfactual, not a run.</strong> It asks whether a
               later-cutoff challenger would have caught the six demotions; it measures a proposed design, not the protocol.</li>
           </ul>

@@ -161,7 +161,7 @@ export default function CoherenceFunction() {
               evaluated an acceleration-keyed C with no tanh and no &#x03C1;.</li>
             <li><strong>The coupling: two live forms.</strong> (a) Algebraic g<sub>obs</sub> = g<sub>bar</sub>/C, the reading
               behind f<sub>DM</sub> = 1 &minus; C and the ledger. (b) The field equation
-              &nabla;&middot;[C(&#x03C1;)&nabla;&Phi;] = 4&pi;G&#x03C1;, which reduces to (a) <em>only in spherical symmetry</em>.
+              &nabla;&middot;[C(&#x03C1;)&nabla;&Phi;] = 4&pi;G&#x03C1;, which reduces to (a) <em>only in spherical, cylindrical or planar symmetry</em>.
               <strong>In empty space it is not yet a defined equation:</strong> the unfloored C is 0 where &#x03C1; = 0, so the
               operator vanishes and nothing constrains &Phi; there (equivalently g = g<sub>N</sub>/C &rarr; &infin;). A floor C<sub>min</sub>{' '}
               makes vacuum Newtonian with G/C<sub>min</sub>; a smoothing length makes C depend on matter within that length. The
@@ -231,8 +231,8 @@ export default function CoherenceFunction() {
           <strong style={{ color: '#ef4444' }}>Most galaxy numbers on this site do not use the substitution above.</strong>{' '}
           <em>(The density-keyed form has been run head-to-head on SPARC:
           free γ goes to 0.046 and it loses to the acceleration-keyed form by ΔBIC +2843.)</em>{' '}
-          Every quantitative galaxy result on this site &mdash; γ = 0.489, the ΔBIC form-selection table, the
-          Cassini/SPARC squeeze &mdash; was computed on acceleration (g<sub>obs</sub>, μ-form), not ρ (see the
+          The other headline galaxy numbers &mdash; γ = 0.489, the ΔBIC form-selection table, the
+          Cassini/SPARC squeeze &mdash; were computed on acceleration (g<sub>obs</sub>, μ-form), not ρ (see the
           2026-09-08 &ldquo;Which variable the fit actually used&rdquo; note above; this sentence previously said
           &ldquo;g<sub>bar</sub>,&rdquo; which the fit did not use). Running the
           numbers the site then called the framework&apos;s own (γ = 2, ρ<sub>crit</sub> = 0.029 V<sub>flat</sub>², since traced to a units slip; the archive writes
@@ -268,8 +268,8 @@ export default function CoherenceFunction() {
           or astronomical observable to the coherence value C, in any domain</strong>. N<sub>corr</sub> (inside
           &#x03B3;) is asserted rather than counted on every scale where it is used. C is therefore doubly
           unanchored — inputs asserted, output unmeasurable — which is why several claims on this site are
-          labeled <em>unrunnable as stated</em> rather than merely untested. The only data contact is galaxy
-          rotation, where the parameters are fit to the prediction target. Details on{' '}
+          labeled <em>unrunnable as stated</em> rather than merely untested. Its main data contact is galaxy
+          rotation, where the parameters are fit to the prediction target; lunar ranging, Cassini and wide binaries test the same functions as gravity laws. Details on{' '}
           <Link href="/for-researchers" style={{ color: '#ef4444' }}>For Researchers</Link>.
         </div>
 

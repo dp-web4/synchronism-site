@@ -107,7 +107,8 @@ export default function MondUnification() {
               &#x03C1;<sub>crit</sub> = 3H&#x2080;&sup2; / (8&#x03C0;G)
             </EquationDisplay>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-              Standard cosmology. The density at which the universe is flat. This is measured, not assumed.
+              Standard cosmology. The density at which the universe is flat, computed from the measured H&#x2080;. It is not the &#x03C1;<sub>crit</sub> in the
+              coherence equation, which is a switch density set galaxy by galaxy.
             </p>
           </div>
 

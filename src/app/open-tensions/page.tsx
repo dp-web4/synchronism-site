@@ -212,7 +212,7 @@ export default function OpenTensions() {
               to be well-defined. Synchronism&apos;s contribution is an ontological interpretation
               (&ldquo;coherence cycle completion&rdquo;), not the condition itself. QFT already classifies
               broad resonances as poor quasiparticles and narrow ones as well-defined particles.
-              Novel-survivor count after audit: <strong>0 of 9</strong> (audit by LLM agents, not an outside domain expert; instrument uncalibrated, positive control and post-cutoff arm not run; 3,308 total sessions — see the{' '}
+              Novel-survivor count after audit: <strong>0 of 9</strong> (audit by LLM agents, not an outside domain expert; instrument uncalibrated, positive control and full post-cutoff arm not run; 3,308 total sessions — see the{' '}
               <Link href="/a2acw" style={{ color: 'var(--color-accent-blue)' }}>A2ACW methodology</Link> for the full chain).
             </p>
           </div>
@@ -564,8 +564,8 @@ export default function OpenTensions() {
               was a <strong>desk counterfactual, not a run</strong>: nobody paired models with different training cutoffs and
               ran the claims through them (relabelled 2026-10-12; /a2acw already said so, this card did not). It is not a
               measured detection rate. The designed control-arm numbers are on <a href="/a2acw" style={{ color: 'var(--color-accent-blue)' }}>A2ACW</a>:
-              sensitivity 3/3, specificity 0/6, J &isin; [&minus;0.71, +0.46] at roughly 90% joint coverage, and the post-cutoff
-              arm that would separate the two readings is unrun.
+              sensitivity 3/3, specificity 0/6, J &isin; [&minus;0.71, +0.46] at roughly 90% joint coverage, and the full post-cutoff
+              arm that would separate the two readings is unrun (a small in-house pilot ran on 2026-12-20).
               Median prior-art year for the demoted claims: ~1996. Two models sharing the same training corpus
               share the same blind spots.
             </p>

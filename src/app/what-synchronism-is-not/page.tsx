@@ -116,9 +116,9 @@ export default function WhatSynchronismIsNot() {
       <div className="content-width" style={{ fontSize: '0.92rem', color: 'var(--color-text-secondary)', margin: '1.25rem 0 1.25rem', padding: '0.75rem 1rem', border: '1px solid rgba(16,185,129,0.45)', background: 'rgba(16,185,129,0.07)', borderRadius: '0.5rem', lineHeight: 1.7 }}>
         <strong style={{ color: '#10b981' }}>On the Beginner Path? This box is enough; skip the rest of the page.</strong>
         <ul style={{ margin: '0.4rem 0 0.5rem', paddingLeft: '1.2rem', listStyle: 'disc' }}>
-          <li>It is not a theory of everything. Relativity and quantum mechanics stay as they are.</li>
+          <li>It is not a theory of everything, and it does not replace relativity or quantum mechanics.</li>
           <li>It is not established. Nothing it predicted has been confirmed.</li>
-          <li>Its galaxy formula was not new: it was MOND in different symbols.</li>
+          <li>Its galaxy formula failed as written. The version that fits is MOND in different symbols.</li>
         </ul>
         Last step:{' '}
         <Link href="/honest-assessment#if-you-read-nothing-else" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment (the &ldquo;If you read nothing else&rdquo; box) &rarr;</Link>

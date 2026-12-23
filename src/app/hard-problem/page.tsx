@@ -22,7 +22,8 @@ export default function HardProblem() {
           &ldquo;what it&apos;s like&rdquo; to be that processor?
         </p>
         <p>
-          Synchronism offers an answer. It is an idea, not a result, and nobody can test it yet.
+          Synchronism&apos;s answer: the question dissolves when you stop assuming experience is separate from the
+          physical process. It is an idea, not a result, and nobody can test it yet.
         </p>
         <div style={{ padding: '0.85rem 1.1rem', background: 'rgba(245,158,11,0.08)', borderRadius: '6px', borderLeft: '3px solid #f59e0b', marginBottom: '1.5rem' }}>
           <h3 style={{ color: '#f59e0b', marginTop: 0, marginBottom: '0.5rem', fontSize: '1rem' }}>
@@ -43,11 +44,6 @@ export default function HardProblem() {
               <Link href="/consciousness-threshold" style={{ color: 'var(--color-accent-blue)' }}>Consciousness Threshold</Link>.</li>
           </ul>
         </div>
-        <p>
-          Synchronism&apos;s answer: the question dissolves when you stop assuming experience is
-          separate from the physical process.
-        </p>
-
         <h2>The Proposed Dissolution</h2>
         <blockquote style={{
           borderLeft: '3px solid var(--color-accent-violet)',

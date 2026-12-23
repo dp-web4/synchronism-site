@@ -326,7 +326,7 @@ export const MODEL_NOT_FIXED_SENTENCE =
   'No single model has been fixed: the counts on this page are over the candidate versions on file, not a verdict on one committed theory.';
 export const PENDING_DECISIONS: PendingDecision[] = [
   { item: 'Which dark-energy reading is the theory (mean-density fluid vs local fluid); register TEST-26 or retire it and TEST-04a as discriminating tests', routed: '2026-08-12', defaultIfNone: 'Both stay listed; neither can produce a framework-specific outcome', page: '/dark-energy', definesModel: true },
-  { item: 'Whether the A2ACW post-cutoff arm runs (and the 2×2 reinvention ablation before it)', routed: '2026-09-10', defaultIfNone: 'Not run. The in-family version proposed as a default for 2026-12-09 has not been run either', page: '/research-philosophy' },
+  { item: 'Whether the full post-cutoff arm runs for A2ACW (and the 2×2 reinvention ablation before it)', routed: '2026-09-10', defaultIfNone: 'The full, multi-vendor arm is not run. The small in-family pilot ran on 2026-12-20 (34 of 41 known and 22 of 41 fresh results flagged)', page: '/research-philosophy' },
   { item: 'Which dark-matter story the framework keeps: cold dark matter put in by hand, or the coherence boost', routed: '2026-09-22', defaultIfNone: 'The site prints both; the cosmology as run needs CDM', page: '/dark-matter', definesModel: true },
   { item: 'Whether the density-law exclusions (SPARC ΔBIC, lunar laser ranging) become counted rows', routed: '2026-09-24', defaultIfNone: 'Printed beside the count, not in it', page: '/honest-assessment#refutation-ledger' },
   { item: 'Which dynamics is the theory: the algebraic law (L2) or the action-derived law with striction (L3)', routed: '2026-10-08', defaultIfNone: 'Each verdict names the dynamics it used', page: '/galaxy-rotation', definesModel: true },
@@ -354,18 +354,18 @@ export interface ExclusionRow {
 }
 export const EXCLUSION_ROWS: ExclusionRow[] = [
   {
-    what: 'C_a (the function TEST-09/10 ran on) as a universal acceleration law',
-    data: 'Planetary perihelion precessions (EPM2011, six planets)',
-    strength: 'Excluded at |z| 2×10⁴ (Jupiter) to 2×10⁷ (Mars); no a₀ above ~10⁻²¹ m/s² passes. Escape: restrict the law to galaxies, which no document does',
-    counted: 'No (second root under #1–#2)',
-    where: '/for-researchers#c-a-planets',
-  },
-  {
     what: 'The density-keyed law C(ρ) (the landing equation) on galaxies',
     data: 'SPARC rotation curves, both laws refit',
     strength: 'ΔBIC +2,843; galaxy-bootstrap 95% range [2,178, 3,590]; worse in 105 of 122 galaxies',
     counted: 'No (printed beside the count; project-lead decision)',
     where: '/galaxy-rotation',
+  },
+  {
+    what: 'C_a (the function TEST-09/10 ran on) as a universal acceleration law',
+    data: 'Planetary perihelion precessions (EPM2011, six planets)',
+    strength: 'Excluded at |z| 2×10⁴ (Jupiter) to 2×10⁷ (Mars); no a₀ above ~10⁻²¹ m/s² passes. Escape: restrict the law to galaxies, which no document does',
+    counted: 'No (second root under #1–#2)',
+    where: '/for-researchers#c-a-planets',
   },
   {
     what: 'The density-keyed law in the Solar neighbourhood',

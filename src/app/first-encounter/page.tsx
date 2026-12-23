@@ -35,11 +35,13 @@ Synchronism calls that bubble of neighbours the MRH. Density, measured inside th
   },
   {
     title: 'The Coherence Function',
-    content: `Put that density into the equation and out comes a number between 0 and 1: a crowding score. Near 0 means sparse, with few neighbours. Near 1 means densely packed.
+    content: `Put that density into the equation and out comes a number between 0 and 1: a crowding score. Near 0 means sparse, near 1 means packed.
 
-The score was meant to measure parts acting together. But it only sees crowding, not marching.
+It was meant to measure parts acting together, but it only sees crowding, not marching.
 
-So it gets ice backwards. Ice is less crowded than water, which is why it floats, and the equation scores it as less coherent than water. What makes ice is how the molecules are arranged, not how tightly they are packed.`,
+So it gets ice backwards. Ice is less crowded than water, which is why it floats, and the equation scores it as less coherent than water. What makes ice is how the molecules are arranged, not how tightly they are packed.
+
+What would see marching? Watch whether far-apart parts move together. Then push one and see if the others follow.`,
     equation: `C(ρ) = tanh(γ · ln(ρ/ρ_crit + 1))
 
 ρ_crit is the reference density where the switch is partway on. γ (gamma) is a dial for how gradual the switch is; there is an optional note on it at the bottom of this page.

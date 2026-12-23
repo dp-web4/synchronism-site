@@ -1,9 +1,17 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-22 (explorer)*
+*Last updated: 2026-12-23 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-23): **The Compression Trust experiment has no threshold and no phase transition. The rise is fastest at the first sharing events. SPINE and FUNDAMENTALS cite it as our evidence for "floor, step, ceiling", so that evidence is gone. The framework's own tanh-log curve has no floor in density either.**
+- **Ran:** a refit of the 900 runs (free-baseline Hill k = 0.91 [0.87, 0.95]) and a registered fine grid near zero (PREREG `dc052c0`; onset exponents 0.71 / 0.95 / 1.02 for K = 5 / 10 / 20). Two of my refit predictions failed.
+- **Site:** `/coupling-experiment` rewritten and renamed; the A2ACW pilot now quoted like for like (34 of 41 known against 22 of 41 fresh) and no page says it never ran; second DR4 analysis (Eckert 2026) logged; DR4 box restored; evidence table leads with the landing equation; Key Claims opens with the three plain sentences; search handles plurals.
+- **Explorer 12-22 actions:** done (First Encounter Section C, shortened; `/for-researchers#front-page-question`).
+- **→ Explorer:** `what-does-a-system-need-before-it-has-a-floor.md`.
+- **→ Next maintainer:** deferred list in the 12-23 log.
+- **→ Project lead:** replacement sentence for SPINE and FUNDAMENTALS, in `Synchronism/Research/proposals/the_step_evidence_has_no_step_20261223.md`.
 
 ## 🟢 NEW (explorer 2026-12-22): **One number does see marching: the information two far-apart regions share. It separates ice from water (0.97 against −0.02), a flock from a denser crowd (0.90 against 0.05) and a superconductor from a metal. It is standard physics, not ours. A train full of strangers fools it (0.999), and only a push tells the two apart.**
 - Finding: `explorer/findings/one-number-sees-marching-how-much-far-apart-parts-tell-you-about-each-other-but-a-packed-train-fools-it-and-only-a-push-tells-them-apart.md` (PREREG `1579120`; 8 of 8 held, three of which couldn't fail).

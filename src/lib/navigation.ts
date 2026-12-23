@@ -69,14 +69,14 @@ export const navigationTree: NavigationTree = {
       title: 'Honest Assessment',
       href: '/honest-assessment',
       desc: 'What works, what failed, what we don\'t know',
-      keywords: ['honest', 'failures', 'limitations', 'status', 'assessment', 'transparency'],
+      keywords: ['refutation', 'refuted', 'decision', 'scoreboard', 'honest', 'failures', 'limitations', 'status', 'assessment', 'transparency'],
       related: ['/test-record', '/open-tensions', '/why-synchronism', '/research-philosophy', '/what-synchronism-is-not'],
     },
     {
       title: 'Test Record',
       href: '/test-record',
       desc: 'Every test that was run and what failed, in full: the detail behind Honest Assessment',
-      keywords: ['tested', 'failed', 'failures', 'results', 'globular clusters', 'TEST-04a', 'gc-fork'],
+      keywords: ['refutation', 'refuted', 'failed test', 'tested', 'failed', 'failures', 'results', 'globular clusters', 'TEST-04a', 'gc-fork'],
       related: ['/honest-assessment', '/open-tensions', '/tier-1-existing', '/test-catalog'],
     },
     {
@@ -611,9 +611,9 @@ export const navigationTree: NavigationTree = {
       related: ['/publication-roadmap', '/honest-assessment'],
     },
     {
-      title: 'Compression Trust Phase Transition',
+      title: 'Compression Trust Experiment',
       href: '/coupling-experiment',
-      desc: 'Phase 1 (900 runs) + Phase 2 (1,070 runs): compatibility, synthon formation, replacement resilience',
+      desc: 'Simulated agents that share beliefs: a little sharing helps a lot, and there is no threshold',
       keywords: ['coupling', 'coherence', 'experiment', 'multi-agent', 'Bayesian', 'sigmoid', 'compression', 'trust', 'compatibility', 'synthon', 'replacement'],
       related: ['/coherence-function', '/falsifiability', '/test-catalog', '/honest-assessment'],
     },
@@ -779,10 +779,13 @@ export function searchPages(query: string): NavItem[] {
   const q = query.trim().toLowerCase();
   if (!q) return [];
   const weight = [0, 0.1, 0.8, 1];
+  // 2026-12-23: a plural query ("refutations", "galaxies") also matches the singular.
+  const singular = q.length > 4 && !q.endsWith('ss') ? q.replace(/ies$/, 'y').replace(/s$/, '') : q;
+  const level = (text: string) => Math.max(matchLevel(text, q), matchLevel(text, singular));
   const scored = [...getAllPages(), ...SEARCH_ANCHORS].map(page => {
-    const title = matchLevel(page.title, q);
-    const keyword = Math.max(0, ...(page.keywords || []).map(k => matchLevel(k, q)));
-    const desc = matchLevel(page.desc, q);
+    const title = level(page.title);
+    const keyword = Math.max(0, ...(page.keywords || []).map(k => level(k)));
+    const desc = level(page.desc);
     const score = 100 * weight[title] + (page.title.toLowerCase().startsWith(q) ? 50 : 0)
       + 30 * weight[keyword] + 10 * weight[desc];
     return { page, score, level: Math.max(title, keyword, desc) };

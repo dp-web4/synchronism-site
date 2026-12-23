@@ -14,9 +14,14 @@ export const DR4_RELEASE_DATE = '2 December 2026';
 export const DR4_STATUS = 'released 2 December 2026';
 /** What a release-day reader needs: did it happen, and does anything change here. */
 export const DR4_STATUS_PLAIN =
-  'The catalogue came out on 2 December 2026. One outside analysis of its widely separated star pairs is public (a manuscript and code by one author, not peer reviewed). It finds gravity close to Newton and excludes MOND\u2019s common forms. No status on this site moves on one unreviewed result.';
+  'The catalogue came out on 2 December 2026. Two outside analyses of its widely separated star pairs are public, each by one author, neither known to be peer reviewed. Both find gravity close to Newton and exclude MOND\u2019s common forms. No status on this site moves on them.';
 
 export const DR4_LOG: { date: string; entry: string }[] = [
+  {
+    date: '2026-12-23',
+    entry:
+      'Second public DR4 wide-binary analysis: Eckert 2026 (alphaXiv 2612.gaia-wide-binaries-newtonian-gravity, v1 dated 21 December; abstract page read, not the paper). As reported: 15,083 pairs, 2,129 of them beyond the MOND radius, with hidden companions fitted. Gravity in the weak regime is 0.99 \u00b1 0.055 times Newton\u2019s, against 1.37 to 1.42 for standard MOND, which is excluded at 7.6\u03c3 and 8.7\u03c3 with systematics treated as Gaussian. Three cautions, all the author\u2019s own: the 0.99 comes from a correction made after the data were opened and is not blind (the version fixed beforehand gave 0.93 \u00b1 0.045); a second analysis gives 1.02 to 1.11 depending on the cuts; and a boost of up to roughly 20% is not firmly excluded. The page shows no code link and no peer-review status. Read against the key as committed (dated before the data, not adopted): the 2\u03c3 upper end, 1.10, maps to \u03b3 \u2273 1.3, and the 20% figure to \u03b3 \u2273 0.8. The \u03b3 \u2248 \u00bd that galaxies select is disfavoured again. It agrees with Kupferberg 2026 on MOND; the two use the same catalogue, so they are not independent data. No status moves.',
+  },
   {
     date: '2026-12-20',
     entry:
@@ -62,7 +67,7 @@ export default function Dr4Glance() {
     >
       <strong style={{ color: '#38bdf8' }}>Gaia DR4 at a glance</strong>{' '}
       <p style={{ ...row, background: 'rgba(16,185,129,0.08)', border: '1px solid rgba(16,185,129,0.3)', borderRadius: '0.375rem', padding: '0.45rem 0.7rem' }}>
-        <strong>Status, 20 December 2026.</strong> {DR4_STATUS_PLAIN} The numbers are in the first entry of the log at the bottom of this box.
+        <strong>Status, 23 December 2026.</strong> {DR4_STATUS_PLAIN} The numbers are in the first entry of the log at the bottom of this box.
       </p>
       <p style={row}>
         <strong>What it cannot show.</strong> Nothing in DR4 can confirm a new prediction of this framework. Every
@@ -78,10 +83,17 @@ export default function Dr4Glance() {
         ))}
       </ul>
       <details style={{ margin: '0.5rem 0 0', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
-        <summary style={{ cursor: 'pointer' }}>What this site wrote on 1 December 2026, the day before the release (kept as written)</summary>
+        <summary style={{ cursor: 'pointer' }}>What this site wrote on 1 December 2026, the day before the release</summary>
+      <p style={{ ...row, color: 'var(--color-text-muted)' }}>
+        Wording unchanged, except that one paragraph (&ldquo;What it cannot show&rdquo;) now stands above. The{' '}
+        <a href="https://github.com/dp-web4/synchronism-site/blob/becbee4/src/components/Dr4Glance.tsx" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-accent-blue)' }}>
+          version of 1 December
+        </a>{' '}
+        has the whole box as it was.
+      </p>
       <p style={row}>
         <strong>What is released.</strong> The European Space Agency&apos;s fourth Gaia star catalogue (66 months of
-        measurements of star positions and motions), set for {DR4_RELEASE_DATE} (
+        measurements of star positions and motions), scheduled for {DR4_RELEASE_DATE} (
         <a href="https://www.cosmos.esa.int/web/gaia/release" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-accent-blue)' }}>
           ESA release page
         </a>

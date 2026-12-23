@@ -132,9 +132,10 @@ export default function ScaleNavigator() {
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.95rem', margin: 0 }}>
             <strong>The claim:</strong> the same equation C(&#x03C1;) = tanh(&#x03B3; &middot; ln(&#x03C1;/&#x03C1;<sub>crit</sub> + 1))
             applies at every one of these scales. One function, 80 orders of magnitude, from Planck
-            to cosmic. One structural part is already answered, and the answer is no: a tanh of a log does its whole switch within
+            to cosmic. One structural part is already answered, and the answer is no: at the &#x03B3; values used for matter and galaxies, a tanh of a log does its whole switch within
             one to two decades of density (C from 0.1 to 0.9 spans 1.3 decades of &#x03C1;/&#x03C1;<sub>crit</sub> at
-            &#x03B3; = 2 and 1.9 at &#x03B3; = 0.49), so a single switch cannot be doing work across 80. Each scale needs
+            &#x03B3; = 2 and 1.9 at &#x03B3; = 0.49), so a single switch cannot be doing work across 80. Smaller &#x03B3; doesn&apos;t help: at the brain rung (&#x03B3; &#x2248; 6&times;10<sup>&minus;5</sup>), C reaches
+            0.5 only at a density 10<sup>3,772</sup> times &#x03C1;<sub>crit</sub>. Each scale needs
             its own &#x03C1;<sub>crit</sub>, which is what the archive ledger records as refuted (S633).
           </p>
         </div>

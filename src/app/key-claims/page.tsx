@@ -19,6 +19,20 @@ export default function KeyClaims() {
       </p>
 
       <section className="section content-width">
+        <div style={{ background: 'rgba(16,185,129,0.07)', border: '1px solid rgba(16,185,129,0.25)', borderRadius: '0.5rem', padding: '0.9rem 1.25rem', marginBottom: '2rem', fontSize: '0.92rem', color: 'var(--color-text-secondary)' }}>
+          <strong style={{ color: '#10b981' }}>In plain words: the three claims, one sentence each.</strong>
+          <ol style={{ margin: '0.5rem 0 0.5rem', paddingLeft: '1.3rem', display: 'flex', flexDirection: 'column', gap: '0.3rem' }}>
+            <li>Quantum strangeness might come from things falling into step with each other, with nothing special about observers. No number is attached to the idea yet, so it cannot be tested.</li>
+            <li>Consciousness might be a level of &ldquo;acting as one&rdquo; that could in principle be measured. The formula given for it is a placeholder: nothing in it has been calibrated.</li>
+            <li>The extra gravity usually blamed on dark matter might come from matter that has not fallen into step. This is the one claim that was tested, on galaxy data, and it failed.</li>
+          </ol>
+          <span style={{ fontSize: '0.85rem' }}>
+            The rest of this page is written for readers with some physics. If the three sentences are enough, go on with the{' '}
+            <Link href="/why-synchronism" style={{ color: 'var(--color-accent-blue)' }}>Beginner Path</Link> or read{' '}
+            <Link href="/honest-assessment#if-you-read-nothing-else" style={{ color: 'var(--color-accent-blue)' }}>the five-point summary</Link>.
+          </span>
+        </div>
+
         <div style={{
           background: 'var(--color-bg-secondary)',
           borderRadius: '0.5rem',
@@ -28,7 +42,7 @@ export default function KeyClaims() {
         }}>
           <p style={{ color: 'var(--color-text-secondary)', margin: '0 0 0.5rem', fontSize: '0.9rem' }}>
             <strong>How to read this page.</strong> Each claim is presented with what&apos;s genuinely new,
-            the current evidence, an honest caveat, and the experiment that would kill it. The first claim
+            the current evidence, an honest caveat, and, where one exists, the experiment that would kill it. The first claim
             is the foundational one &mdash; the others follow from it. That is the logical order, top-down; the evidence order runs
             bottom-up: the most exciting-sounding claims are the least tested.
           </p>
@@ -44,20 +58,6 @@ export default function KeyClaims() {
             <Link href="/glossary#speculative-badge" style={{ color: 'var(--color-accent-blue)' }}>Speculative</Link> = {badgeOneLiner('Speculative')};{' '}
             <Link href="/glossary#failed-badge" style={{ color: 'var(--color-accent-blue)' }}>Failed</Link> = {badgeOneLiner('Failed')}. &ldquo;Unfalsifiable as stated&rdquo; or &ldquo;untestable as stated&rdquo; after a dash is a descriptor saying <em>why</em> the Speculative badge applies to that claim, not a stronger sub-status.
           </p>
-        </div>
-
-        <div style={{ background: 'rgba(16,185,129,0.07)', border: '1px solid rgba(16,185,129,0.25)', borderRadius: '0.5rem', padding: '0.9rem 1.25rem', marginBottom: '2rem', fontSize: '0.92rem', color: 'var(--color-text-secondary)' }}>
-          <strong style={{ color: '#10b981' }}>In plain words: the three claims, one sentence each.</strong>
-          <ol style={{ margin: '0.5rem 0 0.5rem', paddingLeft: '1.3rem', display: 'flex', flexDirection: 'column', gap: '0.3rem' }}>
-            <li>Quantum strangeness might come from things falling into step with each other, with nothing special about observers. No number is attached to the idea yet, so it cannot be tested.</li>
-            <li>Consciousness might be a level of &ldquo;acting as one&rdquo; that could in principle be measured. The formula given for it is a placeholder: nothing in it has been calibrated.</li>
-            <li>The extra gravity usually blamed on dark matter might come from matter that has not fallen into step. This is the one claim that was tested, on galaxy data, and it failed.</li>
-          </ol>
-          <span style={{ fontSize: '0.85rem' }}>
-            The rest of this page is written for readers with some physics. If the three sentences are enough, go on with the{' '}
-            <Link href="/why-synchronism" style={{ color: 'var(--color-accent-blue)' }}>Beginner Path</Link> or read{' '}
-            <Link href="/honest-assessment#if-you-read-nothing-else" style={{ color: 'var(--color-accent-blue)' }}>the five-point summary</Link>.
-          </span>
         </div>
 
         {/* === CLAIM 1: THE QUANTUM REFRAME === */}

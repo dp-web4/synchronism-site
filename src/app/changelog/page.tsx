@@ -68,6 +68,7 @@ export default function Changelog() {
           <li><a href="#from-decoherence-mrh" style={{ color: 'var(--color-accent-blue)' }}>Decoherence at the MRH</a></li>
           <li><a href="#from-top-5-tests" style={{ color: 'var(--color-accent-blue)' }}>Decisive Tests: Status</a></li>
           <li><a href="#from-chemistry-phase-transitions" style={{ color: 'var(--color-accent-blue)' }}>Phase Transitions in Chemistry</a></li>
+          <li><a href="#from-coupling-experiment" style={{ color: 'var(--color-accent-blue)' }}>Compression Trust Experiment</a></li>
         </ul>
         <section id="from-home" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/" style={{ color: 'inherit' }}>Home (landing page)</Link></h2>
@@ -1706,6 +1707,13 @@ export default function Changelog() {
           Until 2026-12-20 three pages gave the adversarial loop an &ldquo;in-loop catch&rdquo; of 0 of 6, with a 95% upper limit of 0.46, and gave 0 of 9 audited claims an upper limit of 0.34. Both intervals are withdrawn. The six claims were on the list because they had passed the loop and were demoted later, so a claim the loop had caught could never have been among them. Six of the nine were chosen the same way. The counts stand as tallies. No number on file says how often the loop rejected a claim, or how often it was right to.
         </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/a2acw" style={{ color: 'var(--color-accent-blue)' }}>/a2acw</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-23 revision note: pilot described like for like</summary>
+          The pilot was given as &ldquo;24 of 41 known&rdquo; against &ldquo;22 of 41 fresh&rdquo;. The 24 counts flags that also named the right result; the 22 counts bare flags. The matching pair is 34 and 22. Several pages also still said the post-cutoff arm had not been run at all.
+        </details>
+          </div>
         </section>
         <section id="from-coherence-explorer" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/coherence-explorer" style={{ color: 'inherit' }}>Coherence Explorer</Link></h2>
@@ -2079,6 +2087,13 @@ export default function Changelog() {
           Cookson et al. 2026 and Yoon, Tian &amp; Chae 2025 were missing from the list, one from each side. The Saglia and Pasquini papers were listed without locators. The companion-rate estimate is now in a fold. The box also carried this note: (Removed 2026-12-02: until then this box printed an in-house recomputation of one of Chae et al.&apos;s published statistics that differed from theirs. The session that made it called it the one number that could be its own error, and their combination script is not public, so there was nothing to check it against. A question about a group&apos;s own number goes to the authors before it goes on a public page; this site applied that rule to Saad &amp; Ting&apos;s code on 2026-11-16 and had not applied it here. Whether to write to either group has been queued on the project lead since 2026-10-14; a draft note is now attached to that request. The companion-rate estimate above is a model of what the cuts could miss, not a statement about anyone&apos;s analysis, and stays, labelled as in-house.)
         </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>/wide-binaries</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-23 revision note: DR4 box</summary>
+          The box headed &ldquo;kept as written&rdquo; had one word changed and one paragraph moved out. The word is restored and the move is stated, with a link to the original.
+        </details>
+          </div>
         </section>
         <section id="from-glossary" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/glossary" style={{ color: 'inherit' }}>Glossary</Link></h2>
@@ -2431,6 +2446,16 @@ export default function Changelog() {
             <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
           <summary style={{ cursor: 'pointer' }}>2026-12-22 revision note: no exponents, rather than exponents 2&times; off</summary>
           The page said C(&rho;) misses critical exponents by about 2&times;. It has no critical point, so it predicts none; the 2&times; compared mean-field theory with experiment.
+        </details>
+          </div>
+        </section>
+        <section id="from-coupling-experiment" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/coupling-experiment" style={{ color: 'inherit' }}>Compression Trust Experiment</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/coupling-experiment#no-threshold" style={{ color: 'var(--color-accent-blue)' }}>/coupling-experiment#no-threshold</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-23 revision note: no phase transition</summary>
+          This page was called &ldquo;Compression Trust Phase Transition&rdquo;. It said coherence shows a clear sigmoid transition, that trust compounds cooperatively, and that the criterion &ldquo;no sigmoid transition&rdquo; was cleared (2 of 4). The fitted Hill exponent is below 1 with or without a free baseline, and new runs near zero sharing show no flat start, so that criterion is now marked triggered (1 of 4 cleared).
         </details>
           </div>
         </section>

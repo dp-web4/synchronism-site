@@ -1068,5 +1068,20 @@
   "route": "/first-encounter",
   "anchor": "",
   "jsx": "<details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>\n          <summary style={{ cursor: 'pointer' }}>2026-12-22 revision note: equation folded</summary>\n          The formula, &gamma;, tanh and ln moved from the text of Section C into an optional fold.\n        </details>"
+ },
+ {
+  "route": "/coupling-experiment",
+  "anchor": "no-threshold",
+  "jsx": "<details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>\n          <summary style={{ cursor: 'pointer' }}>2026-12-23 revision note: no phase transition</summary>\n          This page was called &ldquo;Compression Trust Phase Transition&rdquo;. It said coherence shows a clear sigmoid transition, that trust compounds cooperatively, and that the criterion &ldquo;no sigmoid transition&rdquo; was cleared (2 of 4). The fitted Hill exponent is below 1 with or without a free baseline, and new runs near zero sharing show no flat start, so that criterion is now marked triggered (1 of 4 cleared).\n        </details>"
+ },
+ {
+  "route": "/a2acw",
+  "anchor": "",
+  "jsx": "<details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>\n          <summary style={{ cursor: 'pointer' }}>2026-12-23 revision note: pilot described like for like</summary>\n          The pilot was given as &ldquo;24 of 41 known&rdquo; against &ldquo;22 of 41 fresh&rdquo;. The 24 counts flags that also named the right result; the 22 counts bare flags. The matching pair is 34 and 22. Several pages also still said the post-cutoff arm had not been run at all.\n        </details>"
+ },
+ {
+  "route": "/wide-binaries",
+  "anchor": "",
+  "jsx": "<details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>\n          <summary style={{ cursor: 'pointer' }}>2026-12-23 revision note: DR4 box</summary>\n          The box headed &ldquo;kept as written&rdquo; had one word changed and one paragraph moved out. The word is restored and the move is stated, with a link to the original.\n        </details>"
  }
 ]

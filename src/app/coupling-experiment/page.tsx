@@ -61,6 +61,8 @@ const FITS = {
   hill:     { k: 0.608, pHalf: 0.0151, r2: 0.880, aic: -132.6 },
   logistic: { k: 6.87, pHalf: -0.0117, r2: 0.823, aic: -115.2 },
 };
+// Hill with a free baseline and ceiling (2026-12-23, maintainer/scripts/compression_trust_has_no_threshold.py).
+const FREE_HILL = { c0: 0.340, cMax: 0.967, k: 0.912, pHalf: 0.0487 };
 
 function Chart({ showModel, metric }: { showModel: string; metric: 'C' | 'conv' | 'corr' | 'all' }) {
   const W = 600, H = 350, PAD = { top: 20, right: 20, bottom: 45, left: 55 };
@@ -83,6 +85,8 @@ function Chart({ showModel, metric }: { showModel: string; metric: 'C' | 'conv' 
         y = couplingCoherence(p, FITS.tanh.gamma, FITS.tanh.pCrit);
       } else if (showModel === 'hill') {
         y = hillSigmoid(p, FITS.hill.k, FITS.hill.pHalf);
+      } else if (showModel === 'free') {
+        y = FREE_HILL.c0 + (FREE_HILL.cMax - FREE_HILL.c0) * hillSigmoid(p, FREE_HILL.k, FREE_HILL.pHalf);
       }
       // Clamp to data range (models predict 0-1 but data starts at ~0.34)
       pts.push(`${xScale(p).toFixed(1)},${yScale(Math.max(0, Math.min(1, y))).toFixed(1)}`);
@@ -159,16 +163,28 @@ function Chart({ showModel, metric }: { showModel: string; metric: 'C' | 'conv' 
 }
 
 export default function CouplingExperiment() {
-  const [showModel, setShowModel] = useState<string>('tanh');
+  const [showModel, setShowModel] = useState<string>('free');
   const [metric, setMetric] = useState<'C' | 'conv' | 'corr' | 'all'>('all');
 
   return (
     <>
       <Breadcrumbs currentPath="/coupling-experiment" />
-      <h1>Compression Trust Phase Transition</h1>
-      <ValidationBadge status="failed" label="Executed — p_crit derivation kill triggered (R² = −662); Hill beats tanh (ΔAIC 4); 2 of 4 criteria cleared" />
+      <h1>Compression Trust Experiment</h1>
+      <ValidationBadge status="failed" label="Executed: no threshold or phase transition seen; p_crit derivation failed (R² = −662); 1 of 4 criteria cleared" />
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
+        <div className="card" style={{ borderLeft: '3px solid #ef4444', marginBottom: '1.5rem' }}>
+          <h2 style={{ marginTop: 0, fontSize: '1.1rem' }}>What it found</h2>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.95rem' }}>
+            Five simulated agents each see part of a small world. When they share beliefs more often, they agree more and are right
+            more often. The gain is fastest at the very first sharing events and then flattens out.{' '}
+            <strong>There is no threshold and no phase transition.</strong>
+          </p>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.95rem', marginBottom: 0 }}>
+            Until 23 December 2026 this page said the opposite. The mistake is explained{' '}
+            <a href="#no-threshold" style={{ color: 'var(--color-accent-blue)' }}>below</a>.
+          </p>
+        </div>
         <p>
           A worked example with ground-truth semantics, controllable coupling, and measured
           coherence &mdash; designed in response to{' '}
@@ -180,8 +196,8 @@ export default function CouplingExperiment() {
 
         <h2>The Question</h2>
         <p style={{ color: 'var(--color-text-secondary)' }}>
-          Does collective coherence emerge through a <strong>phase transition in compression trust</strong> &mdash;
-          the rate at which agents accept each other&apos;s compressed representations of reality?
+          As agents accept each other&apos;s compressed representations of reality more often, does collective coherence
+          switch on at some critical rate (a <strong>phase transition</strong>), or rise smoothly from the start?
         </p>
 
         <div className="card" style={{ borderLeft: '3px solid #3498db', marginBottom: '1.5rem' }}>
@@ -240,7 +256,7 @@ export default function CouplingExperiment() {
             <h3>900 Simulation Runs</h3>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
               45 coupling levels &times; 20 random worlds each. Fine resolution near p=0 (step 0.005)
-              where the transition occurs. 80 rounds per run. Plus 12 variation experiments.
+              where the rise is fastest. 80 rounds per run. Plus 12 variation experiments.
             </p>
           </div>
         </div>
@@ -271,7 +287,7 @@ export default function CouplingExperiment() {
           </div>
           <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
             <span style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', lineHeight: '2' }}>Model fit:</span>
-            {(['none', 'tanh', 'hill'] as const).map(m => (
+            {(['none', 'free', 'tanh', 'hill'] as const).map(m => (
               <button key={m} onClick={() => setShowModel(m)}
                 style={{
                   padding: '0.25rem 0.75rem', border: '1px solid var(--color-border)',
@@ -279,7 +295,7 @@ export default function CouplingExperiment() {
                   background: showModel === m ? 'var(--color-accent)' : 'transparent',
                   color: showModel === m ? 'white' : 'var(--color-text)',
                 }}>
-                {m === 'none' ? 'None' : m === 'tanh' ? 'tanh (R²=0.868)' : 'Hill (R²=0.880)'}
+                {m === 'none' ? 'None' : m === 'free' ? 'Hill, free baseline' : m === 'tanh' ? 'tanh, forced through 0' : 'Hill, forced through 0'}
               </button>
             ))}
           </div>
@@ -289,6 +305,7 @@ export default function CouplingExperiment() {
 
         <div style={{ marginTop: '1rem' }}>
           <h3>Key Numbers</h3>
+          <div style={{ overflowX: 'auto' }}>
           <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.9rem' }}>
             <thead>
               <tr style={{ borderBottom: '2px solid var(--color-border)' }}>
@@ -301,22 +318,27 @@ export default function CouplingExperiment() {
               <tr style={{ borderBottom: '1px solid var(--color-border)' }}>
                 <td style={{ padding: '0.5rem' }}>C range</td>
                 <td style={{ padding: '0.5rem' }}>0.339 &rarr; 0.937</td>
-                <td style={{ padding: '0.5rem', color: 'var(--color-text-secondary)' }}>Clear sigmoid transition</td>
+                <td style={{ padding: '0.5rem', color: 'var(--color-text-secondary)' }}>Fastest rise is the first step, p = 0 to 0.005</td>
               </tr>
               <tr style={{ borderBottom: '1px solid var(--color-border)' }}>
-                <td style={{ padding: '0.5rem' }}>Transition center</td>
-                <td style={{ padding: '0.5rem' }}>p &asymp; 0.03&ndash;0.06</td>
-                <td style={{ padding: '0.5rem', color: 'var(--color-text-secondary)' }}>Very small coupling suffices</td>
+                <td style={{ padding: '0.5rem' }}>Half the rise reached at</td>
+                <td style={{ padding: '0.5rem' }}>p &asymp; 0.044</td>
+                <td style={{ padding: '0.5rem', color: 'var(--color-text-secondary)' }}>A little sharing helps a lot</td>
               </tr>
               <tr style={{ borderBottom: '1px solid var(--color-border)' }}>
-                <td style={{ padding: '0.5rem' }}>Best fit</td>
+                <td style={{ padding: '0.5rem' }}>Best published fit</td>
                 <td style={{ padding: '0.5rem' }}>Hill (R&sup2;=0.880, AIC=-132.6)</td>
-                <td style={{ padding: '0.5rem', color: 'var(--color-text-secondary)' }}>Beats tanh by &Delta;AIC=4.0</td>
+                <td style={{ padding: '0.5rem', color: 'var(--color-text-secondary)' }}>Beats tanh by &Delta;AIC=4.0; both forced through C = 0 at p = 0</td>
               </tr>
               <tr style={{ borderBottom: '1px solid var(--color-border)' }}>
                 <td style={{ padding: '0.5rem' }}>tanh fit</td>
                 <td style={{ padding: '0.5rem' }}>R&sup2;=0.868, AIC=-128.6</td>
                 <td style={{ padding: '0.5rem', color: 'var(--color-text-secondary)' }}>Competitive but not preferred</td>
+              </tr>
+              <tr style={{ borderBottom: '1px solid var(--color-border)' }}>
+                <td style={{ padding: '0.5rem' }}>Hill, free baseline and ceiling</td>
+                <td style={{ padding: '0.5rem' }}>k = 0.91 (95%: 0.87 to 0.95)</td>
+                <td style={{ padding: '0.5rem', color: 'var(--color-text-secondary)' }}>Below 1, so no threshold; beats tanh by &Delta;AIC=7.3</td>
               </tr>
               <tr style={{ borderBottom: '1px solid var(--color-border)' }}>
                 <td style={{ padding: '0.5rem' }}>Max(C_conv - C_corr)</td>
@@ -325,15 +347,63 @@ export default function CouplingExperiment() {
               </tr>
             </tbody>
           </table>
+          </div>
         </div>
+
+        <h2 id="no-threshold" style={{ scrollMarginTop: '5rem' }}>Why There Is No Threshold</h2>
+        <p style={{ color: 'var(--color-text-secondary)' }}>
+          A threshold would show as a flat stretch before the rise. In a Hill curve that needs an exponent k above 1. The published fit has
+          k = 0.61, which already rules it out.
+        </p>
+        <p style={{ color: 'var(--color-text-secondary)' }}>
+          The published fits have a second problem. All of them are forced to start at zero, while the agents score 0.34 with no sharing at all.
+          That one point causes 91% of the Hill curve&apos;s squared error. With the start and end left free, k = 0.91, still below 1.
+        </p>
+        <p style={{ color: 'var(--color-text-secondary)' }}>
+          We then ran new simulations close to zero sharing, with the predictions written down first. If sharing p raises C as
+          p<sup>a</sup>, a flat start needs a well above 1:
+        </p>
+        <div style={{ overflowX: 'auto' }}>
+        <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.9rem', marginBottom: '1rem' }}>
+          <thead>
+            <tr style={{ borderBottom: '2px solid var(--color-border)' }}>
+              <th style={{ textAlign: 'left', padding: '0.5rem' }}>Agents</th>
+              <th style={{ textAlign: 'left', padding: '0.5rem' }}>Exponent a (95%)</th>
+              <th style={{ textAlign: 'left', padding: '0.5rem' }}>Half the rise reached at</th>
+            </tr>
+          </thead>
+          <tbody>
+            {[['5', '0.71 (0.58–0.88)', 'p = 0.030'], ['10', '0.95 (0.85–1.07)', 'p = 0.016'], ['20', '1.02 (0.97–1.07)', 'p = 0.008']].map(r => (
+              <tr key={r[0]} style={{ borderBottom: '1px solid var(--color-border)' }}>
+                {r.map(c => <td key={c} style={{ padding: '0.5rem', color: 'var(--color-text-secondary)' }}>{c}</td>)}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        </div>
+        <p style={{ color: 'var(--color-text-secondary)' }}>
+          The rise is linear or slower from zero in all three. The half-way point moves roughly as one over the number of partners, so what counts is
+          about how many messages each agent receives. The exponent does grow with group size, and more than 20 agents was not tested. (Half-way
+          points here are measured up to p = 0.2, so the 5-agent value is lower than the 0.044 above.)
+        </p>
+        <p style={{ color: 'var(--color-text-secondary)' }}>
+          The framework&apos;s own curve, tanh(&gamma; ln(1 + x)), has no flat start either: at every &gamma; it is steepest at zero. It looks
+          like an S only on a logarithmic axis. <strong>Open question:</strong> what would this system need to have a real threshold? Beliefs that
+          fade, or agents that change their minds only after several others agree, are the known candidates.
+        </p>
+        <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
+          Two of our predictions for the refit failed: Hill&apos;s win over tanh survived the free baseline, and the old 10-agent runs gave k = 1.7. Those runs have
+          no points between p = 0 and 0.05, which is why the finer runs were made. Scripts: <code>maintainer/scripts/compression_trust_has_no_threshold.py</code>,{' '}
+          <code>compression_trust_fine_grid_by_agents.py</code>.
+        </p>
 
         <h2>Model Comparison</h2>
         <p style={{ color: 'var(--color-text-secondary)' }}>
-          Four sigmoid models with 2 free parameters each &mdash; fair comparison:
+          The four published models, 2 free parameters each. Each is compared as published, without a free baseline:
         </p>
         <div className="grid-2" style={{ marginBottom: '1.5rem' }}>
           <div className="card" style={{ borderLeft: '3px solid #9b59b6' }}>
-            <h3>Hill Function (Winner)</h3>
+            <h3>Hill Function (best of the four)</h3>
             <p style={{ fontFamily: 'monospace', fontSize: '0.85rem' }}>
               C = p<sup>k</sup> / (p<sup>k</sup> + p<sub>half</sub><sup>k</sup>)
             </p>
@@ -390,15 +460,13 @@ export default function CouplingExperiment() {
             derivation R&sup2; = -662 (catastrophic). The formula is wrong.
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem' }}>
-            <strong>Why it fails (compression trust framing):</strong> The formula treats the critical
-            threshold as an intrinsic system property. But compression trust is <em>relational</em> &mdash;
-            it depends on the quality of compressed representations being shared, which emerges from
-            interaction history. You cannot derive the minimum trust frequency for collective coherence
-            from system parameters alone, because the value of trust depends on what is trusted.
+            <strong>There was no threshold to derive.</strong> The fitted p<sub>crit</sub> sets the scale of a curve that is
+            steepest at zero. It is not a minimum trust rate: sharing at p = 0.001 already helps.
           </p>
         </div>
 
         <h2>Kill Criteria Assessment</h2>
+        <div style={{ overflowX: 'auto' }}>
         <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.9rem' }}>
           <thead>
             <tr style={{ borderBottom: '2px solid var(--color-border)' }}>
@@ -432,30 +500,32 @@ export default function CouplingExperiment() {
             <tr style={{ borderBottom: '1px solid var(--color-border)' }}>
               <td style={{ padding: '0.5rem' }}>No sigmoid transition</td>
               <td style={{ padding: '0.5rem', color: 'var(--color-text-secondary)' }}>
-                C range = 0.598, clear sigmoid observed
+                No flat start: the rise is steepest at p = 0 (<a href="#no-threshold" style={{ color: 'var(--color-accent-blue)' }}>why</a>).
+                Marked cleared until 2026-12-23
               </td>
-              <td style={{ padding: '0.5rem', textAlign: 'center', color: '#2ecc71' }}>CLEARED</td>
+              <td style={{ padding: '0.5rem', textAlign: 'center', color: '#e74c3c' }}>TRIGGERED</td>
             </tr>
           </tbody>
         </table>
+        </div>
 
         <h2>What This Means</h2>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', marginBottom: '1.5rem' }}>
           <div className="card" style={{ borderLeft: '3px solid #2ecc71' }}>
-            <h3>Confirmed</h3>
+            <h3>What the runs show</h3>
             <ul style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-              <li>Collective knowledge emerges through a <strong>compression trust phase transition</strong></li>
+              <li>More sharing gives more agreement and more correct beliefs, with diminishing returns from the first event</li>
               <li>Convergence tracks correctness &mdash; no &ldquo;shared wrongness&rdquo;</li>
-              <li>Sparse trust suffices: p &asymp; 0.01 (1% trust event rate) gives 35% coherence gain</li>
-              <li>Hill function (cooperative binding) &mdash; trust compounds cooperatively, not linearly</li>
+              <li>A little goes a long way: p &asymp; 0.01 (1% trust event rate) raises coherence by 35%</li>
               <li>The measurement protocol (Jaccard + F1 + geometric mean) works</li>
             </ul>
           </div>
           <div className="card" style={{ borderLeft: '3px solid #e74c3c' }}>
             <h3>Refuted</h3>
             <ul style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
+              <li>The phase transition, and the reading that trust &ldquo;compounds cooperatively&rdquo; (that needs k above 1)</li>
               <li>tanh is not uniquely preferred &mdash; Hill function fits better</li>
-              <li>Critical trust threshold cannot be derived &mdash; trust is relational, not intrinsic</li>
+              <li>The derived p<sub>crit</sub> misses the fitted one by 400&times;</li>
               <li>The &ldquo;generalized density&rdquo; framing was wrong &mdash; p is compression trust
                   frequency, not density. Reframing is more honest and more useful</li>
             </ul>
@@ -479,7 +549,7 @@ export default function CouplingExperiment() {
         <h2 style={{ marginTop: '3rem', paddingTop: '2rem', borderTop: '1px solid var(--color-border)' }}>
           Phase 2: Compatibility &amp; Synthon Formation
         </h2>
-        <ValidationBadge status="untested" label="Executed March 2026 — homogeneous case fits (r = 0.994); the heterogeneous p_crit ∝ 1/⟨compat⟩ law is untested (ledger B4)" />
+        <ValidationBadge status="reparametrization" label="Executed March 2026: the p_crit ∝ 1/⟨compat⟩ law restates the model's own update rule (ledger B4)" />
 
         <p style={{ marginTop: '1rem' }}>
           Phase 1 fixed compatibility at 1.0 (identical agents). Phase 2 asks: what happens when agents
@@ -498,7 +568,7 @@ export default function CouplingExperiment() {
             <h3>Exp B: Structure Matters</h3>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
               Three compatibility structures (uniform / block-diagonal / random) at mean compat = 0.5.
-              Does topology affect the phase transition?
+              Does topology change how fast coherence rises?
             </p>
           </div>
           <div className="card">
@@ -519,6 +589,7 @@ export default function CouplingExperiment() {
 
         <h3>Key Results</h3>
 
+        <div style={{ overflowX: 'auto' }}>
         <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.9rem', marginBottom: '1.5rem' }}>
           <thead>
             <tr style={{ borderBottom: '2px solid var(--color-border)' }}>
@@ -563,6 +634,7 @@ export default function CouplingExperiment() {
             </tr>
           </tbody>
         </table>
+        </div>
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', marginBottom: '1.5rem' }}>
           <div className="card" style={{ borderLeft: '3px solid #f59e0b' }}>
@@ -595,8 +667,7 @@ export default function CouplingExperiment() {
             <h3>Silos Kill Emergence</h3>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: 0 }}>
               Block-diagonal compatibility creates information silos. Communities converge internally
-              but the between-community gap persists. Like an impure crystal &mdash; immiscible components
-              suppress the phase transition. Cross-community bridges are required for synthon formation.
+              but the between-community gap persists. Cross-community bridges are required for synthon formation.
             </p>
           </div>
         </div>

@@ -429,3 +429,13 @@ code {
     font-size: 18px;
   }
 }
+
+/* 2026-12-23: names used by about a dozen pages but never defined (borders vanished, chart labels rendered black on black). */
+:root {
+  --color-bg-secondary: var(--color-dark-surface);
+  --color-surface: var(--color-dark-surface);
+  --color-border: var(--color-dark-border);
+  --color-text: var(--color-text-primary);
+  --color-accent: var(--color-accent-indigo);
+  --color-failed: #ef4444;
+}

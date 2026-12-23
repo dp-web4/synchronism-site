@@ -12,7 +12,7 @@ export default function EvidenceTable() {
     <div id="evidence-table" className="card" style={{ scrollMarginTop: '5rem', marginBottom: '1.5rem', borderLeft: '3px solid #ef4444' }}>
       <h2 style={{ marginTop: 0, fontSize: '1.15rem' }}>What is excluded, by what data, and how strongly</h2>
       <p style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', maxWidth: '75ch' }}>
-        Strongest first. The count of {REFUTATIONS_EXECUTED} below is bookkeeping: it counts tests registered with a failure
+        The landing page&apos;s equation comes first, then the rest, strongest first. The count of {REFUTATIONS_EXECUTED} below is bookkeeping: it counts tests registered with a failure
         condition, so some of the strongest exclusions sit outside it and one weak result (about 2&sigma;) sits inside. Read this
         table for weight and the count for what was registered.
       </p>

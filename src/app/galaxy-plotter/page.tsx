@@ -364,6 +364,7 @@ export default function GalaxyPlotter() {
             <strong>How heavy are the stars? &Upsilon;<sub>disk</sub> = {upsD.toFixed(2)}</strong>
           </label>
           <input id="upsd" type="range" min="0.2" max="1.0" step="0.05" value={upsD} onChange={e => setUpsD(parseFloat(e.target.value))} style={{ width: '100%' }} />
+          Heavier stars raise the gray line. Watch the outer dots.
         </div>
 
         <div className="card" style={{ marginBottom: '1.5rem' }}>

@@ -24,6 +24,13 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    # Added 2026-12-23 (visitor log 2026-12-23).
+    (r"Compression Trust Phase Transition|compression trust phase transition|Clear sigmoid transition|clear sigmoid observed", "2026-12-23", "no threshold: free-baseline Hill k = 0.91, onset exponents 0.71-1.02", True),
+    (r"cooperative binding\) &mdash; trust compounds|minimum trust frequency for collective", "2026-12-23", "k < 1 is not cooperative; p_crit is not a threshold", True),
+    (r"(?<!full )post-cutoff arm not run|(?<!full )post-cutoff arm runs\b|citation-stripped arm (has )?never|has not been run either|in-family version was proposed", "2026-12-23", "a small in-house pilot ran 2026-12-20; only the full multi-vendor arm has not", True),
+    (r"Relativity and quantum mechanics stay as they are", "2026-12-23", "contradicted by the next box (a clash with a relativity rule)", True),
+    (r"Every quantitative galaxy result on this site|only data contact is galaxy", "2026-12-23", "the density law was fitted to SPARC (dBIC +2843); LLR, Cassini and binaries are contacts too", True),
+    (r"One outside analysis of its widely|one unreviewed (wide-binary )?analysis(?! does not settle)|before the release \(kept as written\)", "2026-12-23", "two DR4 analyses are public (Kupferberg, Eckert); the box was not verbatim", True),
     # Added 2026-12-20 (visitor log 2026-12-20).
     (r"caught 0 of 6|in-loop catch 0 of 6|catch rate can still be", "2026-12-20", "the six were selected for having passed; no catch rate exists", True),
     (r"survival rate can be as\s+high as|positive predictive value 0/9", "2026-12-20", "six of the nine were chosen because they were demoted; a tally, no interval", True),

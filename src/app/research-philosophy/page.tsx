@@ -242,7 +242,7 @@ export default function ResearchPhilosophy() {
           contribution would be a measured answer to whether the audit can tell a discovery from a reparametrization, not
           the protocol. <strong>Control status:</strong> In-distribution canonical arm run 2026-05-22 (6/6 genuine discoveries
           false-flagged under the literal rule, scored by one LLM that knew every answer); the full out-of-distribution,
-          post-cutoff, citation-stripped arm, with more than one vendor, has not been run. A small in-house pilot of it ran on 2026-12-20, with Claude in every role and 82 claims published after the model&apos;s training cutoff. The critic flagged and correctly named 24 of 41 known results. It also flagged 22 of 41 fresh results as already known, usually by naming a related result that doesn&apos;t contain the claim. So &ldquo;this is just X&rdquo; from our critic counts only once someone shows that X contains the claim.
+          post-cutoff, citation-stripped arm, with more than one vendor, has not been run. A small in-house pilot of it ran on 2026-12-20, with Claude in every role and 82 claims published after the model&apos;s training cutoff. The critic called 34 of 41 known results already known, and also 22 of 41 fresh ones, so a flag on its own is weak evidence. It named the right earlier result for 24 of the 41 known ones. Its wrong flags usually named a related result that doesn&apos;t contain the claim. So &ldquo;this is just X&rdquo; from our critic counts only once someone shows that X contains the claim.
         </p>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
           <strong>What the 2026-05-22 benchmark was:</strong> six canonical discoveries (Dirac, Bell, BCS, Higgs, Hawking,
@@ -286,7 +286,7 @@ export default function ResearchPhilosophy() {
           3,308 A2ACW sessions have been run across the research archive. Of these, approximately
           47 produced internal-consistency survivors &mdash; a 1.4% session yield. <strong>Across all
           audited claims, 0 of 9 survived</strong> (the 6 demoted claims (only 2 confirmed to have carried a &ldquo;Validated&rdquo; badge) plus the top 3 of the ~47,
-          swept 2026-07-03; auditor uncalibrated: positive control and post-cutoff arm not run). <strong>The nine were not a random draw:</strong> the six are the claims that had been promoted and later demoted, and the three are the ones ranked highest; so 0 of 9 describes the archive&apos;s most visible claims, not the method&apos;s yield on a typical session; each resolved as a reparametrization of known physics, an internal-consistency finding, or a null
+          swept 2026-07-03; auditor uncalibrated: positive control and full post-cutoff arm not run). <strong>The nine were not a random draw:</strong> the six are the claims that had been promoted and later demoted, and the three are the ones ranked highest; so 0 of 9 describes the archive&apos;s most visible claims, not the method&apos;s yield on a typical session; each resolved as a reparametrization of known physics, an internal-consistency finding, or a null
           result. The rest are ~47 candidates not yet individually audited &mdash; an open count, not an outcome (see{' '}
           <a href="/open-tensions#research-outputs" style={{ color: 'var(--color-accent-blue)' }}>honest assessment</a>{' '}
           for the audited-vs-pending breakdown). <strong>Who audited:</strong> LLM agents, not an external human domain
@@ -358,9 +358,9 @@ export default function ResearchPhilosophy() {
             This is why the 1.4% figure is an internal-consistency-survival rate, not a discovery rate. It is <em>not</em> an upper bound on what
             in-distribution adversarial AI-AI collaboration can find: the calibration arm flagged all six canonical discoveries
             (specificity 0/6), so a filter like this removes real discoveries along with relabels, and the survivors bound nothing
-            until the discriminating (post-cutoff) arm runs. That arm discriminates only if it compares unseen novel results with unseen <em>known</em> ones
+            until the full post-cutoff arm runs, with more than one vendor (a small in-house pilot ran on 2026-12-20). That arm discriminates only if it compares unseen novel results with unseen <em>known</em> ones
             (recent papers whose own abstracts say they re-derive a known result). Compared with famous pre-cutoff results instead, a critic that merely
-            recognises what it memorised would score perfectly with no ability to audit (explorer design finding, 2026-12-01; the arm is not yet registered). (Until 2026-10-23 this sentence called it an upper bound; a researcher
+            recognises what it memorised would score perfectly with no ability to audit (explorer design finding, 2026-12-01). (Until 2026-10-23 this sentence called it an upper bound; a researcher
             simulated-visitor persona pointed out that an uncalibrated filter cannot bound from either side.) The reparametrizations the
             framework identified (Abrikosov-Gor&apos;kov, Milgrom-Verlinde, Freeman, Landau
             sigmoids) are exactly what you would predict from in-distribution debate — the corpus
@@ -377,7 +377,7 @@ export default function ResearchPhilosophy() {
             a₀ = cH₀/2π, decoherence protection &#x0393; = &#x03BA;&sup2;(1&minus;c) (the archive writes this coupling rate as &gamma;; it is &kappa; on this site so that &gamma; does not name two quantities), Bell-freezing c(d)), and
             3 more claims swept later also failed: 0 of 9 retained. The reviewers were LLM agents
             too, so this is one uncalibrated instrument overruling another, not an external expert verdict. So the 1.4% counts claims that are internally consistent, not claims that would survive an audit; as a rate of discovery it is
-            uninterpretable until the post-cutoff arm runs.
+            uninterpretable until the full post-cutoff arm runs.
           </p>
         </div>
 
@@ -571,7 +571,7 @@ export default function ResearchPhilosophy() {
           that cannot be removed by choosing more capable or more adversarial agents. What supports it is observational: five of
           the six refutations came from code run against external data, none from self-play, and all four documented prior-art
           identities arrived through lanes with literature retrieval (0 of 3,308 A2ACW sessions cited any). The &ldquo;cannot be
-          removed by more capable agents&rdquo; half has not been tested; the unrun post-cutoff arm is the experiment that would
+          removed by more capable agents&rdquo; half has not been tested; the full, multi-vendor post-cutoff arm, not yet run, is the experiment that would
           test it (wording changed 2026-10-12 from &ldquo;the methodology finding is&rdquo;, once the 0/6 above was relabelled
           a desk counterfactual).
         </p>

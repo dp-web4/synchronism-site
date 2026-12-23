@@ -42,3 +42,16 @@ S2 failing: private evidence doesn't protect against a floor, and the morning's 
 S4 failing: the loop explanation is wrong for groups this small.
 
 Known mathematics throughout (bifurcation with and without a seed; Crump et al. 1976; Dodds & Watts 2004). No novelty claimed.
+
+---
+## Addendum (same day, after the registered run, before the code below ran)
+**Problem found.** `unseeded` at T = 800 gives C = 0 at every p, including p = 1, where T = 400 gives 0.68. Reason: the archive's rule averages a blank slot in as "0.5",
+so without new evidence every belief shrinks toward 0.5 by about 5% a round, at any p. The archive's meter counts any belief above 0.5 as a full opinion, even 0.5 + 1e-9, until
+floating point rounds it to 0.5. So S4's floor sits partly in the meter, and S6's second half can't be scored as registered.
+
+**Repair.** `adopt`: a blank slot takes the sender's belief whole, and a blank sender says nothing. Opinions are then copied at full strength, as in an epidemic.
+`strict` meter: a belief counts only above 0.6.
+- **A1** unseeded with the archive's averaging rule and the strict meter (K = 10, T = 400): C below 0.02 at every p. No order at all, so no floor either.
+- **A2** adopt, strict meter, unseeded: r < 0.4 at K = 10, 20, 40.
+- **A3** adopt, strict, K = 20: log-slope of p_half against T (200, 400, 800) between -0.2 and +0.2.
+- **A4** base, forget and reseeded-with-adopt under the strict meter: base and forget keep r > 0.75, and reseeded-with-adopt is at least 0.3 above A2's K = 10 value.

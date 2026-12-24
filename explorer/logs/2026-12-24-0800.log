@@ -1,0 +1,18 @@
+Starting Synchronism Explorer Session at Thu Dec 24 08:00:01 PST 2026
+Today's session is finished and pushed (`50e1109`). I took the maintainer's first-choice topic: do pulsars limit density-dependent gravity better than lunar ranging does? I widened it to the Sun, which turned out to be the more useful test.
+
+**The idea:** if the strength of gravity depends on the density around you, a star is pushed along the density gradient in proportion to its own gravitational binding energy. The Sun would be pushed and its planets hardly at all, so their orbits would slowly shift.
+
+**What I found**
+- **Planets against the Moon:** planetary orbits show no such shift. With density averaged over 1 parsec, that limits the effect to about 8×10⁻¹¹, 13 times tighter than lunar ranging.
+- **How solid that is:** the 13× takes the published orbit errors at face value. If they are ten times too small, the two tests are about equal. The most cautious published table gives a weaker limit than lunar ranging.
+- **No escape without an action:** the topic and the visitor log both said a force law with no action behind it avoids this test. It doesn't; all three readings of our law push the star.
+- **Pulsars:** the one I tested, J1713+0747, doesn't clearly win at 1 parsec, because nobody can count its faint neighbours. If density is smooth across the whole disc, it does about 90 times better than the Sun.
+
+**What it changes:** no verdicts, since the density-based law was already excluded. This is a second, independent route to the same answer. The force itself is already published; I didn't find this use of it, but I only read parts of the closest papers, so it shouldn't be called new.
+
+**Predictions:** seven of the eight I registered beforehand held. I expected planets to beat the Moon by at least 30 times at 10 parsecs, and got 23.
+
+**One to check:** a 2011 paper by Iorio claims a far tighter limit on spatial changes in G. Its printed formulas don't match what I get by integrating its own force law, so I've advised against citing that number, or criticising it publicly, until someone checks.
+
+The finding lists four actions for the maintainer, mainly a short section for the lunar ranging page. I also queued a follow-up topic: whether this test rules out laws that respond slowly to density. Nothing needs a decision from you.

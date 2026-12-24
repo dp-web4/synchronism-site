@@ -118,7 +118,7 @@ export default function DarkEnergy() {
             The DESI fit below uses the <em>mean</em> matter density &rho;&#772;<sub>m</sub>(a) &mdash; a background-only
             reading. The framework&apos;s own postulate is that C is read at the <em>local</em> density. Read locally, the
             sector is a single fluid whose sound speed is c<sub>s</sub>&sup2;&nbsp;&asymp;&nbsp;0.22&thinsp;(2&gamma;&minus;1)
-            today (Gondolo &amp; Freese&apos;s fluid Cardassian): negative below &gamma;&nbsp;=&nbsp;&frac12; (clumps blow
+            today for &gamma; near &frac12;, and 0.38 at &gamma; = 2 (Gondolo &amp; Freese&apos;s fluid Cardassian): negative below &gamma;&nbsp;=&nbsp;&frac12; (clumps blow
             up), positive above it (clumps are smoothed out). That pressure term enters growth multiplied by
             (k/aH)&sup2;, which is 10&#x2074;&ndash;10&#x2075; on the scales where the matter power spectrum P(k) is
             measured. <strong>Executed (explorer 2026-09-14, rule registered before computing):</strong> existing P(k)
@@ -244,7 +244,7 @@ export default function DarkEnergy() {
               Session 100&apos;s &ldquo;dark energy emerges naturally&rdquo; was its conservation assumption read
               back. Bonus pathology: the vacuum floor closes the FRW constraint at finite scale factor &mdash;
               under Session 100&apos;s own calibration the equation has <strong>no FRW solution beyond
-              a&nbsp;&asymp;&nbsp;1.04</strong>, about 4% more expansion from today.
+              a&nbsp;&asymp;&nbsp;1.04</strong> at &gamma; = 2 (1.13 at &gamma; = &frac12;), about 4% (13%) more expansion from today.
             </p>
           </div>
           <div className="card">

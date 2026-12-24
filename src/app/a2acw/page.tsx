@@ -18,6 +18,7 @@ export default function A2ACW() {
         {/* Lead added 2026-10-08: a researcher visitor called the oracle observation the closest thing to a discovery on the site, buried under hedges */}
         <div style={{ background: 'rgba(56,189,248,0.07)', border: '1px solid rgba(56,189,248,0.35)', borderRadius: '0.375rem', padding: '0.7rem 1rem', margin: '0 0 1.25rem', fontSize: '0.92rem', color: 'var(--color-text-secondary)' }}>
           <strong style={{ color: 'var(--color-accent-blue)' }}>What this program&apos;s record says about AI self-play (the citable part of this page):</strong>{' '}
+          <strong>A flag from our critic is weak evidence: it raises the odds that a claim is already known by about 1.5&times;.</strong>{' '}
           about 3,300 AI debate sessions produced zero refutations of the physics on their own. Five of the six refutations on the
           scoreboard came from executing code against external data (SPARC, Cosmicflows-4, Cassini; the unmeetable registration is one of the five, run on
           Cosmicflows-4); the sixth is a construction check whose oracle is a theorem. <strong>It has no measured catch rate.</strong> Six claims that passed
@@ -25,7 +26,7 @@ export default function A2ACW() {
           and nobody has counted the claims the loop rejected. A coded pilot of 92 ledger corrections found that reading the program&apos;s own documents changed
           verdicts only about the record (what was tested, which row), never about the world. So on this evidence A2ACW is
           not a generator of physics. Its working filter was the external oracle. What has not been measured is whether the
-          protocol can recognise a genuinely novel result at all: that needs results published after the model&apos;s training cutoff, and the full test, with more than one vendor&apos;s model, has not been run. A small in-house pilot of it ran on 2026-12-20, with Claude in every role and 82 claims published after the model&apos;s training cutoff. The critic called 34 of 41 known results already known, and also 22 of 41 fresh ones, so a flag on its own is weak evidence. It named the right earlier result for 24 of the 41 known ones. Its wrong flags usually named a related result that doesn&apos;t contain the claim. So &ldquo;this is just X&rdquo; from our critic counts only once someone shows that X contains the claim.{' '}
+          protocol can recognise a genuinely novel result at all: that needs results published after the model&apos;s training cutoff, and the full test, with more than one vendor&apos;s model, has not been run. A small in-house pilot of it ran on 2026-12-20, with Claude in every role and 82 claims published after the model&apos;s training cutoff. The critic called 34 of 41 known results already known, and also 22 of 41 fresh ones (0.83 against 0.54, hence the 1.5&times;). It named the right earlier result for 24 of the 41 known ones. Its wrong flags usually named a related result that doesn&apos;t contain the claim. So &ldquo;this is just X&rdquo; from our critic counts only once someone shows that X contains the claim.{' '}
           <a href="#oracle-thesis" style={{ color: 'var(--color-accent-blue)' }}>Details below &darr;</a>
         </div>
 
@@ -217,6 +218,12 @@ export default function A2ACW() {
         </div>
 
         <h2>Health Metrics</h2>
+        <p style={{ color: 'var(--color-text-secondary)' }}>
+          The protocol defines a 0&ndash;1 health score, CCH. It isn&apos;t usable: the published formula cannot reach its own &ldquo;Healthy&rdquo; band,
+          and nothing in the archive computes it.
+        </p>
+        <details style={{ marginBottom: '1.5rem' }}>
+          <summary style={{ cursor: 'pointer', color: 'var(--color-text-muted)' }}>The formula, its parts, and why it fails</summary>
         <div className="card card-highlight" style={{ marginBottom: '1.5rem' }}>
           <p style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', marginBottom: '0.5rem' }}>
             <strong>Key:</strong> <strong>CCH</strong> = Composite Coordination Health (the protocol spec&apos;s name), a 0–1 composite of four process
@@ -269,6 +276,7 @@ export default function A2ACW() {
             actually in.
           </div>
         </div>
+        </details>
 
         <h2>Self-Audit Results</h2>
         <div style={{ marginBottom: '0.5rem' }}>

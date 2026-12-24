@@ -60,7 +60,7 @@ export default function OpenTensions() {
             <strong>So what does &ldquo;one equation&rdquo; amount to?</strong> One functional form, not one parameter set. Counted
             honestly, each sector in use carries at least two fitted numbers (γ and a scale: ρ<sub>crit</sub> or a₀′), and the
             acceleration-keyed galaxy tests add a floor (Ω<sub>m</sub>) and a choice of how C enters gravity (dividing, or in
-            quadrature). The landing question &ldquo;What if one equation described it all?&rdquo; should be read with that count in
+            quadrature). The site&apos;s earlier landing question, &ldquo;What if one equation described it all?&rdquo;, should be read with that count in
             mind. <strong>What the form itself forbids</strong> (explorer 2026-11-13, registered, 6/6 held): beyond what MOND forbids, three shapes; one is refuted
             (a boost above 1/floor) and galaxy data cannot resolve the other two, so the form&apos;s own content is the floor and the one locked knee on file,
             a&#x2080; = cH&#x2080;/2&pi; (<Link href="/coherence-function#what-the-template-forbids" style={{ color: 'var(--color-accent-blue)' }}>What the template forbids</Link>).{' '}
@@ -591,7 +591,7 @@ export default function OpenTensions() {
           A complete adversarial protocol needs three axes: (1) vocabulary translation (catches prior-art
           rediscovery), (2) symbol audit (catches notation collisions — e.g., γ used as three incompatible
           quantities across the framework), (3) null-baseline computation (catches absence-of-evidence claims
-          presented as positive evidence — e.g., r=0.98 on density-monotonic targets). Combined: 6/6 theoretical
+          presented as positive evidence — e.g., r=0.98 where the proxy already contains the target). Combined: 6/6 theoretical
           catch rate (self-simulated upper bound). See{' '}
           <Link href="/a2acw" style={{ color: 'var(--color-accent-blue)' }}>A2ACW Protocol &rarr;</Link>
         </div>

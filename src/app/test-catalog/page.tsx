@@ -65,6 +65,23 @@ export default function TestCatalog() {
         withdrawn. The rest have not been run, or cannot be run as stated.{' '}
         <a href="#how-the-registry-works" style={{ color: 'var(--color-accent-blue)' }}>How the registry works</a>.
       </p>
+      <table style={{ borderCollapse: 'collapse', fontSize: '0.9rem', margin: '0.75rem 0 0', color: 'var(--color-text-secondary)' }}>
+        <tbody>
+          {[
+            ['Failed when run', '6', 'TEST-09, 10, 25; and 01, 03, 05, answered by one environment run'],
+            ['Withdrawn', '1', 'TEST-04'],
+            ['Known physics in new notation', '1', 'TEST-08'],
+            ['Not run', '18', 'TEST-02, 06, 07, 11–24, 26'],
+            ['Total', '26', '24 in the tiers, plus TEST-25 and TEST-26'],
+          ].map(r => (
+            <tr key={r[0]} style={{ borderTop: '1px solid var(--color-dark-border)', verticalAlign: 'top' }}>
+              <td style={{ padding: '0.3rem 0.75rem 0.3rem 0' }}>{r[0]}</td>
+              <td style={{ padding: '0.3rem 0.75rem', fontFamily: 'monospace' }}>{r[1]}</td>
+              <td style={{ padding: '0.3rem 0' }}>{r[2]}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
       
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
@@ -151,7 +168,7 @@ export default function TestCatalog() {
           not Synchronism-vs-MOND discrimination, but an internal-consistency squeeze: the SPARC-preferred
           γ interval and the Cassini Solar-System bound have an empty intersection, with points or with galaxies as the unit, under the
           scale-universal tanh-log QUMOND realization (published for the RAR-preferred interpolating functions: 1.9&ndash;15σ by mass model, 8.7σ fiducial;
-          this site&apos;s calibrated run for the compander gives 13.8σ fiducial, and 7σ at γ = 2 even with bulges removed and M/L free).
+          this site&apos;s calibrated run for the compander gives 13.8σ fiducial, and 5–7σ at γ = 2 (galaxy-level vs point-level errors) even with bulges removed and M/L free).
           It is booked as inherited from MOND: on the same calibrated instrument MOND&apos;s own RAR fit fails at 13.3σ.
           See Tier 1 for the full statement.
           </details>
@@ -343,26 +360,11 @@ export default function TestCatalog() {
           Cross-references elsewhere on the site to TEST-NN resolve directly to those cards.
         </p>
 
-        <h2>Status</h2>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1rem', marginBottom: '0.5rem' }}>
-          <div className="card" style={{ textAlign: 'center' }}>
-            <p style={{ fontSize: '1.5rem', fontFamily: 'monospace', color: '#f59e0b' }}>26</p>
-            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>Tests (24 in the original registry + 2 added later)</p>
-          </div>
-          <div className="card" style={{ textAlign: 'center' }}>
-            <p style={{ fontSize: '1.5rem', fontFamily: 'monospace', color: '#ef4444' }}>0</p>
-            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>Pre-registered &amp; Completed</p>
-          </div>
-          <div className="card" style={{ textAlign: 'center' }}>
-            <p style={{ fontSize: '1.5rem', fontFamily: 'monospace', color: '#10b981' }}>10</p>
-            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>Zero Cost (Tier 1 of the original registry)</p>
-          </div>
-        </div>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginBottom: '1.5rem' }}>
           <strong>10 vs 13:</strong> the 10 are the registry&apos;s Tier-1 tests (TEST-01 to TEST-10). The{' '}
           <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1 page</Link> has 13 cards because it also
           carries the variant 04a and the 2 tests added later, TEST-25 and TEST-26. 10 + 1 + 2 = 13.{' '}
-          The &ldquo;Pre-registered &amp; Completed: 0&rdquo; counts only tests whose kill criterion was registered
+          No test here was both pre-registered and completed. That counts only tests whose kill criterion was registered
           <em> before</em> the relevant dataset was analyzed. This is distinct from the retrospective analyses
           in &ldquo;What&apos;s Already Been Analyzed&rdquo; above (galaxy rotation, chemistry, TEST-03/04a).
           Those analyses produced results, but they were not pre-registered prospective predictions.

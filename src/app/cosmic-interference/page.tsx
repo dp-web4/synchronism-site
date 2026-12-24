@@ -10,15 +10,14 @@ export default function CosmicInterference() {
     <>
       <Breadcrumbs currentPath="/cosmic-interference" />
       <h1>Cosmic Interference Patterns (TEST-07)</h1>
-      <ValidationBadge status="speculative" label="Derivation Pending" />
+      <ValidationBadge status="speculative" label="Speculative — the scale's derivation has a units error" />
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         <div className="card card-highlight" style={{ marginBottom: '1.5rem' }}>
           <p style={{ color: 'var(--color-text-secondary)' }}>
-            <strong>Status:</strong> This prediction (TEST-07) is listed as Tier-1 in the test catalog
-            and cited as potentially the most novel claim in the framework. However, the derivation
-            of the ~500 Mpc scale does not yet exist on this site. This page is a placeholder.
-            A research proposal has been filed to derive the scale from first principles.
+            <strong>Status:</strong> TEST-07 is not a usable prediction yet. The archive&apos;s route to the ~500 Mpc scale has a units error: it gives
+            an area, not a length (Session 632), and the match was a numerical coincidence. No replacement derivation exists, and nobody has
+            searched the survey data for the signal.
           </p>
         </div>
 

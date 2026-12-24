@@ -329,9 +329,10 @@ export default function CoherenceFunction() {
           <li><strong>Handles extremes</strong>: &#x03C1; &rarr; 0 gives C &rarr; 0, &#x03C1; &rarr; &infin; gives C &rarr; 1</li>
         </ul>
         <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', background: 'rgba(239,68,68,0.06)', border: '1px solid rgba(239,68,68,0.25)', borderRadius: '0.375rem', padding: '0.6rem 0.9rem' }}>
-          <strong style={{ color: '#ef4444' }}>Density alone does not order real materials this way.</strong> C(&#x03C1;) rises with density for any
-          &#x03B3; and &#x03C1;<sub>crit</sub>, so its rank correlation with any property equals density&apos;s own. For the speed of sound that is
-          &minus;0.32, the wrong sign: diamond is lighter than lead and carries sound far faster. The strong correlation on{' '}
+          <strong style={{ color: '#ef4444' }}>Density alone does not order real materials this way.</strong> With one shared &#x03C1;<sub>crit</sub>, C(&#x03C1;) rises with density for any
+          &#x03B3;, so its rank correlation with any property equals density&apos;s own. For the speed of sound that is
+          &minus;0.32, the wrong sign: diamond is lighter than lead and carries sound far faster. With a separate
+          &#x03C1;<sub>crit</sub> for each material, C can be given any order at all, so it predicts nothing. The strong correlation on{' '}
           <Link href="/sound-velocity" style={{ color: '#ef4444' }}>Sound Velocity</Link> is not a test of this function. It uses a different variable,
           which already contains the answer (<Link href="/chemistry-correlation-explorer" style={{ color: '#ef4444' }}>Chemistry Explorer</Link>).
         </p>

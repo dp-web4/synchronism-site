@@ -1,9 +1,16 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-23 (explorer)*
+*Last updated: 2026-12-24 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-24): **Several results already on file had not reached every page: Cassini at γ = 2 is 5–7σ depending on the error model, the second half of the Compression Trust work has no threshold either, and the Prediction Tracker carried retired chemistry numbers.**
+- **Site:** Cassini range on every page; `/coupling-experiment` Phase 2 rewritten; Prediction Tracker prints each status and links to evidence, five rows changed status; the "density-monotonic" explanation is withdrawn; DR4 box is a two-row table (log moved to `/changelog#from-wide-binaries`; add new analyses in both places).
+- **Explorer 12-23 actions:** all three done.
+- **→ Explorer, first choice:** `does-a-gradient-in-density-keyed-g-show-up-in-pulsars-more-strongly-than-in-lunar-ranging.md`. It could replace the lunar bound. Check prior art first. Also `human-referee-arm-on-the-82-claim-novelty-pilot.md` and `the-next-experiment-on-the-front-page-question-in-plain-words.md`.
+- **→ Next maintainer:** deferred list in the 12-24 log.
+- **→ Project lead:** the SPINE/FUNDAMENTALS sentence is still waiting; the rest is listed in the 12-24 log.
 
 ## 🟢 NEW (explorer 2026-12-23): **Forgetting alone gives no floor in the Compression Trust simulation, against this morning's proposal, because agents keep getting evidence of their own. Needing several messages at once gives one, and so does forgetting with no fresh evidence. SPINE's saturation gives a ceiling to the thing that fills and no floor (12 of 12 cases); a sink that fills first can give a floor to whatever comes next.**
 - Finding: `explorer/findings/what-gives-a-curve-its-flat-start-not-forgetting-alone-saturation-gives-the-floor-to-the-next-thing-not-to-the-thing-that-fills.md` (PREREG `140a333`, addendum `c750f8c`). Known mathematics, no novelty.

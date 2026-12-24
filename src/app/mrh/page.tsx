@@ -204,6 +204,9 @@ export default function MRH() {
           <h3 style={{ margin: '0 0 0.6rem', color: '#ef4444', fontSize: '1.05rem' }}>
             Does the framework respect its own horizon? Not in the galaxy sector.
           </h3>
+          <p style={{ margin: '0 0 0.6rem' }}>The galaxy equation breaks this definition: it uses inputs from outside the horizon.</p>
+          <details>
+          <summary style={{ cursor: 'pointer', marginBottom: '0.6rem' }}>Which inputs, and what follows</summary>
           <p style={{ margin: '0 0 0.6rem' }}>
             This is a{' '}
             <strong>data-free</strong> self-consistency failure: it needs no SPARC (Spitzer Photometry &amp; Accurate Rotation Curves, 175 disc galaxies) fit, no BTFR
@@ -268,6 +271,7 @@ export default function MRH() {
             executed result is on the{' '}
             <Link href="/test-record#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>.
           </p>
+          </details>
         </div>
 
         <div style={{ marginTop: '2rem', display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
@@ -275,7 +279,7 @@ export default function MRH() {
             Next: Measurement Without Observers &rarr;
           </Link>
           <Link href="/quantum-predictions" className="btn-secondary">
-            Quantum Predictions: a different set of 6 protocols (2 ran, 4 never)
+            Quantum Predictions: a different set of 6 protocols (1 run, 1 closed without running, 4 never run)
           </Link>
         </div>
       </section>

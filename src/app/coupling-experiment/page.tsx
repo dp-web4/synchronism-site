@@ -368,7 +368,7 @@ export default function CouplingExperiment() {
           <thead>
             <tr style={{ borderBottom: '2px solid var(--color-border)' }}>
               <th style={{ textAlign: 'left', padding: '0.5rem' }}>Agents</th>
-              <th style={{ textAlign: 'left', padding: '0.5rem' }}>Exponent a (95%)</th>
+              <th style={{ textAlign: 'left', padding: '0.5rem' }}>Local exponent, p &le; 0.006 (95%)</th>
               <th style={{ textAlign: 'left', padding: '0.5rem' }}>Half the rise reached at</th>
             </tr>
           </thead>
@@ -383,13 +383,14 @@ export default function CouplingExperiment() {
         </div>
         <p style={{ color: 'var(--color-text-secondary)' }}>
           The rise is linear or slower from zero in all three. The half-way point moves roughly as one over the number of partners, so what counts is
-          about how many messages each agent receives. The exponent does grow with group size, and more than 20 agents was not tested. (Half-way
+          about how many messages each agent receives. The exponents below 1 come from fitting after several messages had already been sent. A single message already helps on average, so the true start is a straight line. (Half-way
           points here are measured up to p = 0.2, so the 5-agent value is lower than the 0.044 above.)
         </p>
         <p style={{ color: 'var(--color-text-secondary)' }}>
           The framework&apos;s own curve, tanh(&gamma; ln(1 + x)), has no flat start either: at every &gamma; it is steepest at zero. It looks
-          like an S only on a logarithmic axis. <strong>Open question:</strong> what would this system need to have a real threshold? Beliefs that
-          fade, or agents that change their minds only after several others agree, are the known candidates.
+          like an S only on a logarithmic axis. <strong>What would this system need to have a real threshold?</strong> We
+          tried it. Forgetting alone gives no threshold, because agents keep learning on their own. Needing three messages at once does, and so does
+          forgetting once the agents stop looking for themselves.
         </p>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
           Two of our predictions for the refit failed: Hill&apos;s win over tanh survived the free baseline, and the old 10-agent runs gave k = 1.7. Those runs have
@@ -602,12 +603,10 @@ export default function CouplingExperiment() {
             <tr style={{ borderBottom: '1px solid var(--color-border)' }}>
               <td style={{ padding: '0.5rem' }}>p<sub>crit</sub> &prop; 1/&lang;compatibility&rang;</td>
               <td style={{ padding: '0.5rem', color: 'var(--color-text-secondary)' }}>
-                r = 0.994, p = 0.0006 shows a <em>monotone</em> dependence, not proportionality: the affine fit
-                p<sub>crit</sub> &asymp; 0.0151 + 0.0034/C has an intercept that is 82% of p<sub>crit</sub> at C&nbsp;=&nbsp;1, and
-                &prop;&nbsp;1/C misses C&nbsp;=&nbsp;0.2 by 2.9&times;. The heterogeneous run (explorer 2026-09-25, pre-registered)
-                refuted the law as stated (support density fits better, 0.072 vs 0.111 dex). With a 0.5-prior threshold
-                artefact removed, 1/&lang;C&rang; holds to 0.062 dex, but by construction: compatibility enters the update
-                rule as a weight multiplier.
+                No threshold here either. These p<sub>crit</sub> values are half-way points of a curve forced to start at zero. With the start left free, the
+                Hill exponent is 0.43 to 0.77 across the five compatibility levels, and every 95% interval is below 1. The proportional law also
+                fails: going from compatibility 1.0 to 0.2 raises the coupling needed for the same C by 1.3&ndash;3.2&times;, not 5&times;. What
+                stands: low compatibility slows the rise. (Script: <code>simulations/b4_free_baseline_refit.py</code> in the research archive, 2026-12-23.)
               </td>
               <td style={{ padding: '0.5rem', textAlign: 'center', color: '#f59e0b' }}>REPARAMETRIZATION (was CONFIRMED until 2026-09-27)</td>
             </tr>
@@ -640,15 +639,11 @@ export default function CouplingExperiment() {
           <div className="card" style={{ borderLeft: '3px solid #f59e0b' }}>
             <h3>The Compatibility Formula (withdrawn as a law)</h3>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: 0 }}>
-              This card presented a one-parameter inverse law, p<sub>crit</sub> &asymp; 0.0185 divided by the mean
-              compatibility, as a structural handle: measure compatibility, predict the threshold. The data support
-              less than that. In the homogeneous case the dependence is monotone and affine in 1/C, with a large
-              intercept. In the heterogeneous case (explorer 2026-09-25) the inverse law fits only once a threshold
-              artefact is removed, and then it holds because compatibility multiplies the coupling weight in the
-              model&apos;s own update rule. So it restates the rule and predicts nothing new: research-ledger bet B4 is
-              a reparametrization, not a Bucket-0 candidate. <strong>Open question:</strong> if compatibility acted as a{' '}
-              <em>filter</em> (agent i accepts only the belief types that j&apos;s compatibility unlocks), p and C would stop
-              entering as a product, and 1/&lang;C&rang; would become a falsifiable prediction. Nobody has run that version.
+              This card presented an inverse law: p<sub>crit</sub> &asymp; 0.0185 divided by the mean compatibility, as a way to predict the threshold.
+              There is no threshold to predict, and 1/C fails for identical agents. For mixed agents (explorer 2026-09-25) 1/&lang;C&rang; fits only
+              after a fitting artefact is removed, and then it holds because compatibility multiplies the coupling weight in the model&apos;s own
+              update rule. It restates the rule. <strong>Open question:</strong> if compatibility acted as a <em>filter</em> (agent i accepts only
+              the belief types that j&apos;s compatibility unlocks), 1/&lang;C&rang; would be a prediction that could fail. Nobody has run that version.
             </p>
           </div>
 

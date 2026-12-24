@@ -24,6 +24,12 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    # Added 2026-12-24 (visitor log 2026-12-24).
+    (r"(?<![\u2013\-\d.])(?<!&ndash;)7(?:σ|&sigma;) (?:at|for) (?:γ|&gamma;|&#x03B3;) (?:=|≤) 2|(?:≥|&ge;) ?7(?:σ|&sigma;) (?:at|for) (?:γ|&gamma;) ≤ 2 even", "2026-12-24", "Cassini at gamma = 2 is 5-7 sigma by error model (4.9 galaxy-level, 7 point-level)", True),
+    (r"same Z-polynomial null|Bulk modulus vs γ \(r > 0\.95\)", "2026-12-24", "bulk modulus r = 0.712; the Z null ran on synthetic curves", True),
+    (r"non-density-monotonic|density-monotonic (?:by construction|targets)", "2026-12-24", "successes come from proxies containing the target, not density ordering (sound speed vs density: -0.32)", True),
+    (r"does grow with group size, and more than 20", "2026-12-24", "fitting-range effect; one message already helps at every group size", True),
+    (r"Fully decoherent at macro scale|This is where .dark matter. lives|with γ=2 predicts rotation curves", "2026-12-24", "Scale Navigator notes contradicted the page", True),
     # Added 2026-12-23 (visitor log 2026-12-23).
     (r"Compression Trust Phase Transition|compression trust phase transition|Clear sigmoid transition|clear sigmoid observed", "2026-12-23", "no threshold: free-baseline Hill k = 0.91, onset exponents 0.71-1.02", True),
     (r"cooperative binding\) &mdash; trust compounds|minimum trust frequency for collective", "2026-12-23", "k < 1 is not cooperative; p_crit is not a threshold", True),

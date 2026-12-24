@@ -69,6 +69,8 @@ export default function Changelog() {
           <li><a href="#from-top-5-tests" style={{ color: 'var(--color-accent-blue)' }}>Decisive Tests: Status</a></li>
           <li><a href="#from-chemistry-phase-transitions" style={{ color: 'var(--color-accent-blue)' }}>Phase Transitions in Chemistry</a></li>
           <li><a href="#from-coupling-experiment" style={{ color: 'var(--color-accent-blue)' }}>Compression Trust Experiment</a></li>
+          <li><a href="#from-prediction-tracker" style={{ color: 'var(--color-accent-blue)' }}>Prediction Tracker</a></li>
+          <li><a href="#from-gamma-boundary" style={{ color: 'var(--color-accent-blue)' }}>The γ ≈ 1 Band</a></li>
         </ul>
         <section id="from-home" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/" style={{ color: 'inherit' }}>Home (landing page)</Link></h2>
@@ -718,6 +720,13 @@ export default function Changelog() {
             <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
           <summary style={{ cursor: 'pointer' }}>2026-12-18 revision note: the Banik et al. 2024 velocity-tail reading withdrawn</summary>
           Until 2026-12-18 this item and the Wide Binaries status box said that, read under Newton with our model, the velocity tail Banik et al. 2024 fitted needs 0.43&ndash;0.47 companions per star, and the table row said 0.45&ndash;0.5 &ldquo;matches&rdquo; that tail. We had applied a RUWE cut the paper does not use; with its own chi-square cut the tail needs 0.31&ndash;0.42 (explorer 2026-12-17, PREREG <code>26c761f</code>). The item also said &ldquo;Why our mock needs twice that is not known; it may be the mock.&rdquo; Given the same tail, our mock and Pittordis et al.&apos;s agree, so it was not the mock.
+        </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-24 revision note: Cassini at &gamma; = 2 is quoted as a range</summary>
+          Pages quoted 7&sigma; at &gamma; = 2 and 5.5&sigma; at &gamma; = 3. Those use point-level SPARC errors. With galaxy-level errors they are 4.9&sigma; and 3.9&sigma;, so the pages now give 5&ndash;7&sigma; and 4&ndash;5.5&sigma;.
         </details>
           </div>
         </section>
@@ -2094,6 +2103,21 @@ export default function Changelog() {
           The box headed &ldquo;kept as written&rdquo; had one word changed and one paragraph moved out. The word is restored and the move is stated, with a link to the original.
         </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>/wide-binaries</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-24 revision note: the Gaia DR4 log, moved here unedited</summary>
+          The box now shows a two-row table. The dated entries it replaced:
+          <ul>
+            <li><strong>2026-12-23:</strong> Second public DR4 wide-binary analysis: Eckert 2026 (alphaXiv 2612.gaia-wide-binaries-newtonian-gravity, v1 dated 21 December; abstract page read, not the paper). As reported: 15,083 pairs, 2,129 of them beyond the MOND radius, with hidden companions fitted. Gravity in the weak regime is 0.99 ± 0.055 times Newton’s, against 1.37 to 1.42 for standard MOND, which is excluded at 7.6σ and 8.7σ with systematics treated as Gaussian. Three cautions, all the author’s own: the 0.99 comes from a correction made after the data were opened and is not blind (the version fixed beforehand gave 0.93 ± 0.045); a second analysis gives 1.02 to 1.11 depending on the cuts; and a boost of up to roughly 20% is not firmly excluded. The page shows no code link and no peer-review status. Read against the key as committed (dated before the data, not adopted): the 2σ upper end, 1.10, maps to γ ≳ 1.3, and the 20% figure to γ ≳ 0.8. The γ ≈ ½ that galaxies select is disfavoured again. It agrees with Kupferberg 2026 on MOND; the two use the same catalogue, so they are not independent data. No status moves.</li>
+            <li><strong>2026-12-20:</strong> Correction to the last sentence of the 15 December entry; no status moves. “Every γ the key allows is already excluded by Cassini” is too strong, because DR4 sets no upper limit on γ in that reading. Cassini excludes every γ the framework’s own rule allows (2 or less), and γ = 3 at 5.5σ. Only the γ → ∞ end is left, at 2.2σ, and there γ has dropped out of the formula.</li>
+            <li><strong>2026-12-16:</strong> Three additions to the entry below; no status moves. (1) Relative to its own high-acceleration control bin (1.035 at 200 pc, 1.027 at 250 pc), the 1.103 boost is about 1.07 ± 0.04, which is 1.7σ to 2.5σ from Newton, and the key’s lower limit becomes γ ≳ 1.0. The division is ours; the repository does not make it, and our note does not record whether the control bin’s own uncertainty went into the ±0.04. If it did not, 1.7σ to 2.5σ is an upper estimate. (2) The repository’s own checks show how much rests on hidden companions: without the DR4 multiple-star vetoes the fitted amplitude doubles, from +0.138 to +0.275 (5.4σ from Newton), and subtracting DR4’s tentative parallax bias takes it to +0.050 (+0.068/−0.053). (3) A new preprint (arXiv:2612.21015, abstract read) finds that wide pairs in which both stars are astrometric binaries are 1.37 (1.13 to 1.62) times commoner than chance in 18,172 pairs, though not under every check. The in-house companion estimate on this page draws the two stars’ companions independently, so it would need redoing if that holds. Also new and not yet read beyond the abstract: a 346-page MOND white paper by 125 authors (arXiv:2612.15663).</li>
+            <li><strong>2026-12-15:</strong> First public DR4 wide-binary analysis found: Kupferberg 2026 (Zenodo 10.5281/zenodo.24962685, code at github.com/connerkup/gaia-dr4-wide-binaries, first DR4 results committed 7 December). One author, not peer reviewed, AI-assisted code; the headline version was revised after unblinding, and the version locked beforehand is kept beside it. As reported: boost in g of 1.103 (+0.030/−0.036) below 10⁻¹⁰ m/s², with the high-acceleration control bin already at 1.035; MOND’s simple function excluded at 12.9σ and 14.8σ (10.8σ and 12.7σ in the locked version); Newton 2.3σ and 3.0σ away, which the author attributes to systematics; MOND’s sharper “standard” function about 2σ away. Read against the key as committed (dated before the data, not adopted): the 2σ range 1.03–1.16 maps to γ ≳ 0.9, with no upper limit at the weakest Galactic field. The γ ≈ ½ that galaxies select predicts 1.38–1.53. The corner’s ratio R is “no result”: the paper has one bin below 10⁻¹⁰. Separately from that rule, the corner predicts at least 1.46 everywhere in that bin. The key asks whether an injection test ran at the real-data configuration: the paper reports mocks of 15,000 pairs that recover Newton and simple MOND; nothing was re-run here. No status moves: every γ the key allows is already excluded by Cassini, and one unreviewed analysis does not settle the MOND question.</li>
+            <li><strong>2026-12-02:</strong> Released, per ESA. Checked at 14:00 UTC through a text fetch: ESA’s Gaia news page carries an item dated 2026-12-02, “Gaia Data Release 4 today!”, and an earlier notice that the archive re-opens at 12:00 CET with DR4. The archive’s own table list is script-rendered and was not confirmed from here. No wide-binary analysis of DR4 exists yet, so nothing was read against the key and no status on this site moved. The project lead has not ruled on the key, so the default on file applies from today: any DR4 analysis is read against the key as committed, labelled “dated before the data, not adopted”. Next entry: the first published DR4 wide-binary analysis, or 2 June 2027.</li>
+            <li><strong>2026-12-01:</strong> Day before release. ESA lists DR4 as upcoming. Nothing to read yet. The reading key and the plan stand as committed (not adopted by the project lead).</li>
+          </ul>
+        </details>
+          </div>
         </section>
         <section id="from-glossary" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/glossary" style={{ color: 'inherit' }}>Glossary</Link></h2>
@@ -2456,6 +2480,33 @@ export default function Changelog() {
             <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
           <summary style={{ cursor: 'pointer' }}>2026-12-23 revision note: no phase transition</summary>
           This page was called &ldquo;Compression Trust Phase Transition&rdquo;. It said coherence shows a clear sigmoid transition, that trust compounds cooperatively, and that the criterion &ldquo;no sigmoid transition&rdquo; was cleared (2 of 4). The fitted Hill exponent is below 1 with or without a free baseline, and new runs near zero sharing show no flat start, so that criterion is now marked triggered (1 of 4 cleared).
+        </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/coupling-experiment" style={{ color: 'var(--color-accent-blue)' }}>/coupling-experiment</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-24 revision note: Phase 2 has no threshold either</summary>
+          The compatibility section described p_crit as a threshold. A refit with a free baseline (research archive, 2026-12-23) gives Hill exponents of 0.43 to 0.77, all below 1. The exponent table&apos;s apparent growth with group size was a fitting-range effect.
+        </details>
+          </div>
+        </section>
+        <section id="from-prediction-tracker" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/prediction-tracker" style={{ color: 'inherit' }}>Prediction Tracker</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/prediction-tracker" style={{ color: 'var(--color-accent-blue)' }}>/prediction-tracker</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-24 revision note: chemistry rows and five statuses</summary>
+          Bulk modulus read &ldquo;r &gt; 0.95&rdquo; and thermal conductivity cited a polynomial-in-Z null that was run on synthetic curves; the traced values are 0.712 and 0.804. Void galaxies moved from Untested to Failed, BAO to Withdrawn, cosmic interference to Speculative (its derivation has a units error), and the MRH-crossing and Born-rule rows to Reparametrization.
+        </details>
+          </div>
+        </section>
+        <section id="from-gamma-boundary" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/gamma-boundary" style={{ color: 'inherit' }}>The γ ≈ 1 Band</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/gamma-boundary" style={{ color: 'var(--color-accent-blue)' }}>/gamma-boundary</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-24 revision note: the density-monotonic explanation</summary>
+          The failures box explained successes and failures by &ldquo;density-monotonic&rdquo; targets. Sound velocity falls with density across real materials (rank correlation &minus;0.32), so that explanation is withdrawn. The successes come from proxies that contain the target.
         </details>
           </div>
         </section>

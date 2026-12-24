@@ -48,15 +48,13 @@ export default function GammaBoundary() {
           fontSize: '0.85rem',
           color: 'var(--color-text-secondary)',
         }}>
-          <strong style={{ color: '#ef4444' }}>Key failures (non-density-monotonic properties):</strong>
+          <strong style={{ color: '#ef4444' }}>Key failures:</strong>
           <ul style={{ marginTop: '0.4rem', marginBottom: 0, paddingLeft: '1.2rem' }}>
-            <li><strong>Melting point predictions: 53% average error</strong> — melting points are bond-symmetry dominated, not density-monotonic across the periodic table.</li>
+            <li><strong>Melting point predictions: 53% average error</strong>.</li>
             <li><strong>Superconductor T<sub>c</sub>: 6.5&times; wrong</strong> — a BCS-type formula with an extra factor, applied to a cuprate (YBCO). It contains no C or &#x03C1;, so it does not test C(&#x03C1;).</li>
           </ul>
           <p style={{ marginTop: '0.5rem', marginBottom: 0 }}>
-            Pattern: the framework &ldquo;works&rdquo; where targets are density-monotonic by construction (sound velocity, electronegativity, atomic volume)
-            and fails where they are not. (Corrected 2026-10-31: the 2026-05-10 polynomial-in-Z null that this sentence cited was run on
-            synthetic monotonic curves, not on these rows; see the null-model box below.)
+            It &ldquo;works&rdquo; where the proxy already contains the target.
             See <a href="/honest-assessment" style={{ color: '#ef4444' }}>Honest Assessment</a>.
           </p>
         </div>
@@ -125,6 +123,11 @@ export default function GammaBoundary() {
             dC/dx = 4&#x03B3;&middot;t<sup>2&#x03B3;&minus;1</sup>/(t<sup>2&#x03B3;</sup>+1)&sup2;, t = 1+x &nbsp;&#x21D2;&nbsp; dC/dx&#x2223;<sub>x=0</sub> = &#x03B3;
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
+            The slope at zero grows with γ and has no maximum at γ&nbsp;≈&nbsp;1. <strong>No feature of C(ρ) singles out γ&nbsp;≈&nbsp;1.</strong>
+          </p>
+          <details style={{ marginBottom: '0.75rem' }}>
+            <summary style={{ cursor: 'pointer', fontSize: '0.85rem', color: 'var(--color-text-muted)' }}>The full derivation, for checking</summary>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
             &mdash; strictly increasing in γ, with no maximum at γ&nbsp;≈&nbsp;1 or at any finite γ. Reading
             &ldquo;curvature&rdquo; in log-density instead does not rescue it: max<sub>x</sub>&nbsp;dC/d&nbsp;ln&nbsp;x
             rises monotonically with γ and <em>saturates</em> at ≈&nbsp;0.448 (verified numerically: 0.250 at
@@ -147,6 +150,7 @@ export default function GammaBoundary() {
             x (rescale x and the peak moves), so it carries no physical meaning.{' '}
             <em style={{ color: 'var(--color-text-muted)' }}>(Named 2026-10-18.)</em>
           </p>
+          </details>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
             The correct derivative fact was already stated on{' '}
             <Link href="/consciousness-demo" style={{ color: 'var(--color-accent-blue)' }}>Consciousness Demo</Link>

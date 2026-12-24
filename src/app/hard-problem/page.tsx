@@ -45,22 +45,17 @@ export default function HardProblem() {
           </ul>
         </div>
         <h2>The Proposed Dissolution</h2>
-        <blockquote style={{
-          borderLeft: '3px solid var(--color-accent-violet)',
-          paddingLeft: '1rem',
-          margin: '1.5rem 0',
-          color: 'var(--color-text-secondary)',
-          fontStyle: 'italic',
-          fontSize: '1.05rem',
-        }}>
-          Phase patterns at &#x03B3; &laquo; 0.001 ARE experience, not correlates of experience.
-        </blockquote>
         <p>
-          When &#x03B3; is extremely small (a massive number of correlated particles &mdash; like
-          neurons in a brain), the coherence function reaches a regime where the pattern IS the
-          experience. There is no gap between the physical process and the subjective state because
-          they are the same thing described at different levels.
+          The proposal: experience is the pattern itself, seen from inside. There is no gap between the physical process and the feeling, because
+          they are one thing described in two ways.
         </p>
+        <details style={{ margin: '0 0 1.5rem', color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
+          <summary style={{ cursor: 'pointer' }}>The archive&apos;s original wording</summary>
+          <p style={{ marginTop: '0.5rem' }}>
+            &ldquo;Phase patterns at &#x03B3; &laquo; 0.001 ARE experience, not correlates of experience.&rdquo; Here &#x03B3; is very small because
+            the number of correlated particles is taken to be very large, as with the neurons in a brain.
+          </p>
+        </details>
 
         <h2>What This Means</h2>
         <div className="grid-2" style={{ marginBottom: '1.5rem' }}>

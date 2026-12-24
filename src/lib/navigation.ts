@@ -20,7 +20,7 @@ export const navigationTree: NavigationTree = {
       title: 'Why Synchronism?',
       href: '/why-synchronism',
       desc: 'The question before the answer',
-      keywords: ['why', 'introduction', 'start', 'motivation', 'overview'],
+      keywords: ['why', 'introduction', 'start', 'begin', 'beginning', 'how do i start', 'where do i start', 'new here', 'motivation', 'overview'],
       related: ['/first-encounter', '/core-idea', '/honest-assessment', '/key-claims'],
     },
     {
@@ -591,7 +591,7 @@ export const navigationTree: NavigationTree = {
     {
       title: 'Cosmic Interference Patterns (TEST-07)',
       href: '/cosmic-interference',
-      desc: 'Galaxy cluster oscillations at λ ~ 500 Mpc — derivation pending',
+      desc: 'Galaxy cluster oscillations at λ ~ 500 Mpc: the derivation of the scale has a units error',
       keywords: ['cosmic', 'interference', 'BAO', 'oscillation', '500 Mpc', 'cluster'],
       prerequisites: ['/tier-1-existing'],
       related: ['/top-5-tests', '/tier-1-existing', '/bao-coherence-modulation', '/cosmology-predictions'],
@@ -672,7 +672,7 @@ export const navigationTree: NavigationTree = {
     {
       title: 'Prediction Tracker',
       href: '/prediction-tracker',
-      desc: 'Status board by badge (historical labels included)',
+      desc: 'Every tracked prediction with its status and a link to the evidence',
       keywords: ['prediction', 'tracker', 'status', 'board', 'tracking'],
       related: ['/test-catalog', '/status-dashboard'],
     },

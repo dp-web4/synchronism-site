@@ -31,7 +31,7 @@ const galaxies = [
   {
     name: 'NGC 2403',
     rd: 1.39, // kpc, SPARC Table 1
-    type: 'SAB(s)cd (high surface brightness)',
+    type: 'Bright spiral',
     vflat: 131, // SPARC 131.2
     // SPARC mass model (MassModels_Lelli2016c.mrt), every tabulated radius: [R kpc, V_gas, V_disk, V_bul] km/s, V_disk/V_bul at M/L = 1 (3.6 μm); added 2026-11-10
     sparc: [[0.16, 0, 23.21, 0], [0.26, 0, 35.33, 0], [0.36, 1.92, 46.97, 0], [0.46, 2.29, 56.68, 0], [0.56, 2.64, 63.77, 0], [0.66, 3, 67.56, 0], [0.76, 3.34, 70.83, 0], [0.86, 3.68, 72.8, 0], [0.96, 4.02, 74.87, 0], [1.06, 4.37, 77.12, 0], [1.16, 4.75, 79.47, 0], [1.27, 5.15, 82.18, 0], [1.36, 5.51, 85.19, 0], [1.47, 5.76, 87.94, 0], [1.57, 5.98, 90.77, 0], [1.67, 6.21, 93.98, 0], [1.77, 6.42, 96.86, 0], [1.87, 6.61, 99.21, 0], [1.97, 6.81, 101.42, 0], [2.08, 7.01, 103.79, 0], [2.18, 7.27, 106.07, 0], [2.28, 7.54, 106.73, 0], [2.37, 7.81, 106.19, 0], [2.47, 8.25, 105.57, 0], [2.57, 8.77, 105.08, 0], [2.68, 9.31, 104.39, 0], [2.78, 9.95, 103.8, 0], [2.88, 10.97, 103.16, 0], [2.98, 11.96, 102.68, 0], [3.08, 13.06, 102.46, 0], [3.19, 14.06, 102.29, 0], [3.29, 15.05, 102.51, 0], [3.39, 16.15, 102.82, 0], [3.49, 17.15, 103.06, 0], [3.59, 18.14, 102.95, 0], [3.69, 19.24, 103.12, 0], [3.79, 20.24, 102.93, 0], [3.9, 21.03, 102.5, 0], [3.99, 21.83, 101.99, 0], [4.47, 25.72, 99.49, 0], [4.97, 27.81, 97.06, 0], [5.47, 29.41, 94.4, 0], [5.96, 30.7, 91.13, 0], [6.46, 31.7, 87.9, 0], [6.96, 33.29, 84.95, 0], [7.45, 34.99, 81.98, 0], [7.95, 36.58, 79.11, 0], [8.45, 38.38, 76.42, 0], [8.94, 39.97, 74.09, 0], [9.44, 41.47, 71.75, 0], [9.94, 42.57, 69.58, 0], [10.43, 43.96, 67.61, 0], [10.93, 45.06, 65.75, 0], [11.43, 45.76, 64.12, 0], [11.92, 46.15, 62.55, 0], [12.42, 46.65, 61.06, 0], [12.92, 46.95, 59.67, 0], [13.42, 46.75, 58.37, 0], [13.91, 46.25, 57.26, 0], [14.41, 45.95, 56.12, 0], [14.91, 45.66, 55.05, 0], [15.4, 45.26, 54.06, 0], [15.9, 44.76, 53.11, 0], [16.4, 44.16, 52.26, 0], [16.89, 43.36, 51.43, 0], [17.39, 42.67, 50.61, 0], [17.89, 41.87, 49.84, 0], [18.38, 41.07, 49.16, 0], [18.88, 40.27, 48.46, 0], [19.38, 39.87, 47.78, 0], [19.87, 39.87, 47.15, 0], [20.37, 39.87, 46.52, 0], [20.87, 39.87, 45.97, 0]] as [number, number, number, number][],
@@ -44,7 +44,7 @@ const galaxies = [
   {
     name: 'UGC 128',
     rd: 5.95, // kpc, SPARC Table 1
-    type: 'Giant low-surface-brightness disc (NGC 2403\'s LSB twin)',
+    type: 'Faint spiral, same top speed as NGC 2403',
     vflat: 129, // SPARC 129.3
     // SPARC mass model (MassModels_Lelli2016c.mrt), every tabulated radius: [R kpc, V_gas, V_disk, V_bul] km/s, V_disk/V_bul at M/L = 1 (3.6 μm); added 2026-11-10
     sparc: [[1.25, 1.71, 29.4, 0], [3.75, 4.27, 49.15, 0], [6.25, 7.23, 50.52, 0], [8.76, 11.57, 51.47, 0], [11.25, 13.37, 53.63, 0], [13.74, 16.66, 57.25, 0], [16.22, 23.15, 57.75, 0], [18.71, 30.33, 55.23, 0], [21.3, 35.52, 52.6, 0], [23.79, 39.51, 50.52, 0], [26.28, 42, 47.75, 0], [28.77, 44.9, 45.88, 0], [31.25, 45.1, 43.92, 0], [33.74, 43, 42.1, 0], [36.23, 42.3, 40.43, 0], [38.82, 42.4, 38.83, 0], [41.31, 41.7, 37.43, 0], [43.8, 40.21, 36.18, 0], [46.28, 38.81, 35.02, 0], [48.77, 37.11, 33.97, 0], [51.26, 35.72, 33.04, 0], [53.75, 34.72, 32.1, 0]] as [number, number, number, number][],
@@ -305,16 +305,17 @@ export default function GalaxyPlotter() {
       <PathNav currentPath="/galaxy-plotter" />
       <h1>Galaxy Curve Plotter</h1>
       <div style={{ maxWidth: '65ch', margin: '0.6rem 0 0', padding: '0.7rem 1rem', background: 'rgba(16,185,129,0.07)', border: '1px solid rgba(16,185,129,0.35)', borderRadius: '0.375rem', fontSize: '0.92rem', color: 'var(--color-text-secondary)' }}>
-        <strong style={{ color: '#10b981' }}>New here? Look at three things on the chart, and you are done with this page.</strong>{' '}
+        <strong style={{ color: '#10b981' }}>New here? Look at the dots and three lines on the chart, and you are done with this page.</strong>{' '}
         <a href="#chart" style={{ color: 'var(--color-accent-blue)' }}>Jump to the chart &darr;</a>{' '}
         (A &ldquo;rotation curve&rdquo; is just how fast things orbit, plotted against distance from the galaxy&apos;s centre.)
         <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.2rem', display: 'flex', flexDirection: 'column', gap: '0.25rem' }}>
           <li><strong>The dots</strong> are what telescopes measure: stars keep orbiting fast far from the centre.</li>
           <li><strong>The dashed gray line</strong> is what the visible matter alone would give. It sags below the dots. That gap is the dark-matter puzzle.</li>
-          <li><strong>Green and violet, the two equations.</strong> Green is MOND, an existing theory from 1983 in which gravity gets slightly stronger than Newton predicts where it is very weak, as at the far edges of galaxies. It comes much closer to the dots, with no per-galaxy tuning. <strong>Solid violet</strong> is this framework&apos;s equation as written. It does not follow them: it still falls where the dots stay flat. <strong>The only version of this framework&apos;s equation that fits these dots is MOND&apos;s formula written differently</strong>, so it has no line of its own; it is the green one.</li>
+          <li><strong>The green line</strong> is MOND, a 1983 theory in which very weak gravity is a little stronger than Newton says. It comes close to the dots.</li>
+          <li><strong>The solid violet line</strong> is this framework&apos;s equation. It falls where the dots stay flat. The only version that fits is MOND&apos;s formula written differently.</li>
         </ul>
         <p id="beginner-stop" style={{ margin: '0.5rem 0 0', padding: '0.45rem 0.7rem', background: 'rgba(16,185,129,0.12)', borderRadius: '0.3rem', scrollMarginTop: '5rem' }}>
-          <strong>On the Beginner Path? That is all you need from this page</strong> (about 4 minutes with the chart). Try one thing if you like: switch between NGC&nbsp;2403 and UGC&nbsp;128, two galaxies with the same top speed and very different brightness. The dimmer one (UGC&nbsp;128) needs more extra gravity. Watch whether green and violet both rise to its dots: green does, overshooting by about 11% at the edge; violet stops at about 60% of the measured speed there. Then go to step 4:{' '}
+          <strong>On the Beginner Path? That is all you need from this page</strong> (about 4 minutes with the chart). Then go to step 4:{' '}
           <Link href="/what-synchronism-is-not" style={{ color: 'var(--color-accent-blue)' }}>What Synchronism Is Not &rarr;</Link>{' '}
           Everything else on this page is for people checking the work, and most of it is folded.
         </p>
@@ -358,13 +359,17 @@ export default function GalaxyPlotter() {
             </button>
           ))}
         </div>
+        <p style={{ margin: '0 0 1rem', fontSize: '0.88rem', color: 'var(--color-text-secondary)' }}>
+          <strong>Try one thing:</strong> switch between NGC&nbsp;2403 and UGC&nbsp;128. They have the same top speed, but UGC&nbsp;128 is much fainter.
+          Green rises to its dots, about 11% too high at the edge. Violet stops at about 60% of the measured speed.
+        </p>
 
         <div style={{ margin: '0 0 1rem', padding: '0.6rem 0.9rem', background: 'rgba(156,163,175,0.08)', border: '1px solid var(--color-border)', borderRadius: '0.375rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
           <label htmlFor="upsd" style={{ display: 'block', marginBottom: '0.3rem' }}>
             <strong>How heavy are the stars? &Upsilon;<sub>disk</sub> = {upsD.toFixed(2)}</strong>
           </label>
           <input id="upsd" type="range" min="0.2" max="1.0" step="0.05" value={upsD} onChange={e => setUpsD(parseFloat(e.target.value))} style={{ width: '100%' }} />
-          Heavier stars raise the gray line. Watch the outer dots.
+          Heavier stars raise the gray line. Watch whether the gray line can reach the outer dots.
         </div>
 
         <div className="card" style={{ marginBottom: '1.5rem' }}>

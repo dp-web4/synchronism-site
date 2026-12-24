@@ -13,13 +13,13 @@ const scales = [
   { exp: -8, label: 'Protein', system: 'Folded structure', ncorr: 50, gamma: 0.28, desc: 'Enzyme active site: 20-50 atoms move as coherent unit.' },
   { exp: -7, label: 'Virus', system: 'Self-assembly', ncorr: 200, gamma: 0.14, desc: 'Capsid proteins self-assemble via coherent interactions.' },
   { exp: -6, label: 'Bacterium', system: 'Minimal cell', ncorr: 1000, gamma: 0.06, desc: 'Coordinated metabolism. ~1000 molecules in signaling cascades.' },
-  { exp: -5, label: 'Cell', system: 'Eukaryote', ncorr: 10000, gamma: 0.02, desc: 'Complex organelle coordination. Highly coherent system.' },
-  { exp: -2, label: 'Brain', system: 'Neural network', ncorr: '10⁹', gamma: '~10⁻⁵', desc: 'Consciousness threshold C ≈ 0.50. Massive correlated firing.' },
-  { exp: 0, label: 'Human', system: 'Organism', ncorr: '10²³', gamma: '~10⁻¹²', desc: 'Classical. γ ≈ 0. Fully decoherent at macro scale.' },
+  { exp: -5, label: 'Cell', system: 'Eukaryote', ncorr: 10000, gamma: 0.02, desc: 'Complex organelle coordination. The tiny γ comes from the large N_corr assigned here.' },
+  { exp: -2, label: 'Brain', system: 'Neural network', ncorr: '10⁹', gamma: '~10⁻⁵', desc: 'N_corr assigned from neuron counts. The archive\'s C ≈ 0.50 consciousness threshold is untestable as stated.' },
+  { exp: 0, label: 'Human', system: 'Organism', ncorr: '10²³', gamma: '~10⁻¹²', desc: 'Everyday classical object. The assigned N_corr counts atoms, so γ is almost zero.' },
   { exp: 7, label: 'Earth', system: 'Planet', ncorr: '10⁵⁰', gamma: '~10⁻²⁵', desc: 'Gravitationally bound. Classical mechanics dominant.' },
   { exp: 13, label: 'Solar system', system: 'Star + planets', ncorr: '10⁵⁷', gamma: '~10⁻²⁹', desc: 'Kepler orbits. N-body gravitational coherence.' },
-  { exp: 18, label: 'Galaxy arm', system: 'Stellar streams', ncorr: 1, gamma: 2.0, desc: 'Stars independent! γ = 2. This is where "dark matter" lives.' },
-  { exp: 21, label: 'Galaxy', system: 'Full disk', ncorr: 1, gamma: 2.0, desc: 'Each star uncorrelated. C(ρ) with γ=2 predicts rotation curves.' },
+  { exp: 18, label: 'Galaxy arm', system: 'Stellar streams', ncorr: 1, gamma: 2.0, desc: 'Stars treated as independent, so γ = 2.' },
+  { exp: 21, label: 'Galaxy', system: 'Full disk', ncorr: 1, gamma: 2.0, desc: 'Stars treated as independent. C(ρ) with γ = 2 was tested on rotation curves and failed.' },
   { exp: 23, label: 'Galaxy cluster', system: 'ICM + galaxies', ncorr: 1, gamma: 2.0, desc: 'Intracluster medium. Gravity-only interactions at cosmic scale.' },
   { exp: 26, label: 'Observable universe', system: 'Cosmic web', ncorr: 1, gamma: 2.0, desc: 'Largest structures. MRH defines the cosmic horizon.' },
 ];
@@ -56,7 +56,8 @@ export default function ScaleNavigator() {
           No counting protocol exists that derives N<sub>corr</sub> from a Hamiltonian without first
           fitting &#x03B3; to observed data &mdash; so the displayed N<sub>corr</sub> values are
           back-computed from &#x03B3;, not forward-predicted from physics.
-          Only ~4 of 17 rungs have ever been confronted with data; all fail or are null. The galaxy
+          The jump from &#x03B3; ~10<sup>&minus;29</sup> at the Solar System to 2 at the galaxy arm shows it: atoms are counted on one rung and stars on the next.
+          Only ~4 of the 16 rungs have ever been confronted with data; all fail or are null. The galaxy
           rung is self-contradictory in both directions: the framework asserts N<sub>corr</sub>=1 (independent
           stars) &rarr; &#x03B3;=2, but SPARC RAR disfavours &#x03B3;=2 (&#x394;BIC=+184, Υ frozen; +46 with Υ free per law); the data-preferred
           &#x03B3;&#x2248;0.49 back-implies N<sub>corr</sub>&#x2248;17 &mdash; contradicting the

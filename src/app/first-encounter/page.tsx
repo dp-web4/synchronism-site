@@ -68,8 +68,8 @@ Synchronism tried a third answer: where matter is thin, gravity gets a boost, an
   },
   {
     title: 'Where It Fails',
-    content: `Melting points of solids, predicted from the coherence formula: off by 53% on average. Superconductor Tc (the temperature below which a material superconducts):
-    6.5× wrong (607 K predicted for YBCO, a copper-oxide high-temperature superconductor; 93 K actual).
+    content: `We also tried the idea on chemistry. Predicted melting points were off by 53% on average, and a superconductor's working temperature came out 6.5 times too high.
+
 In galaxies, where it was tested hardest, the density version loses too. You can see that yourself in the next step.
 
 The question is still open: is there a rule that says what ice, cells and cities must all do, one that could turn out to be false?`,

@@ -1,0 +1,14 @@
+1. force / (|U_N| grad(1/C)):  field equation L2 (= L3 self-force)   algebraic   [|U|R/GM^2]
+   polytrope n=1.0:  +1.00000   -0.33333   [0.7500, exact 0.7500]
+   polytrope n=1.5:  +1.00000   -0.33333   [0.8571, exact 0.8571]
+   polytrope n=3.0:  +1.00000   -0.33333   [1.5000, exact 1.5000]
+
+2. constant relative acceleration A = 1e-7 (mu = a = 1): integrated / formula
+   e=0.0167: dvarpi/dt, A along P / [-(3/2)sqrt(1-e2)A/e] = 1.0000;  de/dt, A along Q / [+(3/2)sqrt(1-e2)A] = 1.0000
+   e=0.0934: dvarpi/dt, A along P / [-(3/2)sqrt(1-e2)A/e] = 1.0000;  de/dt, A along Q / [+(3/2)sqrt(1-e2)A] = 1.0000
+   e=0.2056: dvarpi/dt, A along P / [-(3/2)sqrt(1-e2)A/e] = 1.0000;  de/dt, A along Q / [+(3/2)sqrt(1-e2)A] = 1.0000
+
+3. Iorio 2011 force, secular rates per unit psi (mu = a = 1), against his printed eq. (14)
+   e=0.0167: |dvarpi/dt| 29.938 (printed (1-e2)/e^3 = 2.15e+05);  |de/dt| 0.500 (printed (1-e2)/e^2 = 3.58e+03);  |da/dt| 0.0167 (printed 2/e = 120)
+   e=0.0934: |dvarpi/dt| 5.342 (printed (1-e2)/e^3 = 1.22e+03);  |de/dt| 0.497 (printed (1-e2)/e^2 = 114);  |da/dt| 0.0936 (printed 2/e = 21.4)
+   e=0.2056: |dvarpi/dt| 2.406 (printed (1-e2)/e^3 = 110);  |de/dt| 0.484 (printed (1-e2)/e^2 = 22.7);  |da/dt| 0.2078 (printed 2/e = 9.73)

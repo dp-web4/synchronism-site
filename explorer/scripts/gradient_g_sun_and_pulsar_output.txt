@@ -1,0 +1,36 @@
+census rows 9373 (17 bright added), no-photometry mass 0.2
+
+1. The Sun, Gaussian kernel, EPM2011 perihelia (limit = |best| + 2 sigma)
+   l= 0.1 pc: rho_s    63.55  |grad ln rho| 3.19e-36/pc  beta -4.0e+24 +- 5.2e+24  limit 1.44e+25  excluded  0 ()  
+   l= 0.3 pc: rho_s    2.404  |grad ln rho|  0.00153/pc  beta -8.1e-09 +- 1.1e-08  limit 2.91e-08  excluded 52 (RG:2, g=0.489:36, g=2:14)  
+   l= 0.5 pc: rho_s   0.5599  |grad ln rho|    0.293/pc  beta -4.2e-11 +- 5.5e-11  limit 1.51e-10  excluded 68 (RG:2, g=0.489:36, g=2:30)  
+   l=   1 pc: rho_s   0.1155  |grad ln rho|    0.661/pc  beta -1.4e-11 +- 3.3e-11  limit 7.95e-11  excluded 74 (RG:2, g=0.489:36, g=2:36)  LLR/this =   12.6
+        largest pulls: d=1.34 m=2.01 0.6/pc; d=2.64 m=3.08 0.14/pc; d=1.30 m=0.14 0.044/pc; d=1.83 m=0.23 0.044/pc
+        each planet alone: Mercury 2.1e-08, Venus 2.0e-09, Earth 1.2e-10, Mars 1.9e-10, Jupiter 2.2e-08, Saturn 2.4e-10
+        dropping one: Mercury 8.0e-11, Venus 7.6e-11, Earth 1.5e-10, Mars 1.0e-10, Jupiter 7.9e-11, Saturn 9.6e-11; errors x10: 6.7e-10; INPOP15a (Mercury, Saturn): 2.1e-09; algebraic law: 2.4e-10
+        survivors: none
+   l=   2 pc: rho_s  0.05994  |grad ln rho|    0.159/pc  beta +1.0e-10 +- 1.1e-10  limit 3.29e-10  excluded 74 (RG:2, g=0.489:36, g=2:36)  
+   l=   3 pc: rho_s  0.05435  |grad ln rho|   0.0384/pc  beta -1.9e-10 +- 3.5e-10  limit 8.87e-10  excluded 74 (RG:2, g=0.489:36, g=2:36)  LLR/this =   15.8
+        largest pulls: d=2.64 m=3.08 0.027/pc; d=3.51 m=2.10 0.018/pc; d=1.34 m=2.01 0.012/pc; d=5.13 m=1.80 0.01/pc
+        each planet alone: Mercury 4.2e-07, Venus 1.3e-08, Earth 4.3e-09, Mars 9.4e-10, Jupiter 2.2e-07, Saturn 5.3e-09
+        dropping one: Mercury 8.9e-10, Venus 8.4e-10, Earth 1.0e-09, Mars 2.3e-09, Jupiter 8.9e-10, Saturn 8.6e-10; errors x10: 7.2e-09; INPOP15a (Mercury, Saturn): 4.7e-08; algebraic law: 2.7e-09
+   l=   5 pc: rho_s  0.05251  |grad ln rho|  0.00379/pc  beta -1.9e-09 +- 3.0e-09  limit 7.85e-09  excluded 73 (RG:2, g=0.489:36, g=2:35)  
+   l=  10 pc: rho_s  0.05206  |grad ln rho|  0.00139/pc  beta +7.9e-09 +- 8.6e-09  limit 2.52e-08  excluded 72 (RG:2, g=0.489:36, g=2:34)  LLR/this =   23.0
+        largest pulls: d=13.12 m=5.05 0.00034/pc; d=15.60 m=6.00 0.00034/pc; d=7.68 m=2.10 0.00015/pc; d=14.90 m=2.40 0.00014/pc
+        each planet alone: Mercury 3.1e-05, Venus 2.0e-07, Earth 1.9e-07, Mars 2.2e-08, Jupiter 6.9e-06, Saturn 1.2e-06
+        dropping one: Mercury 2.5e-08, Venus 2.3e-08, Earth 2.4e-08, Mars 1.6e-07, Jupiter 2.5e-08, Saturn 2.5e-08; errors x10: 1.8e-07; INPOP15a (Mercury, Saturn): 1.0e-05; algebraic law: 7.6e-08
+
+2. Yukawa kernel (density evaluated at the solar surface, where the field energy is; larger radii checked below)
+   l=1 pc, surface: rho_s 3.53e+06, |grad| 1.7e-08/pc, limit 3.2e-03, excluded  0 ()
+   l=1 pc, 10 R_sun: rho_s 3.53e+05, |grad| 1.7e-07/pc, limit 3.2e-04, excluded  0 ()
+   l=10 pc, surface: rho_s 3.53e+04, |grad| 2.5e-08/pc, limit 3.3e-03, excluded  0 ()
+   l=10 pc, 10 R_sun: rho_s 3.53e+03, |grad| 2.5e-07/pc, limit 3.3e-04, excluded  0 ()
+
+3. Smooth disc only at the Sun (radial scale 2.6 kpc, towards the Galactic centre; vertical part left out)
+   limit 6.8e-08 (lunar ranging, same assumption, 2021 edition: about 5e-6)
+
+4. PSR J1713+0747: V = 6.13e+04 m/s, in-plane relative acceleration < 6.6e-13 m/s^2; height 490 pc
+   l=1 pc, s = 0.1, random neighbours: limit median 4.7e-11 [16-84%: 2.1e-11, 2.1e-10; 97.5%: 1.5e-09]  | Sun 7.9e-11, Sun/pulsar = 1.68
+   l=3 pc, s = 0.1, random neighbours: limit median 5.8e-11 [16-84%: 3.7e-11, 1.2e-10; 97.5%: 3.0e-10]  | Sun 8.9e-10, Sun/pulsar = 15.17
+   smooth disc (e-fold 300 pc in height), s = 0.1, inclination branch +1: limit 7.9e-10; Sun, smooth disc / pulsar = 86
+   smooth disc (e-fold 300 pc in height), s = 0.1, inclination branch -1: limit 7.0e-10; Sun, smooth disc / pulsar = 97

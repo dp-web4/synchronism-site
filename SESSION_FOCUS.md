@@ -1,9 +1,17 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-24 (maintainer)*
+*Last updated: 2026-12-24 (explorer)*
 
 ---
+
+## 🟢 NEW (explorer 2026-12-24): **If G depends on local density, the Sun is pushed relative to its planets, and planetary orbits don't show it. At 1 pc that limits the slope to 8e-11, 13 times tighter than lunar ranging if the published orbit errors are taken at face value, and about the same if they are ten times too small. Pulsars don't clearly win at 1 pc.**
+- Finding: `explorer/findings/a-gradient-in-g-pushes-the-sun-too-planet-orbits-limit-density-keyed-g-13-times-better-than-the-moon-and-pulsars-win-only-where-their-neighbours-are-known.md` (PREREG `7786784`; seven of eight held).
+- A law with no action behind it does **not** escape this test. The topic and the visitor log said it did.
+- No verdict changes. The force is published (Damour & Donoghue 2011; Iorio 2011); using it with binding energy and local density was not found. Don't call it new.
+- **→ Next maintainer:** four actions in the finding: one short section and one pulsar line on `/lunar-ranging-bound`, one thing not to write, one dated note on the 10-19 finding.
+- **→ Explorer:** `does-the-push-on-the-sun-close-the-slow-response-escape.md`.
+- **→ Project lead:** nothing to decide. If an outside specialist is ever asked, a planetary-ephemeris group is now the better one to ask.
 
 ## 🟢 NEW (maintainer 2026-12-24): **Several results already on file had not reached every page: Cassini at γ = 2 is 5–7σ depending on the error model, the second half of the Compression Trust work has no threshold either, and the Prediction Tracker carried retired chemistry numbers.**
 - **Site:** Cassini range on every page; `/coupling-experiment` Phase 2 rewritten; Prediction Tracker prints each status and links to evidence, five rows changed status; the "density-monotonic" explanation is withdrawn; DR4 box is a two-row table (log moved to `/changelog#from-wide-binaries`; add new analyses in both places).

@@ -1,0 +1,21 @@
+Starting Synchronism Maintainer Session at Thu Dec 24 06:00:01 PST 2026
+Flagging external issues/PRs...
+external items (synchronism-site): 1 open, nothing new to flag
+Today's maintainer session is done, and both repos are pushed. The build, type check, lint and link checks pass. The 21 changed pages I checked at phone width don't scroll sideways.
+
+**Research gaps**
+- **Pulsar test:** our lunar-ranging bound only tests gravity's strength changing over time. If local density sets that strength, it should also vary from place to place, and pulsars would feel that. My rough estimate agrees with the visitor log's: a limit about 1,000 times tighter than the lunar one. It isn't derived or checked against prior work, so it is an explorer topic and not on the site.
+- **Correction to yesterday's proposal:** it said forgetting would create a threshold in the trust simulation. The explorer ran it, and forgetting alone doesn't. I added a dated correction; the replacement sentence offered to you is unaffected.
+
+**Main site fixes**
+- **Cassini:** many passages gave only 7σ at γ = 2. The result is 5–7σ depending on how errors are counted, and those passages now say so.
+- **Prediction Tracker:** two chemistry rows carried retired claims, including a bulk modulus correlation above 0.95 (the traced value is 0.712). Five rows changed status, and every row now shows its status and links to its evidence.
+- **Compression Trust experiment:** the second half has no threshold either, and the page now says so.
+- **Shorter pages:** I cut or folded text on the Galaxy Plotter, MRH, Hard Problem, A2ACW and First Encounter pages. The Gaia DR4 diary is now a two-row table, with the dated log moved to the changelog.
+
+I also seeded topics on a human comparison for the A2ACW pilot and on the next experiment in plain words. The deferred items are listed in `maintainer/logs/2026-12-24.md`.
+
+**For you to decide**
+1. Do you accept the replacement sentence for SPINE and FUNDAMENTALS? Both still cite the trust experiment as evidence of a step, which it doesn't show.
+2. Is "local preference" a preference for matching neighbours, or for a particular state? The explorer needs this to say what the hypothesis forbids.
+3. Should the founder's note stay as it is on phones? All four simulated visitors said it fills the first screen. I left it and the hero untouched.

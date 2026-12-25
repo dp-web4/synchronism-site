@@ -25,25 +25,6 @@ export default function HardProblem() {
           Synchronism&apos;s answer: the question dissolves when you stop assuming experience is separate from the
           physical process. It is an idea, not a result, and nobody can test it yet.
         </p>
-        <div style={{ padding: '0.85rem 1.1rem', background: 'rgba(245,158,11,0.08)', borderRadius: '6px', borderLeft: '3px solid #f59e0b', marginBottom: '1.5rem' }}>
-          <h3 style={{ color: '#f59e0b', marginTop: 0, marginBottom: '0.5rem', fontSize: '1rem' }}>
-            What this page is, and isn&apos;t
-          </h3>
-          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', margin: '0 0 0.5rem' }}>
-            This is a <strong>proposed philosophical reframing</strong> of the hard problem &mdash; an identity
-            claim offered for discussion &mdash; <em>not</em> an empirical result. &ldquo;Dissolved&rdquo; would
-            overclaim it. Three things bound it, up front rather than three clicks away:
-          </p>
-          <ul style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', margin: '0 0 0', paddingLeft: '1.2rem' }}>
-            <li><strong>D and S are not operationally defined.</strong> There is no measurement procedure or unit for dimensional embedding (D) or self-modeling depth (S), so C cannot be computed for any real system using C&nbsp;=&nbsp;f(&#x03B3;,&nbsp;D,&nbsp;S).</li>
-            <li><strong>The convergence has a dependency problem.</strong> The seven approaches (the Consciousness Demo draws an eighth row hollow: it has no critical point) share underlying assumptions, so they agree on the threshold by construction &mdash; an internal consistency check, not independent confirmation.</li>
-            <li><strong>The threshold has never been tested against C.</strong> The one cited test ({' '}
-              <a href="https://github.com/dp-web4/gnosis-research" style={{ color: 'var(--color-accent-blue)' }}>gnosis-research</a>{' '}
-              Session 63) measured SNARC salience (an attention score built from surprise, novelty, arousal, conflict and reward) &mdash; a different variable with no calibration to C &mdash;
-              so the C&nbsp;&#x2248;&nbsp;0.50 threshold is untestable as stated, not empirically refuted. See{' '}
-              <Link href="/consciousness-threshold" style={{ color: 'var(--color-accent-blue)' }}>Consciousness Threshold</Link>.</li>
-          </ul>
-        </div>
         <h2>The Proposed Dissolution</h2>
         <p>
           The proposal: experience is the pattern itself, seen from inside. There is no gap between the physical process and the feeling, because
@@ -57,6 +38,25 @@ export default function HardProblem() {
           </p>
         </details>
 
+        <div style={{ padding: '0.85rem 1.1rem', background: 'rgba(245,158,11,0.08)', borderRadius: '6px', borderLeft: '3px solid #f59e0b', marginBottom: '1.5rem' }}>
+          <details>
+          <summary style={{ cursor: 'pointer', color: '#f59e0b' }}>What this page is, and isn&apos;t: three limits</summary>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', margin: '0 0 0.5rem' }}>
+            This is a <strong>proposed philosophical reframing</strong> of the hard problem &mdash; an identity
+            claim offered for discussion &mdash; <em>not</em> an empirical result. &ldquo;Dissolved&rdquo; would
+            overclaim it. Three things bound it:
+          </p>
+          <ul style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', margin: '0 0 0', paddingLeft: '1.2rem' }}>
+            <li><strong>D and S are not operationally defined.</strong> There is no measurement procedure or unit for dimensional embedding (D) or self-modeling depth (S), so C cannot be computed for any real system using C&nbsp;=&nbsp;f(&#x03B3;,&nbsp;D,&nbsp;S).</li>
+            <li><strong>The convergence has a dependency problem.</strong> The seven approaches (the Consciousness Demo draws an eighth row hollow: it has no critical point) share underlying assumptions, so they agree on the threshold by construction &mdash; an internal consistency check, not independent confirmation.</li>
+            <li><strong>The threshold has never been tested against C.</strong> The one cited test ({' '}
+              <a href="https://github.com/dp-web4/gnosis-research" style={{ color: 'var(--color-accent-blue)' }}>gnosis-research</a>{' '}
+              Session 63) measured SNARC salience (an attention score built from surprise, novelty, arousal, conflict and reward) &mdash; a different variable with no calibration to C &mdash;
+              so the C&nbsp;&#x2248;&nbsp;0.50 threshold is untestable as stated, not empirically refuted. See{' '}
+              <Link href="/consciousness-threshold" style={{ color: 'var(--color-accent-blue)' }}>Consciousness Threshold</Link>.</li>
+          </ul>
+          </details>
+        </div>
         <h2>What This Means</h2>
         <div className="grid-2" style={{ marginBottom: '1.5rem' }}>
           <div className="card">

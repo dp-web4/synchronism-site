@@ -24,6 +24,12 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    # Added 2026-12-25 (visitor log 2026-12-25).
+    (r"exclude MOND.{1,6}s common forms|find gravity close to Newton|lands close to Newton", "2026-12-25", "Kupferberg 2026 is 2-3 sigma above Newton and leaves MOND's standard function about 2 sigma away", True),
+    (r"far too abruptly", "2026-12-25", "SPARC does not test the return; gamma = 2 loses on the bend (1.31 vs about 1.6 at g_bar = a0)", True),
+    (r"keeps C finite|prevents divergence at", "2026-12-25", "tanh(-inf) = -1: the +1 makes C zero at zero density", True),
+    (r"anything new.{0,30}needs instruments", "2026-12-25", "no surviving version makes a differing prediction, so instruments are not the obstacle", True),
+    (r"<em>opposite</em> of the quantum-coherence axis", "2026-12-25", "a different axis, neither the same nor the opposite", True),
     # Added 2026-12-24 (visitor log 2026-12-24).
     (r"(?<![\u2013\-\d.])(?<!&ndash;)7(?:σ|&sigma;) (?:at|for) (?:γ|&gamma;|&#x03B3;) (?:=|≤) 2|(?:≥|&ge;) ?7(?:σ|&sigma;) (?:at|for) (?:γ|&gamma;) ≤ 2 even", "2026-12-24", "Cassini at gamma = 2 is 5-7 sigma by error model (4.9 galaxy-level, 7 point-level)", True),
     (r"same Z-polynomial null|Bulk modulus vs γ \(r > 0\.95\)", "2026-12-24", "bulk modulus r = 0.712; the Z null ran on synthetic curves", True),

@@ -173,7 +173,7 @@ export default function Home() {
         {/* 2026-12-03: the DR4 news line and the "family of versions" sentence moved below the Start-here buttons, and on 2026-12-05 below the divider
             (casual pass: ~1.5 screens of prose before the button; the DR4 paragraph "meant nothing" to a newcomer). */}
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.5rem' }}>
-          <strong>News:</strong> a new star catalogue from the European Space Agency (<Link href="/wide-binaries#dr4-at-a-glance" style={{ color: 'var(--color-accent-blue)' }}>Gaia DR4, {DR4_STATUS}</Link>). Two outside analyses of its widely separated star pairs are public, neither known to be peer reviewed. Both report gravity close to Newton&apos;s. Such tests help settle a question about MOND (a 1983 rival to dark matter that changes gravity at low accelerations), but no outcome can confirm anything new here (<a href="/for-researchers#can-only-lose" style={{ color: 'var(--color-accent-blue)' }}>why</a>).{' '}
+          <strong>News:</strong> a new star catalogue from the European Space Agency (<Link href="/wide-binaries#dr4-at-a-glance" style={{ color: 'var(--color-accent-blue)' }}>Gaia DR4, {DR4_STATUS}</Link>). Two outside analyses of its widely separated star pairs are public, neither known to be peer reviewed. One agrees with Newton&apos;s gravity; the other finds it about 10% stronger, which its author puts down to systematic error. Such tests help settle a question about MOND (a 1983 rival to dark matter that changes gravity at low accelerations), but no outcome can confirm anything new here (<a href="/for-researchers#can-only-lose" style={{ color: 'var(--color-accent-blue)' }}>why</a>).{' '}
           <strong>Experts:</strong> &ldquo;the framework&rdquo; is still a family of versions, not one committed theory (<a href="#family-not-one-theory" style={{ color: 'var(--color-accent-blue)' }}>what that means</a>).
         </p>
 
@@ -272,7 +272,7 @@ export default function Home() {
           </details>
 
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>
-            The tanh shape is <em>motivated</em> by the sigmoid/compander family (&mu;-law, Hill, logistic) &mdash; a phenomenological choice, not derived. See /parameter-derivations for why &ldquo;mean-field theory&rdquo; is the wrong category: there is no self-consistency loop, no free energy, no critical exponents. The log argument ln(1 + &rho;/&rho;<sub>crit</sub>) is chosen too, with no derivation (the +1 keeps C finite at zero density). Three parameters are fitted to data.{' '}
+            The tanh shape is <em>motivated</em> by the sigmoid/compander family (&mu;-law, Hill, logistic) &mdash; a phenomenological choice, not derived. See /parameter-derivations for why &ldquo;mean-field theory&rdquo; is the wrong category: there is no self-consistency loop, no free energy, no critical exponents. The log argument ln(1 + &rho;/&rho;<sub>crit</sub>) is chosen too, with no derivation (the +1 makes C zero at zero density; without it C would go to &minus;1). Three parameters are fitted to data.{' '}
             <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>See derivations &rarr;</Link>
           </p>
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>
@@ -391,8 +391,8 @@ export default function Home() {
               substrate, observers as patterns inside it rather than a privileged frame outside. The physics
               ledger reads <em>zero confirmed novel predictions</em>, for two reasons that are both true:{' '}
               <strong>the discriminating tests that borrowed data could run were run, and lost</strong> (the
-              refutations below), and <strong>confirming anything new needs instruments this program does not
-              have</strong> &mdash; every test here is a reanalysis of data collected for other questions. So the
+              refutations below), and <strong>confirming anything new first needs a prediction that differs from known physics, and no surviving
+              version makes one</strong> (<Link href="/for-researchers#answer-first" style={{ color: 'var(--color-accent-blue)' }}>scope</Link>). So the
               quantitative probes are refuted where they were testable. The ontology underneath is partly tested: as a
               local grid it is excluded by loophole-free Bell experiments, so it survives only in a non-local (Bohm-class),
               retrocausal or superdeterministic form, and none of those has been built or tested here

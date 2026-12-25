@@ -15,7 +15,7 @@ export const DR4_RELEASE_DATE = '2 December 2026';
 export const DR4_STATUS = 'released 2 December 2026';
 /** What a release-day reader needs: did it happen, and does anything change here. */
 export const DR4_STATUS_PLAIN =
-  'The catalogue came out on 2 December 2026. Two outside analyses of its widely separated star pairs are public, each by one author, neither known to be peer reviewed. Both find gravity close to Newton and exclude MOND\u2019s common forms. No status on this site moves on them.';
+  'The catalogue came out on 2 December 2026. Two outside analyses of its widely separated star pairs are public, each by one author, neither known to be peer reviewed. One agrees with Newton. The other finds gravity about 10% stronger, 2 to 3\u03c3 from Newton, which its author puts down to systematic error. Each excludes the stronger MOND versions it tested; the second leaves MOND\u2019s sharper \u201cstandard\u201d function about 2\u03c3 away. No status on this site moves on them.';
 
 const row: CSSProperties = { margin: '0.35rem 0' };
 
@@ -35,7 +35,7 @@ export default function Dr4Glance() {
     >
       <strong style={{ color: '#38bdf8' }}>Gaia DR4 at a glance</strong>{' '}
       <p style={{ ...row, background: 'rgba(16,185,129,0.08)', border: '1px solid rgba(16,185,129,0.3)', borderRadius: '0.375rem', padding: '0.45rem 0.7rem' }}>
-        <strong>Status, 24 December 2026.</strong> {DR4_STATUS_PLAIN}
+        <strong>Status, 25 December 2026.</strong> {DR4_STATUS_PLAIN}
       </p>
       <p style={row}>
         <strong>What it cannot show.</strong> Nothing in DR4 can confirm a new prediction of this framework. Every
@@ -56,7 +56,7 @@ export default function Dr4Glance() {
             <tr style={{ verticalAlign: 'top' }}>
               <td style={{ padding: '0.3rem 0.5rem 0.3rem 0' }}>Kupferberg 2026</td>
               <td style={{ padding: '0.3rem 0.5rem' }}>1.103 (+0.030/&minus;0.036)</td>
-              <td style={{ padding: '0.3rem 0 0.3rem 0.5rem' }}>Headline version revised after unblinding; depends on how hidden companions are removed</td>
+              <td style={{ padding: '0.3rem 0 0.3rem 0.5rem' }}>Headline version revised after unblinding; depends on how hidden companions are removed; the high-acceleration control pairs, which should read 1, already read 1.035</td>
             </tr>
             <tr style={{ verticalAlign: 'top' }}>
               <td style={{ padding: '0.3rem 0.5rem 0.3rem 0' }}>Eckert 2026</td>

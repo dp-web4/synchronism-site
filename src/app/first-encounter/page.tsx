@@ -30,7 +30,7 @@ Synchronism went further and tried to write the idea as one equation. The next t
 
 But which stuff counts? Only the neighbours close enough to matter. A single atom doesn’t “feel” the Andromeda galaxy; it responds to what is immediately around it.
 
-Synchronism calls that bubble of neighbours the MRH. Density, measured inside that bubble, is the equation’s one input.`,
+Density, measured inside that bubble of neighbours, is the equation’s one input.`,
     highlight: '\u03C1 (density)',
   },
   {
@@ -48,8 +48,8 @@ What would see marching? Watch whether far-apart parts move together. Then push 
 
 What tanh does: it is an S-shaped curve, like a dimmer switch. A small number in gives nearly 0; a large number gives nearly 1, with no abrupt jump.
 
-What ln does: it squashes huge ranges, so 10×, 100× and 1000× the reference density become evenly spaced steps. That lets one switch cover densities that differ by many factors of ten.`,
-    highlight: 'It sees crowding, so it gets ice backwards',
+What ln does: it squashes huge ranges, so 10×, 100× and 1000× the reference density become evenly spaced steps. It was meant to let one switch cover every density. It doesn’t: a different ρ_crit is needed for each kind of thing.`,
+    highlight: 'Sees crowding, not order',
   },
   {
     title: 'Scale Up: Galaxies',

@@ -23,7 +23,7 @@ function letterGroup(t: string): string {
   return /[A-Z]/.test(c) ? c : 'Greek';
 }
 const JUMP_GROUPS = [...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split(''), 'Greek'];
-const letterId = (g: string) => `letter-${g.toLowerCase()}`;
+const letterId = (g: string) => `letter-${g.toLowerCase().replace(/ /g, '-')}`;
 
 export default function Glossary() {
   const allTerms = useMemo(() => getAllTerms()
@@ -38,8 +38,11 @@ export default function Glossary() {
     ? allTerms.filter(t => [t.term, t.fullName, t.brief, t.explanation]
         .some(field => typeof field === 'string' && field.toLowerCase().includes(needle)))
     : allTerms;
-  const groups = JUMP_GROUPS
-    .map(g => ({ g, items: terms.filter(t => letterGroup(t.term) === g) }))
+  // While filtering, terms whose name matches come first (visitor 2026-12-25: "MRH" listed 14 other terms before MRH).
+  const nameHit = (t: { term: string; fullName?: string }) => [t.term, t.fullName].some(f => typeof f === 'string' && f.toLowerCase().includes(needle));
+  const groups = (needle
+    ? [{ g: 'Name matches', items: terms.filter(nameHit).sort((a, b) => Number(b.term.toLowerCase() === needle) - Number(a.term.toLowerCase() === needle)) }, { g: 'Mentioned in', items: terms.filter(t => !nameHit(t)) }]
+    : JUMP_GROUPS.map(g => ({ g, items: terms.filter(t => letterGroup(t.term) === g) })))
     .filter(x => x.items.length > 0);
   const presentGroups = JUMP_GROUPS.filter(g => allTerms.some(t => letterGroup(t.term) === g));
 
@@ -54,30 +57,6 @@ export default function Glossary() {
         after the Latin alphabet; the nine formal status badges are marked &ldquo;(badge)&rdquo;). Some pages
         highlight terms with a dotted underline; tap or hover them to see these definitions inline. Most pages link here instead.
       </p>
-      <div id="start-with-ten" style={{ marginBottom: '1.5rem', fontSize: '0.88rem', color: 'var(--color-text-secondary)', scrollMarginTop: '5rem' }}>
-        <strong>New here? Start with these ten.</strong> One line each; the name links to the full entry.
-        <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.2rem', display: 'flex', flexDirection: 'column', gap: '0.2rem' }}>
-          {([
-            ['Coherence', 'parts acting together, like a marching band. The site’s question is about this. The tested equation’s C was proposed as a measure of it but scores only crowding. Not the “quantum coherence” of popular science.'],
-            ['Emergence', 'when parts hold together and the whole gets behaviour of its own: molecules become a crystal, cells become a body, people become a city.'],
-            ['Density (ρ)', 'how much stuff is packed into a volume. It is the input the equation was written for.'],
-            ['γ', 'a dial that sets how early and how gradually the equation’s S-shaped switch turns on.'],
-            ['tanh', 'an S-shaped curve that rises from 0 and levels off at 1.'],
-            ['MOND', 'an existing rival to dark matter, from 1983: gravity is slightly stronger than Newton’s where it is very weak.'],
-            ['Dark matter', 'unseen mass proposed to explain why the outer parts of galaxies orbit so fast.'],
-            ['Reparametrization', 'a result that turns out to be existing physics written in different symbols, so it predicts nothing new.'],
-            ['Refutation (executed)', 'a test with a stated failure condition that was actually run, and that the idea failed.'],
-            ['MRH', 'Markov Relevancy Horizon: the bubble of surroundings that matter for a thing. An atom does not feel the Andromeda galaxy.'],
-          ] as [string, string][]).map(([t, d]) => (
-            <li key={t}><a href={`#${encodeURIComponent(t)}`} style={{ color: 'var(--color-accent-blue)' }}>{t}</a>: {d}</li>
-          ))}
-        </ul>
-        <p style={{ margin: '0.5rem 0 0', color: '#10b981' }}>
-          That is all a newcomer needs. If a badge or label puzzles you, see{' '}
-          <a href="#label-map" style={{ color: 'var(--color-accent-blue)' }}>how to read labels</a> (after the A&ndash;Z list).
-        </p>
-      </div>
-
       <div style={{ marginBottom: '1rem' }}>
         <input
           type="search"
@@ -102,6 +81,32 @@ export default function Glossary() {
             : `${allTerms.length} terms`}
         </p>
       </div>
+
+      {!needle && (
+      <div id="start-with-ten" style={{ marginBottom: '1.5rem', fontSize: '0.88rem', color: 'var(--color-text-secondary)', scrollMarginTop: '5rem' }}>
+        <strong>New here? Start with these ten.</strong> One line each; the name links to the full entry.
+        <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.2rem', display: 'flex', flexDirection: 'column', gap: '0.2rem' }}>
+          {([
+            ['Coherence', 'parts acting together, like a marching band. The site’s question is about this. The tested equation’s C was proposed as a measure of it but scores only crowding. Not the “quantum coherence” of popular science.'],
+            ['Emergence', 'when parts hold together and the whole gets behaviour of its own: molecules become a crystal, cells become a body, people become a city.'],
+            ['Density (ρ)', 'how much stuff is packed into a volume. It is the input the equation was written for.'],
+            ['γ', 'a dial that sets how early and how gradually the equation’s S-shaped switch turns on.'],
+            ['tanh', 'an S-shaped curve that rises from 0 and levels off at 1.'],
+            ['MOND', 'an existing rival to dark matter, from 1983: gravity is slightly stronger than Newton’s where it is very weak.'],
+            ['Dark matter', 'unseen mass proposed to explain why the outer parts of galaxies orbit so fast.'],
+            ['Reparametrization', 'a result that turns out to be existing physics written in different symbols, so it predicts nothing new.'],
+            ['Refutation (executed)', 'a test with a stated failure condition that was actually run, and that the idea failed.'],
+            ['MRH', 'Markov Relevancy Horizon: the bubble of surroundings that matter for a thing. An atom does not feel the Andromeda galaxy.'],
+          ] as [string, string][]).map(([t, d]) => (
+            <li key={t}><a href={`#${encodeURIComponent(t)}`} style={{ color: 'var(--color-accent-blue)' }}>{t}</a>: {d}</li>
+          ))}
+        </ul>
+        <p style={{ margin: '0.5rem 0 0', color: '#10b981' }}>
+          That is all a newcomer needs. If a badge or label puzzles you, see{' '}
+          <a href="#label-map" style={{ color: 'var(--color-accent-blue)' }}>how to read labels</a> (after the A&ndash;Z list).
+        </p>
+      </div>
+      )}
 
       {!needle && (
         <nav id="glossary-letters" aria-label="Jump to letter" style={{ display: 'flex', flexWrap: 'wrap', gap: '0.3rem', marginBottom: '1.5rem', fontSize: '0.95rem', scrollMarginTop: '5rem' }}>

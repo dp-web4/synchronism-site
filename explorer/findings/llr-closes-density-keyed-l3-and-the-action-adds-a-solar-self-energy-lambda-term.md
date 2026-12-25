@@ -28,7 +28,7 @@ Action density: −C(ρ_s)|∇Φ|²/8πG − ρΦ, with ρ_s = K_ℓ∗ρ. Varyi
 g = −∇Φ − ∇Ψ_s with Ψ_s as above (sign convention of the 08-26 (★)). Field energy is concentrated within ~R☉ ≪ ℓ, which
 gives Ψ_☉(x) = C′(ρ_s,☉)E☉K(x−x☉)/C², with E☉ = |U☉| (n = 3 polytrope). The Sun sits at the kernel's stationary point,
 so it feels no self-force. Each planet's own self-energy gives a compactness-dependent (Nordtvedt-type) piece suppressed by
-(E/M)_body/(E/M)☉ (Earth 1.5×10⁻⁴). This is the only consistent action with a smoothing length. If the smoothing is
+(E/M)_body/(E/M)☉ (Earth 1.5×10⁻⁴). *[Note 2026-12-25: "no self-force" covers the Sun's own potential only. Its neighbours' density gradient does push it; see the 2026-12-24 gradient-in-G finding.]* This is the only consistent action with a smoothing length. If the smoothing is
 an observational coarse-graining rather than part of the action, there is no L3 to test.
 
 The ℓ ≳ 30 AU lower edge (09-15) survives L3. It comes from flux conservation in the shared field equation, and the 09-15

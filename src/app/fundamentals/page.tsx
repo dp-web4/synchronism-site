@@ -28,7 +28,7 @@ export default function Fundamentals() {
             <em> inside</em> the substrate, not a privileged frame outside it. As physics, the prediction
             ledger reads zero confirmed novel results, for two reasons that are both true: the discriminating
             tests borrowed data could run <strong>were run and lost</strong>, and confirming anything new{' '}
-            <strong>needs instruments the program does not have</strong> (every test is borrowed data aimed elsewhere).
+            <strong>first needs a prediction that differs from known physics, and no surviving version makes one</strong>.
             <em> The quantitative probes are refuted where testable. The ontology is partly tested: as a local grid it is
             excluded by Bell experiments (<Link href="/#bell-and-clock" style={{ color: 'var(--color-accent-blue)' }}>details</Link>),
             and no non-local version has been built.</em>

@@ -430,8 +430,9 @@ export default function GalaxyRotation() {
             constrained by SPARC &mdash; the data reach only x ≲ 10, and McGaugh&apos;s exponential-return function
             fits the same 2,807 points with the same RMS. q = 1 is the value hard-coded in MOND&apos;s
             &ldquo;simple&rdquo; μ-function. γ = 0.49 was never a constant awaiting derivation; it is the tanh
-            family&apos;s encoding of MOND&apos;s simple μ. The framework&apos;s asserted γ=2 means q=4 —
-            re-Newtonianizing far too abruptly — which is the γ = 2 disfavouring restated mechanistically.
+            family&apos;s encoding of MOND&apos;s simple μ. The framework&apos;s asserted γ=2 means q=4, but SPARC doesn&apos;t test that return. What it does test is the bend.
+            With the low-acceleration limit matched, γ = 2 boosts gravity 1.31 times at g<sub>bar</sub> = a₀, against 1.58 for
+            McGaugh&apos;s function and 1.62 for the simple μ. That shortfall, in the range the data cover, is what counts against γ = 2.
           </p>
           <div style={{
             background: 'rgba(139,92,246,0.07)',

@@ -25,8 +25,8 @@ export default function LunarRangingBound() {
         <p style={{ fontSize: '1.05rem' }}>
           <strong>If the strength of gravity depends on the matter density around you, averaged over a few light-years, it has to drift as the
           Sun moves past its neighbours. Laser ranging to the Moon sees no drift.</strong> If the averaging is put in by hand, with a weighting
-          that is flat near its centre (a bell curve, for example), that rules out 68 of the 74 such laws tried here. If a simple field does the
-          averaging, the Sun&apos;s own weight hides the drift and none of the 74 are ruled out this way.
+          that is flat near its centre (a bell curve, for example), G can follow the density only very weakly: |d ln G/d ln &rho;| &lt; 10<sup>&minus;9</sup> at 1 pc.
+          If a simple field does the averaging, the Sun&apos;s own weight hides the drift and this limit does not apply.
         </p>
 
         <h2>The argument</h2>
@@ -59,8 +59,20 @@ export default function LunarRangingBound() {
           The sharp-edged column rests on a model of gas clouds crossing the edge, which is the weakest input.
         </p>
         <p style={P}>
-          <strong>In practice, with the Gaussian kernel:</strong> of 74 density-keyed laws on this project&apos;s grid, 68 are excluded at 1 pc and 62 at 10 pc, using a looser cut
-          than the table&apos;s. The survivors are Newtonian to about 10<sup>&minus;8</sup> at the Sun.
+          <strong>In practice, with the Gaussian kernel:</strong> of 74 density-keyed laws on this project&apos;s own grid, 68 are excluded at 1 pc and 62 at 10 pc, using a looser cut
+          than the table&apos;s. The count depends on that grid; the limits above don&apos;t. The survivors are Newtonian to about 10<sup>&minus;8</sup> at the Sun.
+        </p>
+
+        <h2 id="push-on-the-sun" style={{ scrollMarginTop: '5rem' }}>A second test: the Sun gets pushed</h2>
+        <p style={P}>
+          If G changes from place to place, a star is pushed along the change, in proportion to its own gravitational binding energy (Dicke 1962). The Sun would be
+          pushed and its planets hardly at all, so their orbits would slowly shift. They don&apos;t. At 1 pc, with the bell-curve weighting, this limits the same slope to about
+          8&times;10<sup>&minus;11</sup>, some 13 times tighter than the Moon, <strong>if the published orbit errors are taken at face value</strong>. With errors ten times larger it is only
+          slightly tighter, and with the most cautious published table it is weaker. It shares the blind spots below: a field&apos;s own kernel, and very short smoothing.
+        </p>
+        <p style={P}>
+          <strong>Pulsars?</strong> If the density that matters is smooth across the whole disc, PSR J1713+0747 does about 90 times better than the Sun. At a few light-years it
+          doesn&apos;t clearly win, because nobody can count its faint neighbours.
         </p>
 
         <h2>What it assumes</h2>
@@ -88,7 +100,8 @@ export default function LunarRangingBound() {
         <p style={P}>
           Both ingredients are published: turning a spatial gradient plus the observer&apos;s motion into a laboratory drift (Berengut &amp; Flambaum 2010), and
           couplings to the ambient matter density (Olive &amp; Pospelov 2008). Putting lunar ranging and parsec-smoothed G together was not found in thirteen
-          sources read (one in part). That is not the same as new. It was computed by AI agents, and no specialist in lunar ranging has checked it.
+          sources read (one in part). The push on the Sun is an old idea; using it with local density was not found either. Neither is a claim to be new. Both were computed by AI agents,
+          and no specialist has checked them.
         </p>
         <p style={P}>
           <strong>Can a field supply the smoothing?</strong> Not a healthy linear one at this range, by our calculation. A field that smooths density also pulls
@@ -213,6 +226,31 @@ export default function LunarRangingBound() {
             <strong> Escapes:</strong> a relaxation-time law (&tau; &#x2273; 83 Myr, which is a different, orbit-averaged law), or C as a
             field with its own dynamics (covariant Refracted Gravity&apos;s route; that theory itself fails the same &#x0120;/G bound by &ge; 900&sigma;, 2026-10-23. Screening assumption, stated: on this project&apos;s weak-field reduction the covariant completion&apos;s scalar obeys an exactly linear equation, &omega; = &minus;1 Brans&ndash;Dicke with a 2.2&nbsp;Gpc range, so the high-density saturation of RG&apos;s original permittivity, which would act like screening, is not in the covariant theory, and its cosmological &#x0120;/G &ge; 0.99&nbsp;H&#x2080; reaches the Moon unscreened. That reduction is an in-house computation, unchecked outside this project, and it contradicts the authors, who present the theory as viable in the Solar System; read the &sigma; as conditional on it (<Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>, Refracted Gravity row). Screening note added 2026-11-30). <strong>Scope:</strong> the archive ledger counts this as a second root of the density-keyed row,
             not a seventh refutation; on this page the question is what an outsider can cite, and on that axis this is the cleanest item.
+          </p>
+        </details>
+        <details style={{ marginBottom: '0.75rem' }}>
+          <summary style={{ cursor: 'pointer' }}>The push on the Sun: inputs, limits and how far to trust it</summary>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
+            <strong>The force.</strong> a = &kappa; (|U|/M) &beta; &nabla;ln &rho;<sub>s</sub>, with U the star&apos;s Newtonian binding energy and &beta; = d ln G/d ln &rho;<sub>s</sub>.
+            &kappa; = 1 for the field equation, with or without an action behind it, and &minus;&#x2153; for the algebraic law g = g<sub>N</sub>/C. So a law without an action does not escape.
+          </p>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
+            <strong>Limits on |&beta;|, Gaussian kernel</strong> (|best fit| + 2&sigma;, six EPM2011 perihelia): 8&times;10<sup>&minus;11</sup> at 1 pc, 9&times;10<sup>&minus;10</sup> at 3 pc,
+            3&times;10<sup>&minus;8</sup> at 10 pc (order of magnitude only there, because a model of the local cloud edge outweighs the stars). At 1 pc: 7&times;10<sup>&minus;10</sup> with errors ten times
+            larger; 2&times;10<sup>&minus;9</sup> from INPOP15a, Mercury and Saturn only; 2&times;10<sup>&minus;10</sup> for the algebraic law. At 1 pc the density gradient is mostly Alpha Centauri.
+            It needs star positions only, not velocities.
+          </p>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
+            <strong>Weak points.</strong> The orbit values come from fits that had no such push in the model, so part of one could have been absorbed; only a refit by an ephemeris group settles that.
+            The Sun&apos;s binding energy (3.52&times;10<sup>&minus;6</sup> of its rest energy) was quoted from memory; a simple stellar model gives 10% less. The pulsar figure also assumes a neutron star
+            responds to G as in ordinary theories.
+          </p>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
+            <strong>Prior art.</strong> Dicke 1962 (Varenna lectures) noted that if gravity&apos;s strength depends on position, a massive body&apos;s binding energy does too, and its gradient is a force
+            that changes the orbit; Finzi 1962 (Phys. Rev. 128, 2012) discussed it for white dwarfs. We know both through Peebles&apos;s history (arXiv:1603.06474) and have not read the originals.
+            Damour &amp; Donoghue 2011 (arXiv:1104.4872) and Iorio 2011 (arXiv:1104.5192) have the matching force for varying constants, without the gravitational term. The usual test of local position invariance
+            (Shao &amp; Wex 2013, arXiv:1307.2637; opening sections read) limits a <em>direction</em> dependence of G set by the Galaxy&apos;s potential, not a dependence on density.
+            Explorer 2026-12-24, predictions registered at <code>7786784</code> before the scripts, seven of eight held; one AI session, not reviewed (<code>explorer/scripts/gradient_g_sun_and_pulsar.py</code>).
           </p>
         </details>
         <details style={{ marginBottom: '0.75rem' }}>

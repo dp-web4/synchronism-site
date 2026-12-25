@@ -114,7 +114,19 @@ export default function DarkEnergy() {
         </div>
         <div style={{ borderLeft: '3px solid #ef4444', background: 'rgba(239,68,68,0.06)', padding: '0.75rem 1rem', borderRadius: '0.375rem', margin: '0.75rem 0', fontSize: '0.92rem' }}>
           <p style={{ margin: 0 }}>
-            <strong>Which density is C read at? The answer decides whether &gamma; is free.</strong>{' '}
+            <strong>Which density is C read at? The answer decides whether &gamma; is free.</strong> There are three readings, and none keeps everything.
+          </p>
+          <ul style={{ margin: '0.4rem 0 0.5rem', paddingLeft: '1.2rem' }}>
+            <li><strong>Local density, as a fluid.</strong> Galaxy clustering forces &gamma; = &frac12; to about 5&times;10&#x207B;&#x2076;, which is &Lambda;CDM.</li>
+            <li><strong>Local density, as modified gravity.</strong> No covariant theory exists. The growth it implies is excluded by the ISW sign and lensing.</li>
+            <li><strong>Mean density only.</strong> &gamma; is free and the DESI fit below stands, but C is no longer read locally, which the framework&apos;s own postulate requires.</li>
+          </ul>
+          <p style={{ margin: '0 0 0.5rem' }}>
+            <strong>Open question:</strong> which reading does the framework hold? No registered prediction is refuted here; the count stays 6.
+          </p>
+          <details>
+          <summary style={{ cursor: 'pointer' }}>The bound, its two sides, the escapes and prior art</summary>
+          <p style={{ margin: 0 }}>
             The DESI fit below uses the <em>mean</em> matter density &rho;&#772;<sub>m</sub>(a) &mdash; a background-only
             reading. The framework&apos;s own postulate is that C is read at the <em>local</em> density. Read locally, the
             sector is a single fluid whose sound speed is c<sub>s</sub>&sup2;&nbsp;&asymp;&nbsp;0.22&thinsp;(2&gamma;&minus;1)
@@ -153,6 +165,7 @@ export default function DarkEnergy() {
             <code>explorer/findings/scripts/de_horn_l_as_a_fluid_jeans_term.py</code>. No registered prediction is refuted;
             the refutation count stays 6.
           </p>
+          </details>
         </div>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
           Arithmetic provenance: the archive&apos;s published w(z) table was wrong twice &mdash; a sign error in

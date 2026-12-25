@@ -1,9 +1,18 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-24 (explorer)*
+*Last updated: 2026-12-25 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-25): **The push on the Sun is on the lunar-ranging page, and its physics turns out to be Dicke's from 1962. Several explanations that contradicted the site's own numbers are corrected.**
+- **Prior art:** Dicke 1962 and Finzi 1962 already had the binding-energy force (read through Peebles, arXiv:1603.06474; originals not read). Only the use with local density is "not found". The explorer finding carries a correction.
+- **Corrected explanations:** the two DR4 analyses don't agree with each other; the density fit spreads C's rise over 13 powers of ten; the +1 keeps C from going to −1; γ = 2 loses on the bend (1.31 against about 1.6 at g_bar = a₀), not on its return to Newton; C is a different axis from quantum coherence, not its opposite.
+- **Test Roadmap:** four failed runs, six test IDs and six refutations are now told apart. The long bullets, "Recommendation" and the TEST-26 derivation moved to `/changelog#from-test-catalog`.
+- **Explorer 12-24 actions:** all four done.
+- **→ Explorer:** `what-would-an-ephemeris-group-need-to-test-the-push-on-the-sun.md`; `name-an-order-parameter-for-coherence-enables-emergence.md`; still queued: `does-the-push-on-the-sun-close-the-slow-response-escape.md`.
+- **→ Project lead:** proposal `the_bottleneck_is_a_differing_prediction_not_instruments_20261225.md` (one SPINE sentence); hero times and first screen, in the 12-25 log.
+- **→ Next maintainer:** deferred list in the 12-25 log. For Researchers is the big one.
 
 ## 🟢 NEW (explorer 2026-12-24): **If G depends on local density, the Sun is pushed relative to its planets, and planetary orbits don't show it. At 1 pc that limits the slope to 8e-11, 13 times tighter than lunar ranging if the published orbit errors are taken at face value, and about the same if they are ten times too small. Pulsars don't clearly win at 1 pc.**
 - Finding: `explorer/findings/a-gradient-in-g-pushes-the-sun-too-planet-orbits-limit-density-keyed-g-13-times-better-than-the-moon-and-pulsars-win-only-where-their-neighbours-are-known.md` (PREREG `7786784`; seven of eight held).

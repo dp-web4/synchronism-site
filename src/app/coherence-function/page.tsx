@@ -23,7 +23,6 @@ export default function CoherenceFunction() {
         interpolating functions at every &#x03B3; (the &ldquo;simple&rdquo; one at &#x03B3; = &frac12;). Keyed on the mean cosmic density, it
         reproduces a cosmological constant &Lambda; at &#x03B3; = &frac12;.
       </p>
-      <p style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', margin: '0.4rem 0 0' }}>Badged by its strongest executed results (2026-11-16). Until then this page carried &ldquo;Speculative &mdash; phenomenological ansatz&rdquo;, which by the site&apos;s own definition means no quantitative test; the form has been run and lost. The tanh itself is still chosen, not derived (see below).</p>
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         <p>
@@ -37,6 +36,11 @@ export default function CoherenceFunction() {
         <EquationDisplay size="lg" label="The Synchronism coherence function">
           C(&#x03C1;) = tanh(&#x03B3; &middot; ln(&#x03C1;/&#x03C1;<sub>crit</sub> + 1))
         </EquationDisplay>
+        <p id="gamma-half-identity" style={{ scrollMarginTop: '5rem' }}>
+          <strong>For physicists:</strong> with x = &#x03C1;/&#x03C1;<sub>crit</sub>, this is exactly
+          [(1+x)<sup>2&#x03B3;</sup> &minus; 1] / [(1+x)<sup>2&#x03B3;</sup> + 1]. At &#x03B3; = &frac12; that is x/(x+2), the simple
+          interpolating function of MOND (a 1983 rival to dark matter), with density in place of acceleration.
+        </p>
 
         <div style={{ background: 'rgba(56,189,248,0.07)', border: '1px solid rgba(56,189,248,0.25)', borderRadius: '0.375rem', padding: '0.6rem 1rem', marginBottom: '1rem', fontSize: '0.88rem' }}>
           <strong>Symbols in this equation.</strong>
@@ -98,13 +102,13 @@ export default function CoherenceFunction() {
         <h2>What the equation is, algebraically</h2>
         <div style={{ background: 'rgba(139,92,246,0.07)', border: '1px solid rgba(139,92,246,0.3)', borderRadius: '0.375rem', padding: '0.75rem 1rem', marginBottom: '1rem', fontSize: '0.88rem', color: 'var(--color-text-secondary)' }}>
           <strong style={{ color: 'var(--color-accent-violet)' }}>The most clarifying algebraic fact about this
-          equation (moved here 2026-07-18 — it previously lived only on the walkthrough):</strong>{' '}
+          equation:</strong>{' '}
           the tanh&#x2218;ln composition is <em>exactly</em> a Hill-type rational function of (1+x)<sup>2&#x03B3;</sup>
           &mdash; a Hill function in x <em>itself</em> only at &#x03B3; = &frac12;, where it is x/(x+2). (That is why
           the form-selection table below lists &ldquo;Hill n=1&rdquo; and &ldquo;tanh-log&rdquo; as separate rows.) With x = &#x03C1;/&#x03C1;<sub>crit</sub>,
           tanh(&#x03B3;&middot;ln(1+x)) = [(1+x)<sup>2&#x03B3;</sup> &minus; 1] / [(1+x)<sup>2&#x03B3;</sup> + 1]
           — an algebraic identity, verified numerically (the ln is not an independent ingredient, but it is load-bearing: it
-          gives the power-law tail 1&minus;C &asymp; 2x<sup>&minus;2&#x03B3;</sup> that makes &#x03B3;&nbsp;=&nbsp;&frac12; equal MOND&apos;s simple &mu;; tanh(&#x03B3;x) would have an exponential tail. Until 2026-11-07 this said the composition was not load-bearing). Slope behavior follows directly: dC/dx = &#x03B3;(1&minus;C&sup2;)/(1+x) is maximal at
+          gives the power-law tail 1&minus;C &asymp; 2x<sup>&minus;2&#x03B3;</sup> that makes &#x03B3;&nbsp;=&nbsp;&frac12; equal MOND&apos;s simple &mu;; tanh(&#x03B3;x) would have an exponential tail.). Slope behavior follows directly: dC/dx = &#x03B3;(1&minus;C&sup2;)/(1+x) is maximal at
           x = 0 (where it equals &#x03B3;) and decreases monotonically — the curve is concave in x everywhere on x &ge; 0, with no critical
           point and no inflection to serve as a &ldquo;transition.&rdquo; Asymptotics: C &asymp; &#x03B3;x for
           small x; C &rarr; 1 like 1 &minus; 2(1+x)<sup>&minus;2&#x03B3;</sup> for large x. This dissolves any
@@ -114,8 +118,7 @@ export default function CoherenceFunction() {
         </div>
 
         <div style={{ background: 'rgba(56,189,248,0.09)', border: '1px solid rgba(56,189,248,0.35)', borderRadius: '0.375rem', padding: '0.75rem 1rem', marginBottom: '1rem', fontSize: '0.88rem', color: 'var(--color-text-secondary)' }}>
-          <strong style={{ color: '#38bdf8' }}>The identity the Hill form above was one substitution short of
-         :</strong>{' '}
+          <strong style={{ color: '#38bdf8' }}>At &#x03B3; = &frac12; it is MOND&apos;s simple function:</strong>{' '}
           set &#x03B3;&nbsp;=&nbsp;1/2 in the identity above. Then 2&#x03B3;&nbsp;=&nbsp;1 and it collapses to
           C&nbsp;=&nbsp;[(1+x)&minus;1]/[(1+x)+1]&nbsp;=&nbsp;x/(x+2)&nbsp;=&nbsp;&#x03BC;<sub>simple</sub>(x/2)
           &mdash; MOND&apos;s simple interpolating function &#x03BC;<sub>simple</sub>(u) = u/(1+u), <strong>identically,
@@ -450,9 +453,10 @@ export default function CoherenceFunction() {
           Presence spans enormous ranges &mdash; in the astrophysical case, density alone covers about 38 orders
           of magnitude (interstellar gas at ~10<sup>&minus;24</sup> g/cm&sup3;
           to neutron stars at ~10<sup>14</sup> g/cm&sup3;). The logarithm was meant to let one curve cover that
-          range. It does not: C climbs from 10% to 90% within one to two powers of ten, so nearly everything else reads 0 or 1,
-          and each system needs its own &#x03C1;<sub>crit</sub>. The &ldquo;+1&rdquo; inside
-          the log prevents divergence at &#x03C1; = 0.
+          range. It does not. For &#x03B3; of about &frac12; or more, C climbs from 10% to 90% within one to two powers of ten, so nearly everything else reads 0 or 1,
+          and each system needs its own &#x03C1;<sub>crit</sub>. The density law&apos;s own best fit to galaxies goes the other way: &#x03B3; = 0.046 spreads the rise
+          over 13 powers of ten, where the curve is nearly a plain logarithm of density, and it still loses. The &ldquo;+1&rdquo; inside
+          the log makes C = 0 at &#x03C1; = 0; without it C would go to &minus;1.
         </p>
 
         <h2>What C = 0 and C = 1 Mean</h2>
@@ -466,7 +470,7 @@ export default function CoherenceFunction() {
               not because they are incoherent — they are maximally quantum-phase-coherent,
               but C measures density-collectivity, not quantum phase coherence.
               <strong> Warning</strong>: do not read C≈0 as "quantum" or "wave-like" —
-              C is classicality in the density/collective sense, the <em>opposite</em> of the quantum-coherence axis.
+              C scores crowding, which is a different axis from quantum coherence: neither the same thing nor its opposite.
             </p>
           </div>
           <div className="card">
@@ -509,7 +513,7 @@ export default function CoherenceFunction() {
             The <strong>compander class</strong> includes: μ-law audio compression (telephone networks), Hill function (oxygen binding to hemoglobin),
             Naka-Rushton equation (retinal response), the Langevin/Brillouin magnetization curve (a saturating, non-critical paramagnet). All map a wide dynamic range onto a
             bounded output using a sigmoidal curve. C(ρ) does the same: density in,
-            a number in [0, 1] out, with its whole rise inside one to two powers of ten.
+            a number in [0, 1] out, with most of its rise inside one to two powers of ten when &#x03B3; is about &frac12; or more.
           </p>
           <p style={{ margin: '0.5rem 0 0', color: 'var(--color-text-secondary)', fontSize: '0.85rem' }}>
             <strong>Key implication:</strong> Companders are purely evaluative (input → output). They cannot encode

@@ -176,7 +176,7 @@ export default function GammaCalculator() {
             </text>
           </svg>
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0.5rem 0 0' }}>
-            Try it: click &ldquo;Ideal gas&rdquo; (&#x03B3;=2, the steep violet S) then
+            Try it: click &ldquo;Ideal gas&rdquo; (&#x03B3;=2, the violet curve that rises earliest) then
             &ldquo;BCS superconductor&rdquo; (&#x03B3;&asymp;6&times;10<sup>&minus;4</sup>) and watch the curve
             collapse to nearly flat — the inversion in Caveat 2, drawn live: the <em>most</em> collective
             system gets the <em>flattest</em> curve. A superconductor is one of the most collective states known,
@@ -321,8 +321,8 @@ export default function GammaCalculator() {
             asymptotic return itself is not constrained by SPARC, which reaches only moderate accelerations (an
             exponential return fits equally well). q = 1 is the value hard-coded in
             MOND&apos;s &ldquo;simple&rdquo; &#x03BC;-function, so &#x03B3; = 0.49 is not a constant awaiting
-            derivation: it is the tanh family&apos;s encoding of MOND. The framework&apos;s asserted &#x03B3; = 2
-            means q = 4 — returning to Newton far too abruptly. That is the mechanism behind the &#x03B3; = 2 pin&apos;s SPARC verdict: {GAMMA2_VERDICT_SHORT}. See{' '}
+            derivation: it is the tanh family&apos;s encoding of MOND. What counts against the framework&apos;s asserted
+            &#x03B3; = 2 is the bend: at g<sub>bar</sub> = a&#x2080; it boosts gravity 1.31 times, against about 1.6 for the functions that fit. SPARC verdict: {GAMMA2_VERDICT_SHORT}. See{' '}
             <Link href="/galaxy-rotation" style={{ color: 'var(--color-accent-violet)' }}>Galaxy Rotation</Link>.
           </p>
         </div>

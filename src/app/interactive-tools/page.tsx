@@ -100,20 +100,18 @@ export default function InteractiveTools() {
     <>
       <Breadcrumbs currentPath="/interactive-tools" />
       <h1>Interactive Tools</h1>
+      <div style={{ marginTop: '0.75rem', padding: '1rem', borderRadius: '8px', background: 'rgba(56, 189, 248, 0.05)', border: '1px solid rgba(56, 189, 248, 0.15)', marginBottom: '1rem' }}>
+        <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', margin: 0 }}>
+          <strong>Where to start:</strong> Galaxy Plotter (step 3 of the Beginner Path), then Honest Assessment; the Coherence Explorer is there if you want to play with the curve. No tool here certifies the model as correct.
+          The tools below illustrate the framework&apos;s core equation and its known reparametrizations, including the parts that failed.
+        </p>
+      </div>
       {/* 2026-12-08: a ~300-word legend for four label slots cut to two sentences (technical-writer visitor). */}
       <p style={{ color: 'var(--color-text-secondary)', marginBottom: '1rem', maxWidth: '60ch' }}>
-        Each card shows the tool&apos;s topic, its level (Beginner / Intermediate / Advanced) and the status badge from the
+        Each card shows the tool&apos;s topic (top right), its level (Beginner / Intermediate / Advanced) and the status badge from the
         tool&apos;s own page; no tool here is certified correct. Most of these tools now show <em>how the idea failed</em>,
         which is what the amber &ldquo;Artifact Lesson&rdquo; state means (<Link href="/glossary#label-map" style={{ color: 'var(--color-accent-blue)' }}>all labels</Link>).
       </p>
-      <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap', marginBottom: '2rem', fontSize: '0.8rem' }}>
-        {Object.entries(statusStyle).map(([key, s]) => (
-          <span key={key} style={{ padding: '0.15rem 0.6rem', borderRadius: '9999px', background: s.bg, color: s.color }}>
-            {s.label}
-          </span>
-        ))}
-      </div>
-
       <div style={{ display: 'grid', gap: '1rem', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))' }}>
         {coreTools.map(tool => {
           const ep = statusStyle[tool.epistemic];
@@ -177,14 +175,7 @@ export default function InteractiveTools() {
         })}
       </div>
 
-      <div style={{ marginTop: '2rem', padding: '1rem', borderRadius: '8px', background: 'rgba(56, 189, 248, 0.05)', border: '1px solid rgba(56, 189, 248, 0.15)', marginBottom: '2rem' }}>
-        <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', margin: 0 }}>
-          <strong>Where to start:</strong> Galaxy Plotter (step 3 of the Beginner Path), then Honest Assessment; the Coherence Explorer is there if you want to play with the curve. No tool here certifies the model as correct.
-          The tools above illustrate the framework&apos;s core equation and its known reparametrizations, including the parts that failed.
-        </p>
-      </div>
-
-      <div style={{ borderTop: '2px solid rgba(239, 68, 68, 0.3)', paddingTop: '1.5rem', marginBottom: '1rem' }}>
+      <div style={{ borderTop: '2px solid rgba(239, 68, 68, 0.3)', paddingTop: '1.5rem', marginTop: '2rem', marginBottom: '1rem' }}>
         <h2 style={{ fontSize: '1rem', color: '#f87171', marginBottom: '0.25rem' }}>Consciousness — Read Before Using</h2>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '1rem' }}>
           The figure below illustrates a speculative hypothesis with no empirical calibration.

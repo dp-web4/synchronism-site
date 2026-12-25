@@ -1669,6 +1669,110 @@ export default function Changelog() {
                 &ldquo;0 discriminate&rdquo; claim.
               </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/test-catalog" style={{ color: 'var(--color-accent-blue)' }}>/test-catalog</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-25: the long version of &ldquo;What&rsquo;s Already Been Analyzed&rdquo;, moved unedited</summary>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '0.75rem' }}>
+            The &ldquo;Pre-registered &amp; Completed: 0&rdquo; tile below refers to the 24 registry experiments above — none have been
+            run as formal pre-registered tests. Separately, the framework has been checked against existing
+            datasets with these results:
+          </p>
+          <ul style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', margin: '0 0 0.5rem', paddingLeft: '1.25rem' }}>
+            <li><strong>RAR transition shape</strong> (2807 SPARC points, 2026-05-21): γ=2 compander at ΔBIC=+184 by point with Υ frozen, +46 with each law&apos;s own Υ (ΔBIC: difference in Bayesian Information Criterion; positive disfavours the first model): disfavoured at about 2σ; free-γ=0.49=MOND — <span style={{ color: '#ef4444' }}>FAILED (γ=2); collapses to MOND at fitted γ (curve-equivalence only — the field equation is postulated in the archive, not derived, and the version stated there is eliminated a priori — corrected 2026-08-09 from &ldquo;no action, no Lagrangian, no dynamics&rdquo;). Galaxy tests that selected Synchronism over MOND: 0 (2 discriminated, TEST-09 and TEST-10, and both selected MOND).</span>{' '}
+              </li>
+            <li><strong>Galaxy rotation</strong> (14,610 galaxies run: 175 SPARC + 14,435 ALFALFA-SDSS after the quality cut; 14,760 = 175 + 14,585 before it &mdash; the site quotes the sample actually run): qualitative curve match — <span style={{ color: '#f59e0b' }}>MOND reparametrization</span>, not novel</li>
+            <li><strong>TEST-03 TFR scatter</strong>: <span style={{ color: '#f59e0b' }}>NEVER RUN AS REGISTERED</span> — the R&sup2; = 0.14 figure previously reported here was a metric conflation (morphology statistic on N &asymp; 171, not the registered test on N = 14,585; corrected 2026-07-09). The environment claim was later executed 2026-07-14 (research repo): r&sup2; = 0.0001, ~900&times; under the kill bar (r&sup2; &lt; 0.09) and ~1,400&times; under the framework&apos;s &gt;20% claim (r = 0.012) — <span style={{ color: '#ef4444' }}>environment prediction REFUTED by execution</span>. <strong>But not as registered</strong> (declared 2026-07-27): that run used N = 141 SPARC galaxies vs Cosmicflows-4 ambient density, not the registered N = 14,585 ALFALFA-SDSS cluster/field/void classification — different dataset, different proxy, ~100&times; smaller sample. It is designated <strong>TEST-03s</strong> and the registered TEST-03 remains unrun and runnable. Read the census as <strong>3 registered kills + 1 substituted-protocol kill</strong>, not 4 identical ones</li>
+            <li><strong>DESI fσ₈ (TEST-04a)</strong>: <span style={{ color: '#f59e0b' }}>UNDERPOWERED AS REGISTERED; not counted as a refutation, not Failed &mdash; ~0.9σ on the registered fσ₈(z=0.51) against a 3σ bar; the 2.4σ disfavor is on σ₈, a GR-conditioned statistic; post-hoc either way</span> <span style={{ color: 'var(--color-text-muted)' }}>(prediction 0.418 sits ~1.5σ from the DESI DR1 LRG1 value 0.516 +0.057/−0.066; the registered fσ₈(z=0.51) &gt; 0.46 threshold is crossed on the point estimate but only by ~0.9σ, short of the &gt;3σ it was registered to deliver; that &gt;3σ presumed σ &asymp; 0.014, and DR1 delivers ~0.066, 4.7&times; larger; corrected 2026-07-14, restated in this three-number form 2026-09-15, numbers corrected 2026-10-10 when the 1.16 ± 0.13 ratio used since May turned out to be Table 9&apos;s QSO row; the widely-quoted 2.4σ disfavor is on σ₈, a GR-conditioned statistic that cannot falsify modified growth; DESI&apos;s own MG analysis gives μ₀ within 1σ of zero. Not counted in the refutation census. DR2 both-outcome pre-commitment registered 2026-07-17 — the program&apos;s first prospective registration; as adopted, its kill branch fires with under 1% probability if &Lambda;CDM is true, found 2026-09-21, and re-registering gates on the project lead)</span></li>
+            <li><strong>Chemistry boundary consistency</strong> (1,703 logged sessions, a counter rather than a census): 89% consistent — <span style={{ color: '#f59e0b' }}>calibration set, not blind test</span></li>
+            <li><strong>Superconductivity (η factor)</strong>: reproduces Abrikosov-Gor&apos;kov formula — <span style={{ color: '#f59e0b' }}>reparametrization</span></li>
+            <li><strong>Born rule</strong>: reproduces |α|² via coherence conservation — <span style={{ color: '#f59e0b' }}>reparametrization</span> (no deviation predicted)</li>
+          </ul>
+        </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/test-catalog" style={{ color: 'var(--color-accent-blue)' }}>/test-catalog</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-25: the &ldquo;Recommendation&rdquo; section, removed because everything it recommended has been run or closed (unedited)</summary>
+          <div className="card card-highlight" style={{ marginBottom: '1.5rem' }}>
+          <p style={{ color: 'var(--color-text-secondary)' }}>
+            <strong>Update (2026-07-08): the zero-cost Tier 1 recommendations have all been run or
+            closed.</strong> (Scoped to this box&apos;s three recommendations — it does not mean no further
+            $0 analysis exists; see the a&#x2080;(z) epoch fork on{' '}
+            <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</Link>,
+            added 2026-07-29. Its evolving-ceiling reading, f<sub>DM</sub> &le; 1 &minus; &Omega;<sub>m</sub>(z), has
+            since been executed on published z &ge; 1.5 disc kinematics (N = 21; Price+2021 and Genzel+2020) and
+            is refuted as a reading across &gamma;<sub>DE</sub> &isin; [0.43, 0.56]. The earlier closure by argument
+            (2026-08-08) rested on an evolving a&#x2080;(z) already disfavored on 2026-08-01. Branch (i), a ceiling set
+            by &Omega;<sub>m</sub>/&Omega;<sub>b</sub> and flat in epoch, still stands. The reading was never registered,
+            so the refutation count stays at 6.{' '}
+            <em style={{ color: 'var(--color-text-muted)' }}>(Updated 2026-09-14, explorer finding 2026-09-11.)</em>)
+            An earlier version of this box recommended starting with three
+            existing-data tests; all three have since been adjudicated. BAO (baryon acoustic oscillations) coherence modulation:{' '}
+            <em>Withdrawn 2026-05-04</em> (internal contradiction, never adjudicated). SPARC
+            environment analysis (TEST-01; TEST-01, TEST-03s and TEST-05 are one environment test under three IDs):
+            the old &ldquo;R&sup2; = 0.14 kill&rdquo; was a metric conflation; the SPARC
+            environment claim was executed 2026-07-14 with r&sup2; = 0.0001 — refuted. That run is TEST-03s, a
+            substitute; the ALFALFA-registered TEST-03 remains unrun.{' '}
+            <em style={{ color: 'var(--color-text-muted)' }}>(ID corrected 2026-09-14; this label previously
+            said TEST-03, the ALFALFA TFR-scatter card.)</em> Wide binaries (TEST-02): <em>Self-Eliminating-or-Tie; density branch identically null in the wide/close ratio and excluded by SPARC and LLR (lunar laser ranging); acceleration branch already failed via TEST-25; DR3 dispute unresolved</em> (Gaia DR4 was released on 2 December 2026, a catalogue with two unreviewed wide-binary analyses so far; <Link href="/wide-binaries#dr4-at-a-glance" style={{ color: 'var(--color-accent-blue)' }}>what it reports</Link>) —
+            on the density-keyed branch the boost cancels in the wide/close ratio the test measures, so it predicts no signal
+            at all; the branch is excluded independently by SPARC and by LLR (lunar laser ranging): as the Sun moves through
+            the Galaxy the density-keyed law makes G vary at Ġ/G &asymp; 10⁻⁸&ndash;10⁻⁵ yr⁻¹, against LLR&apos;s (7.1 &plusmn; 7.6)&times;10⁻¹⁴
+            (explorer, 2026-09-23). (The 0.05–0.4% signal belongs to a knee no other page uses.) On the acceleration branch the
+            prediction is MOND&apos;s, and at the SPARC γ that branch is already failed via TEST-25, through the same QUMOND +
+            Galactic external-field physics that would produce a wide-binary boost &mdash; so a Chae-type boost would rescue
+            nothing and add no second failure, while a Newtonian null would be a second failure shared with MOND. Either
+            outcome of the ongoing Chae-vs-Banik dispute is covered by Newton or MOND respectively, so no result selects this
+            framework.{' '}
+            <em style={{ color: 'var(--color-text-muted)' }}>(Revised 2026-10-06: this line used to say the density branch
+            was &ldquo;excluded at the published knee (Oort, LLR)&rdquo; and that the boost was &ldquo;excluded by the Oort
+            limit&rdquo;. The Oort exclusion was retired site-wide on 2026-09-09 &mdash; the Sun and globular clusters do not
+            close the density sector on a smoothed-density reading &mdash; and survived here; LLR stands.)</em> See{' '}
+            <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>{' '}
+            and <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1: Existing Data</Link>.
+          </p>
+        </div>
+        </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/test-catalog" style={{ color: 'var(--color-accent-blue)' }}>/test-catalog</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-25: the long statement of TEST-26, moved unedited</summary>
+          The framework&apos;s dark-energy sector cannot produce the w&nbsp;=&nbsp;&minus;1 crossing DESI DR2
+          prefers, at model-class level (every covariant completion misses the quadrant &mdash; hardened
+          2026-08-11). <strong>Exact for the substituted sector (2026-09-11):</strong> with
+          &rho;<sub>DE</sub> = &rho;<sub>m</sub>(1&minus;C)/C, C = tanh(&gamma; ln u), u = 1 + &rho;<sub>m</sub>/&rho;<sub>crit</sub>,
+          continuity gives 1 + w = F(u)/(u<sup>2&gamma;</sup> &minus; 1) with F(1) = 0 and
+          F&prime;(u) = &minus;2&gamma;(2&gamma;&minus;1)(u&minus;1)u<sup>2&gamma;&minus;2</sup>, so{' '}
+          <strong>sign(1 + w) = sign(1 &minus; 2&gamma;) at every redshift</strong>: no member crosses w = &minus;1, and
+          &gamma; = &frac12; is exactly &Lambda;. At the DESI-fit &gamma; = 0.487, w&#x2080; = &minus;0.992 and
+          w<sub>a</sub> = +0.015, taking w<sub>a</sub> = &minus;dw/da at a = 1. (<Link href="/dark-energy" style={{ color: 'var(--color-accent-violet)' }}>Dark Energy &amp; DESI</Link>{' '}
+          quotes (&minus;0.993, +0.023), a least-squares CPL fit w = w&#x2080; + w<sub>a</sub>(1&minus;a) over
+          a &isin; [0.4, 1]. Both numbers come from the same w(a); only the projection differs.) The family moves along (1+w&#x2080;) &prop; +w<sub>a</sub>, across rather than
+          along DESI&apos;s preferred direction, which is why its &Delta;&chi;&sup2; sits near zero. The &Omega;<sub>m</sub>{' '}
+          floor never binds on the past light cone (C &ge; &Omega;<sub>m</sub> for every z &ge; 0), so flooring opens no
+          escape. Derived by a simulated-visitor researcher persona; verified against the continuity equation numerically
+          (<code>maintainer/scripts/floor_is_cosmic_C_and_w_sign.py</code>, 0 sign violations over 11 &gamma; &times; 51 z).
+          Kill fires if DR3 excludes &Lambda; in the thawing or crossing direction (w&#x2080; &gt; &minus;1 with w<sub>a</sub> &lt; 0, whether or not w = &minus;1 is crossed); if the data sit at &Lambda;CDM it is a tie. <strong>TEST-26
+          can select the mean-density (Cardassian) reading, which the framework&apos;s local-density postulate forbids</strong>{' '}
+          (but not as a win: if the data move into the freezing quadrant the family allows, the 2002 constant-w Cardassian fits the
+          framework&apos;s curve to &Delta;&chi;&sup2;&nbsp;&le;&nbsp;0.42 at DR3 precision, and resolving the shape would need
+          &gamma;&nbsp;&asymp;&nbsp;0.30, excluded by DR2, explorer 2026-10-08; on the local fluid reading P(k) pins &#x03B3; = &frac12; to about 5&times;10<sup>&minus;6</sup>, i.e. |2&#x03B3; &minus; 1| &#x2272; 10<sup>&minus;5</sup>). So no branch of TEST-26 singles out the framework or moves the confirmed-novel count off zero. <strong>It cannot select
+          the framework as postulated.</strong> It is listed outside the 24-test discrimination count. (This line said
+          &ldquo;cannot select the framework&rdquo;, unqualified, until 2026-09-22, after{' '}
+          <Link href="/dark-energy" style={{ color: 'var(--color-accent-violet)' }}>Dark Energy</Link> was corrected on 2026-09-14.) Adoption gates on the project lead. <strong>Booking if the kill fires (proposed):</strong> a DR3 result that excludes &Lambda; in the
+          thawing or crossing direction kills &Lambda;CDM equally, because &Lambda;CDM is the &gamma; = &frac12; member of this
+          family and can do neither. It would therefore be booked as an <em>inherited root (inherited from
+          &Lambda;CDM)</em>, not as a framework-specific seventh refutation. This is the same rule that books
+          TEST-25 (Cassini/SPARC) as &ldquo;inherited from MOND&rdquo;. The booking is stated before DR3 so that it cannot
+          be chosen after the result. The booking also gates on the project lead (ledger governance).
+          Full statement:{' '}
+          <Link href="/top-5-tests" style={{ color: 'var(--color-accent-violet)' }}>Top Decisive Tests</Link>{' '}
+          &middot; derivation:{' '}
+          <Link href="/dark-energy" style={{ color: 'var(--color-accent-violet)' }}>Dark Energy &amp; DESI</Link>.
+        </details>
+          </div>
         </section>
         <section id="from-interactive-tools" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/interactive-tools" style={{ color: 'inherit' }}>Interactive Tools</Link></h2>
@@ -2118,6 +2222,13 @@ export default function Changelog() {
           </ul>
         </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/wide-binaries#dr4-at-a-glance" style={{ color: 'var(--color-accent-blue)' }}>/wide-binaries#dr4-at-a-glance</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-25 revision note: the two DR4 analyses do not say the same thing</summary>
+          The summary said both analyses &ldquo;find gravity close to Newton and exclude MOND&rsquo;s common forms&rdquo;, and the page header still counted one analysis. Kupferberg 2026 reports 1.103 (+0.030/&minus;0.036), 2.3&sigma; and 3.0&sigma; from Newton in its two samples, with MOND&rsquo;s &ldquo;standard&rdquo; function about 2&sigma; away.
+        </details>
+          </div>
         </section>
         <section id="from-glossary" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/glossary" style={{ color: 'inherit' }}>Glossary</Link></h2>
@@ -2302,6 +2413,15 @@ export default function Changelog() {
             <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
           <summary style={{ cursor: 'pointer' }}>2026-12-22 revision note: two stale figures</summary>
           The box on the g<sub>bar</sub>-keyed reading gave an excess of 0.8&ndash;1.8 dex and said it could never reach 0.1437 dex RMS. The excess at the fitted a&#x2080;&prime; is 0.47&ndash;1.48 dex, and the RMS statement was a comparison that had not been run. The Cassini lines said only &delta; = 6 passes; on the calibrated footing &delta; = 3 passes at 1.3&sigma;.
+        </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/coherence-function" style={{ color: 'var(--color-accent-blue)' }}>/coherence-function</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-25 revision note: dated remarks moved off the page</summary>
+          <p style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', margin: '0.4rem 0 0' }}>Badged by its strongest executed results (2026-11-16). Until then this page carried &ldquo;Speculative &mdash; phenomenological ansatz&rdquo;, which by the site&apos;s own definition means no quantitative test; the form has been run and lost. The tanh itself is still chosen, not derived (see below).</p>
+          <p>The algebra box said it was &ldquo;moved here 2026-07-18&rdquo; from the walkthrough, and that until 2026-11-07 the page called the tanh-of-log composition not load-bearing.</p>
+          <p>Corrected 2026-12-25: the page said C rises within one to two powers of ten at every &#x03B3; (at &#x03B3; = 0.046 it takes 13), that the +1 &ldquo;prevents divergence&rdquo; (it keeps C from going to &minus;1), and that C is &ldquo;the opposite of the quantum-coherence axis&rdquo; (it is a different axis).</p>
         </details>
           </div>
         </section>

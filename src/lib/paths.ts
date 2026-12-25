@@ -41,7 +41,7 @@ export const learningPaths: LearningPath[] = [
     steps: [
       { title: 'Why Synchronism?', href: '/why-synchronism', time: '~8 min; the technical fold is optional', short: '~2 min to the stop line; ~8 min with the technical fold (the figure on the home page button)' },
       { title: 'First Encounter', href: '/first-encounter', time: '~6 min', short: '~6 min' },
-      { title: 'Galaxy Curve Plotter', href: '/galaxy-plotter', time: '~6 min: read the green "three things" box at the top, then pick a galaxy', short: '~4 min: read the green "three things" box at the top, then pick a galaxy' },
+      { title: 'Galaxy Curve Plotter', href: '/galaxy-plotter', time: '~6 min: read the green box at the top, then pick a galaxy', short: '~4 min: read the green box at the top, then pick a galaxy' },
       { title: 'What Synchronism Is Not', href: '/what-synchronism-is-not', time: '~9 min', short: '~1 min: the box at the top is enough' },
       { title: 'Honest Assessment', href: '/honest-assessment', anchor: 'if-you-read-nothing-else', time: '~4 min: the "If you read nothing else" box (the stop on this path); full page about 12,000 words, optional', short: '~2 min: the "If you read nothing else" box (the stop on this path); the full page, about 12,000 words, is optional' },
     ],

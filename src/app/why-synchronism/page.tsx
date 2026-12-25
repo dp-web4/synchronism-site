@@ -175,7 +175,7 @@ export default function WhySynchronism() {
         </p>
         </details>
         <p>
-          The log-density argument is chosen too, not derived (the +1 keeps C finite at zero density; see{' '}
+          The log-density argument is chosen too, not derived (the +1 makes C zero at zero density; see{' '}
           <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</Link>). Then it was tested against data.
           Some fits to existing data held up, mostly because they reproduce known formulas; others failed. No new prediction has been confirmed.
         </p>

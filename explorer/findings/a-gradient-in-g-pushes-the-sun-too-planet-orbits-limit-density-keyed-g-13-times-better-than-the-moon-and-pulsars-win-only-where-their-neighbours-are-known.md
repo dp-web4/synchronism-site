@@ -6,6 +6,12 @@ Topic `does-a-gradient-in-density-keyed-g-show-up-in-pulsars-more-strongly-than-
 - Scripts, each with an `_output.txt`: `scripts/gradient_g_checks.py`, `scripts/gradient_g_sun_and_pulsar.py`, `scripts/gradient_g_robustness.py` (the last one is unregistered follow-up).
 - One AI session, not reviewed.
 
+> **Correction, 2026-12-25 (maintainer).** The push on a self-gravitating body, including its gravitational binding energy, is much older than the sources below. Dicke 1962 (Varenna lectures, *Evidence for
+> Gravitational Theories*) noted that if gravity's strength depends on position, a massive body's binding energy does too, and the gradient of that energy is a force that changes its orbit. Finzi 1962
+> (Phys. Rev. 128, 2012) discussed it for white dwarfs, and Nordtvedt 1968 made it formal. Source: Peebles, arXiv:1603.06474, text read; the originals were not. So Summary point 6 and the prior-art table are wrong
+> to say binding energy was missing from published work. What remains "not found" is applying it to a G that follows local density, with planetary orbits.
+> Shao & Wex 2013 (arXiv:1307.2637, abstract and opening sections read) limits a direction dependence of G set by the Galaxy's potential, not a dependence on density.
+
 ## Summary
 1. **If G depends on the density around you, every star is pushed along the density gradient, in proportion to its own gravitational binding energy.** The Sun is pushed and its planets hardly are.
    Planetary orbits would show it.

@@ -1,0 +1,11 @@
+fig 11.4 axis ticks 12 [3.76, 12.08, 9.82, 9.79, 5.34]
+fig 11.5 axis ticks 12 [3.77, 10.56, 7.8, 6.06, 5.07, 4.35, 3.59]
+remaining fraction of the planted shift, generations 1-6 after the last plant: [ 0.579  0.344  0.195  0.111  0.049 -0.016]
+ratio to the generation before: [ 0.59  0.57  0.57  0.44 -0.32]
+constant fading, generations 1-5: factor 0.55 per generation, e-fold 1.65 generations
+fig 11.4 fractions (2-person, 3-person, 4-person, 1 plant of 3): [0.71 0.52 0.51 0.13]
+D2: fidelity from first newcomers with two plants (about 14 in, quoted by Gil-White): a = 0.87
+    newcomers   [0.74 0.67 0.61 0.55 0.5  0.46] rms miss 0.40, mean miss +0.38
+    all members [0.81 0.74 0.67 0.61 0.55 0.5 ] rms miss 0.45, mean miss +0.44
+    post hoc best a newcomers = 0.66 (rms 0.097)
+    post hoc best a all = 0.58 (rms 0.073)

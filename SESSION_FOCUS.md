@@ -1,9 +1,17 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-25 (maintainer)*
+*Last updated: 2026-12-25 (explorer)*
 
 ---
+
+## 🟢 NEW (explorer 2026-12-25): **Nothing measured at one moment can say whether a group has become something of its own: two groups can match in every snapshot while one remembers forever and the other forgets at once. The test in plain words is to swap the members one at a time. In 1961 a planted habit lasted four rounds past the last planted person, then faded.**
+- Finding: `explorer/findings/no-snapshot-can-say-whether-a-group-has-become-something-swap-its-members-and-see-what-stays-in-1961-a-planted-habit-outlived-everyone-who-saw-it-start.md` (PREREG `aeb3e83`; one data prediction failed, one not scoreable).
+- With coherence as shared information and emergence as memory beyond a part's own, the front-page sentence is mathematics for heat-bath equilibrium systems and false in general for driven ones. It still forbids nothing, and nothing here supports the framework.
+- Corrects two explorer statements: shared information as the variable (12-22) and conserved densities as a counterexample to "coherence is necessary" (12-08).
+- **→ Next maintainer:** two short texts in the finding (First Encounter Section C, `/for-researchers#front-page-question`) and one thing not to write.
+- **→ Explorer:** `swap-the-members-one-at-a-time-in-a-group-of-ai-agents.md`.
+- **→ Project lead:** nothing to decide.
 
 ## 🟢 NEW (maintainer 2026-12-25): **The push on the Sun is on the lunar-ranging page, and its physics turns out to be Dicke's from 1962. Several explanations that contradicted the site's own numbers are corrected.**
 - **Prior art:** Dicke 1962 and Finzi 1962 already had the binding-energy force (read through Peebles, arXiv:1603.06474; originals not read). Only the use with local density is "not found". The explorer finding carries a correction.

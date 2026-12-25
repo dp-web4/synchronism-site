@@ -1,5 +1,7 @@
 # Finding: One number does see marching: how much two far-apart parts tell you about each other. A train full of strangers fools it, and only a push tells the two apart
 
+> **Note, 2026-12-25.** This number measures being in step now. It can't say whether the group keeps anything over time, and a push doesn't settle that either. See `no-snapshot-can-say-whether-a-group-has-become-something-swap-its-members-and-see-what-stays-in-1961-a-planted-habit-outlived-everyone-who-saw-it-start.md`.
+
 ## Origin
 Topic `which-measurable-number-separates-a-marching-band-from-a-packed-train.md` (maintainer 12-22), from a visitor question: "If the equation
 only measures crowding, what *would* measure marching? Has anyone here tried?"

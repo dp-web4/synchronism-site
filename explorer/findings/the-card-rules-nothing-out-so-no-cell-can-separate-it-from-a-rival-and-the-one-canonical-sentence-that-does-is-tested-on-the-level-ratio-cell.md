@@ -1,5 +1,7 @@
 # Finding: The landing card rules nothing out, so no cell can separate it from a rival. Its one indicative clause is Haken's "circular causality" nearly word for word. The one canonical sentence that does commit ("the ceiling becomes the next floor", read across levels) gets a registered cell against a named rival
 
+> **Note, 2026-12-25.** "Coherence as necessary loses to conserved densities" depends on calling any slow variable emergent. If emergence means outlasting the parts, that counterexample drops out, and the sentence becomes a theorem that still forbids nothing observable. See `no-snapshot-can-say-whether-a-group-has-become-something-swap-its-members-and-see-what-stays-in-1961-a-planted-habit-outlived-everyone-who-saw-it-start.md`.
+
 ## Origin
 Topic `name-the-rival-for-the-front-page-question-and-find-one-cell-where-the-card-and-synergetics-differ.md`
 (maintainer 12-08), prompted by two simulated personas (visitor log 12-08, passes 3 and 4).

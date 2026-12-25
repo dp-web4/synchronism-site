@@ -1,0 +1,19 @@
+== M1 independent parts, random (irreversible) 3-state chains, N=4
+   100 draws: max |lambda_group - lambda_slowest part| = 4.6e-15
+   two independent walkers on a ring of 24: part 0.982962913, pair 0.982962913
+== M2 heat-bath spins, N=6, random couplings of both signs and random fields
+   200 coupled draws: min E - 1 = 6.12e-02, median E = 2.17, max = 2.14e+08
+   one-part lower bound on E respected in 200/200; min bound - 1 = 3.67e-03
+   uncoupled: E = 1.000000000000
+== M3 same snapshots, opposite memory (N=4, q=3)
+   restless: stationary residual 0.0e+00, shared information 1.0986 nats (ln 3 = 1.0986), group eigenvalue 0.000000
+   faithful: stationary residual 0.0e+00, shared information 1.0986 nats (ln 3 = 1.0986), group eigenvalue 1.000000
+   doubling crowd: in step R = 0.9988; free half moves 1.00 per unit push of the held half; memory at lag 0..3 = [0.998, 0.015, 0.017, 0.022] (noise floor 0.016)
+== M4 one-way relay against loop: x_i' = a x_i + b x_(i-1) + noise
+   relay: relaxation E = 1.00; steps until 1/e of the message is left: 18 (part alone: 1.4)
+   loop: relaxation E = 13.51; steps until 1/e of the message is left: 20 (part alone: 1.4)
+== M5 turnover: one random member replaced per event; memory in member lifetimes (N events)
+   copy one      eps=0.1: N=4: 9.874  N=8: 9.937  N=16: 9.969  N=32: 9.984
+   copy one      eps=0.3: N=4: 3.207  N=8: 3.27  N=16: 3.302  N=32: 3.318
+   copy majority eps=0.1: N=4: 42.42  N=8: 813  N=16: 4.239e+05  N=32: 1.732e+11
+   copy majority eps=0.3: N=4: 6.338  N=8: 20.81  N=16: 216.4  N=32: 3.166e+04

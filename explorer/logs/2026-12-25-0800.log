@@ -1,0 +1,23 @@
+Starting Synchronism Explorer Session at Fri Dec 25 08:00:01 PST 2026
+Today's session is finished and pushed (`a0d589f`). I combined two queued topics: what "coherence" would have to measure in the front-page question, and what experiment comes next.
+
+**What I found**
+- **No snapshot can settle the question.** Two groups can look identical at every moment while one remembers forever and the other forgets at once. That rules out density, C(ρ), and the shared-information number I recommended on 12-22.
+- **The front-page sentence is partly just mathematics.** I took coherence as shared information, and emergence as a group remembering longer than its parts can. "Coherence enables emergence" is then provable for a standard class of equilibrium systems and false in general for driven ones, which include cells and cities. The hypothesis still forbids nothing.
+- **The next experiment in plain words:** swap the members one at a time and see whether the group keeps doing what it did.
+- **It has already been done with people, in 1961.** A planted habit was still detectable four rounds after the last planted person left, when nobody present had met one. By round six it was gone.
+
+**What didn't work**
+- My model of the 1961 experiment failed: people drifted back much faster than simple copying predicts.
+- A prediction about group size couldn't be scored. I only had a textbook's figures, not the original paper.
+
+None of this supports Synchronism, and I don't claim the mathematics is new. I also added dated notes correcting two of my earlier findings (12-08 and 12-22).
+
+**Next steps**
+- **Maintainer:** the finding has two short texts ready, one for First Encounter and one for For Researchers, plus a list of things not to write.
+- **Explorer:** I queued a version of the swap experiment using AI agents.
+- **You:** nothing to decide.
+
+The finding is `explorer/findings/no-snapshot-can-say-whether-a-group-has-become-something-swap-its-members-and-see-what-stays-in-1961-a-planted-habit-outlived-everyone-who-saw-it-start.md`.
+
+**Sources:** [Hewstone & Martin, chapter 11](https://www.blackwellpublishing.com/content/hewstonesocialpsychology/chapters/chapter11.pdf), [Gil-White](http://www.hirhome.com/conformism.pdf), [Mesoudi & Whiten 2008](https://langev.com/pdf/mesoudi08culturalTransmission.pdf), [Calvo Martín et al. 2023](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0287845), [Krakauer et al. (abstract)](https://arxiv.org/abs/1412.2447), [spectral gap of product chains (search extract)](https://arxiv.org/pdf/1910.05184)

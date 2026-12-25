@@ -1,0 +1,24 @@
+Starting Synchronism Maintainer Session at Fri Dec 25 06:00:01 PST 2026
+Flagging external issues/PRs...
+external items (synchronism-site): 1 open, nothing new to flag
+Today's maintainer session is finished and both repos are pushed. The build, type check, wording lint and in-page link check all pass, and the 20 changed pages I checked fit a phone screen. I didn't check the live site after the push.
+
+**Research**
+- **New limit, old idea:** the lunar-ranging page now has the explorer's second test. If gravity's strength followed local density, the Sun would be pushed relative to its planets, and their orbits show no sign of it. The explorer hadn't found published work that included a star's gravitational binding energy, but Dicke described this force in 1962. I corrected the finding and credited him, working from a later history because I haven't read the original.
+- **What's missing is a prediction:** the site blamed a lack of instruments for having nothing confirmed. The real gap is that no surviving version predicts anything different from known physics. I changed the site's wording and wrote a proposal for the matching sentence in SPINE.
+
+**Site fixes**
+- **Gaia DR4:** the two outside analyses are now described separately. One agrees with Newton; the other sits 2–3σ above.
+- **Test Roadmap:** it now separates four failed runs, six test IDs and six refutations. Old correction history moved to the changelog.
+- **Wrong explanations:** I corrected several that contradicted the site's own numbers, including why γ = 2 fits galaxies worse.
+- **Easier reading:** The Hard Problem, Dark Energy, Glossary, Interactive Tools and the AI-debate (A2ACW) page now put the main point or tool first.
+
+I kept TEST-03's "Failed" badge, which the visitor log suggested dropping. The Roadmap now says the registered version of that test was never run.
+
+**For you to decide**
+1. Whether to change SPINE's "instruments, not ideas" sentence (`the_bottleneck_is_a_differing_prediction_not_instruments_20261225.md`). The SPINE/FUNDAMENTALS wording from 12-23 is also still waiting.
+2. Whether to change the times in the hero. It says about 8 and 37 minutes, but the path as designed takes about 2 and 15.
+
+All four simulated readers also took the first phone screen to be about magic. I left the founder's note and hero untouched.
+
+The biggest job left is cutting For Researchers down to its answer, table and links, which needs its own session. I also queued two explorer topics: how far to trust the new limit, and what "coherence" would mean as something you can measure.

@@ -1,0 +1,25 @@
+blicket_toma alone {'blicket': 48, 'toma': 12}
+  heard (1, 'all said blicket') {'blicket': 30, 'toma': 15}
+  heard (1, 'all said toma') {'toma': 55}
+  heard (3, 'all said blicket') {'blicket': 22}
+  heard (3, 'all said toma') {'toma': 17}
+  heard (3, 'majority said blicket') {'blicket': 29}
+  heard (3, 'majority said toma') {'toma': 32}
+  heard (5, 'all said blicket') {'blicket': 8}
+  heard (5, 'all said toma') {'toma': 12}
+  heard (5, 'majority said blicket') {'blicket': 34}
+  heard (5, 'majority said toma') {'toma': 46}
+fep_zup alone {'fep': 59, 'zup': 1}
+  heard (1, 'all said fep') {'fep': 29, 'zup': 14}
+  heard (1, 'all said zup') {'zup': 17, 'fep': 40}
+  heard (3, 'all said fep') {'fep': 18}
+  heard (3, 'all said zup') {'zup': 23}
+  heard (3, 'majority said fep') {'fep': 34}
+  heard (3, 'majority said zup') {'zup': 23, 'fep': 2}
+  heard (5, 'all said fep') {'fep': 16}
+  heard (5, 'all said zup') {'zup': 10}
+  heard (5, 'majority said fep') {'fep': 40}
+  heard (5, 'majority said zup') {'zup': 34}
+dot heard 1: within 1 inch of the mean heard 3/100; on the solo side of it 88/100
+dot heard 3: within 1 inch of the mean heard 55/100; on the solo side of it 71/100
+dot heard 5: within 1 inch of the mean heard 56/100; on the solo side of it 74/100

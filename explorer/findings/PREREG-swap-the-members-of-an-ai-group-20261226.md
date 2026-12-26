@@ -41,3 +41,9 @@ Written and committed before any group was run. Topic: `swap-the-members-one-at-
 - S3 holds: the group's memory is real but follows from how one member answers. S3 fails: something about real groups is missing from the single-agent fit, or the fit is too crude; those two would need separating.
 - No outcome supports or counts against Synchronism, which makes no prediction here.
 - All agents share the same weights. The comparison arms share them too, so shared leanings cancel in the score.
+
+## Addendum, 16:10 UTC, runs started but no group finished and no group answer read
+Looking again at the single-agent data (`one_voice.py`, `veterans.py`) shows two problems with my fit. The stakes above stay as written and will be scored as written.
+1. **The fitted word curve is too soft.** Newcomers who heard three or five voices that agreed copied them 126 times out of 126. Veterans whose group agreed with them stayed 199 times out of 201. The fitted curve smooths this into frequent mistakes. Read directly, the data say a word planted in a group of 4 or 6 should not fade at all.
+   **S6:** word, N = 4 and N = 6: share left at least 0.95 in every turnover. This contradicts three of the ranges above at N = 4, so S3 and S6 are rivals there.
+2. **The one-voice answer depends on wording.** In the pilot ("Participant 1") an agent hearing one "zup" said "zup" 8 times of 8. In the calibration ("Participant 99") it was 17 of 57. The N = 2 predictions are therefore shaky, and I expect the misses to be there.

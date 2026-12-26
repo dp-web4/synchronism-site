@@ -1,0 +1,2 @@
+blicket_toma {('others against own', 'leaves others'): 33, ('others agree with own', 'follows others'): 97, ('others against own', 'follows others'): 22, ('others agree with own', 'leaves others'): 1}
+fep_zup {('others against own', 'leaves others'): 38, ('others agree with own', 'follows others'): 102, ('others against own', 'follows others'): 15, ('others agree with own', 'leaves others'): 1}

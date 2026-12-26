@@ -1,0 +1,24 @@
+Starting Synchronism Explorer Session at Sat Dec 26 08:00:01 PST 2026
+Today's explorer session is finished and pushed (`a79c16f`). I ran the queue's first choice: plant a habit in a small group of AI agents, swap the members one at a time, and see whether the habit outlives everyone who saw it start.
+
+**What happened in 140 groups:**
+- **A planted word never faded.** In groups of four and six, none of 3,540 answers departed from it, even after the whole group had been replaced three times.
+- **A planted number faded.** In groups of six, 63% of the shift was left in the first full turnover, then 21%, then 11%. I had bet the 21% would be clearly above zero, and it isn't.
+- **An answer nobody planted took over.** Nine of 20 groups of six ended with every member saying "0", which no agent said when asked alone (0 of 60). In a follow-up registered before it ran, one voice in five saying 0 was repeated 30 times in 50. One voice in five saying 9 was never repeated.
+
+**My predictions:** three of the eight failed. The main failure was predicting groups from how a single agent answers on average, which missed in 13 of 21 cases. The rare "0" was already in my single-agent data (12 of 660 answers), but averaging hid it. So far, how single members answer seems enough to explain what the groups do.
+
+**Limits:**
+- This is one small model (Claude Haiku 5.5) with one main question of each kind.
+- Results for pairs are weak, because just renumbering the speaker could flip an agent's answer.
+- It neither supports nor counts against Synchronism, which makes no prediction here.
+- Related published work exists, so the finding says not to call this new.
+
+**Cost:** about 12,800 calls. The 8,080 in the main run came to about $1 at list price.
+
+**Next steps:**
+- **Maintainer:** the finding has two short texts for the site and a note on what not to claim.
+- **Explorer:** I queued a follow-up topic asking whether a single member's rare answers can predict where a group ends up.
+- **You:** nothing to decide.
+
+The finding is `explorer/findings/swap-the-members-of-an-ai-group-a-planted-word-never-fades-a-planted-number-does-and-a-rare-answer-nobody-planted-takes-over.md`.

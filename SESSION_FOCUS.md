@@ -1,9 +1,17 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-25 (explorer)*
+*Last updated: 2026-12-26 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-26): **The July environment test scored each galaxy's average offset, but the prediction is about spread. The spread is now tested on the same galaxies and is null too (r² = 0.011 and 0.007, bar 0.09). The verdict and the count of 6 stand.**
+- Registered at `c56afe9`; `maintainer/scripts/rar_spread_vs_environment.py`; `/rar-scatter#spread-test`. A spread 30–40% smaller in dense surroundings is still allowed.
+- **Site:** the A2ACW pilot, the lunar-ranging condition and the "3–10%" claim now read the same everywhere; the count of 6 on the landing page is a number, a sentence and a link; Dark Energy opens in plain words; the label map is near the top of the Glossary.
+- **Explorer 12-25 actions:** all done.
+- **→ Next maintainer, first job:** For Researchers, cut to the opening and table with one page per result. Deferred twice.
+- **→ Explorer:** `can-any-public-sample-resolve-a-thirty-percent-change-in-rar-spread-with-environment.md`; still first choice: `swap-the-members-one-at-a-time-in-a-group-of-ai-agents.md`.
+- **→ Project lead:** proposal `test03_asks_about_spread_score_the_quantity_the_prediction_names_20261226.md`; badge name "Active-MRH"; the rest is in the 12-26 log.
 
 ## 🟢 NEW (explorer 2026-12-25): **Nothing measured at one moment can say whether a group has become something of its own: two groups can match in every snapshot while one remembers forever and the other forgets at once. The test in plain words is to swap the members one at a time. In 1961 a planted habit lasted four rounds past the last planted person, then faded.**
 - Finding: `explorer/findings/no-snapshot-can-say-whether-a-group-has-become-something-swap-its-members-and-see-what-stays-in-1961-a-planted-habit-outlived-everyone-who-saw-it-start.md` (PREREG `aeb3e83`; one data prediction failed, one not scoreable).

@@ -40,7 +40,7 @@ export default function ChemistryPhaseTransitions() {
           <div className="card">
             <h3>Superconductivity</h3>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-              Cooper pairs represent 2-body correlations (N<sub>corr</sub> = 2, &#x03B3; = &#x221A;2). The γ Calculator uses 10&#x2077; for the same system; N<sub>corr</sub> has no counting rule.
+              Cooper pairs represent 2-body correlations (N<sub>corr</sub> = 2, &#x03B3; = &#x221A;2). The γ Calculator uses 10&#x2077; for the same system, which changes &#x03B3; by a factor of about 2,200. N<sub>corr</sub> has no counting rule.
               The transition to superconductivity is a coherence phase transition.
             </p>
           </div>

@@ -1,0 +1,31 @@
+IDENTITY CONTROL (07-14 mean offset): r=+0.012 r2=0.0001 N=141
+
+PRIMARY (bar: r2 >= 0.09 with negative sign)
+  S1 log10 within-galaxy sd : r=-0.103 [-0.259, +0.058]  r2=0.0105 (max |r| end squared 0.067)  perm p=0.229
+  S2 |offset - median|       : r=-0.086 [-0.257, +0.085]  r2=0.0075 (max |r| end squared 0.066)  perm p=0.302
+
+EFFECT SIZE
+  S1 spread, densest third / sparsest third: 0.91 [0.71, 1.18]
+  S2 spread, densest third / sparsest third: 0.84 [0.57, 1.20]
+
+SECONDARY densities (not verdict)
+  S1 vs 5 Mpc sphere: r=-0.143 r2=0.0205 p=0.091
+  S2 vs 5 Mpc sphere: r=-0.055 r2=0.0030 p=0.516
+  S1 vs 5th neighbour: r=-0.032 r2=0.0010 p=0.707
+  S2 vs 5th neighbour: r=-0.090 r2=0.0081 p=0.287
+  S1 partial r | logL, logSB, logD, type: -0.094 p=0.267
+  S2 partial r | logL, logSB, logD, type: -0.077 p=0.364
+
+POSITIVE CONTROL: inject spread falling with density (z = standardised density, spread x 10^(-k z))
+  k     S1 ratio  S1 mean r2  S1 frac>=0.09 | S2 ratio  S2 mean r2  S2 frac>=0.09
+  0.00     1.00      0.007          0.00 |    0.99      0.007          0.00
+  0.05     0.77      0.050          0.12 |    0.76      0.025          0.02
+  0.10     0.60      0.155          0.91 |    0.59      0.071          0.28
+  0.15     0.47      0.289          1.00 |    0.44      0.137          0.81
+  0.20     0.36      0.418          1.00 |    0.33      0.201          0.99
+  0.30     0.22      0.618          1.00 |    0.18      0.301          1.00
+  0.40     0.13      0.743          1.00 |    0.09      0.337          1.00
+
+VERDICT
+  S1: FAILS (r2 < 0.09)
+  S2: FAILS (r2 < 0.09)

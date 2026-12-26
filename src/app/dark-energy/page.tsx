@@ -13,24 +13,29 @@ export default function DarkEnergy() {
       <Breadcrumbs currentPath="/dark-energy" />
       <PathNav currentPath="/dark-energy" />
       <h1>Dark Energy &amp; DESI</h1>
-      <ValidationBadge status="reparametrization" label="ΛCDM where it fits (direct DESI DR2 fit 2026-08-12: γ = 0.487, Δχ² = −0.3, mean-density reading only; read at local density as a fluid, P(k) pins γ = ½ to 5e-6, |2γ−1| < 1e-5); covariant completions fail the fit — proposed TEST-26 is a consistency check at DESI DR3, not a discriminator" />
-      <div id="gamma-half-nesting" style={{ fontSize: '0.88rem', color: 'var(--color-text-secondary)', borderLeft: '3px solid #f59e0b', paddingLeft: '0.75rem', margin: '0.75rem 0 1rem', scrollMarginTop: '5rem' }}>
-        <strong>&#x03B3; &asymp; &frac12; twice is not a cross-sector agreement.</strong> At &#x03B3; = &frac12; the function satisfies
-        1/C &minus; 1 = 2/x exactly. Keyed on acceleration (the galaxy fit&apos;s variable) that is MOND&apos;s simple interpolating function;
-        keyed on the mean matter density (the cosmology&apos;s) it adds a constant to the Friedmann equation, which is &Lambda;. So the galaxy
-        fit (&#x03B3; = 0.489) and the DESI fit (&#x03B3; = 0.487 on the mean-density background; read at local density, P(k) pins |2&gamma;&minus;1|&nbsp;&#x2272;&nbsp;10&#x207B;&#x2075;) are each dataset choosing its own standard model, in different variables,
-        at the one point where this family contains both. The match has no power to fail and is not evidence for the framework.
-        Details: <Link href="/galaxy-rotation#gamma-half-nesting" style={{ color: 'var(--color-accent-blue)' }}>the galaxy side</Link>.
-      </div>
+      <ValidationBadge status="reparametrization" label="Its best fit is the standard picture, ΛCDM" />
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
+        <p>
+          <strong>Dark energy</strong> is the name for whatever is making the universe&apos;s expansion speed up. This project&apos;s equation added
+          nothing new there: its best fit to the data is the standard picture, a dark energy that never changes.
+        </p>
         <p>
           <strong>The question:</strong> the DESI survey (2024&ndash;25) reported hints that dark energy
           may be <em>weakening</em> over cosmic time &mdash; the dominant live anomaly in cosmology. Does
           the coherence framework say anything about it?
         </p>
         <p>
-          <strong>The answer, in one sentence:</strong> the framework has a dark-energy sector &mdash;
+          <strong>The answer, in one sentence:</strong> no, because the equation contains the standard picture (&Lambda;CDM) as a special case, so it cannot
+          beat it, and its only other branch, dark energy that settles toward a constant, was published in 2002 (Freese &amp; Lewis&apos;s Cardassian model).
+        </p>
+        <details>
+          <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)' }}>The answer in full, for physicists</summary>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.92rem' }}>
+            <strong>What the badge covers:</strong> ΛCDM where it fits (direct DESI DR2 fit 2026-08-12: γ = 0.487, Δχ² = −0.3, mean-density reading only; read at local density as a fluid, P(k) pins γ = ½ to 5e-6, |2γ−1| &lt; 1e-5); covariant completions fail the fit — proposed TEST-26 is a consistency check at DESI DR3, not a discriminator.
+          </p>
+          <p>
+          In detail: the framework has a dark-energy sector &mdash;
           derived in December 2025, arithmetically corrected in August 2026 &mdash; and{' '}
           <strong>every consistent version of it misses the specific behaviour DESI prefers</strong>,
           but the family contains &Lambda;CDM at &gamma;&nbsp;=&nbsp;&frac12;, so it can only be killed by data that kill
@@ -47,6 +52,15 @@ export default function DarkEnergy() {
           family. This page shows the construction, what it predicts, how
           the covariant check sharpened the verdict, and exactly what evidence would change it.
         </p>
+        </details>
+        <div id="gamma-half-nesting" style={{ fontSize: '0.88rem', color: 'var(--color-text-secondary)', borderLeft: '3px solid #f59e0b', paddingLeft: '0.75rem', margin: '0.75rem 0 1rem', scrollMarginTop: '5rem' }}>
+          <strong>&#x03B3; &asymp; &frac12; twice is not a cross-sector agreement.</strong> At &#x03B3; = &frac12; the function satisfies
+          1/C &minus; 1 = 2/x exactly. Keyed on acceleration (the galaxy fit&apos;s variable) that is MOND&apos;s simple interpolating function;
+          keyed on the mean matter density (the cosmology&apos;s) it adds a constant to the Friedmann equation, which is &Lambda;. So the galaxy
+          fit (&#x03B3; = 0.489) and the DESI fit (&#x03B3; = 0.487 on the mean-density background; read at local density, P(k) pins |2&gamma;&minus;1|&nbsp;&#x2272;&nbsp;10&#x207B;&#x2075;) are each dataset choosing its own standard model, in different variables,
+          at the one point where this family contains both. The match has no power to fail and is not evidence for the framework.
+          Details: <Link href="/galaxy-rotation#gamma-half-nesting" style={{ color: 'var(--color-accent-blue)' }}>the galaxy side</Link>.
+        </div>
       </section>
 
       <section className="section content-width">

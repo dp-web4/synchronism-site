@@ -24,6 +24,16 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    # Added 2026-12-26 (visitor log 2026-12-26).
+    (r"never been calibrated on genuinely new|Detector discrimination unmeasured|positive control and (?:full )?post-cutoff arm not run|positive control has not been run|<strong>Still not run:</strong> a positive control", "2026-12-26", "a small in-house post-cutoff pilot ran 2026-12-20; only the full multi-vendor arm has not", True),
+    (r"steeper coherence gradient|shallower coherence gradient", "2026-12-26", "dC/drho is largest at rho = 0 and d ln C/d ln rho falls with density: the archive's sign does not follow from C(rho)", True),
+    (r"3(?:&ndash;|\u2013)10% (?:errors|agreement)", "2026-12-26", "a0 is 13% low, Sigma0 is the same number, R0's factor is fitted", True),
+    (r"All 13 empirical eliminations|every elimination came from outside data", "2026-12-26", "11 of 13; two could not be coded", True),
+    (r"<strong>GNoME</strong>", "2026-12-26", "Cheetham & Seshadri 2024 found scant evidence of novel, credible, useful compounds", True),
+    (r"is a bet, not a test", "2026-12-26", "ledger class name is construction check", True),
+    (r"the same vocabulary, not a metaphor|Same word, same structure\.", "2026-12-26", "contradicted by the box above it", True),
+    (r"excluded again by lunar laser ranging|SPARC and by lunar laser ranging, so the joint test|already fails lunar ranging; the acc", "2026-12-26", "the lunar exclusion needs a smoothing kernel put in by hand; 0 of 74 with a Yukawa kernel", True),
+    (r"indistinguishable physics near", "2026-12-26", "indistinguishable on SPARC only; the Solar System separates them through the tail", True),
     # Added 2026-12-25 (visitor log 2026-12-25).
     (r"exclude MOND.{1,6}s common forms|find gravity close to Newton|lands close to Newton", "2026-12-25", "Kupferberg 2026 is 2-3 sigma above Newton and leaves MOND's standard function about 2 sigma away", True),
     (r"far too abruptly", "2026-12-25", "SPARC does not test the return; gamma = 2 loses on the bend (1.31 vs about 1.6 at g_bar = a0)", True),

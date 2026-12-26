@@ -9,7 +9,7 @@ const applications = [
     where: 'Web4',
     link: 'https://github.com/dp-web4/web4',
     linkLabel: 'github.com/dp-web4/web4',
-    what: 'Fractal context-scoping: relevance and trust bounded by context, implemented as RDF graphs. Same word, same structure.',
+    what: 'Fractal context-scoping: relevance and trust bounded by context, implemented as RDF graphs. The code borrows the concept.',
   },
   {
     concept: 'Coherence / phase-change machinery',
@@ -46,7 +46,7 @@ export default function WhereItsUseful() {
     <>
       <Breadcrumbs currentPath="/where-its-useful" />
       <h1>Where It&apos;s Already Useful</h1>
-      <ValidationBadge status="active-mrh" label="Applied design ontology — load-bearing in running code" />
+      <ValidationBadge status="active-mrh" label="Applied design ontology — in use in running code" />
       <div className="card" style={{ margin: '1rem 0 1.5rem', borderLeft: '3px solid var(--color-accent-blue)' }}>
         <p style={{ margin: '0 0 0.5rem' }}>
           <strong>What does any of this do, in plain words?</strong> One example: in this lab, AI agents do the work, and every command an agent tries passes a rule check first.
@@ -71,7 +71,7 @@ export default function WhereItsUseful() {
             zero confirmed novel predictions (see{' '}
             <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>).
             As an <em>applied design ontology</em> for coherence, emergence, systems behavior, and governance,
-            it is already <strong>load-bearing</strong> &mdash; written into live, public, AGPL code you can clone
+            it is <strong>in use</strong> &mdash; written into live, public, AGPL code you can clone
             and run today. Both claims are true. This page is the second one.
           </p>
         </div>
@@ -83,8 +83,8 @@ export default function WhereItsUseful() {
             to this section. MRH is, per its own foundation document, an extension of the Markov blanket: a weighted, typed,
             hierarchical relevance graph. It is a productive synthesis and is genuinely used, but it is not a novel primitive,
             and it works <em>whether or not</em> the physics is true (it fits the Free Energy Principle just as well). So the
-            code below shows that the vocabulary is usable for design. It is not evidence for the physics, and &ldquo;same word,
-            same structure&rdquo; below does not mean that the decoherence-interpretation
+            code below shows that the vocabulary is usable for design. It is not evidence for the physics, and the shared word
+            does not mean that the decoherence-interpretation
             MRH of the physics pages and the RDF context-scope have been shown to be one thing. No test distinguishing those
             two readings has been proposed.
           </p>
@@ -93,7 +93,7 @@ export default function WhereItsUseful() {
         <h2>What it&apos;s already good for</h2>
         <p>
           The proof here isn&apos;t a paper; it&apos;s running code. Each row below is a Synchronism concept
-          used in public code &mdash; the same vocabulary, not a metaphor.
+          borrowed by public code.
         </p>
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem', marginBottom: '1.75rem' }}>

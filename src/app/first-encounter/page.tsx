@@ -35,13 +35,15 @@ Density, measured inside that bubble of neighbours, is the equation’s one inpu
   },
   {
     title: 'The Coherence Function',
-    content: `Put that density into the equation and out comes a number between 0 and 1: a crowding score. Near 0 means sparse, near 1 means packed.
+    content: `Put that density into the equation and out comes a number between 0 and 1: a crowding score.
 
 It was meant to measure parts acting together, but it only sees crowding, not marching.
 
 So it gets ice backwards. Ice is less crowded than water, which is why it floats, and the equation scores it as less coherent than water. What makes ice is how the molecules are arranged, not how tightly they are packed.
 
-What would see marching? Watch whether far-apart parts move together. Then push one and see if the others follow.`,
+What would see marching? Watch whether far-apart parts move together. Then push one and see if the others follow.
+
+There is a second test: swap the members one at a time. When nobody from the start is left, is the group still doing it? In 1961, psychologists planted a false habit in small groups this way. It outlived everyone who had seen it start, then faded within six rounds.`,
     equation: `C(ρ) = tanh(γ · ln(ρ/ρ_crit + 1))
 
 ρ_crit is the reference density where the switch is partway on. γ (gamma) is a dial for how gradual the switch is; there is an optional note on it at the bottom of this page.
@@ -55,7 +57,7 @@ What ln does: it squashes huge ranges, so 10×, 100× and 1000× the reference d
     title: 'Scale Up: Galaxies',
     content: `Galaxies have a puzzle. Stars far from the centre orbit too fast: the matter we can see does not pull hard enough to hold them. Most astronomers add unseen dark matter. MOND, an idea from 1983, makes gravity slightly stronger where it is very weak.
 
-Synchronism tried a third answer: where matter is thin, gravity gets a boost, and the equation says how big. You can see how that did on real galaxies in the Galaxy Curve Plotter, the next step on this path.`,
+Synchronism tried a third answer: where matter is thin, gravity gets a boost, and the equation says how big.`,
     numbers: `Stars are treated as individual, uncorrelated particles (N_corr = 1, so γ = 2). The archive writes the switch-over density as ρ_crit = 0.028 × V_flat^0.5 (V_flat is the steady top speed of stars far from a galaxy's centre; 0.028 is a calibrated constant: it comes out of a rough estimate whose length scale was fitted, so it is not derived from first principles).`,
     // Visitor 2026-09-27: the dimensional-analysis detail was pitched above the rest of the page;
     // it now sits behind a "For the curious" fold rendered below the section text.
@@ -68,9 +70,9 @@ Synchronism tried a third answer: where matter is thin, gravity gets a boost, an
   },
   {
     title: 'Where It Fails',
-    content: `We also tried the idea on chemistry. Predicted melting points were off by 53% on average, and a superconductor's working temperature came out 6.5 times too high.
+    content: `We also used it to predict when things melt. On average it was off by about half.
 
-In galaxies, where it was tested hardest, the density version loses too. You can see that yourself in the next step.
+In galaxies, where it was tested hardest, the density version loses too. You can see that yourself in the next step, the Galaxy Curve Plotter.
 
 The question is still open: is there a rule that says what ice, cells and cities must all do, one that could turn out to be false?`,
     highlight: 'Honest about limits',

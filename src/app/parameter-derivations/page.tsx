@@ -19,8 +19,7 @@ export default function ParameterDerivations() {
           mathematical sense (the URL keeps its old name, &ldquo;derivations&rdquo;). γ = 2/√N<sub>corr</sub> is a <strong>motivated ansatz</strong> (the
           factor 2 is not rigorously derived; CLT is invoked for correlated DOF where CLT doesn&apos;t apply).
           ρ<sub>crit</sub> = 0.028·V<sub>flat</sub><sup>0.5</sup> (the archive&apos;s form) is <strong>calibrated</strong>: it comes from a Jeans-style estimate whose length scale was fitted, and V<sub>flat</sub> is the input. The form ρ<sub>crit</sub> = 0.029·V<sub>flat</sub>² that some pages reason from puts that coefficient on a different power of V, a units slip (item 3).
-          The scaling constants are dimensional analyses with 3–10% errors that may reflect implicit calibration
-          rather than predictive accuracy. The functional form tanh is <strong>motivated</strong> by analogy with the sigmoid/compander family (μ-law, Hill, logistic), not uniquely derived. A-from-Jeans, the last first-principles candidate, is audited-negative: the derivation that produces 0.029 uses a different scaling law (ρ<sub>crit</sub> ∝ V<sup>0.5</sup>) than the one it was quoted for (∝ V²), and the knee&apos;s velocity dependence, measured on SPARC, is ρ<sub>crit</sub> ∝ V<sup>−0.16 ± 0.19</sup>, 3.5σ from the archive&apos;s V<sup>0.5</sup>. (The often-quoted &ldquo;600× off&rdquo; is a ratio of coefficients in different units; item 3 explains why it is not the number to lead with.) Zero parameters have independent first-principles derivations.
+          The scaling constants are dimensional analyses, not predictions: a&#x2080; comes out about 13% low, &#x03A3;&#x2080; is the same number rewritten, and R&#x2080;&apos;s factor is fitted. The functional form tanh is <strong>motivated</strong> by analogy with the sigmoid/compander family (μ-law, Hill, logistic), not uniquely derived. A-from-Jeans, the last first-principles candidate, is audited-negative: the derivation that produces 0.029 uses a different scaling law (ρ<sub>crit</sub> ∝ V<sup>0.5</sup>) than the one it was quoted for (∝ V²), and the knee&apos;s velocity dependence, measured on SPARC, is ρ<sub>crit</sub> ∝ V<sup>−0.16 ± 0.19</sup>, 3.5σ from the archive&apos;s V<sup>0.5</sup>. (The often-quoted &ldquo;600× off&rdquo; is a ratio of coefficients in different units; item 3 explains why it is not the number to lead with.) Zero parameters have independent first-principles derivations.
           Read this page before concluding the equation is derived.
         </p>
       </div>
@@ -28,8 +27,7 @@ export default function ParameterDerivations() {
         The coherence function has two kinds of parameters: the <strong>functional form</strong> (tanh,
         &#x03B3; = 2/&#x221A;N<sub>corr</sub>) which is motivated by the sigmoid/compander family (μ-law, Hill, logistic), and
         the <strong>scaling constants</strong> (A, a&#x2080;, &#x03A3;&#x2080;, R&#x2080;) which are
-        calibrated to observational anchors with 3&ndash;10% errors.
-        Whether those errors reflect approximation limits or implicit calibration is an open question.
+        calibrated to observational anchors, not predicted from them.
       </p>
 
       <section className="section content-width">
@@ -110,7 +108,7 @@ export default function ParameterDerivations() {
             <p style={{ color: 'var(--color-text-secondary)' }}>
               tanh is a <strong>phenomenological choice</strong> from the sigmoid/compander family
               (μ-law, Hill, logistic, erf). Other sigmoids share the same qualitative properties
-              and would produce indistinguishable physics near γ ≈ 1. The fractal coherence bridge
+              and would be indistinguishable on SPARC; the Solar System does tell them apart, through the tail (Cassini passes only sharper functions than this family has). The fractal coherence bridge
               failure (0/7 boundaries on 36 tests) is consistent with tanh being a generic sigmoid
               here, not a uniquely derived form. <strong>Not Landau:</strong> a saturating compander
               with argument ≥ 0 has no critical point, no diverging correlation length, and no
@@ -806,8 +804,8 @@ export default function ParameterDerivations() {
         <p>
           The chain uses fundamental constants (c, G, H&#x2080;) plus one structural ratio
           (&#x03B2;<sub>J</sub> &#x2248; 1 from the Jeans criterion) and one observable (V<sub>flat</sub>).
-          The scaling constants (a&#x2080;, &#x03A3;&#x2080;, R&#x2080;) show 3&ndash;10%
-          agreement with observations &mdash; as dimensional restatements of known observational laws.
+          The scaling constants (a&#x2080;, &#x03A3;&#x2080;, R&#x2080;) are dimensional restatements of known observational laws: a&#x2080; lands about 13% low,
+          &#x03A3;&#x2080; follows from it, and R&#x2080; needs a fitted factor.
         </p>
         <p style={{ color: 'var(--color-accent-warm)', fontSize: '0.9rem' }}>
           <strong>Honest bottom line:</strong> zero parameters in this chain have independent first-principles derivations.
@@ -816,9 +814,7 @@ export default function ParameterDerivations() {
           fitted-then-named (item 7). &#x03B3; = 2/&#x221A;N<sub>corr</sub> is a sign-inverted ansatz (item 1).
           a&#x2080; and &#x03A3;&#x2080; reproduce known observational relations (Milgrom 1983; Freeman 1970)
           via dimensional bookkeeping &mdash; Reparametrization, not derivation &mdash; and are one number, not
-          two (&#x03A3;&#x2080; = a&#x2080;/(2&#x03C0;G) exactly). The 3&ndash;10% agreements could reflect
-          approximation limits or implicit calibration through V<sub>flat</sub>; distinguishing these would
-          require the independent derivations that do not exist. B<sub>max</sub> = 1/&#x03A9;<sub>m</sub>{' '}
+          two (&#x03A3;&#x2080; = a&#x2080;/(2&#x03C0;G) exactly). How near they land says nothing about a derivation, because none exists. B<sub>max</sub> = 1/&#x03A9;<sub>m</sub>{' '}
           (item 8) is the parameter the galaxy fits are most sensitive to, and its asserted value is excluded. With one free
           global knee, &#x03B3; and the knee are separately measurable on the galaxy discs (correlation +0.89, item 1). <strong>One citable negative falls out of this (explorer 2026-09-03), and it
           transfers to the whole density-keyed &#x03B5;(&#x03C1;) class:</strong> <em>for a density-keyed algebraic

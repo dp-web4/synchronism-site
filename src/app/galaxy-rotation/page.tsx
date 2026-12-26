@@ -19,16 +19,6 @@ export default function GalaxyRotation() {
       <ValidationBadge status="reparametrization" label="the acceleration-keyed fit is MOND's μ at every γ" />{' '}
       <a href="#gamma2-verdict-table" style={{ color: 'var(--color-accent-blue)', fontSize: '0.8rem' }}>(the numbers)</a>
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
-        <p>
-          Galaxy rotation curves are the most important empirical test for any theory of gravity at
-          galactic scales. Stars and gas in the outer regions of disk galaxies orbit faster than
-          Newtonian gravity predicts from visible mass alone. The Radial Acceleration Relation (RAR)
-          captures this: observed acceleration correlates tightly with the acceleration predicted from
-          baryonic mass, but systematically exceeds it below a critical scale.
-          (Plain version: the outer stars of a galaxy orbit faster than the visible mass can explain, and either unseen
-          matter or a change to gravity has to make up the difference.)
-        </p>
-
         <div style={{ background: 'rgba(56,189,248,0.08)', border: '1px solid rgba(56,189,248,0.3)', borderRadius: '0.375rem', padding: '0.75rem 1rem', marginBottom: '1rem', fontSize: '0.95rem', color: 'var(--color-text-secondary)' }}>
           <strong style={{ color: 'var(--color-accent-blue)' }}>Does Synchronism replace dark matter? No, not on current evidence.</strong>{' '}
           The idea was that gravity&apos;s strength depends on how densely matter is packed, which would make the extra
@@ -40,6 +30,16 @@ export default function GalaxyRotation() {
           (Modified Newtonian Dynamics, Milgrom&apos;s 1983 alternative to dark matter). So it carries MOND&apos;s successes and MOND&apos;s problems, including the Solar System test below, and it
           never does better. Everything after this box is the technical detail behind those three sentences, starting with what the numbers in the badges above compare.
         </div>
+
+        <p>
+          Galaxy rotation curves are the most important empirical test for any theory of gravity at
+          galactic scales. Stars and gas in the outer regions of disk galaxies orbit faster than
+          Newtonian gravity predicts from visible mass alone. The Radial Acceleration Relation (RAR)
+          captures this: observed acceleration correlates tightly with the acceleration predicted from
+          baryonic mass, but systematically exceeds it below a critical scale.
+          (Plain version: the outer stars of a galaxy orbit faster than the visible mass can explain, and either unseen
+          matter or a change to gravity has to make up the difference.)
+        </p>
 
         <h2 id="for-physicists" style={{ fontSize: '1.05rem', marginTop: '1.25rem' }}>For physicists: what the badges compare</h2>
         <p id="dbic2843-spec" style={{ fontSize: '0.82rem', color: 'var(--color-text-muted)', margin: '0.5rem 0 0.75rem', maxWidth: '75ch', scrollMarginTop: '5rem' }}>{DBIC2843_SPEC}</p>

@@ -103,7 +103,7 @@ export default function Glossary() {
         </ul>
         <p style={{ margin: '0.5rem 0 0', color: '#10b981' }}>
           That is all a newcomer needs. If a badge or label puzzles you, see{' '}
-          <a href="#label-map" style={{ color: 'var(--color-accent-blue)' }}>how to read labels</a> (after the A&ndash;Z list).
+          <a href="#label-map" style={{ color: 'var(--color-accent-blue)' }}>how to read labels</a>, just below.
         </p>
       </div>
       )}
@@ -128,6 +128,8 @@ export default function Glossary() {
           ))}
         </nav>
       )}
+
+      {(!needle || /^(badges?|labels?|status(es)?)$/.test(needle)) && <LabelMap />}
 
       {terms.length === 0 && (
         <p style={{ color: 'var(--color-text-muted)' }}>
@@ -195,9 +197,6 @@ export default function Glossary() {
           </div>
         </section>
       ))}
-
-      <hr style={{ margin: '2rem 0 1.5rem', border: 0, borderTop: '1px solid rgba(148,163,184,0.25)' }} />
-      <LabelMap />
 
       <RelatedConcepts currentPath="/glossary" />
     </>

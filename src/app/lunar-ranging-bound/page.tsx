@@ -33,7 +33,8 @@ export default function LunarRangingBound() {
         <ol style={P}>
           <li>Write the law as G<sub>eff</sub> = G&middot;f(&rho;<sub>s</sub>), with &rho;<sub>s</sub> the matter density smoothed over a length &#x2113;.</li>
           <li>The Sun moves at about 20 km/s through its neighbourhood, so &rho;<sub>s</sub> changes. The rate is measured, star by star, from the Gaia
-            DR3 census: 2.3&times;10<sup>&minus;5</sup> per year at &#x2113; = 1 pc.</li>
+            DR3 census: 2.3&times;10<sup>&minus;5</sup> per year at &#x2113; = 1 pc. No formal error has been worked out; it is set mostly by &alpha; Centauri and Barnard&apos;s Star and depends on the
+            kernel (1.0&times;10<sup>&minus;5</sup> for a squared propagator; <a href="#field-kernel" style={{ color: 'var(--color-accent-blue)' }}>why it matters</a>).</li>
           <li>So &#x0120;/G = (d ln f/d ln &rho;) &times; (d ln &rho;<sub>s</sub>/dt). Lunar ranging gives
             &#x0120;/G = (&minus;5.0 &plusmn; 9.6)&times;10<sup>&minus;15</sup> per year (Biskupek, M&uuml;ller &amp; Torre 2021), a 2&sigma; limit of
             2.4&times;10<sup>&minus;14</sup>.</li>
@@ -48,7 +49,7 @@ export default function LunarRangingBound() {
               <th style={{ ...TD, textAlign: 'left' }}>Sharp-edged kernel</th>
             </tr></thead>
             <tbody>
-              <tr><td style={TD}>1 pc</td><td style={TD}>1&times;10<sup>&minus;9</sup></td><td style={TD} rowSpan={2}>4&times;10<sup>&minus;8</sup> to 1&times;10<sup>&minus;6</sup></td></tr>
+              <tr><td style={TD}>1 pc</td><td style={TD}>1&times;10<sup>&minus;9</sup></td><td style={TD} rowSpan={2}>4&times;10<sup>&minus;8</sup> to 1&times;10<sup>&minus;6</sup> (at 1 and 3 pc)</td></tr>
               <tr><td style={TD}>3 pc</td><td style={TD}>1.6&times;10<sup>&minus;8</sup></td></tr>
               <tr><td style={TD}>10 pc</td><td style={TD}>3 to 7&times;10<sup>&minus;7</sup></td><td style={TD}>1&times;10<sup>&minus;5</sup> to 4&times;10<sup>&minus;4</sup></td></tr>
             </tbody>

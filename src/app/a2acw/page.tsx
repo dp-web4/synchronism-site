@@ -19,7 +19,7 @@ export default function A2ACW() {
         <div style={{ background: 'rgba(56,189,248,0.07)', border: '1px solid rgba(56,189,248,0.35)', borderRadius: '0.375rem', padding: '0.7rem 1rem', margin: '0 0 1.25rem', fontSize: '0.92rem', color: 'var(--color-text-secondary)' }}>
           <strong style={{ color: 'var(--color-accent-blue)' }}>What this program&apos;s record says about AI self-play (the citable part of this page):</strong>{' '}
           <strong>A flag from our critic is weak evidence: it raises the odds that a claim is already known by about 1.5&times;.</strong>{' '}
-          We gave it 82 claims published after its training cutoff. It called 34 of 41 known results already known, and also 22 of 41 fresh ones: a ratio of 1.5, with a
+          We gave it 82 claims published after its training cutoff: 41 fresh results, and 41 new proofs whose own authors say the result was already known. It called 34 of 41 known results already known, and also 22 of 41 fresh ones: a ratio of 1.5, with a
           95% range of 1.1 to 2.1. So &ldquo;this is just X&rdquo; from our critic counts only once someone shows that X contains the claim. The pilot was small and in-house, with Claude in every role,
           so it says nothing about other models.
           <details style={{ margin: '0.5rem 0' }}>
@@ -179,10 +179,10 @@ export default function A2ACW() {
           </h3>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', margin: 0 }}>
             This null does <strong>not</strong> say AI systems cannot produce verified novelty — they
-            have. <strong>FunSearch</strong> (new combinatorial constructions), <strong>AlphaEvolve</strong>-class
-            systems, and <strong>GNoME</strong> (new stable materials) all produced results no human had
+            have. <strong>FunSearch</strong> (new combinatorial constructions) and <strong>AlphaEvolve</strong>-class
+            systems produced results no human had
             published. The structural difference: each has a <strong>non-corpus oracle</strong> in the
-            loop — a formal verifier, an executable evaluator, or a physics simulation that scores
+            loop — a formal verifier or an executable evaluator that scores
             candidates against reality rather than against the training distribution. A2ACW&apos;s
             Challenger is another sample from the <em>same corpus</em>: it can check internal
             consistency, but novelty-vs-rederivation is precisely the question the corpus cannot
@@ -203,24 +203,25 @@ export default function A2ACW() {
             documents <em>did</em> change two verdicts, so &ldquo;reading never changes a verdict&rdquo; is false here. Both were verdicts about
             <strong> the record</strong>: one consciousness prediction had been tested on the wrong variable, and one &ldquo;wrong sign&rdquo; was
             attached to the wrong row. None was about <strong>the world</strong>. The one reading-based world-facing refutation in the
-            sample (EFE = 0 &ldquo;refuted by Chae&rdquo;) was later withdrawn by execution. All 13 empirical eliminations in the ledger&apos;s
-            refuted bucket came from an external measurement (5 executed, 6 read from published measurements, 2 unclear). <em>(Qualified 2026-10-19:</em> &ldquo;read from published
+            sample (EFE = 0 &ldquo;refuted by Chae&rdquo;) was later withdrawn by execution. Of the 13 empirical eliminations in the ledger&apos;s
+            refuted bucket, 11 came from an external measurement (5 executed, 6 read from published measurements); two could not be coded. <em>(Qualified 2026-10-19:</em> &ldquo;read from published
             measurements&rdquo; mixes two channels. The radiative-gravity refutation, coded as argument, cites a Hulse&ndash;Taylor ratio of
             1.0013 &plusmn; 0.0021 with no locator. The paper says 0.9983 &plusmn; 0.0016 (abstract read 2026-10-19). So that measurement
             was most likely recalled, not retrieved: the verdict came out right and the number wrong. The γ&nbsp;=&nbsp;2/√N<sub>corr</sub>{' '}
             sign inversion, a world-facing kill from textbook condensed-matter reasoning, predates the 92 units. If recall counts as an
             external oracle, the thesis is close to definitional; if it does not, these two cases test it. A recall code has been proposed.)
             So
-            the narrowed thesis is: an oracle-free loop can correct the record and the logic, but in this program it never
-            produced an elimination about the world. Before the pilot, this paragraph read: &ldquo;it has <em>not</em> been checked:
+            the narrowed thesis is: an oracle-free loop can correct the record and the logic, but none of the
+            11 coded eliminations about the world came from one. Before the pilot, this paragraph read: &ldquo;it has <em>not</em> been checked:
             nobody has coded each correction by what caught it (executed data vs reading). If a reading-only correction ever changed
             a physics verdict with no data behind it, the thesis would need narrowing.&rdquo; One candidate is already on the record: TEST-04a (DESI growth) moved
             from &ldquo;refuted&rdquo; to &ldquo;underpowered&rdquo; after a 2026-07-14 citation check, by reading what the
             registered criterion said and what DESI&apos;s own papers reported, with no new execution. Whether reading a
             published measurement counts as an external oracle is exactly the boundary the coding would have to draw; the pilot
-            counted it as external (the &ldquo;6 read from published measurements&rdquo;). <strong>Still not run:</strong> a positive control,
-            i.e. a planted, genuinely novel result from after the scorer&apos;s training cutoff. Without it, nothing distinguishes
-            &ldquo;the audit is good at catching reparametrizations&rdquo; from &ldquo;the audit calls everything a reparametrization&rdquo;.
+            counted it as external (the &ldquo;6 read from published measurements&rdquo;). <strong>The positive control</strong> (planted, genuinely new results from
+            after the scorer&apos;s training cutoff) was run once, as a small in-house pilot on 2026-12-20; the full arm, with more than one vendor&apos;s model, was not.
+            In the pilot the critic flagged 34 of 41 known results and 22 of 41 fresh ones, so it only partly separates &ldquo;the audit is good at catching
+            reparametrizations&rdquo; from &ldquo;the audit calls everything a reparametrization&rdquo;.
           </p>
         </div>
 
@@ -287,7 +288,7 @@ export default function A2ACW() {
 
         <h2>Self-Audit Results</h2>
         <div style={{ marginBottom: '0.5rem' }}>
-          <ValidationBadge status="untested" label="Detector discrimination unmeasured" />
+          <ValidationBadge status="untested" label="Detector discrimination: weak in one small in-house pilot; full multi-vendor arm not run" />
         </div>
         <div style={{ background: 'rgba(56, 189, 248, 0.07)', border: '1px solid rgba(56, 189, 248, 0.3)', borderRadius: '0.5rem', padding: '1rem 1.25rem', marginBottom: '1rem', fontSize: '0.9rem', color: 'var(--color-text-secondary)' }}>
           <strong style={{ color: '#38bdf8' }}>Current state.</strong> The full statement, with its bounds, is kept in one place:{' '}

@@ -61,7 +61,7 @@ export default function Dr4Glance() {
             <tr style={{ verticalAlign: 'top' }}>
               <td style={{ padding: '0.3rem 0.5rem 0.3rem 0' }}>Eckert 2026</td>
               <td style={{ padding: '0.3rem 0.5rem' }}>0.99 &plusmn; 0.055</td>
-              <td style={{ padding: '0.3rem 0 0.3rem 0.5rem' }}>Not blind: corrected after the data were opened (0.93 &plusmn; 0.045 before)</td>
+              <td style={{ padding: '0.3rem 0 0.3rem 0.5rem' }}>Only its abstract page was read here, not the paper. Not blind: corrected after the data were opened (0.93 &plusmn; 0.045 before)</td>
             </tr>
           </tbody>
         </table>

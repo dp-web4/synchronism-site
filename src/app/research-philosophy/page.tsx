@@ -286,7 +286,7 @@ export default function ResearchPhilosophy() {
           3,308 A2ACW sessions have been run across the research archive. Of these, approximately
           47 produced internal-consistency survivors &mdash; a 1.4% session yield. <strong>Across all
           audited claims, 0 of 9 survived</strong> (the 6 demoted claims (only 2 confirmed to have carried a &ldquo;Validated&rdquo; badge) plus the top 3 of the ~47,
-          swept 2026-07-03; auditor uncalibrated: positive control and full post-cutoff arm not run). <strong>The nine were not a random draw:</strong> the six are the claims that had been promoted and later demoted, and the three are the ones ranked highest; so 0 of 9 describes the archive&apos;s most visible claims, not the method&apos;s yield on a typical session; each resolved as a reparametrization of known physics, an internal-consistency finding, or a null
+          swept 2026-07-03; auditor uncalibrated: one small in-house post-cutoff pilot, 2026-12-20; full multi-vendor arm not run). <strong>The nine were not a random draw:</strong> the six are the claims that had been promoted and later demoted, and the three are the ones ranked highest; so 0 of 9 describes the archive&apos;s most visible claims, not the method&apos;s yield on a typical session; each resolved as a reparametrization of known physics, an internal-consistency finding, or a null
           result. The rest are ~47 candidates not yet individually audited &mdash; an open count, not an outcome (see{' '}
           <a href="/open-tensions#research-outputs" style={{ color: 'var(--color-accent-blue)' }}>honest assessment</a>{' '}
           for the audited-vs-pending breakdown). <strong>Who audited:</strong> LLM agents, not an external human domain

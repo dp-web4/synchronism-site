@@ -66,7 +66,6 @@ export default function HonestAssessment() {
             currently counted, 0 predictions confirmed.
           </li>
           <li><strong>Where it fits galaxies, it is MOND in different notation.</strong> The framework&apos;s own setting does worse.</li>
-          <li><strong>Its two genuinely different <em>galaxy</em> claims both failed.</strong> (1) A ceiling on how much extra gravity a galaxy can get: the faintest galaxies need roughly twice that ceiling, even after allowing for measurement error. (2) A switch that turns on with local density instead of acceleration: the data reject it at every turn-on point tried.</li>
           <li><strong>&ldquo;Coherence&rdquo; here is <em>not</em> quantum coherence.</strong> The question means parts acting as one; the equation measured only how crowded a region is. See{' '}
             <a href="#coherence-meaning" style={{ color: 'var(--color-accent-blue)' }}>the section on what the word means</a>.</li>
           <li><strong>What survives is the record, not the physics:</strong> a public, reproducible account of how a theory kills itself honestly, and a few negative results other theories can reuse. One test on star clusters is still open (<a href="/test-record#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>details</a>). &ldquo;Untested&rdquo; on this page means nobody has looked yet; &ldquo;Failed&rdquo; means someone looked.</li>
@@ -79,6 +78,9 @@ export default function HonestAssessment() {
         </p>
 
       </div>
+      <p style={{ maxWidth: '65ch', fontSize: '0.9rem', color: 'var(--color-text-secondary)', margin: '0 0 1.75rem' }}>
+        <strong>Its two genuinely different <em>galaxy</em> claims both failed.</strong> (1) A ceiling on how much extra gravity a galaxy can get: the faintest galaxies need roughly twice that ceiling, even after allowing for measurement error. (2) A switch that turns on with local density instead of acceleration: the data reject it at every turn-on point tried.
+      </p>
       <p style={{ maxWidth: '65ch', fontSize: '0.82rem', color: 'var(--color-text-muted)', margin: '-0.75rem 0 1.5rem' }}>
         <a href="#refutation-ledger" style={{ color: 'var(--color-accent-blue)' }}>Which six refutations?</a> &middot;{' '}
         <a href="#how-firm-is-the-6" style={{ color: 'var(--color-accent-blue)' }}>Why some pages say 4&ndash;8</a>

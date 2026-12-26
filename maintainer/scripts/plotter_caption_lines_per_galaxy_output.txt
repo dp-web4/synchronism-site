@@ -1,0 +1,14 @@
+DDO 154   outer model/dots at 0.5: gray 0.36 green 1.07 violet 0.64 | gray outer at slider max 1.0: 0.37
+          at slider max: largest gray/dots x0.93 at 0.49 kpc
+NGC 2403  outer model/dots at 0.5: gray 0.41 green 0.93 violet 0.72 | gray outer at slider max 1.0: 0.49
+          gray meets outer dots at Upsilon 6.55; worst inner overshoot x2.77 at 2.37 kpc
+          at slider max: largest gray/dots x1.08 at 2.37 kpc
+UGC 128   outer model/dots at 0.5: gray 0.34 green 1.09 violet 0.60 | gray outer at slider max 1.0: 0.39
+          gray meets outer dots at Upsilon 13.54; worst inner overshoot x3.17 at 1.25 kpc
+          at slider max: largest gray/dots x0.86 at 1.25 kpc
+NGC 3198  outer model/dots at 0.5: gray 0.45 green 1.11 violet 0.78 | gray outer at slider max 1.0: 0.55
+          gray meets outer dots at Upsilon 4.40; worst inner overshoot x5.44 at 0.32 kpc
+          at slider max: largest gray/dots x2.59 at 0.32 kpc
+NGC 7331  outer model/dots at 0.5: gray 0.60 green 1.04 violet 1.06 | gray outer at slider max 1.0: 0.82
+          gray meets outer dots at Upsilon 1.53; worst inner overshoot x2.00 at 2.67 kpc
+          at slider max: largest gray/dots x1.61 at 2.67 kpc

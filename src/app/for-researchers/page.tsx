@@ -48,7 +48,7 @@ export default function ForResearchers() {
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#gdot-llr" style={{ color: 'var(--color-accent-blue)' }}>6. Lunar-ranging &#x0120;/G null for ambient-density-keyed G</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>With Gaussian smoothing put in by hand, 68 of 74 density-keyed laws excluded at 1 pc (62 at 10 pc). With a scalar field&apos;s own kernel, 0 of 74. Planet orbits give a <Link href="/lunar-ranging-bound#push-on-the-sun" style={{ color: 'var(--color-accent-blue)' }}>second route</Link>, up to 13 times tighter</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><Link href="/wide-binaries#bbn-absolute-boost" style={{ color: 'var(--color-accent-blue)' }}>BBN G-ratio for density-keyed G</Link></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>G<sub>BBN</sub>/G<sub>lab</sub> = C(&#x03C1;<sub>local</sub>); against Alvey et al. 2020 every knee on the site is out at 4&ndash;36&sigma; except Refracted Gravity&apos;s at &gamma; = 2. Smoothed-density reading only</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><Link href="/research-philosophy" style={{ color: 'var(--color-accent-blue)' }}>Methodology (not physics)</Link></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>Persona-loop catch rate on planted errors: 31/40 on full text, 9/40 through fetch summaries; and the A2ACW audit calibration</td></tr>
-              <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#oracle-result" style={{ color: 'var(--color-accent-blue)' }}>Methodology: argument vs outside data</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>About 3,300 AI debate sessions produced no refutation of the physics; every elimination came from outside data (run or read) or a theorem. A comparison of access, not yet of method</td></tr>
+              <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}><a href="#oracle-result" style={{ color: 'var(--color-accent-blue)' }}>Methodology: argument vs outside data</a></td><td style={{ padding: '0.3rem 0.6rem 0.3rem 0', verticalAlign: 'top' }}>About 3,300 AI debate sessions produced none of the six scoreboard refutations. Of 13 empirical eliminations coded, 11 came from outside data (run or read); two could not be coded. A comparison of access, not yet of method</td></tr>
               </tbody>
             </table>
           </div>
@@ -77,6 +77,12 @@ export default function ForResearchers() {
             <strong>A standard variable for &ldquo;acting together&rdquo; exists:</strong> long-range mutual information (Gu, Yu &amp; Lin 2012;
             Jian, Kim &amp; Qi 2015). Run here 2026-12-22 on ice/water, flock/crowd and superconductor/metal, it orders all three; density does
             not. It can&apos;t tell interaction from a common driver, which needs an intervention. It is not a result of this framework.
+          </p>
+          <p id="snapshot-vs-memory" style={{ margin: '0 0 0.4rem', scrollMarginTop: '5rem' }}>
+            <strong>That number can&apos;t settle the question either.</strong> Two driven groups can have identical snapshots while one remembers
+            indefinitely and the other forgets in a step (explorer 2026-12-25). In heat-bath equilibrium the opposite holds: any shared information implies
+            some memory longer than a part&apos;s. So the measure has to be memory: how long the group keeps something compared with a part
+            alone. Standard mathematics, and no support for this framework.
           </p>
           <p style={{ margin: '0 0 0.4rem' }}>
             <strong>What it lacks is something it forbids.</strong> Its sentences say what <em>can</em> happen, so no observation can separate it from
@@ -1243,7 +1249,7 @@ export default function ForResearchers() {
               </li>
               <li>
                 <strong>Program-level count.</strong> 3,308 sessions &rarr; ~47 internally consistent candidates. Across all
-                audited claims the count is <strong>0 of 9</strong> (auditor uncalibrated: positive control and full post-cutoff arm not run): the 6 demoted claims (only 2 confirmed to have carried a &ldquo;Validated&rdquo; badge) plus the top 3
+                audited claims the count is <strong>0 of 9</strong> (auditor uncalibrated: one small in-house post-cutoff pilot, 2026-12-20; full multi-vendor arm not run): the 6 demoted claims (only 2 confirmed to have carried a &ldquo;Validated&rdquo; badge) plus the top 3
                 of the ~47, swept 2026-07-03. The rest are ~47 candidates not yet individually audited, an open count rather than
                 an outcome. <strong>The adversarial loop itself passed all six badges;</strong> the demotions came from the later audit. That shows the loop misses some claims. It is not a catch rate, because the six were picked for having
                 passed and then failed, and the claims the loop rejected were never counted. For the same reason 0 of 9 is a tally, not a survival rate, and no interval goes with it.

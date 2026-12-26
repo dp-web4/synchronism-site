@@ -65,7 +65,7 @@ const tests: Test[] = [
     id: 'TEST-02',
     name: 'Wide Binary Density Dependence',
     current: {
-      claim: 'Neither branch is waiting on Gaia. The density-keyed branch predicts an identically null wide/close ratio (the boost is shared and cancels), and it already fails lunar laser ranging and SPARC; the acceleration branch\'s wide-binary boost is TEST-25\'s physics. DR4 (released 2 December 2026; two unreviewed wide-binary analyses; Kupferberg 2026, boost 1.103 +0.030/−0.036, which the pre-data key maps to γ ≳ 0.9) can give the acceleration branch a γ interval, not kill anything live.',
+      claim: 'Neither branch is waiting on Gaia. The density-keyed branch predicts an identically null wide/close ratio (the boost is shared and cancels), and it already loses on SPARC; the acceleration branch\'s wide-binary boost is TEST-25\'s physics. DR4 (released 2 December 2026; two unreviewed wide-binary analyses; Kupferberg 2026, boost 1.103 +0.030/−0.036, which the pre-data key maps to γ ≳ 0.9) can give the acceleration branch a γ interval, not kill anything live.',
       number: 'Density branch excluded by LLR (68 of 74 laws at 1 pc, Gaussian smoothing put in by hand) and SPARC (ΔBIC +2843). Published DR3 split: Banik et al. 2024 Newtonian (MOND out at 16σ) vs Chae 2024, observed/Newtonian 1.49 (+0.21/−0.19) below ~10⁻¹⁰ m/s².',
       reading: 'Acceleration branch: C_g as a QUMOND interpolating function with the Milky Way\'s external field. Density branch: ambient ρ smoothed on 1–10 pc.',
     },
@@ -92,7 +92,7 @@ const tests: Test[] = [
     kill: 'TFR residual explains <20% of scatter',
     sameRun: {
       role: 'primary',
-      text: 'the substitute TEST-03s, 141 SPARC galaxies against Cosmicflows-4 density, gave r² = 0.0001 (p = 0.89) against Session 177\'s kill bar r² < 0.09. This is the one card that carries that verdict, matching Honest Assessment\'s ledger row. TEST-01 and TEST-05 were killed by the same run and point here, so count one failure, not three. The registered ALFALFA-SDSS TEST-03 is still never run.',
+      text: 'the substitute TEST-03s, 141 SPARC galaxies against Cosmicflows-4 density, gave r² = 0.0001 (p = 0.89) against Session 177\'s kill bar r² < 0.09. This is the one card that carries that verdict, matching Honest Assessment\'s ledger row. TEST-01 and TEST-05 were killed by the same run and point here, so count one failure, not three. The registered ALFALFA-SDSS TEST-03 is still never run. That run tested whether environment shifts a galaxy\'s mean offset. The spread itself, which is what the prediction names, was tested on the same galaxies on 2026-12-26: r² = 0.011 (within galaxies) and 0.007 (between), under the same bar. Same test, still one failure.',
     },
     alert: 'NEVER RUN AS REGISTERED — metric conflation (corrected 2026-07-09; see revision notes). The R² = 0.14 figure previously shown here as TEST-03\'s result is not a valid measurement of the N = 14,585 ALFALFA-SDSS sample: at N = 14,585, R² = 0.14 implies t ≈ 48.7 (p of order 10⁻⁵⁰⁰), not the p = 5×10⁻⁶ quoted alongside it. The (R², p) pair is self-consistent only at N ≈ 130–175 — SPARC scale, i.e. the sample used by TEST-05, not TEST-03. Tracing the number further (archive S377/S381/S591): 0.14 is a Hubble-type/morphology term on N ≈ 171, not a measurement of environmental density on the 14,585-galaxy ALFALFA-SDSS cross-match; the registered environment-density correlation (classify by cluster/field/void, apply the <20% bar) was never executed. The 51% TFR-residual/BTFR prediction above (Session 593, N = 14,437) is a separate result, not the 14% figure. It does not count toward Bucket 0 and is not a framework prediction: Session 593 itself finds the predictor "IS MOND\'s TFR in disguise" (the TFR residual used as a mass-to-light proxy), and the 51% comes from coefficients re-fitted on the same i-band data (in-sample; the SPARC-trained coefficients give 16%). Honest status update (2026-07-15): the registered environment-density test HAS NOW BEEN RUN (research repo, 2026-07-14, on SPARC RAR offsets vs Cosmicflows-4 densities): r² = 0.0001 — no environment dependence at the registered amplitude; the framework\'s environment prediction is refuted by execution, not by the old conflated statistic. See TEST-05 for the lever-magnitude adjudication. PROTOCOL DEVIATION, NOW DECLARED: the executed run is NOT the registered test. The registered test was N = 14,585 ALFALFA-SDSS galaxies classified by cluster/field/void. What ran on 2026-07-14 was N = 141 SPARC galaxies against Cosmicflows-4 ambient density — a different dataset, a different density proxy, and a ~100× smaller sample. That substitution may well be the better measurement (Cosmicflows-4 gives a continuous distance-corrected density rather than a three-way classification), but on a program whose distinguishing methodological claim is pre-registration, swapping the sample and keeping the kill is exactly the move pre-registration exists to prevent. The substitute is therefore designated TEST-03s and adjudicated on its own terms; the registered TEST-03 remains NEVER RUN and is still runnable on ALFALFA-SDSS. The headline refutation census reads more honestly as 3 registered kills + 1 substituted-protocol kill. Both readings are shown rather than one being quietly chosen. RECONCILIATION (2026-09-11; see revision notes): Honest Assessment\'s "run as registered" and this card\'s "never run" are both true, of different registrations. The 2026-07-14 run IS run-as-registered against the Session 177 RAR-environment claim (environment explains >20% of RAR scatter; kill bar r² < 0.09), and is a substitute (TEST-03s) against this card\'s ALFALFA TEST-03. The claim and the kill bar bracket an undecided band, 0.09 ≤ r² < 0.20, where neither verdict fires; the old R² = 0.138 would sit inside it, and the measured 0.0001 is below both. The research ledger files this run as "TEST-08"; on this site TEST-08 is the Freeman-law card. That ID collision is routed to the operator; this card keeps TEST-03s.',
   },
@@ -306,7 +306,7 @@ const CARD_INDEX: Record<string, { line: string; status: string }> = {
   'TEST-03': { line: 'Tully–Fisher scatter; never run as registered. The substitute TEST-03s (environment, SPARC) carries the verdict', status: 'Failed (TEST-03s): kill fired; primary card for the environment run' },
   'TEST-04': { line: 'BAO peak shift between high- and low-density regions', status: 'No badge: withdrawn' },
   'TEST-04a': { line: 'Is cosmic growth (fσ₈ at z = 0.51, DESI) about 12% below ΛCDM?', status: 'Untested: underpowered as registered; its mechanism was withdrawn' },
-  'TEST-05': { line: 'Does the scatter of the radial acceleration relation depend on environment?', status: 'Failed: kill fired; same run as TEST-03s, counted once' },
+  'TEST-05': { line: 'Does the scatter of the radial acceleration relation depend on environment?', status: 'Failed: kill fired; same run as TEST-03s, counted once. Spread itself tested 2026-12-26: r² = 0.01' },
   'TEST-06': { line: 'Does the intrinsic scatter stay at 0.086 dex (an in-sample residual, not a BTFR scatter) in a much larger sample (BIG-SPARC)?', status: 'Untested: underpowered as registered; data not yet available' },
   'TEST-07': { line: 'Oscillatory modulation in galaxy-cluster separations at about 500 Mpc', status: 'Speculative: exploratory, not falsifiable as stated' },
   'TEST-08': { line: 'Does the Freeman surface density Σ₀ follow from first principles?', status: 'Reparametrization: Σ₀ is a₀/(2πG), one number' },
@@ -358,7 +358,7 @@ export default function Tier1Existing() {
               </tr>
             </thead>
             <tbody>
-              {tests.map(t => (
+              {tests.filter(t => t.id !== 'CLUSTER-SCALE').map(t => (
                 <tr key={t.id} style={{ borderBottom: '1px solid var(--color-dark-border)', verticalAlign: 'top' }}>
                   <td style={{ padding: '0.25rem 0.4rem', whiteSpace: 'nowrap', fontFamily: 'monospace' }}><a href={`#${t.id}`} style={{ color: 'var(--color-accent-blue)' }}>{t.id}</a></td>
                   <td style={{ padding: '0.25rem 0.4rem' }}>{CARD_INDEX[t.id]?.line ?? t.name}</td>
@@ -368,6 +368,7 @@ export default function Tier1Existing() {
             </tbody>
           </table>
           <p style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', margin: '0.4rem 0 0' }}>
+            One more card, <a href="#CLUSTER-SCALE" style={{ color: 'var(--color-accent-blue)' }}>Cluster Scale</a>, closes the list. It is not a Tier 1 test and is not counted here.{' '}
             How the labels, caveats and counts work is <a href="#reading-the-cards" style={{ color: 'var(--color-accent-blue)' }}>below the cards</a>.
           </p>
         </div>

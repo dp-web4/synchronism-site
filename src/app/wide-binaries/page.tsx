@@ -18,7 +18,7 @@ export default function WideBinaries() {
       <p className="content-width" style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', margin: '0.4rem 0 0' }}>
         &ldquo;Untested&rdquo; is about wide binaries only. The acceleration branch already failed on Cassini at the SPARC γ (TEST-25).
         The density branch predicts no wide-binary signal in the velocity ratio, and is excluded on other data at the archive knee (the
-        vertical Oort/K<sub>z</sub> gradient, SPARC, lunar ranging). So no wide-binary outcome would select the framework; the DR3 dispute
+        vertical Oort/K<sub>z</sub> gradient, SPARC; lunar ranging too, if the smoothing kernel is put in by hand). So no wide-binary outcome would select the framework; the DR3 dispute
         between Chae and Banik et al. is unresolved and matters for MOND, not for this framework. <strong>Gaia DR4 came out on 2 December 2026.</strong> Two
         unreviewed analyses of it are public: one agrees with Newton, the other sits 2 to 3&sigma; above (<a href="#dr4-at-a-glance" style={{ color: 'var(--color-accent-blue)' }}>what it says</a>).
       </p>

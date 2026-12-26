@@ -11,7 +11,7 @@ export default function RarScatter() {
     <>
       <Breadcrumbs currentPath="/rar-scatter" />
       <h1>RAR Scatter</h1>
-      <ValidationBadge status="failed" label="Environment run executed 2026-07-14: r²=0.0001 vs registered >20% — refuted; MOND tie dissolved 2026-07-15" />
+      <ValidationBadge status="failed" label="Environment predicts neither the offset (r² = 0.0001) nor the spread (r² = 0.01), against a registered >20%" />
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         <p>
@@ -19,9 +19,8 @@ export default function RarScatter() {
           depends on environment. <strong>Does it? On the one run that measured environment, no.</strong> SPARC galaxies
           placed in the Cosmicflows-4 density field give r&sup2;&nbsp;=&nbsp;0.0001 (N&nbsp;=&nbsp;141, p&nbsp;=&nbsp;0.89), against a
           registered prediction of more than 20% of the scatter, so the kill fired (TEST-03s on{' '}
-          <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1: Existing Data</Link>).
-          Until 2026-10-21 this paragraph called the effect &ldquo;real and statistically significant (p&nbsp;=&nbsp;5&times;10<sup>&minus;6</sup>,
-          R&sup2;=0.14)&rdquo;. That number is real, but it measures RAR scatter against <em>Hubble type</em>, not environment (below).
+          <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>Tier 1: Existing Data</Link>). That run tested whether environment <em>shifts</em> a galaxy&apos;s average position on the relation. The prediction is about
+          the <em>spread</em>, so that was tested separately on 2026-12-26, and it is null too (<a href="#spread-test" style={{ color: 'var(--color-accent-blue)' }}>below</a>).
           <strong> Correction (2026-07-04):</strong> this is <em>not</em> a prediction standard models
           avoid &mdash; MOND&apos;s External Field Effect (EFE) also predicts environment-dependent RAR
           scatter, so a detection here does not by itself discriminate Synchronism from MOND.
@@ -52,27 +51,38 @@ export default function RarScatter() {
 
         <h2>Synchronism&apos;s Prediction</h2>
         <p>
-          The coherence function depends on local density. Galaxies in dense environments (clusters,
-          groups) experience a different coherence gradient than isolated galaxies. This means the
-          RAR scatter should <strong>vary with local density</strong>. Specifically:
+          The archive predicted that galaxies in dense surroundings (clusters, groups) scatter <strong>less</strong> around the relation than
+          isolated ones. Its argument was that higher ambient density makes C change more steeply, which &ldquo;stiffens&rdquo; the coherence profile.
+        </p>
+        <p style={{ color: 'var(--color-text-secondary)' }}>
+          <strong>That sign does not follow from C(&#x03C1;).</strong> The slope dC/d&#x03C1; is largest at zero density and only falls. The response of
+          the gravity boost, d&nbsp;ln&nbsp;C/d&nbsp;ln&nbsp;&#x03C1;, falls too: 0.95, 0.67 and 0.17 at 0.1, 1 and 10 times &#x03C1;<sub>crit</sub> (&#x03B3;&nbsp;=&nbsp;0.489).
+          Only dC/d&nbsp;ln&nbsp;&#x03C1; rises with density, and only below the knee. So what the tests below score is the archive&apos;s stated prediction, not a
+          consequence of its equation.
         </p>
 
-        <div className="grid-2" style={{ margin: '1.5rem 0' }}>
-          <div className="card">
-            <h3 style={{ color: '#38bdf8' }}>Cluster Galaxies</h3>
-            <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-              Higher ambient density &rarr; steeper coherence gradient &rarr; tighter RAR
-              (less scatter). The external density field &ldquo;stiffens&rdquo; the coherence profile.
-            </p>
-          </div>
-          <div className="card">
-            <h3 style={{ color: 'var(--color-accent-violet)' }}>Field Galaxies</h3>
-            <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-              Lower ambient density &rarr; shallower coherence gradient &rarr; more scatter.
-              Isolated galaxies have more freedom in how their coherence profiles develop.
-            </p>
-          </div>
+        <h2 id="spread-test" style={{ scrollMarginTop: '5rem' }}>Does the spread depend on environment? (2026-12-26)</h2>
+        <ValidationBadge status="failed" label="Spread vs environment: r² = 0.01, under the 0.09 kill bar" />
+        <p style={{ marginTop: '0.6rem' }}>
+          Same 141 galaxies, same Cosmicflows-4 densities, same bar as the July run; design committed before the script. Two measures of spread were used:
+        </p>
+        <div style={{ overflowX: 'auto' }}>
+          <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.88rem', color: 'var(--color-text-secondary)' }}>
+            <thead><tr style={{ textAlign: 'left' }}>
+              <th style={{ padding: '0.35rem 0.5rem 0.35rem 0' }}>Spread</th><th style={{ padding: '0.35rem 0.5rem' }}>r (95% range)</th><th style={{ padding: '0.35rem 0.5rem' }}>r&sup2;</th><th style={{ padding: '0.35rem 0.5rem' }}>Densest third &divide; sparsest third</th>
+            </tr></thead>
+            <tbody>
+              <tr style={{ borderTop: '1px solid var(--color-dark-border)' }}><td style={{ padding: '0.35rem 0.5rem 0.35rem 0' }}>Within each galaxy</td><td style={{ padding: '0.35rem 0.5rem' }}>&minus;0.10 (&minus;0.26 to +0.06)</td><td style={{ padding: '0.35rem 0.5rem' }}>0.011</td><td style={{ padding: '0.35rem 0.5rem' }}>0.91 (0.71 to 1.18)</td></tr>
+              <tr style={{ borderTop: '1px solid var(--color-dark-border)' }}><td style={{ padding: '0.35rem 0.5rem 0.35rem 0' }}>From galaxy to galaxy</td><td style={{ padding: '0.35rem 0.5rem' }}>&minus;0.09 (&minus;0.26 to +0.09)</td><td style={{ padding: '0.35rem 0.5rem' }}>0.007</td><td style={{ padding: '0.35rem 0.5rem' }}>0.84 (0.57 to 1.20)</td></tr>
+            </tbody>
+          </table>
         </div>
+        <p style={{ color: 'var(--color-text-secondary)' }}>
+          <strong>What it excludes, and what it does not.</strong> The prediction fails at its registered size. Both signs lean the predicted way, but
+          neither differs from zero, and a spread up to about 30&ndash;40% smaller in the densest third is still allowed. Planted effects show that reaching the kill bar would take a
+          ratio of about 0.70 (within) or 0.54 (between), only just outside those ranges. It is the same environment test, so it adds nothing to the count of refutations.
+          (<code>maintainer/scripts/rar_spread_vs_environment.py</code>; one AI session, not reviewed.)
+        </p>
 
         <h2>The Test</h2>
         <p>
@@ -114,10 +124,6 @@ export default function RarScatter() {
             </div>
           </div>
         </div>
-        <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>
-          Until 2026-10-21 these tiles read &ldquo;p = 5 &times; 10<sup>&minus;6</sup>: statistical significance of environment effect&rdquo;,
-          &ldquo;R&sup2; = 0.14: fraction of scatter explained&rdquo; and &ldquo;86%: scatter remains unexplained&rdquo;.
-        </p>
 
         <h2>What This Means</h2>
         <p>
@@ -126,8 +132,7 @@ export default function RarScatter() {
           Session 381 asked whether type was standing in for environment, and found it was not. Within each type an isolation proxy
           predicts nothing (r&nbsp;=&nbsp;+0.003, p&nbsp;=&nbsp;0.97), and rotation-curve roughness absorbs the type signal (type is
           non-significant once roughness is controlled, p&nbsp;=&nbsp;0.61): late-type galaxies have rougher curves. <strong>Environment</strong>,
-          measured directly with an external density catalogue, explains none of the scatter (r&sup2;&nbsp;=&nbsp;0.0001). This page
-          previously read the type result as an environment effect that was &ldquo;real&rdquo; but short of the R&sup2;&nbsp;&gt;&nbsp;0.20 bar. <strong>Basic MOND (no EFE) does not
+          measured directly with an external density catalogue, predicts neither the offset (r&sup2;&nbsp;=&nbsp;0.0001) nor the spread (r&sup2;&nbsp;=&nbsp;0.01). <strong>Basic MOND (no EFE) does not
           predict environment dependence, but MOND with the External Field Effect does</strong> &mdash;
           EFE is a standard part of MOND phenomenology, not an ad-hoc addition, so this result does not
           separate Synchronism from the MOND family. CDM simulations with baryonic feedback can also
@@ -136,7 +141,7 @@ export default function RarScatter() {
 
         <h2>Honest Caveat</h2>
         <p style={{ color: 'var(--color-text-secondary)' }}>
-          The coherence model&apos;s environment prediction explains none of the RAR scatter (r&sup2;&nbsp;=&nbsp;0.0001 against a
+          The coherence model&apos;s environment prediction explains about 1% of the RAR scatter at most (r&sup2;&nbsp;=&nbsp;0.0001 for the offset, 0.01 for the spread, against a
           registered &gt;&nbsp;20%). By its own standard this test has <strong>failed</strong>, not merely under-delivered. Most of the scatter likely comes from
           observational systematics (distance errors, inclination corrections, mass-to-light ratio
           assumptions) rather than any physical model. MOND plus standard M/L corrections already

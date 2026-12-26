@@ -53,7 +53,7 @@ export default function OpenTensions() {
             γ ≳ 1.5) would kill the framework without touching SPARC. That kill does not go through, for a reason that is itself
             informative: the cosmology pin is on the density-keyed curve and the Cassini bound is on the acceleration-keyed one. They
             are different functions that share a symbol. Put density into both sectors and the galaxy law is already refuted by
-            SPARC and by lunar laser ranging, so the joint test adds nothing. Put each sector&apos;s fitted variable in, and
+            SPARC, so the joint test adds nothing. Put each sector&apos;s fitted variable in, and
             &ldquo;shared γ&rdquo; compares two different parameters.
           </p>
           <p style={{ margin: 0 }}>
@@ -212,7 +212,7 @@ export default function OpenTensions() {
               to be well-defined. Synchronism&apos;s contribution is an ontological interpretation
               (&ldquo;coherence cycle completion&rdquo;), not the condition itself. QFT already classifies
               broad resonances as poor quasiparticles and narrow ones as well-defined particles.
-              Novel-survivor count after audit: <strong>0 of 9</strong> (audit by LLM agents, not an outside domain expert; instrument uncalibrated, positive control and full post-cutoff arm not run; 3,308 total sessions — see the{' '}
+              Novel-survivor count after audit: <strong>0 of 9</strong> (audit by LLM agents, not an outside domain expert; instrument uncalibrated, one small in-house post-cutoff pilot, 2026-12-20; full multi-vendor arm not run; 3,308 total sessions — see the{' '}
               <Link href="/a2acw" style={{ color: 'var(--color-accent-blue)' }}>A2ACW methodology</Link> for the full chain).
             </p>
           </div>

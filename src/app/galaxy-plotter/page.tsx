@@ -282,6 +282,14 @@ export default function GalaxyPlotter() {
     return m;
   }, [galaxy, xMax, upsD, calib]);
 
+  // Model speed over measured speed, averaged over the last three dots, for the caption under the chart (2026-12-26: the fixed
+  // caption said "falls short" on NGC 7331, where violet runs high). Checked by maintainer/scripts/plotter_caption_lines_per_galaxy.py.
+  const outer = useMemo(() => {
+    const last = galaxy.points.slice(-3);
+    const mean = (f: (r: number) => number) => last.reduce((s, q) => s + f(q[0]) / q[1], 0) / last.length;
+    return { violet: mean(r => synchronismDivVel(r, galaxy, upsD, calib, true)), mond: mean(r => mondVel(r, galaxy, upsD)) };
+  }, [galaxy, upsD, calib]);
+
   // Largest gap between the quadrature wiring and the Newtonian line on the plotted grid. At the archive knee it is
   // ~100 km/s in bright centres (C_rho -> 0.99); at the units-hybrid knee it is < 0.01 km/s. Until 2026-11-30 the labels
   // below said "same result, lies on the gray line" at every setting (graduate-physics simulated-visitor persona).
@@ -369,7 +377,7 @@ export default function GalaxyPlotter() {
             <strong>How heavy are the stars? &Upsilon;<sub>disk</sub> = {upsD.toFixed(2)}</strong>
           </label>
           <input id="upsd" type="range" min="0.2" max="1.0" step="0.05" value={upsD} onChange={e => setUpsD(parseFloat(e.target.value))} style={{ width: '100%' }} />
-          Heavier stars raise the gray line. Watch whether the gray line can reach the outer dots.
+          Heavier stars raise the gray line, but even at the top setting it stays below the outer dots in all five galaxies.
         </div>
 
         <div className="card" style={{ marginBottom: '1.5rem' }}>
@@ -481,7 +489,9 @@ export default function GalaxyPlotter() {
             {showStandIn && <>{' \u00B7 '}<span style={{ color: '#f59e0b' }}>amber dotted: NOT the theory, a hand-drawn stand-in</span></>}
           </p>
           <p style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', margin: '0.4rem 0 0' }}>
-            In plain words: the violet line can boost visible-matter gravity only so far, and where the dots run above that limit it falls short.
+            {outer.violet < 0.95
+              ? <>In plain words: at the outer dots violet reaches about {Math.round(outer.violet * 100)}% of the measured speed. Its boost has a ceiling, and it falls short.</>
+              : <>In plain words: on this galaxy the ceiling is not the problem. At the outer dots violet is at {Math.round(outer.violet * 100)}% of the measured speed and green at {Math.round(outer.mond * 100)}%. The fainter galaxies are where violet falls short.</>}
           </p>
           <details style={{ fontSize: '0.78rem', color: 'var(--color-text-muted)', margin: '0.3rem 0 0' }}>
           <summary style={{ cursor: 'pointer' }}>The numbers for this galaxy</summary>
@@ -707,7 +717,7 @@ export default function GalaxyPlotter() {
           (Modified Newtonian Dynamics) explains the same curves by changing the gravity law.
           Synchronism proposed a third interpretation: the coherence function C(ρ) would mimic the extra
           gravity where matter is thin. Only the first two fit. The violet curve falls short on faint discs: pick UGC 128 to see it. On a bright
-          disc like NGC&nbsp;7331 violet and green look about equally good, so bright discs do not separate the two laws.
+          disc like NGC&nbsp;7331 violet runs too high rather than too low, and green fits better; the faint discs are the clearer test.
         </p>
         <details style={{ margin: '0 0 0.75rem' }}>
           <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)', fontSize: '0.9rem' }}>For physicists: how each wiring misses</summary>

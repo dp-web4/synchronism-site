@@ -272,7 +272,7 @@ export default function TestCatalog() {
         </div>
         <p>
           Synchronism has defined 24 experiments in its original registry (TEST-01 through TEST-24; TEST-25 and TEST-26
-          below were added after the registry closed), each with a kill-criterion field organized into four tiers
+          were added after the registry closed), each with a kill-criterion field organized into four tiers
           by cost and feasibility. Every experiment has a kill-criterion <em>field</em>; most of those fields are not yet
           specific enough to fire. Counted 2026-09-18 over the 26 kill fields then on the tier pages (TEST-01&ndash;24, TEST-04a
           and TEST-25; TEST-26 had no tier-page card yet). Four disjoint groups, summing to 26:
@@ -281,7 +281,7 @@ export default function TestCatalog() {
           {' '}<strong>11</strong> contain a number but no significance (TEST-02, 03, 04, 08, 09, 10, 11, 13, 15, 19, 21);
           {' '}<strong>11</strong> contain no number at all, one of which (TEST-07) reads &ldquo;not falsifiable as stated&rdquo;.
           2 + 2 + 11 + 11 = 26. See <Link href="/falsifiability" style={{ color: 'var(--color-accent-blue)' }}>Falsifiability</Link> for the count. This page covers <em>proposed</em> tests; for results
-          on what has actually been analyzed, see below.
+          of what has actually been run, see the <Link href="/test-record" style={{ color: 'var(--color-accent-blue)' }}>Test Record</Link>.
         </p>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '1rem' }}>
           Tests use <strong>one flat namespace</strong>: TEST-01 &hellip; TEST-24 across the four tiers

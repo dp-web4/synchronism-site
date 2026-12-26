@@ -340,20 +340,12 @@ export default function CoherenceFunction() {
           which already contains the answer (<Link href="/chemistry-correlation-explorer" style={{ color: '#ef4444' }}>Chemistry Explorer</Link>).
         </p>
         <p>
-          Several compander functions satisfy the four qualitative constraints — but as of 2026-07-22 the
-          family has been put to data, and the constraints turn out to be incomplete. Fitting ten forms to
-          the real SPARC radial-acceleration relation (2,807 points), <strong>SPARC refutes three members
-          that pass all four qualitative constraints</strong> — arctan-log (&#x0394;BIC +46.7), algebraic-log
-          (+23.8), Gompertz (+58.0) — on <em>asymptotic-rate</em> grounds the qualitative list never
-          mentions. Among the survivors (tanh, erf-log, Hill, exponential-&#x03BD;) the data cannot
-          distinguish (mutual &#x0394;BIC &le; 8.9). tanh with &#x03B3; free finishes last of the four, but the same curve at
-          &#x03B3; = &frac12; <em>is</em> the table&apos;s &ldquo;Hill n = 1 pinned&rdquo; row, second best: the shape is not disfavoured, and
-          freeing &#x03B3; adds a parameter the data do not use. <strong>Effective-N caveat:</strong> every
-          &#x0394;BIC in this table treats the 2,807 points as independent. Elsewhere the site discounts the same SPARC points for
-          correlation along each curve, by about 5.6&times; (/galaxy-rotation, +184 &rarr; 33) or 20&times; (/core-idea,
-          +2843 &rarr; +142). Divided by either factor, all three &ldquo;refuted&rdquo; forms (+23.8, +46.7, +58.0) fall near or below
-          the decisive line of 10, and the survivors&apos; ranking is noise. So the claim that asymptotic rate selects among
-          forms is conditional on point independence. <strong>Measured 2026-09-29:</strong> a galaxy-block bootstrap of the +184 comparison has a spread 4.3&times; the point-independent expectation, i.e. an effective N of about 150, one per galaxy; at N = 150 the +184 becomes +9.8 (+10.9 at 166, the number of galaxies: either way about 10, not decisive) and this table&apos;s three &ldquo;refuted&rdquo; forms fall to about +6, +7 and +8 (the fit part shrinks; the penalty for their one extra parameter, ln N &asymp; 5, does not). The form-selection verdict does not survive the measured N_eff; only the +2843 density-vs-acceleration comparison does (+164).
+          Several compander functions satisfy all four constraints, and <strong>SPARC does not choose between them</strong> once the galaxy, not the
+          single point, is the unit. Ten forms were fitted to the radial-acceleration relation (2,807 points). Treating every point as independent, three
+          forms looked refuted: arctan-log (&#x0394;BIC +46.7), algebraic-log (+23.8) and Gompertz (+58.0). A galaxy-block bootstrap (2026-09-29) puts the
+          effective number of points near 150, about one per galaxy, and the three fall to about +6 to +8, which is not decisive. Among the rest (tanh,
+          erf-log, Hill, exponential-&#x03BD;) the data never could distinguish (&#x0394;BIC &le; 8.9 even point by point). The comparison that does survive is density
+          against acceleration (+2843, or +164 at the effective number).
           (&ldquo;Logistic&rdquo; is not a distinct member: the logistic sigmoid applied to the log-argument
           is identically tanh.) See the executed selection table below.
           tanh is the chosen form, motivated historically by its appearance in the Ising mean-field
@@ -364,7 +356,7 @@ export default function CoherenceFunction() {
           The archive&apos;s original equation kept the loop: C&nbsp;=&nbsp;tanh(K(&#x03C1;)&middot;C&nbsp;+&nbsp;h), a mean-field fixed point (Session #66).
           Fitted to the same SPARC points, it beats the loop-free formula but still loses to the acceleration law by &#x0394;BIC &asymp; +1,660 (points counted as independent). Its residuals
           still track density at fixed g<sub>bar</sub>, its boost caps near 5 where dwarf spheroidals need ~60, and it makes G vary locally, which lunar
-          ranging excludes. With no external field (h&nbsp;=&nbsp;0) it fits only if every disc sits within 9% of its critical point.{' '}
+          ranging excludes when the smoothing is put in by hand. With no external field (h&nbsp;=&nbsp;0) it fits only if every disc sits within 9% of its critical point.{' '}
           <a href="https://github.com/dp-web4/synchronism-site/blob/main/explorer/findings/self-consistent-c-restored-fits-better-than-the-site-formula-and-still-dies-on-the-density-no-go-the-loop-was-never-the-problem.md" style={{ color: 'var(--color-accent-blue)' }}>Finding</a>.
           The tanh shape is <em>motivated</em> by the Ising analogy, not derived from it;
           it is a phenomenological choice from the compander family, not the uniquely forced form — confirmed

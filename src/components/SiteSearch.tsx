@@ -26,6 +26,13 @@ function testResult(query: string): NavItem[] {
   return [{ title: id, href: `${tier[1]}#${id}`, desc: tier[2] }];
 }
 
+/** "badge" and "label" go to the one page that lists them all (visitor 2026-12-26: the search returned single badges only). */
+function labelResult(query: string): NavItem[] {
+  return /^(badge|label)s?$/i.test(query.trim())
+    ? [{ title: 'How to read labels on this site', href: '/glossary#label-map', desc: 'Every badge and label, in one table' }]
+    : [];
+}
+
 export default function SiteSearch() {
   const [query, setQuery] = useState('');
   const [results, setResults] = useState<NavItem[]>([]);
@@ -40,7 +47,7 @@ export default function SiteSearch() {
   useEffect(() => {
     if (query.length >= 2) {
       const q = normalize(query);
-      const tests = testResult(query);
+      const tests = [...testResult(query), ...labelResult(query)];
       // Short queries must start a word: "ice" is not a hit in "choice" (2026-12-20).
       const hit = (title: string) => q.length >= 4 ? normalize(title).includes(q)
         : normalize(title).startsWith(q) || title.split(/[\s:(),/-]+/).some(w => normalize(w).startsWith(q));

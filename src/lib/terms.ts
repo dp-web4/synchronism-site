@@ -154,7 +154,7 @@ export const terms: Record<string, TermDefinition> = {
   'ALFALFA-SDSS': {
     term: 'ALFALFA-SDSS',
     fullName: 'Arecibo Legacy Fast ALFA × Sloan Digital Sky Survey',
-    brief: 'A cross-matched catalog of ~15,000 galaxies combining 21-cm HI gas masses (ALFALFA) with optical properties and environment metrics (SDSS).',
+    brief: 'A cross-matched catalog of 14,585 galaxies combining 21-cm HI gas masses (ALFALFA) with optical properties and environment metrics (SDSS). After quality cuts 14,435 are used; adding the 175 SPARC galaxies gives the 14,610 quoted elsewhere.',
     explanation: 'ALFALFA (Arecibo Legacy Fast ALFA) mapped HI 21-cm radio emission from nearby galaxies, providing gas masses and rotation widths. Cross-matching with SDSS gives stellar masses, star formation rates, and large-scale environment metrics. The catalog was the registered dataset for Synchronism’s environment-dependent RAR scatter prediction (TEST-03) — but that test was never run as registered: the R² = 0.14 figure long shown as its result is a Hubble-type/morphology term from a ~171-galaxy SPARC-scale sample, misattributed to this catalog (the (R², p, N) triple quoted was internally impossible). The registered environment test was executed 2026-07-14 on SPARC offsets vs Cosmicflows-4 densities: r² = 0.0001 — the environment prediction is refuted by execution.',
     learnMore: '/galaxy-rotation',
   },

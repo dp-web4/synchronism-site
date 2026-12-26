@@ -62,7 +62,7 @@ const examples: {
     tier: 'Tier 1',
     reach: 'unreachable',
     note:
-      'Closed as self-eliminating. The density-keyed branch predicts an identically null ratio (γ_g ≡ 1), and at the knees where it is null it already fails lunar ranging; the acceleration-keyed branch predicts MOND\'s boost (TEST-25\'s physics). So neither outcome of the ongoing Chae-vs-Banik dispute can select it: a detection is covered by MOND, a null by Newton. DR4 can kill the algebraic EFE-free corner (Tier 1, TEST-25 card), without selecting anything. (Until 2026-10-23 this read "0.05–0.4%, roughly 80× below Gaia DR3 systematic reach", a figure that needs a knee no other page uses.) Gaia DR4 (2 December 2026) improves the baseline but not by two orders of magnitude.',
+      'Closed as self-eliminating. The density-keyed branch predicts an identically null ratio (γ_g ≡ 1), and that branch already loses on SPARC; the acceleration-keyed branch predicts MOND\'s boost (TEST-25\'s physics). So neither outcome of the ongoing Chae-vs-Banik dispute can select it: a detection is covered by MOND, a null by Newton. DR4 can kill the algebraic EFE-free corner (Tier 1, TEST-25 card), without selecting anything. (Until 2026-10-23 this read "0.05–0.4%, roughly 80× below Gaia DR3 systematic reach", a figure that needs a knee no other page uses.) Gaia DR4 (2 December 2026) improves the baseline but not by two orders of magnitude.',
   },
   {
     id: 'TEST-04',

@@ -77,6 +77,7 @@ export default function BornRule() {
             <li>
               <strong>Gleason fails in dimension 2, and the only example here is a qubit.</strong> The theorem
               requires dim &#x2265; 3. &#x03B1;|0&#x27E9; + &#x03B2;|1&#x27E9; is exactly the case it does not cover.
+              (Busch 2003 extends it to qubits, but only by assuming generalized measurements, POVMs, which this argument never mentions.)
             </li>
             <li>
               <strong>Step 2 assumes the conclusion.</strong> &ldquo;Probability is proportional to the coherence in

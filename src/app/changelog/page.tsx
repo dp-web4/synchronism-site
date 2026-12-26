@@ -71,6 +71,7 @@ export default function Changelog() {
           <li><a href="#from-coupling-experiment" style={{ color: 'var(--color-accent-blue)' }}>Compression Trust Experiment</a></li>
           <li><a href="#from-prediction-tracker" style={{ color: 'var(--color-accent-blue)' }}>Prediction Tracker</a></li>
           <li><a href="#from-gamma-boundary" style={{ color: 'var(--color-accent-blue)' }}>The γ ≈ 1 Band</a></li>
+          <li><a href="#from-rar-scatter" style={{ color: 'var(--color-accent-blue)' }}>RAR Scatter</a></li>
         </ul>
         <section id="from-home" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/" style={{ color: 'inherit' }}>Home (landing page)</Link></h2>
@@ -194,6 +195,33 @@ export default function Changelog() {
             <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
           <summary style={{ cursor: 'pointer' }}>2026-12-18 revision note: history notes cut from the Quantum and Consciousness topic cards</summary>
           The Quantum Physics card ended: &ldquo;(This card read &lsquo;Reparametrization&rsquo; and &lsquo;Born rule: equivalent to Zurek/Carroll-Sebens&rsquo; until 2026-10-23, a day after its destination page went back to Speculative.)&rdquo; The Consciousness card ended: &ldquo;(A &lsquo;C &asymp; 0.64 also rejected at p &lt; 0.0001&rsquo; claim previously shown here had no source and was removed 2026-07-08.)&rdquo; Both are history, not the cards&apos; current status.
+        </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/#checking-the-work" style={{ color: 'var(--color-accent-blue)' }}>/#checking-the-work</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-26: six passages that explained the count of 6 on the landing page, cut to the number, one sentence and a link</summary>
+          <div>
+          <p><em style={{ color: 'var(--color-text-muted)' }}>(These score versions of a family, not one committed theory: the open choices, queued on the project lead, decide which version is the theory; <Link href="/honest-assessment#pending-decisions" style={{ color: 'var(--color-accent-blue)' }}>the list</Link>.)</em></p>
+          <p><em style={{ color: 'var(--color-text-muted)' }}>(6 under the current counting rule; 4&ndash;8 under rules already on file, depending on how close calls and shared causes are counted; at most 5 independent &mdash; <Link href="/honest-assessment#count-rule" style={{ color: 'var(--color-accent-blue)' }}>why</Link>)</em></p>
+          <p><em style={{ color: 'var(--color-text-muted)' }}>(Five ran on outside data; the sixth, Bell/CHSH, is a construction check, not a data test. Whether TEST-09 and TEST-10 count as one refutation or two depends on the counting rule, which is part of why the count is a range.)</em></p>
+          <p><span style={{ display: 'block', margin: '0.3rem 0', fontSize: '0.9em', color: 'var(--color-text-secondary)' }}>
+                  <strong>How solid is &ldquo;six&rdquo;?</strong> Some of the six overlap, and the rules for counting are not settled, so it is
+                  between 4 and 8 depending on the rule. Four survive every rule, and only one of those four is outside data refuting
+                  something the framework itself predicts: TEST-10, the cap on how dark-matter-dominated a galaxy can look. Of the other three,
+                  the Solar-System test (TEST-25) fails MOND&apos;s own function too, Bell/CHSH is a simulation, and the environment test refuted a size of effect (&gt; 20%) that the framework&apos;s own
+                  equation never produced.
+                </span></p>
+          <p><span style={{ display: 'block', margin: '0.3rem 0', fontSize: '0.85em', color: 'var(--color-text-muted)' }}>
+                  One of the six (TEST-09) is convention-dependent on SPARC: it fires at the ceiling 1/&Omega;<sub>m</sub> but not at the two baryon-budget ceilings. TEST-10 fires at all three (at the most permissive, 6.39, three discs stay above it at &ge; 3&sigma; with distance, inclination and M/L propagated (two on the outer half of each curve; the third only through inner points where SPARC lists no gas), conditional on the gas census, and none after correcting for 153 discs; the gas-free dwarf spheroidal Draco exceeds it at 5&ndash;11&sigma; under Wolf et al. 2010&apos;s estimator with every error source carried; Crater II is disrupting and no longer counted). The weak-lensing RAR (Brouwer+2021) excludes the
+                  ceiling under every candidate convention (all three are built from &Omega;<sub>m</sub>) &mdash; see the <Link href="/honest-assessment#refutation-ledger" style={{ color: 'var(--color-accent-blue)' }}>ledger</Link>.
+                </span></p>
+          <p><strong>How the six are grouped (roots vs data sources)</strong>
+                  Several share one underlying reason, so they come from <strong>5 independent &ldquo;roots&rdquo;</strong> (a root is one underlying reason for failing), only{' '}
+                  <strong>2</strong> of them specific to this framework. (A different cut of the same six, used on Honest Assessment: 5 ran on
+                  external data and 1 is a Bell/<a href="/glossary#CHSH" style={{ color: 'inherit', textDecoration: 'underline dotted' }}>CHSH</a> construction check.
+                  The two &ldquo;5&rdquo;s are different groupings of the same tests, not two counts that disagree.)</p>
+          </div>
         </details>
           </div>
         </section>
@@ -1513,6 +1541,31 @@ export default function Changelog() {
             graduate-physics persona pointed out that it contradicted Step 2 and /parameter-derivations.
           </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/mond-unification" style={{ color: 'var(--color-accent-blue)' }}>/mond-unification</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-26: the 1,100-word update on a₀(z), replaced by six sentences</summary>
+          <div>
+          <p><strong>Update 2026-08-01, revised 2026-08-04 (this page not updated until 2026-09-05):</strong> positing
+          a&#x2080; = cH/2&#x03C0; (the relation is posited, not derived from C) is not cost-free &mdash; taken at every epoch it is a commitment to
+          a&#x2080;(z) = cH(z)/2&#x03C0;. That differs from a constant a&#x2080;, but it is prior art (cosmologically coupled MOND), not this framework&apos;s own, and it does not discriminate on the RC100 sample. It has been tested: Ciocan et al. 2026 (MUSE-DARK III, A&amp;A 709, L16;{' '}
+          <a href="https://arxiv.org/abs/2604.22613" style={{ color: 'var(--color-accent-blue)' }}>arXiv:2604.22613</a>)
+          fit the RAR directly in 79 galaxies at 0.33 &lt; z &lt; 1.44 and find a&#x2080; growing with redshift. How fast depends on the
+          estimator: the paper&apos;s global line gives a&#x2080; &prop; E(z)<sup>1.15</sup>, <em>faster</em> than H(z); the site&apos;s fit to the
+          paper&apos;s four quantile bins gives n = 0.71 &plusmn; 0.13, <em>slower</em> than H(z) (bins read off the paper&apos;s figure, whose bars state no
+          confidence level; read here as 1&#x03C3;, which puts n = 1 at 2.2&#x03C3; from the bins; if the bars are 95%, it is about 4.4&#x03C3;, and the &ldquo;survives&rdquo; reading below holds only under the 1&#x03C3; convention). Details below. This sentence read &ldquo;disfavored by 2&#x03C3;&ndash;6&#x03C3;&rdquo; for a month after{' '}
+          <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</Link>{' '}
+          had already revised the verdict: the <em>level</em> deviation depends on the anchor (four published a&#x2080;(0)
+          values disagree by 50%; against the McGaugh+2016 anchor the site uses elsewhere, branch (A) is consistent at
+          0.5&#x03C3;; revised 2026-10-12: the anchor does not enter the slope, the prediction&apos;s own statistic, below),
+          and &#x039B;CDM+baryons simulations predict the same growth (Mayer et al. 2023, MNRAS 518, 257). Verdict:{' '}
+          <strong>non-discriminating</strong>, not disfavored, and not counted. The coincidence has a second face the
+          site long omitted &mdash; a&#x2080; &#x221D; c&#x221A;&#x039B;, which predicts <em>zero</em> evolution and fares worse
+          against Ciocan than the H(z) branch; if the paper&apos;s global n = 1.15 holds, a&#x2080; running faster than H(z) embarrasses both readings of the 1983
+          coincidence, not this framework specifically (on the bin fit, 0.71, it runs slower instead). Full four-anchor table on Where the Parameters Come From, row 4.{' '}<strong>The three numbers, like for like:</strong> measured a&#x2080;(z&nbsp;&asymp;&nbsp;1) = 2.38 (+0.12/&minus;0.10, a <em>95% CI</em>; 1&#x03C3; = 0.061 above, 0.051 below) (Ciocan; one fit over 0.33 &lt; z &lt; 1.44 with no median z given, and the paper&apos;s own line reaches 2.38 at z &asymp; 0.87, where the E(z)-scaled rows below read larger: 9.8&#x03C3; &rarr; ~12.5&#x03C3;, 0.5&#x03C3; &rarr; 1.0&#x03C3;; no verdict moves, both columns on Where the Parameters Come From); constant a&#x2080; = 1.20 (McGaugh+2016 anchor): ~21&#x03C3; off with the low-side 1&#x03C3; (0.051) and the anchor&apos;s own &plusmn;0.02 in quadrature, the convention of the rows above; ~23&#x03C3; on the measurement error alone (the paper&apos;s own figure is 19&#x03C3;, from 1&#x03C3; &#x2248; 0.06), 4.8&#x03C3; once the anchor&apos;s own &plusmn;0.24 (random and systematic in quadrature) is carried; the McGaugh anchor scaled by E(z), 1.20&nbsp;&times;&nbsp;E(1) = 2.15: ~4&#x03C3; and 0.5&#x03C3; under the same two conventions. <strong>The framework&apos;s own cH(z)/2&#x03C0;</strong> (anchor 1.04 at H&#x2080; = 67.4) gives 1.86: ~9.8&#x03C3; low on the measurement error (0.52 divided by the lower 1&#x03C3;, 0.051, combined in quadrature with the anchor&apos;s own Planck-H&#x2080; error, 0.014; 10.2&#x03C3; on the measurement alone; <code>explorer/findings/scripts/a0_epoch_anchor_dependence.py</code>), ~1.4&#x03C3; with a 20% level systematic (McGaugh&apos;s at z&nbsp;=&nbsp;0) carried at z&nbsp;&asymp;&nbsp;1 as well (the z&nbsp;=&nbsp;0 comparison on Key Claims, 0.7&#x03C3;, carries it; use one budget at both epochs). <em>(Corrected 2026-10-12: Ciocan&apos;s errors are 95% CIs; earlier &#x03C3;&apos;s divided them as 1&#x03C3;, so the measurement-only figures shipped 2026-10-10 were about half size. The anchor-carried figures barely move.)</em> Against a <em>constant</em> a&#x2080; the forced commitment comes out closer, under either convention. The level comparison is not the prediction&apos;s own statistic, though. Branch (A) is a ratio, a&#x2080;(z)/a&#x2080;(0) = E(z); its statistic is the slope n in a&#x2080; &prop; E(z)<sup>n</sup> with the level free, and <strong>the anchor does not enter the slope</strong> (adding the SPARC anchor moves n by 0.05; explorer 2026-10-10, registered). On the slope: Ciocan&apos;s four quantile bins give n = 0.71&nbsp;&plusmn;&nbsp;0.13, which excludes constant a&#x2080; (n = 0) with the normalisation free at 5&#x03C3; (bars read as 1&#x03C3;; this is Ciocan&apos;s own apparent-a&#x2080; result, degenerate with a drift in &Upsilon; or gas fraction) and n = 1 at 2.2&#x03C3;; the paper&apos;s own global line gives n = 1.15 and its MOND-track refit 0.99. n = 1 lies between the paper&apos;s two estimators, which disagree with each other at 3&#x03C3;: the row is <strong>estimator-dominated; the anchor does not enter the slope</strong>. That is not evidence for the framework. &#x039B;CDM+baryons sits at n &asymp; 1 too: Mayer, Teklu, Dolag &amp; Remus 2023 (MNRAS 518, 257; arXiv:2206.04333) find the RAR-fitted a&#x2080; grows by a factor &asymp;3 from z = 0 to 2 in Magneticum ΛCDM simulations, which is n &asymp; 0.99. And at high z, &ldquo;a&#x2080;(z) rises&rdquo; and &ldquo;the stellar M/L (&Upsilon;), gas fraction or pressure-support correction drifts with z&rdquo; predict the same shift in the RAR intercept, so the level and the slope both inherit that degeneracy. The other intermediate-z sample, RC100, gives n = 0.0&nbsp;&plusmn;&nbsp;0.5 (galaxy-bootstrap 95% interval about [&minus;1, +1]; explorer 2026-10-06), 1.4&#x03C3; from Ciocan&apos;s bins: RC100&apos;s slope error (&plusmn;0.5) is too wide to test either. <em>(Revised 2026-10-12: a sentence here, shipped 2026-10-10, said the two samples conflict more than either conflicts with any model; at 1.4&#x03C3; that was not supported, and it was withdrawn.)</em> Full slope table on Where the Parameters Come From, row 4. <strong>Why it is not counted either way:</strong> the site&apos;s counting rule (glossary, &ldquo;Refutation (executed)&rdquo;) admits a test only when a failure condition was stated before the comparison. TEST-25&apos;s was registered, so its failure counts although MOND shares it; a&#x2080;(z) had no failure condition registered before Ciocan published, so neither its miss on three anchors, nor its hit on one, nor the bins&apos; 2.2&#x03C3; slope miss enters the tally. One rule, applied both ways.</p>
+          </div>
+        </details>
+          </div>
         </section>
         <section id="from-gamma-regimes" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/gamma-regimes" style={{ color: 'inherit' }}>γ Regimes: Crossovers, Not Phase Transitions</Link></h2>
@@ -2424,6 +2477,28 @@ export default function Changelog() {
           <p>Corrected 2026-12-25: the page said C rises within one to two powers of ten at every &#x03B3; (at &#x03B3; = 0.046 it takes 13), that the +1 &ldquo;prevents divergence&rdquo; (it keeps C from going to &minus;1), and that C is &ldquo;the opposite of the quantum-coherence axis&rdquo; (it is a different axis).</p>
         </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/coherence-function" style={{ color: 'var(--color-accent-blue)' }}>/coherence-function</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-26: the form-selection paragraph as it stood, which opened with the withdrawn verdict</summary>
+          <div>
+          <p>Several compander functions satisfy the four qualitative constraints — but as of 2026-07-22 the
+          family has been put to data, and the constraints turn out to be incomplete. Fitting ten forms to
+          the real SPARC radial-acceleration relation (2,807 points), <strong>SPARC refutes three members
+          that pass all four qualitative constraints</strong> — arctan-log (&#x0394;BIC +46.7), algebraic-log
+          (+23.8), Gompertz (+58.0) — on <em>asymptotic-rate</em> grounds the qualitative list never
+          mentions. Among the survivors (tanh, erf-log, Hill, exponential-&#x03BD;) the data cannot
+          distinguish (mutual &#x0394;BIC &le; 8.9). tanh with &#x03B3; free finishes last of the four, but the same curve at
+          &#x03B3; = &frac12; <em>is</em> the table&apos;s &ldquo;Hill n = 1 pinned&rdquo; row, second best: the shape is not disfavoured, and
+          freeing &#x03B3; adds a parameter the data do not use. <strong>Effective-N caveat:</strong> every
+          &#x0394;BIC in this table treats the 2,807 points as independent. Elsewhere the site discounts the same SPARC points for
+          correlation along each curve, by about 5.6&times; (/galaxy-rotation, +184 &rarr; 33) or 20&times; (/core-idea,
+          +2843 &rarr; +142). Divided by either factor, all three &ldquo;refuted&rdquo; forms (+23.8, +46.7, +58.0) fall near or below
+          the decisive line of 10, and the survivors&apos; ranking is noise. So the claim that asymptotic rate selects among
+          forms is conditional on point independence. <strong>Measured 2026-09-29:</strong> a galaxy-block bootstrap of the +184 comparison has a spread 4.3&times; the point-independent expectation, i.e. an effective N of about 150, one per galaxy; at N = 150 the +184 becomes +9.8 (+10.9 at 166, the number of galaxies: either way about 10, not decisive) and this table&apos;s three &ldquo;refuted&rdquo; forms fall to about +6, +7 and +8 (the fit part shrinks; the penalty for their one extra parameter, ln N &asymp; 5, does not). The form-selection verdict does not survive the measured N_eff; only the +2843 density-vs-acceleration comparison does (+164).</p>
+          </div>
+        </details>
+          </div>
         </section>
         <section id="from-fundamentals" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/fundamentals" style={{ color: 'inherit' }}>Fundamentals</Link></h2>
@@ -2627,6 +2702,26 @@ export default function Changelog() {
             <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
           <summary style={{ cursor: 'pointer' }}>2026-12-24 revision note: the density-monotonic explanation</summary>
           The failures box explained successes and failures by &ldquo;density-monotonic&rdquo; targets. Sound velocity falls with density across real materials (rank correlation &minus;0.32), so that explanation is withdrawn. The successes come from proxies that contain the target.
+        </details>
+          </div>
+        </section>
+        <section id="from-rar-scatter" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/rar-scatter" style={{ color: 'inherit' }}>RAR Scatter</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/rar-scatter" style={{ color: 'var(--color-accent-blue)' }}>/rar-scatter</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-26: earlier wordings about the p = 5×10⁻⁶ figure, and the withdrawn mechanism</summary>
+          <div>
+          <p>Until 2026-10-21 this paragraph called the effect &ldquo;real and statistically significant (p&nbsp;=&nbsp;5&times;10<sup>&minus;6</sup>,
+          R&sup2;=0.14)&rdquo;. That number is real, but it measures RAR scatter against <em>Hubble type</em>, not environment (below).</p>
+          <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>
+          Until 2026-10-21 these tiles read &ldquo;p = 5 &times; 10<sup>&minus;6</sup>: statistical significance of environment effect&rdquo;,
+          &ldquo;R&sup2; = 0.14: fraction of scatter explained&rdquo; and &ldquo;86%: scatter remains unexplained&rdquo;.
+        </p>
+          <p>This page
+          previously read the type result as an environment effect that was &ldquo;real&rdquo; but short of the R&sup2;&nbsp;&gt;&nbsp;0.20 bar.</p>
+          <p>Until 2026-12-26 the prediction section said higher ambient density gives a &ldquo;steeper coherence gradient&rdquo; and so a tighter relation, and lower density a &ldquo;shallower coherence gradient&rdquo; and more scatter. The sign does not follow from C(&#x03C1;). The page also did not say that the July run scored a mean shift, not the spread.</p>
+          </div>
         </details>
           </div>
         </section>

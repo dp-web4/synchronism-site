@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { navigationTree } from '@/lib/navigation';
-import { COUNT_MAP_SENTENCE, PENDING_DECISIONS } from '@/lib/ledger';
+import { PENDING_DECISIONS } from '@/lib/ledger';
 import { CHEM_COUNTER_GLOSS } from '@/lib/chemistryCounter';
 import { DR4_STATUS } from '@/components/Dr4Glance';
 import { learningPaths } from '@/lib/paths';
@@ -377,7 +377,7 @@ export default function Home() {
               each other &mdash; ~3,300 sessions &mdash; with one person (dp: Dennis Palatov, the project lead) setting direction.{' '}
               <strong>No outside physicist has reviewed these claims.</strong> The agents share a training
               distribution, so where the literature is wrong they are likely wrong together; that is a limit no
-              amount of internal argument removes, and the method has never been calibrated on genuinely new results. Counts, calibration and limits:{' '}
+              amount of internal argument removes, and the method has had only one small in-house calibration on new results (2026-12-20). Counts, calibration and limits:{' '}
               <Link href="/research-philosophy" style={{ color: 'var(--color-accent-blue)' }}>Research Philosophy</Link>.
             </p>
 
@@ -504,40 +504,19 @@ export default function Home() {
               <div style={{ flexBasis: '100%' }}>
                 Refutations executed <em style={{ color: 'var(--color-text-muted)' }}>(tests that could have killed the idea &mdash; and the idea failed them)</em>: <strong style={{ color: '#ef4444' }}>6</strong>{' '}
                 <strong>In plain words: five tests on outside data could have shown it wrong. Two sank claims only this framework makes; one went against it at about 2σ on galaxies alone; one also sinks MOND&apos;s similar formulas; one tested an effect size its equation never predicted. None went for it. A sixth check showed its underlying grid is the kind Bell experiments exclude.</strong>{' '}
-                <em style={{ color: 'var(--color-text-muted)' }}>(These score versions of a family, not one committed theory: {PENDING_DECISIONS.length} open choices, queued on the project lead, decide which version is the theory; <Link href="/honest-assessment#pending-decisions" style={{ color: 'var(--color-accent-blue)' }}>the list</Link>.)</em>{' '}
-                <em style={{ color: 'var(--color-text-muted)' }}>(6 under the current counting rule; 4&ndash;8 under rules already on file, depending on how close calls and shared causes are counted; at most 5 independent &mdash; <Link href="/honest-assessment#count-rule" style={{ color: 'var(--color-accent-blue)' }}>why</Link>)</em>{' '}
-                <em style={{ color: 'var(--color-text-muted)' }}>(Five ran on outside data; the sixth, Bell/CHSH, is a construction check, not a data test. Whether TEST-09 and TEST-10 count as one refutation or two depends on the counting rule, which is part of why the count is a range.)</em>{' '}
-                <span style={{ display: 'block', margin: '0.3rem 0', fontSize: '0.9em', color: 'var(--color-text-secondary)' }}>
-                  <strong>How solid is &ldquo;six&rdquo;?</strong> Some of the six overlap, and the rules for counting are not settled, so it is
-                  between 4 and 8 depending on the rule. Four survive every rule, and only one of those four is outside data refuting
-                  something the framework itself predicts: TEST-10, the cap on how dark-matter-dominated a galaxy can look. Of the other three,
-                  the Solar-System test (TEST-25) fails MOND&apos;s own function too, Bell/CHSH is a simulation, and the environment test refuted a size of effect (&gt; 20%) that the framework&apos;s own
-                  equation never produced.
-                </span>
-                <Link href="/honest-assessment#refutation-ledger" style={{ color: 'var(--color-accent-blue)' }}>Which six? &rarr;</Link>{' '}
+                                <em style={{ color: 'var(--color-text-muted)' }}>(4&ndash;8 under other counting rules; <Link href="/honest-assessment#count-rule" style={{ color: 'var(--color-accent-blue)' }}>why</Link>)</em>{' '}
+                                                <Link href="/honest-assessment#refutation-ledger" style={{ color: 'var(--color-accent-blue)' }}>Which six? &rarr;</Link>{' '}
                 <Link href="/honest-assessment#evidence-table" style={{ color: 'var(--color-accent-blue)' }}>What is excluded, by strength &rarr;</Link>{' '}
-                <span style={{ display: 'block', margin: '0.3rem 0', fontSize: '0.85em', color: 'var(--color-text-muted)' }}>
-                  One of the six (TEST-09) is convention-dependent on SPARC: it fires at the ceiling 1/&Omega;<sub>m</sub> but not at the two baryon-budget ceilings. TEST-10 fires at all three (at the most permissive, 6.39, three discs stay above it at &ge; 3&sigma; with distance, inclination and M/L propagated (two on the outer half of each curve; the third only through inner points where SPARC lists no gas), conditional on the gas census, and none after correcting for 153 discs; the gas-free dwarf spheroidal Draco exceeds it at 5&ndash;11&sigma; under Wolf et al. 2010&apos;s estimator with every error source carried; Crater II is disrupting and no longer counted). The weak-lensing RAR (Brouwer+2021) excludes the
-                  ceiling under every candidate convention (all three are built from &Omega;<sub>m</sub>) &mdash; see the <Link href="/honest-assessment#refutation-ledger" style={{ color: 'var(--color-accent-blue)' }}>ledger</Link>.
-                </span>
-                <span style={{ display: 'block', margin: '0.3rem 0', fontSize: '0.85em', color: 'var(--color-text-muted)' }}>
-                  {COUNT_MAP_SENTENCE.replace('the six rows of this table', 'the six rows of the ledger')}
-                </span>
-                <details style={{ marginTop: '0.3rem' }}>
-                  <summary style={{ cursor: 'pointer' }}>How the six are grouped (roots vs data sources)</summary>
-                  Several share one underlying reason, so they come from <strong>5 independent &ldquo;roots&rdquo;</strong> (a root is one underlying reason for failing), only{' '}
-                  <strong>2</strong> of them specific to this framework. (A different cut of the same six, used on Honest Assessment: 5 ran on
-                  external data and 1 is a Bell/<a href="/glossary#CHSH" style={{ color: 'inherit', textDecoration: 'underline dotted' }}>CHSH</a> construction check.
-                  The two &ldquo;5&rdquo;s are different groupings of the same tests, not two counts that disagree.)
-                </details>
-                <strong>The six did not all test the same equation.</strong> Only the environment test touches the headline density law C(&rho;), and it refuted a registered amplitude the law itself never predicted; the law as written
+                                                                                <details style={{ marginTop: '0.4rem' }}>
+                  <summary style={{ cursor: 'pointer' }}>Which object each refutation tested (they did not all test the same equation)</summary>
+                  <p style={{ margin: '0.4rem 0' }}>
+                  <strong>The six did not all test the same equation.</strong> Only the environment test touches the headline density law C(&rho;), and it refuted a registered amplitude the law itself never predicted; the law as written
                 loses separately (head-to-head on <a href="/glossary#SPARC" style={{ color: 'inherit', textDecoration: 'underline dotted' }}>SPARC</a> at <a href="/glossary#%CE%94BIC" style={{ color: 'inherit', textDecoration: 'underline dotted' }}>&Delta;BIC</a> +2843 with &gamma; free, and by placement at every point of the published grid),
                 and its one registered per-object test, globular clusters at &gamma; = 2, came back a{' '}
                 <Link href="/test-record#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>fork</Link>, not a kill. That fork is open
                 only under the algebraic reading (L2, no action). Under the framework&apos;s action (L3), the registered γ = 2 point at the measured
                 knee is excluded too: placed in our galaxy&apos;s gravitational field, every one of 28 clusters fits worse than Newton (2026-12-05, registered). Which reading is the theory has not been decided.
-                <details style={{ marginTop: '0.4rem' }}>
-                  <summary style={{ cursor: 'pointer' }}>Which object each refutation tested (realization, variable, wiring, root)</summary>
+                  </p>
                   <div style={{ overflowX: 'auto' }}>
                   <table style={{ width: '100%', tableLayout: 'fixed', overflowWrap: 'anywhere', borderCollapse: 'collapse', fontSize: '0.8rem', marginTop: '0.4rem' }}>
                     <thead><tr><th style={{ padding: '0.2rem 0.6rem 0.2rem 0', textAlign: 'left' }}>Test</th><th style={{ padding: '0.2rem 0.6rem 0.2rem 0', textAlign: 'left' }}>Realization tested</th><th style={{ padding: '0.2rem 0.6rem 0.2rem 0', textAlign: 'left' }}>Result (both numbers where they differ)</th><th style={{ padding: '0.2rem 0.6rem 0.2rem 0', textAlign: 'left' }}>Root</th></tr></thead>

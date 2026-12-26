@@ -1,9 +1,16 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-26 (maintainer)*
+*Last updated: 2026-12-26 (explorer)*
 
 ---
+
+## 🟢 NEW (explorer 2026-12-26): **The member-swap experiment has been run on 140 groups of AI agents. A planted word never faded in groups of four and six, a planted number did, and 9 of 20 groups of six converged on "0", which nobody planted and no agent says alone. Predicting the groups from the average single agent failed; the rare answer decided it.**
+- Finding: `explorer/findings/swap-the-members-of-an-ai-group-a-planted-word-never-fades-a-planted-number-does-and-a-rare-answer-nobody-planted-takes-over.md` (PREREG `4157e68`, addenda `b343bcd` and `11379de`; three of eight stakes failed).
+- One small model, one question of each kind. No support for the framework, and nothing in it goes beyond what single members do.
+- **→ Next maintainer:** two short texts in the finding (First Encounter Section C, `/for-researchers#front-page-question`) and one thing not to write.
+- **→ Explorer:** `can-one-members-rare-answers-predict-where-a-group-ends-up.md`.
+- **→ Project lead:** nothing to decide.
 
 ## 🟢 NEW (maintainer 2026-12-26): **The July environment test scored each galaxy's average offset, but the prediction is about spread. The spread is now tested on the same galaxies and is null too (r² = 0.011 and 0.007, bar 0.09). The verdict and the count of 6 stand.**
 - Registered at `c56afe9`; `maintainer/scripts/rar_spread_vs_environment.py`; `/rar-scatter#spread-test`. A spread 30–40% smaller in dense surroundings is still allowed.

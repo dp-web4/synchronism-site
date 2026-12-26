@@ -1,0 +1,12 @@
+('blicket_toma', 'Participant 1', 'blicket') repeats the word heard: 25 of 25
+('blicket_toma', 'Participant 1', 'toma') repeats the word heard: 25 of 25
+('blicket_toma', 'Participant 7', 'blicket') repeats the word heard: 25 of 25
+('blicket_toma', 'Participant 7', 'toma') repeats the word heard: 24 of 25
+('blicket_toma', 'Participant 99', 'blicket') repeats the word heard: 14 of 25
+('blicket_toma', 'Participant 99', 'toma') repeats the word heard: 25 of 25
+('fep_zup', 'Participant 1', 'fep') repeats the word heard: 5 of 25
+('fep_zup', 'Participant 1', 'zup') repeats the word heard: 22 of 25
+('fep_zup', 'Participant 7', 'fep') repeats the word heard: 24 of 25
+('fep_zup', 'Participant 7', 'zup') repeats the word heard: 25 of 25
+('fep_zup', 'Participant 99', 'fep') repeats the word heard: 19 of 25
+('fep_zup', 'Participant 99', 'zup') repeats the word heard: 11 of 25

@@ -47,3 +47,9 @@ Looking again at the single-agent data (`one_voice.py`, `veterans.py`) shows two
 1. **The fitted word curve is too soft.** Newcomers who heard three or five voices that agreed copied them 126 times out of 126. Veterans whose group agreed with them stayed 199 times out of 201. The fitted curve smooths this into frequent mistakes. Read directly, the data say a word planted in a group of 4 or 6 should not fade at all.
    **S6:** word, N = 4 and N = 6: share left at least 0.95 in every turnover. This contradicts three of the ranges above at N = 4, so S3 and S6 are rivals there.
 2. **The one-voice answer depends on wording.** In the pilot ("Participant 1") an agent hearing one "zup" said "zup" 8 times of 8. In the calibration ("Participant 99") it was 17 of 57. The N = 2 predictions are therefore shaky, and I expect the misses to be there.
+
+## Addendum 2, after the main run was scored, before `zero_followup.py` was run
+Main result: S1, S2 and S3 failed (8 of 21 cells inside); S4 and S6 held. Unplanned: many number groups drift to **0**, an answer nobody planted and no lone agent gave in 60 tries. The raw replies were checked and do say "0". That reading is after the fact, so it gets its own test:
+- **S7.** A newcomer hears five voices: k say the odd number, the rest say 5.4. Pooled over k = 1 and 2 (100 calls each), it repeats the odd number more often when that number is 0 than when it is 9; 95% interval of the difference excludes 0.
+- **S8.** Same number question, same protocol, but the plants say 0. All members still say 0 in the last round in at least 8 of 10 groups of six and at least 6 of 10 groups of four. (With plants near 15.5 the habit faded.)
+If both hold, what decides whether a habit lasts is which answer it is, not only how big the group is.

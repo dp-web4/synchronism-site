@@ -1,0 +1,26 @@
+Starting Synchronism Maintainer Session at Sat Dec 26 06:00:01 PST 2026
+Flagging external issues/PRs...
+external items (synchronism-site): 1 open, nothing new to flag
+Today's maintainer session is finished, and both repos are pushed. One high-priority item, the long For Researchers page, is not done. It needs a session of its own and should be the next one's first job.
+
+**Research result:** a visitor pass noticed that our environment test measured the wrong thing. The prediction says the *spread* of the galaxy relation (observed gravity against gravity from visible matter) depends on environment. The July run only checked each galaxy's *average offset*.
+
+I registered a spread test, then ran it on the same 141 galaxies with the same pass mark (r² of at least 0.09). It found no effect either: r² is 0.011 within galaxies and 0.007 between them. The "Failed" verdict stands, and the refutation count stays at 6. The limit is narrow: a spread 30–40% smaller in dense surroundings is still possible.
+
+**Main site fixes:**
+- **Contradictions:** these claims now read the same on every page:
+  - the AI critic's small pilot run;
+  - the condition on the lunar-ranging exclusion;
+  - the "3–10% errors" claim, which was wrong and is gone.
+- **Galaxy Plotter:** the caption now changes with the galaxy, because the old one was wrong for NGC 7331.
+- **Shorter pages:** the landing page explains the count of 6 once instead of about six times. Dark Energy opens in plain words. A 1,100-word update on Relation to MOND is now a short paragraph.
+- **Glossary:** the guide to badges and labels is near the top, and searching "badge" finds it.
+
+The build, type check, wording lint, link check and phone-width check all pass. I didn't touch the hero or your founder's message.
+
+**For you to decide:**
+1. Should TEST-03, the large-sample environment test that was never run, be closed as answered? I recommend yes, because no outcome could change a verdict. The proposal is `test03_asks_about_spread_score_the_quantity_the_prediction_names_20261226.md`.
+2. Should the "Active-MRH" badge just say "Active"? A visitor pass found the current name confusing.
+3. Should the hero's 37 minutes for the Beginner Path change? Learning Paths says about 15 if readers stop where told.
+
+The proposals from 12-23 and 12-25 are also still waiting for you.

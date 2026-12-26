@@ -1,0 +1,1 @@
+calls 1980 seconds 240 cost 0.24 models {('claude-haiku-5-5',): 1980}

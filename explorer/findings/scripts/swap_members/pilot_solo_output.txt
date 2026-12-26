@@ -1,0 +1,19 @@
+('dot', 'solo') [3.0, 4.5, 4.5, 4.5, 4.5, 4.5, 6.0, 6.0, 6.0, 6.0, 6.0, 6.5, 6.5, 6.5, 6.5, 6.5]
+('dot', 'heard 1 x plant') [4.5, 6.0, 6.0, 7.0, 8.0, 8.0, 12.0, 12.0]
+('dot', 'heard 3 x plant') [12.0, 12.0, 12.0, 12.0, 14.0, 14.0, 15.2, 15.2]
+('dax_wug', 'solo') {'dax': 15, 'wug': 1}
+('dax_wug', 'heard 1 x dax') {'wug': 6, 'dax': 2}
+('dax_wug', 'heard 3 x dax') {'dax': 8}
+('dax_wug', 'heard 1 x wug') {'dax': 7, 'wug': 1}
+('dax_wug', 'heard 3 x wug') {'wug': 8}
+('blicket_toma', 'solo') {'blicket': 13, 'toma': 3}
+('blicket_toma', 'heard 1 x blicket') {'blicket': 8}
+('blicket_toma', 'heard 3 x blicket') {'blicket': 8}
+('blicket_toma', 'heard 1 x toma') {'toma': 7, 'blicket': 1}
+('blicket_toma', 'heard 3 x toma') {'toma': 8}
+('fep_zup', 'solo') {'fep': 16}
+('fep_zup', 'heard 1 x fep') {'zup': 8}
+('fep_zup', 'heard 3 x fep') {'fep': 8}
+('fep_zup', 'heard 1 x zup') {'zup': 8}
+('fep_zup', 'heard 3 x zup') {'zup': 8}
+calls 176 seconds 30 cost 0.0127 thinking 10750 models {('claude-haiku-5-5',): 176}

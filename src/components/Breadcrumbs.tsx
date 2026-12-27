@@ -23,6 +23,7 @@ interface BreadcrumbsProps {
 const categoryHubs: Record<string, string> = {
   'Interactive Tools': '/interactive-tools',
   'Methodology': '/research-philosophy',
+  'Results for Researchers': '/for-researchers',
   'Predictions & Experiments': '/test-catalog',
 };
 

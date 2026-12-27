@@ -193,7 +193,7 @@ export const terms: Record<string, TermDefinition> = {
     fullName: 'Something new from many parts',
     brief: 'When parts hold together long enough that the whole has behaviour of its own: molecules become a crystal, cells become a body, people become a city. The front-page question asks whether one process is behind all of these.',
     explanation: 'This project\u2019s working definition: an organisation counts as an entity at the next scale once it persists long enough to have recognisable dynamics and bulk properties. Its hypothesis adds that the new whole then changes what its parts favour. That is a hypothesis, not a result. For ice, textbook physics already covers every step, and nothing specific to this project has been tested on any other case. Nearest established work: phase transitions and the renormalization group in physics, Haken\u2019s synergetics, and causal emergence (Hoel).',
-    learnMore: '/for-researchers#prior-art',
+    learnMore: '/for-researchers/front-page-question#prior-art',
   },
   'local-preference': {
     term: 'Local preference',
@@ -206,7 +206,7 @@ export const terms: Record<string, TermDefinition> = {
     fullName: 'The whole acts back on its parts',
     brief: 'In the front-page hypothesis: once parts have formed something larger, it changes what those parts do next. A growing crystal guides where the next molecules settle. Physics has a name for this loop already: Haken\u2019s \u201ccircular causality\u201d.',
     explanation: 'The hypothesis says this loop is general. It has no measure attached and does not yet forbid anything, so it has not been tested. The density equation C(\u03C1) has no such loop in it.',
-    learnMore: '/for-researchers#prior-art',
+    learnMore: '/for-researchers/front-page-question#prior-art',
   },
   'phase transition': {
     term: 'Phase Transition',
@@ -495,7 +495,7 @@ export const terms: Record<string, TermDefinition> = {
     fullName: "Youden's J statistic",
     brief: 'A score for how well a yes/no test separates two classes: J = sensitivity + specificity \u2212 1. It runs from \u22121 to 1; 0 means no better than chance, 1 means perfect.',
     explanation: 'Used on this site for the A2ACW audit protocol: how well its "is this novel?" verdicts separate genuine discoveries from reparametrizations. On the one calibration set (six canonical discoveries) the literal rule flagged every discovery as prior art (specificity 0/6), and the interval quoted for J spans zero, so the protocol has shown it can demote claims but not that it can detect novel ones.',
-    learnMore: '/for-researchers#a2acw-open-question',
+    learnMore: '/for-researchers/ai-review#a2acw-open-question',
   },
   'badge-untested': {
     term: 'Untested (badge)',
@@ -1010,7 +1010,7 @@ export const terms: Record<string, TermDefinition> = {
     fullName: 'Cellular Automaton Interpretation (CAI)',
     brief: '\u2019t Hooft\u2019s deterministic Planck-scale automaton in which observers are patterns: the framework\u2019s nearest named predecessor.',
     explanation: 'Gerard \u2019t Hooft\u2019s Cellular Automaton Interpretation of Quantum Mechanics (Springer 2016; arXiv:1405.1548) models the world as a deterministic automaton at the Planck scale, with observers as patterns of it, and gets past Bell\u2019s theorem by superdeterminism. The research archive never cited it until the site did (2026-11-25). The site\u2019s comparison finds two differences, both costs to this framework: its stated update rule is a contraction (information is lost each tick), and its particles are lumps of the field, which \u2019t Hooft calls hopeless. \u2019t Hooft lists Lorentz invariance as unsolved in CAI.',
-    learnMore: '/for-researchers#cai-differences',
+    learnMore: '/for-researchers/what-differs#cai-differences',
   },
   'PPN': {
     term: 'PPN',

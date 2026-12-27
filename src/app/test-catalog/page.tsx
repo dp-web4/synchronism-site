@@ -84,6 +84,7 @@ export default function TestCatalog() {
           ))}
         </tbody>
       </table>
+      <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', margin: '0.4rem 0 0' }}>TEST-04a is a later variant of TEST-04 and is not one of the 26. It ran and was too weak to decide.</p>
       
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>

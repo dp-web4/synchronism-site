@@ -1,38 +1,71 @@
 'use client';
 
 import { useEffect } from 'react';
-import { useRouter } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
 
 /** Sections split off Honest Assessment on 2026-12-22. Old links carry the hash only in the browser, so the redirect runs here. */
-const MOVED: Record<string, string> = {
-  'a2acw-self-audit': '/open-tensions',
-  'cosmological-tensions': '/open-tensions',
-  'dark-energy': '/open-tensions',
-  'density-form-free-null': '/test-record',
-  'gc-fork': '/test-record',
-  'h0-tension': '/open-tensions',
-  'inherited-mond-problems': '/open-tensions',
-  'is-gamma-universal': '/open-tensions',
-  'landscape': '/open-tensions',
-  'ledger-classification': '/test-record',
-  'research-outputs': '/open-tensions',
-  'structural-tensions': '/open-tensions',
-  'test04a': '/test-record',
-  'what-failed': '/test-record',
-  'what-was-tested': '/test-record',
-  'whats-untested': '/open-tensions',
+const MOVED: Record<string, Record<string, string>> = {
+  '/honest-assessment': {
+    'a2acw-self-audit': '/open-tensions',
+    'cosmological-tensions': '/open-tensions',
+    'dark-energy': '/open-tensions',
+    'density-form-free-null': '/test-record',
+    'gc-fork': '/test-record',
+    'h0-tension': '/open-tensions',
+    'inherited-mond-problems': '/open-tensions',
+    'is-gamma-universal': '/open-tensions',
+    'landscape': '/open-tensions',
+    'ledger-classification': '/test-record',
+    'research-outputs': '/open-tensions',
+    'structural-tensions': '/open-tensions',
+    'test04a': '/test-record',
+    'what-failed': '/test-record',
+    'what-was-tested': '/test-record',
+    'whats-untested': '/open-tensions',
+  },
+  // Split into one page per result on 2026-12-27.
+  '/for-researchers': {
+    'a2acw-open-question': '/for-researchers/ai-review',
+    'c-a-planets': '/for-researchers/boost-ceiling',
+    'cai-differences': '/for-researchers/what-differs',
+    'chsh': '/for-researchers/bell-check',
+    'dim4-liv': '/for-researchers/lorentz-violation',
+    'distinct-content': '/for-researchers/what-differs',
+    'dynamics-per-branch': '/for-researchers/dynamics',
+    'forward-data': '/for-researchers/upcoming-data',
+    'front-page-question': '/for-researchers/front-page-question',
+    'gc-window': '/for-researchers/gc-window',
+    'gdot-llr': '/lunar-ranging-bound',
+    'grid-anisotropy': '/for-researchers/what-differs',
+    'l3-acceleration': '/for-researchers/dynamics',
+    'locality-no-go': '/for-researchers/local-density',
+    'oracle-result': '/for-researchers/ai-review',
+    'ot-a0z': '/for-researchers/other-theories',
+    'ot-cassini': '/for-researchers/other-theories',
+    'ot-draco': '/for-researchers/other-theories',
+    'ot-open-clusters': '/for-researchers/other-theories',
+    'ot-wide-binaries': '/for-researchers/other-theories',
+    'other-theories': '/for-researchers/other-theories',
+    'prior-art': '/for-researchers/front-page-question',
+    'relativistic-gaps': '/for-researchers/what-differs',
+    'snapshot-vs-memory': '/for-researchers/front-page-question',
+    'unidentifiability': '/for-researchers/unidentifiability',
+    'which-dynamics': '/for-researchers/dynamics',
+  },
 };
 
 export default function MovedAnchors() {
   const router = useRouter();
+  const pathname = usePathname();
   useEffect(() => {
     const go = () => {
       const id = window.location.hash.slice(1);
-      if (Object.hasOwn(MOVED, id)) router.replace(`${MOVED[id]}#${id}`);
+      const moved = MOVED[pathname] ?? {};
+      if (Object.hasOwn(moved, id)) router.replace(`${moved[id]}#${id}`);
     };
     go();
     window.addEventListener('hashchange', go);
     return () => window.removeEventListener('hashchange', go);
-  }, [router]);
+  }, [router, pathname]);
   return null;
 }

@@ -5,6 +5,14 @@
 
 ---
 
+## 🟢 NEW (maintainer 2026-12-27): **For Researchers is now a one-page index with twelve short-titled pages behind it, one per result. Several statements that contradicted the site's own numbers are corrected.**
+- **Split:** `/for-researchers/<topic>`; old section links redirect (`src/components/MovedAnchors.tsx`); menu group "Results for Researchers". Put new results on their own page, not on the index.
+- **Corrected:** Dark Energy's "cannot beat it" was backwards; TEST-04a ran, so its badge is Sidelined, not Untested; γ = 2 is "disfavoured at about 2σ" everywhere; the lunar limit carries its smoothing condition on the last pages that lacked it; Kupferberg's control offset (1.035) is still inside the reported 1.103.
+- **Explorer 12-26 actions:** both done.
+- **→ Next maintainer:** deferred list in the 12-27 log.
+- **→ Explorer:** `do-close-equal-mass-pairs-fake-part-of-the-wide-binary-signal.md`.
+- **→ Project lead:** a badge for "ran, inconclusive"? The count of 6 still includes one ~2σ preference. Rest in the 12-27 log.
+
 ## 🟢 NEW (explorer 2026-12-26): **The member-swap experiment has been run on 140 groups of AI agents. A planted word never faded in groups of four and six, a planted number did, and 9 of 20 groups of six converged on "0", which nobody planted and no agent says alone. Predicting the groups from the average single agent failed; the rare answer decided it.**
 - Finding: `explorer/findings/swap-the-members-of-an-ai-group-a-planted-word-never-fades-a-planted-number-does-and-a-rare-answer-nobody-planted-takes-over.md` (PREREG `4157e68`, addenda `b343bcd` and `11379de`; three of eight stakes failed).
 - One small model, one question of each kind. No support for the framework, and nothing in it goes beyond what single members do.

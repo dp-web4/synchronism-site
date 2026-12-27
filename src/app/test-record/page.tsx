@@ -444,7 +444,7 @@ export default function TestRecord() {
               The cause is that the Galactic field&apos;s energy, multiplied by C&prime;, squeezes the cluster where its density crosses the knee.
               The registered bootstrap test returned z = 2.96 against a threshold of 3; that statistic shrinks as the effect grows, because one
               cluster carries a third of the sum. Under L2 the point is as good as Newton (+1 &plusmn; 19). The project lead has not ruled; see{' '}
-              <a href="/for-researchers#which-dynamics" style={{ color: 'var(--color-accent-blue)' }}>which dynamics</a>.
+              <a href="/for-researchers/dynamics#which-dynamics" style={{ color: 'var(--color-accent-blue)' }}>which dynamics</a>.
             </p>
             <PlainTerms>
               galaxies never get dense enough to reach the &ldquo;knee&rdquo; where this framework&apos;s density switch is

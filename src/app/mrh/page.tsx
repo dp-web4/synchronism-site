@@ -16,6 +16,7 @@ export default function MRH() {
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         <p>
+          <strong>In one line: the MRH is the distance past which the rest of the world stops mattering to a thing.</strong>{' '}
           The Markov Relevancy Horizon (MRH) is a term proposed by Dennis Palatov, inspired
           by <strong>Markov blankets</strong> &mdash; a concept from probabilistic graphical models
           where a node&apos;s Markov blanket is the minimal set of other nodes that makes it
@@ -189,7 +190,7 @@ export default function MRH() {
           have been run. The framework asserts decoherence at the MRH boundary but supplies no rate, basis or
           environment model, so there is nothing yet to measure. The one concrete direction, intrinsic decoherence &prop; Dk&sup2; (door #3), is a direction, not a
           registered bet, and its natural rate is already excluded by nuclear stability; see{' '}
-          <Link href="/for-researchers#distinct-content" style={{ color: 'var(--color-accent-blue)' }}>the register</Link>.
+          <Link href="/for-researchers/what-differs#distinct-content" style={{ color: 'var(--color-accent-blue)' }}>the register</Link>.
         </p>
 
         <div style={{
@@ -218,7 +219,7 @@ export default function MRH() {
           <p style={{ margin: '0 0 0.6rem' }}>
             The galaxy sector advertises C as a function of <em>local</em> density &mdash; that is the whole
             reason it is claimed to be MRH-respecting, and the reason the{' '}
-            <Link href="/for-researchers#locality-no-go" style={{ color: 'var(--color-accent-blue)' }}>local-density no-go</Link>{' '}
+            <Link href="/for-researchers/local-density#locality-no-go" style={{ color: 'var(--color-accent-blue)' }}>local-density no-go</Link>{' '}
             bites. But look at what the mechanism actually evaluates. Two of its three inputs are imported
             from outside any local neighborhood:
           </p>

@@ -74,7 +74,8 @@ export default function HonestAssessment() {
           <strong>On the Beginner Path? You&apos;re done.</strong> You know what was proposed and how it failed. The
           front-page question is still open. An answer would be a rule that says what ice, cells and cities must <em>all</em> do, and that we could
           check and find false. This project has not written one yet.
-          Everything below is the audit trail, written for physicists. The <Link href="/glossary" style={{ color: 'var(--color-accent-blue)' }}>Glossary</Link> is a reference, not another step.
+          To see something still being tried, read <a href="https://github.com/dp-web4/synchronism-site/blob/main/explorer/findings/swap-the-members-of-an-ai-group-a-planted-word-never-fades-a-planted-number-does-and-a-rare-answer-nobody-planted-takes-over.md" style={{ color: 'var(--color-accent-blue)' }}>what happened when we swapped the members of an AI group</a>.
+          Everything below is the audit trail, written for physicists.
         </p>
 
       </div>
@@ -146,7 +147,7 @@ export default function HonestAssessment() {
         <p id="union" style={{ margin: '0 0 0.5rem', color: 'var(--color-text-secondary)', scrollMarginTop: '5rem' }}>
           <strong style={{ color: 'var(--color-text-primary)' }}>What would refute the whole family?</strong>{' '}
           Read as the <em>union</em> of the variants actually written down, the family has a failure condition that does not wait on any decision:
-          every row of the function &times; instrument matrix excluded (<Link href="/for-researchers#dynamics-per-branch" style={{ color: 'var(--color-accent-blue)' }}>dynamics by branch</Link>;
+          every row of the function &times; instrument matrix excluded (<Link href="/for-researchers/dynamics#dynamics-per-branch" style={{ color: 'var(--color-accent-blue)' }}>dynamics by branch</Link>;
           explorer 2026-11-29). On data already in hand that condition is met inside the framework&apos;s own &gamma; range, in the &ldquo;excluded or losing&rdquo; sense: of the three cells that were open on 2026-11-30, the third has now been run and is closed, and the other two are losing without being excluded. The three cells:
           (i) density-keyed laws at &gamma; = 2 with a knee at or below 10<sup>&minus;3</sup> M<sub>&#x2609;</sub>/pc&sup3;, which survive lunar ranging but lose on SPARC like every density-keyed law;
           (ii) the algebraic acceleration-keyed reading with no external-field effect, which is not a field theory, passes perihelia only at &gamma; &#x2273; 0.87, and is already
@@ -389,7 +390,7 @@ export default function HonestAssessment() {
           boost C(a) caps gravitational amplification at 1/Ω<sub>m</sub>&nbsp;=&nbsp;3.17 — the framework&apos;s
           structural difference from MOND in the low-acceleration regime, where these tests live. (The other one is its
           exponent 0.618, which matters above about 2a<sub>0</sub>: there it boosts more than MOND, and planetary perihelia exclude that
-          tail; see <Link href="/for-researchers#c-a-planets" style={{ color: '#f59e0b' }}>For Researchers</Link>.) (The one other structural feature anywhere is the
+          tail; see <Link href="/for-researchers/boost-ceiling#c-a-planets" style={{ color: '#f59e0b' }}>For Researchers</Link>.) (The one other structural feature anywhere is the
           dark-energy sign lock: the sector is freezing-class. DESI DR2 leans against freezing, but the family contains
           &Lambda;CDM at &gamma;&nbsp;=&nbsp;&frac12;, so its kill fires only when &Lambda;CDM&apos;s does, and on the local-density
           reading P(k) already pins it to &Lambda;. See{' '}
@@ -471,9 +472,9 @@ export default function HonestAssessment() {
           Details: <a href="/dark-energy#growth-readings" style={{ color: 'var(--color-accent-blue)' }}>/dark-energy, growth readings</a>.
         </p>
         <p style={{ color: 'var(--color-text-secondary)' }}>
-          <strong>(2) RAR Transition Shape (2026-05-21):</strong> The one non-degenerate galaxy-scale
-          discriminating test — whether the compander&apos;s transition curve (γ=2) differs from McGaugh&apos;s MOND
-          interpolating function — was run on 2807 real SPARC points. γ=2 scores ΔBIC=+184 with the points treated as independent;
+          <strong>(2) RAR Transition Shape (2026-05-21):</strong> This galaxy-scale test can tell the two
+          laws apart only with &gamma; held at 2; with &gamma; free it cannot. The question, whether the compander&apos;s transition curve (γ=2) differs from McGaugh&apos;s MOND
+          interpolating function, was run on 2807 real SPARC points. γ=2 scores ΔBIC=+184 with the points treated as independent;
           with each law&apos;s own &Upsilon; it is +46 by point and +2.7 with the galaxy as the unit, about 2σ &mdash; disfavoured, not decisive. Free-γ converges to γ≈0.49&nbsp;=&nbsp;MOND, with RMS identical to McGaugh (&Upsilon; frozen at 0.5, unweighted; with per-galaxy nuisances refitted, &#x03B3;&#x0302; &asymp; 0.6 [0.43, 0.95]; the pin then sits at z = 1.9&ndash;2.3 galaxy-level).
         </p>
         <p style={{ color: 'var(--color-text-secondary)' }}>

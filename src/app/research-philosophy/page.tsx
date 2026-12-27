@@ -53,7 +53,7 @@ export default function ResearchPhilosophy() {
           <div className="card">
             <h3>3. Honest Labeling</h3>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-              Every parameter is labeled as either <strong>derived</strong> (from first principles)
+              Every parameter is labeled as <strong>derived</strong> (from first principles), <strong>chosen</strong> (put in by hand)
               or <strong>fitted</strong> (calibrated to data). Every claim carries a status badge, except withdrawn ones.
               No hiding the ball.
             </p>
@@ -260,7 +260,7 @@ export default function ResearchPhilosophy() {
           modest-novelty results published after the models&apos; training cutoff; it is unrun (routed to the project lead since 2026-09-10).
           Arm-by-arm numbers, the class convention and
           the intervals are on{' '}
-          <a href="/for-researchers#a2acw-open-question" style={{ color: 'var(--color-accent-blue)' }}>For Researchers</a>; the
+          <a href="/for-researchers/ai-review#a2acw-open-question" style={{ color: 'var(--color-accent-blue)' }}>For Researchers</a>; the
           protocol and prior art are on the <a href="/a2acw" style={{ color: 'var(--color-accent-blue)' }}>A2ACW page</a>.
         </p>
         <details style={{ margin: '0 0 1rem' }}>

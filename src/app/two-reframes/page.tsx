@@ -119,7 +119,7 @@ export default function TwoReframes() {
             interpretation, whose update must be a permutation. If the lock is <em>emergent</em>, with the phase locking while the
             information spreads into the rest of the lattice, it is decoherence. Standard QM and &apos;t Hooft already put
             measurement there. Only the emergent reading fits a reversible substrate, and it adds nothing to either
-            (<Link href="/for-researchers#cai-differences" style={{ color: 'var(--color-accent-blue)' }}>how the substrate differs from CAI</Link>).
+            (<Link href="/for-researchers/what-differs#cai-differences" style={{ color: 'var(--color-accent-blue)' }}>how the substrate differs from CAI</Link>).
           </p>
           <p style={{ margin: 0 }}>
             <strong>What would make it a prediction?</strong> A finite scan period T<sub>scan</sub>. With one, measurement
@@ -266,7 +266,7 @@ export default function TwoReframes() {
             question is whether this substrate supplies that bit between two measurements too far apart for light to connect
             them. Doing that needs a preferred frame (a &ldquo;now&rdquo; shared across space), which is what the framework&apos;s
             absolute time already assumes, and a preferred frame carries a Lorentz-violation cost already priced on{' '}
-            <Link href="/for-researchers#dim4-liv" style={{ color: 'var(--color-accent-blue)' }}>For Researchers (the dim-4 LIV row, Audited-Negative)</Link>.
+            <Link href="/for-researchers/lorentz-violation#dim4-liv" style={{ color: 'var(--color-accent-blue)' }}>For Researchers (the dim-4 LIV row, Audited-Negative)</Link>.
             Building such a substrate would be exactly the &ldquo;conditional setting-dependence&rdquo; the verdict below says
             the ontology would have to supply. It would be nonlocal the way Bohmian mechanics is: a choice about the ontology,
             not a loophole in Bell. (Until 2026-10-24 this sentence called the class &ldquo;<em>untested</em>, not
@@ -352,9 +352,9 @@ export default function TwoReframes() {
           so that length contraction and time dilation are the geometry of how different integration windows
           reconstruct the same ticks. That is a hope, not a result. On a grid where signals move one cell per
           tick, the reconstruction cannot be exactly Lorentzian: the grid&apos;s dispersion picks up a
-          direction-dependent p<sup>4</sup> term (<Link href="/for-researchers#grid-anisotropy" style={{ color: 'var(--color-accent-blue)' }}>For
+          direction-dependent p<sup>4</sup> term (<Link href="/for-researchers/what-differs#grid-anisotropy" style={{ color: 'var(--color-accent-blue)' }}>For
           Researchers</Link>), and generic lattice effects at the lowest order sit 15&ndash;27 orders of magnitude
-          above the bounds (<Link href="/for-researchers#dim4-liv" style={{ color: 'var(--color-accent-blue)' }}>dim-4 row</Link>).
+          above the bounds (<Link href="/for-researchers/lorentz-violation#dim4-liv" style={{ color: 'var(--color-accent-blue)' }}>dim-4 row</Link>).
           Hiding the grid&apos;s rest frame from experiments at the 10<sup>&minus;18</sup>&ndash;10<sup>&minus;30</sup> level is
           an open problem the framework has not solved.
         </p>

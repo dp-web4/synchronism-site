@@ -171,7 +171,7 @@ export default function MeasurementWithoutObservers() {
           Tsirelson&apos;s bound. This one does not. The framework&apos;s own local single-observer construction was run and caps at
           S &le; 2, which Bell&apos;s theorem guarantees for any local model, and the nonlocal-grid variant sits at S = 2 as well.
           Reaching 2&radic;2 would need an entanglement-like primitive the ontology does not contain. Details:{' '}
-          <Link href="/for-researchers#chsh" style={{ color: 'var(--color-accent-blue)' }}>For Researchers, CHSH</Link>.
+          <Link href="/for-researchers/bell-check#chsh" style={{ color: 'var(--color-accent-blue)' }}>For Researchers, CHSH</Link>.
         </p>
         <p style={{ color: 'var(--color-text-secondary)' }}>
           Six experiment classes were sketched (Sessions #368-370) to test whether

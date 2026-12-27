@@ -100,7 +100,7 @@ export const FRAMEWORK_CONTENT_CRITERION =
  * and absent from /for-researchers' DR4 row. Every page that discusses it renders this.
  */
 export const GAMMA2_OWN_UPSILON_SENTENCE =
-  'Both numbers hold Υ_disk = 0.5 for both laws. With one global Υ per law (γ = 2 best at 0.61, McGaugh at 0.54; same parameter count), ΔBIC is +46 by point (galaxy-block bootstrap 95%: −26 to +132) and +2.7 by galaxy. A noise-free twin puts a McGaugh world at +44 and a γ = 2 world at −43, so the data sit about 2σ from a γ = 2 world, in line with the 1.9–2.3σ from per-galaxy nuisances. Read this row as disfavoured at about 2σ. (maintainer/scripts/gamma2_global_upsilon_per_law.py, PREREG 5a95614; twin post-hoc.)';
+  'With one global Υ per law (γ = 2 best at 0.61, McGaugh at 0.54; same parameter count), ΔBIC is +46 by point (galaxy-block bootstrap 95%: −26 to +132) and +2.7 by galaxy. A noise-free twin puts a McGaugh world at +44 and a γ = 2 world at −43, so the data sit about 2σ from a γ = 2 world, in line with the 1.9–2.3σ from per-galaxy nuisances. Read this row as disfavoured at about 2σ. (maintainer/scripts/gamma2_global_upsilon_per_law.py, PREREG 5a95614; twin post-hoc.)';
 
 /**
  * One short verdict for the γ = 2 pin, for tool pages and tables (2026-12-04). Three tool pages still gave only
@@ -168,9 +168,10 @@ export const TEST10_ONE_STATEMENT =
 /** TEST-04a, one status everywhere (2026-11-20). A technical-writer persona found it "Failed" on Honest Assessment,
  *  "Untested / underpowered (not Failed)" on Tier 1 and the Test Roadmap, "Kill Triggered" on /cosmology-predictions, and three
  *  σ figures in the glossary with no sentence tying them together. */
-export const TEST04A_BADGE = 'untested' as const;
+/* 2026-12-27: was 'untested', whose definition is "not yet run"; this test ran. Parked until the registration is tightened = Sidelined. */
+export const TEST04A_BADGE = 'sidelined' as const;
 export const TEST04A_BADGE_LABEL =
-  'Untested — underpowered as registered; not counted (its mechanism was withdrawn in August 2026)';
+  'Sidelined — it ran, and was too weak to decide (underpowered as registered); not counted; its mechanism was withdrawn in August 2026';
 export const TEST04A_SIGMA_SENTENCE =
   'Three σ figures appear for TEST-04a, and they measure three different things. 2.4σ is the miss on σ₈, a GR-conditioned amplitude the test did not register. About 1.5σ is the distance from the prediction (fσ₈ = 0.418) to DESI DR1\u2019s LRG1 value (0.516 +0.057/−0.066). About 0.9σ is how far that value sits past the registered 0.46 threshold, against a demand of more than 3σ. On the registered statistic the test is underpowered; it is not a refutation and not a pass.';
 
@@ -365,12 +366,12 @@ export const EXCLUSION_ROWS: ExclusionRow[] = [
     data: 'Planetary perihelion precessions (EPM2011, six planets)',
     strength: 'Excluded at |z| 2×10⁴ (Jupiter) to 2×10⁷ (Mars); no a₀ above ~10⁻²¹ m/s² passes. Escape: restrict the law to galaxies, which no document does',
     counted: 'No (second root under #1–#2)',
-    where: '/for-researchers#c-a-planets',
+    where: '/for-researchers/boost-ceiling#c-a-planets',
   },
   {
     what: 'The density-keyed law in the Solar neighbourhood',
     data: 'Lunar laser ranging (Ġ/G); Big Bang nucleosynthesis',
-    strength: 'LLR excludes 68 of 74 grid laws at a 1 pc smoothing length with a Gaussian kernel put in by hand (0 with a scalar field\'s Yukawa kernel; Sun\'s own mass in the kernel; 70–72 without it); BBN excludes the archive knee at 17–36σ',
+    strength: 'LLR excludes 68 of 74 grid laws at a 1 pc smoothing length with a Gaussian kernel put in by hand (0 with a scalar field\'s Yukawa kernel; Sun\'s own mass in the kernel; 70–72 without it); BBN excludes the archive knee, which lands far outside the measured 2σ range (0.94–1.05)',
     counted: 'No (same decision)',
     where: '/wide-binaries',
   },

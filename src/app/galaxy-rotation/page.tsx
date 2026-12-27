@@ -294,7 +294,7 @@ export default function GalaxyRotation() {
         </p>
 
         <div style={{ borderLeft: '3px solid #ef4444', background: 'rgba(239,68,68,0.06)', borderRadius: '0.375rem', padding: '0.875rem 1rem', marginTop: '1.5rem', marginBottom: '1.5rem' }}>
-          <h2 style={{ color: '#ef4444', marginTop: 0, fontSize: '1.1rem' }}>RAR Transition Shape: The Decisive Test — CLOSED (2026-05-21)</h2>
+          <h2 style={{ color: '#ef4444', marginTop: 0, fontSize: '1.1rem' }}>RAR transition shape: γ = 2 is disfavoured at about 2σ</h2>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
             The environment-dependent scatter tests (TEST-01, TEST-05) probe the <em>size</em> of
             deviations from MOND&apos;s RAR. A more fundamental question is whether the compander&apos;s
@@ -335,7 +335,7 @@ export default function GalaxyRotation() {
                   <td style={{ textAlign: 'right', padding: '0.25rem 0.75rem' }}>0.1443</td>
                   <td style={{ textAlign: 'right', padding: '0.25rem 0.75rem' }}>+46</td>
                   <td style={{ textAlign: 'right', padding: '0.25rem 0.75rem' }}>+2.7</td>
-                  <td style={{ padding: '0.25rem 0', color: '#f59e0b' }}><strong>current</strong> (about 2σ)</td>
+                  <td style={{ padding: '0.25rem 0', color: '#f59e0b' }}><strong>current</strong> (about 2σ, measured against simulated data, not read off the +2.7)</td>
                 </tr>
                 <tr>
                   <td style={{ padding: '0.25rem 0.75rem 0.25rem 0' }}>Compander μ, γ=2 pinned</td>
@@ -458,7 +458,7 @@ export default function GalaxyRotation() {
             a&#x2080; &rarr; 2a&#x2080;. (&ldquo;&#x03B3; = &frac12;&rdquo; is an L2 statement, the algebraic or plain field-equation wiring. Under the
             action-derived L3 wiring the effective μ is C + &frac12;xC&prime;, which at &#x03B3; = &frac12; is x(x+3)/(x+2)&sup2;, <em>not</em> &#x03BC;<sub>simple</sub>: its deep limit is 3x/4, so a&#x2080; = (4/3)a&#x2080;&prime; there, not 2a&#x2080;&prime;. Near the fitted value a tanh-log curve matches it to about 0.001 dex, so the same
             galaxy fit sits at &#x03B3; &asymp; 0.44 with equal RMS. The match is approximate: for &#x03B3; &gt; 1, &mu;<sub>eff</sub> overshoots 1
-            (by 0.9% at &#x03B3; = 2, near x = 1.6), which no tanh-log curve does. <strong>Which equation each test used:</strong> the SPARC fits and the Galaxy Plotter use the algebraic &#x03BC;-form g<sub>bar</sub> = g<sub>obs</sub>&middot;C; TEST-25&apos;s Cassini quadrupole uses the quasi-linear (QUMOND) field equation built from that same &#x03BC; = C (code: <code style={{ fontSize: '0.78rem' }}>TanhLogNu</code> in Synchronism/simulations/sparc_cassini_q2.py); TEST-09/10 use the floored g<sub>bar</sub>-keyed division. The L3 action does no better in the Solar System (run 2026-12-16: <Link href="/for-researchers#l3-acceleration" style={{ color: 'var(--color-accent-blue)' }}>perihelion floor &gamma; = 0.82, Cassini unchanged</Link>). That L3 is the <em>acceleration-keyed</em>{' '}
+            (by 0.9% at &#x03B3; = 2, near x = 1.6), which no tanh-log curve does. <strong>Which equation each test used:</strong> the SPARC fits and the Galaxy Plotter use the algebraic &#x03BC;-form g<sub>bar</sub> = g<sub>obs</sub>&middot;C; TEST-25&apos;s Cassini quadrupole uses the quasi-linear (QUMOND) field equation built from that same &#x03BC; = C (code: <code style={{ fontSize: '0.78rem' }}>TanhLogNu</code> in Synchronism/simulations/sparc_cassini_q2.py); TEST-09/10 use the floored g<sub>bar</sub>-keyed division. The L3 action does no better in the Solar System (run 2026-12-16: <Link href="/for-researchers/dynamics#l3-acceleration" style={{ color: 'var(--color-accent-blue)' }}>perihelion floor &gamma; = 0.82, Cassini unchanged</Link>). That L3 is the <em>acceleration-keyed</em>{' '}
             action, L = (1/8&pi;G)&thinsp;C(|&nabla;&Phi;|/a&#x2080;&prime;)&thinsp;|&nabla;&Phi;|&sup2;, an AQUAL-type Lagrangian; the density-keyed action
             gives a different equation, see the fold at the end of this page.) <strong>x is defined once, and it matters which:</strong> here x = g<sub>obs</sub>/a&#x2080;&prime;, and
             the fit solves g<sub>bar</sub> = g<sub>obs</sub>&middot;C(g<sub>obs</sub>/a&#x2080;&prime;) implicitly for g<sub>obs</sub>, the
@@ -578,7 +578,7 @@ export default function GalaxyRotation() {
             <strong>Density-keyed</strong>: L = (1/8&pi;G)&thinsp;C(&rho;)&thinsp;|&nabla;&Phi;|&sup2; + &rho;&Phi;. Varying &Phi; gives
             &nabla;&middot;[C(&rho;)&nabla;&Phi;] = 4&pi;G&rho;. Varying the matter adds a striction force proportional to C&prime;(&rho;)|&nabla;&Phi;|&sup2;&nabla;&rho;. The globular-cluster,
             lunar-ranging and disc-equilibrium results &ldquo;under L3&rdquo; use this one. See{' '}
-            <Link href="/for-researchers#dynamics-per-branch" style={{ color: 'var(--color-accent-blue)' }}>dynamics per branch</Link>.
+            <Link href="/for-researchers/dynamics#dynamics-per-branch" style={{ color: 'var(--color-accent-blue)' }}>dynamics per branch</Link>.
           </p>
         </details>
 

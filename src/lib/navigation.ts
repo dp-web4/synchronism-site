@@ -458,7 +458,7 @@ export const navigationTree: NavigationTree = {
     },
   ],
 
-  'Methodology': [
+  'Results for Researchers': [
     {
       title: 'For Researchers: What You Can Reuse',
       href: '/for-researchers',
@@ -474,6 +474,93 @@ export const navigationTree: NavigationTree = {
       prerequisites: ['/for-researchers'],
       related: ['/for-researchers', '/wide-binaries', '/critical-density'],
     },
+    {
+      title: 'Coherence and Emergence: Where the Question Stands',
+      href: '/for-researchers/front-page-question',
+      desc: 'What the front-page hypothesis adds to Haken, Landau and the renormalization group (so far nothing), and what the toy runs showed',
+      keywords: ['emergence', 'feedback', 'synergetics', 'Haken', 'Landau', 'renormalization', 'causal emergence', 'prior art', 'toy runs'],
+      related: ['/for-researchers', '/first-encounter', '/mrh'],
+    },
+    {
+      title: 'Results About Other People’s Theories',
+      href: '/for-researchers/other-theories',
+      desc: 'Wide binaries, open clusters, Cassini, Draco and a₀(z): five results that bear on MOND and its rivals',
+      keywords: ['wide binaries', 'companion', 'open clusters', 'Hyades', 'modified inertia', 'Cassini', 'Draco', 'dwarf spheroidal', 'a0(z)', 'MOND'],
+      related: ['/for-researchers', '/wide-binaries', '/lunar-ranging-bound', '/mond-unification'],
+    },
+    {
+      title: 'Which Equation of Motion Each Verdict Used',
+      href: '/for-researchers/dynamics',
+      desc: 'Two candidate dynamics (L2 and L3), four functions called C, and which one each test ran on',
+      keywords: ['L2', 'L3', 'dynamics', 'striction', 'AQUAL', 'QUMOND', 'field equation', 'which C', 'Refracted Gravity', 'force law'],
+      related: ['/for-researchers', '/coherence-function', '/test-record', '/lunar-ranging-bound'],
+    },
+    {
+      title: 'Everything That Differs From Known Physics',
+      href: '/for-researchers/what-differs',
+      desc: 'A register of each item that differs from MOND, ΛCDM or standard quantum mechanics, with status, prior art and cheapest test',
+      keywords: ['register', 'distinct', 'novel', 'dispersion', 'cellular automaton', 't Hooft', 'CAI', 'stencil', 'GW170817', 'CMB', 'covariant'],
+      related: ['/for-researchers', '/for-researchers/lorentz-violation', '/two-reframes', '/fundamentals'],
+    },
+    {
+      title: 'The Boost Ceiling: What SPARC Rules Out',
+      href: '/for-researchers/boost-ceiling',
+      desc: 'The framework caps how much gravity can be boosted at 3.17. Galaxies need more, and the same function fails on the planets',
+      keywords: ['boost ceiling', 'cap', 'TEST-09', 'TEST-10', 'floor', 'nested', 'perihelion', 'C_a', 'SPARC'],
+      related: ['/for-researchers', '/galaxy-rotation', '/tier-1-existing', '/honest-assessment'],
+    },
+    {
+      title: 'Why Local Density Can’t Replace Acceleration',
+      href: '/for-researchers/local-density',
+      desc: 'A gravity law keyed on local density needs a threshold that falls as V⁻² to follow MOND. The archive’s rises',
+      keywords: ['no-go', 'locality', 'local density', 'RAR', 'BTFR', 'knee', 'rho_crit', 'velocity exponent', 'symmetron', 'superfluid'],
+      related: ['/for-researchers', '/critical-density', '/galaxy-rotation', '/for-researchers/unidentifiability'],
+    },
+    {
+      title: 'Lorentz Violation on an Absolute-Time Grid',
+      href: '/for-researchers/lorentz-violation',
+      desc: 'A grid with a universal clock should show Lorentz violation 15 to 27 orders of magnitude above the limits, unless something protects it',
+      keywords: ['LIV', 'Lorentz', 'dim-4', 'absolute time', 'grid', 'Collins', 'naturalness', 'SME', 'custodial'],
+      related: ['/for-researchers', '/for-researchers/what-differs', '/two-reframes', '/fundamentals'],
+    },
+    {
+      title: 'The Bell Test on This Framework’s Substrate',
+      href: '/for-researchers/bell-check',
+      desc: 'Every substrate built here stays at or below the classical limit, S ≤ 2; experiments exceed it',
+      keywords: ['Bell', 'CHSH', 'entanglement', 'no-signalling', 'local realism', 'superdeterminism', 'measurement protocol'],
+      related: ['/for-researchers', '/entanglement-coherence', '/measurement-without-observers', '/two-reframes'],
+    },
+    {
+      title: 'When γ and the Knee Can’t Be Measured Separately',
+      href: '/for-researchers/unidentifiability',
+      desc: 'If a density law’s knee lies above every sampled density, only the ratio γ/ρ_crit can be measured',
+      keywords: ['unidentifiable', 'degeneracy', 'knee', 'gamma', 'rho_crit', 'interpolating function'],
+      related: ['/for-researchers', '/critical-density', '/gamma-parameter', '/for-researchers/local-density'],
+    },
+    {
+      title: 'What Globular Clusters Exclude',
+      href: '/for-researchers/gc-window',
+      desc: '42 clusters rule out a range of knees for density-keyed gravity, under one of the two candidate force laws',
+      keywords: ['globular clusters', 'gc-window', 'knee', 'density-keyed', 'residual', 'EFE', 'P611.2'],
+      related: ['/for-researchers', '/test-record', '/for-researchers/dynamics', '/critical-density'],
+    },
+    {
+      title: 'What Upcoming Data Can Still Change',
+      href: '/for-researchers/upcoming-data',
+      desc: 'Gaia DR4, BIG-SPARC and DESI DR3 can remove options, but none can confirm a novel prediction',
+      keywords: ['Gaia DR4', 'BIG-SPARC', 'DESI', 'RC100', 'forward data', 'upcoming', 'fsigma8'],
+      related: ['/for-researchers', '/wide-binaries', '/dark-energy', '/test-catalog'],
+    },
+    {
+      title: 'Can AI Reviewers Recognise a New Result?',
+      href: '/for-researchers/ai-review',
+      desc: 'Two observations about AI-run science: where the refutations came from, and how often an AI critic calls a fresh result known',
+      keywords: ['A2ACW', 'audit', 'AI review', 'oracle', 'novelty', 'specificity', 'AI for science', 'debate'],
+      related: ['/for-researchers', '/a2acw', '/research-philosophy', '/autonomous-research'],
+    },
+  ],
+
+  'Methodology': [
     {
       title: 'Research Philosophy',
       href: '/research-philosophy',
@@ -756,7 +843,7 @@ const SEARCH_ANCHORS: NavItem[] = [
   },
   {
     title: 'Is this just Landau, RG or Haken?',
-    href: '/for-researchers#prior-art',
+    href: '/for-researchers/front-page-question#prior-art',
     desc: 'Prior art for the front-page question',
     keywords: ['emergence', 'feedback', 'synergetics', 'Haken', 'Landau', 'renormalization', 'causal emergence', 'prior art'],
   },

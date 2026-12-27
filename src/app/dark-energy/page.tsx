@@ -26,8 +26,8 @@ export default function DarkEnergy() {
           the coherence framework say anything about it?
         </p>
         <p>
-          <strong>The answer, in one sentence:</strong> no, because the equation contains the standard picture (&Lambda;CDM) as a special case, so it cannot
-          beat it, and its only other branch, dark energy that settles toward a constant, was published in 2002 (Freese &amp; Lewis&apos;s Cardassian model).
+          <strong>The answer, in one sentence:</strong> no. Its dark energy can only settle toward a constant from one side, and the data
+          lean to the other side, so its best fit is the standard picture (&Lambda;CDM) itself. The settling branch was already published in 2002 (Freese &amp; Lewis&apos;s Cardassian model).
         </p>
         <details>
           <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)' }}>The answer in full, for physicists</summary>
@@ -314,7 +314,7 @@ export default function DarkEnergy() {
           <strong style={{ color: '#f59e0b' }}>The escape condition, stated exactly:</strong> an interior maximum
           of &rho;<sub>DE</sub>(x). Producing one requires either a new functional commitment for C &mdash; nothing
           in the archive proposes one &mdash; or an independent scalar degree of freedom not slaved to the matter
-          density, at which point the model is generic quintessence and the framework contributes nothing. This is
+          density, at which point the model is an existing one (two fields, a braided field or a non-minimally coupled one; a single canonical scalar field cannot cross w = &minus;1) and the framework contributes nothing. This is
           what any future rescue must exhibit, recorded before DR3 so it cannot be retrofitted after.
         </div>
       </section>

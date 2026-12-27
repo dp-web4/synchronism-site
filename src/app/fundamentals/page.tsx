@@ -59,7 +59,7 @@ export default function Fundamentals() {
           <p style={{ margin: 0 }}>
             <strong>Parallel update</strong>: all cells step at once, so no scan order picks out a direction. The grid itself still does:
             at one cell per tick, every stable rule found so far treats its axes and diagonals differently
-            (<Link href="/for-researchers#distinct-content" style={{ color: 'var(--color-accent-blue)' }}>register</Link>).
+            (<Link href="/for-researchers/what-differs#distinct-content" style={{ color: 'var(--color-accent-blue)' }}>register</Link>).
             The CRT analogy describes how observers <em>sample</em> a fast-cycling process &mdash; not how the substrate updates.
             Entanglement is a global tension pattern resolved simultaneously everywhere, not a signal transmitted between locations.
           </p>
@@ -131,7 +131,7 @@ export default function Fundamentals() {
             Grid patterns that hold together do exist, but in a different rule: a wave equation, which has inertia, with a term that
             pulls a lump together. That is textbook physics, and it is not the saturation rule. Which rule the framework should adopt
             is undecided. Until one is chosen, there is no substrate theory to test (
-            <Link href="/for-researchers#distinct-content" style={{ color: 'var(--color-accent-blue)' }}>the runs</Link>).
+            <Link href="/for-researchers/what-differs#distinct-content" style={{ color: 'var(--color-accent-blue)' }}>the runs</Link>).
           </p>
         </div>
 

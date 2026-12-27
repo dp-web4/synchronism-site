@@ -435,7 +435,7 @@ export default function OpenTensions() {
           Silk 2005) and can only make it worse. Above about 2a<sub>0</sub> the order flips: C<sub>a</sub>&apos;s exponent 0.618 makes it
           return to Newton more slowly than MOND, so it boosts <em>more</em> (1.15 vs 1.09 at 10a<sub>0</sub>), and in the Solar System that
           slow return is excluded by planetary perihelia by 4&ndash;7 orders of magnitude (see{' '}
-          <Link href="/for-researchers#c-a-planets" style={{ color: 'var(--color-accent-blue)' }}>For Researchers</Link>). The Bullet Cluster&apos;s
+          <Link href="/for-researchers/boost-ceiling#c-a-planets" style={{ color: 'var(--color-accent-blue)' }}>For Researchers</Link>). The Bullet Cluster&apos;s
           lensing&ndash;gas offset and the CMB peak heights need something that behaves like cold dark matter. The framework&apos;s own
           dark-energy sector already needs cold dark matter put in by hand (2026-09-22), and adding a real halo on top of the galaxy
           boost counts it twice (+0.28 dex on SPARC, explorer 2026-09-22). Which dark-matter story the framework keeps is an open

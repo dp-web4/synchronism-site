@@ -108,7 +108,7 @@ export default function WideBinaries() {
             G<sub>BBN</sub> = G<sub>bare</sub>, while G<sub>lab</sub> = G<sub>bare</sub>/C(&#x03C1;<sub>local</sub>). The density-keyed law therefore predicts
             G<sub>BBN</sub>/G<sub>lab</sub> = C(&#x03C1;<sub>local</sub>), which is the absolute boost turned upside down. The light-element abundances measure that
             ratio: G<sub>BBN</sub>/G<sub>0</sub> = 0.99 (+0.06/&minus;0.05) at 2&sigma; (Alvey, Sabti, Escudero &amp; Fairbairn, EPJC 80, 148, 2020,
-            arXiv:1910.10730). Against it: the archive knee (0.42) predicts 0.095&ndash;0.57 (0.37&ndash;0.57 for the two &#x03B3; = 2 forms) and is excluded at 17&ndash;36&sigma;; the measured velocity-blind knee
+            arXiv:1910.10730). Against it: the archive knee (0.42) predicts 0.095&ndash;0.57 (0.37&ndash;0.57 for the two &#x03B3; = 2 forms) and is far outside the measured 2&sigma; range (0.94&ndash;1.05); the measured velocity-blind knee
             (0.161) predicts 0.21&ndash;0.80, excluded at 7.5&ndash;31&sigma;; Refracted Gravity&apos;s knee (0.0083) at &#x03B3; = 0.489 predicts 0.84&ndash;0.89, excluded
             at 4&ndash;6&sigma;; at &#x03B3; = 2 that knee is Newtonian and passes. Ranges cover &#x03B3; = 2 and 0.489, floored and unfloored C. This is a third root for the
             amplitude, independent of SPARC, and unlike lunar ranging it needs no assumption about how density varies along the Sun&apos;s path. It excludes

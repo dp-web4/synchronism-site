@@ -24,6 +24,14 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    # Added 2026-12-27 (visitor log 2026-12-27).
+    (r"as a special case, so it cannot\s+beat", "2026-12-27", "a nested family fits at least as well; the data lean to the side it cannot reach", True),
+    (r"generic quintessence", "2026-12-27", "a single canonical scalar cannot cross w = -1", True),
+    (r"The Decisive Test . CLOSED|asserted and rejected|(?:=|&#x03B3;=)2 is rejected on SPARC", "2026-12-27", "gamma = 2 is disfavoured at about 2 sigma", True),
+    (r"68/74 laws, all 8|1 pc smoothing, 68 of 74 grid laws excluded", "2026-12-27", "needs Gaussian smoothing put in by hand; 0 of 74 with a Yukawa kernel", True),
+    (r"Untested(?: \u2014|:) underpowered as registered; (?:not counted|its mechanism)", "2026-12-27", "TEST-04a ran; Untested means not yet run", True),
+    (r"self-assemble via coherent interactions|MRH defines the cosmic horizon", "2026-12-27", "framework reading stated as fact", True),
+    (r"excluded at 17&ndash;36&sigma;|archive knee at 17\u201336\u03c3", "2026-12-27", "a 2 sigma range extrapolated far outside where it was measured", True),
     # Added 2026-12-26 (visitor log 2026-12-26).
     (r"never been calibrated on genuinely new|Detector discrimination unmeasured|positive control and (?:full )?post-cutoff arm not run|positive control has not been run|<strong>Still not run:</strong> a positive control", "2026-12-26", "a small in-house post-cutoff pilot ran 2026-12-20; only the full multi-vendor arm has not", True),
     (r"steeper coherence gradient|shallower coherence gradient", "2026-12-26", "dC/drho is largest at rho = 0 and d ln C/d ln rho falls with density: the archive's sign does not follow from C(rho)", True),

@@ -56,7 +56,7 @@ export default function Dr4Glance() {
             <tr style={{ verticalAlign: 'top' }}>
               <td style={{ padding: '0.3rem 0.5rem 0.3rem 0' }}>Kupferberg 2026</td>
               <td style={{ padding: '0.3rem 0.5rem' }}>1.103 (+0.030/&minus;0.036)</td>
-              <td style={{ padding: '0.3rem 0 0.3rem 0.5rem' }}>Headline version revised after unblinding; depends on how hidden companions are removed; the high-acceleration control pairs, which should read 1, already read 1.035</td>
+              <td style={{ padding: '0.3rem 0 0.3rem 0.5rem' }}>Headline version revised after unblinding; depends on how hidden companions are removed; the high-acceleration control pairs, which should read 1, already read 1.035, and that offset is still inside the 1.103 (the author says it accounts for about a third of the excess)</td>
             </tr>
             <tr style={{ verticalAlign: 'top' }}>
               <td style={{ padding: '0.3rem 0.5rem 0.3rem 0' }}>Eckert 2026</td>

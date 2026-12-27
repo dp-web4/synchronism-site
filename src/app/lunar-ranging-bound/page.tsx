@@ -27,6 +27,7 @@ export default function LunarRangingBound() {
           Sun moves past its neighbours. Laser ranging to the Moon sees no drift.</strong> If the averaging is put in by hand, with a weighting
           that is flat near its centre (a bell curve, for example), G can follow the density only very weakly: |d ln G/d ln &rho;| &lt; 10<sup>&minus;9</sup> at 1 pc.
           If a simple field does the averaging, the Sun&apos;s own weight hides the drift and this limit does not apply.
+          The published theory it bears on is Refracted Gravity, which leaves the averaging length open (<a href="#refracted-gravity" style={{ color: 'var(--color-accent-blue)' }}>details</a>).
         </p>
 
         <h2>The argument</h2>

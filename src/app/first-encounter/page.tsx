@@ -35,15 +35,15 @@ Density, measured inside that bubble of neighbours, is the equation’s one inpu
   },
   {
     title: 'The Coherence Function',
-    content: `Put that density into the equation and out comes a number between 0 and 1: a crowding score.
+    content: `Put that density into the equation and out comes a crowding score between 0 and 1.
 
-It was meant to measure parts acting together, but it only sees crowding, not marching.
+It was meant to measure parts acting together, but sees crowding, not marching.
 
-So it gets ice backwards. Ice is less crowded than water, which is why it floats, and the equation scores it as less coherent than water. What makes ice is how the molecules are arranged, not how tightly they are packed.
+So it gets ice backwards. Ice is less crowded than water, so it floats, and the equation scores it as less coherent. What makes ice is how the molecules are arranged, not how tightly they are packed.
 
-What would see marching? Watch whether far-apart parts move together. Then push one and see if the others follow.
+To see marching, watch whether far-apart parts move together. Then push one and see if the others follow.
 
-There is a second test: swap the members one at a time. When nobody from the start is left, is the group still doing it? In 1961, psychologists planted a false habit in small groups this way. It outlived everyone who had seen it start, then faded within six rounds.`,
+There is a second test: swap the members one at a time. When nobody from the start is left, is the group still doing it? In 1961, a false habit planted in small groups outlived everyone who saw it start, then faded. We tried it with AI agents: a planted word outlasted three full replacements, a planted number faded.`,
     equation: `C(ρ) = tanh(γ · ln(ρ/ρ_crit + 1))
 
 ρ_crit is the reference density where the switch is partway on. γ (gamma) is a dial for how gradual the switch is; there is an optional note on it at the bottom of this page.
@@ -64,8 +64,7 @@ Synchronism tried a third answer: where matter is thin, gravity gets a boost, an
     curious: `Verdict first: probably a coincidence, and not evidence for this framework. Why: c and H₀ (the Hubble
     constant) can only be combined into an acceleration one way, cH₀, so any formula of the form cH₀ × (a number) will
     land near MOND's a₀ for some number. Here the number is 1/(2π), which nothing derives; with it the match is off by
-    ~13%. Is 13% close? For a number built this way, not impressively: some simple multiple of cH₀ will always land
-    about this near, so the closeness by itself carries little weight. Milgrom noticed that a₀ is close to cH₀ in 1983, so the closeness was known before this framework. See Honest Assessment.`,
+    ~13%. Milgrom noticed that a₀ is close to cH₀ in 1983, so the closeness was known before this framework. See Honest Assessment.`,
     highlight: 'Outer stars orbit too fast',
   },
   {

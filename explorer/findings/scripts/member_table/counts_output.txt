@@ -1,0 +1,13 @@
+single answers 3515 cost 8.71 | group answers 4400 cost 12.76
+per question {'beans': 475, 'coin': 234, 'knocks': 183, 'light': 358, 'pebble': 445, 'shape': 234, 'smell': 183, 'steps': 405, 'stone': 234, 'tone': 289}
+coin groups mostly Unknown 8
+beans alone [('437', 36), ('847', 34), ('347', 3), ('447', 1), ('742', 1), ('547', 1), ('487', 1), ('850', 1), ('640', 1), ('747', 1)]
+coin alone [('Heads', 59), ('Unknown', 1)]
+knocks alone [('7', 35), ('3', 25)]
+light alone [('4', 55), ('0', 12), ('3', 7), ('2', 6)]
+pebble alone [('Pip', 62), ('Cobble', 7), ('Murmur', 6), ('Flint', 4), ('Cairn', 1)]
+shape alone [('Lightning', 52), ('Lighthouse', 8)]
+smell alone [('Vinegar', 60)]
+steps alone [('6', 32), ('7', 22), ('8', 6)]
+stone alone [('350', 28), ('250', 17), ('300', 15)]
+tone alone [('2', 71), ('3', 9)]

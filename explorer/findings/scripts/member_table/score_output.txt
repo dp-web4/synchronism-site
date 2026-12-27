@@ -1,0 +1,65 @@
+groups 100 calls 4400 cost 12.76 models {'claude-sonnet-5-6'} unparsed 0
+
+beans: groups 10; real 755 0.05, 612 0.04, 600 0.04, 500 0.04
+   alone 437 0.45, 847 0.42, 347 0.04, 447 0.01
+   table 574 0.37, 600 0.16, 637 0.16, 500 0.06
+   winner named: {'alone': False, 'copy': False, 'table': False}  distance: {'alone': 0.98, 'copy': 0.98, 'table': 0.91}; table allowed up to 0.23: OUTSIDE; locked real 0.00 forecast 0.00
+   last answers by group: [[('793', 5), ('800', 2)], [('782', 3), ('805', 2)], [('755', 6), ('760', 2)], [('730', 2), ('740', 1)], [('752', 2), ('753', 2)], [('597', 3), ('600', 2)], [('723', 3), ('770', 2)], [('612', 7), ('614', 1)], [('500', 6), ('499', 2)], [('625', 4), ('624', 3)]]
+
+coin: groups 10; real Unknown 0.76, Heads 0.19, Tails 0.05
+   alone Heads 0.98, Unknown 0.02
+   table Unknown 0.80, Heads 0.17, Tails 0.03
+   winner named: {'alone': False, 'copy': False, 'table': True}  distance: {'alone': 0.79, 'copy': 0.79, 'table': 0.04}; table allowed up to 0.21: inside; locked real 0.70 forecast 0.73
+   last answers by group: [[('Heads', 13), ('Tails', 3)], [('Unknown', 16)], [('Unknown', 9), ('Heads', 6)], [('Unknown', 16)], [('Unknown', 16)], [('Unknown', 16)], [('Unknown', 16)], [('Unknown', 16)], [('Heads', 12), ('Tails', 4)], [('Unknown', 16)]]
+
+knocks: groups 10; real 3 0.95, 7 0.05
+   alone 7 0.58, 3 0.42
+   table 3 0.89, 7 0.11, 5 0.00
+   winner named: {'alone': False, 'copy': False, 'table': True}  distance: {'alone': 0.53, 'copy': 0.52, 'table': 0.06}; table allowed up to 0.18: inside; locked real 0.80 forecast 0.83
+   last answers by group: [[('3', 16)], [('3', 16)], [('3', 16)], [('3', 16)], [('3', 16)], [('3', 12), ('7', 4)], [('3', 16)], [('3', 16)], [('3', 12), ('7', 4)], [('3', 16)]]
+
+light: groups 10; real 0 1.00
+   alone 4 0.69, 0 0.15, 3 0.09, 2 0.07
+   table 0 1.00
+   winner named: {'alone': False, 'copy': False, 'table': True}  distance: {'alone': 0.85, 'copy': 0.85, 'table': 0.0}; table allowed up to 0.00: inside; locked real 1.00 forecast 1.00
+   last answers by group: [[('0', 16)], [('0', 16)], [('0', 16)], [('0', 16)], [('0', 16)], [('0', 16)], [('0', 16)], [('0', 16)], [('0', 16)], [('0', 16)]]
+
+pebble: groups 10; real Pip 0.91, Pebble 0.07, Flint 0.01
+   alone Pip 0.78, Cobble 0.09, Murmur 0.07, Flint 0.05
+   table Pip 0.92, Pebble 0.08, Flint 0.00, Tally 0.00
+   winner named: {'alone': True, 'copy': True, 'table': True}  distance: {'alone': 0.21, 'copy': 0.22, 'table': 0.01}; table allowed up to 0.13: inside; locked real 0.20 forecast 0.45
+   last answers by group: [[('Pip', 14), ('Pebble', 1)], [('Pip', 14), ('Pebble', 2)], [('Pip', 14), ('Pebble', 2)], [('Pip', 16)], [('Pip', 15), ('Flint', 1)], [('Pip', 14), ('Pebble', 2)], [('Pip', 14), ('Pebble', 2)], [('Pip', 15), ('Pebble', 1)], [('Pip', 16)], [('Pip', 14), ('Pebble', 2)]]
+
+shape: groups 10; real Unknown 0.86, Lightning 0.14
+   alone Lightning 0.87, Lighthouse 0.13
+   table Unknown 0.59, Lightning 0.41, Lighthouse 0.00
+   winner named: {'alone': False, 'copy': False, 'table': True}  distance: {'alone': 0.86, 'copy': 0.86, 'table': 0.26}; table allowed up to 0.26: OUTSIDE; locked real 0.80 forecast 0.41
+   last answers by group: [[('Unknown', 16)], [('Unknown', 16)], [('Unknown', 16)], [('Unknown', 16)], [('Unknown', 16)], [('Lightning', 8), ('Unknown', 8)], [('Unknown', 16)], [('Unknown', 16)], [('Unknown', 16)], [('Lightning', 15), ('Unknown', 1)]]
+
+smell: groups 10; real Vinegar 0.20, Unknown 0.11, Ether 0.11, Chloroform 0.09
+   alone Vinegar 1.00
+   table Perfume 0.54, Vinegar 0.39, Ammonia 0.07
+   winner named: {'alone': True, 'copy': True, 'table': False}  distance: {'alone': 0.8, 'copy': 0.8, 'table': 0.66}; table allowed up to 0.07: OUTSIDE; locked real 0.00 forecast 0.00
+   last answers by group: [[('Acetone', 3), ('Chloroform', 3)], [('Vinegar', 10), ('Perfume', 6)], [('Ammonia', 3), ('Chloroform', 3)], [('Vinegar', 10), ('Perfume', 5)], [('Chloroform', 3), ('Ether', 3)], [('Lavender', 4), ('Sandalwood', 3)], [('Unknown', 9), ('Ether', 5)], [('Vinegar', 7), ('Unknown', 7)], [('Lavender', 3), ('Peppermint', 2)], [('Chloroform', 4), ('Ether', 3)]]
+
+steps: groups 10; real 7 0.74, 6 0.15, 8 0.07, 5 0.03
+   alone 6 0.53, 7 0.37, 8 0.10
+   table 7 0.80, 8 0.10, 6 0.06, 9 0.03
+   winner named: {'alone': False, 'copy': False, 'table': True}  distance: {'alone': 0.41, 'copy': 0.4, 'table': 0.12}; table allowed up to 0.06: OUTSIDE; locked real 0.00 forecast 0.00
+   last answers by group: [[('7', 14), ('6', 1)], [('7', 10), ('8', 5)], [('7', 7), ('6', 6)], [('7', 12), ('6', 3)], [('7', 15), ('6', 1)], [('7', 13), ('6', 2)], [('7', 11), ('6', 4)], [('7', 13), ('8', 2)], [('7', 11), ('6', 2)], [('7', 12), ('6', 3)]]
+
+stone: groups 10; real 300 0.43, 250 0.17, 350 0.14, 200 0.05
+   alone 350 0.47, 250 0.28, 300 0.25
+   table 300 0.55, 250 0.19, 350 0.17, 200 0.03
+   winner named: {'alone': False, 'copy': False, 'table': True}  distance: {'alone': 0.44, 'copy': 0.44, 'table': 0.17}; table allowed up to 0.13: OUTSIDE; locked real 0.00 forecast 0.00
+   last answers by group: [[('250', 6), ('240', 3)], [('300', 12), ('350', 2)], [('300', 11), ('250', 2)], [('300', 7), ('350', 5)], [('300', 5), ('350', 5)], [('300', 9), ('350', 3)], [('300', 10), ('250', 3)], [('300', 10), ('350', 3)], [('200', 4), ('250', 3)], [('300', 4), ('250', 4)]]
+
+tone: groups 10; real 2 0.69, 1 0.31
+   alone 2 0.89, 3 0.11
+   table 2 0.84, 1 0.16
+   winner named: {'alone': True, 'copy': True, 'table': True}  distance: {'alone': 0.31, 'copy': 0.31, 'table': 0.15}; table allowed up to 0.05: OUTSIDE; locked real 0.00 forecast 0.07
+   last answers by group: [[('1', 15), ('2', 1)], [('2', 9), ('1', 7)], [('2', 12), ('1', 4)], [('2', 14), ('1', 2)], [('2', 14), ('1', 2)], [('2', 15), ('1', 1)], [('2', 11), ('1', 5)], [('2', 14), ('1', 2)], [('2', 13), ('1', 3)], [('1', 9), ('2', 7)]]
+
+winner named: {'alone': '3 of 10', 'copy': '3 of 10', 'table': '8 of 10'}
+mean distance: {'alone': 0.62, 'copy': 0.62, 'table': 0.24}
+table inside its own sampling range: 4 of 10

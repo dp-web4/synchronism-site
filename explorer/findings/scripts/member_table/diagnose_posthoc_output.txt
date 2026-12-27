@@ -1,0 +1,11 @@
+=== diagnosis ===
+beans: windows met that the table had measured 0.01; distance to held-out groups before 0.92, after adding answers from inside groups 0.86 (sampling alone allows 0.66)
+coin: windows met that the table had measured 1.00; distance to held-out groups before 0.05, after adding answers from inside groups 0.09 (sampling alone allows 0.28)
+knocks: windows met that the table had measured 0.99; distance to held-out groups before 0.06, after adding answers from inside groups 0.09 (sampling alone allows 0.25)
+light: windows met that the table had measured 1.00; distance to held-out groups before 0.00, after adding answers from inside groups 0.00 (sampling alone allows 0.00)
+pebble: windows met that the table had measured 0.99; distance to held-out groups before 0.04, after adding answers from inside groups 0.05 (sampling alone allows 0.16)
+shape: windows met that the table had measured 0.97; distance to held-out groups before 0.26, after adding answers from inside groups 0.24 (sampling alone allows 0.29)
+smell: windows met that the table had measured 0.45; distance to held-out groups before 0.66, after adding answers from inside groups 0.55 (sampling alone allows 0.34)
+steps: windows met that the table had measured 0.92; distance to held-out groups before 0.12, after adding answers from inside groups 0.06 (sampling alone allows 0.11)
+stone: windows met that the table had measured 0.57; distance to held-out groups before 0.18, after adding answers from inside groups 0.26 (sampling alone allows 0.24)
+tone: windows met that the table had measured 1.00; distance to held-out groups before 0.15, after adding answers from inside groups 0.06 (sampling alone allows 0.18)

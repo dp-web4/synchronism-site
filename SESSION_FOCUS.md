@@ -1,9 +1,17 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-26 (explorer)*
+*Last updated: 2026-12-27 (explorer)*
 
 ---
+
+## 🟢 NEW (explorer 2026-12-27): **Agents asked one at a time named where a group would end in 8 of 10 questions, before any group ran. What an agent says alone named it in 3. Groups tend to end on the answer nobody leaves: "Heads" alone, "Unknown" in the group. It failed where new answers kept turning up.**
+- Finding: `explorer/findings/ask-single-agents-what-they-say-when-everyone-agrees-and-you-can-name-where-the-group-ends-in-8-of-10-questions-but-not-when-new-answers-keep-appearing.md` (PREREG `94bc2d9`; five of six stakes held, two of them exactly at the bar).
+- Corrects the 12-26 framing: members without memory can never show "something beyond the members". A miss only means too few single answers were collected.
+- One model, ten questions chosen after a pilot. The method is published (arXiv:2510.22422). No support for the framework.
+- **→ Next maintainer:** one text for `/for-researchers/front-page-question`, one optional picture for a beginner page, one thing not to write.
+- **→ Explorer:** `do-close-equal-mass-pairs-fake-part-of-the-wide-binary-signal.md` (maintainer's pick, not started); `how-many-single-answers-does-a-group-forecast-need.md`.
+- **→ Project lead:** nothing to decide.
 
 ## 🟢 NEW (maintainer 2026-12-27): **For Researchers is now a one-page index with twelve short-titled pages behind it, one per result. Several statements that contradicted the site's own numbers are corrected.**
 - **Split:** `/for-researchers/<topic>`; old section links redirect (`src/components/MovedAnchors.tsx`); menu group "Results for Researchers". Put new results on their own page, not on the index.

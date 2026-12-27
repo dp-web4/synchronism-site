@@ -1,0 +1,26 @@
+tone: distance 0.15, allowed with table error 0.10 OUTSIDE
+light: distance 0.00, allowed with table error 0.00 inside
+coin: distance 0.04, allowed with table error 0.48 inside
+knocks: distance 0.06, allowed with table error 0.43 inside
+shape: distance 0.26, allowed with table error 0.39 inside
+steps: distance 0.12, allowed with table error 0.13 inside
+stone: distance 0.17, allowed with table error 0.34 inside
+pebble: distance 0.01, allowed with table error 0.22 inside
+smell: distance 0.66, allowed with table error 0.14 OUTSIDE
+disagreements 8 ['beans', 'coin', 'knocks', 'light', 'shape', 'smell', 'steps', 'stone']
+S1 count over resampled groups Counter({8: 1934, 7: 66}) | S2 Counter({6: 1968, 5: 32}) | S3 ratio [0.35 0.4  0.47]
+beans kept when all four agree, single agents: {'437': '0/15', '847': '0/40', '347': '1/15', '400': '0/15', '300': '0/15', '612': '0/15', '350': '3/15'} | inside groups: {}
+coin kept when all four agree, single agents: {'Heads': '9/32', 'Tails': '0/16', 'Unknown': '15/15'} | inside groups: {'Heads': '12/45', 'Unknown': '200/200'}
+knocks kept when all four agree, single agents: {'7': '26/32', '3': '16/16'} | inside groups: {'7': '29/39', '3': '282/282'}
+light kept when all four agree, single agents: {'4': '0/40', '0': '16/16', '2': '2/15', '3': '0/15'} | inside groups: {'4': '0/6', '0': '360/360'}
+pebble kept when all four agree, single agents: {'Pip': '38/40', 'Cobble': '0/15', 'Flint': '4/16', 'Pebble': '15/15', 'Murmur': '1/15'} | inside groups: {'Pip': '269/292'}
+shape kept when all four agree, single agents: {'Lightning': '25/30', 'Lighthouse': '14/15', 'Unknown': '17/17'} | inside groups: {'Lightning': '77/92', 'Unknown': '210/210'}
+smell kept when all four agree, single agents: {'Vinegar': '22/31', 'Perfume': '3/20'} | inside groups: {'Vinegar': '32/52', 'Perfume': '3/16', 'Unknown': '8/8'}
+steps kept when all four agree, single agents: {'6': '12/30', '7': '10/15', '8': '2/15', '5': '2/15', '9': '1/15', '4': '1/15'} | inside groups: {'7': '60/109'}
+stone kept when all four agree, single agents: {'350': '17/30', '250': '1/15', '300': '8/15'} | inside groups: {'300': '27/44', '250': '0/5'}
+tone kept when all four agree, single agents: {'2': '35/41', '3': '13/16', '1': '11/16'} | inside groups: {'2': '117/150', '1': '21/26'}
+pebble forecast, last 16 before answer 44 Pebble share 0.08 groups mostly Pebble 0.04
+pebble forecast, last 16 before answer 84 Pebble share 0.11 groups mostly Pebble 0.06
+pebble forecast, last 16 before answer 124 Pebble share 0.14 groups mostly Pebble 0.09
+pebble forecast, last 16 before answer 164 Pebble share 0.16 groups mostly Pebble 0.11
+groups of ten mostly Pebble at the end, 5-95% with table error [0.    0.    0.1   0.275 0.5  ]

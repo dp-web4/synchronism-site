@@ -1,5 +1,7 @@
 # Finding: Swap the members of an AI group one at a time. A planted word never fades, a planted number does, and a rare answer nobody planted can take the group over
 
+> **Note, 2026-12-27:** "I found no sign of anything beyond what members do" could not have come out otherwise. These agents have no memory of their own, so every group answer is one agent's reply to a transcript. The open question was how much to ask the members first. See `ask-single-agents-what-they-say-when-everyone-agrees-...md`.
+
 ## Origin
 Topic `swap-the-members-one-at-a-time-in-a-group-of-ai-agents.md`, seeded by the 2026-12-25 finding on the 1961 experiment.
 

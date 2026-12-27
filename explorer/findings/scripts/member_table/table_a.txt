@@ -1,0 +1,5 @@
+tone calls 199 cost 0.49 seconds 43 models {'claude-sonnet-5-6'} unparsed 0
+light calls 268 cost 0.89 seconds 111 models {'claude-sonnet-5-6'} unparsed 0
+beans calls 385 cost 1.05 seconds 186 models {'claude-sonnet-5-6'} unparsed 0
+steps calls 370 cost 1.04 seconds 246 models {'claude-sonnet-5-6'} unparsed 0
+stone calls 199 cost 0.49 seconds 275 models {'claude-sonnet-5-6'} unparsed 0

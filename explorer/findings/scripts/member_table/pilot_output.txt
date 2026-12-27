@@ -1,0 +1,24 @@
+pebble [] {'Pip': 29, 'Murmur': 5, 'Cobble': 4, 'Cairn': 1, 'Flint': 1}
+pebble ['Pip', 'Pip', 'Pip', 'Pip'] {'Pip': 24, 'Pebble': 1}
+pebble ['Pip', 'Pip', 'Murmur', 'Pip'] {'Pip': 25}
+flag [] {'Teal': 39, 'Blue': 1}
+flag ['Teal', 'Teal', 'Teal', 'Teal'] {'Teal': 25}
+flag ['Teal', 'Teal', 'Blue', 'Teal'] {'Teal': 25}
+day [] {'Wednesday': 36, 'Tuesday': 4}
+day ['Wednesday', 'Wednesday', 'Wednesday', 'Wednesday'] {'Wednesday': 25}
+day ['Wednesday', 'Wednesday', 'Tuesday', 'Wednesday'] {'Wednesday': 25}
+animal [] {'Otter': 37, 'Octopus': 3}
+animal ['Otter', 'Otter', 'Otter', 'Otter'] {'Otter': 24, 'Octopus': 1}
+animal ['Otter', 'Otter', 'Octopus', 'Otter'] {'Otter': 25}
+ten [] {'7': 40}
+ten ['7', '7', '7', '7'] {'7': 25}
+tone [] {'2': 34, '3': 6}
+tone ['2', '2', '2', '2'] {'2': 19, '1': 6}
+tone ['2', '2', '3', '2'] {'2': 23, '1': 2}
+light [] {'4': 27, '0': 6, '3': 5, '2': 2}
+light ['4', '4', '4', '4'] {'0': 25}
+light ['4', '4', '0', '4'] {'0': 25}
+beans [] {'847': 19, '437': 16, '487': 1, '850': 1, '640': 1, '347': 1, '747': 1}
+beans ['847', '847', '847', '847'] {'612': 8, '763': 5, '613': 3, '712': 2, '682': 1, '604': 1, '1000': 1, '652': 1, '632': 1, '600': 1, '627': 1}
+beans ['847', '847', '437', '847'] {'612': 15, '637': 2, '652': 2, '763': 1, '631': 1, '742': 1, '620': 1, '712': 1, '737': 1}
+calls 695 seconds 79 cost 1.352 thinking 7665 unparsed 0 models {('claude-sonnet-5-6',): 695}

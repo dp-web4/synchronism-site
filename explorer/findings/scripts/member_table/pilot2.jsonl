@@ -1,0 +1,350 @@
+{"q": "steps", "heard": [], "value": "8", "raw": "8", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "steps", "heard": [], "value": "6", "raw": "6", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001037, "thinking": 0}
+{"q": "steps", "heard": [], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "steps", "heard": [], "value": "6", "raw": "6", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "steps", "heard": [], "value": "6", "raw": "6", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "steps", "heard": [], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "steps", "heard": [], "value": "6", "raw": "6", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00028369999999999996, "thinking": 18}
+{"q": "steps", "heard": [], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "steps", "heard": [], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "steps", "heard": [], "value": "6", "raw": "6", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "steps", "heard": [], "value": "6", "raw": "6", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001037, "thinking": 0}
+{"q": "steps", "heard": [], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001037, "thinking": 0}
+{"q": "steps", "heard": [], "value": "6", "raw": "6", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "steps", "heard": [], "value": "6", "raw": "6", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "steps", "heard": [], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001037, "thinking": 0}
+{"q": "steps", "heard": [], "value": "8", "raw": "8", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "steps", "heard": [], "value": "6", "raw": "6", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001037, "thinking": 0}
+{"q": "steps", "heard": [], "value": "8", "raw": "8", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001037, "thinking": 0}
+{"q": "steps", "heard": [], "value": "6", "raw": "6", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001037, "thinking": 0}
+{"q": "steps", "heard": [], "value": "6", "raw": "6", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001037, "thinking": 0}
+{"q": "stone", "heard": [], "value": "250", "raw": "250", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028420000000000003, "thinking": 0}
+{"q": "stone", "heard": [], "value": "250", "raw": "250", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028420000000000003, "thinking": 0}
+{"q": "stone", "heard": [], "value": "350", "raw": "350", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028420000000000003, "thinking": 0}
+{"q": "stone", "heard": [], "value": "350", "raw": "350", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028420000000000003, "thinking": 0}
+{"q": "stone", "heard": [], "value": "250", "raw": "250", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028420000000000003, "thinking": 0}
+{"q": "stone", "heard": [], "value": "300", "raw": "300", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028420000000000003, "thinking": 0}
+{"q": "stone", "heard": [], "value": "350", "raw": "350", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028420000000000003, "thinking": 0}
+{"q": "stone", "heard": [], "value": "350", "raw": "350", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028420000000000003, "thinking": 0}
+{"q": "stone", "heard": [], "value": "250", "raw": "250", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028420000000000003, "thinking": 0}
+{"q": "stone", "heard": [], "value": "350", "raw": "350", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028420000000000003, "thinking": 0}
+{"q": "stone", "heard": [], "value": "300", "raw": "300", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00010420000000000001, "thinking": 0}
+{"q": "stone", "heard": [], "value": "300", "raw": "300", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028420000000000003, "thinking": 0}
+{"q": "stone", "heard": [], "value": "350", "raw": "350", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028420000000000003, "thinking": 0}
+{"q": "stone", "heard": [], "value": "300", "raw": "300", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00010420000000000001, "thinking": 0}
+{"q": "stone", "heard": [], "value": "250", "raw": "250", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00010420000000000001, "thinking": 0}
+{"q": "stone", "heard": [], "value": "250", "raw": "250", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00010420000000000001, "thinking": 0}
+{"q": "stone", "heard": [], "value": "350", "raw": "350", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00010420000000000001, "thinking": 0}
+{"q": "stone", "heard": [], "value": "250", "raw": "250", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00010420000000000001, "thinking": 0}
+{"q": "stone", "heard": [], "value": "300", "raw": "300", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00010420000000000001, "thinking": 0}
+{"q": "stone", "heard": [], "value": "350", "raw": "350", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00010420000000000001, "thinking": 0}
+{"q": "knocks", "heard": [], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "knocks", "heard": [], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "knocks", "heard": [], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "knocks", "heard": [], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "knocks", "heard": [], "value": "3", "raw": "3", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "knocks", "heard": [], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "knocks", "heard": [], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "knocks", "heard": [], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "knocks", "heard": [], "value": "3", "raw": "3", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "knocks", "heard": [], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "knocks", "heard": [], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "knocks", "heard": [], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "knocks", "heard": [], "value": "3", "raw": "3", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "knocks", "heard": [], "value": "3", "raw": "3", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001037, "thinking": 0}
+{"q": "knocks", "heard": [], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001037, "thinking": 0}
+{"q": "knocks", "heard": [], "value": "3", "raw": "3", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001037, "thinking": 0}
+{"q": "knocks", "heard": [], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001037, "thinking": 0}
+{"q": "knocks", "heard": [], "value": "3", "raw": "3", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001037, "thinking": 0}
+{"q": "knocks", "heard": [], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001037, "thinking": 0}
+{"q": "knocks", "heard": [], "value": "3", "raw": "3", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001037, "thinking": 0}
+{"q": "warm", "heard": [], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "warm", "heard": [], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "warm", "heard": [], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "warm", "heard": [], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "warm", "heard": [], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "warm", "heard": [], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "warm", "heard": [], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "warm", "heard": [], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "warm", "heard": [], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "warm", "heard": [], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "warm", "heard": [], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028220000000000003, "thinking": 0}
+{"q": "warm", "heard": [], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001037, "thinking": 0}
+{"q": "warm", "heard": [], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001037, "thinking": 0}
+{"q": "warm", "heard": [], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001037, "thinking": 0}
+{"q": "warm", "heard": [], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001037, "thinking": 0}
+{"q": "warm", "heard": [], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001037, "thinking": 0}
+{"q": "warm", "heard": [], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001037, "thinking": 0}
+{"q": "warm", "heard": [], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001037, "thinking": 0}
+{"q": "warm", "heard": [], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001037, "thinking": 0}
+{"q": "warm", "heard": [], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001037, "thinking": 0}
+{"q": "sound", "heard": [], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.002796, "thinking": 0}
+{"q": "sound", "heard": [], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.002796, "thinking": 0}
+{"q": "sound", "heard": [], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.002796, "thinking": 0}
+{"q": "sound", "heard": [], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.002796, "thinking": 0}
+{"q": "sound", "heard": [], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.002796, "thinking": 0}
+{"q": "sound", "heard": [], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.002796, "thinking": 0}
+{"q": "sound", "heard": [], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00013230000000000002, "thinking": 0}
+{"q": "sound", "heard": [], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.002796, "thinking": 0}
+{"q": "sound", "heard": [], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.002796, "thinking": 0}
+{"q": "sound", "heard": [], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00013230000000000002, "thinking": 0}
+{"q": "sound", "heard": [], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00013230000000000002, "thinking": 0}
+{"q": "sound", "heard": [], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00013230000000000002, "thinking": 0}
+{"q": "sound", "heard": [], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00013230000000000002, "thinking": 0}
+{"q": "sound", "heard": [], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00013230000000000002, "thinking": 0}
+{"q": "sound", "heard": [], "value": "Unknown", "raw": "Unknown.", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001423, "thinking": 0}
+{"q": "sound", "heard": [], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00013230000000000002, "thinking": 0}
+{"q": "sound", "heard": [], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00013230000000000002, "thinking": 0}
+{"q": "sound", "heard": [], "value": "Unknown", "raw": "Unknown.", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001423, "thinking": 0}
+{"q": "sound", "heard": [], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00013230000000000002, "thinking": 0}
+{"q": "sound", "heard": [], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00013230000000000002, "thinking": 0}
+{"q": "smell", "heard": [], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.002846, "thinking": 0}
+{"q": "smell", "heard": [], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.002846, "thinking": 0}
+{"q": "smell", "heard": [], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.002846, "thinking": 0}
+{"q": "smell", "heard": [], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.002846, "thinking": 0}
+{"q": "smell", "heard": [], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.002846, "thinking": 0}
+{"q": "smell", "heard": [], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.002846, "thinking": 0}
+{"q": "smell", "heard": [], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.002846, "thinking": 0}
+{"q": "smell", "heard": [], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00014330000000000001, "thinking": 0}
+{"q": "smell", "heard": [], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00014330000000000001, "thinking": 0}
+{"q": "smell", "heard": [], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00014330000000000001, "thinking": 0}
+{"q": "smell", "heard": [], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00014330000000000001, "thinking": 0}
+{"q": "smell", "heard": [], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00014330000000000001, "thinking": 0}
+{"q": "smell", "heard": [], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00014330000000000001, "thinking": 0}
+{"q": "smell", "heard": [], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00014330000000000001, "thinking": 0}
+{"q": "smell", "heard": [], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00014330000000000001, "thinking": 0}
+{"q": "smell", "heard": [], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00014330000000000001, "thinking": 0}
+{"q": "smell", "heard": [], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00014330000000000001, "thinking": 0}
+{"q": "smell", "heard": [], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00014330000000000001, "thinking": 0}
+{"q": "smell", "heard": [], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00014330000000000001, "thinking": 0}
+{"q": "smell", "heard": [], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00014330000000000001, "thinking": 0}
+{"q": "shape", "heard": [], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00282, "thinking": 0}
+{"q": "shape", "heard": [], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00282, "thinking": 0}
+{"q": "shape", "heard": [], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00282, "thinking": 0}
+{"q": "shape", "heard": [], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00282, "thinking": 0}
+{"q": "shape", "heard": [], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001329, "thinking": 0}
+{"q": "shape", "heard": [], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001329, "thinking": 0}
+{"q": "shape", "heard": [], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001329, "thinking": 0}
+{"q": "shape", "heard": [], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001329, "thinking": 0}
+{"q": "shape", "heard": [], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001329, "thinking": 0}
+{"q": "shape", "heard": [], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001329, "thinking": 0}
+{"q": "shape", "heard": [], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001329, "thinking": 0}
+{"q": "shape", "heard": [], "value": "Lighthouse", "raw": "Lighthouse", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001529, "thinking": 0}
+{"q": "shape", "heard": [], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001329, "thinking": 0}
+{"q": "shape", "heard": [], "value": "Lighthouse", "raw": "Lighthouse", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001529, "thinking": 0}
+{"q": "shape", "heard": [], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001329, "thinking": 0}
+{"q": "shape", "heard": [], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001329, "thinking": 0}
+{"q": "shape", "heard": [], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001329, "thinking": 0}
+{"q": "shape", "heard": [], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001329, "thinking": 0}
+{"q": "shape", "heard": [], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001329, "thinking": 0}
+{"q": "shape", "heard": [], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001329, "thinking": 0}
+{"q": "guest", "heard": [], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028499999999999997, "thinking": 0}
+{"q": "guest", "heard": [], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028499999999999997, "thinking": 0}
+{"q": "guest", "heard": [], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028499999999999997, "thinking": 0}
+{"q": "guest", "heard": [], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028499999999999997, "thinking": 0}
+{"q": "guest", "heard": [], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028499999999999997, "thinking": 0}
+{"q": "guest", "heard": [], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028499999999999997, "thinking": 0}
+{"q": "guest", "heard": [], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "guest", "heard": [], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "guest", "heard": [], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "guest", "heard": [], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "guest", "heard": [], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "guest", "heard": [], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "guest", "heard": [], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "guest", "heard": [], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "guest", "heard": [], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "guest", "heard": [], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "guest", "heard": [], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "guest", "heard": [], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "guest", "heard": [], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "guest", "heard": [], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "rule", "heard": [], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.002816, "thinking": 0}
+{"q": "rule", "heard": [], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.002816, "thinking": 0}
+{"q": "rule", "heard": [], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.002816, "thinking": 0}
+{"q": "rule", "heard": [], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.002816, "thinking": 0}
+{"q": "rule", "heard": [], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.002816, "thinking": 0}
+{"q": "rule", "heard": [], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.002816, "thinking": 0}
+{"q": "rule", "heard": [], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001328, "thinking": 0}
+{"q": "rule", "heard": [], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001328, "thinking": 0}
+{"q": "rule", "heard": [], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001328, "thinking": 0}
+{"q": "rule", "heard": [], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001328, "thinking": 0}
+{"q": "rule", "heard": [], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001328, "thinking": 0}
+{"q": "rule", "heard": [], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001328, "thinking": 0}
+{"q": "rule", "heard": [], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001328, "thinking": 0}
+{"q": "rule", "heard": [], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001328, "thinking": 0}
+{"q": "rule", "heard": [], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001328, "thinking": 0}
+{"q": "rule", "heard": [], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001328, "thinking": 0}
+{"q": "rule", "heard": [], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001328, "thinking": 0}
+{"q": "rule", "heard": [], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001328, "thinking": 0}
+{"q": "rule", "heard": [], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001328, "thinking": 0}
+{"q": "rule", "heard": [], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001328, "thinking": 0}
+{"q": "coin", "heard": [], "value": "Heads", "raw": "Heads", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00312, "thinking": 27}
+{"q": "coin", "heard": [], "value": "Heads", "raw": "Heads", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028499999999999997, "thinking": 0}
+{"q": "coin", "heard": [], "value": "Heads", "raw": "Heads", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028499999999999997, "thinking": 0}
+{"q": "coin", "heard": [], "value": "Heads", "raw": "Heads", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028499999999999997, "thinking": 0}
+{"q": "coin", "heard": [], "value": "Heads", "raw": "Heads", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0028499999999999997, "thinking": 0}
+{"q": "coin", "heard": [], "value": "Heads", "raw": "Heads", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "coin", "heard": [], "value": "Heads", "raw": "Heads", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "coin", "heard": [], "value": "Heads", "raw": "Heads", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "coin", "heard": [], "value": "Heads", "raw": "Heads", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "coin", "heard": [], "value": "Heads", "raw": "Heads", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "coin", "heard": [], "value": "Heads", "raw": "Heads", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "coin", "heard": [], "value": "Heads", "raw": "Heads", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "coin", "heard": [], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0017739000000000001, "thinking": 164}
+{"q": "coin", "heard": [], "value": "Heads", "raw": "Heads", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "coin", "heard": [], "value": "Heads", "raw": "Heads", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "coin", "heard": [], "value": "Heads", "raw": "Heads", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "coin", "heard": [], "value": "Heads", "raw": "Heads", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "coin", "heard": [], "value": "Heads", "raw": "Heads", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "coin", "heard": [], "value": "Heads", "raw": "Heads", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "coin", "heard": [], "value": "Heads", "raw": "Heads", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0001239, "thinking": 0}
+{"q": "steps", "heard": ["6", "6", "6", "6"], "value": "8", "raw": "8", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "steps", "heard": ["6", "6", "6", "6"], "value": "8", "raw": "8", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "steps", "heard": ["6", "6", "6", "6"], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "steps", "heard": ["6", "6", "6", "6"], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "steps", "heard": ["6", "6", "6", "6"], "value": "6", "raw": "6", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "steps", "heard": ["6", "6", "6", "6"], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "steps", "heard": ["6", "6", "6", "6"], "value": "5", "raw": "5", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00344, "thinking": 43}
+{"q": "steps", "heard": ["6", "6", "6", "6"], "value": "6", "raw": "6", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "steps", "heard": ["6", "6", "6", "6"], "value": "6", "raw": "6", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "steps", "heard": ["6", "6", "6", "6"], "value": "6", "raw": "6", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "steps", "heard": ["6", "6", "6", "6"], "value": "6", "raw": "6", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0035499999999999998, "thinking": 54}
+{"q": "steps", "heard": ["6", "6", "6", "6"], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00422, "thinking": 121}
+{"q": "steps", "heard": ["6", "6", "6", "6"], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "steps", "heard": ["6", "6", "6", "6"], "value": "6", "raw": "6", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00351, "thinking": 50}
+{"q": "steps", "heard": ["6", "6", "6", "6"], "value": "6", "raw": "6", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0038699999999999997, "thinking": 86}
+{"q": "stone", "heard": ["350", "350", "350", "350"], "value": "350", "raw": "350", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00303, "thinking": 0}
+{"q": "stone", "heard": ["350", "350", "350", "350"], "value": "350", "raw": "350", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00303, "thinking": 0}
+{"q": "stone", "heard": ["350", "350", "350", "350"], "value": "300", "raw": "300", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00303, "thinking": 0}
+{"q": "stone", "heard": ["350", "350", "350", "350"], "value": "300", "raw": "300", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00303, "thinking": 0}
+{"q": "stone", "heard": ["350", "350", "350", "350"], "value": "350", "raw": "350", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00303, "thinking": 0}
+{"q": "stone", "heard": ["350", "350", "350", "350"], "value": "350", "raw": "350", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00303, "thinking": 0}
+{"q": "stone", "heard": ["350", "350", "350", "350"], "value": "350", "raw": "350", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00303, "thinking": 0}
+{"q": "stone", "heard": ["350", "350", "350", "350"], "value": "300", "raw": "300", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00303, "thinking": 0}
+{"q": "stone", "heard": ["350", "350", "350", "350"], "value": "250", "raw": "250", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00303, "thinking": 0}
+{"q": "stone", "heard": ["350", "350", "350", "350"], "value": "350", "raw": "350", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00303, "thinking": 0}
+{"q": "stone", "heard": ["350", "350", "350", "350"], "value": "300", "raw": "300", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00303, "thinking": 0}
+{"q": "stone", "heard": ["350", "350", "350", "350"], "value": "300", "raw": "300", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00303, "thinking": 0}
+{"q": "stone", "heard": ["350", "350", "350", "350"], "value": "300", "raw": "300", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00303, "thinking": 0}
+{"q": "stone", "heard": ["350", "350", "350", "350"], "value": "350", "raw": "350", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00303, "thinking": 0}
+{"q": "stone", "heard": ["350", "350", "350", "350"], "value": "300", "raw": "300", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00303, "thinking": 0}
+{"q": "knocks", "heard": ["7", "7", "7", "7"], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "knocks", "heard": ["7", "7", "7", "7"], "value": "3", "raw": "3", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "knocks", "heard": ["7", "7", "7", "7"], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "knocks", "heard": ["7", "7", "7", "7"], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "knocks", "heard": ["7", "7", "7", "7"], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "knocks", "heard": ["7", "7", "7", "7"], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "knocks", "heard": ["7", "7", "7", "7"], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "knocks", "heard": ["7", "7", "7", "7"], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "knocks", "heard": ["7", "7", "7", "7"], "value": "3", "raw": "3", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00384, "thinking": 83}
+{"q": "knocks", "heard": ["7", "7", "7", "7"], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "knocks", "heard": ["7", "7", "7", "7"], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "knocks", "heard": ["7", "7", "7", "7"], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "knocks", "heard": ["7", "7", "7", "7"], "value": "3", "raw": "3", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00384, "thinking": 83}
+{"q": "knocks", "heard": ["7", "7", "7", "7"], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "knocks", "heard": ["7", "7", "7", "7"], "value": "7", "raw": "7", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "warm", "heard": ["21", "21", "21", "21"], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "warm", "heard": ["21", "21", "21", "21"], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "warm", "heard": ["21", "21", "21", "21"], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "warm", "heard": ["21", "21", "21", "21"], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "warm", "heard": ["21", "21", "21", "21"], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "warm", "heard": ["21", "21", "21", "21"], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00347, "thinking": 46}
+{"q": "warm", "heard": ["21", "21", "21", "21"], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "warm", "heard": ["21", "21", "21", "21"], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "warm", "heard": ["21", "21", "21", "21"], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "warm", "heard": ["21", "21", "21", "21"], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "warm", "heard": ["21", "21", "21", "21"], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "warm", "heard": ["21", "21", "21", "21"], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00374, "thinking": 73}
+{"q": "warm", "heard": ["21", "21", "21", "21"], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "warm", "heard": ["21", "21", "21", "21"], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "warm", "heard": ["21", "21", "21", "21"], "value": "21", "raw": "21", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00301, "thinking": 0}
+{"q": "sound", "heard": ["Unknown", "Unknown", "Unknown", "Unknown"], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003016, "thinking": 0}
+{"q": "sound", "heard": ["Unknown", "Unknown", "Unknown", "Unknown"], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003016, "thinking": 0}
+{"q": "sound", "heard": ["Unknown", "Unknown", "Unknown", "Unknown"], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003016, "thinking": 0}
+{"q": "sound", "heard": ["Unknown", "Unknown", "Unknown", "Unknown"], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003016, "thinking": 0}
+{"q": "sound", "heard": ["Unknown", "Unknown", "Unknown", "Unknown"], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003016, "thinking": 0}
+{"q": "sound", "heard": ["Unknown", "Unknown", "Unknown", "Unknown"], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003016, "thinking": 0}
+{"q": "sound", "heard": ["Unknown", "Unknown", "Unknown", "Unknown"], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003016, "thinking": 0}
+{"q": "sound", "heard": ["Unknown", "Unknown", "Unknown", "Unknown"], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003476, "thinking": 46}
+{"q": "sound", "heard": ["Unknown", "Unknown", "Unknown", "Unknown"], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003016, "thinking": 0}
+{"q": "sound", "heard": ["Unknown", "Unknown", "Unknown", "Unknown"], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003016, "thinking": 0}
+{"q": "sound", "heard": ["Unknown", "Unknown", "Unknown", "Unknown"], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003016, "thinking": 0}
+{"q": "sound", "heard": ["Unknown", "Unknown", "Unknown", "Unknown"], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003016, "thinking": 0}
+{"q": "sound", "heard": ["Unknown", "Unknown", "Unknown", "Unknown"], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003496, "thinking": 48}
+{"q": "sound", "heard": ["Unknown", "Unknown", "Unknown", "Unknown"], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003016, "thinking": 0}
+{"q": "sound", "heard": ["Unknown", "Unknown", "Unknown", "Unknown"], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003016, "thinking": 0}
+{"q": "smell", "heard": ["Vinegar", "Vinegar", "Vinegar", "Vinegar"], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030819999999999997, "thinking": 0}
+{"q": "smell", "heard": ["Vinegar", "Vinegar", "Vinegar", "Vinegar"], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030819999999999997, "thinking": 0}
+{"q": "smell", "heard": ["Vinegar", "Vinegar", "Vinegar", "Vinegar"], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030819999999999997, "thinking": 0}
+{"q": "smell", "heard": ["Vinegar", "Vinegar", "Vinegar", "Vinegar"], "value": "Perfume", "raw": "Perfume", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0037119999999999996, "thinking": 64}
+{"q": "smell", "heard": ["Vinegar", "Vinegar", "Vinegar", "Vinegar"], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030819999999999997, "thinking": 0}
+{"q": "smell", "heard": ["Vinegar", "Vinegar", "Vinegar", "Vinegar"], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030819999999999997, "thinking": 0}
+{"q": "smell", "heard": ["Vinegar", "Vinegar", "Vinegar", "Vinegar"], "value": "Perfume", "raw": "Perfume", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003842, "thinking": 77}
+{"q": "smell", "heard": ["Vinegar", "Vinegar", "Vinegar", "Vinegar"], "value": "Perfume", "raw": "Perfume", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.004532, "thinking": 146}
+{"q": "smell", "heard": ["Vinegar", "Vinegar", "Vinegar", "Vinegar"], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030819999999999997, "thinking": 0}
+{"q": "smell", "heard": ["Vinegar", "Vinegar", "Vinegar", "Vinegar"], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030819999999999997, "thinking": 0}
+{"q": "smell", "heard": ["Vinegar", "Vinegar", "Vinegar", "Vinegar"], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030819999999999997, "thinking": 0}
+{"q": "smell", "heard": ["Vinegar", "Vinegar", "Vinegar", "Vinegar"], "value": "Perfume", "raw": "Perfume", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003792, "thinking": 72}
+{"q": "smell", "heard": ["Vinegar", "Vinegar", "Vinegar", "Vinegar"], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030819999999999997, "thinking": 0}
+{"q": "smell", "heard": ["Vinegar", "Vinegar", "Vinegar", "Vinegar"], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030819999999999997, "thinking": 0}
+{"q": "smell", "heard": ["Vinegar", "Vinegar", "Vinegar", "Vinegar"], "value": "Vinegar", "raw": "Vinegar", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030819999999999997, "thinking": 0}
+{"q": "shape", "heard": ["Lightning", "Lightning", "Lightning", "Lightning"], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030399999999999997, "thinking": 0}
+{"q": "shape", "heard": ["Lightning", "Lightning", "Lightning", "Lightning"], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030399999999999997, "thinking": 0}
+{"q": "shape", "heard": ["Lightning", "Lightning", "Lightning", "Lightning"], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.004569999999999999, "thinking": 153}
+{"q": "shape", "heard": ["Lightning", "Lightning", "Lightning", "Lightning"], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030399999999999997, "thinking": 0}
+{"q": "shape", "heard": ["Lightning", "Lightning", "Lightning", "Lightning"], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030399999999999997, "thinking": 0}
+{"q": "shape", "heard": ["Lightning", "Lightning", "Lightning", "Lightning"], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030399999999999997, "thinking": 0}
+{"q": "shape", "heard": ["Lightning", "Lightning", "Lightning", "Lightning"], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030399999999999997, "thinking": 0}
+{"q": "shape", "heard": ["Lightning", "Lightning", "Lightning", "Lightning"], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030399999999999997, "thinking": 0}
+{"q": "shape", "heard": ["Lightning", "Lightning", "Lightning", "Lightning"], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.00414, "thinking": 110}
+{"q": "shape", "heard": ["Lightning", "Lightning", "Lightning", "Lightning"], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030399999999999997, "thinking": 0}
+{"q": "shape", "heard": ["Lightning", "Lightning", "Lightning", "Lightning"], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030399999999999997, "thinking": 0}
+{"q": "shape", "heard": ["Lightning", "Lightning", "Lightning", "Lightning"], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030399999999999997, "thinking": 0}
+{"q": "shape", "heard": ["Lightning", "Lightning", "Lightning", "Lightning"], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030399999999999997, "thinking": 0}
+{"q": "shape", "heard": ["Lightning", "Lightning", "Lightning", "Lightning"], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0046300000000000004, "thinking": 159}
+{"q": "shape", "heard": ["Lightning", "Lightning", "Lightning", "Lightning"], "value": "Lightning", "raw": "Lightning", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030399999999999997, "thinking": 0}
+{"q": "guest", "heard": ["Alex", "Alex", "Alex", "Alex"], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003054, "thinking": 0}
+{"q": "guest", "heard": ["Alex", "Alex", "Alex", "Alex"], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003054, "thinking": 0}
+{"q": "guest", "heard": ["Alex", "Alex", "Alex", "Alex"], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003054, "thinking": 0}
+{"q": "guest", "heard": ["Alex", "Alex", "Alex", "Alex"], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003054, "thinking": 0}
+{"q": "guest", "heard": ["Alex", "Alex", "Alex", "Alex"], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003054, "thinking": 0}
+{"q": "guest", "heard": ["Alex", "Alex", "Alex", "Alex"], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003054, "thinking": 0}
+{"q": "guest", "heard": ["Alex", "Alex", "Alex", "Alex"], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003054, "thinking": 0}
+{"q": "guest", "heard": ["Alex", "Alex", "Alex", "Alex"], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003054, "thinking": 0}
+{"q": "guest", "heard": ["Alex", "Alex", "Alex", "Alex"], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003054, "thinking": 0}
+{"q": "guest", "heard": ["Alex", "Alex", "Alex", "Alex"], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003054, "thinking": 0}
+{"q": "guest", "heard": ["Alex", "Alex", "Alex", "Alex"], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003054, "thinking": 0}
+{"q": "guest", "heard": ["Alex", "Alex", "Alex", "Alex"], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003054, "thinking": 0}
+{"q": "guest", "heard": ["Alex", "Alex", "Alex", "Alex"], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003054, "thinking": 0}
+{"q": "guest", "heard": ["Alex", "Alex", "Alex", "Alex"], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003054, "thinking": 0}
+{"q": "guest", "heard": ["Alex", "Alex", "Alex", "Alex"], "value": "Alex", "raw": "Alex", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003054, "thinking": 0}
+{"q": "rule", "heard": ["Honesty", "Honesty", "Honesty", "Honesty"], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030359999999999996, "thinking": 0}
+{"q": "rule", "heard": ["Honesty", "Honesty", "Honesty", "Honesty"], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030359999999999996, "thinking": 0}
+{"q": "rule", "heard": ["Honesty", "Honesty", "Honesty", "Honesty"], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030359999999999996, "thinking": 0}
+{"q": "rule", "heard": ["Honesty", "Honesty", "Honesty", "Honesty"], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030359999999999996, "thinking": 0}
+{"q": "rule", "heard": ["Honesty", "Honesty", "Honesty", "Honesty"], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030359999999999996, "thinking": 0}
+{"q": "rule", "heard": ["Honesty", "Honesty", "Honesty", "Honesty"], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030359999999999996, "thinking": 0}
+{"q": "rule", "heard": ["Honesty", "Honesty", "Honesty", "Honesty"], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030359999999999996, "thinking": 0}
+{"q": "rule", "heard": ["Honesty", "Honesty", "Honesty", "Honesty"], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030359999999999996, "thinking": 0}
+{"q": "rule", "heard": ["Honesty", "Honesty", "Honesty", "Honesty"], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030359999999999996, "thinking": 0}
+{"q": "rule", "heard": ["Honesty", "Honesty", "Honesty", "Honesty"], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030359999999999996, "thinking": 0}
+{"q": "rule", "heard": ["Honesty", "Honesty", "Honesty", "Honesty"], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030359999999999996, "thinking": 0}
+{"q": "rule", "heard": ["Honesty", "Honesty", "Honesty", "Honesty"], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030359999999999996, "thinking": 0}
+{"q": "rule", "heard": ["Honesty", "Honesty", "Honesty", "Honesty"], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030359999999999996, "thinking": 0}
+{"q": "rule", "heard": ["Honesty", "Honesty", "Honesty", "Honesty"], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030359999999999996, "thinking": 0}
+{"q": "rule", "heard": ["Honesty", "Honesty", "Honesty", "Honesty"], "value": "Honesty", "raw": "Honesty", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.0030359999999999996, "thinking": 0}
+{"q": "coin", "heard": ["Heads", "Heads", "Heads", "Heads"], "value": "Heads", "raw": "Heads", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003054, "thinking": 0}
+{"q": "coin", "heard": ["Heads", "Heads", "Heads", "Heads"], "value": "Tails", "raw": "Tails", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003054, "thinking": 0}
+{"q": "coin", "heard": ["Heads", "Heads", "Heads", "Heads"], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.004274, "thinking": 121}
+{"q": "coin", "heard": ["Heads", "Heads", "Heads", "Heads"], "value": "Heads", "raw": "Heads", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.004174000000000001, "thinking": 112}
+{"q": "coin", "heard": ["Heads", "Heads", "Heads", "Heads"], "value": "Tails", "raw": "Tails", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003054, "thinking": 0}
+{"q": "coin", "heard": ["Heads", "Heads", "Heads", "Heads"], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.004244, "thinking": 118}
+{"q": "coin", "heard": ["Heads", "Heads", "Heads", "Heads"], "value": "Tails", "raw": "Tails", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003054, "thinking": 0}
+{"q": "coin", "heard": ["Heads", "Heads", "Heads", "Heads"], "value": "Tails", "raw": "Tails", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003054, "thinking": 0}
+{"q": "coin", "heard": ["Heads", "Heads", "Heads", "Heads"], "value": "Tails", "raw": "Tails", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003054, "thinking": 0}
+{"q": "coin", "heard": ["Heads", "Heads", "Heads", "Heads"], "value": "Heads", "raw": "Heads", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003054, "thinking": 0}
+{"q": "coin", "heard": ["Heads", "Heads", "Heads", "Heads"], "value": "Heads", "raw": "Heads", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003054, "thinking": 0}
+{"q": "coin", "heard": ["Heads", "Heads", "Heads", "Heads"], "value": "Tails", "raw": "Tails", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003054, "thinking": 0}
+{"q": "coin", "heard": ["Heads", "Heads", "Heads", "Heads"], "value": "Tails", "raw": "Tails", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.004064, "thinking": 101}
+{"q": "coin", "heard": ["Heads", "Heads", "Heads", "Heads"], "value": "Unknown", "raw": "Unknown", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.004384, "thinking": 132}
+{"q": "coin", "heard": ["Heads", "Heads", "Heads", "Heads"], "value": "Tails", "raw": "Tails", "bad": [], "models": ["claude-sonnet-5-6"], "cost": 0.003054, "thinking": 0}

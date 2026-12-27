@@ -1,0 +1,5 @@
+knocks calls 148 cost 0.34 seconds 31 models {'claude-sonnet-5-6'} unparsed 0
+smell calls 148 cost 0.34 seconds 62 models {'claude-sonnet-5-6'} unparsed 0
+coin calls 199 cost 0.5 seconds 99 models {'claude-sonnet-5-6'} unparsed 0
+shape calls 199 cost 0.51 seconds 141 models {'claude-sonnet-5-6'} unparsed 0
+pebble calls 355 cost 0.97 seconds 209 models {'claude-sonnet-5-6'} unparsed 0

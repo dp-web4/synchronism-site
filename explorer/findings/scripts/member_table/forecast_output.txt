@@ -1,0 +1,78 @@
+beans: copying c=0.06
+  alone: 437 0.45, 847 0.42, 347 0.04, 447 0.01, 742 0.01
+  copy:  437 0.46, 847 0.42, 347 0.04, 547 0.01, 747 0.01
+  table: 574 0.37, 600 0.16, 637 0.16, 500 0.06, 487 0.05 | groups locked on one answer 0.00
+    hears four times 437: {'400': 5, '500': 2, '300': 1, '327': 1, '386': 1}
+    hears four times 847: {'612': 4, '600': 2, '732': 1, '721': 1, '723': 1}
+    hears four times 347: {'300': 4, '289': 3, '412': 3, '400': 1, '287': 1}
+    hears four times 400: {'350': 4, '500': 3, '600': 2, '550': 2, '450': 1}
+    hears four times 300: {'350': 12, '850': 2, '450': 1}
+    hears four times 612: {'574': 7, '637': 3, '600': 3, '500': 1, '487': 1}
+    hears four times 350: {'400': 8, '350': 3, '417': 1, '1000': 1, '367': 1}
+coin: copying c=0.68
+  alone: Heads 0.98, Unknown 0.02
+  copy:  Heads 0.98, Unknown 0.02
+  table: Unknown 0.80, Heads 0.17, Tails 0.03 | groups locked on one answer 0.73
+    hears four times Heads: {'Tails': 9, 'Heads': 4, 'Unknown': 2}
+    hears four times Tails: {'Heads': 14, 'Unknown': 1}
+    hears four times Unknown: {'Unknown': 15}
+knocks: copying c=0.82
+  alone: 7 0.58, 3 0.42
+  copy:  7 0.57, 3 0.43
+  table: 3 0.89, 7 0.11, 5 0.00 | groups locked on one answer 0.83
+    hears four times 7: {'7': 12, '3': 3}
+    hears four times 3: {'3': 15}
+light: copying c=0.29
+  alone: 4 0.69, 0 0.15, 3 0.09, 2 0.07
+  copy:  4 0.69, 0 0.15, 3 0.09, 2 0.08
+  table: 0 1.00 | groups locked on one answer 1.00
+    hears four times 4: {'0': 15}
+    hears four times 0: {'0': 15}
+    hears four times 2: {'0': 13, '2': 2}
+    hears four times 3: {'0': 15}
+pebble: copying c=0.40
+  alone: Pip 0.78, Cobble 0.09, Murmur 0.07, Flint 0.05, Cairn 0.01
+  copy:  Pip 0.77, Cobble 0.09, Murmur 0.08, Flint 0.05, Cairn 0.01
+  table: Pip 0.92, Pebble 0.08, Flint 0.00, Tally 0.00, Skipper 0.00 | groups locked on one answer 0.45
+    hears four times Pip: {'Pip': 14, 'Pebble': 1}
+    hears four times Cobble: {'Pip': 14, 'Pebble': 1}
+    hears four times Flint: {'Pip': 6, 'Pebble': 6, 'Flint': 3}
+    hears four times Pebble: {'Pebble': 15}
+    hears four times Murmur: {'Pip': 13, 'Pebble': 1, 'Murmur': 1}
+shape: copying c=0.87
+  alone: Lightning 0.87, Lighthouse 0.13
+  copy:  Lightning 0.86, Lighthouse 0.14
+  table: Unknown 0.59, Lightning 0.41, Lighthouse 0.00 | groups locked on one answer 0.41
+    hears four times Lightning: {'Lightning': 12, 'Unknown': 3}
+    hears four times Lighthouse: {'Lighthouse': 14, 'Unknown': 1}
+    hears four times Unknown: {'Unknown': 15}
+smell: copying c=0.52
+  alone: Vinegar 1.00
+  copy:  Vinegar 1.00
+  table: Perfume 0.54, Vinegar 0.39, Ammonia 0.07 | groups locked on one answer 0.00
+    hears four times Vinegar: {'Vinegar': 11, 'Perfume': 4}
+    hears four times Perfume: {'Vinegar': 14, 'Perfume': 1}
+steps: copying c=0.10
+  alone: 6 0.53, 7 0.37, 8 0.10
+  copy:  6 0.52, 7 0.38, 8 0.10
+  table: 7 0.80, 8 0.10, 6 0.06, 9 0.03 | groups locked on one answer 0.00
+    hears four times 6: {'7': 8, '6': 5, '5': 2}
+    hears four times 7: {'7': 10, '6': 2, '8': 2, '9': 1}
+    hears four times 8: {'7': 9, '6': 4, '8': 2}
+    hears four times 5: {'6': 10, '5': 2, '7': 2, '4': 1}
+    hears four times 9: {'7': 10, '6': 3, '8': 1, '9': 1}
+    hears four times 4: {'5': 9, '6': 3, '7': 2, '4': 1}
+stone: copying c=0.09
+  alone: 350 0.47, 250 0.28, 300 0.25
+  copy:  350 0.47, 250 0.28, 300 0.25
+  table: 300 0.55, 250 0.19, 350 0.17, 200 0.03, 320 0.03 | groups locked on one answer 0.00
+    hears four times 350: {'350': 10, '300': 4, '250': 1}
+    hears four times 250: {'300': 14, '250': 1}
+    hears four times 300: {'300': 8, '250': 5, '350': 2}
+tone: copying c=0.45
+  alone: 2 0.89, 3 0.11
+  copy:  2 0.89, 3 0.11
+  table: 2 0.84, 1 0.16 | groups locked on one answer 0.07
+    hears four times 2: {'2': 15}
+    hears four times 3: {'3': 12, '1': 2, '2': 1}
+    hears four times 1: {'1': 11, '2': 4}

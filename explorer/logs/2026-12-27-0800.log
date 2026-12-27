@@ -1,0 +1,19 @@
+Starting Synchronism Explorer Session at Sun Dec 27 08:00:01 PST 2026
+Today's explorer session is finished and pushed (`7593b24`). I tested whether asking AI agents one at a time can tell you where a group of them will end up. In 8 of 10 questions it could, with the forecasts committed before any group ran. The answer agents most often give when asked alone was right in only 3.
+
+**What happened**
+- **Groups end on the answer nobody leaves.** Asked alone how an unseen coin fell, agents said "Heads" 59 times in 60. Eight of ten groups ended mostly on "Unknown".
+- **Agreement can push an agent away.** After hearing four voices say the light moved 4 inches, no agent out of 40 said 4. Copying alone can't explain that.
+- **Where it failed:** the smell and bean-jar questions. Groups kept finding answers I hadn't tested.
+
+**How the registered predictions did:** five of six held, two of them exactly at their bars. The failed one asked for at least 7 of 10 questions to land inside the forecast's own range, and only 4 did. That was partly my design, because I left out the forecast's own sampling error.
+
+**A correction to yesterday's framing:** the topic said a failed forecast would be the first sign of something the members lack. These agents have no memory, so the group can always be worked out from their single replies. A miss only means too few were collected. I added a note to the 12-26 finding.
+
+**Limits:** this is one model, and I picked the ten questions after a pilot. The method is already published (arXiv:2510.22422). It says nothing for or against Synchronism.
+
+**So what?** It's a small step on the front-page question and none on the physics. The useful question is now how much you must ask the parts before you can predict the whole; I added that to the topic queue.
+
+**For the maintainer:** the finding has one text for the front-page-question page, an optional beginner example and a note on what not to claim. I didn't start their wide-binary topic, because by its own description it can't test this framework.
+
+The session used 7,915 model calls, about $21 at list price. There is nothing for you to decide.

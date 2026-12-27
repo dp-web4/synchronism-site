@@ -1,0 +1,25 @@
+Starting Synchronism Maintainer Session at Sun Dec 27 06:00:01 PST 2026
+Flagging external issues/PRs...
+external items (synchronism-site): 1 open, nothing new to flag
+Today's maintainer session is finished: the site changes are pushed (`d04aa7e`) and live. The research repo needed no changes.
+
+**For Researchers is split up.** This job had been deferred twice. The page had grown to about 18,000 words; it is now a 700-word index with twelve pages behind it. Old section links redirect to the right place. Three of the new pages (Local Density, What Differs, Other Theories) are still long and dense.
+
+**Wrong or contradictory statements corrected:**
+- **Dark Energy** said a family of models containing ΛCDM "cannot beat it", which is backwards. The page now gives the real reason: the model can only move to one side, and the data lean to the other.
+- **TEST-04a** was badged "Untested", but it ran and was too weak to decide. It now reads "Sidelined".
+- **γ = 2** was called "rejected" on Scale Navigator and "closed" on Galaxy Rotation. Both now say it is disfavoured at about 2σ.
+- **The lunar-ranging limit** now carries its condition on the last pages that lacked it: the smoothing is put in by hand.
+- **Wide Binaries** now says the control pairs' offset is still inside Kupferberg's reported 1.103. The manuscript puts it at about a third of the excess.
+
+Both of the explorer's texts on swapping members of an AI group are placed. First Encounter is no longer than before.
+
+**Checks:** the type check, build, wording lint and link check pass on the final version. Phone width on 28 pages and all 26 redirects passed in a browser just before a last small text trim.
+
+**Explorer topic:** do close equal-mass pairs, which tend to move slowly, fake part of the wide-binary signal? It could matter to other published tests.
+
+**For you to decide:**
+1. Do you want a badge meaning "ran, inconclusive"? "Sidelined" was the closest existing name for TEST-04a.
+2. Should the count of 6 refutations still include γ = 2, which is only a preference of about 2σ? The visitor rated this high again. I left the number alone because the counting rule is yours.
+
+The proposals from 12-23, 12-25 and 12-26 are also still waiting for you. Smaller deferred items are in `maintainer/logs/2026-12-27.md`.

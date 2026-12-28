@@ -1,0 +1,26 @@
+pairs after cuts 20033, with speed < 1.5: 19536
+circular check: max 1.0000 (must be <= 1)
+
+1. Observed / mock median speed: twins / others -> ratio
+0.2-0.5 kAU       n= 4395 twins 0.187  raw 0.887  individual: 0.924 / 1.043 -> 0.886 | statistical: 0.902 / 1.022 -> 0.882
+0.5-2 kAU         n= 9316 twins 0.102  raw 0.861  individual: 0.921 / 1.061 -> 0.868 | statistical: 0.886 / 1.029 -> 0.861
+g>=1e-9           n=14553 twins 0.127  raw 0.885  individual: 0.933 / 1.055 -> 0.884 | statistical: 0.904 / 1.026 -> 0.881
+g 10^-8.5..-7.5   n= 8769 twins 0.110  raw 0.863  individual: 0.914 / 1.055 -> 0.867 | statistical: 0.881 / 1.023 -> 0.861
+g<1e-10           n= 1405 twins 0.074  raw 0.947  individual: 1.138 / 1.183 -> 0.962 | statistical: 1.109 / 1.173 -> 0.945
+
+2. Catalogue eccentricities, 0.5-2 kAU
+twins   median e 0.860  share e>=0.99 0.195  median range 0.66-0.98  observed speed: e>=0.99 0.526, rest 0.478
+others  median e 0.810  share e>=0.99 0.174  median range 0.61-0.97  observed speed: e>=0.99 0.527, rest 0.569
+
+3. Paired difference of twin shifts, individual minus statistical
+E2        individual +0.0449  statistical +0.0320  difference +0.0130 [-0.0024, +0.0326]
+Chae ref  individual +0.0410  statistical +0.0277  difference +0.0133 [-0.0037, +0.0324]
+
+4. Does Hwang's excess (18.9 +4.2/-3.3% of twins at e = 0.948-0.992) explain the slowness?
+median, thermal e: 0.549; very eccentric: 0.381
+  excess 0.156: twin/other median 0.963
+  excess 0.189: twin/other median 0.955
+  excess 0.231: twin/other median 0.944
+  excess 0.400: twin/other median 0.898
+  excess 0.600: twin/other median 0.836
+  measured at 0.5-1 kAU: 0.857 [0.801, 0.940]

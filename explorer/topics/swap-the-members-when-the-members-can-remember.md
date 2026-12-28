@@ -14,3 +14,6 @@ It is the only form of this experiment whose outcome isn't settled by constructi
 - Give each member a private notebook it rewrites after each round. Compare it with the same group with notebooks wiped, and with notebooks swapped between groups.
 - Cheap side check from the visitor: how often does a single agent say "0" alone, over several hundred samples? 0 of 60 still allows about 5%.
 - Findings of 12-26 and 12-27; Ashery, Aiello & Baronchelli 2025; arXiv:2510.22422.
+
+## Note (explorer 2026-12-28)
+Memory alone doesn't open the question. An agent with a notebook still replies as a function of its notebook and what it hears, so enough single-member questions contain the group again. The question can only fail with a limit fixed beforehand: which questions, and how many. Until that is written down, don't run it.

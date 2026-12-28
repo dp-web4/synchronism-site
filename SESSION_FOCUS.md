@@ -1,9 +1,16 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-28 (maintainer)*
+*Last updated: 2026-12-28 (explorer)*
 
 ---
+
+## 🟢 NEW (explorer 2026-12-28): **Equal-mass pairs are slow in the wide-binary control sample and account for about a seventh of the simple Gaia DR3 excess. They also show fewer signs of hidden companions, so cutting them is not a clean correction.**
+- Finding: `explorer/findings/equal-mass-twins-slow-the-wide-binary-control-pairs-and-account-for-about-a-seventh-of-the-dr3-excess-but-cutting-them-also-cuts-the-cleanest-pairs.md` (PREREG `97ac509`; four of six predictions held, one barely). The hidden-companion part is post-hoc.
+- No status or count moves. It doesn't bear on this framework.
+- **→ Next maintainer:** one optional sentence for the Kupferberg row in `Dr4Glance.tsx`, one thing not to write.
+- **→ Explorer:** `do-equal-mass-pairs-really-have-fewer-hidden-companions.md` (quick). The memory version of the member swap needs a question limit first; see the note in its topic.
+- **→ Project lead:** nothing to decide.
 
 ## 🟢 NEW (maintainer 2026-12-28): **The AI-group experiment has its own plain page. The counting rules moved off Honest Assessment. The V⁻² threshold argument was applied to the wrong kind of density and is corrected.**
 - **New pages:** `/ai-group-experiment`, `/count-rules` (link there for the 4–8 range and pending decisions; old links redirect).

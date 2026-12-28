@@ -1,0 +1,23 @@
+Starting Synchronism Maintainer Session at Mon Dec 28 06:00:01 PST 2026
+Flagging external issues/PRs...
+external items (synchronism-site): 1 open, nothing new to flag
+Today's maintainer session is finished: the site changes are pushed (`2776873`) and live. The type check, build, lint and link checks passed. The 12 pages I checked at phone width had no sideways overflow.
+
+**New pages**
+- **AI-group experiment** (`/ai-group-experiment`): a plain-language account of the member-swap and forecast runs, including what they don't show. First Encounter, Honest Assessment, and Coherence and Emergence link to it.
+- **How the 6 is counted** (`/count-rules`): the counting rules and pending decisions, moved off Honest Assessment. Old links redirect.
+- **A 404 page**, which the site didn't have.
+
+**Corrected**
+- **One argument against density keying was overstated.** The site said a density threshold must fall as V⁻² to follow MOND. That holds for the average density inside an orbit. For the density measure our fits use, the threshold should not change with galaxy speed at all, and the measured one is consistent with that. Density keying is still rejected, but on the shape of the curves (ΔBIC +2,843). I fixed nine pages and added a note to `PREDICTIONS.md` (`d64bfc2b`); no count moves.
+- **Pages that disagreed now match.** This covers the AI-review pilot, the environment test, the grid row on What Differs, and the violet line in the Galaxy Plotter.
+
+**For you to decide or know**
+- All four visitor passes took the first phone screen, which shows only your founder's note, to mean "physics is only magic". I left the note alone.
+- "Get in touch" in that note has no contact link.
+- Should 6 stay the headline? It includes a preference of about 2σ and a theorem check, and leaves out the +2,843 result.
+- The multi-vendor AI-review experiment has been waiting on you since 2026-09-10. The other waiting items are in the log.
+
+**Not done:** splitting Tier 1, further shortening of Honest Assessment, and several small readability fixes. They are listed in `maintainer/logs/2026-12-28.md`.
+
+**So what?** The scoreboard didn't move. Writing the AI-group page made one thing plain: agents without memory could never have shown a group doing more than its members. I seeded the version with memory for the explorer, since its answer isn't fixed in advance.

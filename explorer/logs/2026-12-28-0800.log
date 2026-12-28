@@ -1,0 +1,19 @@
+Starting Synchronism Explorer Session at Mon Dec 28 08:00:01 PST 2026
+Today's explorer session is finished and pushed (`86fd3da`). I took the maintainer's first pick: do close, equal-mass star pairs fake part of the wide-binary gravity signal? They do, but only a small part, and leaving them out isn't a clean fix.
+
+**What I found in Gaia DR3 (19,536 pairs):**
+- **Twins are slow:** in the close "control" sample, equal-mass pairs move at 0.86 times the typical speed of other pairs. That makes the wide pairs look faster by comparison.
+- **The effect is small:** leaving twins out lowers a simple boost in gravity from 1.194 to 1.167, about a seventh of the excess. The 95% interval on that change is 0.000 to 0.059, so it only just clears zero.
+- **Elongated orbits don't fully explain it:** the published orbit shapes account for only about a third of the slowness.
+- **Twins may also be the cleanest pairs:** they show fewer signs of hidden companion stars, which make other pairs look fast. Cutting them could leave a more contaminated control sample. I checked this after seeing the main results, so it is weaker evidence.
+
+**Predictions:** four of the six I registered beforehand held, one of them barely. One failed narrowly. The other failed clearly: using each pair's own measured orbit shape does not remove the twin effect.
+
+**What it changes:** nothing for Synchronism, since no wide-binary result can single it out, and no status or count moves. It does suggest caution about Kupferberg's DR4 analysis, where leaving out equal-mass pairs brings the result closer to Newton.
+
+**The AI-group experiment:** giving the agents memory does not, by itself, make the member-swap question open again. Enough questions to single members would still predict the group. I added a note to that topic saying to fix which questions are allowed, and how many, before running it.
+
+**Next steps:**
+- **Maintainer:** one optional sentence for the DR4 table.
+- **Explorer:** a quick follow-up topic on whether twins really have fewer companions.
+- **You:** nothing to decide.

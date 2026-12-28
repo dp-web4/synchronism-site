@@ -80,6 +80,13 @@ export const navigationTree: NavigationTree = {
       related: ['/honest-assessment', '/open-tensions', '/tier-1-existing', '/test-catalog'],
     },
     {
+      title: 'How the 6 Is Counted, and What Is Undecided',
+      href: '/count-rules',
+      desc: 'The counting rules behind the 6 refutations (4 to 8 under others), and the decisions waiting on the project lead',
+      keywords: ['count', 'counting rule', 'refutations', 'range', 'pending decisions', 'project lead', 'undecided', 'ledger'],
+      related: ['/honest-assessment', '/test-record', '/open-tensions'],
+    },
+    {
       title: 'Open Tensions',
       href: '/open-tensions',
       desc: 'Where the framework strains, what is untested, and the problems it inherits from MOND',
@@ -317,7 +324,7 @@ export const navigationTree: NavigationTree = {
     {
       title: 'Wide Binaries',
       href: '/wide-binaries',
-      desc: 'Gaia DR3: MOND+EFE vs a knee-conditional density law',
+      desc: 'Gaia DR3 and DR4: MOND+EFE vs a knee-conditional density law',
       keywords: ['wide', 'binary', 'Gaia', 'DR3', 'density', 'anomaly'],
       prerequisites: ['/dark-matter', '/gamma-parameter'],
       related: ['/galaxy-rotation', '/test-catalog'],
@@ -482,6 +489,13 @@ export const navigationTree: NavigationTree = {
       related: ['/for-researchers', '/first-encounter', '/mrh'],
     },
     {
+      title: 'What Happens When You Swap the Members of an AI Group',
+      href: '/ai-group-experiment',
+      desc: 'Replace every member of a small AI group, one at a time: a planted word stays, a planted number fades',
+      keywords: ['AI agents', 'group', 'swap', 'members', 'norm', 'habit', 'experiment', 'emergence', '1961', 'coin', 'collective'],
+      related: ['/for-researchers/front-page-question', '/first-encounter', '/honest-assessment'],
+    },
+    {
       title: 'Results About Other People’s Theories',
       href: '/for-researchers/other-theories',
       desc: 'Wide binaries, open clusters, Cassini, Draco and a₀(z): five results that bear on MOND and its rivals',
@@ -512,7 +526,7 @@ export const navigationTree: NavigationTree = {
     {
       title: 'Why Local Density Can’t Replace Acceleration',
       href: '/for-researchers/local-density',
-      desc: 'A gravity law keyed on local density needs a threshold that falls as V⁻² to follow MOND. The archive’s rises',
+      desc: 'Why a gravity law keyed on local density loses to one keyed on acceleration, and which threshold each kind of density needs',
       keywords: ['no-go', 'locality', 'local density', 'RAR', 'BTFR', 'knee', 'rho_crit', 'velocity exponent', 'symmetron', 'superfluid'],
       related: ['/for-researchers', '/critical-density', '/galaxy-rotation', '/for-researchers/unidentifiability'],
     },

@@ -36,7 +36,7 @@ export default function CosmologyPredictions() {
               <tr style={{ borderBottom: '1px solid var(--color-dark-border)' }}>
                 <td style={{ padding: '0.6rem', verticalAlign: 'top' }}><a href="#rar-environment" style={{ color: 'var(--color-accent-blue)' }}>TEST-03 / TEST-05</a>: scatter in galaxy rotation depends on surroundings</td>
                 <td style={{ padding: '0.6rem', verticalAlign: 'top' }}><ValidationBadge status="failed" label="on the substitute run, TEST-03s; the registered ALFALFA&ndash;SDSS run was never done" /></td>
-                <td style={{ padding: '0.6rem', verticalAlign: 'top' }}>141 SPARC galaxies: r&sup2; = 0.0001, where more than 20% was predicted.</td>
+                <td style={{ padding: '0.6rem', verticalAlign: 'top' }}>141 SPARC galaxies, r&sup2;: claimed more than 20%; would fail below 0.09; measured 0.0001.</td>
               </tr>
               <tr style={{ borderBottom: '1px solid var(--color-dark-border)' }}>
                 <td style={{ padding: '0.6rem', verticalAlign: 'top' }}><Link href="/bao-coherence-modulation" style={{ color: 'var(--color-accent-blue)' }}>TEST-04</Link>: the BAO ruler changes length with density</td>

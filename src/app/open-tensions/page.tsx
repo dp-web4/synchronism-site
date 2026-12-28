@@ -130,7 +130,7 @@ export default function OpenTensions() {
               <strong>The no-go on the velocity axis (2026-07-02):</strong> the same obstruction as a
               sign statement — for the density knee to track MOND&apos;s acceleration threshold, the BTFR
               forces &rho;<sub>crit</sub> &prop; a&#x2080;&sup2;/(GV&sup2;) &prop; <strong>V<sup>&minus;2</sup></strong>{' '}
-              (profile-independent); the archive&apos;s law rises, &rho;<sub>crit</sub> = 0.028&middot;V<sup>+0.5</sup>. Measured on SPARC (one point per galaxy,
+              for the mean enclosed density (profile-independent), and exponent 0 for the fixed-thickness proxy &Sigma;/2h used in the fits; the archive&apos;s law rises, &rho;<sub>crit</sub> = 0.028&middot;V<sup>+0.5</sup>. Measured on SPARC (one point per galaxy,
               N&nbsp;=&nbsp;129, galaxy bootstrap), this kind of knee has no velocity exponent: &minus;0.16 &plusmn; 0.19, median 0.161 M&#x2299;/pc&sup3;.
               So the archive&apos;s +0.5 is about 3.5&sigma; off, and a &minus;2 law for this estimator is about 10&sigma; off: it is a wrong
               exponent, and this construction cannot be the a&#x2080; knee. It does not test MOND, whose transition density is the mean <em>enclosed</em> density where

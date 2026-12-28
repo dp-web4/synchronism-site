@@ -123,7 +123,7 @@ export default function TestCatalog() {
           <ul style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', margin: '0 0 0.5rem', paddingLeft: '1.25rem' }}>
             <li><strong>Shape of the galaxy relation</strong> (2,807 SPARC points): <span style={{ color: '#ef4444' }}>failed at the framework&apos;s own &gamma; = 2</span>, at about 2&sigma;. Fitted freely, &gamma; = 0.49, which is MOND&apos;s curve.</li>
             <li><strong>Galaxy rotation</strong> (14,610 galaxies): matches in outline, as a <span style={{ color: '#f59e0b' }}>reparametrization of MOND</span>. Not novel.</li>
-            <li><strong>Does a galaxy&apos;s surroundings change its rotation?</strong> (TEST-03s, 141 galaxies): <span style={{ color: '#ef4444' }}>refuted</span>, r&sup2; = 0.0001 where at least 0.09 was needed. The larger registered test, TEST-03, has never been run.</li>
+            <li><strong>Does a galaxy&apos;s surroundings change its rotation?</strong> (TEST-03s, 141 galaxies): <span style={{ color: '#ef4444' }}>refuted</span>, r&sup2; claimed more than 20%; would fail below 0.09; measured 0.0001. The larger registered test, TEST-03, has never been run.</li>
             <li><strong>Growth of cosmic structure</strong> (TEST-04a, DESI): <span style={{ color: '#f59e0b' }}>too weak to decide</span>, about 0.9&sigma; where 3&sigma; was asked. Not counted as a refutation.</li>
             <li><strong>Chemistry boundary</strong> (1,703 logged sessions): 89% consistent, on a <span style={{ color: '#f59e0b' }}>calibration set, not a blind test</span>.</li>
             <li><strong>Superconductivity (&eta; factor)</strong>: reproduces the Abrikosov-Gor&apos;kov formula. <span style={{ color: '#f59e0b' }}>Reparametrization</span>.</li>

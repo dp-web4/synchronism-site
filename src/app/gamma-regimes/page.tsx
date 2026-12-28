@@ -118,7 +118,7 @@ export default function GammaRegimes() {
           The framework proposed the same picture at galaxy scale: a transition at
           &#x03C1; &#x2248; &#x03C1;<sub>crit</sub> from Newtonian (high-density inner region) to MOND-like
           (low-density outer region). <strong>This did not hold as a density law.</strong> Keyed on density,
-          the threshold has the wrong velocity scaling (the data need &#x03C1;<sub>crit</sub> &#x221D; V<sup>&minus;2</sup>),
+          the threshold has the wrong velocity scaling (the archive has it rise with galaxy speed; the measured one is flat),
           and the version that fits galaxy rotation is keyed on acceleration with &#x03B3; fitted, where it
           becomes MOND. The tanh is also smooth, so the change is a crossover rather than a phase transition.
           See <Link href="/galaxy-rotation" style={{ color: 'var(--color-accent-blue)' }}>Galaxy Rotation</Link>.

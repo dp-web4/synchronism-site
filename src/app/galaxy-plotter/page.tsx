@@ -320,7 +320,7 @@ export default function GalaxyPlotter() {
           <li><strong>The dots</strong> are what telescopes measure: stars keep orbiting fast far from the centre.</li>
           <li><strong>The dashed gray line</strong> is what the visible matter alone would give. It sags below the dots. That gap is the dark-matter puzzle.</li>
           <li><strong>The green line</strong> is MOND, a 1983 theory in which very weak gravity is a little stronger than Newton says. It comes close to the dots.</li>
-          <li><strong>The solid violet line</strong> is this framework&apos;s equation. It falls where the dots stay flat. The only version that fits is MOND&apos;s formula written differently.</li>
+          <li><strong>The solid violet line</strong> is this framework&apos;s equation. In faint galaxies it falls short of the dots. The only version that fits is MOND&apos;s formula written differently.</li>
         </ul>
         <p id="beginner-stop" style={{ margin: '0.5rem 0 0', padding: '0.45rem 0.7rem', background: 'rgba(16,185,129,0.12)', borderRadius: '0.3rem', scrollMarginTop: '5rem' }}>
           <strong>On the Beginner Path? That is all you need from this page</strong> (about 4 minutes with the chart). Then go to step 4:{' '}
@@ -773,7 +773,7 @@ export default function GalaxyPlotter() {
           <br />&bull; <strong>&rho;<sub>crit</sub> = 0.028&middot;V<sub>flat</sub><sup>0.5</sup></strong> (default since 2026-11-14; the archive&apos;s own form,
           &Delta;BIC +8,404 on SPARC, velocity exponent +0.5 excluded at ~3.5&sigma;) <strong>or 0.029&middot;V<sub>flat</sub><sup>+2</sup></strong> (the units-hybrid setting,
           the archive&apos;s coefficient on the Jeans exponent; see <Link href="/critical-density#knee-laws-in-use" style={{ color: 'var(--color-accent-blue)' }}>knee laws in use</Link>)
-          &mdash; an a&#x2080;-tracking knee would need &rho;<sub>crit</sub>&nbsp;&prop;&nbsp;V<sup>&minus;2</sup>, and the knee
+          &mdash; an a&#x2080;-tracking knee would need V<sup>&minus;2</sup> for mean enclosed density, or no V-dependence for the fixed-thickness proxy drawn here, and the knee
           measured on SPARC has no velocity dependence at all (V<sup>&minus;0.16 &plusmn; 0.19</sup>, median 0.161&nbsp;M<sub>&#x2609;</sub>/pc&sup3;), so
           V<sup>+2</sup> is a <em>wrong exponent</em>, excluded at ~11&sigma; at galaxy level (<Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</Link>).
           The &ldquo;240&ndash;300,000&times;&rdquo; magnitude this line used to quote was withdrawn 2026-08-28: it applied the V&sup2; law to
@@ -985,7 +985,7 @@ export default function GalaxyPlotter() {
           2026-07-02 audit found by computation (its more charitable density estimates reach at most C &#x2248; 0.28;
           no estimate reaches the knee). What you see is the difference between a mechanism and a costume.
           The 2026-07-02 audit also showed the &#x03C1;<sub>crit</sub> = A&middot;V&sup2; scaling itself is
-          sign-inverted: MOND-matching forces the knee density to <em>fall</em> as V<sup>&minus;2</sup>{' '}
+          sign-inverted: MOND-matching forces the mean enclosed density at the knee to <em>fall</em> as V<sup>&minus;2</sup>{' '}
           (BTFR envelope), while the framework makes it rise as V<sup>+2</sup> — see{' '}
           <a href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</a>.
           The stand-in is forced, not incidental: C(&#x03C1;) is a function of <em>local</em> density, while the
@@ -1052,7 +1052,7 @@ export default function GalaxyPlotter() {
             The <span style={{ color: '#8b5cf6' }}>solid violet curve</span> is Synchronism&apos;s real
             C(&#x03C1;) evaluated on the disk&apos;s density profile, with gravity divided by C as the tests do (in plain words: wherever C is small the theory multiplies gravity up, because dividing by a number below 1 makes it bigger; the floor caps that at 3.17&times;) &mdash; and it
             <strong> gets the shape wrong</strong>: at the default (archive) knee, on bright discs it sits near the gray line where the disc is dense and rises toward the
-            3.17&times; ceiling where it is thin, and on faint discs (DDO 154, UGC 128) it is boosted everywhere, least at the centre; either way it still falls where the dots stay flat (this galaxy&apos;s maximum C(&#x03C1;) is {maxC.toFixed(3)}).
+            3.17&times; ceiling where it is thin, and on faint discs (DDO 154, UGC 128) it is boosted everywhere, least at the centre, and there it falls short of the outer dots (this galaxy&apos;s maximum C(&#x03C1;) is {maxC.toFixed(3)}).
             Under the units-hybrid setting C never moves off its floor, the boost is the same everywhere, and the curve is the gray line scaled up. The{' '}
             <span style={{ color: '#c4b5fd' }}>light-violet dashed curve</span> (behind a checkbox under the chart) wires the same C the other way. It overshoots where the solid curve does not: up to {maxQuadGap.toFixed(0)}&nbsp;km/s above the gray line on this galaxy at this setting, because wherever C is near 1 it hands back the observed V<sub>flat</sub> (under the units-hybrid setting it does nothing).
             The hand-tuned tanh(radius) stand-in this page displayed before 2026-07-08 (it fit because it was drawn to fit) is behind

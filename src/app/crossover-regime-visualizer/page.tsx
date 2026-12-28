@@ -122,7 +122,7 @@ export default function PhaseBoundaryVisualizer() {
         <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 0.75rem', fontSize: '0.82rem', color: 'var(--color-text-secondary)', lineHeight: 1.6 }}>
           <li><span style={{ color: '#10b981' }}>&#x25CF;</span> &#x03B3; &#x2248; 6&times;10<sup>&minus;4</sup>: BEC and superconductor, at the left edge, indistinguishable from 0</li>
           <li><span style={{ color: '#ef4444' }}>&#x25CF;</span> &#x03B3; = 0.49: the SPARC fit of the acceleration-keyed law, a different variable (the density-keyed fit runs to &#x03B3; &rarr; 0.046)</li>
-          <li><span style={{ color: '#f59e0b' }}>&#x25CF;</span> &#x03B3; &#x2248; 0.85: water and enzymes</li>
+          <li><span style={{ color: '#f59e0b' }}>&#x25CF;</span> &#x03B3; &#x2248; 0.85: water and enzymes, as placed on this page. The &#x03B3; Calculator gives 1.00 and 0.37; the two pages use different estimates of N<sub>corr</sub></li>
           <li><span style={{ color: '#38bdf8' }}>&#x25CF;</span> &#x03B3; = 2: ideal gas; the registered galaxy value, disfavoured at about 2&sigma;</li>
         </ul>
         <p style={{ color: '#f87171', fontSize: '0.82rem', marginBottom: '0.5rem' }}>

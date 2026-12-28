@@ -53,10 +53,14 @@ export default function FrontPageQuestion() {
             these rivals (checked 2026-12-08). What it should forbid, or whether it stays a framing, is with the project lead.
           </p>
           <p>
-            <strong>One experiment on lasting while the parts change.</strong> Run on 140 groups of one small language model (2026-12-26): a planted
+            <strong>Two experiments on lasting while the parts change</strong> (<Link href="/ai-group-experiment" style={{ color: 'var(--color-accent-blue)' }}>plain version</Link>).
+            Members of 140 groups of one small language model were replaced one at a time (2026-12-26). A planted
             word showed no loss over three full turnovers in groups of four and six, a planted number faded, and 9 of 20 groups of six converged
-            on an answer no agent gave alone. Our prediction from single agents failed in 13 of 21 cells. It tests the method, not
-            the hypothesis, which made no prediction here (<a href="https://github.com/dp-web4/synchronism-site/blob/main/explorer/findings/swap-the-members-of-an-ai-group-a-planted-word-never-fades-a-planted-number-does-and-a-rare-answer-nobody-planted-takes-over.md" style={{ color: 'var(--color-accent-blue)' }}>finding</a>).
+            on 0, an answer none of 60 agents gave alone. A follow-up on a second model (2026-12-27) asked single agents first and named the group&apos;s final
+            answer in advance in 8 of 10 questions; what an agent says alone named it in 3. It failed where groups kept finding new answers.
+            Members here have no memory of their own, so a group of them can always be worked out from single replies, given enough of them.
+            Neither run tests the hypothesis, which made no prediction here. Closest prior work: Ashery, Aiello &amp; Baronchelli 2025 (collective biases that single agents do not show)
+            and arXiv:2510.22422 (group conventions derived from single-agent reply probabilities).
           </p>
           <details>
           <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)' }}>Three toy runs on the question returned standard synchronization physics</summary>

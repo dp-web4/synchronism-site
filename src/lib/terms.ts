@@ -887,7 +887,7 @@ export const terms: Record<string, TermDefinition> = {
     fullName: 'What counts as an executed refutation, and why the count is a range',
     brief: 'A claim counts as refuted when a test with a failure condition stated in advance was actually run and the claim failed it. Under that rule the count is 6; under other rules already on file it is 4\u20138.',
     explanation: 'The single number 6 depends on choices: whether a close call counts (TEST-09 misses its own threshold under one convention), whether a failure shared with MOND counts (TEST-25, Cassini), whether a check that holds by theorem counts (Bell/CHSH), and whether two failures with one cause count once or twice. Each choice moves the number by one, which is where 4\u20138 comes from. The six by kind: two refute the framework\u2019s own content on data (TEST-09, TEST-10), one disfavours it at about 2\u03C3 rather than refuting it (the \u03B3 = 2 pin), one is inherited from MOND (TEST-25), one is an unmeetable registration (environment), one is a construction check (Bell/CHSH). Some of the strongest exclusions of the framework\u2019s own equations (the density-keyed law at \u0394BIC +2843, the covariant dark-energy completion) sit outside the count because no failure condition was written before they were run. Whether they should be booked is a decision for the project lead. Full rules and the per-row table: Honest Assessment, counting rules.',
-    learnMore: '/honest-assessment#count-rule',
+    learnMore: '/count-rules#count-rule',
   },
   'dex': {
     term: 'dex',
@@ -907,7 +907,7 @@ export const terms: Record<string, TermDefinition> = {
     term: 'L2 / L3 (galaxy-sector dynamics)',
     fullName: 'Two candidate force laws for the density-keyed galaxy sector',
     brief: 'L2: solve ∇·[C∇Φ] = 4πGρ and take g = −∇Φ. L3: the force law that follows from an action for the same equation, which adds a "striction" term. The archive never says which one is the theory.',
-    explanation: 'L2 is the field equation of Refracted Gravity read directly. It has no action, and composite bodies can violate Newton\'s third law under it (globular clusters would feel ~0.63 of the Galactic field). L3 is what a Lagrangian for the same equation gives: it conserves momentum, but adds a striction force −∇Ψ, Ψ = C′(ρ)|∇Φ|²/8πG, which can dominate wherever the density knee sits inside a body. Verdicts can depend on the choice. The registered globular-cluster point (γ = 2, knee 0.161 M☉/pc³) is marginal under L2 and excluded under L3 (2026-10-08). Which dynamics is the theory is an open decision for the operator.',
+    explanation: 'L2 is the field equation of Refracted Gravity read directly. It has no action, and composite bodies can violate Newton\'s third law under it (globular clusters would feel ~0.63 of the Galactic field). L3 is what a Lagrangian for the same equation gives: it conserves momentum, but adds a striction force −∇Ψ, Ψ = C′(ρ)|∇Φ|²/8πG, which can dominate wherever the density knee sits inside a body. Verdicts can depend on the choice. The registered globular-cluster point (γ = 2, knee 0.161 M☉/pc³) is marginal under L2 and excluded under L3 (2026-10-08). Which dynamics is the theory is an open decision for the project lead.',
     learnMore: '/test-record#gc-fork',
   },
   'wiring': {
@@ -936,7 +936,7 @@ export const terms: Record<string, TermDefinition> = {
     fullName: 'Research ledger buckets: the four bins of PREDICTIONS.md',
     brief: 'The research archive files every claim in one of four buckets. Bucket 0: confirmed novel predictions (count 0). Bucket 1: untested but falsifiable novel bets. Bucket 2: refuted (tested and failed). Bucket 3: reparametrizations (known physics in new notation).',
     explanation: 'The buckets are the archive\u2019s scoreboard (Synchronism repo, PREDICTIONS.md). They are not the site\u2019s badges, though they line up: Bucket 2 rows carry Failed or Audited-Negative, Bucket 3 rows carry Reparametrization. \u201cIt cannot move Bucket 0\u201d means no outcome of that test could produce a confirmed novel prediction. Bucket 2 lists more rows than the site\u2019s \u201c6 refutations\u201d: it includes eliminations that were not registered tests (for example a dimensional error, a derivation that fails, a result shown to be a textbook relation). So \u201c13 empirical eliminations in the refuted bucket\u201d (For Researchers, A2ACW) counts Bucket 2 rows decided by outside data, and the 6 are the subset that also meet the site\u2019s counting rule (a registered criterion, executed).',
-    learnMore: '/honest-assessment#count-rule',
+    learnMore: '/count-rules#count-rule',
   },
   'boundary-consistent': {
     term: 'Boundary-Consistent (89%)',

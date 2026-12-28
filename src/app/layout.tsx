@@ -149,9 +149,9 @@ export default function RootLayout({
             &rarr;{' '}
             <Link href="/honest-assessment#refutation-ledger" style={{ color: 'var(--color-text-muted)', textDecoration: 'underline' }}>ledger</Link>
             {' \u00B7 '}
-            <Link href="/honest-assessment#count-rule" style={{ color: 'var(--color-text-muted)', textDecoration: 'underline' }}>counting rules</Link>
+            <Link href="/count-rules#count-rule" style={{ color: 'var(--color-text-muted)', textDecoration: 'underline' }}>counting rules</Link>
             {' \u00B7 '}
-            <Link href="/honest-assessment#pending-decisions" style={{ color: 'var(--color-text-muted)', textDecoration: 'underline' }}>decisions pending on the project lead</Link>
+            <Link href="/count-rules#pending-decisions" style={{ color: 'var(--color-text-muted)', textDecoration: 'underline' }}>decisions pending on the project lead</Link>
             {' \u00B7 '}
             <Link href="/what-synchronism-is-not" style={{ color: 'var(--color-text-muted)' }}>What this is not &rarr;</Link>
             {' \u00B7 '}

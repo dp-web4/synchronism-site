@@ -29,7 +29,7 @@ export default function KeyClaims() {
           <span style={{ fontSize: '0.85rem' }}>
             The rest of this page is written for readers with some physics. If the three sentences are enough, go on with the{' '}
             <Link href="/why-synchronism" style={{ color: 'var(--color-accent-blue)' }}>Beginner Path</Link> or read{' '}
-            <Link href="/honest-assessment#if-you-read-nothing-else" style={{ color: 'var(--color-accent-blue)' }}>the five-point summary</Link>.
+            <Link href="/honest-assessment#if-you-read-nothing-else" style={{ color: 'var(--color-accent-blue)' }}>the short summary</Link>.
           </span>
         </div>
 
@@ -651,9 +651,9 @@ export default function KeyClaims() {
           </div>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
             <strong>What survives, and is genuinely parameter-free:</strong> (a) the <em>V-scaling inversion</em>
-            &mdash; MOND requires &#x03C1;<sub>crit</sub> &#x221D; V<sup>&minus;2</sup>, while both archive forms rise with V (the archive&apos;s
-            0.028&middot;V<sup>0.5</sup> and the Jeans form A&middot;V<sup>2</sup>), so the two diverge as V<sup>2.5</sup> or V<sup>4</sup>. How far apart they sit at any one
-            V depends on the coefficients, so only the exponents are parameter-free (the measured exponent, &minus;0.16 &plusmn; 0.19, matches neither); and (b) the
+            &mdash; MOND requires &#x03C1;<sub>crit</sub> &#x221D; V<sup>&minus;2</sup> for mean enclosed density (exponent 0 for the fixed-thickness proxy the fits use), while both archive forms rise with V (the archive&apos;s
+            0.028&middot;V<sup>0.5</sup> and the Jeans form A&middot;V<sup>2</sup>), so against enclosed density the two diverge as V<sup>2.5</sup> or V<sup>4</sup>. How far apart they sit at any one
+            V depends on the coefficients, so only the exponents are parameter-free (the measured exponent, &minus;0.16 &plusmn; 0.19, matches neither archive form); and (b) the
             <em> radial shape mismatch</em> &mdash; C rises with &#x03C1; and &#x03C1; falls exponentially outward,
             so the boost runs exponentially in radius while a flat rotation curve needs it roughly linear. Both
             hold for every value of A. These, not the knee, are the durable galaxy-sector results.

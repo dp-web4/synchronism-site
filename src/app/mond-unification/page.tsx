@@ -22,7 +22,7 @@ export default function MondUnification() {
         a&#x2080; = cH&#x2080;/2&pi; appears only in the prose; nothing in the operator connects it to MOND&apos;s deep limit g = &radic;(g<sub>N</sub>a&#x2080;) or
         to V&#x2074; &prop; M. A coefficient keyed on &rho; acts as a position-dependent G. MOND phenomenology needs |&nabla;&Phi;|/a&#x2080; inside the
         coefficient, as in AQUAL and QUMOND. That is the acceleration-keyed branch the site&apos;s galaxy fits actually use. The density-keyed
-        version is excluded separately: a knee that tracks a&#x2080; would have to scale as V<sup>&minus;2</sup>, the archive&apos;s law is V<sup>+0.5</sup>, and
+        version is excluded separately: a knee that tracks a&#x2080; would have to scale as V<sup>&minus;2</sup> (mean enclosed density) or not at all (the fixed-thickness proxy used here), the archive&apos;s law is V<sup>+0.5</sup>, and
         SPARC shows no velocity exponent (&minus;0.16 &plusmn; 0.19, so V<sup>+0.5</sup> is 3.5&sigma; off; one point per galaxy, N = 129, galaxy bootstrap; see{' '}
         <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</Link>). It also loses to the
         acceleration-keyed form on SPARC by &Delta;BIC +2843 with &gamma; and the knee free in both laws (<Link href="/galaxy-rotation#dbic2843-spec" style={{ color: 'var(--color-accent-blue)' }}>comparator, sample and script</Link>; read algebraically, g = g<sub>bar</sub>/C; the field-equation

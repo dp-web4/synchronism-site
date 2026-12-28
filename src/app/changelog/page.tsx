@@ -81,6 +81,7 @@ export default function Changelog() {
           <li><a href="#from-gamma-boundary" style={{ color: 'var(--color-accent-blue)' }}>The γ ≈ 1 Band</a></li>
           <li><a href="#from-rar-scatter" style={{ color: 'var(--color-accent-blue)' }}>RAR Scatter</a></li>
           <li><a href="#from-scale-navigator" style={{ color: 'var(--color-accent-blue)' }}>Scale Navigator</a></li>
+          <li><a href="#from-for-researchers-front-page-question" style={{ color: 'var(--color-accent-blue)' }}>Coherence and Emergence: Where the Question Stands</a></li>
         </ul>
         <section id="from-home" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/" style={{ color: 'inherit' }}>Home (landing page)</Link></h2>
@@ -211,8 +212,8 @@ export default function Changelog() {
             <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
           <summary style={{ cursor: 'pointer' }}>2026-12-26: six passages that explained the count of 6 on the landing page, cut to the number, one sentence and a link</summary>
           <div>
-          <p><em style={{ color: 'var(--color-text-muted)' }}>(These score versions of a family, not one committed theory: the open choices, queued on the project lead, decide which version is the theory; <Link href="/honest-assessment#pending-decisions" style={{ color: 'var(--color-accent-blue)' }}>the list</Link>.)</em></p>
-          <p><em style={{ color: 'var(--color-text-muted)' }}>(6 under the current counting rule; 4&ndash;8 under rules already on file, depending on how close calls and shared causes are counted; at most 5 independent &mdash; <Link href="/honest-assessment#count-rule" style={{ color: 'var(--color-accent-blue)' }}>why</Link>)</em></p>
+          <p><em style={{ color: 'var(--color-text-muted)' }}>(These score versions of a family, not one committed theory: the open choices, queued on the project lead, decide which version is the theory; <Link href="/count-rules#pending-decisions" style={{ color: 'var(--color-accent-blue)' }}>the list</Link>.)</em></p>
+          <p><em style={{ color: 'var(--color-text-muted)' }}>(6 under the current counting rule; 4&ndash;8 under rules already on file, depending on how close calls and shared causes are counted; at most 5 independent &mdash; <Link href="/count-rules#count-rule" style={{ color: 'var(--color-accent-blue)' }}>why</Link>)</em></p>
           <p><em style={{ color: 'var(--color-text-muted)' }}>(Five ran on outside data; the sixth, Bell/CHSH, is a construction check, not a data test. Whether TEST-09 and TEST-10 count as one refutation or two depends on the counting rule, which is part of why the count is a range.)</em></p>
           <p><span style={{ display: 'block', margin: '0.3rem 0', fontSize: '0.9em', color: 'var(--color-text-secondary)' }}>
                   <strong>How solid is &ldquo;six&rdquo;?</strong> Some of the six overlap, and the rules for counting are not settled, so it is
@@ -230,6 +231,15 @@ export default function Changelog() {
                   <strong>2</strong> of them specific to this framework. (A different cut of the same six, used on Honest Assessment: 5 ran on
                   external data and 1 is a Bell/<a href="/glossary#CHSH" style={{ color: 'inherit', textDecoration: 'underline dotted' }}>CHSH</a> construction check.
                   The two &ldquo;5&rdquo;s are different groupings of the same tests, not two counts that disagree.)</p>
+          </div>
+        </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/" style={{ color: 'var(--color-accent-blue)' }}>/</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-28, earlier wording: what the scoreboard rests on, and an older AI-review benchmark</summary>
+          <div>
+          <p>The Research Activity section said &ldquo;Every verdict in the scoreboard above comes from those&rdquo; datasets. The Bell row does not, so it now says most. It also quoted the older nine-item benchmark (J = 0); it now quotes the 82-item pilot.</p>
           </div>
         </details>
           </div>
@@ -335,14 +345,14 @@ export default function Changelog() {
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
-            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#how-firm-is-the-6" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#how-firm-is-the-6</Link></p>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
   <summary style={{ cursor: 'pointer' }}>2026-12-01 revision note: Until 2026-12-01 the TEST-25 bulge-free figures here read 13–18…</summary>
   <p>Until 2026-12-01 the TEST-25 bulge-free figures here read 13&ndash;18&sigma;; they came from the superseded (M/L-pinned) likelihood.</p>
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
-            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#count-rule" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#count-rule</Link></p>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment</Link></p>
             <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
   <summary style={{ cursor: 'pointer' }}>2026-12-03 revision note: Until 2026-12-03 the = 2 rule quoted a galaxy-level &amp;Delta;BIC…</summary>
   <p>Until 2026-12-03 the &gamma; = 2 rule quoted a galaxy-level &Delta;BIC of +11 with &Upsilon; frozen; it is superseded by the per-law &Upsilon; figures (+46 by point, +2.7 by galaxy).</p>
@@ -431,6 +441,15 @@ export default function Changelog() {
           <summary style={{ cursor: 'pointer' }}>2026-12-27, earlier wording: the curve-shape test cannot discriminate with &gamma; free</summary>
           <div>
           <p>The paragraph called it &ldquo;the one non-degenerate galaxy-scale discriminating test&rdquo;, and later said it could not discriminate. Both are true under different conditions, now stated: it can at &gamma; = 2, and it cannot with &gamma; free.</p>
+          </div>
+        </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-28, earlier wording: counting rules and pending decisions moved to their own page</summary>
+          <div>
+          <p>The counting rules behind the 6, the note on how firm it is, and the table of decisions waiting on the project lead moved, with their text unchanged apart from cross-references, to How the 6 Is Counted. Old links to them redirect. The paragraph on who does this work was shortened.</p>
           </div>
         </details>
           </div>
@@ -545,6 +564,15 @@ export default function Changelog() {
   <summary style={{ cursor: 'pointer' }}>2026-12-16 revision note: Until 2026-12-16 this card led with “the framework asserts crit…</summary>
   Until 2026-12-16 this card led with &ldquo;the framework asserts &rho;<sub>crit</sub> &prop; V<sup>+2</sup>, excluded at about 11&sigma;&rdquo;. The archive&apos;s calibrated law is 0.028&middot;V<sup>+0.5</sup>; V<sup>+2</sup> is the Jeans formula before its length scale is scaled with V, and no archive fit uses it. The current figure is 3.5&sigma;. A corollary, &ldquo;the coherence knee is unreachable, parameter-free&rdquo;, was cut for the same reason: it holds only for A&middot;V&sup2;. The research ledger&apos;s Bucket 2 row still names both forms.
 </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers/local-density" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers/local-density</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-28, earlier wording: one threshold exponent for two kinds of density</summary>
+          <div>
+          <p>The page opened: &ldquo;a knee keyed on local volumetric density must fall as V<sup>&minus;2</sup> to follow MOND&apos;s acceleration scale&rdquo;. That exponent belongs to the mean density enclosed by an orbit. The fits use &#x03C1; = &#x03A3;/2h with one thickness, and for that proxy the required exponent is 0, which the measured &minus;0.16 &plusmn; 0.19 allows. The exponent was called &ldquo;the data-free reason all three fail&rdquo;; it is not. The rejection by curve shape (&#x0394;BIC +2,843) stands, and so does the failure of the archive&apos;s +0.5. The same correction was made on For Researchers, Where the Parameters Come From and Open Tensions.</p>
+          </div>
+        </details>
           </div>
         </section>
         <section id="from-for-researchers-lorentz-violation" style={{ scrollMarginTop: '5rem' }}>
@@ -798,6 +826,15 @@ export default function Changelog() {
           <li>was numbered artifact 2 until 2026-09-14; moved out of the citable list</li>
         </ul>
       </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers/ai-review" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers/ai-review</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-28, earlier wording: &ldquo;nothing measured so far separates them&rdquo;</summary>
+          <div>
+          <p>The page said of its two hypotheses that &ldquo;Nothing measured so far separates them&rdquo; and that the post-cutoff arm &ldquo;is unrun&rdquo;, while the A2ACW page said the pilot of 2026-12-20 leans toward the second. Both now say that a small one-vendor pilot ran and leans that way, and that the multi-vendor arm has not run.</p>
+          </div>
+        </details>
           </div>
         </section>
         <section id="from-tier-1-existing" style={{ scrollMarginTop: '5rem' }}>
@@ -2824,6 +2861,18 @@ export default function Changelog() {
           <summary style={{ cursor: 'pointer' }}>2026-12-27, earlier wording: &gamma; = 2 is disfavoured, not rejected; two descriptions cut</summary>
           <div>
           <p>The heading read &ldquo;&gamma; = 2 is asserted and rejected&rdquo;. Two rungs stated the framework&apos;s reading as fact: &ldquo;Capsid proteins self-assemble via coherent interactions&rdquo; and &ldquo;MRH defines the cosmic horizon&rdquo;. The page also said every N_corr was back-computed from &gamma;, while three rungs count parts.</p>
+          </div>
+        </details>
+          </div>
+        </section>
+        <section id="from-for-researchers-front-page-question" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/for-researchers/front-page-question" style={{ color: 'inherit' }}>Coherence and Emergence: Where the Question Stands</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers/front-page-question" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers/front-page-question</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-28, earlier wording: the AI-group experiments have a plain page</summary>
+          <div>
+          <p>The paragraph described the first run only and linked to its finding file. It now covers both runs, cites the closest prior work, and links to a page written for general readers. It had said our prediction from single agents failed in 13 of 21 cells; that number is on the new page.</p>
           </div>
         </details>
           </div>

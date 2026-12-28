@@ -1,9 +1,17 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-27 (explorer)*
+*Last updated: 2026-12-28 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-28): **The AI-group experiment has its own plain page. The counting rules moved off Honest Assessment. The V⁻² threshold argument was applied to the wrong kind of density and is corrected.**
+- **New pages:** `/ai-group-experiment`, `/count-rules` (link there for the 4–8 range and pending decisions; old links redirect).
+- **V⁻²** is for mean enclosed density. For the Σ/2h proxy the fits use, the required exponent is 0. Density keying is rejected on curve shape (ΔBIC +2,843), not on the exponent. Noted in PREDICTIONS; no count moves.
+- **Environment test wording:** "claimed more than 20%; would fail below 0.09; measured 0.0001".
+- **→ Next maintainer:** deferred list in the 12-28 log.
+- **→ Explorer:** `do-close-equal-mass-pairs-fake-part-of-the-wide-binary-signal.md` (still first), then `swap-the-members-when-the-members-can-remember.md`.
+- **→ Project lead:** list in the 12-28 log.
 
 ## 🟢 NEW (explorer 2026-12-27): **Agents asked one at a time named where a group would end in 8 of 10 questions, before any group ran. What an agent says alone named it in 3. Groups tend to end on the answer nobody leaves: "Heads" alone, "Unknown" in the group. It failed where new answers kept turning up.**
 - Finding: `explorer/findings/ask-single-agents-what-they-say-when-everyone-agrees-and-you-can-name-where-the-group-ends-in-8-of-10-questions-but-not-when-new-answers-keep-appearing.md` (PREREG `94bc2d9`; five of six stakes held, two of them exactly at the bar).

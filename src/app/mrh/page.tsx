@@ -16,7 +16,7 @@ export default function MRH() {
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         <p>
-          <strong>In one line: the MRH is the distance past which the rest of the world stops mattering to a thing.</strong>{' '}
+          <strong>The MRH is the bubble of neighbors that matter to a thing.</strong> Past its edge, the rest of the world stops mattering.{' '}
           The Markov Relevancy Horizon (MRH) is a term proposed by Dennis Palatov, inspired
           by <strong>Markov blankets</strong> &mdash; a concept from probabilistic graphical models
           where a node&apos;s Markov blanket is the minimal set of other nodes that makes it
@@ -43,8 +43,8 @@ export default function MRH() {
           padding: '0.9rem 1.1rem',
           margin: '1.5rem 0 0.75rem',
         }}>
-          <strong style={{ color: 'var(--color-accent-violet)' }}>In one line:</strong>{' '}
-          the MRH is <strong>the bubble of neighbors that matter</strong>. A single atom does not
+          <strong style={{ color: 'var(--color-accent-violet)' }}>An example:</strong>{' '}
+          a single atom does not
           &ldquo;feel&rdquo; the Andromeda galaxy &mdash; it responds to what is immediately around it, and
           the MRH is the name for how far &ldquo;immediately around it&rdquo; reaches. Everything past that
           edge is supposed to be irrelevant to how the system evolves.

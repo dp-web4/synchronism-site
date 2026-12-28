@@ -24,10 +24,8 @@ export default function ParameterDerivations() {
         </p>
       </div>
       <p style={{ color: 'var(--color-text-secondary)', marginBottom: '2rem', maxWidth: '65ch' }}>
-        The coherence function has two kinds of parameters: the <strong>functional form</strong> (tanh,
-        &#x03B3; = 2/&#x221A;N<sub>corr</sub>) which is motivated by the sigmoid/compander family (μ-law, Hill, logistic), and
-        the <strong>scaling constants</strong> (A, a&#x2080;, &#x03A3;&#x2080;, R&#x2080;) which are
-        calibrated to observational anchors, not predicted from them.
+        <strong>Nothing here is derived from first principles.</strong> The shape (tanh) and the rule &#x03B3; = 2/&#x221A;N<sub>corr</sub> were
+        chosen because they resemble known S-curves. The constants (A, a&#x2080;, &#x03A3;&#x2080;, R&#x2080;) were set from observations, not predicted.
       </p>
 
       <section className="section content-width">
@@ -125,7 +123,7 @@ export default function ParameterDerivations() {
               <strong>Note on the Ising analogy:</strong> tanh arises in mean-field Ising models as
               m = tanh(βJzm) — but that tanh comes from the <em>self-consistency equation</em>{' '}
               m = tanh(βJz·m), where m feeds back into itself. C(ρ) has no such self-consistency
-              loop: it is evaluated directly at the input ρ with no fixed-point iteration. The Ising
+              loop: it is evaluated directly at the input ρ with no fixed-point iteration (the archive&apos;s original equation had one, and <Link href="/coherence-function#loop-version" style={{ color: 'var(--color-accent-blue)' }}>that version loses too</Link>). The Ising
               tanh is derived; this tanh is chosen. These are structurally different justifications.
             </p>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.88rem', marginTop: '0.5rem' }}>
@@ -206,9 +204,8 @@ export default function ParameterDerivations() {
               M&#x2299;/pc&sup3;). The archive&apos;s V<sup>+0.5</sup> is about 3.5&sigma; off, and V<sup>+2</sup> (this formula at a fixed length scale) about 11&sigma; (one point per galaxy, N&nbsp;=&nbsp;129, galaxy bootstrap). A V<sup>&minus;2</sup> law <em>for this Jeans-construction knee</em> is excluded at ~10&sigma; by the same exponent, so the construction cannot be the a&#x2080; knee. That is not a test of MOND: MOND&apos;s transition density (the mean enclosed density where g<sub>bar</sub> = a&#x2080;) is a different quantity, and it scales as V<sup>&minus;2</sup> by construction on any sample that obeys the BTFR. <span id="knee-which-density"><strong>Which density each exponent means:</strong> the &minus;2 belongs to the <em>mean enclosed</em> density. This site&apos;s disc fits use a different proxy, &rho; = &Sigma;/2h with one thickness h = 0.3 kpc for every galaxy. Under that proxy a density knee is a surface-density knee, and MOND&apos;s scale written as a surface density is Milgrom&apos;s &Sigma;<sub>M</sub> = a&#x2080;/2&pi;G, with no velocity dependence at all: exponent 0, at &rho; = a&#x2080;/(4&pi;Gh) &asymp; 0.23 M&#x2299;/pc&sup3; with Milgrom&apos;s a&#x2080; = 1.2&times;10<sup>&minus;10</sup> m/s&sup2;, or 0.20 at the site&apos;s 1.04&times;10<sup>&minus;10</sup>. The Jeans-construction knee measured above is velocity-blind with median 0.161, within 20&ndash;30% of that, which invites the reading &ldquo;the density law found MOND&apos;s scale and lost only on shape&rdquo;. The fits say otherwise. With the knee left free, the density law&apos;s best global knee is 4.4&times;10<sup>&minus;6</sup> M&#x2299;/pc&sup3;, three to four powers of ten below every disc, and forcing the knee into 10<sup>&minus;2</sup>&ndash;1 M&#x2299;/pc&sup3; (which contains both 0.161 and 0.23) costs a further &Delta;BIC of at least +2,800 (explorer 2026-11-02, registered before the run). So the 0.161 is a property of the Jeans construction, not a scale the rotation curves chose, and its nearness to 0.23 carries no weight.</span> The refutation stands as a <em>wrong exponent</em>, not a sign inversion, and there is no derived exponent to replace it: the archive gives three
               incompatible provenances (stated Jeans formula &rarr; +0.5, code and usage &rarr; +2, MOND requirement &rarr; &minus;2). Whether a disc crosses the knee depends on the estimator (the withdrawn magnitude in the history below had assumed none does). This is the{' '}
               <a href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>locality no-go</a>{' '}
-              (Milgrom instance) seen on the velocity axis: <em>a knee keyed on local volumetric density must
-              fall as V<sup>&minus;2</sup> to track an a&#x2080; acceleration threshold; the archive&apos;s rises as
-              V<sup>+0.5</sup></em>. Finding: <code>rho-crit-velocity-exponent-mond-requires-minus2.md</code>.
+              (Milgrom instance) seen on the velocity axis: <em>to track an a&#x2080; threshold a knee must fall as V<sup>&minus;2</sup> if keyed on mean enclosed density, and
+              stay flat if keyed on &rho; = &Sigma;/2h at one thickness; the archive&apos;s rises as V<sup>+0.5</sup>, which is neither</em>. Finding: <code>rho-crit-velocity-exponent-mond-requires-minus2.md</code>.
 
               <details style={{ marginTop: '0.5rem' }}>
                 <summary style={{ cursor: 'pointer' }}>History: the 2026-07-02 framing, whose magnitude was withdrawn 2026-08-28 (moved below the verdict 2026-11-30)</summary>

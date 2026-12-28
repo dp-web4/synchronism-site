@@ -15,8 +15,8 @@ export default function GalaxyRotation() {
       <Breadcrumbs currentPath="/galaxy-rotation" />
       <PathNav currentPath="/galaxy-rotation" />
       <h1>Galaxy Rotation Curves</h1>
-      <ValidationBadge status="failed" label="the density-keyed law loses to the acceleration-keyed form (MOND's μ) on SPARC; the γ = 2 pin does slightly worse than MOND (about 2σ)" />{' '}
-      <ValidationBadge status="reparametrization" label="the acceleration-keyed fit is MOND's μ at every γ" />{' '}
+      <ValidationBadge status="failed" label="the density law loses to MOND's acceleration law on SPARC" />{' '}
+      <ValidationBadge status="reparametrization" label="the acceleration-keyed fit is a MOND μ at every γ; γ = 2 is disfavoured at about 2σ" />{' '}
       <a href="#gamma2-verdict-table" style={{ color: 'var(--color-accent-blue)', fontSize: '0.8rem' }}>(the numbers)</a>
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         <div style={{ background: 'rgba(56,189,248,0.08)', border: '1px solid rgba(56,189,248,0.3)', borderRadius: '0.375rem', padding: '0.75rem 1rem', marginBottom: '1rem', fontSize: '0.95rem', color: 'var(--color-text-secondary)' }}>
@@ -507,7 +507,7 @@ export default function GalaxyRotation() {
             (ΔBIC ≤ 10 ⇒ γ = 0.425&ndash;0.600) and found an empty intersection there (13.8σ fiducial on the footing calibrated on 2026-11-28).
             With the galaxy as the unit, the retained
             interval widens to roughly γ ≈ 0.3&ndash;1.7 (the registered statistic: the ΔBIC ≤ 10 band against the best fit, N = 166, nuisances frozen as in the original run; not the same object as the 95% interval [0.43, 0.95] on the best-fit &#x03B3; above, which profiles the nuisances), and the intersection is <strong>still empty</strong>. On the footing calibrated against the two published analyses (per-galaxy distance and inclination floating; explorer 2026-11-28), Cassini fails at 13.8σ fiducial, and with the bulge-dominated galaxies dropped and M/L free at 7.1σ for γ = 2 and 5.5σ for γ = 3. No disc M/L up to six times the stellar-population value gives a pass at γ = 1&ndash;3 (explorer 2026-11-30). So TEST-25&apos;s in-house kill does not depend on N<sub>eff</sub>, and it sits in the count&apos;s rule-independent floor on{' '}
-            <a href="/honest-assessment#count-rule" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment</a>. This holds for a modified-Poisson (QUMOND) reading of the law; an algebraic g = g<sub>bar</sub>/C law has no external-field quadrupole, and its Solar-System test is the direct tail below.
+            <a href="/count-rules#count-rule" style={{ color: 'var(--color-accent-blue)' }}>/count-rules</a>. This holds for a modified-Poisson (QUMOND) reading of the law; an algebraic g = g<sub>bar</sub>/C law has no external-field quadrupole, and its Solar-System test is the direct tail below.
             <br /><br />
             <strong>This failure is shared with MOND&apos;s own functions.</strong> On the same instrument, McGaugh&apos;s
             RAR function ν = 1/(1&minus;e<sup>&minus;√y</sup>), the one fitted on this page, fails at 13.3σ on the fiducial sample, against the compander&apos;s 13.8σ (footing calibrated against the published analyses, explorer 2026-11-28).

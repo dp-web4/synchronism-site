@@ -352,12 +352,8 @@ export default function CoherenceFunction() {
           self-consistency equation m&nbsp;=&nbsp;tanh(&beta;Jzm) — the same shape. <strong>However, Synchronism&apos;s
           C(&#x03C1;) is not the Ising equation.</strong> The Ising result is a self-consistency loop where m
           appears on both sides. C(&#x03C1;) evaluates directly with no feedback loop — &#x03C1; goes in, C
-          comes out. <ValidationBadge status="audited-negative" label="Loop version fitted 2026-12-13" />{' '}
-          The archive&apos;s original equation kept the loop: C&nbsp;=&nbsp;tanh(K(&#x03C1;)&middot;C&nbsp;+&nbsp;h), a mean-field fixed point (Session #66).
-          Fitted to the same SPARC points, it beats the loop-free formula but still loses to the acceleration law by &#x0394;BIC &asymp; +1,660 (points counted as independent). Its residuals
-          still track density at fixed g<sub>bar</sub>, its boost caps near 5 where dwarf spheroidals need ~60, and it makes G vary locally, which lunar
-          ranging excludes when the smoothing is put in by hand. With no external field (h&nbsp;=&nbsp;0) it fits only if every disc sits within 9% of its critical point.{' '}
-          <a href="https://github.com/dp-web4/synchronism-site/blob/main/explorer/findings/self-consistent-c-restored-fits-better-than-the-site-formula-and-still-dies-on-the-density-no-go-the-loop-was-never-the-problem.md" style={{ color: 'var(--color-accent-blue)' }}>Finding</a>.
+          comes out. The archive&apos;s original equation did have a loop: see{' '}
+          <a href="#loop-version" style={{ color: 'var(--color-accent-blue)' }}>the version with the loop kept</a>.
           The tanh shape is <em>motivated</em> by the Ising analogy, not derived from it;
           it is a phenomenological choice from the compander family, not the uniquely forced form — confirmed
           by execution: not uniquely forced, and not even the family&apos;s best member, though inside the
@@ -449,6 +445,16 @@ export default function CoherenceFunction() {
           and each system needs its own &#x03C1;<sub>crit</sub>. The density law&apos;s own best fit to galaxies goes the other way: &#x03B3; = 0.046 spreads the rise
           over 13 powers of ten, where the curve is nearly a plain logarithm of density, and it still loses. The &ldquo;+1&rdquo; inside
           the log makes C = 0 at &#x03C1; = 0; without it C would go to &minus;1.
+        </p>
+
+        <h3 id="loop-version" style={{ scrollMarginTop: '5rem' }}>The version with the loop kept</h3>
+        <p>
+          <ValidationBadge status="audited-negative" label="Loop version fitted 2026-12-13" />
+          The archive&apos;s original equation feeds C back into itself: C&nbsp;=&nbsp;tanh(K(&#x03C1;)&middot;C&nbsp;+&nbsp;h), a mean-field fixed point (Session #66).
+          Fitted to the same SPARC points, it beats the loop-free formula but still loses to the acceleration law by &#x0394;BIC &asymp; +1,660 (points counted as independent). Its residuals
+          still track density at fixed g<sub>bar</sub>, its boost caps near 5 where dwarf spheroidals need ~60, and it makes G vary locally, which lunar
+          ranging excludes when the smoothing is put in by hand. With no external field (h&nbsp;=&nbsp;0) it fits only if every disc sits within 9% of its critical point.{' '}
+          <a href="https://github.com/dp-web4/synchronism-site/blob/main/explorer/findings/self-consistent-c-restored-fits-better-than-the-site-formula-and-still-dies-on-the-density-no-go-the-loop-was-never-the-problem.md" style={{ color: 'var(--color-accent-blue)' }}>Finding</a>.
         </p>
 
         <h2>What C = 0 and C = 1 Mean</h2>

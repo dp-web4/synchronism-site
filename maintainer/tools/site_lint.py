@@ -24,6 +24,12 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    # Added 2026-12-28 (visitor log 2026-12-28).
+    (r"(?:must|have to)\s+fall as V(?:<sup>&minus;2</sup>|⁻²)(?! if keyed)|threshold that falls as V⁻² to follow|is the data-free reason all three fail", "2026-12-28", "V^-2 is for mean enclosed density; the fixed-thickness proxy needs exponent 0", True),
+    (r"Nothing measured so far separates them|cutoff\. It is unrun", "2026-12-28", "the 2026-12-20 pilot leans toward H2; only the multi-vendor arm is unrun", True),
+    (r"0\.0001 where at least 0\.09 was needed|vs a kill bar of 0\.09", "2026-12-28", "say claim, bar and result: claimed more than 20%; would fail below 0.09; measured 0.0001", True),
+    (r"Every verdict in the scoreboard", "2026-12-28", "the Bell row does not come from outside data", True),
+    (r"/honest-assessment#(?:count-rule|pending-decisions|decisions-pending|union|how-firm-is-the-6)", "2026-12-28", "moved to /count-rules", True),
     # Added 2026-12-27 (visitor log 2026-12-27).
     (r"as a special case, so it cannot\s+beat", "2026-12-27", "a nested family fits at least as well; the data lean to the side it cannot reach", True),
     (r"generic quintessence", "2026-12-27", "a single canonical scalar cannot cross w = -1", True),

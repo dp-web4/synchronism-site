@@ -102,7 +102,7 @@ export default function LunarRangingBound() {
         <p style={P}>
           Both ingredients are published: turning a spatial gradient plus the observer&apos;s motion into a laboratory drift (Berengut &amp; Flambaum 2010), and
           couplings to the ambient matter density (Olive &amp; Pospelov 2008). Putting lunar ranging and parsec-smoothed G together was not found in thirteen
-          sources read (one in part). The push on the Sun is an old idea; using it with local density was not found either. Neither is a claim to be new. Both were computed by AI agents,
+          sources read (one in part). The nearest neighbour is Shaw &amp; Barrow 2006 (gr-qc/0512022), where matter flowing past the Sun changes the local rate of a field that carries G; we have only keyword-searched its long technical sections. The push on the Sun is an old idea; using it with local density was not found either. Neither is a claim to be new. Both were computed by AI agents,
           and no specialist has checked them.
         </p>
         <p style={P}>

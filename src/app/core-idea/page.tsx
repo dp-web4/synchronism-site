@@ -185,7 +185,7 @@ export default function CoreIdea() {
                 ⚠ <strong>This scaling is refuted, and had been sitting here uncaveated
                .</strong> The{' '}
                 <Link href="/glossary#BTFR" style={{ color: 'var(--color-accent-blue)' }}>BTFR</Link> (Baryonic Tully&ndash;Fisher Relation: a
-                galaxy&apos;s visible mass grows roughly as its rotation speed to the fourth power) forces &#x03C1;<sub>crit</sub> &#x221D; V<sup>&minus;2</sup>,
+                galaxy&apos;s visible mass grows roughly as its rotation speed to the fourth power) forces &#x03C1;<sub>crit</sub> &#x221D; V<sup>&minus;2</sup> for the mean density inside an orbit,
                 the opposite sign to the V<sup>+2</sup> written above: at the knee GM/r² = a₀ gives
                 r = &#x221A;(GM/a₀), so &#x03C1; ~ M/r³ &#x221D; M<sup>&minus;1/2</sup> &#x221D; V<sup>&minus;2</sup>{' '}
                 using M &#x221D; V⁴. See the{' '}

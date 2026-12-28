@@ -6,7 +6,7 @@ import ValidationBadge from '@/components/ValidationBadge';
 
 export const metadata: Metadata = {
   title: 'Why Local Density Can’t Replace Acceleration',
-  description: 'A gravity law keyed on local density needs a threshold that falls as V⁻² to follow MOND. The archive’s rises.',
+  description: 'Why a gravity law keyed on local density loses to one keyed on acceleration, and which threshold each kind of density needs.',
 };
 
 /* Split out of For Researchers on 2026-12-27. Old /for-researchers#anchors redirect here (MovedAnchors). */
@@ -18,10 +18,12 @@ export default function LocalDensity() {
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         <p style={{ fontSize: '1.05rem' }}>
-          <strong>In short:</strong> a knee keyed
-              on local volumetric density must fall as V<sup>&minus;2</sup> to follow MOND&apos;s acceleration scale (forced by the BTFR). The archive&apos;s
-              law rises, &#x03C1;<sub>crit</sub> = 0.028&middot;V<sup>+0.5</sup>, and the exponent measured on SPARC is <strong>&minus;0.16 &plusmn; 0.19</strong>,
-              consistent with zero. That puts the archive&apos;s +0.5 about 3.5&sigma; off and a &minus;2 law <em>for this knee estimator</em> about 10&sigma; off.
+          <strong>In short:</strong> gravity laws keyed on local density lose to one keyed on acceleration on the same SPARC points, by
+              &#x0394;BIC +2,843 with the threshold fitted. The threshold MOND would need depends on which density is meant: it falls as V<sup>&minus;2</sup> for the
+              mean density <em>enclosed</em> by an orbit, and does not depend on V for the proxy used in these fits, &#x03C1; = &#x03A3;/2h with one
+              thickness for every galaxy (<Link href="/parameter-derivations#knee-which-density" style={{ color: 'var(--color-accent-blue)' }}>why</Link>).
+              A Jeans-type knee measured on SPARC goes as V<sup>&minus;0.16 &plusmn; 0.19</sup>, consistent with flat. So the velocity exponent alone does
+              not rule density out; the shape of the curves does. The archive&apos;s own law, &#x03C1;<sub>crit</sub> = 0.028&middot;V<sup>+0.5</sup>, is about 3.5&sigma; off either way.
               It covers laws that multiply the force by a function of local density; schemes that use the density <em>gradient</em> (symmetron class, Refracted
               Gravity) are outside it.
         </p>
@@ -60,8 +62,8 @@ export default function LocalDensity() {
             <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>); the
             cross-system &#x03C1;&#x2194;g<sub>bar</sub> offset is ~1.7 dex; and clusters require a &#x03C1;<sub>crit</sub> 10<sup>4</sup>–10<sup>6</sup>&times;
             off the galaxy calibration (Coma, four ansätze, one structurally bounded at velocity ratio &le;2 vs observed 4.6).
-            The sign statement below (&#x03C1;<sub>t</sub> &prop; V<sup>&minus;2</sup> required by the BTFR, &#x03C1;<sub>crit</sub>{' '}
-            &prop; V<sup>+0.5</sup> in the archive) is the data-free reason all three fail. <em>Not</em> a route against density
+            The sign statement below (mean enclosed density at the transition &prop; V<sup>&minus;2</sup> by the BTFR, &#x03C1;<sub>crit</sub>{' '}
+            &prop; V<sup>+0.5</sup> in the archive) is a separate argument, and it holds for enclosed density only. <em>Not</em> a route against density
             keying: the SPARC RAR &#x0394;BIC = +184 (removed from this list 2026-09-14; see revision notes). That fit keyed the compander on
             acceleration (C as an implicit &mu; on g<sub>obs</sub>, &#x03B3; pinned at 2), so it refutes the &#x03B3; = 2 pin in the
             acceleration-keyed realization, not density keying. Nor is the environment run (r&sup2; = 0.0001): Honest
@@ -101,19 +103,19 @@ export default function LocalDensity() {
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
             <strong>Scope split — which half generalizes (2026-07-08):</strong> the three numbered
             results carry different generality. The <em>sign statement below</em> (&rho;<sub>crit</sub>{' '}
-            must scale as V<sup>&minus;2</sup>) is BTFR-forced and profile-independent. It holds for local-&rho;
+            must scale as V<sup>&minus;2</sup>) is BTFR-forced and profile-independent for the mean enclosed density; for the fixed-thickness proxy &#x03A3;/2h the required exponent is 0. It holds for local-&rho;
             schemes that modulate the force algebraically (C(&#x03C1;)&middot;g), not for every local-&rho; MOND mimic;
             see the counterexample paragraph below (scope corrected 2026-07-27, applied to this paragraph 2026-09-23). The <em>&#x0394;BIC +2843 ensemble rejection</em> is specific to the
             log-density compander family actually tested (C = tanh(&#x03B3;&nbsp;ln(1+&#x03C1;/&#x03C1;<sub>crit</sub>)));
             other local-density functional forms would need their own ensemble runs. The cluster/offset
             arguments sit in between: the ~1.7 dex &rho;&#x2194;g<sub>bar</sub> mismatch is a property of
             the data geometry, but its magnitude was computed for this framework&apos;s calibration.
-            Cite the sign statement for generality; cite the &#x0394;BIC +2843 for this family (and the &#x03B3; = 2 row only as a choice among MOND&apos;s functions, about 2&sigma; with &Upsilon; free, not +184).
+            Cite the sign statement for enclosed density only; cite the &#x0394;BIC +2843 for this family (and the &#x03B3; = 2 row only as a choice among MOND&apos;s functions, about 2&sigma; with &Upsilon; free, not +184).
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-            <strong>One-line citable form: the exponent statement.</strong> A knee keyed on local volumetric density must <em>fall</em> as
+            <strong>One-line citable form: the exponent statement.</strong> A knee keyed on the mean density enclosed by an orbit must <em>fall</em> as
             V<sup>&minus;2</sup> to track an a&#x2080; acceleration threshold (the BTFR gives r<sub>t</sub> &prop; V&sup2; and M &prop; V&#x2074;, so
-            &rho;<sub>t</sub> &prop; a&#x2080;&sup2;/GV&sup2;). The archive&apos;s knee rises as V<sup>+0.5</sup>. On SPARC the Jeans-construction knee has exponent
+            &rho;<sub>t</sub> &prop; a&#x2080;&sup2;/GV&sup2;); a knee keyed on &Sigma;/2h at one thickness must have exponent 0. The archive&apos;s knee rises as V<sup>+0.5</sup>. On SPARC the Jeans-construction knee has exponent
             &minus;0.16 &plusmn; 0.19 (forward regression of disc surface density on V, one point per galaxy, N&nbsp;=&nbsp;129, galaxy bootstrap).
             So +0.5 is 3.5&sigma; off, and a &minus;2 law for this estimator is about 10&sigma; off: the Jeans construction has no velocity exponent and
             cannot be the a&#x2080; knee. MOND&apos;s own transition density (mean enclosed, where g<sub>bar</sub> = a&#x2080;) is a different object and is not tested.

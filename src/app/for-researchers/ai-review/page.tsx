@@ -114,9 +114,9 @@ export default function AiReview() {
               <li>
                 <strong>The open question.</strong> <strong>H1</strong>: the framework contained nothing novel.{' '}
                 <strong>H2</strong>: an LLM rewarded for finding prior art maps almost anything onto its corpus, real discoveries
-                included. Nothing measured so far separates them, and under H2 the result is the more interesting one. Separating
+                included. Nothing measured so far settles it. A small in-house pilot (2026-12-20) leans toward H2: the critic flagged 34 of 41 known results and 22 of 41 fresh ones (J = 0.29). Under H2 the result is the more interesting one. Separating
                 them needs a known-good arm the models cannot have memorised, scored blind: a post-training-cutoff arm of
-                modest-novelty results published after the models&apos; cutoff. It is unrun (routed to the project lead since 2026-09-10). The cross-vendor control as registered
+                modest-novelty results published after the models&apos; cutoff. The pilot was a small one-vendor version; the full multi-vendor arm has not been run (routed to the project lead since 2026-09-10). The cross-vendor control as registered
                 (the six demoted claims) tests corpus monoculture, not H1 vs H2.
               </li>
               <li>

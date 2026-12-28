@@ -43,7 +43,8 @@ So it gets ice backwards. Ice is less crowded than water, so it floats, and the 
 
 To see marching, watch whether far-apart parts move together. Then push one and see if the others follow.
 
-There is a second test: swap the members one at a time. When nobody from the start is left, is the group still doing it? In 1961, a false habit planted in small groups outlived everyone who saw it start, then faded. We tried it with AI agents: a planted word outlasted three full replacements, a planted number faded.`,
+There is a second test: swap the members one at a time. When nobody from the start is left, is the group still doing it? In 1961, a false habit planted in small groups outlived everyone who saw it start, then faded.`,
+    link: { href: '/ai-group-experiment', text: 'We tried it with AI agents. Some answers stayed, some faded.' },
     equation: `C(ρ) = tanh(γ · ln(ρ/ρ_crit + 1))
 
 ρ_crit is the reference density where the switch is partway on. γ (gamma) is a dial for how gradual the switch is; there is an optional note on it at the bottom of this page.
@@ -232,6 +233,9 @@ export default function FirstEncounter() {
         <p style={{ color: 'var(--color-text-secondary)', lineHeight: 1.8, whiteSpace: 'pre-line' }}>
           {prose(part.content)}
         </p>
+        {'link' in part && part.link && (
+          <p><Link href={part.link.href} style={{ color: 'var(--color-accent-blue)' }}>{part.link.text} &rarr;</Link></p>
+        )}
         {'equation' in part && part.equation && (
           <details style={{ marginTop: '0.75rem' }}>
             <summary style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)', cursor: 'pointer' }}>Show the equation (optional)</summary>

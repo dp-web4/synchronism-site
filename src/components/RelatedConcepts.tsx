@@ -84,6 +84,7 @@ function PagePill({ page, variant }: { page: NavItem; variant: 'related' | 'prer
       href={page.href}
       style={{
         display: 'inline-flex',
+        maxWidth: '100%',
         alignItems: 'center',
         gap: '0.5rem',
         padding: '0.5rem 1rem',

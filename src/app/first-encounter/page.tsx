@@ -15,31 +15,31 @@ const steps = [
   {
     // 2026-12-20: ice opens the walk (casual readers, several days running: the front page's question vanished behind the formula).
     title: 'Start with Ice',
-    content: `Water freezing is the front page's first example. Here is the idea, step by step.
+    content: `Follow one water molecule as a pond begins to freeze. It joins a tiny patch of neighbours lined up in a repeating pattern. A small patch can break up again. Once it grows large enough, it tends to keep growing.
 
-Below 0 °C, each molecule slightly prefers joining ice to leaving it. Neighbours line up. If an ordered patch grows big enough, it survives as a crystal: something new has emerged. The crystal then guides where the next molecules settle, so the whole acts back on its parts.
+Now follow the next molecule. Where can it fit? The crystal the first molecules built helps determine where the next one settles.
 
 Every step is real, and physics already explains each one. So for ice, the idea is a way of describing what happens. It predicts nothing new.
 
-Synchronism went further and tried to write the idea as one equation. The next two sections build it.`,
+Imagine we knew only how tightly the molecules were packed. Would we pick the right one as the crystal?`,
     highlight: 'Parts make a whole; the whole guides its parts',
   },
   {
-    title: 'Add Density',
-    content: `A single electron floating in a vacuum: almost nothing around it to interact with. The core of a neutron star: matter packed 10¹⁴× denser than lead, everything interacting with everything. That difference is density (ρ): how much stuff is packed into a given space.
+    title: 'Add density',
+    content: `Imagine an ice cube in a little dish. Let it melt without losing a drop. You have the same mass of water. Does it take up more space or less?
 
-But which stuff counts? Only the neighbours close enough to matter. A single atom doesn’t “feel” the Andromeda galaxy; it responds to what is immediately around it.
+Mass divided by the space it takes up is density (ρ). Our equation takes just that one number and gives the denser sample a higher score for acting together.
 
-Density, measured inside that bubble of neighbours, is the equation’s one input.`,
+Which gets the higher score, the ice or the liquid? Here’s a clue. Drop another ice cube into the water.`,
     highlight: '\u03C1 (density)',
   },
   {
     title: 'The Coherence Function',
-    content: `Put that density into the equation and out comes a crowding score between 0 and 1.
+    content: `The liquid wins. The clue is that ice floats. The same mass of water takes up less space once the ice melts.
 
-It was meant to measure parts acting together, but sees crowding, not marching.
+Why? In ordinary ice, water molecules form a repeating structure with gaps. As the structure breaks up, molecules can move into some of that space. The very arrangement that makes ice a crystal also makes it less dense.
 
-So it gets ice backwards. Ice is less crowded than water, so it floats, and the equation scores it as less coherent. What makes ice is how the molecules are arranged, not how tightly they are packed.
+Our equation turns density into a score between 0 and 1. It gets ice backwards. It can tell how crowded the molecules are, but it has no way to see how the crystal guides the next molecule.
 
 To see marching, watch whether far-apart parts move together. Then push one and see if the others follow.
 
@@ -136,7 +136,10 @@ export default function FirstEncounter() {
   return (
     <>
       <Breadcrumbs currentPath="/first-encounter" />
-      <PathNav currentPath="/first-encounter" />
+      <PathNav
+        currentPath="/first-encounter"
+        nextLabel={step < steps.length - 1 ? 'Skip to the galaxy test' : undefined}
+      />
 
       <h1>First Encounter</h1>
       <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '0.5rem' }}>
@@ -158,7 +161,7 @@ export default function FirstEncounter() {
         <p style={{ margin: 0, color: 'var(--color-text-secondary)', lineHeight: 1.7 }}>
           <strong style={{ color: 'var(--color-accent-blue)' }}>Coherence</strong> is how collectively a group of things behaves.
           A marching band moving in lockstep: high coherence. A crowd wandering in a plaza: low coherence.
-          Synchronism tried to capture this in <em>one equation</em>. The equation measures only crowding; Section C shows why that matters.
+          Could you tell which group was marching just by counting people in a square?
         </p>
       </div>
 
@@ -262,6 +265,11 @@ export default function FirstEncounter() {
         )}
         {i === 2 && (
           <>
+            <p>
+              <Link href="/for-researchers/front-page-question#front-page-question" style={{ color: 'var(--color-accent-blue)' }}>
+                Why can’t this equation test how a whole guides its parts? &rarr;
+              </Link>
+            </p>
             <div style={{ marginTop: '1rem', padding: '0.6rem 1rem', background: 'rgba(56,189,248,0.07)', borderRadius: '0.375rem', fontSize: '0.85rem' }}>
               <strong>Try it: </strong>
               <Link href="/coherence-explorer" style={{ color: 'var(--color-accent-blue)' }}>Coherence Explorer</Link>
@@ -279,7 +287,7 @@ export default function FirstEncounter() {
       ))}
 
       {/* Navigation */}
-      <div className="fe-stepper-nav" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.75rem' }}>
+      <div className="fe-stepper-nav" style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.75rem' }}>
         {step > 0 ? (
           <button
             className="btn-secondary"
@@ -295,7 +303,7 @@ export default function FirstEncounter() {
             className="btn-primary"
             onClick={() => goTo(step + 1)}
           >
-            Continue &darr; Section {String.fromCharCode(66 + step)}
+            Continue to {String.fromCharCode(66 + step)} · {steps[step + 1].title} &rarr;
           </button>
         ) : (
           <span style={{ display: 'inline-flex', gap: '0.75rem', flexWrap: 'wrap', justifyContent: 'center' }}>

@@ -220,8 +220,9 @@ export default function TwoReframes() {
           B&nbsp;(Born-rule cos&sup2; projection)&nbsp;=&nbsp;2&radic;2&nbsp;&lt;
           C&nbsp;(PR-box no-signaling maximum)&nbsp;=&nbsp;4. The Tsirelson value is a fixed point of the
           <em> projection law</em> &mdash; a property of interfering complex amplitudes &mdash; and the
-          substrate reaches it only by importing that Hilbert-space structure wholesale. No derivation of
-          2&radic;2 from substrate dynamics exists; it enters only by importing the answer.
+          substrate reaches it only by assuming the Born rule. No derivation of
+          2&radic;2 from substrate dynamics exists. Other principles can fix it: information causality rules out anything above
+          2&radic;2 without assuming Hilbert space (Pawłowski et al. 2009, Nature 461, 1101).
         </p>
 
         <h4>Measurement as Resonant Interaction</h4>

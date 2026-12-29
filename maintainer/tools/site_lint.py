@@ -24,6 +24,16 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    # Added 2026-12-29 (visitor log 2026-12-29).
+    (r"strict submodel of MOND|a nested submodel|MOND &cap;", "2026-12-29", "true of C_g only; C_a's boost is above simple MOND's past 1.9 a0 and below a capped simple nu at low g", True),
+    (r"No-signall?ing alone would allow up to 2|(?:importing|importing that)\s+Hilbert-space\s+structure\s+wholesale|only by importing that Hilbert-space structure", "2026-12-29", "no-signalling allows 4; information causality bounds S at 2 sqrt 2 without assuming Hilbert space", True),
+    (r"This is where the framework succeeds|Most research frameworks bury", "2026-12-29", "tight fits come from a proxy containing the Debye temperature; conductivity has the wrong sign", True),
+    (r"from [Ff]irst [Pp]rinciples', *$|Surface density from first principles|~4% Error|Synchronism derivation|maximum stable\s+surface density|two faces of the same coherence threshold|&#x03A3;&#x2080; from First Principles", "2026-12-29", "Sigma_0 is a0/(2 pi G), one number", True),
+    (r"leans toward H2", "2026-12-29", "H2 is a rate to measure, not an alternative to H1", True),
+    (r"Three functions share the letter", "2026-12-29", "four: C_f is the floored density law", True),
+    (r"only acceleration cosmology", "2026-12-29", "two: cH0 and c^2 sqrt(Lambda)", True),
+    (r"about \+163 after", "2026-12-29", "+164, as on the other pages", True),
+    (r"&#x03B3; &gt; 1\.5 &mdash;|&#x03B3; &lt; 0\.5 &mdash; High", "2026-12-29", "display cutoffs are 1.4 and 0.6", True),
     # Added 2026-12-28 (visitor log 2026-12-28).
     (r"(?:must|have to)\s+fall as V(?:<sup>&minus;2</sup>|⁻²)(?! if keyed)|threshold that falls as V⁻² to follow|is the data-free reason all three fail", "2026-12-28", "V^-2 is for mean enclosed density; the fixed-thickness proxy needs exponent 0", True),
     (r"Nothing measured so far separates them|cutoff\. It is unrun", "2026-12-28", "the 2026-12-20 pilot leans toward H2; only the multi-vendor arm is unrun", True),

@@ -308,7 +308,7 @@ export const navigationTree: NavigationTree = {
     {
       title: 'Freeman\'s Law',
       href: '/freemans-law',
-      desc: '\u03A3\u2080 from first principles',
+      desc: '\u03A3\u2080 is a\u2080 rewritten: one number, not two results',
       keywords: ['Freeman', 'law', 'surface', 'density', 'sigma', 'derivation'],
       prerequisites: ['/parameter-derivations'],
       related: ['/mond-unification', '/galaxy-rotation'],
@@ -520,7 +520,7 @@ export const navigationTree: NavigationTree = {
       title: 'The Boost Ceiling: What SPARC Rules Out',
       href: '/for-researchers/boost-ceiling',
       desc: 'The framework caps how much gravity can be boosted at 3.17. Galaxies need more, and the same function fails on the planets',
-      keywords: ['boost ceiling', 'cap', 'TEST-09', 'TEST-10', 'floor', 'nested', 'perihelion', 'C_a', 'SPARC'],
+      keywords: ['boost ceiling', 'cap', 'TEST-09', 'TEST-10', 'floor', 'MOND', 'perihelion', 'C_a', 'SPARC'],
       related: ['/for-researchers', '/galaxy-rotation', '/tier-1-existing', '/honest-assessment'],
     },
     {

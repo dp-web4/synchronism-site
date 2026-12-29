@@ -135,6 +135,10 @@ export default function RootLayout({
             {' \u00B7 '}
             <Link href="/for-researchers" title="What's citable - the numbered artifacts, each with its limits">For Researchers</Link>
             {' \u00B7 '}
+            <a href="https://dp-web4.github.io/Synchronism/whitepaper/index.html" target="_blank" rel="noreferrer">
+              Whitepaper
+            </a>
+            {' \u00B7 '}
             <a href="https://github.com/dp-web4/Synchronism" target="_blank" rel="noreferrer">
               Research Archive
             </a>

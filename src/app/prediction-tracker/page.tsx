@@ -6,7 +6,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import RelatedConcepts from '@/components/RelatedConcepts';
 
 // 2026-09-22: 'validated' / 'supported' retired from this board (deprecated badges, dp 2026-05-28); rows re-badged per PREDICTIONS.md.
-type Status = 'all' | 'untested' | 'failed' | 'reparametrization' | 'speculative' | 'audited-negative' | 'withdrawn';
+type Status = 'all' | 'untested' | 'failed' | 'reparametrization' | 'speculative' | 'audited-negative' | 'withdrawn' | 'cannot decide';
 
 const predictions = [
   { domain: 'Cosmology', name: 'SPARC rotation curves (175 galaxies) — fit only with γ free and keyed on acceleration, where C(ρ) becomes MOND\'s interpolating function (ledger Bucket 3)', status: 'reparametrization' as const, href: '/mond-unification' },
@@ -19,8 +19,8 @@ const predictions = [
   { domain: 'Cosmology', name: 'BTFR slope (TEST-09 — executed 2026-07-14: kill criterion fired, 3.3σ; bounded boost has no deep-MOND regime)', status: 'failed' as const, href: '/tier-1-existing#TEST-09' },
   { domain: 'Cosmology', name: 'Environment-dependent RAR scatter (registered run executed 2026-07-14: r²=0.0001 vs registered >20% — refuted; MOND+EFE tie dissolved 2026-07-15)', status: 'failed' as const, href: '/tier-1-existing#TEST-05' },
   { domain: 'Cosmology', name: 'BAO coherence modulation (~10⁻⁴) — TEST-04, withdrawn 2026-05-04: the archive\'s own Session 107 forecasts no difference from ΛCDM', status: 'withdrawn' as const, href: '/tier-1-existing#TEST-04' },
-  { domain: 'Cosmology', name: 'Wide binary density dependence — cannot select this framework: every outcome agrees with Newton, with MOND, or with a version Cassini already excludes', status: 'untested' as const, href: '/wide-binaries' },
-  { domain: 'Cosmology', name: 'GW speed–DM column correlation — cannot fail as registered: its bar (10⁻¹⁶) is below the best existing bound (10⁻¹⁵)', status: 'untested' as const, href: '/tier-3-major' },
+  { domain: 'Cosmology', name: 'Wide binary density dependence — cannot select this framework: every outcome agrees with Newton, with MOND, or with a version Cassini already excludes', status: 'cannot decide' as const, href: '/wide-binaries' },
+  { domain: 'Cosmology', name: 'GW speed–DM column correlation — cannot fail as registered: its bar (10⁻¹⁶) is below the best existing bound (10⁻¹⁵)', status: 'cannot decide' as const, href: '/tier-3-major' },
   { domain: 'Cosmology', name: 'Cosmic interference patterns (λ ~ 500 Mpc) — the derivation of the scale has a units error (ledger Bucket 2); no survey search has been run', status: 'speculative' as const, href: '/cosmic-interference' },
   { domain: 'Cosmology', name: 'Void galaxies show higher DM fraction — the same 2026-07-14 environment run answers it: no trend seen (r² = 0.0001)', status: 'failed' as const, href: '/tier-1-existing#TEST-05' },
   { domain: 'Cosmology', name: 'Fractal coherence bridge', status: 'failed' as const, href: '/test-record#what-failed' },
@@ -52,6 +52,7 @@ const statusColors: Record<string, string> = {
   speculative: '#9ca3af',
   'audited-negative': '#fb7185',
   withdrawn: '#6b7280',
+  'cannot decide': '#38bdf8',
 };
 
 export default function PredictionTracker() {
@@ -66,6 +67,7 @@ export default function PredictionTracker() {
     speculative: predictions.filter(p => p.status === 'speculative').length,
     'audited-negative': predictions.filter(p => p.status === 'audited-negative').length,
     withdrawn: predictions.filter(p => p.status === 'withdrawn').length,
+    'cannot decide': predictions.filter(p => p.status === 'cannot decide').length,
   };
 
   return (
@@ -76,12 +78,12 @@ export default function PredictionTracker() {
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         <p>
           Every tracked prediction, its status, and a link to the evidence. None is confirmed. &ldquo;Untested&rdquo; means nobody has run the
-          test; it does not mean the test could single out this framework.
+          test. &ldquo;Cannot decide&rdquo; means the test as written could not single out this framework, or could not fail, whatever the data say.
         </p>
 
         {/* Summary cards */}
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(7rem, 1fr))', gap: '0.75rem', marginBottom: '1.5rem' }}>
-          {(['untested', 'failed', 'reparametrization', 'speculative', 'audited-negative', 'withdrawn'] as const).map(s => (
+          {(['untested', 'cannot decide', 'failed', 'reparametrization', 'speculative', 'audited-negative', 'withdrawn'] as const).map(s => (
             <button
               key={s}
               onClick={() => setFilter(filter === s ? 'all' : s)}

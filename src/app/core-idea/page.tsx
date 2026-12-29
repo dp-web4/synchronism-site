@@ -30,20 +30,6 @@ export default function CoreIdea() {
         standard saturation curve already used in other fields, not new physics.
       </div>
 
-      {/* Beginner exit added 2026-09-25: a casual visitor on the Beginner path skimmed past this point without a takeaway. */}
-      <div className="content-width" style={{ fontSize: '0.92rem', color: 'var(--color-text-secondary)', margin: '0 0 1.25rem', padding: '0.75rem 1rem', border: '1px solid rgba(16,185,129,0.45)', background: 'rgba(16,185,129,0.07)', borderRadius: '0.5rem', lineHeight: 1.7 }}>
-        <strong style={{ color: '#10b981' }}>Beginner? You can stop here.</strong> The takeaway: the equation turns
-        density into a coherence number between 0 and 1. Tested on galaxies, density barely mattered, and the version
-        that fits turned out to be MOND&apos;s formula in other clothes. The rest of this page is the
-        deeper math and is optional. (Since 2026-10-08 this page is the first step of the Intermediate path; the Beginner path
-        goes from First Encounter to the{' '}
-        <Link href="/galaxy-plotter" style={{ color: 'var(--color-accent-blue)' }}>Galaxy Curve Plotter &rarr;</Link>)
-      </div>
-
-      <div className="content-width" style={{ fontSize: '0.75rem', fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: 'var(--color-text-muted)', margin: '0 0 0.75rem', borderBottom: '1px solid var(--color-border)', paddingBottom: '0.25rem' }}>
-        Intermediate &mdash; you have left the Beginner path from here down
-      </div>
-
       <div className="content-width" style={{ fontSize: '0.82rem', color: 'var(--color-text-secondary)', margin: '0 0 1.75rem', padding: '0.6rem 0.9rem', borderLeft: '2px solid var(--color-accent-blue)', background: 'rgba(56,189,248,0.05)', borderRadius: '0.25rem', lineHeight: 1.7 }}>
         <strong>Badge key</strong> (you&apos;ll meet these below). The colored leading word is the verdict; any text after the dash just names the specific finding.
         <br />
@@ -64,8 +50,7 @@ export default function CoreIdea() {
           a galaxy cluster &mdash; that is what was tested, and where it broke is below.
         </p>
         <p style={{ color: 'var(--color-text-secondary)', marginBottom: '1.25rem', fontSize: '0.95rem' }}>
-          <strong>What does coherence do to gravity?</strong> (added 2026-09-14 &mdash; a reader finished the beginner
-          path without learning this.) In galaxies, the proposal was that gravity <em>looks</em> stronger than the visible
+          <strong>What does coherence do to gravity?</strong> In galaxies, the proposal was that gravity <em>looks</em> stronger than the visible
           matter explains by a factor set by C. Two wirings were tried, and they point opposite ways. In the one the
           site&apos;s galaxy refutations used, the boost is 1/C: gravity looks strongest where coherence is <em>low</em>{' '}
           (the sparse outskirts), capped at about 3.2&times;. In the other (&ldquo;quadrature&rdquo;), the extra
@@ -120,7 +105,6 @@ export default function CoreIdea() {
             C(&#x03C1;<sub>crit</sub>) = tanh(&#x03B3;&middot;ln&nbsp;2), which is 0.88 at &#x03B3; = 2 but only 0.33 at the
             SPARC-fitted &#x03B3; &#x2248; 0.49 &mdash; below the halfway point rather than near saturation. The
             Coherence Explorer&apos;s 0.49 button reads 0.327; this figure is drawn at the refuted pin.
-            (Flagged 2026-09-18 by a visitor who found the two figures 2.7&times; apart with neither stating its &#x03B3;.)
           </p>
         </div>
 
@@ -146,7 +130,7 @@ export default function CoreIdea() {
           <div className="card" style={{ textAlign: 'center' }}>
             <div style={{ fontSize: '1.5rem', color: 'var(--color-accent-violet)', fontFamily: 'serif', fontStyle: 'italic' }}>&#x03C1;</div>
             <div style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem' }}>
-              Presence: local density — how many relevant elements are packed in a given region (e.g. stars per cubic light-year, atoms per unit volume). &ldquo;Relevant&rdquo; means inside the system&apos;s{' '}
+              Density: how many relevant elements are packed in a given region (e.g. stars per cubic light-year, atoms per unit volume). &ldquo;Relevant&rdquo; means inside the system&apos;s{' '}
               <Link href="/mrh" style={{ color: 'var(--color-accent-blue)' }}>MRH (Markov Relevancy Horizon)</Link>: the bubble of neighbours close enough to actually influence it.
             </div>
           </div>
@@ -182,8 +166,7 @@ export default function CoreIdea() {
             <div style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem' }}>
               A &times; V<sub>flat</sub>&sup2;: saturation knee (not a critical point)
               <span style={{ color: '#ef4444', display: 'block', marginTop: '0.35rem', fontSize: '0.95em' }}>
-                ⚠ <strong>This scaling is refuted, and had been sitting here uncaveated
-               .</strong> The{' '}
+                ⚠ <strong>This scaling is refuted.</strong> The{' '}
                 <Link href="/glossary#BTFR" style={{ color: 'var(--color-accent-blue)' }}>BTFR</Link> (Baryonic Tully&ndash;Fisher Relation: a
                 galaxy&apos;s visible mass grows roughly as its rotation speed to the fourth power) forces &#x03C1;<sub>crit</sub> &#x221D; V<sup>&minus;2</sup> for the mean density inside an orbit,
                 the opposite sign to the V<sup>+2</sup> written above: at the knee GM/r² = a₀ gives
@@ -199,12 +182,6 @@ export default function CoreIdea() {
       </section>
 
       <section className="section content-width">
-        <div style={{ background: 'rgba(16,185,129,0.07)', border: '1px solid rgba(16,185,129,0.35)', borderRadius: '0.375rem', padding: '0.7rem 1rem', marginBottom: '1.25rem', fontSize: '0.88rem', color: 'var(--color-text-secondary)' }}>
-          <strong style={{ color: '#10b981' }}>Beginner path: you can stop here.</strong> Everything above is the plain-words version. From this
-          heading down the page compares the curve with Hill functions, Naka&ndash;Rushton curves and Landau theory for readers with a physics
-          background. The one sentence to take away: when the data are allowed to pick the curve, it barely responds to density at all, the
-          opposite of the idea. Beginner path: <Link href="/galaxy-plotter" style={{ color: 'var(--color-accent-blue)' }}>Galaxy Curve Plotter (step 3)</Link>.
-        </div>
         <div style={{ fontSize: '0.75rem', fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: 'var(--color-text-muted)', margin: '0 0 0.75rem', borderBottom: '1px solid var(--color-border)', paddingBottom: '0.25rem' }}>
           Intermediate &mdash; physics background helpful from here down
         </div>
@@ -247,8 +224,6 @@ export default function CoreIdea() {
           predicts nothing on its own, and where it is applied it points the wrong way for collective
           systems. It is badged <strong>audited-negative</strong>; see the{' '}
           <Link href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Calculator</Link>.
-          <em style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}> (Until 2026-09-15 this paragraph
-          called N<sub>corr</sub> &ldquo;the physically measurable quantity,&rdquo; contradicting the calculator.)</em>
         </p>
         <p><Link href="/gamma-parameter" style={{ color: 'var(--color-accent-blue)' }}>Why 2/&#x221A;N<sub>corr</sub>? (motivation, not derivation) &rarr;</Link></p>
 
@@ -336,8 +311,7 @@ export default function CoreIdea() {
                 <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>
                   Why the correlations are not evidence: each is a post-hoc fit against a γ proxy that contains the
                   target (Debye temperature), so they restate the Debye model, not anything specific to this framework
-                  (null-class). The polynomial-in-Z null cited here until 2026-10-31 was run on synthetic curves, not these rows. (This card said &ldquo;pending
-                  null model&rdquo; until 2026-09-15 &mdash; stale; Honest Assessment has carried the result since May.)
+                  (null-class). The polynomial-in-Z null cited here until 2026-10-31 was run on synthetic curves, not these rows.
                 </p>
               </div>
               <ValidationBadge status="reparametrization" label="Reparametrization — Null-Class (null model run 2026-05-10)" />
@@ -393,7 +367,7 @@ export default function CoreIdea() {
             <strong>The data say the same thing, independently.</strong> The framework&apos;s whole distinctive claim is
             that <em>density</em> drives a <em>collective</em> transition. Tested in the density variable itself, the
             data reject that: fit head-to-head on the same SPARC galaxy points with &#x03B3; free, the density-keyed law
-            loses to the acceleration-keyed one at <strong>&#x0394;BIC +2843</strong> (about +163 after allowing for
+            loses to the acceleration-keyed one at <strong>&#x0394;BIC +2843</strong> (about +164 after allowing for
             neighbouring points on a rotation curve not being independent), and its best-fit &#x03B3; runs down
             to <strong>0.046</strong> &mdash; the fit keeps only a weak density response (boost &prop; &#x03C1;<sup>&minus;0.10</sup>, with its knee fitted at 4.4&times;10<sup>&minus;6</sup> M<sub>&#x2609;</sub>/pc&sup3;, below every disc; it beats a constant boost by &Delta;BIC +945, so the fit&apos;s response is weak, not off; that response is g<sub>bar</sub>&apos;s, not density&apos;s: at fixed g<sub>bar</sub>, local density adds nothing (partial slope +0.003, 95% CI &minus;0.022 to +0.027), and a model that never sees &#x03C1; reproduces the data&apos;s density slope to 0.2%, explorer 2026-11-04).{' '}
             <strong>In plain words: when the density version is allowed to choose, it chooses to barely respond to

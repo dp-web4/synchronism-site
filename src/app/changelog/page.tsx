@@ -82,6 +82,11 @@ export default function Changelog() {
           <li><a href="#from-rar-scatter" style={{ color: 'var(--color-accent-blue)' }}>RAR Scatter</a></li>
           <li><a href="#from-scale-navigator" style={{ color: 'var(--color-accent-blue)' }}>Scale Navigator</a></li>
           <li><a href="#from-for-researchers-front-page-question" style={{ color: 'var(--color-accent-blue)' }}>Coherence and Emergence: Where the Question Stands</a></li>
+          <li><a href="#from-for-researchers-upcoming-data" style={{ color: 'var(--color-accent-blue)' }}>What Upcoming Data Can Still Change</a></li>
+          <li><a href="#from-for-researchers-bell-check" style={{ color: 'var(--color-accent-blue)' }}>The Bell Test on This Framework’s Substrate</a></li>
+          <li><a href="#from-handling-failure" style={{ color: 'var(--color-accent-blue)' }}>How We Handle Failure</a></li>
+          <li><a href="#from-freemans-law" style={{ color: 'var(--color-accent-blue)' }}>Freeman&apos;s Law</a></li>
+          <li><a href="#from-why-synchronism" style={{ color: 'var(--color-accent-blue)' }}>Why Synchronism?</a></li>
         </ul>
         <section id="from-home" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/" style={{ color: 'inherit' }}>Home (landing page)</Link></h2>
@@ -526,6 +531,15 @@ export default function Changelog() {
           strongest empirical results as zero; the bolded line was reunified 2026-08-08.
         </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers/boost-ceiling" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers/boost-ceiling</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-29, earlier wording: the capped law was called a nested submodel of MOND</summary>
+          <div>
+          <p>The page said the galaxy sector is MOND with the boost restricted to 3.17, so it could only tie with MOND or lose. C<sub>g</sub>, which has no cap, is a MOND function. C<sub>a</sub>, the capped function TEST-09 and TEST-10 use, is not. Its boost is above simple MOND&apos;s past about 1.9a<sub>0</sub> and well below a capped simple MOND at low accelerations. Both test results rest on data and do not change.</p>
+          </div>
+        </details>
+          </div>
         </section>
         <section id="from-for-researchers-local-density" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/for-researchers/local-density" style={{ color: 'inherit' }}>Why Local Density Can’t Replace Acceleration</Link></h2>
@@ -833,6 +847,15 @@ export default function Changelog() {
           <summary style={{ cursor: 'pointer' }}>2026-12-28, earlier wording: &ldquo;nothing measured so far separates them&rdquo;</summary>
           <div>
           <p>The page said of its two hypotheses that &ldquo;Nothing measured so far separates them&rdquo; and that the post-cutoff arm &ldquo;is unrun&rdquo;, while the A2ACW page said the pilot of 2026-12-20 leans toward the second. Both now say that a small one-vendor pilot ran and leans that way, and that the multi-vendor arm has not run.</p>
+          </div>
+        </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers/ai-review" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers/ai-review</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-29, earlier wording: the pilot &ldquo;leans toward H2&rdquo;</summary>
+          <div>
+          <p>H1 (the framework had nothing novel) and H2 (the critic maps most things onto prior art) were written as rivals. They are about different things and can both be true. The text now gives the measured rate: 34 of 41 known results flagged, 22 of 41 fresh ones. Same change on A2ACW.</p>
           </div>
         </details>
           </div>
@@ -2047,6 +2070,15 @@ export default function Changelog() {
   Until 2026-12-16 a heading here called the logarithm cosmetic. It sets the power-law tail, as Equation Anatomy has said since 2026-11-07.
 </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/core-idea" style={{ color: 'var(--color-accent-blue)' }}>/core-idea</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-29, earlier wording: two Beginner-path boxes and dated editing notes removed; +163 is +164</summary>
+          <div>
+          <p>The boxes told readers they had left the Beginner path, on a page that is not on it.</p>
+          </div>
+        </details>
+          </div>
         </section>
         <section id="from-crossover-regime-visualizer" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/crossover-regime-visualizer" style={{ color: 'inherit' }}>Crossover Regime Visualizer</Link></h2>
@@ -2647,6 +2679,15 @@ export default function Changelog() {
   Removed 2026-12-15: a section &ldquo;Structural Interpretation: MRH Coupling Density&rdquo; gave &#x03B3; &prop; &#x03BB;&middot;K/D, so stronger coupling raised &#x03B3;, and said this &ldquo;naturally explains why emergence thresholds differ across scales&rdquo;. The page&apos;s own law, &#x03B3; = 2/&radic;N<sub>corr</sub>, has the opposite sign. Neither was tested against the other.
 </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/gamma-parameter" style={{ color: 'var(--color-accent-blue)' }}>/gamma-parameter</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-29, earlier wording: regime cutoffs 1.5 and 0.5</summary>
+          <div>
+          <p>The headings used 1.5 and 0.5 while the sentence above them gave 1.4 and 0.6, which the visualizer uses. They now agree.</p>
+          </div>
+        </details>
+          </div>
         </section>
         <section id="from-consciousness-threshold" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/consciousness-threshold" style={{ color: 'inherit' }}>Consciousness Threshold</Link></h2>
@@ -2822,6 +2863,15 @@ export default function Changelog() {
           Bulk modulus read &ldquo;r &gt; 0.95&rdquo; and thermal conductivity cited a polynomial-in-Z null that was run on synthetic curves; the traced values are 0.712 and 0.804. Void galaxies moved from Untested to Failed, BAO to Withdrawn, cosmic interference to Speculative (its derivation has a units error), and the MRH-crossing and Born-rule rows to Reparametrization.
         </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/prediction-tracker" style={{ color: 'var(--color-accent-blue)' }}>/prediction-tracker</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-29, earlier wording: two rows moved from Untested to &ldquo;cannot decide&rdquo;</summary>
+          <div>
+          <p>The wide-binary density row and the gravitational-wave speed row were listed as untested. As written, the first cannot single out this framework and the second cannot fail.</p>
+          </div>
+        </details>
+          </div>
         </section>
         <section id="from-gamma-boundary" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/gamma-boundary" style={{ color: 'inherit' }}>The γ ≈ 1 Band</Link></h2>
@@ -2873,6 +2923,121 @@ export default function Changelog() {
           <summary style={{ cursor: 'pointer' }}>2026-12-28, earlier wording: the AI-group experiments have a plain page</summary>
           <div>
           <p>The paragraph described the first run only and linked to its finding file. It now covers both runs, cites the closest prior work, and links to a page written for general readers. It had said our prediction from single agents failed in 13 of 21 cells; that number is on the new page.</p>
+          </div>
+        </details>
+          </div>
+        </section>
+        <section id="from-for-researchers-upcoming-data" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/for-researchers/upcoming-data" style={{ color: 'inherit' }}>What Upcoming Data Can Still Change</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers/upcoming-data" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers/upcoming-data</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-29, earlier wording: the RC100 row and the DESI growth card, moved here in full because both are already run</summary>
+          <div>
+          <p>RC100 high-redshift rotation curves (published; executed 2026-10-06) &mdash; a₀(z) = cH(z)/2π trend &mdash; No: a₀ ∝ H is prior art &mdash; Not the framework: the ratio between redshift bins is 1 for constant-a₀ MOND and 1.74 for a₀ ∝ H(z), which is cosmologically coupled MOND generally (tested on KMOS3D/SINS since Genzel+2017 and Milgrom 2017&apos;s reply), not a Synchronism-specific prediction &mdash; Executed 2026-10-06 (registered): non-discriminating. Measured ratio 1.11 against 1.74 for a₀ ∝ H(z) and 1 for constant a₀ (all three are plain ratios; the galaxy-bootstrap error is ±0.36 on ln of the ratio, i.e. 1.11 within a factor of ~1.4). Post-hoc only: a₀ ∝ Eⁿ fits n = 0.0 (galaxy-bootstrap 95% ±1.0), with this branch at the ~2σ edge. (Two estimators, so two numbers: the two-bin ratio alone gives n = ln 1.11 / ln 1.74 ≈ 0.19, ±0.65 at 1σ; the 0.0 is the fit of a₀ ∝ Eⁿ across the individual galaxies&apos; E(z), which /mond-unification quotes as n = 0.0 ± 0.5. They agree within errors; neither tests n = 1.) Deciding it needs N ≳ 170 and a measured method floor. Prior use of the same table: Del Popolo &amp; Chan 2024. The framework&apos;s a₀ = cH(z)/2π does imply n = 1; it is the framework&apos;s commitment and prior art at once. Ciocan et al. 2026&apos;s bins give n = 0.71 ± 0.13 with the normalisation free (bars pixel-read, read as 1σ); constant a₀ is out at about 5σ there, but that is Ciocan&apos;s own apparent-a₀ result, degenerate with a redshift drift in M/L, gas or pressure support. Ciocan&apos;s printed equation errors are 95% CIs. One statement of the whole row: <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</Link>, row 4</p>
+          <p><strong>Not citable: the DESI growth-suppression negative</strong> (mechanism withdrawn 2026-08-11; kept as a power calculation). Badge as shown until today: Failed, &ldquo;Disfavored 2.4&sigma; on &sigma;&#x2088; (a GR-conditioned statistic); ~1.5&sigma; on the registered f&sigma;&#x2088;(z=0.51); underpowered as registered; post-hoc, not counted as a refutation&rdquo;.</p>
+          <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0.35rem 0 0' }}>
+            <strong>Not citable (2026-10-27):</strong> the mechanism behind the 0.418 (Session 107&apos;s G<sub>local</sub>/G<sub>global</sub>)
+            was withdrawn in the archive on 2026-08-11, and the executed uniform G/C reading moves growth the other way (+21%, 2026-10-12);
+            a null for a mechanism nobody holds is not a citable negative. What remains is a power calculation: the DR2 kill branch fires
+            under 1% of the time if &Lambda;CDM is true. Same badge and descriptor as on{' '}
+            <Link href="/tier-1-existing#TEST-04a" style={{ color: 'var(--color-accent-blue)' }}>Tier 1</Link> and{' '}
+            <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>. The
+            DR2 registration as adopted is no fix: its kill branch fires with under 1% probability if &Lambda;CDM is true
+            (2026-09-21), so the likely DR2 outcome is &ldquo;underpowered&rdquo; again unless it is re-registered before the
+            data. It is the Session 107 mechanism, not the current dark-energy sector (see below).
+          </p>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '0.75rem' }}>
+            TEST-04a predicted &#x03C3;&#x2088;&nbsp;&#x2248;&nbsp;0.76 (calibrated to the then-live S8 lensing tension);
+            DESI DR1 full-shape combined &#x03C3;&#x2088;&nbsp;=&nbsp;0.841&plusmn;0.034 (Table 10) &mdash; a
+            <strong> 2.4&#x03C3;</strong> amplitude tension on &#x03C3;&#x2088;. The 0.76 was calibrated to the weak-lensing S8 value, so this 2.4σ restates the known lensing-vs-clustering S8 difference; a calibrated number cannot test the framework (note added 2026-10-04). <strong>Correction (2026-07-14):
+            the criterion was registered on a different statistic, fσ₈(z=0.51) &gt; 0.46 for &gt;3&#x03C3;.</strong>{' '}
+            On that statistic directly &mdash; LRG1 fσ₈&nbsp;=&nbsp;0.4733&nbsp;&times;&nbsp;(1.09&nbsp;+0.12/&minus;0.14)&nbsp;=
+            0.516&nbsp;(+0.057/&minus;0.066), DESI DR1 Table 9 (ShapeFit+BAO) and Table 11, read verbatim 2026-10-10 &mdash; the threshold is exceeded by only <strong>~0.9&#x03C3;</strong>, short
+            of the registered &gt;3&#x03C3; bar, and the prediction sits ~1.5&#x03C3; from the data. <em>Corrected 2026-10-10:</em> this sentence read &ldquo;0.474 &times; 1.16&plusmn;0.062 = 0.550&plusmn;0.062, ~1.5&#x03C3;&rdquo; from 2026-07-14; the 1.16 was Table 9&apos;s QSO row (z = 1.49), carried on nine pages since 2026-05-26. &#x03C3;&#x2088; is inferred assuming GR growth kernels, so using
+            it to falsify a modified-growth model risks circularity. DESI&apos;s own purpose-built
+            modified-gravity analysis, Ishak et al. arXiv:2411.12026 (JCAP 09 (2025) 053, previously uncited
+            here), gives &#x3bc;&#x2080;&nbsp;=&nbsp;0.11 (+0.45/&minus;0.54) from DESI alone &mdash; a 12%
+            fσ₈ suppression maps to a &#x3bc;&#x2080; inside that 1&#x03C3; band. Honest reading: <strong>the test
+            as registered lacked the power to discriminate this framework from GR</strong> &mdash; the
+            &#x03C3;&#x2088; comparison is real but is not the registered kill. A single bin
+            (LRG1, z=0.51) also sits above fiducial, and the
+            DESI DR1 full-shape RSD <em>ensemble</em> growth index &#x03B3;<sub>growth</sub>&nbsp;&#x2248;&nbsp;0.58,
+            above GR&apos;s 0.545, leans mildly toward suppression &mdash; the predicted direction. Caveats:
+            the prediction was <strong>post-hoc</strong> (&#x03C3;&#x2088; calibrated to the S8 lensing tension,
+            which has since receded), the &#x3bc;&#x2080; projection above has not been formally run (seeded as
+            an explorer topic), and the verdict is frozen at DR1. <strong>Provenance:</strong> the 0.418 came from Session
+            107&apos;s G<sub>local</sub>/G<sub>global</sub> mechanism, not from the framework&apos;s current dark-energy sector.
+            That sector is background-only, and its one derived perturbation channel shifts f&sigma;&#x2088; by about
+            &minus;0.22% (see <Link href="/dark-energy" style={{ color: 'var(--color-accent-blue)' }}>Dark Energy</Link>). So
+            this negative applies to that mechanism class, not to the current sector. What transfers: any framework whose
+            mechanism damps late-time structure growth to match a receded S8 tension sits in the same
+            disfavored-on-&#x03C3;&#x2088; box, though this specific DESI test does not discriminate it from GR.
+          </p>
+          <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginTop: '0.5rem', marginBottom: '0.25rem' }}>
+            Currency: verdict anchored to DESI DR1 (arXiv:2411.12021) as of 2026-07-02.
+            DESI DR2 full-shape parameter <em>papers</em> are not yet published (expected ~Spring 2027) &mdash;
+            note this is now a narrower claim than &ldquo;no DR2 full-shape results exist&rdquo;: preliminary
+            DR2 full-shape results were presented publicly in April 2026 (&ldquo;Cosmology with DESI DR2: From
+            BAO to Full-Shape Clustering,&rdquo; PIRSA:26040071) and DR2 Ly&#x03B1; full-shape validation posted
+            late July 2026 (arXiv:2607.27411). <strong>Integrity note (2026-08-01):</strong> this repository&apos;s
+            git history shows the fσ₈(z≈0.5) ≤ 0.46 threshold was committed <strong>2026-07-01, after</strong>{' '}
+            the April PIRSA talk &mdash; so this criterion cannot be verified as pre-registered relative to that
+            preliminary presentation, only relative to the still-unpublished formal DR2 full-shape paper. If DR2
+            full-shape reports fσ₈(z≈0.5) ≤ 0.46, the verdict unfreezes for re-adjudication; any DR2 value above
+            DR1&apos;s would deepen the disfavor, not relieve it. Whoever re-adjudicates this should check first
+            whether a threshold-relevant fσ₈(z≈0.5) figure was already circulating by 2026-07-01 &mdash; if so,
+            this criterion has the same post-hoc exposure already documented above for the σ₈ comparison.
+          </p>
+          <Link href="/tier-1-existing" style={{ fontSize: '0.85rem' }}>TEST-04a full accounting &rarr;</Link>
+          </div>
+        </details>
+          </div>
+        </section>
+        <section id="from-for-researchers-bell-check" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/for-researchers/bell-check" style={{ color: 'inherit' }}>The Bell Test on This Framework’s Substrate</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers/bell-check" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers/bell-check</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-29, earlier wording: no-signalling and the 2&radic;2 limit</summary>
+          <div>
+          <p>It said no-signaling alone would allow up to 2&radic;2, and that 2&radic;2 is reachable only by bringing in Hilbert-space structure. No-signalling allows 4. Information causality (Pawłowski et al. 2009) rules out values above 2&radic;2 without assuming Hilbert space. The same sentence was corrected on Two Reframes and Test Record.</p>
+          </div>
+        </details>
+          </div>
+        </section>
+        <section id="from-handling-failure" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/handling-failure" style={{ color: 'inherit' }}>How We Handle Failure</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/handling-failure" style={{ color: 'var(--color-accent-blue)' }}>/handling-failure</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-29, earlier wording: the page left out the six refutations and called one chemistry regime a success</summary>
+          <div>
+          <p>The regime card for conductivity, bulk modulus and T<sub>c</sub> said the framework succeeds there with r above 0.9 for many properties. The tight fits use a proxy built from the Debye temperature, and conductivity has the wrong sign. The table listed only chemistry failures, and Bell was filed as an open problem although it is one of the six.</p>
+          </div>
+        </details>
+          </div>
+        </section>
+        <section id="from-freemans-law" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/freemans-law" style={{ color: 'inherit' }}>Freeman&apos;s Law</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/freemans-law" style={{ color: 'var(--color-accent-blue)' }}>/freemans-law</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-29, earlier wording: badge &ldquo;~4% Error (corrected 2026-07-09; was 110 / 12%)&rdquo;</summary>
+          <div>
+          <p>The page headed the number as a derivation from first principles and called it the maximum stable surface density. No stability argument was ever made. &#x03A3;&#x2080; is a&#x2080;/(2&#x03C0;G), so it shares a&#x2080;&apos;s 13% gap from MOND. An arithmetic slip had the value at about 110 until 2026-07-09. Until 2026-10-15 the page also said Session #89 derived it independently.</p>
+          </div>
+        </details>
+          </div>
+        </section>
+        <section id="from-why-synchronism" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/why-synchronism" style={{ color: 'inherit' }}>Why Synchronism?</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/why-synchronism" style={{ color: 'var(--color-accent-blue)' }}>/why-synchronism</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-29, earlier wording: the opening and the three-line summary</summary>
+          <div>
+          <p>The page opened with separate rules for the small and the large, a numbered summary and an explanation of MOND. It now opens with a whirlpool, from the plan in <code>forum/2026-12-28-whitepaper-to-first-visit.md</code>. The MOND explanation was already in the optional detail, and the count of 0 and 6 stays in view.</p>
           </div>
         </details>
           </div>

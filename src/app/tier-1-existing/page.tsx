@@ -83,7 +83,7 @@ const tests: Test[] = [
     id: 'TEST-03',
     name: 'ALFALFA-SDSS TFR Scatter',
     badge: 'failed',
-    badgeLabel: 'Failed — substitute TEST-03s',
+    badgeLabel: 'Failed by its substitute, TEST-03s; TEST-03 itself was never run',
     state: 'Never run as registered (substitute TEST-03s: Kill Criterion Triggered)',
     data: 'ALFALFA + SDSS (14,585 galaxies)',
     cost: '$0',

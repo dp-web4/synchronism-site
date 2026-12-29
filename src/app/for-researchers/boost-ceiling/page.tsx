@@ -45,12 +45,7 @@ export default function BoostCeiling() {
           survives it. By the site&apos;s own scoreboard the framework has <strong>0 confirmed
           predictions, 0 independently-derived parameters, and &mdash; on the discrimination axis &mdash;
           2 executed tests that discriminated, both of which selected MOND, and 0 that
-          selected Synchronism</strong> over MOND+EFE+&Lambda;CDM. Those are one sentence because they are
-          one fact read two ways, and stating them apart has confused three expert readers: the framework&apos;s
-          galaxy sector is a strict submodel of MOND <em>under the acceleration-keyed C(a) reading</em> (
-          scope added 2026-09-05 &mdash; under the density-keyed C(&#x03C1;) reading that the local-density no-go, the
-          plotter, and the environment test were run against, it is not a submodel but a distinct theory, and that one
-          is refuted), so a discriminating test could at best tie on fit, and could select it only if its restriction held.
+          selected Synchronism</strong> over MOND+EFE+&Lambda;CDM.
           The two that discriminated are TEST-09 (BTFR slope, 3.3σ) and TEST-10 (dwarf DM fractions), both at the
           boost ceiling B<sub>max</sub>&nbsp;=&nbsp;1/&Omega;<sub>m</sub>. <strong>TEST-09 is convention-dependent; TEST-10 is
           not.</strong> TEST-09 does not fire at the baryon-budget ceilings in the 2026-09-18 sweep (|&Delta;n| = 0.297 and 0.260
@@ -66,28 +61,23 @@ export default function BoostCeiling() {
           instrument (A2ACW), which is not a citable null.
         </p>
 
+        <h2 id="is-it-mond" style={{ scrollMarginTop: '5rem' }}>Is this version just MOND with a cap?</h2>
         <p style={{ color: 'var(--color-text-secondary)' }}>
-          <strong>What nesting settles and what it does not:</strong>{' '}
-          <a href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest
-          Assessment</a> names the bounded boost B &#8804; 1/&#x03A9;<sub>m</sub> &#8776; 3.17 as
-          the framework&apos;s structural difference from MOND in the low-acceleration regime (its 0.618 exponent is a second one,
-          above about 2a<sub>0</sub>; <a href="#c-a-planets" style={{ color: 'var(--color-accent-blue)' }}>details</a>). A ceiling is a
-          <em> restriction</em>, so the galaxy sector is <strong>MOND &cap; {'{'}B &#8804; 3.17{'}'}</strong>
-          &mdash; a nested submodel. A bounded-boost restriction of a MOND-class interpolating function cannot
-          improve on its parent&apos;s <em>fit</em>; it can only tie with fewer degrees of freedom, or fail where the
-          ceiling binds. The tie is not a consolation prize: B &#8804; 1/&#x03A9;<sub>m</sub> is fixed by cosmology, not
-          fitted, so a ceiling that held across the data would be <em>selected</em> over its parent under any
-          complexity-penalised comparison (as &Lambda;CDM is over wCDM). It was a risky restriction, and which branch
-          obtains is an empirical question that only the data could answer. SPARC answered it: the ceiling binds
-          (TEST-10: 69% of discs exceed the 1/&#x03A9;<sub>m</sub> cap; even the most permissive candidate normalisation,
-          &#x03A9;<sub>m</sub>/&#x03A9;<sub>b</sub> &#8776; 6.4, is exceeded by 28 of 153; the count was computed at
-          0.315/0.0493 = 6.39). Same verdict, reached through
-          data rather than a priori. One dependency: the nesting holds only if the acceleration form&apos;s exponent
-          &#966; is fixed; the archive&apos;s provenance audit found it fitted-then-named, and if it is free the law is not
-          a pure restriction at all. Source: <code>Research/proposals/nested_submodel_fit_versus_selection.md</code>{' '}
-          (2026-07-29). See item 8 on{' '}
-          <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</Link>{' '}
-          for the ceiling&apos;s own provenance, which is itself asserted rather than derived.
+          <strong>No.</strong> The site&apos;s other acceleration form, C<sub>g</sub>, is a MOND interpolating function at every &gamma;, and exactly
+          the simple one at &gamma; = &frac12;. The form tested here, C<sub>a</sub>, is not. At 0.1a<sub>0</sub> it boosts gravity 2.23 times, where simple MOND
+          with the same cap gives 3.17. At 10a<sub>0</sub> it gives 1.15 against MOND&apos;s 1.09. So nothing fixed the result in advance, and TEST-09 and
+          TEST-10 rest on the data alone.
+        </p>
+        <p style={{ color: 'var(--color-text-secondary)' }}>
+          <strong>The cap is what fails.</strong> In TEST-10, 69% of the discs exceed 1/&#x03A9;<sub>m</sub>, and 28 of 153 exceed even the most permissive
+          candidate, &#x03A9;<sub>m</sub>/&#x03A9;<sub>b</sub> = 6.39. In TEST-09, with the exponent held fixed, the predicted slope is 3.35 at the 3.17 cap and 3.89 at a cap
+          of 100, against 3.75 &plusmn; 0.10 observed.
+        </p>
+        <p style={{ color: 'var(--color-text-secondary)' }}>
+          <strong>Removing the cap would not give MOND either.</strong> Far below a<sub>0</sub> the uncapped C<sub>a</sub> gives
+          g<sub>obs</sub> &prop; g<sub>bar</sub><sup>0.38</sup>. Flat rotation curves need a power of exactly &frac12;, which would take an exponent of &frac12; in place of
+          0.618. That exponent was fitted first and named afterwards. The cap&apos;s own source is asserted rather than derived: see item 8 on{' '}
+          <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</Link>.
         </p>
 
         <div style={{ background: 'rgba(239,68,68,0.07)', border: '1px solid rgba(239,68,68,0.35)', borderRadius: '0.375rem', padding: '0.85rem 1.1rem', marginBottom: '1.5rem', fontSize: '0.9rem', color: 'var(--color-text-secondary)' }}>

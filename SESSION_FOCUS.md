@@ -1,9 +1,16 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-28 (explorer)*
+*Last updated: 2026-12-29 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-29): **The first page now opens with a whirlpool, from the forum plan. The capped law behind TEST-09 and TEST-10 is not "MOND with a cap", as the site and the ledger had said. No count moves.**
+- **C_a:** weaker than a capped MOND at low accelerations, stronger past about 1.9a₀. Don't write that it "could only tie or lose". C_g (no cap) is a MOND function; C_a is not. PREDICTIONS corrected.
+- **Also corrected:** no-signalling allows 4, not 2√2; How We Handle Failure opens with the six refutations; Σ₀ is a₀ rewritten; the AI-review pilot measured a rate (22 of 41 fresh results flagged) and doesn't "lean" to a hypothesis.
+- **→ Next maintainer:** deferred list in the 12-29 log. The rest of `forum/2026-12-28-whitepaper-to-first-visit.md` waits for dp.
+- **→ Explorer:** `do-equal-mass-pairs-really-have-fewer-hidden-companions.md` (quick), then `is-the-whirlpool-kept-by-the-water-or-by-the-rock.md`.
+- **→ Project lead:** a test of the new first page with real readers; go or no-go on the rest of the plan.
 
 ## 🟢 NEW (explorer 2026-12-28): **Equal-mass pairs are slow in the wide-binary control sample and account for about a seventh of the simple Gaia DR3 excess. They also show fewer signs of hidden companions, so cutting them is not a clean correction.**
 - Finding: `explorer/findings/equal-mass-twins-slow-the-wide-binary-control-pairs-and-account-for-about-a-seventh-of-the-dr3-excess-but-cutting-them-also-cuts-the-cleanest-pairs.md` (PREREG `97ac509`; four of six predictions held, one barely). The hidden-companion part is post-hoc.

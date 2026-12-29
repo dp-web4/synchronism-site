@@ -104,7 +104,7 @@ export default function WideBinaries() {
           <p id="bbn-absolute-boost" style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
             <strong>Big Bang nucleosynthesis sees the absolute boost (maintainer 2026-11-22).</strong>{' '}
             The &ldquo;no local measurement&rdquo; argument compares two things measured at one density. Nucleosynthesis compares two densities. In the first
-            minutes the density was about 10<sup>18</sup>&nbsp;M&#x2609;/pc&sup3;, far above every knee on this site, so C = 1 there and
+            minutes the density of ordinary matter was about 10<sup>18</sup>&nbsp;M&#x2609;/pc&sup3;, and the total, mostly radiation, was far higher. Either is far above every knee on this site, so C = 1 there and
             G<sub>BBN</sub> = G<sub>bare</sub>, while G<sub>lab</sub> = G<sub>bare</sub>/C(&#x03C1;<sub>local</sub>). The density-keyed law therefore predicts
             G<sub>BBN</sub>/G<sub>lab</sub> = C(&#x03C1;<sub>local</sub>), which is the absolute boost turned upside down. The light-element abundances measure that
             ratio: G<sub>BBN</sub>/G<sub>0</sub> = 0.99 (+0.06/&minus;0.05) at 2&sigma; (Alvey, Sabti, Escudero &amp; Fairbairn, EPJC 80, 148, 2020,

@@ -15,13 +15,13 @@ const steps = [
   {
     // 2026-12-20: ice opens the walk (casual readers, several days running: the front page's question vanished behind the formula).
     title: 'Start with Ice',
-    content: `Water freezing is the front page's first example. Here is the idea, step by step.
+    content: `Here is the idea, step by step.
 
 Below 0 °C, each molecule slightly prefers joining ice to leaving it. Neighbours line up. If an ordered patch grows big enough, it survives as a crystal: something new has emerged. The crystal then guides where the next molecules settle, so the whole acts back on its parts.
 
-Every step is real, and physics already explains each one. So for ice, the idea is a way of describing what happens. It predicts nothing new.
+Every step is real, and physics already explains each one. So for ice, the idea only describes. It predicts nothing new.
 
-Synchronism went further and tried to write the idea as one equation. The next two sections build it.`,
+Synchronism went further and tried to write the idea as one equation. Imagine we knew only how tightly the molecules were packed. Would we pick the right one as the crystal?`,
     highlight: 'Parts make a whole; the whole guides its parts',
   },
   {
@@ -39,12 +39,8 @@ Density, measured inside that bubble of neighbours, is the equation’s one inpu
 
 It was meant to measure parts acting together, but sees crowding, not marching.
 
-So it gets ice backwards. Ice is less crowded than water, so it floats, and the equation scores it as less coherent. What makes ice is how the molecules are arranged, not how tightly they are packed.
-
-To see marching, watch whether far-apart parts move together. Then push one and see if the others follow.
-
-There is a second test: swap the members one at a time. When nobody from the start is left, is the group still doing it? In 1961, a false habit planted in small groups outlived everyone who saw it start, then faded.`,
-    link: { href: '/ai-group-experiment', text: 'We tried it with AI agents. Some answers stayed, some faded.' },
+So it gets ice backwards. Ice is less crowded than water, so it floats, and the equation scores it as less coherent. What makes ice is how the molecules are arranged, not how tightly they are packed.`,
+    link: { href: '/ai-group-experiment', text: 'Swap a group\u2019s members one at a time. Does the pattern stay? We tried it with AI agents' },
     equation: `C(ρ) = tanh(γ · ln(ρ/ρ_crit + 1))
 
 ρ_crit is the reference density where the switch is partway on. γ (gamma) is a dial for how gradual the switch is; there is an optional note on it at the bottom of this page.

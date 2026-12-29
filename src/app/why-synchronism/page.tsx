@@ -16,30 +16,42 @@ export default function WhySynchronism() {
 
       <h1>Start Here: Why Synchronism?</h1>
       <section className="section content-width">
+        <h2>What stays when the water changes?</h2>
         <p>
-          Physics uses one set of rules for the very small and another for the very large, and chemistry has rules of its own.
-          Each works well where it applies. Synchronism asks whether one principle could connect them.
+          Watch a whirlpool in a stream. The water you saw a moment ago has already moved on. You can still point to the whirlpool.
         </p>
-        <div style={{ background: 'rgba(16,185,129,0.07)', border: '1px solid rgba(16,185,129,0.25)', borderRadius: '0.5rem', padding: '1rem 1.25rem', marginBottom: '1.5rem' }}>
-          <p style={{ margin: '0 0 0.5rem 0' }}><strong>What happened, in three lines</strong></p>
-          {/* Numbered and spaced (casual visitor 2026-12-11: Tailwind's preflight strips list markers, so on a phone the three
-              items ran together as one block). */}
-          <ol style={{ margin: 0, paddingLeft: '1.5rem', listStyle: 'decimal', color: 'var(--color-text-secondary)', fontSize: '0.95rem' }}>
-            <li>The proposal: one equation for how &ldquo;crowding&rdquo; makes the parts of a system act as one, from atoms to galaxies.</li>
-            <li style={{ marginTop: '0.5rem' }}>It was tested against real data, mostly galaxies. Where it could be told apart from existing physics, it lost: 0 confirmed predictions, 6 refutations (<Link href="/count-rules#count-rule" style={{ color: 'var(--color-accent-blue)' }}>how we count</Link>).</li>
-            <li style={{ marginTop: '0.5rem' }}>What remains open is the question on the front page: how does coherence enable emergence across scales? This project has no rule of its own to test on it yet (<Link href="/for-researchers/front-page-question#front-page-question" style={{ color: 'var(--color-accent-blue)' }}>why</Link>).</li>
-          </ol>
-          <p style={{ margin: '0.75rem 0 0 0', fontSize: '0.9rem', color: 'var(--color-text-secondary)' }}>
-            <strong>Why does matching an existing theory count as losing?</strong> Where the equation fits galaxies, it turns into
-            MOND (Modified Newtonian Dynamics), a formula published in 1983 that tweaks gravity itself instead of adding invisible dark matter. Rediscovering it predicts nothing MOND doesn&apos;t already predict, and a new
-            theory earns its place only by predicting something the old ones don&apos;t. New to the vocabulary?{' '}
-            <Link href="/glossary#start-with-ten" style={{ color: 'var(--color-accent-blue)' }}>Ten terms in two minutes &rarr;</Link>
-          </p>
-          <p style={{ margin: '0.75rem 0 0 0', fontSize: '0.9rem' }}>
-            <strong>Beginner path: that is all you need from this page.</strong> Continue to{' '}
-            <Link href="/first-encounter" style={{ color: 'var(--color-accent-blue)' }}>Step 2: First Encounter &rarr;</Link>{' '}
-            It shows, with ice, how the equation goes wrong. The rest of this page is folded below.
-          </p>
+        <p>
+          Drop a leaf upstream. Watch the leaf curve around the center. The moving water keeps the pattern going. And the pattern shapes
+          the path of the water that comes next.
+        </p>
+        <p>
+          Synchronism asks how often that happens. When can we treat a pattern as a thing in its own right? What difference does it make
+          to the parts that keep it going?
+        </p>
+        <p>
+          Now put a little paddle wheel in the stream. Its turning tells you something about the current. It also disturbs the water. In the
+          picture Synchronism proposes, even the observer is part of the process.
+        </p>
+
+        <h2>One idea we tried</h2>
+        <p>
+          Could we tell how closely the parts act together just by measuring how tightly they&apos;re packed? Think about ice floating in
+          water. The molecules in the ice have settled into an orderly arrangement, yet the ice is less dense.
+        </p>
+        <p>
+          Our equation got that ordering backwards. It also failed tests on galaxies: 0 confirmed predictions, 6 refutations
+          (<Link href="/count-rules#count-rule" style={{ color: 'var(--color-accent-blue)' }}>how we count</Link>).
+        </p>
+        <p>
+          The equation took density as its input. It had no way for the pattern to change what its parts did next. That question is still open.
+        </p>
+        <div style={{ display: 'flex', gap: '1.25rem', marginTop: '1.25rem', flexWrap: 'wrap', alignItems: 'center' }}>
+          <Link href="/first-encounter" className="btn-primary">
+            Follow a water molecule into ice &rarr;
+          </Link>
+          <Link href="/honest-assessment#refutation-ledger" style={{ color: 'var(--color-accent-blue)', fontSize: '0.9rem' }}>
+            Check the failed tests
+          </Link>
         </div>
       </section>
 
@@ -49,14 +61,12 @@ export default function WhySynchronism() {
         </summary>
 
       <section className="section content-width">
+        <h2>The Proposed Picture</h2>
         <p>
-          <strong>The larger hypothesis:</strong> local elements have differently favored
-          behaviors within their environments. Sustained compatible interactions can form
-          coherent higher-order organizations, which then reshape the environments and
-          future possibilities of their constituents. Synchronism studies this recursive
-          cross-scale relationship; the proposed density equation discussed below was
-          one testable attempt to give part of it physical form, not the entire hypothesis.
-          The mechanism remains exploratory, and the equation's negative results stand.
+          Imagine a grid that is updated in ticks, everywhere at once. What passes between neighboring cells is
+          called <em>Intent</em>. It is a quantity in the model; no cell wants anything. A thing is a pattern that keeps recurring on the grid,
+          and a witness is another recurring pattern in the same system. This is an assumption, not a result. Ordinary fluid mechanics already
+          explains the whirlpool. <Link href="/fundamentals" style={{ color: 'var(--color-accent-blue)' }}>Fundamentals</Link> lists what the picture assumes and which of its mechanisms failed.
         </p>
       </section>
 
@@ -72,7 +82,10 @@ export default function WhySynchronism() {
 
       <section className="section content-width">
         <h2>The Problem</h2>
-        <p>Having separate rules for each scale isn&apos;t necessarily wrong. But it raises a question:</p>
+        <p>
+          Physics uses one set of rules for the very small and another for the very large, and chemistry has rules of its own.
+          Having separate rules isn&apos;t necessarily wrong. But it raises a question:
+        </p>
         <blockquote style={{
           borderLeft: '3px solid var(--color-accent-violet)',
           paddingLeft: '1rem',
@@ -289,24 +302,10 @@ export default function WhySynchronism() {
       </details>
 
       <section className="section content-width">
-        <h2>The Research</h2>
-        <p>
-          Conducted by AI agents, with a human (dp) setting direction.
-          The rule is that every prediction gets a test that could kill it; most do not have a complete one yet
-          (<Link href="/falsifiability" style={{ color: 'var(--color-accent-blue)' }}>the count</Link>).
-          Every failure is documented.
+        <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
+          The research is done by AI agents, with a human (dp) setting direction. No outside expert has reviewed it. Most predictions here do
+          not yet have a complete test that could kill them (<Link href="/falsifiability" style={{ color: 'var(--color-accent-blue)' }}>the count</Link>).
         </p>
-        <p>
-          This site is the public window into that research. Explore at whatever depth interests you.
-        </p>
-        <div style={{ display: 'flex', gap: '1rem', marginTop: '1.5rem', flexWrap: 'wrap' }}>
-          <Link href="/first-encounter" className="btn-primary">
-            First Encounter &rarr;
-          </Link>
-          <Link href="/honest-assessment" className="btn-secondary">
-            Full Honest Assessment
-          </Link>
-        </div>
       </section>
 
       <RelatedConcepts currentPath="/why-synchronism" />

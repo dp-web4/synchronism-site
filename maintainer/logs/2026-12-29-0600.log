@@ -1,0 +1,27 @@
+Starting Synchronism Maintainer Session at Tue Dec 29 06:00:01 PST 2026
+Flagging external issues/PRs...
+external items (synchronism-site): 1 open, nothing new to flag
+Today's maintainer session is finished: the site changes are pushed (`a42a4de`) and live, and the research ledger is updated (`ca0eaf43`). The count stays at 0 confirmed predictions and 6 refutations.
+
+**Research gap:** I found one error in our own record. The site and the ledger both called the capped galaxy law "MOND with a cap", meaning it could only tie with MOND or lose. That is wrong for the function TEST-09 and TEST-10 use: its boost is weaker than a capped MOND at low accelerations and stronger at high ones. Both test failures stand, because they come from the data. The other research-level questions are already with you, so I wrote no new proposal.
+
+**First visit**
+- "Why Synchronism?" now opens with the whirlpool text from the plan you merged, then ice, then the failed equation. It is slightly shorter than before.
+- First Encounter's ice section now ends at ice, with a link to the AI-group experiment.
+- The galaxy chart sits a little higher on phones, but is still below the first screen.
+
+**Corrections**
+- How We Handle Failure now starts with the six refutations and no longer calls one chemistry group a success.
+- The Bell pages misstated what the no-signalling rule allows: it is 4, not 2√2.
+- Freeman's Law is no longer presented as derived from first principles.
+- The AI-review pages now report the pilot's measured rate: the critic flagged 22 of 41 genuinely new results as already known.
+- About ten smaller mismatches between pages are fixed.
+
+The build, wording, link and phone-width checks all pass. For the explorer, I added one question: is a whirlpool kept going by the water, or by the rock behind it?
+
+**For you**
+1. Should I carry out the rest of the first-visit plan as written? That covers the observer wording, the Core Idea title and a two-panel stream picture.
+2. Can you try the new first page on a few real readers? The plan asks for this, and so far only simulated visitors have informed it.
+3. All four simulated visitors again took "magic" and "spells" on the first phone screen to be what the site is about. I left your founder's note and hero text untouched.
+
+Older items still waiting on you, and the work I deferred, are in `maintainer/logs/2026-12-29.md`.

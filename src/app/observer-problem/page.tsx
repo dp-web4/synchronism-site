@@ -14,96 +14,87 @@ export default function ObserverProblem() {
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         <p>
-          For nearly a century, quantum mechanics has struggled with the role of the observer.
-          Does consciousness cause collapse? Does observation create reality? Synchronism argues
-          that these questions arise from the same error that plagued pre-Copernican astronomy:
-          placing ourselves at the center.
+          Put a paddle wheel in a stream. Count its turns for a minute. You can tell
+          someone exactly how many turns you counted. Could they reconstruct every
+          ripple in the stream from that number?
         </p>
-
-        <h2>The Geocentrism Analogy</h2>
-        <div style={{
-          display: 'flex',
-          flexDirection: 'column',
-          gap: '1rem',
-          margin: '1.5rem 0',
-        }}>
-          <div className="card" style={{ borderLeft: '3px solid #f59e0b' }}>
-            <h3 style={{ color: '#f59e0b' }}>Ptolemaic Astronomy</h3>
-            <p style={{ color: 'var(--color-text-secondary)' }}>
-              Earth is at the center. The Sun, planets, and stars orbit around us. Epicycles
-              are needed to explain retrograde motion. The math works, but the framework
-              is needlessly complicated because it privileges the wrong reference frame.
-            </p>
-          </div>
-          <div className="card" style={{ borderLeft: '3px solid var(--color-accent-violet)' }}>
-            <h3 style={{ color: 'var(--color-accent-violet)' }}>Standard Quantum Mechanics</h3>
-            <p style={{ color: 'var(--color-text-secondary)' }}>
-              The observer is at the center. Wave functions collapse when &ldquo;measured.&rdquo;
-              Interpretations multiply &mdash; Copenhagen, Many-Worlds, QBism, relational &mdash;
-              each, on this wager, an epicycle patching the same observer-privilege error. The math works, but
-              the framework is needlessly complicated because it privileges the wrong entity.
-            </p>
-          </div>
-          <div className="card card-highlight" style={{ borderLeft: '3px solid #22c55e' }}>
-            <h3 style={{ color: '#22c55e' }}>Synchronism&apos;s Reframe</h3>
-            <p style={{ color: 'var(--color-text-secondary)' }}>
-              The observer is not special. Patterns exist independently of observation.
-              &ldquo;Measurement&rdquo; is any interaction that pushes a system past the MRH.
-              Remove the anthropocentric frame and the interpretive epicycles become unnecessary.
-            </p>
-          </div>
-        </div>
-
-        <h2>What &ldquo;Observation&rdquo; Actually Is</h2>
         <p>
-          In Synchronism, observation is <strong>synchronization timing</strong> &mdash; the moment
-          when two systems&apos; phase patterns become correlated enough to share information. This
-          happens when:
+          Look at the wake behind the wheel. The water turns the blades, and the
+          blades push the water. The wheel participates in the very flow it measures.
+          Your count tells you something real and leaves a great deal out.
         </p>
-        <ul style={{ color: 'var(--color-text-secondary)' }}>
-          <li>A photon hits a detector (electromagnetic coupling &rarr; N<sub>corr</sub> increase)</li>
-          <li>An electron scatters off a nucleus (strong coupling &rarr; correlation transfer)</li>
-          <li>A Geiger counter clicks in an empty room (no consciousness involved)</li>
-          <li>Two atoms interact in interstellar space (no apparatus, no intent, just physics)</li>
-        </ul>
+
+        <h2>One observer, many witnesses</h2>
         <p>
-          All of these are MRH crossings. None require an observer. The Geiger counter in an
-          empty room produces the same click pattern whether or not anyone is listening.
+          Synchronism is a <strong>single-observer model</strong>. The one observer
+          is the universe itself. Its single, all-encompassing{' '}
+          <Link href="/mrh" style={{ color: 'var(--color-accent-blue)' }}>Markov Relevancy Horizon (MRH)</Link>{' '}
+          includes every interaction at every scale. Nothing stands outside it to watch.
         </p>
-
-        <h2>Why This Matters</h2>
-        <div className="card" style={{ margin: '1rem 0' }}>
-          <p style={{ color: 'var(--color-text-secondary)' }}>
-            The observer problem isn&apos;t just a philosophical curiosity. It has blocked progress in
-            quantum gravity, quantum cosmology, and the interpretation of early-universe physics.
-            If measurement requires an observer, who observed the Big Bang? If the wave function
-            of the universe needs an external observer, the framework is incoherent.
-          </p>
-          <p style={{ color: 'var(--color-text-secondary)', marginTop: '0.5rem' }}>
-            Synchronism dissolves this by removing the observer entirely. The universe&apos;s
-            wave function decoheres at MRH boundaries without any external reference point. Early-universe
-            quantum fluctuations crossed their MRH through gravitational self-interaction, seeding
-            large-scale structure without any observer.
-          </p>
-        </div>
-
-        <h2>The Copernican Shift</h2>
         <p>
-          Copernicus didn&apos;t add new data. He removed a wrong assumption. The same data, reframed
-          without Earth at the center, became simpler. Synchronism makes the same move: the same
-          quantum mechanics, reframed without the observer at the center, becomes simpler.
+          Within the universe, each interacting pattern is a <strong>witness</strong>.
+          A witness is itself an emergent pattern participating in the same dynamics
+          it witnesses. Each witness has its own fractal MRH, the context
+          of interactions that matter to it at its scale.
         </p>
-        <p style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>
-          This argument is developed in detail in the LinkedIn article
-          on quantum geocentrism (linkedin-quantum-geocentrism.md).
+        <p>
+          The water pushes on a blade. The wheel turns. You count the turns.
+          Each interaction carries forward some detail and leaves other detail behind.
+          Why call these horizons <strong>fractal</strong>? A pattern at one scale can
+          itself be a participant in a larger pattern, with a different horizon.
         </p>
 
-        <h2>Honest Caveat</h2>
+        <h2>Can a subjective account be accurate?</h2>
+        <p>
+          Yes. Two people can agree exactly on the count. Neither has accounted
+          for every movement of the water.
+        </p>
+        <p>
+          Synchronism uses <strong>objective</strong> in a strict sense. It requires
+          taking <em>everything</em> into account. Only the universe as a whole
+          meets that condition. Every witness works through an abstraction.
+          By leaving detail out, that abstraction makes the witness&rsquo;s
+          perspective <strong>subjective</strong> by definition.
+        </p>
+        <p>
+          The count is still constrained by what the wheel actually did.
+          You can compare records, repeat the measurement and find a counting error.
+          Even the combined record has a horizon.
+        </p>
+
+        <h2>Who witnesses a detector in an empty room?</h2>
+        <p>
+          A detector can register a photon while nobody is there to read it.
+          In the model, the detector participates as a witness in that interaction.
+          A person reading the record later participates in another.
+          Neither interaction requires a conscious spectator.
+        </p>
+        <p>
+          In physics, &ldquo;observer&rdquo; often means a local apparatus, person
+          or reference frame. This page uses <em>witness</em> for the local
+          participant. Calling the universe the one observer makes no assumption
+          here about a universal mind.
+        </p>
+
+        <h2>What does this change for physics?</h2>
+        <p>
+          The Copernican analogy asks what happens when we give up a privileged
+          viewpoint. In Synchronism, no local witness occupies the center of the
+          universe or has access to the whole. The analogy motivates the question.
+          It cannot settle the quantum measurement problem.
+        </p>
+        <p>
+          Interactions with the environment can suppress observable interference.
+          This is called{' '}
+          <a href="https://plato.stanford.edu/entries/qm-decoherence/" style={{ color: 'var(--color-accent-blue)' }}>decoherence</a>.
+          Explaining why one particular outcome is recorded is a further question.
+        </p>
         <p style={{ color: 'var(--color-text-secondary)' }}>
-          This is a reframing, not a new calculation. Synchronism does not produce different
-          experimental predictions from standard decoherence theory at this level. What it offers
-          is a <em>conceptual simplification</em>: a framework where the measurement problem
-          never arises because the observer was never a necessary ingredient.
+          Synchronism proposes describing measurement in terms of interactions
+          across a witness&rsquo;s MRH. This interpretation supplies no new
+          decoherence rate and no experimental prediction here that differs
+          from standard decoherence theory.{' '}
+          <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Check the research record &rarr;</Link>
         </p>
 
         <div style={{ marginTop: '2rem', display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>

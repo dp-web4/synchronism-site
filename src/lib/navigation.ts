@@ -201,8 +201,8 @@ export const navigationTree: NavigationTree = {
     {
       title: 'The Observer Problem',
       href: '/observer-problem',
-      desc: 'Geocentrism analogy: removing the privileged frame',
-      keywords: ['observer', 'geocentrism', 'heliocentrism', 'privileged', 'frame'],
+      desc: 'One observer, many witnesses. How can a partial view be accurate?',
+      keywords: ['observer', 'witness', 'MRH', 'subjective', 'objective', 'Copernicus', 'measurement'],
       prerequisites: ['/measurement-without-observers'],
       related: ['/wave-function', '/born-rule'],
     },

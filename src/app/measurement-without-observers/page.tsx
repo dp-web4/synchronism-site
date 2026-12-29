@@ -15,8 +15,10 @@ export default function MeasurementWithoutObservers() {
       <h1>Measurement Without Observers</h1>
       <ValidationBadge status="speculative" label="Speculative — a reading of decoherence with no rate parameter, downstream of an audited-negative relation (γ = 2/√N_corr); no differing prediction; 6 experiment classes (not protocols)" />
       <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginTop: '0.5rem' }}>
-        <strong>In plain words:</strong> this page is a way of <em>describing</em> decoherence, not a new test. Standard
-        quantum mechanics already says no conscious observer is needed: contact with a large environment is enough.{' '}
+        Here &ldquo;without observers&rdquo; means without a conscious spectator.
+        In Synchronism the universe is the one observer. A detector is a local witness.
+        Standard accounts of decoherence already allow interactions with an environment
+        to suppress interference.{' '}
         <strong>Status in one line:</strong> an interpretation with no rate equation. There is no decoherence
         rate, no Lindblad form, and no apparatus calibrated to N<sub>corr</sub>; the one quantitative item on the site&apos;s quantum
         side is a Planck-scale diffusion heating bound that kills the one rate considered. The title promises a measurement
@@ -53,9 +55,8 @@ export default function MeasurementWithoutObservers() {
           color: 'var(--color-text-secondary)',
           fontStyle: 'italic',
         }}>
-          No observer needed. No consciousness required. The MRH boundary doesn&apos;t care
-          who is watching. (That much is already the position of the decoherence program, Zeh, Joos and Zurek, since the 1970s;
-          what this framework adds is the MRH vocabulary, not the claim.)
+          A detector can register an interaction in an empty room.
+          The detector participates even when nobody reads the record.
         </blockquote>
 
         <h2>The Mechanism</h2>
@@ -93,13 +94,13 @@ export default function MeasurementWithoutObservers() {
         <h2>The Decoherence View, in MRH Vocabulary</h2>
         <div className="card card-highlight" style={{ margin: '1rem 0' }}>
           <p style={{ fontSize: '1.05rem', color: 'var(--color-text-primary)' }}>
-            <strong>The observer was never special.</strong>
+            <strong>A local witness has a part in the interaction.</strong>
           </p>
           <p style={{ color: 'var(--color-text-secondary)', marginBottom: '0.5rem' }}>
-            The project frames this with Copernicus: placing the observer at the centre of quantum mechanics as a geocentric
-            error. The physics behind the framing is the decoherence program&apos;s (Zeh 1970; Joos &amp; Zeh 1985; Zurek 2003), not a
-            new result: patterns exist and decohere on their own terms. &ldquo;Observation&rdquo; is
-            just one of many interactions that can push a system past the MRH.
+            The Copernican analogy questions the privileged status of a human witness.
+            The physics comes from the decoherence program (Zeh 1970, Joos &amp; Zeh 1985,
+            Zurek 2003). Synchronism proposes describing the interactions in terms of a
+            witness&rsquo;s MRH.
           </p>
         </div>
         <p>
@@ -123,7 +124,7 @@ export default function MeasurementWithoutObservers() {
             <h3 style={{ color: 'var(--color-accent-violet)' }}>Synchronism</h3>
             <ul style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
               <li>MRH crossing <em>is</em> collapse &mdash; restated in MRH vocabulary, not derived (the &#x03B3; relation it would rest on is audited-negative)</li>
-              <li>Observer is irrelevant; any macroscopic coupling suffices</li>
+              <li>An apparatus can participate as a witness without a conscious reader</li>
               <li>Definite outcomes are <em>asserted</em> to follow from irreversible MRH crossing &mdash; irreversibility alone is decoherence, which (left) does not give definite outcomes</li>
               <li>Measurement problem reframed, not solved</li>
             </ul>

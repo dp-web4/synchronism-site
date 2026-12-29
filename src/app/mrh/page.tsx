@@ -120,8 +120,9 @@ export default function MRH() {
           <p style={{ color: 'var(--color-text-secondary)', marginBottom: '0.5rem' }}>
             When a quantum system interacts with a macroscopic apparatus, the correlations
             between the system and its environment rapidly exceed the MRH. What we call
-            &ldquo;measurement&rdquo; is this boundary crossing. No observer needed. No consciousness
-            required. Just decoherence at the relevancy horizon.
+            &ldquo;measurement&rdquo; is this boundary crossing in the proposed picture.
+            The apparatus is a local <Link href="/observer-problem" style={{ color: 'var(--color-accent-blue)' }}>witness</Link>.
+            Nobody needs to be watching it.
           </p>
           <ValidationBadge status="speculative" label="Speculative — 6 experiment classes, none run; no rate parameter" />
         </div>

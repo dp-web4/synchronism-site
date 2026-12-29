@@ -62,7 +62,12 @@ export default function WhySynchronism() {
             <p style={{ marginTop: '1rem' }}>
               Put a small paddle wheel in the stream and count its turns. Now look at the wake.
               The water pushes the blades and the blades push back.
-              Synchronism proposes that every observer is part of the process it observes.
+              The wheel takes part in the flow. Its turns tell you something about the
+              current, but they leave out the shape of each ripple. Synchronism calls
+              a participant with a partial view a <em>witness</em>.{' '}
+              <Link href="/observer-problem" style={{ color: 'var(--color-accent-blue)' }}>
+                If we are witnesses, who is the observer?
+              </Link>
             </p>
           </details>
         </details>

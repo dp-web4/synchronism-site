@@ -103,10 +103,10 @@ When γ was fitted material by material in chemistry, most values landed near 1.
 // about one equation). It stays on the page as a side trip after the sections.
 const sideTrip = {
     title: 'Scale Down: Quantum Measurement',
-    content: `Underneath, Synchronism pictures the universe as one grid of cells that all update together, tick by tick, on one clock. A particle, or an observer, is a pattern that keeps repeating on that grid.
+    content: `Underneath, Synchronism pictures the universe as one grid of cells that all update together, tick by tick, on one clock. The universe as a whole is the one observer. A detector is a witness, a pattern on that grid interacting with other patterns.
 What if "wave function collapse" isn't a special event? What if it's just a system
     crossing the MRH — the Markov Relevancy Horizon — where correlations decay below the noise floor?
-    No observer needed. No consciousness required. Just a boundary crossing.
+    The interaction can happen without a person watching.
     (A whisper in a loud room is still there, but nobody can pick it out.)
 Status, in one line: an interpretation; it predicts the same as standard quantum mechanics.`,
     more: `Why "the same as standard quantum mechanics": read as "looking doesn't disturb anything", the idea is contradicted by experiment (the quantum Zeno effect: watching a system very frequently can freeze it in place, Itano et al. 1990). Read as "measuring resets the system", it gives exactly standard quantum mechanics. Read as a literal one-mode-at-a-time scan, it cannot produce the interference fringes single photons show. So the version that survives is standard quantum mechanics described differently.

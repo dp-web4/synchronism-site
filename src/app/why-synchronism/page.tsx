@@ -12,43 +12,69 @@ export default function WhySynchronism() {
   return (
     <>
       <Breadcrumbs currentPath="/why-synchronism" />
-      <PathNav currentPath="/why-synchronism" />
 
-      <h1>Start Here: Why Synchronism?</h1>
       <section className="section content-width">
-        <h2>What stays when the water changes?</h2>
+        <h1>Watch a whirlpool</h1>
         <p>
-          Drop a leaf into a whirlpool. It circles and drifts away. The water moves on, too.
-          Why can you still point to the same whirlpool?
+          Imagine standing beside a stream. There&rsquo;s a little whirlpool near the bank.
         </p>
         <p>
-          Where will the next leaf go? The moving water keeps the swirl going, and the swirl steers the leaf.
-          Synchronism asks when a pattern becomes a thing that shapes its own parts.
+          You watch it for a minute. Water flows in, circles around and flows on downstream.
         </p>
         <p>
-          Measure the current with a paddle wheel. See its wake? Water pushes the blades.
-          The blades push back. Synchronism proposes that every observer participates in what it observes.
+          At the end of that minute, you can still point to the same whirlpool.
         </p>
-        <div style={{ background: 'rgba(16,185,129,0.07)', border: '1px solid rgba(16,185,129,0.25)', borderRadius: '0.5rem', padding: '1rem 1.25rem', marginBottom: '1.5rem' }}>
-          <h2>Is ice packed tighter?</h2>
-          <p>
-            Ice floats. Its molecules form an orderly crystal, yet liquid water is denser.
-            Our density equation gave the liquid the higher score for order.
+        <p style={{ fontSize: '1.18rem', marginBlock: '1.5rem' }}>
+          <strong>What stayed?</strong>
+        </p>
+        <p>
+          Imagine the water going perfectly still. The water would still be there.
+          The whirlpool would be gone.
+        </p>
+        <p>
+          The whirlpool is something the water <em>does</em>. For it to stay, the water has to keep moving.
+        </p>
+        <p>
+          Synchronism starts with a question. How many other things last because something keeps happening?
+        </p>
+
+        <details style={{ marginBlock: '1.5rem' }}>
+          <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)' }}>
+            Can a whirlpool do anything?
+          </summary>
+          <p style={{ marginTop: '1rem' }}>
+            Picture a leaf drifting downstream. As it reaches the swirl, it turns.
+            The water makes the whirlpool, and the whirlpool shapes the path of the water
+            and the leaf coming into it.
           </p>
           <p>
-            It also failed galaxy tests. So far the project has{' '}
-            <strong>0 confirmed predictions, 6 refutations</strong> (<Link href="/count-rules#count-rule" style={{ color: 'var(--color-accent-blue)' }}>how we count</Link>).
+            We already understand that turn from ordinary fluid mechanics.
+            The question is where else a pattern can shape what its parts do next.{' '}
+            <Link href="/for-researchers/front-page-question#front-page-question" style={{ color: 'var(--color-accent-blue)' }}>
+              How could we test that?
+            </Link>
           </p>
-          <p style={{ marginBottom: 0 }}>
-            Density alone misses how a crystal guides the next molecule. We still lack a{' '}
-            <Link href="/for-researchers/front-page-question#front-page-question" style={{ color: 'var(--color-accent-blue)' }}>distinctive test of that feedback</Link>.
-          </p>
-        </div>
-        <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', flexWrap: 'wrap' }}>
-          <Link href="/first-encounter" className="btn-primary">Follow a water molecule into ice &rarr;</Link>
-          <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Check the failed tests</Link>
-        </div>
+          <details>
+            <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)' }}>
+              Can we measure the current without changing it?
+            </summary>
+            <p style={{ marginTop: '1rem' }}>
+              Put a small paddle wheel in the stream and count its turns. Now look at the wake.
+              The water pushes the blades and the blades push back.
+              Synchronism proposes that every observer is part of the process it observes.
+            </p>
+          </details>
+        </details>
+
+        <Link href="/first-encounter" className="btn-primary">What happens when water freezes? &rarr;</Link>
       </section>
+
+      <PathNav currentPath="/why-synchronism" />
+      <p className="content-width" style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
+        <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Check the failed tests</Link>
+        {' · '}0 confirmed predictions, 6 refutations{' '}
+        (<Link href="/count-rules#count-rule" style={{ color: 'var(--color-accent-blue)' }}>how we count</Link>)
+      </p>
 
       <details className="content-width" style={{ margin: '0 auto 1.5rem auto', border: '1px solid var(--color-border)', borderRadius: '0.5rem', padding: '0.75rem 1rem' }}>
         <summary style={{ cursor: 'pointer', fontWeight: 600 }}>
@@ -68,6 +94,9 @@ export default function WhySynchronism() {
           <strong>What was the original hope?</strong> One density rule might predict behavior
           from atoms to galaxies with fewer adjustable numbers. It might even tell us where
           quantum behavior gives way to classical behavior. Neither hope held up.
+          The rule scored liquid water above ice because the liquid is denser.
+          It also failed galaxy tests. A density score leaves out how a crystal guides
+          the next molecule. We still lack a distinctive test of that feedback.
         </p>
         <p>
           <strong>What about the galaxies where the fit looks good?</strong> There the rule

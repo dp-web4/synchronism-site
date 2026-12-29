@@ -14,37 +14,38 @@ const prose = (t: string) => t.replace(/\n[ \t]+/g, ' ');
 const steps = [
   {
     // 2026-12-20: ice opens the walk (casual readers, several days running: the front page's question vanished behind the formula).
-    title: 'Start with Ice',
-    content: `Follow one water molecule as a pond begins to freeze. It joins a tiny patch of neighbours lined up in a repeating pattern. A small patch can break up again. Once it grows large enough, it tends to keep growing.
+    title: 'Watch ice grow',
+    content: `A whirlpool keeps its shape as water flows through it. What keeps the shape of a growing ice crystal?
 
-Now follow the next molecule. Where can it fit? The crystal the first molecules built helps determine where the next one settles.
+Picture a pond just beginning to freeze. A few water molecules line up in a repeating pattern. A tiny patch can break apart again. Once it grows large enough, it tends to keep growing.
 
-Every step is real, and physics already explains each one. So for ice, the idea is a way of describing what happens. It predicts nothing new.
+Now follow one more molecule as it joins the crystal. Where can it fit?
 
-Imagine we knew only how tightly the molecules were packed. Would we pick the right one as the crystal?`,
-    highlight: 'Parts make a whole; the whole guides its parts',
+The molecules already there have left places for it. Each new arrival extends the pattern and helps shape where the next one can settle.`,
+    highlight: 'Water freezing',
   },
   {
-    title: 'Add density',
+    title: 'What if it melts?',
     content: `Imagine an ice cube in a little dish. Let it melt without losing a drop. You have the same mass of water. Does it take up more space or less?
 
-Mass divided by the space it takes up is density (ρ). Our equation takes just that one number and gives the denser sample a higher score for acting together.
+Fit the same mass into less space and its density (ρ) goes up.
+
+We wanted to measure how closely the parts of something act together. We call that coherence. Could we tell just by measuring how tightly they’re packed?
+
+We tried giving the higher score to whichever sample was denser.
 
 Which gets the higher score, the ice or the liquid? Here’s a clue. Drop another ice cube into the water.`,
-    highlight: '\u03C1 (density)',
+    highlight: 'Ice melting',
   },
   {
-    title: 'The Coherence Function',
-    content: `The liquid wins. The clue is that ice floats. The same mass of water takes up less space once the ice melts.
+    title: 'Why ice floats',
+    content: `The rule picks the liquid. The clue is that ice floats. The same mass of water takes up less space once the ice melts.
 
 Why? In ordinary ice, water molecules form a repeating structure with gaps. As the structure breaks up, molecules can move into some of that space. The very arrangement that makes ice a crystal also makes it less dense.
 
 Our equation turns density into a score between 0 and 1. It gets ice backwards. It can tell how crowded the molecules are, but it has no way to see how the crystal guides the next molecule.
 
-To see marching, watch whether far-apart parts move together. Then push one and see if the others follow.
-
-There is a second test: swap the members one at a time. When nobody from the start is left, is the group still doing it? In 1961, a false habit planted in small groups outlived everyone who saw it start, then faded.`,
-    link: { href: '/ai-group-experiment', text: 'We tried it with AI agents. Some answers stayed, some faded.' },
+Ordinary physics already explains why ice floats. What we learned here is where our own rule went wrong.`,
     equation: `C(ρ) = tanh(γ · ln(ρ/ρ_crit + 1))
 
 ρ_crit is the reference density where the switch is partway on. γ (gamma) is a dial for how gradual the switch is; there is an optional note on it at the bottom of this page.
@@ -136,37 +137,10 @@ export default function FirstEncounter() {
   return (
     <>
       <Breadcrumbs currentPath="/first-encounter" />
-      <PathNav
-        currentPath="/first-encounter"
-        nextLabel={step < steps.length - 1 ? 'Skip to the galaxy test' : undefined}
-      />
 
       <h1>First Encounter</h1>
-      <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '0.5rem' }}>
-        Beginner Path &nbsp;(&larr;{' '}
-        <Link href="/why-synchronism" style={{ color: 'var(--color-accent-blue)' }}>Prev: Why Synchronism?</Link>)
-      </p>
-      <p style={{ color: 'var(--color-text-secondary)', marginBottom: '0.5rem' }}>
-        A guided walk through the core ideas. No prerequisites for the plain sections; the formulas in them are optional. Stuck on a word?{' '}
-        <Link href="/glossary#start-with-ten" style={{ color: 'var(--color-accent-blue)' }}>Ten words to learn first</Link>.
-      </p>
-
-      {/* Coherence definition — always visible */}
-      <div className="card" style={{
-        background: 'rgba(56, 189, 248, 0.05)',
-        border: '1px solid rgba(56, 189, 248, 0.2)',
-        marginBottom: '1.25rem',
-        padding: '1rem 1.25rem',
-      }}>
-        <p style={{ margin: 0, color: 'var(--color-text-secondary)', lineHeight: 1.7 }}>
-          <strong style={{ color: 'var(--color-accent-blue)' }}>Coherence</strong> is how collectively a group of things behaves.
-          A marching band moving in lockstep: high coherence. A crowd wandering in a plaza: low coherence.
-          Could you tell which group was marching just by counting people in a square?
-        </p>
-      </div>
-
-      <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '2rem' }}>
-        5 short sections, about 6 minutes in all.
+      <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '1.5rem' }}>
+        5 short sections, about 6 minutes in all. The math is optional.
       </p>
 
       {/* All parts are in the server HTML (crawlers and no-JS readers get all of them); the stepper only
@@ -236,8 +210,25 @@ export default function FirstEncounter() {
         <p style={{ color: 'var(--color-text-secondary)', lineHeight: 1.8, whiteSpace: 'pre-line' }}>
           {prose(part.content)}
         </p>
-        {'link' in part && part.link && (
-          <p><Link href={part.link.href} style={{ color: 'var(--color-accent-blue)' }}>{part.link.text} &rarr;</Link></p>
+        {i === 2 && (
+          <details style={{ marginTop: '0.75rem' }}>
+            <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)' }}>
+              How else could we tell whether parts act together?
+            </summary>
+            <p style={{ marginTop: '1rem' }}>
+              Picture a marching band and a crowd packed into the same space.
+              How would you tell which was marching? Watch whether people far apart move
+              together. Then see what happens when one changes pace.
+            </p>
+            <p>
+              Try a second test. Swap the members one at a time. When nobody from the start
+              is left, is the group still doing it? In 1961, a false habit planted in small
+              groups outlived everyone who saw it start, then faded.
+            </p>
+            <Link href="/ai-group-experiment" style={{ color: 'var(--color-accent-blue)' }}>
+              We tried it with AI agents. Some answers stayed, some faded. &rarr;
+            </Link>
+          </details>
         )}
         {'equation' in part && part.equation && (
           <details style={{ marginTop: '0.75rem' }}>
@@ -323,6 +314,15 @@ export default function FirstEncounter() {
         </Link>
       </div>
       )}
+
+      <PathNav
+        currentPath="/first-encounter"
+        nextLabel={step < steps.length - 1 ? 'Skip to the galaxy test' : undefined}
+      />
+      <p style={{ fontSize: '0.9rem' }}>
+        Stuck on a word?{' '}
+        <Link href="/glossary#start-with-ten" style={{ color: 'var(--color-accent-blue)' }}>Ten words to learn first</Link>.
+      </p>
 
       <details id="gamma-dial" className="card" style={{ marginBottom: '1rem', scrollMarginTop: '5rem' }}>
         <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)' }}>

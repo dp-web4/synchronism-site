@@ -369,16 +369,8 @@ export default function GalaxyPlotter() {
         </div>
         <p style={{ margin: '0 0 1rem', fontSize: '0.88rem', color: 'var(--color-text-secondary)' }}>
           <strong>Try one thing:</strong> switch between NGC&nbsp;2403 and UGC&nbsp;128. They have the same top speed, but UGC&nbsp;128 is much fainter.
-          Green rises to its dots, about 11% too high at the edge. Violet stops at about 60% of the measured speed.
+          On UGC&nbsp;128, green rises to the dots and violet stops at about 60% of the measured speed. A bright galaxy like NGC&nbsp;7331 hides the problem.
         </p>
-
-        <div style={{ margin: '0 0 1rem', padding: '0.6rem 0.9rem', background: 'rgba(156,163,175,0.08)', border: '1px solid var(--color-border)', borderRadius: '0.375rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
-          <label htmlFor="upsd" style={{ display: 'block', marginBottom: '0.3rem' }}>
-            <strong>How heavy are the stars? &Upsilon;<sub>disk</sub> = {upsD.toFixed(2)}</strong>
-          </label>
-          <input id="upsd" type="range" min="0.2" max="1.0" step="0.05" value={upsD} onChange={e => setUpsD(parseFloat(e.target.value))} style={{ width: '100%' }} />
-          Heavier stars raise the gray line, but even at the top setting it stays below the outer dots in all five galaxies.
-        </div>
 
         <div className="card" style={{ marginBottom: '1.5rem' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '0.5rem', flexWrap: 'wrap', gap: '0.5rem' }}>
@@ -493,6 +485,13 @@ export default function GalaxyPlotter() {
               ? <>In plain words: at the outer dots violet reaches about {Math.round(outer.violet * 100)}% of the measured speed. Its boost has a ceiling, and it falls short.</>
               : <>In plain words: on this galaxy the ceiling is not the problem. At the outer dots violet is at {Math.round(outer.violet * 100)}% of the measured speed and green at {Math.round(outer.mond * 100)}%. The fainter galaxies are where violet falls short.</>}
           </p>
+        <div style={{ margin: '0.7rem 0', padding: '0.6rem 0.9rem', background: 'rgba(156,163,175,0.08)', border: '1px solid var(--color-border)', borderRadius: '0.375rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
+          <label htmlFor="upsd" style={{ display: 'block', marginBottom: '0.3rem' }}>
+            <strong>How heavy are the stars? &Upsilon;<sub>disk</sub> = {upsD.toFixed(2)}</strong>
+          </label>
+          <input id="upsd" type="range" min="0.2" max="1.0" step="0.05" value={upsD} onChange={e => setUpsD(parseFloat(e.target.value))} style={{ width: '100%' }} />
+          Heavier stars raise the gray line, but even at the top setting it stays below the outer dots in all five galaxies.
+        </div>
           <details style={{ fontSize: '0.78rem', color: 'var(--color-text-muted)', margin: '0.3rem 0 0' }}>
           <summary style={{ cursor: 'pointer' }}>The numbers for this galaxy</summary>
           <p style={{ margin: '0.3rem 0 0' }}>
@@ -527,7 +526,7 @@ export default function GalaxyPlotter() {
           (the Cassini spacecraft&apos;s tracking; sharper MOND formulas pass it), and MOND has other open problems. Most physicists prefer dark matter; MOND is a minority position that fits galaxy rotation well and struggles elsewhere. The point here is only that the violet curve does not match.
         </p>
           <p style={{ margin: '0.4rem 0 0' }}>
-          <strong>About the lines.</strong> The gray line is built from each galaxy&apos;s measured gas and stars (SPARC&apos;s own mass model), at a stellar mass-to-light ratio you can move with the slider above the chart. Two extra lines (an old hand-drawn stand-in and a second violet variant) stay hidden unless you tick them below the chart.
+          <strong>About the lines.</strong> The gray line is built from each galaxy&apos;s measured gas and stars (SPARC&apos;s own mass model), at a stellar mass-to-light ratio you can move with the slider under the chart. Two extra lines (an old hand-drawn stand-in and a second violet variant) stay hidden unless you tick them below the chart.
         </p>
           </details>
           <div style={{ margin: '0.6rem 0 0.9rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
@@ -554,9 +553,9 @@ export default function GalaxyPlotter() {
             </label>
             </details>
           </div>
-          <div style={{ background: 'rgba(245,158,11,0.08)', borderRadius: '4px', padding: '0.4rem 0.6rem', marginBottom: '0.75rem', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
-            <strong style={{ color: '#f59e0b' }}>V<sub>flat</sub> = {galaxy.vflat} km/s (observed input)</strong>
-            {' '}&mdash; measured. The violet lines use it to set themselves up, so they cannot predict it; even so, they miss. The green MOND line does not use it.
+          <details style={{ marginBottom: '0.75rem', fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+            <summary style={{ cursor: 'pointer' }}>For physicists: V<sub>flat</sub> = {galaxy.vflat} km/s is an input</summary>
+            It is measured. The violet lines use it to set themselves up, so they cannot predict it; even so, they miss. The green MOND line does not use it.
             <details style={{ marginTop: '0.3rem' }}><summary style={{ cursor: 'pointer' }}>Detail for physicists (how V<sub>flat</sub> enters each curve, units, the 47 vs 62.8)</summary>
             It enters both violet curves through &#x03C1;<sub>crit</sub> (0.028&middot;V<sub>flat</sub><sup>0.5</sup> by default, here {(0.028 * Math.sqrt(galaxy.vflat)).toFixed(2)} M<sub>&#x2609;</sub>/pc&sup3;; or the units-hybrid 0.029&middot;V<sub>flat</sub>&sup2;,
             here {(0.029 * galaxy.vflat * galaxy.vflat).toFixed(0)} M<sub>&#x2609;</sub>/pc&sup3;), through the toy disc density that fed C<sub>&#x03C1;</sub> until 2026-11-17 (M<sub>b</sub> = 47&middot;V<sub>flat</sub>&#x2074;; now SPARC surface densities, which do not use V<sub>flat</sub>),
@@ -571,7 +570,7 @@ export default function GalaxyPlotter() {
             its flat level to 0.93&middot;V<sub>flat</sub> by construction: 47 corresponds to a&#x2080; &asymp; 1.6&times;10<sup>&minus;10</sup> while the
             curve uses 1.2&times;10<sup>&minus;10</sup>, 1/(G&middot;a&#x2080;) &asymp; 63, and (47/63)<sup>1/4</sup> &asymp; 0.93. That circularity is gone.) See{' '}
             <a href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</a>.</details>
-          </div>
+          </details>
 
           {/* 2026-10-06: visitor found five overlaid curves with no step-by-step reading guide */}
           <div style={{ margin: '0 0 0.75rem', padding: '0.6rem 0.9rem', background: 'rgba(56,189,248,0.06)', border: '1px solid var(--color-border)', borderRadius: '0.375rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>

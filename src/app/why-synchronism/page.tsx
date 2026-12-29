@@ -77,7 +77,7 @@ export default function WhySynchronism() {
 
       <PathNav currentPath="/why-synchronism" />
       <p className="content-width" style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-        <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Check the failed tests</Link>
+        <Link href="/honest-assessment#refutation-ledger" style={{ color: 'var(--color-accent-blue)' }}>Check the failed tests</Link>
         {' · '}0 confirmed predictions, 6 refutations{' '}
         (<Link href="/count-rules#count-rule" style={{ color: 'var(--color-accent-blue)' }}>how we count</Link>)
       </p>
@@ -88,10 +88,12 @@ export default function WhySynchronism() {
         </summary>
 
       <section className="section content-width">
+        <h2>The Proposed Picture</h2>
         <p>
-          Imagine a grid that updates one tick at a time. Synchronism calls the quantity
+          Imagine a grid that updates everywhere at once, one tick at a time. Synchronism calls the quantity
           passed between neighboring cells <em>Intent</em>. The name implies no wishes.
-          A witness is another recurring pattern on that grid. At a larger scale, a
+          A witness is another recurring pattern on that grid. This is a modeling assumption.
+          At a larger scale, a
           &ldquo;preference&rdquo; simply means that local conditions make some behaviors more likely.
           How one scale gives rise to the next is an open question.{' '}
           <Link href="/fundamentals" style={{ color: 'var(--color-accent-blue)' }}>Explore the assumptions and failed mechanisms &rarr;</Link>
@@ -120,7 +122,10 @@ export default function WhySynchronism() {
 
       <section className="section content-width">
         <h2>The Problem</h2>
-        <p>Having separate rules for each scale isn&apos;t necessarily wrong. But it raises a question:</p>
+        <p>
+          Physics uses one set of rules for the very small and another for the very large, and chemistry has rules of its own.
+          Having separate rules isn&apos;t necessarily wrong. But it raises a question:
+        </p>
         <blockquote style={{
           borderLeft: '3px solid var(--color-accent-violet)',
           paddingLeft: '1rem',

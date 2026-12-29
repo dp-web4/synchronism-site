@@ -1,0 +1,10 @@
+runs 6 length D/U 170
+mean period D/U 5.711 (quiet 5.720)
+lag 6 phase variance rad^2 0.0376 +- 0.0050
+lag 12 phase variance rad^2 0.0746 +- 0.0174
+lag 20 phase variance rad^2 0.1432 +- 0.0477
+lag 30 phase variance rad^2 0.2624 +- 0.0989
+lag 45 phase variance rad^2 0.4345 +- 0.1868
+lag 60 phase variance rad^2 0.5634 +- 0.2607
+growth rad^2 per D/U 0.01057 -> time to 1 rad rms: 95 D/U = 17 cycles
+growth 95% (runs resampled) [0.00228 0.02124]

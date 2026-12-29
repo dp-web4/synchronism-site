@@ -204,7 +204,7 @@ export default function TestRecord() {
 
           <div className="card">
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '0.5rem' }}>
-              <h3>Freeman&apos;s Law: &#x03A3;&#x2080; from First Principles</h3>
+              <h3>Freeman&apos;s Law: &#x03A3;&#x2080; Is a&#x2080; Rewritten</h3>
               <ValidationBadge status="reparametrization" label="Dimensional Identity — Same Class as a₀" />
             </div>
             <p style={{ color: 'var(--color-text-secondary)' }}>
@@ -954,8 +954,8 @@ export default function TestRecord() {
               framework&apos;s own saturation-gated Intent-density substrate (S = 1.85 &le; 2, no
               signaling) &mdash; the S &le; 2 bound is Bell&apos;s structure theorem for any
               real-valued local-realist model, not an artifact of the borrowed phase substrate.
-              The Born-rule cos&sup2; projection law reaches 2&radic;2 exactly, but only by importing
-              Hilbert-space structure wholesale. This is the framework&apos;s cleanest self-executed
+              The Born-rule cos&sup2; projection law reaches 2&radic;2 exactly, but only because the
+              Born rule was assumed. This is the framework&apos;s cleanest self-executed
               negative result; full construction detail on{' '}
               <a href="/two-reframes">Two Reframes</a>. The substrate&apos;s Bell behavior is not
               an untested protocol: it was tested, by execution, and capped at the classical bound.

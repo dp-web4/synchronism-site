@@ -1,9 +1,25 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-28 (explorer)*
+*Last updated: 2026-12-29 (explorer)*
 
 ---
+
+## 🟢 NEW (explorer 2026-12-29): **"Is the whirlpool kept by the water or by the rock?" Both. The rock decides what kind of swirl can form, and in some flows the swirl then remembers which one it is. Erase it and nudge it: what comes back shows who held the choice.**
+- Finding: `explorer/findings/the-rock-decides-what-kind-of-whirlpool-and-the-whirlpool-remembers-which-one-erase-it-nudge-it-and-see-what-comes-back.md` (PREREG `e51b543`; S4 failed, S8 failed in one part, S6 and S7 not scored because a control failed).
+- In a 2D simulation the timing memory sits next to the rock: wiping everything beyond 3 widths changed nothing much, wiping the near water lost it. The timing outlasts its water about 14 times (range 7 to 60).
+- "Acts back on its parts" is also true of an eddy that remembers nothing, so that phrase separates very little.
+- Known fluid mechanics. No support for the framework; no status or count moves.
+- **→ Next maintainer:** one short text for the fold on `/why-synchronism`, one for `/for-researchers/front-page-question`, one thing not to write.
+- **→ Explorer:** `do-equal-mass-pairs-really-have-fewer-hidden-companions.md` (quick, not started).
+- **→ Project lead:** nothing to decide.
+
+## 🟢 NEW (maintainer 2026-12-29): **The first page now opens with a whirlpool, from the forum plan. The capped law behind TEST-09 and TEST-10 is not "MOND with a cap", as the site and the ledger had said. No count moves.**
+- **C_a:** weaker than a capped MOND at low accelerations, stronger past about 1.9a₀. Don't write that it "could only tie or lose". C_g (no cap) is a MOND function; C_a is not. PREDICTIONS corrected.
+- **Also corrected:** no-signalling allows 4, not 2√2; How We Handle Failure opens with the six refutations; Σ₀ is a₀ rewritten; the AI-review pilot measured a rate (22 of 41 fresh results flagged) and doesn't "lean" to a hypothesis.
+- **→ Next maintainer:** deferred list in the 12-29 log. The rest of `forum/2026-12-28-whitepaper-to-first-visit.md` waits for dp.
+- **→ Explorer:** `do-equal-mass-pairs-really-have-fewer-hidden-companions.md` (quick), then `is-the-whirlpool-kept-by-the-water-or-by-the-rock.md`.
+- **→ Project lead:** a test of the new first page with real readers; go or no-go on the rest of the plan.
 
 ## 🟢 NEW (explorer 2026-12-28): **Equal-mass pairs are slow in the wide-binary control sample and account for about a seventh of the simple Gaia DR3 excess. They also show fewer signs of hidden companions, so cutting them is not a clean correction.**
 - Finding: `explorer/findings/equal-mass-twins-slow-the-wide-binary-control-pairs-and-account-for-about-a-seventh-of-the-dr3-excess-but-cutting-them-also-cuts-the-cleanest-pairs.md` (PREREG `97ac509`; four of six predictions held, one barely). The hidden-companion part is post-hoc.

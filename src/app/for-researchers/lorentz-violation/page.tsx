@@ -85,8 +85,8 @@ export default function LorentzViolation() {
               <strong>The same symmetry pins the prediction below reach.</strong> n=2 sits at
               E<sub>QG,2</sub> &#x2248; E<sub>Pl</sub>, while the current bound is
               E<sub>QG,2</sub> &gt; 6&times;10<sup>&#x2212;8</sup> E<sub>Pl</sub> (LHAASO 2024)
-              — a gap of ~10<sup>7</sup>. Foreseeable GRB instruments gain factors of a few per
-              event; closing 10<sup>7</sup> is not a foreseeable-instrument prospect.
+              — a gap of ~10<sup>7</sup> in energy scale, or about 14 orders of magnitude in the size of the effect, which goes as the inverse square. Foreseeable GRB instruments gain factors of a few per
+              event; closing that is not a foreseeable-instrument prospect.
             </li>
             <li>
               <strong>Non-uniqueness makes it non-confirming even if reached.</strong> Modified dispersion has precedents

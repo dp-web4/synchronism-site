@@ -311,7 +311,8 @@ export default function ParameterDerivations() {
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem' }}>Sessions #87-88</p>
             <p style={{ color: 'var(--color-text-secondary)' }}>
               The MOND acceleration scale is <em>posited</em> as a&#x2080; = cH&#x2080;/(2&#x03C0;) by dimensional analysis: cH&#x2080; is
-              the only acceleration cosmology supplies. It does not follow from the coherence function, which contains no
+              one of two accelerations cosmology supplies. The other, c&sup2;&radic;&Lambda;, is about 1.4 times larger and does not change with redshift, so choosing cH&#x2080; is
+              what makes a&#x2080; evolve. The relation does not follow from the coherence function, which contains no
               a&#x2080;.
               <strong> Base rate:</strong> a 43-member grammar of simple prefactors on cH&#x2080; matches 89% of targets in
               [0.1, 0.3]&times;cH&#x2080; to &plusmn;10%, and the archive itself used five such routes (cH&#x2080;/2&#x03C0;, /6, /2,

@@ -1,0 +1,2 @@
+water 35 offset 0 share at 0,2,5,10,20,50: [1.    0.919 0.841 0.779 0.761 0.712] mean stay(D/U, first 50) 39.3
+  points in closed bubble 594 of 819 still in box at 50: 0.9494949494949495 outside bubble: 0.08444444444444445

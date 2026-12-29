@@ -27,7 +27,7 @@ export default function BellCheck() {
             <ValidationBadge status="failed" />
           </div>
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0.35rem 0 0' }}>
-            Failed: S &le; 2 in every construction built (executed 2026-06-21 / 2026-07-06). The local arm stays at 2 because it is local (factorisable): that is Bell&apos;s theorem. No-signaling alone would allow up to 2&radic;2 (quantum) or 4 (a PR box). The two nonlocal arms stay at 2 for a construction reason: their grid mixing turned out to be equivalent to relabelling the measurement angles. It is counted among
+            Failed: S &le; 2 in every construction built (executed 2026-06-21 / 2026-07-06). The local arm stays at 2 because it is local (factorisable): that is Bell&apos;s theorem. No-signalling alone allows up to 4 (a PR box); quantum mechanics stops at 2&radic;2. The two nonlocal arms stay at 2 for a construction reason: their grid mixing turned out to be equivalent to relabelling the measurement angles. It is counted among
             the 6 as a theorem-level check, not as an executed refutation of the substrate class.
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
@@ -51,7 +51,8 @@ export default function BellCheck() {
             187904, 2003) reproduce singlet correlations from local variables plus one hidden bit per trial, with no
             observable signaling. Nothing here is a theorem about nonlocal substrates. The triptych A (real-local) = 2 &lt; B (Born-rule cos&sup2;
             projection) = 2&radic;2 &lt; C (PR-box) = 4 localizes the Tsirelson value as the fixed
-            point of the projection law — reachable only by importing Hilbert-space structure wholesale.
+            point of the projection law. The constructions here reach it only by assuming the Born rule. There are other routes: information causality, a principle about communication, rules
+            out any value above 2&radic;2 without assuming Hilbert space (Pawłowski et al. 2009, Nature 461, 1101). Nobody has derived such a principle from this substrate.
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem' }}>
             <strong>Honest classification: the number is a

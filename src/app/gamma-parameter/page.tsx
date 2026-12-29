@@ -96,9 +96,9 @@ export default function GammaParameter() {
         </p>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', marginBottom: '1.5rem' }}>
           <div className="card" style={{ borderLeft: '3px solid #38bdf8' }}>
-            <h3 style={{ color: '#38bdf8' }}>&#x03B3; &gt; 1.5 &mdash; Low N<sub>corr</sub> (earliest rise; barely sharper: the width approaches 1.17 dex only as &#x03B3; grows without bound)</h3>
+            <h3 style={{ color: '#38bdf8' }}>&#x03B3; &gt; 1.4 &mdash; Low N<sub>corr</sub> (earliest rise; barely sharper: the width approaches 1.17 dex only as &#x03B3; grows without bound)</h3>
             <p style={{ color: 'var(--color-text-secondary)' }}>
-              Few correlated particles (N<sub>corr</sub> &lt; 1.78, since &#x03B3; = 2/&radic;N<sub>corr</sub> &gt; 1.5). A count of how many particles
+              Few correlated particles (N<sub>corr</sub> &lt; 2.04, since &#x03B3; = 2/&radic;N<sub>corr</sub> &gt; 1.4). A count of how many particles
               move together, not a sign of quantum behaviour: stars in a galaxy were assigned this value too.
             </p>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
@@ -117,9 +117,9 @@ export default function GammaParameter() {
             </p>
           </div>
           <div className="card" style={{ borderLeft: '3px solid #22c55e' }}>
-            <h3 style={{ color: '#22c55e' }}>&#x03B3; &lt; 0.5 &mdash; High N<sub>corr</sub> (&#x03B3;-flat)</h3>
+            <h3 style={{ color: '#22c55e' }}>&#x03B3; &lt; 0.6 &mdash; High N<sub>corr</sub> (&#x03B3;-flat)</h3>
             <p style={{ color: 'var(--color-text-secondary)' }}>
-              Many correlated particles (N<sub>corr</sub> &gt; 16). A superconductor or a Bose&ndash;Einstein
+              Many correlated particles (N<sub>corr</sub> &gt; 11.1). A superconductor or a Bose&ndash;Einstein
               condensate lands here too, so low &#x03B3; does not mean classical (<Link href="/gamma-regimes" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Regimes</Link>).
             </p>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>

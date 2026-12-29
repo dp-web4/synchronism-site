@@ -145,7 +145,7 @@ export const GAMMA_GLOSS =
  * the landing physicist fold, not at the points of definition (Core Idea card, glossary Coherence entry). Rendered there now.
  */
 export const WHICH_C_CALLOUT =
-  'Three functions share the letter C on this site. C_ρ, the landing equation, takes density. C_g takes acceleration and is the one every galaxy fit used (at γ = ½ it is exactly MOND\'s simple interpolating function). C_a is the acceleration-keyed form with a floor at Ω_m, used by TEST-09 and TEST-10. A result quoted for one is not a result for the others; the density-keyed C_ρ loses to C_g on SPARC by ΔBIC +2843.';
+  'Four functions share the letter C on this site. C_ρ, the landing equation, takes density. C_g takes acceleration and is the one every galaxy fit used (at γ = ½ it is exactly MOND\'s simple interpolating function). C_a is the acceleration-keyed form with a floor at Ω_m, used by TEST-09 and TEST-10. C_f is C_ρ with the same floor, used by the Galaxy Plotter. A result quoted for one is not a result for the others; the density-keyed C_ρ loses to C_g on SPARC by ΔBIC +2843.';
 
 /**
  * TEST-10 in one statement (2026-11-11). A researcher simulated-visitor persona found "fires at every candidate ceiling"

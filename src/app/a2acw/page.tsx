@@ -315,10 +315,10 @@ export default function A2ACW() {
               correct, not non-specific, so specificity 0/6 on that arm says little about novelty detection.</li>
             <li><strong>The six demoted claims are not a positive arm.</strong> Their ground truth came from the audit class under
               evaluation, so the earlier &ldquo;sensitivity 6/6&rdquo; is circular.</li>
-            <li><strong>The question it cannot yet answer.</strong> H1: the framework contained nothing novel. H2: an LLM rewarded for
-              finding prior art maps almost anything onto its corpus, real discoveries included. The small pilot of 2026-12-20 leans toward H2 without settling it: the critic flagged 22 of 41 fresh results.
-              The design that would is a post-training-cutoff arm: modest-novelty results published after the models&apos; cutoff, scored
-              blind, with more than one vendor&apos;s model. That full arm has not been run (routed to the project lead since 2026-09-10).</li>
+            <li><strong>Two separate questions.</strong> H1: the framework contained nothing novel. H2: an LLM rewarded for
+              finding prior art maps almost anything onto its corpus, real discoveries included. Both can be true: H1 is about the framework, H2 about the instrument. The small pilot of 2026-12-20 measured H2&apos;s rate once: the critic flagged
+              34 of 41 known results and 22 of 41 fresh ones (54%, 95% interval 37&ndash;69%), so a flag is weak evidence. Still missing: other vendors&apos; models and
+              blinded human referees on the same items. That full arm has not been run (routed to the project lead since 2026-09-10).</li>
             <li><strong>The temporal-asymmetry &ldquo;0/6&rdquo; (2026-05-18) was a desk counterfactual, not a run.</strong> It asks whether a
               later-cutoff challenger would have caught the six demotions; it measures a proposed design, not the protocol.</li>
           </ul>

@@ -116,7 +116,7 @@ export default function DarkMatter() {
           a&#x2080; &#x2248; cH&#x2080;/(2&#x03C0;) &#x2248; 1.04 &times; 10<sup>&minus;10</sup> m/s&sup2;
         </EquationDisplay>
         <p style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
-          cH&#x2080; is the only acceleration cosmology offers, and a&#x2080; &#x2248; cH&#x2080;/2&#x03C0; has been
+          cH&#x2080; is one of two accelerations cosmology offers (the other is c&sup2;&radic;&Lambda;, about 1.4 times larger), and a&#x2080; &#x2248; cH&#x2080;/2&#x03C0; has been
           noticed since 1983 (Milgrom). It sits 13% below the conventional 1.2&times;10<sup>&minus;10</sup> m/s&sup2;.
           The density-keyed coherence function C(&#x03C1;) contains no a&#x2080; at all, so this number is
           dimensional bookkeeping, not something the framework derives.

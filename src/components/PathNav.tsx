@@ -6,7 +6,7 @@ import { getPathMemberships } from '@/lib/paths';
 // "Beginner Path · Step N of M · ← Prev · Next: The Core Idea →".
 // Requested 2026-07-18 after two visitor personas independently found no path
 // was followable end-to-end from its own chrome.
-export default function PathNav({ currentPath }: { currentPath: string }) {
+export default function PathNav({ currentPath, nextLabel }: { currentPath: string; nextLabel?: string }) {
   const memberships = getPathMemberships(currentPath);
   if (memberships.length === 0) return null;
 
@@ -73,7 +73,7 @@ export default function PathNav({ currentPath }: { currentPath: string }) {
             )}
             {next ? (
               <Link href={next.anchor ? `${next.href}#${next.anchor}` : next.href} style={{ color: 'var(--color-text-secondary)', textDecoration: 'none' }}>
-                Next: {next.title} &rarr;
+                {nextLabel ?? `Next: ${next.title}`} &rarr;
               </Link>
             ) : (
               <span>last step</span>

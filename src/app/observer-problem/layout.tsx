@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'The Observer Problem',
-  description: 'Geocentrism analogy: removing the privileged frame',
+  description: 'One observer, many witnesses. How can a partial view be accurate?',
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {

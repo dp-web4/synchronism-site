@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import WhitepaperLinks from "@/components/WhitepaperLinks";
 import SiteSearch from "@/components/SiteSearch";
 import { getAllTerms } from "@/lib/terms";
 import "./globals.css";
@@ -108,6 +109,8 @@ export default function RootLayout({
           <p>
             Synchronism is an experimental research framework.{' '}
             <Link href="/honest-assessment">See what works and what doesn&apos;t.</Link>
+            {' \u00B7 '}
+            <WhitepaperLinks />
           </p>
           <p style={{ marginTop: '0.5rem', lineHeight: 1.8 }}>
             <Link href="/why-synchronism">Start Here: Why Synchronism?</Link>
@@ -134,10 +137,6 @@ export default function RootLayout({
             <Link href="/research-philosophy">Research Philosophy</Link>
             {' \u00B7 '}
             <Link href="/for-researchers" title="What's citable - the numbered artifacts, each with its limits">For Researchers</Link>
-            {' \u00B7 '}
-            <a href="https://dp-web4.github.io/Synchronism/whitepaper/index.html" target="_blank" rel="noreferrer">
-              Whitepaper
-            </a>
             {' \u00B7 '}
             <a href="https://github.com/dp-web4/Synchronism" target="_blank" rel="noreferrer">
               Research Archive

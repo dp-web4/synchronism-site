@@ -14,33 +14,38 @@ const prose = (t: string) => t.replace(/\n[ \t]+/g, ' ');
 const steps = [
   {
     // 2026-12-20: ice opens the walk (casual readers, several days running: the front page's question vanished behind the formula).
-    title: 'Start with Ice',
-    content: `Here is the idea, step by step.
+    title: 'Watch ice grow',
+    content: `A whirlpool keeps its shape as water flows through it. What keeps the shape of a growing ice crystal?
 
-Below 0 °C, each molecule slightly prefers joining ice to leaving it. Neighbours line up. If an ordered patch grows big enough, it survives as a crystal: something new has emerged. The crystal then guides where the next molecules settle, so the whole acts back on its parts.
+Picture a pond just beginning to freeze. A few water molecules line up in a repeating pattern. A tiny patch can break apart again. Once it grows large enough, it tends to keep growing.
 
-Every step is real, and physics already explains each one. So for ice, the idea only describes. It predicts nothing new.
+Now follow one more molecule as it joins the crystal. Where can it fit?
 
-Synchronism went further and tried to write the idea as one equation. Imagine we knew only how tightly the molecules were packed. Would we pick the right one as the crystal?`,
-    highlight: 'Parts make a whole; the whole guides its parts',
+The molecules already there have left places for it. Each new arrival extends the pattern and helps shape where the next one can settle.`,
+    highlight: 'Water freezing',
   },
   {
-    title: 'Add Density',
-    content: `A single electron floating in a vacuum: almost nothing around it to interact with. The core of a neutron star: matter packed 10¹⁴× denser than lead, everything interacting with everything. That difference is density (ρ): how much stuff is packed into a given space.
+    title: 'What if it melts?',
+    content: `Imagine an ice cube in a little dish. Let it melt without losing a drop. You have the same mass of water. Does it take up more space or less?
 
-But which stuff counts? Only the neighbours close enough to matter. A single atom doesn’t “feel” the Andromeda galaxy; it responds to what is immediately around it.
+Fit the same mass into less space and its density (ρ) goes up.
 
-Density, measured inside that bubble of neighbours, is the equation’s one input.`,
-    highlight: '\u03C1 (density)',
+We wanted to measure how closely the parts of something act together. We call that coherence. Could we tell just by measuring how tightly they’re packed?
+
+We tried giving the higher score to whichever sample was denser.
+
+Which gets the higher score, the ice or the liquid? Here’s a clue. Drop another ice cube into the water.`,
+    highlight: 'Ice melting',
   },
   {
-    title: 'The Coherence Function',
-    content: `Put that density into the equation and out comes a crowding score between 0 and 1.
+    title: 'Why ice floats',
+    content: `The rule picks the liquid. The clue is that ice floats. The same mass of water takes up less space once the ice melts.
 
-It was meant to measure parts acting together, but sees crowding, not marching.
+Why? In ordinary ice, water molecules form a repeating structure with gaps. As the structure breaks up, molecules can move into some of that space. The very arrangement that makes ice a crystal also makes it less dense.
 
-So it gets ice backwards. Ice is less crowded than water, so it floats, and the equation scores it as less coherent. What makes ice is how the molecules are arranged, not how tightly they are packed.`,
-    link: { href: '/ai-group-experiment', text: 'Swap a group\u2019s members one at a time. Does the pattern stay? We tried it with AI agents' },
+Our equation turns density into a score between 0 and 1. It gets ice backwards. It can tell how crowded the molecules are, but it has no way to see how the crystal guides the next molecule.
+
+Ordinary physics already explains why ice floats. What we learned here is where our own rule went wrong.`,
     equation: `C(ρ) = tanh(γ · ln(ρ/ρ_crit + 1))
 
 ρ_crit is the reference density where the switch is partway on. γ (gamma) is a dial for how gradual the switch is; there is an optional note on it at the bottom of this page.
@@ -98,10 +103,10 @@ When γ was fitted material by material in chemistry, most values landed near 1.
 // about one equation). It stays on the page as a side trip after the sections.
 const sideTrip = {
     title: 'Scale Down: Quantum Measurement',
-    content: `Underneath, Synchronism pictures the universe as one grid of cells that all update together, tick by tick, on one clock. A particle, or an observer, is a pattern that keeps repeating on that grid.
+    content: `Underneath, Synchronism pictures the universe as one grid of cells that all update together, tick by tick, on one clock. The universe as a whole is the one observer. A detector is a witness, a pattern on that grid interacting with other patterns.
 What if "wave function collapse" isn't a special event? What if it's just a system
     crossing the MRH — the Markov Relevancy Horizon — where correlations decay below the noise floor?
-    No observer needed. No consciousness required. Just a boundary crossing.
+    The interaction can happen without a person watching.
     (A whisper in a loud room is still there, but nobody can pick it out.)
 Status, in one line: an interpretation; it predicts the same as standard quantum mechanics.`,
     more: `Why "the same as standard quantum mechanics": read as "looking doesn't disturb anything", the idea is contradicted by experiment (the quantum Zeno effect: watching a system very frequently can freeze it in place, Itano et al. 1990). Read as "measuring resets the system", it gives exactly standard quantum mechanics. Read as a literal one-mode-at-a-time scan, it cannot produce the interference fringes single photons show. So the version that survives is standard quantum mechanics described differently.
@@ -132,34 +137,10 @@ export default function FirstEncounter() {
   return (
     <>
       <Breadcrumbs currentPath="/first-encounter" />
-      <PathNav currentPath="/first-encounter" />
 
       <h1>First Encounter</h1>
-      <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '0.5rem' }}>
-        Beginner Path &nbsp;(&larr;{' '}
-        <Link href="/why-synchronism" style={{ color: 'var(--color-accent-blue)' }}>Prev: Why Synchronism?</Link>)
-      </p>
-      <p style={{ color: 'var(--color-text-secondary)', marginBottom: '0.5rem' }}>
-        A guided walk through the core ideas. No prerequisites for the plain sections; the formulas in them are optional. Stuck on a word?{' '}
-        <Link href="/glossary#start-with-ten" style={{ color: 'var(--color-accent-blue)' }}>Ten words to learn first</Link>.
-      </p>
-
-      {/* Coherence definition — always visible */}
-      <div className="card" style={{
-        background: 'rgba(56, 189, 248, 0.05)',
-        border: '1px solid rgba(56, 189, 248, 0.2)',
-        marginBottom: '1.25rem',
-        padding: '1rem 1.25rem',
-      }}>
-        <p style={{ margin: 0, color: 'var(--color-text-secondary)', lineHeight: 1.7 }}>
-          <strong style={{ color: 'var(--color-accent-blue)' }}>Coherence</strong> is how collectively a group of things behaves.
-          A marching band moving in lockstep: high coherence. A crowd wandering in a plaza: low coherence.
-          Synchronism tried to capture this in <em>one equation</em>. The equation measures only crowding; Section C shows why that matters.
-        </p>
-      </div>
-
-      <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '2rem' }}>
-        5 short sections, about 6 minutes in all.
+      <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', marginBottom: '1.5rem' }}>
+        5 short sections, about 6 minutes in all. The math is optional.
       </p>
 
       {/* All parts are in the server HTML (crawlers and no-JS readers get all of them); the stepper only
@@ -229,8 +210,25 @@ export default function FirstEncounter() {
         <p style={{ color: 'var(--color-text-secondary)', lineHeight: 1.8, whiteSpace: 'pre-line' }}>
           {prose(part.content)}
         </p>
-        {'link' in part && part.link && (
-          <p><Link href={part.link.href} style={{ color: 'var(--color-accent-blue)' }}>{part.link.text} &rarr;</Link></p>
+        {i === 2 && (
+          <details style={{ marginTop: '0.75rem' }}>
+            <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)' }}>
+              How else could we tell whether parts act together?
+            </summary>
+            <p style={{ marginTop: '1rem' }}>
+              Picture a marching band and a crowd packed into the same space.
+              How would you tell which was marching? Watch whether people far apart move
+              together. Then see what happens when one changes pace.
+            </p>
+            <p>
+              Try a second test. Swap the members one at a time. When nobody from the start
+              is left, is the group still doing it? In 1961, a false habit planted in small
+              groups outlived everyone who saw it start, then faded.
+            </p>
+            <Link href="/ai-group-experiment" style={{ color: 'var(--color-accent-blue)' }}>
+              We tried it with AI agents. Some answers stayed, some faded. &rarr;
+            </Link>
+          </details>
         )}
         {'equation' in part && part.equation && (
           <details style={{ marginTop: '0.75rem' }}>
@@ -258,6 +256,11 @@ export default function FirstEncounter() {
         )}
         {i === 2 && (
           <>
+            <p>
+              <Link href="/for-researchers/front-page-question#front-page-question" style={{ color: 'var(--color-accent-blue)' }}>
+                Why can’t this equation test how a whole guides its parts? &rarr;
+              </Link>
+            </p>
             <div style={{ marginTop: '1rem', padding: '0.6rem 1rem', background: 'rgba(56,189,248,0.07)', borderRadius: '0.375rem', fontSize: '0.85rem' }}>
               <strong>Try it: </strong>
               <Link href="/coherence-explorer" style={{ color: 'var(--color-accent-blue)' }}>Coherence Explorer</Link>
@@ -275,7 +278,7 @@ export default function FirstEncounter() {
       ))}
 
       {/* Navigation */}
-      <div className="fe-stepper-nav" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.75rem' }}>
+      <div className="fe-stepper-nav" style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.75rem' }}>
         {step > 0 ? (
           <button
             className="btn-secondary"
@@ -291,7 +294,7 @@ export default function FirstEncounter() {
             className="btn-primary"
             onClick={() => goTo(step + 1)}
           >
-            Continue &darr; Section {String.fromCharCode(66 + step)}
+            Continue to {String.fromCharCode(66 + step)} · {steps[step + 1].title} &rarr;
           </button>
         ) : (
           <span style={{ display: 'inline-flex', gap: '0.75rem', flexWrap: 'wrap', justifyContent: 'center' }}>
@@ -311,6 +314,15 @@ export default function FirstEncounter() {
         </Link>
       </div>
       )}
+
+      <PathNav
+        currentPath="/first-encounter"
+        nextLabel={step < steps.length - 1 ? 'Skip to the galaxy test' : undefined}
+      />
+      <p style={{ fontSize: '0.9rem' }}>
+        Stuck on a word?{' '}
+        <Link href="/glossary#start-with-ten" style={{ color: 'var(--color-accent-blue)' }}>Ten words to learn first</Link>.
+      </p>
 
       <details id="gamma-dial" className="card" style={{ marginBottom: '1rem', scrollMarginTop: '5rem' }}>
         <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)' }}>

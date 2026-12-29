@@ -12,48 +12,75 @@ export default function WhySynchronism() {
   return (
     <>
       <Breadcrumbs currentPath="/why-synchronism" />
-      <PathNav currentPath="/why-synchronism" />
 
-      <h1>Start Here: Why Synchronism?</h1>
       <section className="section content-width">
-        <h2>What stays when the water changes?</h2>
+        <h1>Watch a whirlpool</h1>
         <p>
-          Watch a whirlpool in a stream. The water you saw a moment ago has already moved on. You can still point to the whirlpool.
+          Imagine standing beside a stream. There&rsquo;s a little whirlpool near the bank.
         </p>
         <p>
-          Drop a leaf upstream. Watch the leaf curve around the center. The moving water keeps the pattern going. And the pattern shapes
-          the path of the water that comes next.
+          You watch it for a minute. Water flows in, circles around and flows on downstream.
         </p>
         <p>
-          Synchronism asks how often that happens. When can we treat a pattern as a thing in its own right? What difference does it make
-          to the parts that keep it going?
+          At the end of that minute, you can still point to the same whirlpool.
+        </p>
+        <p style={{ fontSize: '1.18rem', marginBlock: '1.5rem' }}>
+          <strong>What stayed?</strong>
         </p>
         <p>
-          Now put a little paddle wheel in the stream. Its turning tells you something about the current. It also disturbs the water. In the
-          picture Synchronism proposes, even the observer is part of the process.
+          Imagine the water going perfectly still. The water would still be there.
+          The whirlpool would be gone.
+        </p>
+        <p>
+          The whirlpool is something the water <em>does</em>. For it to stay, the water has to keep moving.
+        </p>
+        <p>
+          What else lasts because something keeps happening?
+          Synchronism asks that question from molecules to galaxies.
         </p>
 
-        <h2>One idea we tried</h2>
-        <p>
-          Could we tell how closely the parts act together just by measuring how tightly they&apos;re packed? Think about ice floating in
-          water. The molecules in the ice have settled into an orderly arrangement, yet the ice is less dense.
-        </p>
-        <p>
-          Our equation got that ordering backwards. It also failed tests on galaxies: 0 confirmed predictions, 6 refutations
-          (<Link href="/count-rules#count-rule" style={{ color: 'var(--color-accent-blue)' }}>how we count</Link>).
-        </p>
-        <p>
-          The equation took density as its input. It had no way for the pattern to change what its parts did next. That question is still open.
-        </p>
-        <div style={{ display: 'flex', gap: '1.25rem', marginTop: '1.25rem', flexWrap: 'wrap', alignItems: 'center' }}>
-          <Link href="/first-encounter" className="btn-primary">
-            Follow a water molecule into ice &rarr;
-          </Link>
-          <Link href="/honest-assessment#refutation-ledger" style={{ color: 'var(--color-accent-blue)', fontSize: '0.9rem' }}>
-            Check the failed tests
-          </Link>
-        </div>
+        <details style={{ marginBlock: '1.5rem' }}>
+          <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)' }}>
+            Can a whirlpool do anything?
+          </summary>
+          <p style={{ marginTop: '1rem' }}>
+            Picture a leaf drifting downstream. As it reaches the swirl, it turns.
+            The water makes the whirlpool, and the whirlpool shapes the path of the water
+            and the leaf coming into it.
+          </p>
+          <p>
+            We already understand that turn from ordinary fluid mechanics.
+            The question is where else a pattern can shape what its parts do next.{' '}
+            <Link href="/for-researchers/front-page-question#front-page-question" style={{ color: 'var(--color-accent-blue)' }}>
+              How could we test that?
+            </Link>
+          </p>
+          <details>
+            <summary style={{ cursor: 'pointer', color: 'var(--color-accent-blue)' }}>
+              Can we measure the current without changing it?
+            </summary>
+            <p style={{ marginTop: '1rem' }}>
+              Put a small paddle wheel in the stream and count its turns. Now look at the wake.
+              The water pushes the blades and the blades push back.
+              The wheel takes part in the flow. Its turns tell you something about the
+              current, but they leave out the shape of each ripple. Synchronism calls
+              a participant with a partial view a <em>witness</em>.{' '}
+              <Link href="/observer-problem" style={{ color: 'var(--color-accent-blue)' }}>
+                If we are witnesses, who is the observer?
+              </Link>
+            </p>
+          </details>
+        </details>
+
+        <Link href="/first-encounter" className="btn-primary">What happens when water freezes? &rarr;</Link>
       </section>
+
+      <PathNav currentPath="/why-synchronism" />
+      <p className="content-width" style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
+        <Link href="/honest-assessment#refutation-ledger" style={{ color: 'var(--color-accent-blue)' }}>Check the failed tests</Link>
+        {' · '}0 confirmed predictions, 6 refutations{' '}
+        (<Link href="/count-rules#count-rule" style={{ color: 'var(--color-accent-blue)' }}>how we count</Link>)
+      </p>
 
       <details className="content-width" style={{ margin: '0 auto 1.5rem auto', border: '1px solid var(--color-border)', borderRadius: '0.5rem', padding: '0.75rem 1rem' }}>
         <summary style={{ cursor: 'pointer', fontWeight: 600 }}>
@@ -63,21 +90,34 @@ export default function WhySynchronism() {
       <section className="section content-width">
         <h2>The Proposed Picture</h2>
         <p>
-          Imagine a grid that is updated in ticks, everywhere at once. What passes between neighboring cells is
-          called <em>Intent</em>. It is a quantity in the model; no cell wants anything. A thing is a pattern that keeps recurring on the grid,
-          and a witness is another recurring pattern in the same system. This is an assumption, not a result. Ordinary fluid mechanics already
-          explains the whirlpool. <Link href="/fundamentals" style={{ color: 'var(--color-accent-blue)' }}>Fundamentals</Link> lists what the picture assumes and which of its mechanisms failed.
+          Imagine a grid that updates everywhere at once, one tick at a time. Synchronism calls the quantity
+          passed between neighboring cells <em>Intent</em>. The name implies no wishes.
+          A witness is another recurring pattern on that grid. This is a modeling assumption.
+          At a larger scale, a
+          &ldquo;preference&rdquo; simply means that local conditions make some behaviors more likely.
+          How one scale gives rise to the next is an open question.{' '}
+          <Link href="/fundamentals" style={{ color: 'var(--color-accent-blue)' }}>Explore the assumptions and failed mechanisms &rarr;</Link>
         </p>
-      </section>
-
-      <section className="section content-width">
-        <div style={{ background: 'rgba(139,92,246,0.07)', border: '1px solid rgba(139,92,246,0.2)', borderRadius: '0.5rem', padding: '1rem 1.25rem', marginBottom: '1.5rem' }}>
-          <p style={{ margin: 0, color: 'var(--color-text-secondary)', fontSize: '0.95rem' }}>
-            <strong>What was the original hope?</strong> If one density function spanned quantum to galactic scales, two things would become possible that aren&apos;t now: (1) a single measurable quantity (density) predicts behavior in domains currently requiring separate frameworks — fewer free parameters (knobs tuned to make a model fit), more cross-domain predictions; (2) the boundary between &ldquo;quantum&rdquo; and &ldquo;classical&rdquo; becomes a calculable density threshold, not a philosophical category. Neither has been demonstrated yet. The site&apos;s self-audit has found zero confirmed predictions and the decisive galaxy test collapses to <TermTooltip term="MOND">MOND</TermTooltip> (Modified Newtonian Dynamics: a 1983 rival idea that gravity gets slightly stronger than Newton predicts where it is very weak, instead of adding invisible dark matter). As one density function spanning every scale, it did not hold; the broader question of the frame is still open.
-          </p>
-        </div>
-
-
+        <p>
+          <strong>What was the original hope?</strong> One density rule might predict behavior
+          from atoms to galaxies with fewer adjustable numbers. It might even tell us where
+          quantum behavior gives way to classical behavior. Neither hope held up.
+          The rule scored liquid water above ice because the liquid is denser.
+          It also failed galaxy tests.
+        </p>
+        <p>
+          The density rule was one attempt to answer a larger question.
+          How does a pattern shape what its parts do next?
+          The rule left out how a crystal guides the next molecule.
+          We still lack a distinctive test of that feedback.
+        </p>
+        <p>
+          <strong>What about the galaxies where the fit looks good?</strong> There the rule
+          reduces to <TermTooltip term="MOND">MOND</TermTooltip> (Modified Newtonian Dynamics),
+          a 1983 proposal that changes how gravity works at very low accelerations.
+          Matching its predictions gives us no way to tell the two ideas apart.{' '}
+          <Link href="/glossary#start-with-ten" style={{ color: 'var(--color-accent-blue)' }}>Ten terms in two minutes &rarr;</Link>
+        </p>
       </section>
 
       <section className="section content-width">
@@ -302,9 +342,13 @@ export default function WhySynchronism() {
       </details>
 
       <section className="section content-width">
-        <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-          The research is done by AI agents, with a human (dp) setting direction. No outside expert has reviewed it. Most predictions here do
-          not yet have a complete test that could kill them (<Link href="/falsifiability" style={{ color: 'var(--color-accent-blue)' }}>the count</Link>).
+        <h2>The Research</h2>
+        <p>
+          AI agents conduct the research, with a human (dp) setting direction.
+          No journal or outside physicist has reviewed it.
+          The rule is that every prediction gets a test that could kill it; most do not have a complete one yet
+          (<Link href="/falsifiability" style={{ color: 'var(--color-accent-blue)' }}>the count</Link>).
+          Every failure is documented.
         </p>
       </section>
 

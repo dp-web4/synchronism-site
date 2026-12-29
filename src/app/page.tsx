@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
+import WhitepaperLinks from '@/components/WhitepaperLinks';
 import { navigationTree } from '@/lib/navigation';
 import { PENDING_DECISIONS } from '@/lib/ledger';
 import { CHEM_COUNTER_GLOSS } from '@/lib/chemistryCounter';
@@ -132,6 +133,7 @@ export default function Home() {
           possible account of cross-scale emergence.
         </p>
         <p>
+          <WhitepaperLinks />{' · '}
           Earlier work: <a href="https://github.com/dp-web4/Synchronism/blob/main/simulations/ENVIRONMENT_AND_EMERGENCE.md">environment and emergence</a>{' · '}
           <a href="https://github.com/dp-web4/Synchronism/blob/main/whitepaper/sections/04-fundamental-concepts/10-coherence/coherence.md">coherence and feedback</a>{' · '}
           <a href="https://github.com/dp-web4/Synchronism/blob/main/explorations/2026-08-17-markov-governance-arc-synthesis.md">Markov/governance synthesis</a>.
@@ -388,7 +390,9 @@ export default function Home() {
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '1rem', maxWidth: '65ch' }}>
               The one distinctive move underneath all of it: Synchronism is a{' '}
               <strong>single-observer, CFD-like model</strong> (CFD = computational fluid dynamics; not the &ldquo;counterfactual definiteness&rdquo; of quantum foundations) &mdash; reality as a discrete computational-fluid
-              substrate, observers as patterns inside it rather than a privileged frame outside. The physics
+              substrate. The universe itself is the one observer. Patterns within it are{' '}
+              <Link href="/observer-problem" style={{ color: 'var(--color-accent-blue)' }}>witnesses</Link>,
+              each participating within its own horizon. The physics
               ledger reads <em>zero confirmed novel predictions</em>, for two reasons that are both true:{' '}
               <strong>the discriminating tests that borrowed data could run were run, and lost</strong> (the
               refutations below), and <strong>confirming anything new first needs a prediction that differs from known physics, and no surviving

@@ -1,0 +1,10 @@
+(copied from the terminal, 2026-12-29)
+t0.py   Re 35  bubble length from rear 2.05 D, late sideways speed 0.0009 U
+t0.py   Re 100 shedding frequency fD/U 0.1751, late sideways speed 0.62 U
+scan Re 35 side (every 50 h/U) -6.2e-04 -7.0e-05 -2.0e-05 0 0 0 0 0
+scan Re 50 side -1.21e-03 -2.60e-04 -8.00e-05 -3.00e-05 0 0 0 0
+scan Re 65 side -1.92e-03 5.50e-04 -1.80e-04 -1.40e-04 -2.00e-05 -1.00e-05 0 0
+scan Re 90 side -0.00411 0.00573 0.00702 0.00929 0.01279 0.01706 0.0224 0.02879
+scan2 Re 120 rate per h/U 0.0303
+make Re 120 nudge .05 t 120/240/360: [-0.056,-0.0714,0.0238,0.0043] [-0.2632,-0.365,0.0719,0.0359] [-0.3021,-0.4317,-0.0392,0.0412]
+make Re 50 nudge +.05 and -.05: 0 at 120, 240, 360

@@ -1,0 +1,14 @@
+free erased 0 t 0 peak spin 3.2933 centre x/D 0.00 core water within 1D of centre 1.000
+free erased 0 t 3 peak spin 2.8769 centre x/D 3.00 core water within 1D of centre 1.000
+free erased 0 t 6 peak spin 2.6133 centre x/D 6.00 core water within 1D of centre 1.000
+free erased 0 t 9 peak spin 2.3803 centre x/D 9.00 core water within 1D of centre 1.000
+free erased 0 t 12 peak spin 2.1670 centre x/D 12.00 core water within 1D of centre 1.000
+free erased 0 t 15 peak spin 1.9746 centre x/D 15.00 core water within 1D of centre 1.000
+free erased 0 t 18 peak spin 1.8152 centre x/D 18.00 core water within 1D of centre 1.000
+free erased 1 t 0 peak spin 0.0061 centre x/D -1.00 core water within 1D of centre 0.413
+free erased 1 t 3 peak spin 0.0056 centre x/D 1.95 core water within 1D of centre 0.379
+free erased 1 t 6 peak spin -0.0068 centre x/D -4.70 core water within 1D of centre 0.000
+free erased 1 t 9 peak spin 0.0048 centre x/D 7.90 core water within 1D of centre 0.360
+free erased 1 t 12 peak spin -0.0053 centre x/D -5.00 core water within 1D of centre 0.000
+free erased 1 t 15 peak spin -0.0054 centre x/D -4.15 core water within 1D of centre 0.000
+free erased 1 t 18 peak spin 0.0039 centre x/D 16.85 core water within 1D of centre 0.325

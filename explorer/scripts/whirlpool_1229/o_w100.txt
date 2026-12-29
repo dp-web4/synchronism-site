@@ -1,0 +1,4 @@
+water 100 offset 0 share at 0,2,5,10,20,50: [1.    0.575 0.374 0.241 0.06  0.001] mean stay(D/U, first 50) 6.8
+water 100 offset 285 share at 0,2,5,10,20,50: [1.    0.679 0.377 0.237 0.049 0.001] mean stay(D/U, first 50) 6.8
+water 100 offset 571 share at 0,2,5,10,20,50: [1.    0.575 0.386 0.239 0.059 0.001] mean stay(D/U, first 50) 6.8
+water 100 offset 856 share at 0,2,5,10,20,50: [1.    0.683 0.382 0.245 0.056 0.004] mean stay(D/U, first 50) 7.0

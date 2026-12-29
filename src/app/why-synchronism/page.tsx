@@ -35,7 +35,8 @@ export default function WhySynchronism() {
           The whirlpool is something the water <em>does</em>. For it to stay, the water has to keep moving.
         </p>
         <p>
-          Synchronism starts with a question. How many other things last because something keeps happening?
+          What else lasts because something keeps happening?
+          Synchronism asks that question from molecules to galaxies.
         </p>
 
         <details style={{ marginBlock: '1.5rem' }}>
@@ -95,8 +96,13 @@ export default function WhySynchronism() {
           from atoms to galaxies with fewer adjustable numbers. It might even tell us where
           quantum behavior gives way to classical behavior. Neither hope held up.
           The rule scored liquid water above ice because the liquid is denser.
-          It also failed galaxy tests. A density score leaves out how a crystal guides
-          the next molecule. We still lack a distinctive test of that feedback.
+          It also failed galaxy tests.
+        </p>
+        <p>
+          The density rule was one attempt to answer a larger question.
+          How does a pattern shape what its parts do next?
+          The rule left out how a crystal guides the next molecule.
+          We still lack a distinctive test of that feedback.
         </p>
         <p>
           <strong>What about the galaxies where the fit looks good?</strong> There the rule

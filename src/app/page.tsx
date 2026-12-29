@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
+import WhitepaperLinks from '@/components/WhitepaperLinks';
 import { navigationTree } from '@/lib/navigation';
 import { PENDING_DECISIONS } from '@/lib/ledger';
 import { CHEM_COUNTER_GLOSS } from '@/lib/chemistryCounter';
@@ -132,6 +133,7 @@ export default function Home() {
           possible account of cross-scale emergence.
         </p>
         <p>
+          <WhitepaperLinks />{' · '}
           Earlier work: <a href="https://github.com/dp-web4/Synchronism/blob/main/simulations/ENVIRONMENT_AND_EMERGENCE.md">environment and emergence</a>{' · '}
           <a href="https://github.com/dp-web4/Synchronism/blob/main/whitepaper/sections/04-fundamental-concepts/10-coherence/coherence.md">coherence and feedback</a>{' · '}
           <a href="https://github.com/dp-web4/Synchronism/blob/main/explorations/2026-08-17-markov-governance-arc-synthesis.md">Markov/governance synthesis</a>.

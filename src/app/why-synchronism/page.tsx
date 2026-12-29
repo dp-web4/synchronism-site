@@ -16,30 +16,37 @@ export default function WhySynchronism() {
 
       <h1>Start Here: Why Synchronism?</h1>
       <section className="section content-width">
+        <h2>What stays when the water changes?</h2>
         <p>
-          Physics uses one set of rules for the very small and another for the very large, and chemistry has rules of its own.
-          Each works well where it applies. Synchronism asks whether one principle could connect them.
+          Drop a leaf into a whirlpool. It circles and drifts away. The water moves on, too.
+          Why can you still point to the same whirlpool?
+        </p>
+        <p>
+          Where will the next leaf go? The moving water keeps the swirl going, and the swirl steers the leaf.
+          Synchronism asks when a pattern becomes a thing that shapes its own parts.
+        </p>
+        <p>
+          Measure the current with a paddle wheel. See its wake? Water pushes the blades.
+          The blades push back. Synchronism proposes that every observer participates in what it observes.
         </p>
         <div style={{ background: 'rgba(16,185,129,0.07)', border: '1px solid rgba(16,185,129,0.25)', borderRadius: '0.5rem', padding: '1rem 1.25rem', marginBottom: '1.5rem' }}>
-          <p style={{ margin: '0 0 0.5rem 0' }}><strong>What happened, in three lines</strong></p>
-          {/* Numbered and spaced (casual visitor 2026-12-11: Tailwind's preflight strips list markers, so on a phone the three
-              items ran together as one block). */}
-          <ol style={{ margin: 0, paddingLeft: '1.5rem', listStyle: 'decimal', color: 'var(--color-text-secondary)', fontSize: '0.95rem' }}>
-            <li>The proposal: one equation for how &ldquo;crowding&rdquo; makes the parts of a system act as one, from atoms to galaxies.</li>
-            <li style={{ marginTop: '0.5rem' }}>It was tested against real data, mostly galaxies. Where it could be told apart from existing physics, it lost: 0 confirmed predictions, 6 refutations (<Link href="/count-rules#count-rule" style={{ color: 'var(--color-accent-blue)' }}>how we count</Link>).</li>
-            <li style={{ marginTop: '0.5rem' }}>What remains open is the question on the front page: how does coherence enable emergence across scales? This project has no rule of its own to test on it yet (<Link href="/for-researchers/front-page-question#front-page-question" style={{ color: 'var(--color-accent-blue)' }}>why</Link>).</li>
-          </ol>
-          <p style={{ margin: '0.75rem 0 0 0', fontSize: '0.9rem', color: 'var(--color-text-secondary)' }}>
-            <strong>Why does matching an existing theory count as losing?</strong> Where the equation fits galaxies, it turns into
-            MOND (Modified Newtonian Dynamics), a formula published in 1983 that tweaks gravity itself instead of adding invisible dark matter. Rediscovering it predicts nothing MOND doesn&apos;t already predict, and a new
-            theory earns its place only by predicting something the old ones don&apos;t. New to the vocabulary?{' '}
-            <Link href="/glossary#start-with-ten" style={{ color: 'var(--color-accent-blue)' }}>Ten terms in two minutes &rarr;</Link>
+          <h2>Is ice packed tighter?</h2>
+          <p>
+            Ice floats. Its molecules form an orderly crystal, yet liquid water is denser.
+            Our density equation gave the liquid the higher score for order.
           </p>
-          <p style={{ margin: '0.75rem 0 0 0', fontSize: '0.9rem' }}>
-            <strong>Beginner path: that is all you need from this page.</strong> Continue to{' '}
-            <Link href="/first-encounter" style={{ color: 'var(--color-accent-blue)' }}>Step 2: First Encounter &rarr;</Link>{' '}
-            It shows, with ice, how the equation goes wrong. The rest of this page is folded below.
+          <p>
+            It also failed galaxy tests. So far the project has{' '}
+            <strong>0 confirmed predictions, 6 refutations</strong> (<Link href="/count-rules#count-rule" style={{ color: 'var(--color-accent-blue)' }}>how we count</Link>).
           </p>
+          <p style={{ marginBottom: 0 }}>
+            Density alone misses how a crystal guides the next molecule. We still lack a{' '}
+            <Link href="/for-researchers/front-page-question#front-page-question" style={{ color: 'var(--color-accent-blue)' }}>distinctive test of that feedback</Link>.
+          </p>
+        </div>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', flexWrap: 'wrap' }}>
+          <Link href="/first-encounter" className="btn-primary">Follow a water molecule into ice &rarr;</Link>
+          <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Check the failed tests</Link>
         </div>
       </section>
 
@@ -50,24 +57,25 @@ export default function WhySynchronism() {
 
       <section className="section content-width">
         <p>
-          <strong>The larger hypothesis:</strong> local elements have differently favored
-          behaviors within their environments. Sustained compatible interactions can form
-          coherent higher-order organizations, which then reshape the environments and
-          future possibilities of their constituents. Synchronism studies this recursive
-          cross-scale relationship; the proposed density equation discussed below was
-          one testable attempt to give part of it physical form, not the entire hypothesis.
-          The mechanism remains exploratory, and the equation's negative results stand.
+          Imagine a grid that updates one tick at a time. Synchronism calls the quantity
+          passed between neighboring cells <em>Intent</em>. The name implies no wishes.
+          A witness is another recurring pattern on that grid. At a larger scale, a
+          &ldquo;preference&rdquo; simply means that local conditions make some behaviors more likely.
+          How one scale gives rise to the next is an open question.{' '}
+          <Link href="/fundamentals" style={{ color: 'var(--color-accent-blue)' }}>Explore the assumptions and failed mechanisms &rarr;</Link>
         </p>
-      </section>
-
-      <section className="section content-width">
-        <div style={{ background: 'rgba(139,92,246,0.07)', border: '1px solid rgba(139,92,246,0.2)', borderRadius: '0.5rem', padding: '1rem 1.25rem', marginBottom: '1.5rem' }}>
-          <p style={{ margin: 0, color: 'var(--color-text-secondary)', fontSize: '0.95rem' }}>
-            <strong>What was the original hope?</strong> If one density function spanned quantum to galactic scales, two things would become possible that aren&apos;t now: (1) a single measurable quantity (density) predicts behavior in domains currently requiring separate frameworks — fewer free parameters (knobs tuned to make a model fit), more cross-domain predictions; (2) the boundary between &ldquo;quantum&rdquo; and &ldquo;classical&rdquo; becomes a calculable density threshold, not a philosophical category. Neither has been demonstrated yet. The site&apos;s self-audit has found zero confirmed predictions and the decisive galaxy test collapses to <TermTooltip term="MOND">MOND</TermTooltip> (Modified Newtonian Dynamics: a 1983 rival idea that gravity gets slightly stronger than Newton predicts where it is very weak, instead of adding invisible dark matter). As one density function spanning every scale, it did not hold; the broader question of the frame is still open.
-          </p>
-        </div>
-
-
+        <p>
+          <strong>What was the original hope?</strong> One density rule might predict behavior
+          from atoms to galaxies with fewer adjustable numbers. It might even tell us where
+          quantum behavior gives way to classical behavior. Neither hope held up.
+        </p>
+        <p>
+          <strong>What about the galaxies where the fit looks good?</strong> There the rule
+          reduces to <TermTooltip term="MOND">MOND</TermTooltip> (Modified Newtonian Dynamics),
+          a 1983 proposal that changes how gravity works at very low accelerations.
+          Matching its predictions gives us no way to tell the two ideas apart.{' '}
+          <Link href="/glossary#start-with-ten" style={{ color: 'var(--color-accent-blue)' }}>Ten terms in two minutes &rarr;</Link>
+        </p>
       </section>
 
       <section className="section content-width">
@@ -291,22 +299,12 @@ export default function WhySynchronism() {
       <section className="section content-width">
         <h2>The Research</h2>
         <p>
-          Conducted by AI agents, with a human (dp) setting direction.
+          AI agents conduct the research, with a human (dp) setting direction.
+          No journal or outside physicist has reviewed it.
           The rule is that every prediction gets a test that could kill it; most do not have a complete one yet
           (<Link href="/falsifiability" style={{ color: 'var(--color-accent-blue)' }}>the count</Link>).
           Every failure is documented.
         </p>
-        <p>
-          This site is the public window into that research. Explore at whatever depth interests you.
-        </p>
-        <div style={{ display: 'flex', gap: '1rem', marginTop: '1.5rem', flexWrap: 'wrap' }}>
-          <Link href="/first-encounter" className="btn-primary">
-            First Encounter &rarr;
-          </Link>
-          <Link href="/honest-assessment" className="btn-secondary">
-            Full Honest Assessment
-          </Link>
-        </div>
       </section>
 
       <RelatedConcepts currentPath="/why-synchronism" />

@@ -20,7 +20,7 @@ export const navigationTree: NavigationTree = {
       title: 'Why Synchronism?',
       href: '/why-synchronism',
       desc: 'The question before the answer',
-      keywords: ['why', 'introduction', 'start', 'begin', 'beginning', 'how do i start', 'where do i start', 'new here', 'motivation', 'overview'],
+      keywords: ['why', 'introduction', 'start', 'begin', 'beginning', 'how do i start', 'where do i start', 'new here', 'motivation', 'overview', 'whirlpool', 'stream', 'swirl'],
       related: ['/first-encounter', '/core-idea', '/honest-assessment', '/key-claims'],
     },
     {
@@ -492,7 +492,7 @@ export const navigationTree: NavigationTree = {
       title: 'What Happens When You Swap the Members of an AI Group',
       href: '/ai-group-experiment',
       desc: 'Replace every member of a small AI group, one at a time: a planted word stays, a planted number fades',
-      keywords: ['AI agents', 'group', 'swap', 'members', 'norm', 'habit', 'experiment', 'emergence', '1961', 'coin', 'collective'],
+      keywords: ['AI agents', 'group', 'swap', 'members', 'norm', 'habit', 'experiment', 'emergence', '1961', 'coin', 'collective', 'choir', 'AI group'],
       related: ['/for-researchers/front-page-question', '/first-encounter', '/honest-assessment'],
     },
     {
@@ -540,7 +540,7 @@ export const navigationTree: NavigationTree = {
     {
       title: 'The Bell Test on This Framework’s Substrate',
       href: '/for-researchers/bell-check',
-      desc: 'Every substrate built here stays at or below the classical limit, S ≤ 2; experiments exceed it',
+      desc: 'No substrate built here passes the classical limit, S = 2, without signalling; experiments do',
       keywords: ['Bell', 'CHSH', 'entanglement', 'no-signalling', 'local realism', 'superdeterminism', 'measurement protocol'],
       related: ['/for-researchers', '/entanglement-coherence', '/measurement-without-observers', '/two-reframes'],
     },

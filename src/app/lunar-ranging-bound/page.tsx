@@ -34,8 +34,8 @@ export default function LunarRangingBound() {
         <ol style={P}>
           <li>Write the law as G<sub>eff</sub> = G&middot;f(&rho;<sub>s</sub>), with &rho;<sub>s</sub> the matter density smoothed over a length &#x2113;.</li>
           <li>The Sun moves at about 20 km/s through its neighbourhood, so &rho;<sub>s</sub> changes. The rate is measured, star by star, from the Gaia
-            DR3 census: 2.3&times;10<sup>&minus;5</sup> per year at &#x2113; = 1 pc. No formal error has been worked out; it is set mostly by &alpha; Centauri and Barnard&apos;s Star and depends on the
-            kernel (1.0&times;10<sup>&minus;5</sup> for a squared propagator; <a href="#field-kernel" style={{ color: 'var(--color-accent-blue)' }}>why it matters</a>).</li>
+            DR3 census: 2.3&times;10<sup>&minus;5</sup> per year at &#x2113; = 1 pc. Stars with no measured velocity add an uncertainty of only about 4%. The kernel matters more
+            (1.0&times;10<sup>&minus;5</sup> for a squared propagator; <a href="#field-kernel" style={{ color: 'var(--color-accent-blue)' }}>why it matters</a>).</li>
           <li>So &#x0120;/G = (d ln f/d ln &rho;) &times; (d ln &rho;<sub>s</sub>/dt). Lunar ranging gives
             &#x0120;/G = (&minus;5.0 &plusmn; 9.6)&times;10<sup>&minus;15</sup> per year (Biskupek, M&uuml;ller &amp; Torre 2021), a 2&sigma; limit of
             2.4&times;10<sup>&minus;14</sup>.</li>
@@ -59,6 +59,11 @@ export default function LunarRangingBound() {
         <p style={{ ...P, fontSize: '0.9rem' }}>
           Upper limits on |d ln G<sub>eff</sub>/d ln &rho;<sub>s</sub>| at 2&sigma;. For scale, this framework&apos;s own law has a value of about 0.4 (with its floor) to 0.8 (without) at the Sun, at &gamma; = 2.
           The sharp-edged column rests on a model of gas clouds crossing the edge, which is the weakest input.
+        </p>
+        <p id="two-stars" style={{ ...P, scrollMarginTop: '5rem' }}>
+          <strong>Does it hang on two stars?</strong> At 1 pc, &alpha; Centauri supplies about 60% of the rate and Barnard&apos;s Star about 20%. Drop
+          both and the rate falls to 4.4&times;10<sup>&minus;6</sup> per year, which weakens the limit about five times, to 5.5&times;10<sup>&minus;9</sup>.
+          Errors in the stars&apos; masses and in the local density have not been carried through.
         </p>
         <p style={P}>
           <strong>In practice, with the Gaussian kernel:</strong> of 74 density-keyed laws on this project&apos;s own grid, 68 are excluded at 1 pc and 62 at 10 pc, using a looser cut

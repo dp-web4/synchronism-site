@@ -249,6 +249,8 @@ export interface RefutationRow {
   root: string;
   whichC: string;
   data: string;
+  /** One line for the table. The full note (`convention`) folds under it. */
+  short: string;
   convention: string;
 }
 
@@ -260,6 +262,7 @@ export const REFUTATION_ROWS: RefutationRow[] = [
     root: 'Boost ceiling (same inequality as #2)',
     whichC: 'C_a, acceleration-keyed, floored at Ω_m',
     data: '123 SPARC rotation curves',
+    short: 'Yes. The registered kill fires only at a cap of 1/Ω_m = 3.17',
     convention: 'Registered kill fires only at B_max = 1/Ω_m (not at the two baryon-budget ceilings). The ceiling itself is excluded at every Ω_m-based convention by the weak-lensing RAR (#1–#2 note below).',
   },
   {
@@ -269,6 +272,7 @@ export const REFUTATION_ROWS: RefutationRow[] = [
     root: 'Boost ceiling (same inequality as #1)',
     whichC: 'C_a, acceleration-keyed, floored at Ω_m',
     data: '153 SPARC rotation curves',
+    short: 'No. It fires at every candidate cap at face value; at 6.39 no single rotation curve survives a trials correction',
     convention: 'Not convention-dependent in kind, unlike #1. At 1/Ω_m (cap 68.5%) 106/153 discs exceed; at the most permissive Ω_m/Ω_b = 6.39 (cap 84%) 28/153 still do at face value, and with distance, inclination and M/L propagated (explorer 2026-10-29) 3 stay above it at ≥ 3σ (NGC 2915, NGC 3741, UGC 06667; 6 at 2σ). UGC 06667\'s excess sits in inner points where SPARC lists no gas; on the outer half of each curve 2 stay at ≥ 3σ, and none clears a trials correction for 153 discs (2026-11-08). As a bound: caps up to B_max ≈ 7.5 are excluded at 3σ for one disc, up to ≈ 5.7 after that correction; the 13.7 is a sample maximum, not a bound. ESO 444-G084 drops to 1.65σ under its inclination error. The condition is the gas census: gas × 2.0 removes NGC 3741 and × 3.1 removes NGC 2915; a uniform factor that large is disfavoured by the BTFR (c ≤ 1.25 at Υ* = 0.5), but gas hidden differently in each galaxy is not excluded. Lensing: as #1, also census-conditional. Off the rotation curves, the gas-free dwarf spheroidal Draco exceeds 6.39 at 5.2–11σ at M/L = 4 under Wolf et al. 2010\u2019s mass estimator, with its modern dispersion (9.55 ± 0.26 km/s, Geha et al. 2026) and its luminosity, size and distance errors carried (explorer 2026-11-24; about 12σ on the dispersion error alone under Walker et al. 2009\u2019s smaller estimator). Crater II, which also exceeded it, has since been observed disrupting and is not an equilibrium test (explorer 2026-11-19), with no gas census and no light rule involved; their escape is tidal inflation of the measured speeds (maintainer/scripts/cap6p39_vs_dsph.py, 2026-11-15).',
   },
   {
@@ -278,6 +282,7 @@ export const REFUTATION_ROWS: RefutationRow[] = [
     root: 'The γ = 2 pin',
     whichC: 'C_g, keyed on observed acceleration',
     data: 'SPARC radial acceleration relation (2,807 points)',
+    short: 'Depends on the unit. +46 by point, +2.7 by galaxy: disfavoured at about 2σ',
     convention: 'Effective-N. The +184 treats 2,807 points as independent and holds Υ_disk = 0.5 for both laws. With one global Υ per law (γ = 2 best at 0.61, McGaugh at 0.54; same parameter count), ΔBIC is +46 by point (galaxy-block bootstrap 95%: −26 to +132) and +2.7 by galaxy. A noise-free twin puts a McGaugh world at +44 and a γ = 2 world at −43, so the data sit about 2σ from a γ = 2 world, in line with the 1.9–2.3σ from per-galaxy nuisances. Read this row as disfavoured at about 2σ. Every γ is itself a MOND μ, so this row selects among MOND\'s functions. With γ free at Υ = 0.5 the fit lands on MOND\'s simple μ (a reparametrization, not a refutation).',
   },
   {
@@ -287,6 +292,7 @@ export const REFUTATION_ROWS: RefutationRow[] = [
     root: 'An unmeetable registration (S177\'s > 20% amplitude, which C(ρ)\'s own lever never predicted)',
     whichC: 'C_ρ, density-keyed',
     data: 'SPARC + Cosmicflows-4 density field',
+    short: 'No',
     convention: 'None.',
   },
   {
@@ -296,6 +302,7 @@ export const REFUTATION_ROWS: RefutationRow[] = [
     root: 'Shared with MOND\'s slowly-transitioning interpolating functions under a modified-Poisson completion (Desmond, Hees & Famaey 2024; MOND\'s own RAR fit fails the same instrument at 13.3σ on the calibrated footing, the compander at 13.8σ). Not symmetric: MOND\'s δ-family has sharper members that pass (δ = 3 at 1.3σ on the footing calibrated against Desmond et al. and Park et al., 2026-11-28); the compander has a sharpness ceiling (μ = tanh as γ → ∞, 2.2σ) and sits at 5–7σ or more for γ ≤ 2. Not a refutation of MOND as a whole.',
     whichC: 'C_g, keyed on observed acceleration',
     data: 'Cassini quadrupole bound + SPARC',
+    short: 'No. It fails at every γ up to 3, on the most lenient footing too',
     convention: 'None, for the published range or the in-house intersection (2026-11-06). With the galaxy as the unit the SPARC-allowed γ band widens to 0.3–1.7, but with a₀ taken from SPARC at each γ, Cassini fails at every γ ≤ 3 (calibrated footing, 2026-11-28: ≥ 5.5σ even with bulges removed and M/L free), so the intersection stays empty. Until 2026-11-06 this row said γ ≈ 1.5–1.7 passes both; that pass came from a scan that held a₀ fixed at 1.03×10⁻¹⁰.',
   },
   {
@@ -305,6 +312,7 @@ export const REFUTATION_ROWS: RefutationRow[] = [
     root: 'Bell\'s theorem (local arm); two nonlocal constructions null',
     whichC: 'none (no C function involved)',
     data: 'Construction check, not external data',
+    short: 'No',
     convention: 'None.',
   },
 ];
@@ -378,7 +386,7 @@ export const EXCLUSION_ROWS: ExclusionRow[] = [
   {
     what: 'A local (nearest-neighbour) substrate reproducing quantum correlations',
     data: 'Bell\'s theorem plus loophole-free Bell experiments (Hensen 2015, Giustina 2015, Shalm 2015)',
-    strength: 'Excluded: S = 2.42 ± 0.20 against the local bound 2 (Hensen); the in-house constructions stay at S ≤ 2',
+    strength: 'Excluded: S = 2.42 ± 0.20 against the local bound 2 (Hensen); no in-house construction passes 2 without signalling',
     counted: 'Yes (#6, booked as a construction check)',
     where: '/#bell-and-clock',
   },

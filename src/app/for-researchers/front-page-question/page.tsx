@@ -48,6 +48,11 @@ export default function FrontPageQuestion() {
             some memory longer than a part&apos;s. So the measure has to be memory: how long the group keeps something compared with a part
             alone. Standard mathematics, and no support for this framework.
           </p>
+          <p id="reset-test" style={{ margin: '0 0 0.4rem', scrollMarginTop: '5rem' }}>
+            <strong>A reset test</strong> separates what a group holds from what its surroundings force: erase the group-level state, nudge it another
+            way, and see whether the old state returns by itself. In a 2D flow past a cylinder (explorer 2026-12-29), the shedding phase was lost when
+            the near wake was erased and kept when everything beyond three diameters was. Known fluid mechanics, and no support for this framework.
+          </p>
           <p style={{ margin: '0 0 0.4rem' }}>
             <strong>What it lacks is something it forbids.</strong> Its sentences say what <em>can</em> happen, so no observation can separate it from
             these rivals (checked 2026-12-08). What it should forbid, or whether it stays a framing, is with the project lead.

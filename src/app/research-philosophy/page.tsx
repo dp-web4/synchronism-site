@@ -176,18 +176,6 @@ export default function ResearchPhilosophy() {
           reproduced the same observations but predicted new things (stellar parallax, Venus phases).
         </p>
         <p style={{ color: 'var(--color-text-secondary)' }}>
-          Similarly, string theory accurately describes certain observations (particle spectrum, force unification,
-          symmetry patterns). The Synchronism question isn&apos;t &ldquo;are strings wrong?&rdquo; &mdash; it&apos;s
-          &ldquo;what underlying mechanism would make reality <em>appear</em> string-like?&rdquo; If entities are
-          recurring patterns on a discrete substrate, then strings could be resonance channels in the grid,
-          vibration modes could be oscillation patterns, and extra dimensions could be internal degrees of freedom
-          rather than spatial dimensions. The entity criterion (&Gamma;&nbsp;&lt;&nbsp;m) survived the internal
-          stress tests but was demoted on prior-art review (2026-05-20): it is the standard
-          Breit&ndash;Wigner / K&auml;ll&eacute;n&ndash;Lehmann narrow-width condition, with Synchronism adding
-          interpretation, not prediction. It would &ldquo;apply&rdquo; to string states only in the sense that
-          standard resonance physics already does.
-        </p>
-        <p style={{ color: 'var(--color-text-secondary)' }}>
           Prediction starts with interpretation. The stress tests stripped away what&apos;s vocabulary. What remains
           is the question: does this reinterpretation suggest predictions that the original framework doesn&apos;t?
           That&apos;s the research program.
@@ -352,7 +340,7 @@ export default function ResearchPhilosophy() {
             41&ndash;52% of the time. Every one of the 17 disagreements was harsher than LV&apos;s, and LV&apos;s &ldquo;HELD&rdquo; on his
             second target did not reproduce. So the cross-vendor arm was the lenient one. Vendor, model generation, round count
             (LV&apos;s second run went 9 rounds) and the human relaying between models all differ between the two arms, so this does not
-            say which of them causes the gap. The direction matches the calibration arm&apos;s six false flags of real discoveries: two separate measurements say the in-house critic is now miscalibrated toward <em>strict</em>, the same over-refutation the archive measured in its own corrections (1 in 20 in May, 9 in 24 by August).
+            say which of them causes the gap. The direction matches the calibration arm&apos;s six false flags of real discoveries: two separate measurements say the in-house critic is now miscalibrated toward <em>strict</em>, the same over-refutation the archive measured in its own corrections (1 in 20 in May, 9 in 24 by August). The next section says the method <em>over-credits</em>. Both are true, of different stages: the early approval stage passed too much, and the later critic stage flags too much.
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '0.75rem', marginBottom: 0 }}>
             This is why the 1.4% figure is an internal-consistency-survival rate, not a discovery rate. It is <em>not</em> an upper bound on what

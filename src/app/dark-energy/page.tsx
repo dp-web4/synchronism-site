@@ -374,7 +374,7 @@ export default function DarkEnergy() {
             (a slightly McGaugh-like RAR shape), consistent with zero at &sigma;<sub>&gamma;</sub> = 0.11 (galaxy-limited,
             2026-08-14). Telling that offset from zero would need &sigma;<sub>&gamma;</sub> &asymp; 0.004, and it would answer a
             different question (does SPARC prefer the simple &mu; exactly?), not a cross-sector one.{' '}<strong>And one side of the comparison is excluded by this page&apos;s own perturbation box</strong> under the local-fluid reading: P(k) pins
-            |2&gamma;&minus;1| to about 5&times;10<sup>&minus;6</sup>, and 0.487 is |2&gamma;&minus;1| = 0.026, thousands of times outside it. The 0.487 survives only on
+            |2&gamma;&minus;1| below about 10<sup>&minus;5</sup>, and 0.487 is |2&gamma;&minus;1| = 0.026, thousands of times outside it. The 0.487 survives only on
             the mean-density (background-only) reading, where there is no pressure perturbation to pin.{' '}
             <span style={{ color: 'var(--color-text-muted)' }}>(Until 2026-09-23 this item said &ldquo;&gamma; = 0.489 is exactly
             MOND&apos;s simple &mu; &hellip; 0.011 apart by construction&rdquo;. That was wrong: the simple-&mu; point is

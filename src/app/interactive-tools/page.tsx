@@ -149,7 +149,7 @@ export default function InteractiveTools() {
                   }}>
                     Level: {tool.level}
                   </span>
-                  {'state' in tool && tool.state ? (
+                  {'state' in tool && tool.state && tool.level !== 'Beginner' ? (
                     <span style={{
                       fontSize: '0.75rem',
                       padding: '0.1rem 0.5rem',

@@ -21,7 +21,7 @@ export default function AiGroupExperiment() {
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         <p style={{ fontSize: '1.05rem' }}>
           A choir can sing the same song long after every original singer has left. So can a group hold on to something its members
-          don&apos;t? One way to look: replace the members one at a time, and see what stays.
+          don&apos;t? It is the whirlpool question from <Link href="/why-synchronism" style={LINK}>Why Synchronism?</Link> asked of a group: does the pattern outlast its parts? One way to look: replace the members one at a time, and see what stays.
         </p>
         <p>
           In 1961 psychologists did this with people. They planted a false habit in small groups. It was still there after everyone who saw it

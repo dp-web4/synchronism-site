@@ -15,7 +15,7 @@ const regions = [
     label: `${GAMMA_BANDS.collective.range} — ${GAMMA_BANDS.collective.name} · ${GAMMA_BANDS.collective.ncorr}`,
     color: '#10b981',
     range: [0, 0.6],
-    systems: ['Superconductors', 'BEC', 'Superfluids', 'Cooper pairs'],
+    systems: ['Superconductors', 'BEC', 'Superfluids', 'Enzyme sites'],
     physics: 'Many correlated particles (large N_corr, small γ) — the strongly correlated regime. BEC, BCS superconductors, and superfluids sit here because they have enormous N_corr, giving them very small γ (BCS: N_corr = 10⁷, the γ Calculator preset, giving γ = 2/√10⁷ ≈ 6×10⁻⁴). Important: "collective" in the C-axis sense (C→1) is separate from "large N_corr" here — small γ gives a nearly flat tanh curve, so C stays near 0 at physically accessible densities despite large N_corr.',
     realityCheck: 'Reality check: these transitions happen in temperature, and C(ρ) has no temperature axis, so it cannot represent them at all. Even granting the comparison, the sign is backwards: conventional (BCS) superconductors in this bin have one of the SHARPEST transitions in nature (critical fluctuations are confined to a tiny window around T_c), and the formula just told you they are the flattest. Superfluid helium-4 is the counter-case: its lambda transition has a broad critical region, with fluctuations measured over many decades of temperature. Dilute atomic BECs sit with BCS on the narrow side (critical window Gi ∼ a·n^⅓, small for weak interactions). Transition width tracks interaction strength and how many particles share one coherence volume, not how "collective" a system is, so N_corr is the wrong variable either way.',
   },
@@ -24,9 +24,9 @@ const regions = [
     label: `${GAMMA_BANDS.crossover.range} — ${GAMMA_BANDS.crossover.name} · ${GAMMA_BANDS.crossover.ncorr}`,
     color: '#f59e0b',
     range: [0.6, 1.4],
-    systems: ['Liquid water', 'Enzymes', 'Chemical bonds', 'Neural firing'],
-    physics: 'The regime where collective and independent behavior balance. Systems whose estimated γ falls here include liquid water, enzymes, and neural dynamics. Note: C(ρ) itself is a smooth compander with no critical point — "boundary" here means a regime boundary in γ, not a mathematical phase boundary. The consciousness-threshold conjecture (C ≈ 0.50) was historically placed in this band; C is a different axis from γ, and D and S remain undefined, so that placement has no calculation behind it — see hard-problem page.',
-    realityCheck: 'Reality check: no shared transition physics is known to connect the systems grouped here — water, enzymes, and neural firing land together because of how their N_corr was asserted (not counted), not because of any measured common behavior at γ ≈ 1. The grouping is the counting convention, visualized.',
+    systems: ['Liquid water', 'Chemical bonds', 'Neural firing'],
+    physics: 'The regime where collective and independent behavior balance. Systems whose assigned γ falls here include liquid water and neural dynamics. Note: C(ρ) itself is a smooth compander with no critical point — "boundary" here means a regime boundary in γ, not a mathematical phase boundary. The consciousness-threshold conjecture (C ≈ 0.50) was historically placed in this band; C is a different axis from γ, and D and S remain undefined, so that placement has no calculation behind it — see hard-problem page.',
+    realityCheck: 'Reality check: no shared transition physics is known to connect the systems grouped here — water and neural firing land together because of how their N_corr was asserted (not counted), not because of any measured common behavior at γ ≈ 1. The grouping is the counting convention, visualized.',
   },
   {
     id: 'quantum',
@@ -85,7 +85,8 @@ export default function PhaseBoundaryVisualizer() {
 
             {/* Anchored example markers */}
             <line x1={32} y1={barY + barH + 5} x2={32} y2={barY + barH + 25} stroke="#10b981" strokeWidth="1" />
-            <line x1={30 + (0.85 / 2.0) * 540} y1={barY + barH + 5} x2={30 + (0.85 / 2.0) * 540} y2={barY + barH + 25} stroke="#f59e0b" strokeWidth="1" />
+            <line x1={30 + (1.0 / 2.0) * 540} y1={barY + barH + 5} x2={30 + (1.0 / 2.0) * 540} y2={barY + barH + 25} stroke="#f59e0b" strokeWidth="1" />
+            <line x1={30 + (0.37 / 2.0) * 540} y1={barY + barH + 5} x2={30 + (0.37 / 2.0) * 540} y2={barY + barH + 25} stroke="#10b981" strokeWidth="1" />
             <line x1={30 + (0.49 / 2.0) * 540} y1={barY + barH + 5} x2={30 + (0.49 / 2.0) * 540} y2={barY + barH + 25} stroke="#ef4444" strokeWidth="1" />
             <line x1={30 + (2.0 / 2.0) * 540} y1={barY + barH + 5} x2={30 + (2.0 / 2.0) * 540} y2={barY + barH + 25} stroke="#38bdf8" strokeWidth="1" />
 
@@ -122,7 +123,8 @@ export default function PhaseBoundaryVisualizer() {
         <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 0.75rem', fontSize: '0.82rem', color: 'var(--color-text-secondary)', lineHeight: 1.6 }}>
           <li><span style={{ color: '#10b981' }}>&#x25CF;</span> &#x03B3; &#x2248; 6&times;10<sup>&minus;4</sup>: BEC and superconductor, at the left edge, indistinguishable from 0</li>
           <li><span style={{ color: '#ef4444' }}>&#x25CF;</span> &#x03B3; = 0.49: the SPARC fit of the acceleration-keyed law, a different variable (the density-keyed fit runs to &#x03B3; &rarr; 0.046)</li>
-          <li><span style={{ color: '#f59e0b' }}>&#x25CF;</span> &#x03B3; &#x2248; 0.85: water and enzymes, as placed on this page. The &#x03B3; Calculator gives 1.00 and 0.37; the two pages use different estimates of N<sub>corr</sub></li>
+          <li><span style={{ color: '#f59e0b' }}>&#x25CF;</span> &#x03B3; = 1.00: liquid water (N<sub>corr</sub> = 4)</li>
+          <li><span style={{ color: '#10b981' }}>&#x25CF;</span> &#x03B3; &#x2248; 0.37: enzyme site (N<sub>corr</sub> = 30). Both as on the &#x03B3; Calculator; the counts are asserted, not measured</li>
           <li><span style={{ color: '#38bdf8' }}>&#x25CF;</span> &#x03B3; = 2: ideal gas; the registered galaxy value, disfavoured at about 2&sigma;</li>
         </ul>
         <p style={{ color: '#f87171', fontSize: '0.82rem', marginBottom: '0.5rem' }}>
@@ -253,8 +255,7 @@ export default function PhaseBoundaryVisualizer() {
           &#x03B3; = 0.6 &#x21D4; N<sub>corr</sub> &#x2248; 11.1. With whole-number counts, the single-particle band
           holds only N<sub>corr</sub> = 1 and 2, the &#x03B3; &#x2248; 1 band holds 3&ndash;11, and everything with
           12 or more correlated units lands in the bottom band. That includes the &#x03B3; Calculator&apos;s enzyme
-          preset (N<sub>corr</sub> = 30, &#x03B3; &#x2248; 0.37) and BCS (10<sup>7</sup>). This page&apos;s enzyme
-          placement near &#x03B3; &#x2248; 0.85 implies N<sub>corr</sub> &#x2248; 5.5, a different estimate.
+          preset (N<sub>corr</sub> = 30, &#x03B3; &#x2248; 0.37) and BCS (10<sup>7</sup>).
         </p>
 
         <div style={{ marginBottom: '1.5rem', padding: '0.75rem 1rem', background: 'rgba(245,158,11,0.07)', borderRadius: '6px', borderLeft: '3px solid #f59e0b' }}>

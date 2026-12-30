@@ -39,11 +39,11 @@ export default function WhySynchronism() {
           water. The molecules in the ice have settled into an orderly arrangement, yet the ice is less dense.
         </p>
         <p>
-          Our equation got that ordering backwards. It also failed tests on galaxies: 0 confirmed predictions, 6 refutations
+          Our equation scored crowding, so it ranked water above ice: backwards. It also failed tests on galaxies: 0 confirmed predictions, 6 refutations
           (<Link href="/count-rules#count-rule" style={{ color: 'var(--color-accent-blue)' }}>how we count</Link>).
         </p>
         <p>
-          The equation took density as its input. It had no way for the pattern to change what its parts did next. That question is still open.
+          The equation had no way for the pattern to change what its parts did next. That question is still open.
         </p>
         <div style={{ display: 'flex', gap: '1.25rem', marginTop: '1.25rem', flexWrap: 'wrap', alignItems: 'center' }}>
           <Link href="/first-encounter" className="btn-primary">
@@ -67,6 +67,11 @@ export default function WhySynchronism() {
           called <em>Intent</em>. It is a quantity in the model; no cell wants anything. A thing is a pattern that keeps recurring on the grid,
           and a witness is another recurring pattern in the same system. This is an assumption, not a result. Ordinary fluid mechanics already
           explains the whirlpool. <Link href="/fundamentals" style={{ color: 'var(--color-accent-blue)' }}>Fundamentals</Link> lists what the picture assumes and which of its mechanisms failed.
+        </p>
+        <p>
+          <strong>Is the rock doing it, or the whirlpool?</strong> Both. The rock decides what kind of swirl can form. In some flows the swirl then
+          keeps its own choice, such as which side it leans to. Wipe it out, give the water a tiny push the other way, and it comes back on the
+          other side. That is known physics too.
         </p>
       </section>
 

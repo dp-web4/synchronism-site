@@ -6,8 +6,10 @@ import ValidationBadge from '@/components/ValidationBadge';
 
 export const metadata: Metadata = {
   title: 'The Bell Test on This Framework’s Substrate',
-  description: 'Every substrate built here stays at or below the classical limit, S ≤ 2; experiments exceed it.',
+  description: 'No substrate built here exceeds the classical limit, S = 2, without signalling. Experiments do.',
 };
+
+const TD = { padding: '0.35rem 0.75rem 0.35rem 0', verticalAlign: 'top' as const };
 
 /* Split out of For Researchers on 2026-12-27. Old /for-researchers#anchors redirect here (MovedAnchors). */
 export default function BellCheck() {
@@ -18,7 +20,7 @@ export default function BellCheck() {
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         <p style={{ fontSize: '1.05rem' }}>
-          <strong>Every substrate built here gives S &le; 2, the classical limit. Real experiments exceed it.</strong> For the local version that is Bell&rsquo;s theorem, shown rather than discovered.
+          <strong>No substrate built here gets past the classical limit, S = 2, without signalling. Real experiments do.</strong> For the local version that is Bell&rsquo;s theorem, shown rather than discovered.
         </p>
 
         <div id="chsh" className="card" style={{ marginBottom: '1.5rem', borderLeft: '3px solid var(--color-accent-violet)', scrollMarginTop: '5rem' }}>
@@ -27,9 +29,28 @@ export default function BellCheck() {
             <ValidationBadge status="failed" />
           </div>
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0.35rem 0 0' }}>
-            Failed: S &le; 2 in every construction built (executed 2026-06-21 / 2026-07-06). The local arm stays at 2 because it is local (factorisable): that is Bell&apos;s theorem. No-signalling alone allows up to 4 (a PR box); quantum mechanics stops at 2&radic;2. The two nonlocal arms stay at 2 for a construction reason: their grid mixing turned out to be equivalent to relabelling the measurement angles. It is counted among
-            the 6 as a theorem-level check, not as an executed refutation of the substrate class.
+            Failed: executed 2026-06-21 and 2026-07-06. Counted among the 6 as a theorem-level check, not as a refutation of the substrate class.
           </p>
+          <div style={{ overflowX: 'auto' }}>
+            <table style={{ borderCollapse: 'collapse', fontSize: '0.88rem', margin: '0.6rem 0', color: 'var(--color-text-secondary)' }}>
+              <thead><tr style={{ textAlign: 'left' }}><th style={TD}>Construction</th><th style={TD}>S</th><th style={TD}>Signals?</th><th style={TD}>Why</th></tr></thead>
+              <tbody>
+                {[
+                  ['Local', '1.98', 'No', 'Bell\u2019s theorem: a local model with free settings cannot pass 2'],
+                  ['Nonlocal grid', '2.000\u20132.004', 'No', 'Its mixing turned out to be the same as relabelling the measurement angles'],
+                  ['The framework\u2019s own density substrate', '1.85', 'No', 'Behaves as a local model'],
+                  ['Global clock', '2.67', 'Yes', 'It passes 2 only by signalling (the far side shifts by 0.43 with the near setting), so it is not a Bell violation'],
+                ].map((r) => (
+                  <tr key={r[0]} style={{ borderTop: '1px solid var(--color-border)' }}>{r.map((c, i) => <td key={i} style={TD}>{c}</td>)}</tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
+            Error on S is about &plusmn;0.005. Quantum mechanics reaches 2&radic;2 &asymp; 2.83. No-signalling alone allows up to 4.
+          </p>
+          <details style={{ marginBottom: '0.75rem' }}>
+            <summary style={{ cursor: 'pointer' }}>Full record: the registered bet, run sizes, scope and references</summary>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
             The framework&apos;s substrate ontology was tested against Bell by direct CHSH simulation
             (kuramoto-lattice-suite, research-ledger bet B1), with freely chosen settings and
@@ -54,6 +75,7 @@ export default function BellCheck() {
             point of the projection law. The constructions here reach it only by assuming the Born rule. There are other routes: information causality, a principle about communication, rules
             out any value above 2&radic;2 without assuming Hilbert space (Pawłowski et al. 2009, Nature 461, 1101). Nobody has derived such a principle from this substrate.
           </p>
+          </details>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem' }}>
             <strong>Honest classification: the number is a
             corollary, the lesson is what transfers.</strong> S &le; 2 was the <em>guaranteed</em> outcome for

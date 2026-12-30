@@ -1152,6 +1152,16 @@ RETIRED = [
     (r"Live tracking of prediction outcomes", "2026-12-22", "Status Dashboard is a February 2026 snapshot"),
     (r"TEST-05, which does own this statistic", "2026-12-22", "TEST-05's environment prediction was run and failed"),
     (r"over 30,000 words", "2026-12-22", "Honest Assessment was split; it is about 12,000 words"),
+    # Added 2026-12-30: corrections had been placed beside the old claim instead of replacing it.
+    (r"[Ee]very substrate built|S (≤|&le;) 2 in every (substrate|construction)|in-house constructions stay at S", "2026-12-30", "the global-clock arm reached 2.67 by signalling; say 'none passes 2 without signalling'", True),
+    (r"string theory accurately describes", "2026-12-30", "string theory has no confirmed observation of its own", True),
+    (r"the data discriminates, just not|What the data actually selects is the pair", "2026-12-30", "at galaxy level SPARC does not separate the compander forms", True),
+    (r"mechanism that provides a(\{' '\})?\s*(<em>)?reason", "2026-12-30", "nothing here derives a0", True),
+    (r"up to about 7(&ndash;|–)11 depending on the mass", "2026-12-30", "Draco excludes caps up to about 11-23 on its modern dispersion", True),
+    (r"must recover γ that <em>increases", "2026-12-30", "rested on a temperature-axis analogy", True),
+    (r"6 testable protocols", "2026-12-30", "six kinds of experiment: one run, one closed, four not runnable as written", True),
+    (r"No formal error has been worked out", "2026-12-30", "about 4% at 1 pc from stars without velocities (explorer 2026-11-18)", True),
+    (r"0\.85: water and enzymes", "2026-12-30", "use the gamma Calculator's values, 1.00 and 0.37", True),
 ]
 
 # Numbers that may appear only with their qualifier nearby (within CONTEXT_LINES lines either side).

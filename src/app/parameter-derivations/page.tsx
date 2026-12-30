@@ -15,18 +15,17 @@ export default function ParameterDerivations() {
       <h1>Where the Parameters Come From</h1>
       <div style={{ background: 'rgba(245,158,11,0.07)', border: '1px solid rgba(245,158,11,0.25)', borderRadius: '0.375rem', padding: '0.75rem 1rem', marginBottom: '1.5rem', maxWidth: '65ch' }}>
         <p style={{ margin: 0, color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
-          <strong style={{ color: '#f59e0b' }}>Honest framing:</strong> None of these parameters is derived in the
-          mathematical sense (the URL keeps its old name, &ldquo;derivations&rdquo;). γ = 2/√N<sub>corr</sub> is a <strong>motivated ansatz</strong> (the
+          <strong style={{ color: '#f59e0b' }}>Nothing here is derived from first principles.</strong> The shape (tanh) and the rule &#x03B3; = 2/&#x221A;N<sub>corr</sub> were
+          chosen because they resemble known S-curves. The constants (A, a&#x2080;, &#x03A3;&#x2080;, R&#x2080;) were set from observations, not predicted.
+        </p>
+        <details style={{ marginTop: '0.5rem', color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
+          <summary style={{ cursor: 'pointer' }}>Parameter by parameter</summary>
+          γ = 2/√N<sub>corr</sub> is a <strong>motivated ansatz</strong> (the
           factor 2 is not rigorously derived; CLT is invoked for correlated DOF where CLT doesn&apos;t apply).
           ρ<sub>crit</sub> = 0.028·V<sub>flat</sub><sup>0.5</sup> (the archive&apos;s form) is <strong>calibrated</strong>: it comes from a Jeans-style estimate whose length scale was fitted, and V<sub>flat</sub> is the input. The form ρ<sub>crit</sub> = 0.029·V<sub>flat</sub>² that some pages reason from puts that coefficient on a different power of V, a units slip (item 3).
-          The scaling constants are dimensional analyses, not predictions: a&#x2080; comes out about 13% low, &#x03A3;&#x2080; is the same number rewritten, and R&#x2080;&apos;s factor is fitted. The functional form tanh is <strong>motivated</strong> by analogy with the sigmoid/compander family (μ-law, Hill, logistic), not uniquely derived. A-from-Jeans, the last first-principles candidate, is audited-negative: the derivation that produces 0.029 uses a different scaling law (ρ<sub>crit</sub> ∝ V<sup>0.5</sup>) than the one it was quoted for (∝ V²), and the knee&apos;s velocity dependence, measured on SPARC, is ρ<sub>crit</sub> ∝ V<sup>−0.16 ± 0.19</sup>, 3.5σ from the archive&apos;s V<sup>0.5</sup>. (The often-quoted &ldquo;600× off&rdquo; is a ratio of coefficients in different units; item 3 explains why it is not the number to lead with.) Zero parameters have independent first-principles derivations.
-          Read this page before concluding the equation is derived.
-        </p>
+          The scaling constants are dimensional analyses, not predictions: a&#x2080; comes out about 13% low, &#x03A3;&#x2080; is the same number rewritten, and R&#x2080;&apos;s factor is fitted. The functional form tanh is <strong>motivated</strong> by analogy with the sigmoid/compander family (μ-law, Hill, logistic), not uniquely derived. A-from-Jeans, the last first-principles candidate, is audited-negative: the derivation that produces 0.029 uses a different scaling law (ρ<sub>crit</sub> ∝ V<sup>0.5</sup>) than the one it was quoted for (∝ V²), and the knee&apos;s velocity dependence, measured on SPARC, is ρ<sub>crit</sub> ∝ V<sup>−0.16 ± 0.19</sup>, 3.5σ from the archive&apos;s V<sup>0.5</sup>. (The often-quoted &ldquo;600× off&rdquo; is a ratio of coefficients in different units; item 3 explains why it is not the number to lead with.) (The URL keeps its old name, &ldquo;derivations&rdquo;.)
+        </details>
       </div>
-      <p style={{ color: 'var(--color-text-secondary)', marginBottom: '2rem', maxWidth: '65ch' }}>
-        <strong>Nothing here is derived from first principles.</strong> The shape (tanh) and the rule &#x03B3; = 2/&#x221A;N<sub>corr</sub> were
-        chosen because they resemble known S-curves. The constants (A, a&#x2080;, &#x03A3;&#x2080;, R&#x2080;) were set from observations, not predicted.
-      </p>
 
       <section className="section content-width">
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.82rem', marginBottom: '1.25rem', borderLeft: '3px solid var(--color-dark-border)', paddingLeft: '0.75rem' }}>
@@ -92,8 +91,7 @@ export default function ParameterDerivations() {
               BCS superconductors — among the most collectively ordered systems known — sit near C ≈ 0,
               the flattest possible curve. &ldquo;Underived ansatz&rdquo; understates the problem:
               the relation is anti-correlated with the physical intuition that motivates it.
-              Any first-principles derivation must recover γ that <em>increases</em> with N<sub>corr</sub>{' '}
-              to match mean-field expectations. So the formula contradicts the mean-field intuition it borrows (an audit verdict built on a temperature-axis analogy; on C&apos;s own axis, density, see the ideal-Bose-gas row in <a href="/coherence-function#what-the-template-forbids" style={{ color: 'var(--color-accent-blue)' }}>What the Template Forbids</a>): a placeholder that failed audit, not a gap to fill.
+              So the formula contradicts the mean-field intuition it borrows (an audit verdict built on a temperature-axis analogy; on C&apos;s own axis, density, see the ideal-Bose-gas row in <a href="/coherence-function#what-the-template-forbids" style={{ color: 'var(--color-accent-blue)' }}>What the Template Forbids</a>): a placeholder that failed audit, not a gap to fill.
             </p>
           </div>
 
@@ -692,7 +690,7 @@ export default function ParameterDerivations() {
               which no ratio built from &Omega;<sub>m</sub> supplies (1/&Omega;<sub>b</sub> = 20.3 does; the weak-lensing RAR excludes it only under a light-deflection rule and a baryon census the framework has not fixed, and
               the dwarf spheroidals no longer close it once Wolf&apos;s coefficient is used correctly, explorer 2026-11-19) &mdash; so the convention-free statement is a
               class exclusion, not the median-based percentage. Its size: 13.7 is a sample maximum, not a bound. One disc excludes B<sub>max</sub> up to about 7.5 at 3&sigma;,
-              about 5.7 after a 153-disc trials correction (2026-11-08), and Draco alone excludes up to about 7&ndash;11 depending on the mass estimator (2026-11-19).
+              about 5.7 after a 153-disc trials correction (2026-11-08), and the dwarf spheroidal Draco alone excludes caps up to about 11&ndash;23 on its modern dispersion (2026-11-24; under Wolf et al. 2010&apos;s mass estimator, stars at M/L = 4).
             </p>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', background: 'rgba(245,158,11,0.07)', border: '1px solid rgba(245,158,11,0.35)', borderRadius: '0.375rem', padding: '0.5rem 0.75rem' }}>
               <strong style={{ color: '#f59e0b' }}>The sweep, executed: TEST-09&apos;s half (run

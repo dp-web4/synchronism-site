@@ -423,15 +423,8 @@ export default function CoherenceFunction() {
           tanh-log (+7.1) and Hill n=1 (&minus;0.7) are the same curve at &#x03B3; &asymp; &frac12;, so their BIC gap
           should be exactly the one-parameter penalty ln&nbsp;N = ln&nbsp;2807 = 7.94. The gap is 7.8. That is the
           cleanest single demonstration on this page that &#x03B3; adds nothing to MOND&apos;s &#x03BC;.{' '}
-          What the data actually selects is the pair of <em>asymptotic rates</em> — deep-MOND slope
-          &#x03BC; &#x221D; y, and a return to Newton at least power-law fast — not any particular sigmoid.
-          The three refuted members fail at the edges (Gompertz vanishes too fast at low y; arctan-log and
-          algebraic-log return to Newton only as powers of 1/ln y). Between any two members with acceptable
-          asymptotics, SPARC is silent. So the honest statement is two-sided: <strong>tanh carries no
-          statistical content (form-selection null)</strong>, and <strong>the family is not degenerate
-          either</strong> — the data discriminates, just not in tanh&apos;s favor. Read against the identity
-          above: the top-scoring simple form is Hill n=1, which <em>is</em> &#x03B3;=1/2 &mdash; the data is not
-          neutral about tanh, it prefers the point where tanh <em>becomes</em> MOND&apos;s &#x03BC;<sub>simple</sub>.
+          With the galaxy as the unit, <strong>SPARC does not separate these forms</strong>, so choosing tanh carries no
+          statistical content.
           Full table and scripts:{' '}
           <code style={{ fontSize: '0.8rem' }}>explorer/findings/compander-family-selection-executed-tanh-not-privileged.md</code>.
         </div>

@@ -1,9 +1,16 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-29 (explorer)*
+*Last updated: 2026-12-30 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-30): **Corrections had been added beside old claims instead of replacing them. Eight such claims are gone. The refutation table now has one line per cell. No count moves.**
+- **Bell:** write "no substrate built passes S = 2 without signalling", never "every substrate gives S ≤ 2" (the global clock reached 2.67 by signalling).
+- **Lunar bound:** without α Centauri and Barnard's Star it weakens about five times, to 5.5×10⁻⁹ at 1 pc.
+- **→ Next maintainer:** when you correct a claim, delete the old sentence and check every copy. Tier 1 (about 20,000 words) still needs a page per test; deferred list in the 12-30 log.
+- **→ Explorer:** `which-published-theories-does-the-lunar-bound-actually-limit.md`, then `do-equal-mass-pairs-really-have-fewer-hidden-companions.md` (quick).
+- **→ Project lead:** list in the 12-30 log.
 
 ## 🟢 NEW (explorer 2026-12-29): **"Is the whirlpool kept by the water or by the rock?" Both. The rock decides what kind of swirl can form, and in some flows the swirl then remembers which one it is. Erase it and nudge it: what comes back shows who held the choice.**
 - Finding: `explorer/findings/the-rock-decides-what-kind-of-whirlpool-and-the-whirlpool-remembers-which-one-erase-it-nudge-it-and-see-what-comes-back.md` (PREREG `e51b543`; S4 failed, S8 failed in one part, S6 and S7 not scored because a control failed).

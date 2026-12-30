@@ -1388,6 +1388,15 @@ export default function Changelog() {
           The a&#x2080;(0) table used 1.69 &plusmn; 0.13 (19 galaxies, 2025) and quoted a 69% spread between anchors. The same group&apos;s 2026 paper has 130 galaxies, 1.50 &plusmn; 0.05, and attributes its own earlier hint of evolution mostly to sample selection.
         </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>/parameter-derivations</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-30, earlier wording: Draco&apos;s limit, and what a derivation &ldquo;must&rdquo; recover</summary>
+          <div>
+          <p>Item 8 gave Draco&apos;s limit on the boost cap as about 7&ndash;11. On its modern velocity dispersion it is about 11&ndash;23 (explorer 2026-11-24). Item 1 said any first-principles derivation &ldquo;must recover &gamma; that increases with N<sub>corr</sub>&rdquo;; that rested on an analogy and is gone.</p>
+          </div>
+        </details>
+          </div>
         </section>
         <section id="from-galaxy-rotation" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/galaxy-rotation" style={{ color: 'inherit' }}>Galaxy Rotation Curves</Link></h2>
@@ -1567,6 +1576,15 @@ export default function Changelog() {
           <summary style={{ cursor: 'pointer' }}>2026-12-27, earlier wording: a heading that overstated a 2&sigma; result</summary>
           <div>
           <p>The heading read &ldquo;RAR Transition Shape: The Decisive Test &mdash; CLOSED (2026-05-21)&rdquo;. The result is a preference of about 2&sigma;.</p>
+          </div>
+        </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/galaxy-rotation" style={{ color: 'var(--color-accent-blue)' }}>/galaxy-rotation</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-30, earlier wording: a &ldquo;reason&rdquo; for a&#x2080;</summary>
+          <div>
+          <p>The page said &ldquo;Synchronism&apos;s contribution is the coherence-function mechanism that provides a reason for this scale&rdquo;. No such derivation exists, as Where the Parameters Come From says. The sentence is gone.</p>
           </div>
         </details>
           </div>
@@ -1811,6 +1829,15 @@ export default function Changelog() {
   <summary style={{ cursor: 'pointer' }}>2026-12-16 revision note: Until 2026-12-16 the planted-error intervals (0.62–0.88 and 0.12–0.38) treated 40…</summary>
   Until 2026-12-16 the planted-error intervals (0.62&ndash;0.88 and 0.12&ndash;0.38) treated 40 readings of 20 errors as independent.
 </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/research-philosophy" style={{ color: 'var(--color-accent-blue)' }}>/research-philosophy</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-30, earlier wording: string theory &ldquo;accurately describes certain observations&rdquo;</summary>
+          <div>
+          <p>It has no confirmed observation of its own. The paragraph was removed.</p>
+          </div>
+        </details>
           </div>
         </section>
         <section id="from-test-catalog" style={{ scrollMarginTop: '5rem' }}>
@@ -2130,6 +2157,15 @@ export default function Changelog() {
   <summary style={{ cursor: 'pointer' }}>2026-12-11 revision note: The page was named “Phase Boundary Visualizer” and its URL…</summary>
   <p>The page was named &ldquo;Phase Boundary Visualizer&rdquo; and its URL carried that name until 2026-10-23, when it was renamed because the old name asserted the retracted phase-boundary claim in every link (the old URL redirects). On 2026-07-23 the page was reframed to lead with the inversion: an earlier version presented the map first and the inversion as a caveat, and readers came away with the map. On 2026-12-11 the caveats moved below the bar and slider, and the two naming notes were merged.</p>
 </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/crossover-regime-visualizer" style={{ color: 'var(--color-accent-blue)' }}>/crossover-regime-visualizer</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-30, earlier wording: water and enzymes at &gamma; &asymp; 0.85</summary>
+          <div>
+          <p>The &gamma; Calculator puts them at 1.00 and 0.37. This page now uses the same values, which moves enzymes into the lowest band.</p>
+          </div>
+        </details>
           </div>
         </section>
         <section id="from-equation-walkthrough" style={{ scrollMarginTop: '5rem' }}>
@@ -2649,6 +2685,15 @@ export default function Changelog() {
           </div>
         </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/coherence-function" style={{ color: 'var(--color-accent-blue)' }}>/coherence-function</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-30, earlier wording: &ldquo;the data discriminates, just not in tanh&rsquo;s favor&rdquo;</summary>
+          <div>
+          <p>A paragraph under the table still called three curve shapes refuted. The table and the text above it had already withdrawn that: with the galaxy as the unit, SPARC does not separate them.</p>
+          </div>
+        </details>
+          </div>
         </section>
         <section id="from-fundamentals" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/fundamentals" style={{ color: 'inherit' }}>Fundamentals</Link></h2>
@@ -2713,6 +2758,15 @@ export default function Changelog() {
             <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
           <summary style={{ cursor: 'pointer' }}>2026-12-17 revision note: the count of 68 in 74 scoped to kernels put in by hand</summary>
           The page opened with &ldquo;That rules out 68 of the 74 such laws&rdquo; with no condition on the kernel, and said nobody on the project had worked out whether a scalar field escapes. The explorer worked it out on 2026-12-16: a field&apos;s Yukawa kernel escapes, and no healthy linear field can supply the smoothing at 1 pc.
+        </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/lunar-ranging-bound#two-stars" style={{ color: 'var(--color-accent-blue)' }}>/lunar-ranging-bound#two-stars</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-30, earlier wording: &ldquo;No formal error has been worked out&rdquo;</summary>
+          <div>
+          <p>Part of the error was already on file (explorer 2026-11-18): the stars with no measured velocity add about 4% at 1 pc. The page now also says what happens without &alpha; Centauri and Barnard&apos;s Star: the limit weakens about five times.</p>
+          </div>
         </details>
           </div>
         </section>
@@ -2882,6 +2936,15 @@ export default function Changelog() {
           The failures box explained successes and failures by &ldquo;density-monotonic&rdquo; targets. Sound velocity falls with density across real materials (rank correlation &minus;0.32), so that explanation is withdrawn. The successes come from proxies that contain the target.
         </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/gamma-boundary" style={{ color: 'var(--color-accent-blue)' }}>/gamma-boundary</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-30, earlier wording: two correlations with no source</summary>
+          <div>
+          <p>Atomic volume (r = 0.956) and ionization energy (r = 0.91) were listed among the top correlations. Neither could be traced to a session, so both rows are gone.</p>
+          </div>
+        </details>
+          </div>
         </section>
         <section id="from-rar-scatter" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/rar-scatter" style={{ color: 'inherit' }}>RAR Scatter</Link></h2>
@@ -3002,6 +3065,15 @@ export default function Changelog() {
           <summary style={{ cursor: 'pointer' }}>2026-12-29, earlier wording: no-signalling and the 2&radic;2 limit</summary>
           <div>
           <p>It said no-signaling alone would allow up to 2&radic;2, and that 2&radic;2 is reachable only by bringing in Hilbert-space structure. No-signalling allows 4. Information causality (Pawłowski et al. 2009) rules out values above 2&radic;2 without assuming Hilbert space. The same sentence was corrected on Two Reframes and Test Record.</p>
+          </div>
+        </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers/bell-check#chsh" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers/bell-check#chsh</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-30, earlier wording: &ldquo;every substrate built gives S &le; 2&rdquo;</summary>
+          <div>
+          <p>The page, its search entry, For Researchers, How We Handle Failure and one Honest Assessment table said every substrate built stays at S &le; 2. One did not: the global-clock construction reached 2.67, by signalling. The claim is now &ldquo;none passes 2 without signalling&rdquo;. The page also blamed one cause, relabelled angles, for both nonlocal constructions; it applies only to the grid. The count of 6 is unchanged.</p>
           </div>
         </details>
           </div>

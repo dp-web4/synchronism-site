@@ -247,7 +247,8 @@ export default function OpenTensions() {
               <ValidationBadge status="untested" />
             </div>
             <p style={{ color: 'var(--color-text-secondary)' }}>
-              6 testable protocols for MRH-based (Markov Relevancy Horizon) measurement theory. Requires dedicated experiments.
+              Six kinds of experiment, not six ready protocols. One was run and gave no support, and one was closed without being run. The other four can&apos;t be run as written, because the measurement idea behind them (the MRH, or Markov Relevancy Horizon) gives no rate to look for.{' '}
+              <Link href="/quantum-predictions" style={{ color: 'var(--color-accent-blue)' }}>What happened to each</Link>.
             </p>
           </div>
 

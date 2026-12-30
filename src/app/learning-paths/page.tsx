@@ -77,8 +77,8 @@ function PathCard({ path, kind }: { path: PathEntry; kind: 'path' | 'track' }) {
       {path.name === 'Beginner' && (
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0.75rem 0 0' }}>
           <strong>Try it hands-on (optional, not a path step):</strong>{' '}
-          <Link href="/coherence-explorer" style={{ color: path.color }}>Coherence Explorer</Link> (drag the sliders, watch C change). The{' '}
-          <Link href="/galaxy-plotter" style={{ color: path.color }}>Galaxy Curve Plotter</Link> is already step 3 above.
+          <Link href="/coherence-explorer" style={{ color: path.color }}>Coherence Explorer</Link> (drag the sliders, watch C change).{' '}
+          <Link href="/ai-group-experiment" style={{ color: path.color }}>Swapping the members of an AI group</Link> is a short read about an experiment.
         </p>
       )}
       <div style={{ marginTop: '1rem' }}>

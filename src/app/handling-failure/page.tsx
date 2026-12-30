@@ -47,7 +47,7 @@ export default function HandlingFailure() {
           <li>The same cap is too low for dark-matter-dominated galaxies (TEST-10).</li>
           <li>The framework&apos;s own &#x03B3; = 2 fits galaxies worse than MOND, by about 2&sigma;.</li>
           <li>No &#x03B3; tested fits both galaxies and the Cassini tracking of Saturn (TEST-25).</li>
-          <li>Every substrate built stays at or below the classical Bell limit, which experiments exceed. This is a construction check, not a data test.</li>
+          <li>No substrate built passes the classical Bell limit without signalling, and experiments do. This is a construction check, not a data test.</li>
         </ul>
         <p>
           <Link href="/honest-assessment#refutation-ledger" style={{ color: 'var(--color-accent-blue)' }}>The table with the evidence</Link>

@@ -27,8 +27,7 @@ export default function RefutationLedger() {
         failed, on a separate axis: a <em>boost ceiling</em> or <em>pin</em> the framework asserted (framework-specific), a
         <em> registration</em> the framework&apos;s own lever never predicted (unmeetable registration), a function
         <em> inherited from MOND</em> that fails the same instrument, or a <em>construction check</em> (a theorem, not data).
-        The class table lower on the Honest Assessment uses the same words. (Explained 2026-10-10 after a technical-writer
-        persona tried to fit them into the nine badges.)
+        The class table lower on the Honest Assessment uses the same words.
       </p>
       <div style={{ overflowX: 'auto' }}>
         <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.8rem' }}>
@@ -48,21 +47,29 @@ export default function RefutationLedger() {
               <tr key={r.n}>
                 <td style={td}>{r.n}</td>
                 <td style={td}>{r.what}</td>
-                <td style={{ ...td, whiteSpace: 'nowrap' }}>{r.ids}</td>
+                <td style={{ ...td, minWidth: '5.5rem' }}>{r.ids}</td>
                 <td style={td}>{r.root}</td>
                 <td style={td}>{r.whichC}</td>
                 <td style={td}>{r.data}</td>
-                <td style={td}>{r.convention}</td>
+                <td style={td}>{r.short}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
-      <p id="test10-one-statement" style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', maxWidth: '75ch', marginTop: '0.9rem', scrollMarginTop: '5rem' }}>
-        <strong style={{ color: '#f87171' }}>Note on #2 (added 2026-11-11).</strong> {TEST10_ONE_STATEMENT}
-      </p>
-      <p id="lensing-ceiling" style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', maxWidth: '75ch', marginTop: '0.9rem', scrollMarginTop: '5rem' }}>
-        <strong style={{ color: '#f87171' }}>Note on #1&ndash;#2: the convention question has a data answer (added 2026-09-25).</strong>{' '}
+      <details id="row-notes" style={{ marginTop: '0.9rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)', maxWidth: '75ch', scrollMarginTop: '5rem' }}>
+        <summary style={{ cursor: 'pointer' }}>Row by row: the full notes behind the last column</summary>
+        {REFUTATION_ROWS.filter((r) => r.convention !== 'None.').map((r) => (
+          <p key={r.n}><strong>#{r.n} ({r.ids}).</strong> {r.convention}</p>
+        ))}
+      </details>
+      <details id="test10-one-statement" style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', maxWidth: '75ch', marginTop: '0.6rem', scrollMarginTop: '5rem' }}>
+        <summary style={{ cursor: 'pointer' }}>#2 in one statement: how many galaxies exceed the cap, at each cap</summary>
+        <p>{TEST10_ONE_STATEMENT}</p>
+      </details>
+      <details id="lensing-ceiling" style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', maxWidth: '75ch', marginTop: '0.6rem', scrollMarginTop: '5rem' }}>
+        <summary style={{ cursor: 'pointer' }}>#1 and #2: weak lensing fails every cap built from &Omega;<sub>m</sub>, under two conditions</summary>
+        <p>
         On SPARC, whether the cap kills depends on which cosmic ratio sets it: 1/&Omega;<sub>m</sub> = 3.17 (the site&apos;s),
         (&Omega;<sub>m</sub>&minus;&Omega;<sub>b</sub>)/&Omega;<sub>b</sub> = 5.39, or &Omega;<sub>m</sub>/&Omega;<sub>b</sub> = 6.39.
         Galaxy&ndash;galaxy weak lensing reaches far lower accelerations than rotation curves. The KiDS-1000 lensing RAR
@@ -81,7 +88,8 @@ export default function RefutationLedger() {
         Whether this changes the headline count is the project lead&apos;s decision (&ldquo;dp&rdquo; on this site); the count stays at {REFUTATIONS_EXECUTED}.
         First set out by the explorer on 2026-09-02 and left off every page but one until today. Recomputed with the hidden-baryon allowance in{' '}
         <code>maintainer/scripts/lensing_ceiling_every_convention.py</code> (+ <code>_output.txt</code>).
-      </p>
+        </p>
+      </details>
     </div>
   );
 }

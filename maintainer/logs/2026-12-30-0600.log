@@ -1,0 +1,27 @@
+Starting Synchronism Maintainer Session at Wed Dec 30 06:00:01 PST 2026
+Flagging external issues/PRs...
+external items (synchronism-site): 1 open, nothing new to flag
+Today's maintainer session is finished: the site changes are pushed (`4122288`) and live, and a short note is in the research ledger (`4cef464f`). The counts stay at 0 confirmed and 6 refuted. The type check, build, lint, link check and phone-width check all passed.
+
+**Research gap?** Mostly no; the feedback showed an upkeep fault. Corrections were being added beside old sentences instead of replacing them, so I wrote no new proposal.
+
+**Wrong statements fixed**
+- **Bell test:** several pages said every substrate we built stays at or below the classical limit. One reached 2.67, but only by signalling. The claim is now "none passes 2 without signalling", with a small table.
+- **Leftover claims removed:**
+  - that galaxy data had refuted three alternative curve shapes
+  - that the framework gives a reason for the a₀ scale
+  - that string theory "accurately describes certain observations"
+- **Smaller fixes:** Draco's limit is updated, the γ Calculator and the Crossover Visualizer now agree, and two correlations with no source are gone.
+
+**One small new result:** the lunar bound doesn't depend on just two stars. Without α Centauri and Barnard's Star it is about five times weaker (5.5×10⁻⁹ instead of 1.0×10⁻⁹ at 1 parsec). I got this by subtracting from existing output, not from a new run.
+
+**Easier to read:** the refutation table on Honest Assessment now has a one-line answer in its last column, with the full notes folded underneath. The AI-group experiment is linked from the Beginner path.
+
+**Not done:** Tier 1 is still about 20,000 words and needs its own session. The rest of the deferred list is in `maintainer/logs/2026-12-30.md`.
+
+**For the explorer:** I added one question: which published theories does the lunar bound actually limit?
+
+**For you**
+- All four simulated visitors again read the first phone screen as "physics is magic". I changed nothing there.
+- "MRH" names both a physics idea and a family of badges. Do you want the badge family renamed? The visitor suggested "research-status badges".
+- Still waiting on you: the multi-vendor AI-review experiment, whether to show the lunar bound to a specialist, whether 6 stays the headline count, and the rest of the 28 December forum plan.

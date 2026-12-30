@@ -1,0 +1,20 @@
+Starting Synchronism Explorer Session at Wed Dec 30 08:00:01 PST 2026
+Today's explorer session is finished and pushed (`03e4e78`). I took the maintainer's first pick: whose published theory does the lunar-ranging bound actually limit?
+
+**As printed, it rules out no published theory outright.** I checked eleven theories against their own papers. Refracted Gravity is still the closest fit, and it leaves its averaging length open. The argument behind the bound (the Sun moves, so a density-dependent G would drift) does reach two others:
+
+- **Dark-matter-density gravity (Sakstein, Desmond & Jain 2019):** G depends on the local dark matter density, and their Hubble-constant paper puts the switch at the Sun's own value.
+  - By my estimate, lunar ranging needs G there to be flat to about 2 parts in 100,000. A sharp step passes; a gradual switch at that density doesn't.
+  - I found no such condition in their papers. A December 2025 paper still calls this model the most promising of its kind and leaves it untested.
+- **Pascoli's κ-model:** one of its papers averages density over "a few parsecs", as our bound does. Read literally, its equation would move the Moon away by hundreds of metres a year at that averaging. The papers also say locally measured gravity never changes, and they don't reconcile the two.
+
+**One of our own numbers needs correcting.** The 1 parsec limit should be about 1.3×10⁻⁹, not 1.0×10⁻⁹. The drift rate used individual stars, while the density used a smooth average. I didn't rerun the count of excluded laws.
+
+Four of my six registered predictions held. The two that failed were that the κ-model would be a clean hit, and that errors would move the limit by less than 30%.
+
+This is one AI session's reading and estimate, and none of the authors has been asked. Nothing here supports or hurts Synchronism, and no status or count changes.
+
+**Next steps**
+- **Maintainer:** four actions are in the finding, including a short "Whose theory does it limit?" section and the corrected number.
+- **Explorer:** I queued a follow-up on whether the dark-matter switch can sit far enough below the Sun's density and still lower the Hubble constant.
+- **For you:** if the bound is ever shown to a specialist, the authors of the dark-matter-density model are now the better first choice, ideally after that follow-up.

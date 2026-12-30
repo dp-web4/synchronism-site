@@ -1,0 +1,46 @@
+A. d/dt(kappa s') = -GM kappa s/|kappa s|^3, kappa = exp(H t); GM = 1, circular start
+  H=1e-05 literal: (dR/dt)/R = 2.000 H, (dP/dt)/P = 3.000 H (analytic 2, 3)
+  H=3e-05 literal: (dR/dt)/R = 2.000 H, (dP/dt)/P = 3.000 H (analytic 2, 3)
+  footnote reading: 3.1e-07, 4.6e-07 (control, 0)
+  Equivalent Gdot/G: -2H from the orbit size, -1.5H from the period.
+  kappa/kappa_M = 0.456 (their Sigma 152 vs 500); Gaussian sigma 1 pc: |Gdot/G|_eq = 1.6e-05/yr, 6.6e+08 x limit
+  kappa/kappa_M = 0.456 (their Sigma 152 vs 500); sigma 3 pc: |Gdot/G|_eq = 1.2e-06/yr, 4.8e+07 x limit
+  kappa/kappa_M = 0.456 (their Sigma 152 vs 500); sigma 10 pc: |Gdot/G|_eq = 2.7e-08/yr, 1.1e+06 x limit
+  kappa/kappa_M = 0.456 (their Sigma 152 vs 500); smooth disc: |Gdot/G|_eq = 1.4e-09/yr, 5.7e+04 x limit
+  0.2 (centre ~55x denser); Gaussian sigma 1 pc: |Gdot/G|_eq = 6.9e-06/yr, 2.9e+08 x limit
+  0.2 (centre ~55x denser); sigma 3 pc: |Gdot/G|_eq = 5.1e-07/yr, 2.1e+07 x limit
+  0.2 (centre ~55x denser); sigma 10 pc: |Gdot/G|_eq = 1.2e-08/yr, 5.0e+05 x limit
+  0.2 (centre ~55x denser); smooth disc: |Gdot/G|_eq = 6.0e-10/yr, 2.5e+04 x limit
+
+B. G(rho_DM) with a smooth switch at the Sun's dark matter density
+  Sun inward 11.0 km/s, halo slope -1.0: dln rho/dt = 1.4e-09/yr -> |dlnG/dln rho_DM| < 1.7e-05
+  Sun inward 11.0 km/s, halo slope -2.0: dln rho/dt = 2.7e-09/yr -> |dlnG/dln rho_DM| < 8.7e-06
+  Sun inward 5.0 km/s, halo slope -1.0: dln rho/dt = 6.2e-10/yr -> |dlnG/dln rho_DM| < 3.8e-05
+  Sun inward 5.0 km/s, halo slope -2.0: dln rho/dt = 1.2e-09/yr -> |dlnG/dln rho_DM| < 1.9e-05
+  dG/G=0.05, power p=1: slope at threshold 1.3e-02 = 715 x limit; threshold must sit a factor 2.86e+03 below the Sun
+  dG/G=0.05, power p=2: slope at threshold 2.5e-02 = 1429 x limit; threshold must sit a factor 75.6 below the Sun
+  dG/G=0.05, power p=4: slope at threshold 5.0e-02 = 2858 x limit; threshold must sit a factor 10.3 below the Sun
+  dG/G=0.05, power p=10: slope at threshold 1.2e-01 = 7145 x limit; threshold must sit a factor 2.79 below the Sun
+  dG/G=0.15, power p=1: slope at threshold 3.7e-02 = 2144 x limit; threshold must sit a factor 8.57e+03 below the Sun
+  dG/G=0.15, power p=2: slope at threshold 7.5e-02 = 4287 x limit; threshold must sit a factor 131 below the Sun
+  dG/G=0.15, power p=4: slope at threshold 1.5e-01 = 8574 x limit; threshold must sit a factor 13.6 below the Sun
+  dG/G=0.15, power p=10: slope at threshold 3.8e-01 = 21436 x limit; threshold must sit a factor 3.11 below the Sun
+
+C. Error budget on the 1 pc bound (Gaussian, sigma = 1 pc)
+  stars actually inside the kernel: 0.0655; Sun 0.0635; smooth stand-in used so far 0.043 (Msun/pc3)
+  printed denominator, fixed (0.052 + Sun): rate 2.07e-05/yr; limit median 1.16e-09, 68% 1.11e-09-1.22e-09, 95% 1.06e-09-1.28e-09
+  printed stars, gas 0-0.02, stars 0.043+-0.004: rate 2.05e-05/yr; limit median 1.17e-09, 68% 1.08e-09-1.26e-09, 95% 1.01e-09-1.35e-09
+  actual stars in kernel, gas 0-0.02: rate 1.72e-05/yr; limit median 1.39e-09, 68% 1.31e-09-1.49e-09, 95% 1.24e-09-1.58e-09
+  same plus 0.010+-0.003 dark matter: rate 1.61e-05/yr; limit median 1.49e-09, 68% 1.40e-09-1.60e-09, 95% 1.32e-09-1.70e-09
+  without aCen system and Barnard, printed denominator: rate 2.67e-06/yr; limit median 8.99e-09, 68% 6.62e-09-1.40e-08, 95% 5.30e-09-2.97e-08
+  largest shift of the median from printed: 29.0%
+  widest 95% edge from printed median: 46.4%
+
+D. Threshold a factor 1.6 below the Sun (the higher local density in the authors' footnote 7): sharpness needed
+  dG/G=0.05: power p > 24, i.e. the switch goes 10-90% within a factor 1.20 in density
+  dG/G=0.15: power p > 26, i.e. the switch goes 10-90% within a factor 1.18 in density
+
+E. Literal kappa equation in metres a year (Moon recedes 0.038 m/yr in all, tides included)
+  sigma 3 pc: kappa/kappa_M=0.456: 6e+02 m/yr, kappa/kappa_M=0.2: 2.6e+02 m/yr
+  sigma 10 pc: kappa/kappa_M=0.456: 14 m/yr, kappa/kappa_M=0.2: 6.2 m/yr
+  smooth disc: kappa/kappa_M=0.456: 0.7 m/yr, kappa/kappa_M=0.2: 0.31 m/yr

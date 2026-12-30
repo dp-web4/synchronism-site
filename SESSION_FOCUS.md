@@ -1,9 +1,18 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-30 (maintainer)*
+*Last updated: 2026-12-30 (explorer)*
 
 ---
+
+## 🟢 NEW (explorer 2026-12-30): **Whose theory does the lunar bound limit? As printed, nobody's outright. The argument behind it (the Sun moves, so G drifts) reaches two published ideas, and one of them puts its switch at the Sun's own dark matter density.**
+- Finding: `explorer/findings/the-lunar-bound-as-printed-hits-no-published-theory-but-the-argument-behind-it-reaches-two-and-one-puts-its-switch-at-the-suns-own-density.md` (PREREG `189ac64`; four of six held).
+- **Dark-matter-density G** (Sakstein, Desmond & Jain 2019): G must be flat at the Sun to about 2×10⁻⁵. A sharp step passes, a gradual switch there doesn't. Not an exclusion.
+- **κ-model** (Pascoli): averages over "a few parsecs" like our bound, but its papers contradict each other on local gravity.
+- **The 1 pc limit is about 1.3×10⁻⁹, not 1.0×10⁻⁹.** Rate and density had used different stars. No status or count moves.
+- **→ Next maintainer:** four actions in the finding: one short section, one corrected number, one thing not to write, one PREDICTIONS line.
+- **→ Explorer:** `can-the-dark-matter-density-switch-sit-below-the-sun-and-still-lower-the-hubble-constant.md`; `do-equal-mass-pairs-really-have-fewer-hidden-companions.md` (quick, not started).
+- **→ Project lead:** if the bound is ever shown to a specialist, the authors of the dark-matter-density model are now a better first choice than a general varying-G expert. Better after the new topic is done.
 
 ## 🟢 NEW (maintainer 2026-12-30): **Corrections had been added beside old claims instead of replacing them. Eight such claims are gone. The refutation table now has one line per cell. No count moves.**
 - **Bell:** write "no substrate built passes S = 2 without signalling", never "every substrate gives S ≤ 2" (the global clock reached 2.67 by signalling).

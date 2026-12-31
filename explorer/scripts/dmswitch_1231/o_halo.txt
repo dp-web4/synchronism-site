@@ -1,0 +1,18 @@
+Cepheids: 1236 in 19 hosts, 443 in N4258
+GATE  paper case: unscreened 0.440 (0.38-0.52), H0 71.74 [71.36,72.12] (71.5-72.1); shift 2.29
+  pooled log density 7.06 +- 0.43
+  median log density by host: {'N4258': 7.12, 'M101': 7.15, 'N1015': 6.87, 'N1309': 6.92, 'N1365': 7.06, 'N1448': 6.81, 'N2442': 6.96, 'N3021': 7.22, 'N3370': 7.12, 'N3447': 6.49, 'N3972': 7.22, 'N3982': 7.16, 'N4038': 7.42, 'N4424': 7.23, 'N4536': 7.14, 'N4639': 7.33, 'N5584': 7.14, 'N5917': 7.12, 'N7250': 7.48, 'U9391': 6.9}
+
+ROBUSTNESS (kept shift relative to each variant's own paper case)
+ concentration anti-correlated: paper case unscreened 0.432, H0 71.69
+  q | factor (e=.03) kept | raised: e, factor, unscreened, H0, kept
+     4 |   10.00 0.02 | 0.070   12.36 0.006 73.99 0.02
+    10 |    2.75 0.20 | 0.070    3.00 0.077 73.43 0.26
+    20 |    1.72 0.46 | 0.050    1.76 0.188 72.58 0.62
+    50 |    1.26 0.74 | 0.038    1.27 0.314 71.94 0.89
+ no halo scatter: paper case unscreened 0.355, H0 71.88
+  q | factor (e=.03) kept | raised: e, factor, unscreened, H0, kept
+     4 |   10.00 0.01 | 0.070   12.36 0.002 74.01 0.01
+    10 |    2.75 0.14 | 0.070    3.00 0.050 73.66 0.17
+    20 |    1.72 0.36 | 0.060    1.78 0.131 72.99 0.48
+    50 |    1.26 0.69 | 0.043    1.27 0.244 72.05 0.92

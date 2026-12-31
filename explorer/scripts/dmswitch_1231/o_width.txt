@@ -1,0 +1,19 @@
+Cepheids: 1236 in 19 hosts, 443 in N4258
+GATE  paper case: unscreened 0.440 (0.38-0.52), H0 71.74 [71.36,72.12] (71.5-72.1); shift 2.29
+  pooled log density 7.06 +- 0.43
+  median log density by host: {'N4258': 7.12, 'M101': 7.15, 'N1015': 6.87, 'N1309': 6.92, 'N1365': 7.06, 'N1448': 6.81, 'N2442': 6.96, 'N3021': 7.22, 'N3370': 7.12, 'N3447': 6.49, 'N3972': 7.22, 'N3982': 7.16, 'N4038': 7.42, 'N4424': 7.23, 'N4536': 7.14, 'N4639': 7.33, 'N5584': 7.14, 'N5917': 7.12, 'N7250': 7.48, 'U9391': 6.9}
+ extra host scatter 0: typical width 0.37 dex; paper case unscreened 0.440, H0 71.74; step/2.8 unscreened 0.117
+  q | factor (e=.03) kept | raised: e, factor, unscreened, H0, kept
+     4 |   10.00 0.03 | 0.070   12.36 0.010 73.96 0.03
+    10 |    2.75 0.27 | 0.067    2.98 0.109 73.18 0.37
+    20 |    1.72 0.54 | 0.045    1.75 0.233 72.41 0.71
+ extra host scatter 0.25: typical width 0.44 dex; paper case unscreened 0.452, H0 71.73; step/2.8 unscreened 0.153
+  q | factor (e=.03) kept | raised: e, factor, unscreened, H0, kept
+     4 |   10.00 0.05 | 0.070   12.36 0.019 73.89 0.06
+    10 |    2.75 0.34 | 0.055    2.93 0.147 72.95 0.47
+    20 |    1.72 0.60 | 0.041    1.75 0.270 72.30 0.75
+ extra host scatter 0.37: typical width 0.52 dex; paper case unscreened 0.461, H0 71.74; step/2.8 unscreened 0.184
+  q | factor (e=.03) kept | raised: e, factor, unscreened, H0, kept
+     4 |   10.00 0.08 | 0.070   12.36 0.029 73.81 0.10
+    10 |    2.75 0.41 | 0.051    2.90 0.179 72.73 0.57
+    20 |    1.72 0.65 | 0.039    1.74 0.297 72.21 0.79

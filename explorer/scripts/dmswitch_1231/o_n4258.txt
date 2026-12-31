@@ -1,0 +1,10 @@
+Cepheids: 1236 in 19 hosts, 443 in N4258
+GATE  paper case: unscreened 0.440 (0.38-0.52), H0 71.74 [71.36,72.12] (71.5-72.1); shift 2.29
+  pooled log density 7.06 +- 0.43
+  median log density by host: {'N4258': 7.12, 'M101': 7.15, 'N1015': 6.87, 'N1309': 6.92, 'N1365': 7.06, 'N1448': 6.81, 'N2442': 6.96, 'N3021': 7.22, 'N3370': 7.12, 'N3447': 6.49, 'N3972': 7.22, 'N3982': 7.16, 'N4038': 7.42, 'N4424': 7.23, 'N4536': 7.14, 'N4639': 7.33, 'N5584': 7.14, 'N5917': 7.12, 'N7250': 7.48, 'U9391': 6.9}
+
+N4258 (taken as fully screened in the paper)
+  below 1e7: 0.382; no halo scatter: 0.287; radii kpc [ 2.3  6.7 17.4]
+  weight .12 (R19): paper case kept 0.88; step/2.8 0.21 (without 0.25); step/10 0.00 (without 0.00); q=10 raised 0.30
+  weight 1/3: paper case kept 0.67; step/2.8 0.16 (without 0.25); step/10 0.00 (without 0.00); q=10 raised 0.22
+  sole anchor: paper case kept 0.04; step/2.8 0.03 (without 0.25); step/10 0.00 (without 0.00); q=10 raised -0.02

@@ -1,0 +1,44 @@
+OPTICAL
+stars with both bands: 1500 of 1679
+  same stars, infrared W_H: delta +0.092 [+0.054,+0.117] mag, +2.7 sigma; 95% limit delta<0.137, dG/G<0.0284
+  same stars, optical W_I = I - 1.3 (V-I): delta -0.070 [-0.103,-0.050] mag, -2.5 sigma; 95% limit delta<0.035, dG/G<0.0072
+  optical, 19 hosts: delta -0.077 [-0.118,-0.049] mag, -2.2 sigma; 95% limit delta<0.044, dG/G<0.0091
+  optical, N4258: delta -0.018 [-0.092,+0.048] mag, -0.8 sigma; 95% limit delta<0.210, dG/G<0.0438
+  optical, P > 15 d: delta -0.067 [-0.110,-0.037] mag, -1.9 sigma; 95% limit delta<0.060, dG/G<0.0125
+COLOUR
+  dust coefficient 0.0 instead of .386: delta +0.105 [+0.070,+0.128] mag, +3.3 sigma; 95% limit delta<0.148, dG/G<0.0307
+  dust coefficient 0.2 instead of .386: delta +0.096 [+0.060,+0.120] mag, +2.9 sigma; 95% limit delta<0.140, dG/G<0.0290
+  dust coefficient 0.55 instead of .386: delta +0.081 [+0.040,+0.109] mag, +2.3 sigma; 95% limit delta<0.132, dG/G<0.0274
+  V-I itself in place of W (positive = outer bluer): delta +0.088 [+0.059,+0.106] mag, +4.6 sigma; 95% limit delta<0.125, dG/G<0.0258
+CROWD
+  inner third removed: delta +0.065 [-0.012,+0.125] mag, +1.5 sigma; 95% limit delta<0.192, dG/G<0.0401
+  outer third removed: delta +0.151 [+0.079,+0.212] mag, +2.3 sigma; 95% limit delta<0.262, dG/G<0.0550
+  less crowded half (small listed error): delta +0.098 [+0.050,+0.134] mag, +2.2 sigma; 95% limit delta<0.161, dG/G<0.0336
+  more crowded half: delta +0.021 [-0.065,+0.096] mag, +0.2 sigma; 95% limit delta<0.168, dG/G<0.0350
+HOSTS
+  N4258  n=443 delta +0.053 [-0.023,+0.117] +1.1 sigma
+  M101   n=259 delta +0.028 [-0.203,+0.201] +1.1 sigma
+  N1015  n= 18 delta +0.006 [-0.242,+0.248] -0.1 sigma
+  N1309  n= 53 delta -0.010 [-0.248,+0.211] +0.0 sigma
+  N1365  n= 46 delta -0.057 [-0.279,+0.195] -1.0 sigma
+  N1448  n= 73 delta +0.038 [-0.159,+0.189] +1.0 sigma
+  N2442  n=177 delta +0.109 [-0.021,+0.257] +1.0 sigma
+  N3021  n= 16 delta +0.009 [-0.253,+0.252] +0.2 sigma
+  N3370  n= 73 delta +0.042 [-0.219,+0.278] +0.3 sigma
+  N3447  n=101 delta +0.114 [+0.005,+0.223] +1.3 sigma
+  N3972  n= 52 delta +0.128 [-0.077,+0.303] +1.3 sigma
+  N3982  n= 27 delta +0.046 [-0.204,+0.259] +0.7 sigma
+  N4038  n= 29 delta +0.114 [-0.191,+0.346] +1.6 sigma
+  N4424  n=  9 delta -0.069 [-0.323,+0.194] -0.9 sigma
+  N4536  n= 40 delta -0.016 [-0.263,+0.228] -0.3 sigma
+  N4639  n= 30 delta -0.288 [-0.389,-0.212] -2.8 sigma
+  N5584  n=165 delta +0.215 [+0.133,+0.294] +2.6 sigma
+  N5917  n= 14 delta -0.157 [-0.353,+0.037] -1.4 sigma
+  N7250  n= 21 delta +0.081 [-0.218,+0.328] +1.3 sigma
+  U9391  n= 33 delta +0.000 [-0.210,+0.195] +0.1 sigma
+  switch at 1e7/0.25: delta +0.161 [+0.084,+0.231] mag, +2.3 sigma; 95% limit delta<0.282, dG/G<0.0593
+  switch at 1e7/0.5: delta +0.106 [+0.058,+0.141] mag, +2.5 sigma; 95% limit delta<0.174, dG/G<0.0362
+  switch at 1e7/1.0: delta +0.088 [+0.051,+0.113] mag, +2.6 sigma; 95% limit delta<0.135, dG/G<0.0280
+  switch at 1e7/2.0: delta +0.080 [+0.039,+0.108] mag, +2.2 sigma; 95% limit delta<0.132, dG/G<0.0273
+  switch at 1e7/4.0: delta +0.049 [-0.008,+0.117] mag, +1.6 sigma; 95% limit delta<0.166, dG/G<0.0346
+SHUFFLE n=420: mean delta -0.002, sd 0.062; delta>=.088 in 34; z>=2.6 in 13; |z|>=2.6 in 26

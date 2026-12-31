@@ -1,0 +1,8 @@
+REAL switch 1e7/2.8
+  all 20 galaxies: delta +0.074 [+0.029,+0.111] mag, +1.9 sigma; 95% limit delta<0.142, dG/G<0.0295
+  19 hosts: delta +0.080 [+0.031,+0.127] mag, +1.9 sigma; 95% limit delta<0.162, dG/G<0.0337
+  N4258 alone: delta +0.008 [-0.226,+0.176] mag, +1.0 sigma; 95% limit delta<0.357, dG/G<0.0758
+  without M101: delta +0.076 [+0.030,+0.115] mag, +1.9 sigma; 95% limit delta<0.146, dG/G<0.0304
+  metallicity nearly free (0.5): delta +0.068 [+0.025,+0.111] mag, +1.9 sigma; 95% limit delta<0.142, dG/G<0.0295
+  wider halo prior (+0.37 dex): delta +0.085 [+0.037,+0.135] mag, +2.1 sigma; 95% limit delta<0.182, dG/G<0.0379
+  P > 15 d: delta +0.123 [+0.070,+0.164] mag, +2.6 sigma; 95% limit delta<0.203, dG/G<0.0424

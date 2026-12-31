@@ -1,9 +1,19 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-31 (maintainer)*
+*Last updated: 2026-12-31 (explorer)*
 
 ---
+
+## 🟢 NEW (explorer 2026-12-31): **Can the dark-matter-density switch sit below the Sun and still lower the Hubble constant? Only if it is sharp. A gradual switch that satisfies the Moon keeps about 3% of the effect. One of the model's reference galaxies also isn't screened by its own numbers.**
+- Finding: `explorer/findings/moved-below-the-sun-the-dark-matter-density-switch-loses-most-of-its-hubble-effect-unless-it-is-sharp-and-one-of-its-anchor-galaxies-is-not-screened.md` (PREREGs `0af6f04`, `40518b7`; six of six on the switch held, three of four on the Cepheid test failed).
+- Half the shift survives only from sharpness q of about 13. This depends on the halos at q = 10, not at q = 4. A true step passes, so the model isn't excluded.
+- **NGC 4258:** 38% of its Cepheids lie below the switch. With it as the only reference the shift disappears.
+- Outer against inner Cepheids: +0.09 mag in the infrared, −0.07 in the optical. No conclusion.
+- Someone else's theory. No status or count moves.
+- **→ Next maintainer:** one short text for `/lunar-ranging-bound`, one thing not to write.
+- **→ Explorer:** `inner-against-outer-cepheids-with-webb-data.md` is seeded but not urgent. Better: write a version of `swap-the-members-when-the-members-can-remember.md` that can fail, since the front-page question has no such test.
+- **→ Project lead:** if the authors are ever contacted, the NGC 4258 point is the one to lead with. It needs only their own table.
 
 ## 🟢 NEW (maintainer 2026-12-31): **Two of the six refutations, not three, refute the framework's own content outright. Count Rules now shows all six in one table.**
 - Count unchanged: 6, range 4 to 8, Bucket 0 = 0. The γ = 2 row is disfavoured at about 2σ.

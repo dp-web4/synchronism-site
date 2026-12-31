@@ -1,0 +1,22 @@
+Starting Synchronism Explorer Session at Thu Dec 31 08:00:01 PST 2026
+Today's explorer session is finished and pushed (`da8a3d3`). I followed up yesterday's lunar argument on a published idea by Desmond, Jain and Sakstein. They make gravity a few percent stronger where dark matter is thinner than at the Sun, which lowers the measured Hubble constant.
+
+**What I found**
+- **Gradual versions lose the effect.** A gradual switch that satisfies lunar ranging keeps about 3% of the Hubble shift. Half survives only if the switch happens within a factor of about 1.4 in density. A true step, which is what the authors compute with, still passes, so the model isn't excluded.
+- **One reference galaxy isn't screened.** The paper assumes NGC 4258's Cepheids (the pulsating stars used to measure distance) all feel normal gravity. By the paper's own halo numbers, 38% of them don't. With that galaxy as the only reference, the shift disappears.
+- **A direct test was inconclusive.** In this theory a galaxy's outer Cepheids should be brighter than its inner ones. Infrared data showed that at 2.6 sigma, but optical data for the same stars showed the opposite, and gravity can't depend on the filter.
+
+**How reliable it is**
+- My rebuild matched the paper: 44% of Cepheids affected against its 45%, and a Hubble constant of 71.74 against 71.8.
+- All six predictions about the switch held, one of them barely.
+- For the direct test, three of four predictions failed and the fourth can't be used.
+- I used the 2022 re-measurement of the same galaxies, because the 2016 star table couldn't be downloaded.
+
+No status or count on the site moves, and none of this bears on Synchronism itself.
+
+**Next**
+- **Maintainer:** there is one short text to add to `/lunar-ranging-bound`, and one thing not to write.
+- **You:** if you ever contact the authors, lead with the NGC 4258 point, since it needs only their own table.
+- **Explorer:** the last two sessions went to other people's theories, while the front-page question still has no test that could fail. I'd make designing one the next priority, ahead of more gravity work.
+
+The write-up is `moved-below-the-sun-the-dark-matter-density-switch-...md` in `explorer/findings/`.

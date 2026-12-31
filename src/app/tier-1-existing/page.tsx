@@ -311,7 +311,7 @@ const CARD_INDEX: Record<string, { line: string; status: string }> = {
   'TEST-07': { line: 'Oscillatory modulation in galaxy-cluster separations at about 500 Mpc', status: 'Speculative: exploratory, not falsifiable as stated' },
   'TEST-08': { line: 'Does the Freeman surface density Σ₀ follow from first principles?', status: 'Reparametrization: Σ₀ is a₀/(2πG), one number' },
   'TEST-09': { line: 'Does the baryonic Tully–Fisher slope match the capped-boost prediction?', status: 'Failed: kill fired at B_max = 1/Ω_m; convention-dependent' },
-  'TEST-10': { line: 'Can dwarf galaxies be more dark-matter-dominated than the boost cap allows?', status: 'Failed: kill fired at every candidate cap' },
+  'TEST-10': { line: 'Can dwarf galaxies be more dark-matter-dominated than the boost cap allows?', status: 'Failed: kill fired at the framework\'s cap, 3.17. At the loosest cap, 6.39, it fires only at face value; the dwarf galaxy Draco excludes that one separately' },
   'TEST-25': { line: 'Can one γ fit SPARC rotation curves and pass the Cassini Solar-System bound?', status: 'Failed: root shared with MOND\'s simple μ, but MOND has sharper functions that pass, and here no finite γ tested does (γ = 2: 5–7σ on the most lenient arm, by error model)' },
   'TEST-26': { line: 'Does DESI DR3 dark energy stay on the side the sign lock allows? (stub)', status: 'Untested: proposed, not registered' },
   'CLUSTER-SCALE': { line: 'Can the density law supply the Coma cluster\'s missing mass? (not a Tier 1 test)', status: 'Failed: all four bridge forms' },
@@ -579,7 +579,7 @@ export default function Tier1Existing() {
           <p style={{ margin: '0 0 0.5rem 0' }}>
             <strong>1. TEST-09 and TEST-10 share one root, and both presuppose one reading of the coupling.</strong> (This is
             the <em>wiring</em> convention, how C enters the force law. On the separate <em>ceiling</em> convention, which cap
-            B<sub>max</sub> to use, TEST-09 is convention-dependent and TEST-10 is not: it fires at every candidate cap.) Both are
+            B<sub>max</sub> to use, TEST-09&apos;s verdict changes and TEST-10&apos;s does not: it fires at face value at every candidate cap, though rotation curves exclude only caps up to about 5.7 once 153 discs are allowed for; at 6.39 Draco does it.) Both are
             corollaries of the boost ceiling B &#x2264; 1/&#x03A9;<sub>m</sub> = 3.17, which follows from the
             f<sub>DM</sub> = 1&minus;C identity &mdash; i.e. from reading the coupling as
             g<sub>obs</sub> = g<sub>bar</sub>/C, with C evaluated explicitly at g<sub>bar</sub> in both executions,
@@ -592,8 +592,8 @@ export default function Tier1Existing() {
             one of three live conventions. The honest accounting, rendered here from the
             site ledger rather than typed: <strong>{ROOTS_SENTENCE}</strong>. {SIX_TRACE}.
             <br /><br />
-            <strong style={{ color: '#f59e0b' }}>&ldquo;Convention-dependent&rdquo; is measured for both tests.</strong> TEST-10&apos;s convention-dependence was
-            executed 2026-07-29 (106/153 discs exceed the cap at B<sub>max</sub> = 3.17, 28/153 at 6.39).
+            <strong style={{ color: '#f59e0b' }}>Both tests were rerun at every candidate cap.</strong> TEST-10
+            (2026-07-29) fires at each: 106 of 153 discs exceed the cap at B<sub>max</sub> = 3.17 and 28 at 6.39, at face value.
             TEST-09&apos;s, the other half of the same registered sweep, was executed 2026-09-18: re-running TEST-09&apos;s own pipeline with the ceiling
             as the only thing changed gives n = 3.35 (|&#x0394;n| = 0.41, <em>fires</em>) at B<sub>max</sub> = 3.175,
             n = 3.456 (0.297, <em>does not fire</em>, by 0.003) at 5.389, and n = 3.49 (0.26, <em>does not fire</em>) at 6.389.

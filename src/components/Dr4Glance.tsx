@@ -54,12 +54,12 @@ export default function Dr4Glance() {
           </thead>
           <tbody>
             <tr style={{ verticalAlign: 'top' }}>
-              <td style={{ padding: '0.3rem 0.5rem 0.3rem 0' }}>Kupferberg 2026</td>
+              <td style={{ padding: '0.3rem 0.5rem 0.3rem 0' }}><a href="https://doi.org/10.5281/zenodo.24962685" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-accent-blue)' }}>Kupferberg 2026</a></td>
               <td style={{ padding: '0.3rem 0.5rem' }}>1.103 (+0.030/&minus;0.036)</td>
               <td style={{ padding: '0.3rem 0 0.3rem 0.5rem' }}>Headline version revised after unblinding; depends on how hidden companions are removed; the high-acceleration control pairs, which should read 1, already read 1.035, and that offset is still inside the 1.103 (the author says it accounts for about a third of the excess, and puts the rest down to the orbits of close equal-mass pairs, missed companions of bright stars, and Gaia&apos;s distance offset). In our own check on the earlier DR3 catalogue (one AI session, unreviewed), leaving out equal-mass pairs lowers a simple estimate toward Newton, but those pairs may also be the cleanest ones, so that cut is not a clear correction</td>
             </tr>
             <tr style={{ verticalAlign: 'top' }}>
-              <td style={{ padding: '0.3rem 0.5rem 0.3rem 0' }}>Eckert 2026</td>
+              <td style={{ padding: '0.3rem 0.5rem 0.3rem 0' }}><a href="https://www.alphaxiv.org/abs/2612.gaia-wide-binaries-newtonian-gravity" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-accent-blue)' }}>Eckert 2026</a></td>
               <td style={{ padding: '0.3rem 0.5rem' }}>0.99 &plusmn; 0.055</td>
               <td style={{ padding: '0.3rem 0 0.3rem 0.5rem' }}>Only its abstract page was read here, not the paper. Not blind: corrected after the data were opened (0.93 &plusmn; 0.045 before)</td>
             </tr>

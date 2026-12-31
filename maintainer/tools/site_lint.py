@@ -1162,6 +1162,17 @@ RETIRED = [
     (r"6 testable protocols", "2026-12-30", "six kinds of experiment: one run, one closed, four not runnable as written", True),
     (r"No formal error has been worked out", "2026-12-30", "about 4% at 1 pc from stars without velocities (explorer 2026-11-18)", True),
     (r"0\.85: water and enzymes", "2026-12-30", "use the gamma Calculator's values, 1.00 and 0.37", True),
+    # Added 2026-12-31 (visitor log 2026-12-31).
+    (r"of all six, three do|3 on the framework&apos;s own content", "2026-12-31", "two rows refute the framework's own content; #3 is only disfavoured at about 2 sigma", True),
+    (r"only</em> parameter the galaxy sector|parameter the galaxy fits are most sensitive|one load-bearing parameter", "2026-12-31", "rested on a scan with a units-slipped knee; the archive knee was never scanned", True),
+    (r"kill does not depend on the convention", "2026-12-31", "13.7 is a sample maximum; rotation curves exclude caps to about 5.7 after trials", True),
+    (r"takes about 41 per arm|About 41 items per arm", "2026-12-31", "assumed 80%/80%; the pilot measured 83%/46%, about 150 per arm for J to 0.1", True),
+    (r"diagnosis this null supports|The Boundary of the Null", "2026-12-31", "the record is not a citable null; the oracle idea is a hypothesis", True),
+    (r"published theory it bears on is Refracted Gravity", "2026-12-31", "it bears on three, each with conditions (explorer 2026-12-30)", True),
+    (r"some 13 times tighter than the Moon", "2026-12-31", "13 came from the old 1.0e-9 limit, now about 1.3e-9", True),
+    (r"CLT (invocation|self-contradiction)|Invoking CLT", "2026-12-31", "say it plainly: block statistics give the opposite exponent", True),
+    (r"dictionary that builds things", "2026-12-31", "defensive closing box removed", True),
+    (r"green rises to the dots", "2026-12-31", "MOND runs up to about 20% low on UGC 128", True),
 ]
 
 # Numbers that may appear only with their qualifier nearby (within CONTEXT_LINES lines either side).

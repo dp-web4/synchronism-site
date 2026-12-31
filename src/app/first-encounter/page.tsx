@@ -26,7 +26,7 @@ Synchronism went further and tried to write the idea as one equation. Imagine we
   },
   {
     title: 'Add Density',
-    content: `A single electron floating in a vacuum: almost nothing around it to interact with. The core of a neutron star: matter packed 10¹⁴× denser than lead, everything interacting with everything. That difference is density (ρ): how much stuff is packed into a given space.
+    content: `A single electron floating in a vacuum: almost nothing around it to interact with. The core of a neutron star: matter packed tens of trillions of times denser than lead, everything interacting with everything. That difference is density (ρ): how much stuff is packed into a given space.
 
 But which stuff counts? Only the neighbours close enough to matter. A single atom doesn’t “feel” the Andromeda galaxy; it responds to what is immediately around it.
 

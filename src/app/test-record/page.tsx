@@ -36,8 +36,7 @@ export default function TestRecord() {
           transition shape (&#x03B3;=2 pinned, &#x0394;BIC=+184 with Υ frozen and points as independent; with Υ free per law +46 by point and +2.7 by galaxy, about 2&sigma;), the BTFR slope (TEST-09, 2026-07-14: registered kill
           fired at B<sub>max</sub> = 1/&Omega;<sub>m</sub>, prediction 3.3&sigma; from the data; convention-dependent &mdash;
           the 2026-09-18 ceiling sweep finds it does not fire at the two baryon-budget ceilings, so its place in the
-          count is pending the project lead; convention-free, B<sub>max</sub> &#8818; 5.3 is excluded), dwarf DM fractions (TEST-10 — class exclusion via SPARC&apos;s max
-          observed DM fraction, 2026-07-15; the &ldquo;69% exceeds ceiling&rdquo; headline is convention-dependent,
+          count is pending the project lead; convention-free, B<sub>max</sub> &#8818; 5.3 is excluded), dwarf DM fractions (TEST-10: 106 of 153 discs exceed the cap, 2026-07-15;
           see the <Link href="/honest-assessment#verdict" style={{ color: 'var(--color-accent-blue)' }}>Verdict</Link>), and the registered environment run (r&sup2; = 0.0001 vs the
           registered &gt;20% claim, 2026-07-14); ephemeris: the Cassini/SPARC joint squeeze (TEST-25, 1.9&ndash;15&sigma; published for MOND&apos;s functions by mass model, 13.8&sigma; on the in-house instrument, calibrated footing,
           2026-07-23); and a simulation run, not laboratory data: the Bell/CHSH substrate test (Bet B1, refuted on both no-signaling arms).
@@ -1008,8 +1007,7 @@ export default function TestRecord() {
               &radic;(a&#8320;/g) boost). The previously listed &ldquo;n&nbsp;&rarr;&nbsp;4 deep-MOND&rdquo; limb was asserted
               (S193, synthetic 9-galaxy ladder), never derivable from the bounded formula; archive S58 had recorded the
               discrepancy honestly and was overwritten. The BTFR is exactly an asymptotic-boost observable — this failure is
-              a corollary of the boost ceiling, as is TEST-10&apos;s (dwarf DM fractions — the class exclusion via
-              SPARC&apos;s max observed fraction, not the convention-dependent 69%/68.5% headline; see the <Link href="/honest-assessment#verdict" style={{ color: 'var(--color-accent-blue)' }}>Verdict</Link>;
+              a corollary of the boost ceiling, as is TEST-10&apos;s (dwarf DM fractions; see the <Link href="/honest-assessment#verdict" style={{ color: 'var(--color-accent-blue)' }}>Verdict</Link>;
               executed 2026-07-15). Full trace on{' '}
               <Link href="/tier-1-existing#TEST-09" style={{ color: 'var(--color-accent-blue)' }}>Tier 1 — TEST-09</Link>.
             </p>

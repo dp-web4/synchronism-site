@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import NavLink from '@/components/NavLink';
 import SiteSearch from "@/components/SiteSearch";
 import { getAllTerms } from "@/lib/terms";
 import "./globals.css";
@@ -32,75 +33,67 @@ export default function RootLayout({
               without clipping the search dropdown. */}
           <div className="nav-search"><SiteSearch /></div>
           <nav className="nav-links" aria-label="Main navigation">
-            <Link
+            <NavLink
               href="/why-synchronism"
-              style={{ color: 'var(--color-accent-blue)', textDecoration: 'none', fontSize: '0.9rem', fontWeight: 600 }}
               title="New here? Start with Why Synchronism? — step 1 of the Beginner Path"
             >
               Start Here
-            </Link>
-            <Link
+            </NavLink>
+            <NavLink
               href="/learning-paths"
-              style={{ color: 'var(--color-text-secondary)', textDecoration: 'none', fontSize: '0.9rem' }}
               title="Choose by level (Beginner → Advanced) or by topic (Physics, Chemistry, Philosophy, Methodology)"
             >
               Learning Paths
-            </Link>
+            </NavLink>
             {/* 2026-12-12: Honest Assessment and Glossary moved forward. On a 390 px phone the nav scrolls sideways and they sat at
                 x = 966 / 612 px, two swipes off-screen (visitor tech-writer persona). */}
-            <Link
+            <NavLink
               href="/honest-assessment"
               className="honest-link"
               title="What works, what failed, what we don't know"
             >
               Honest Assessment
-            </Link>
-            <Link
+            </NavLink>
+            <NavLink
               href="/glossary"
-              style={{ color: 'var(--color-text-secondary)', textDecoration: 'none', fontSize: '0.9rem' }}
               title={`${GLOSSARY_TERM_COUNT} terms defined`}
             >
               Glossary
-            </Link>
-            <Link
+            </NavLink>
+            <NavLink
               href="/tier-1-existing"
-              style={{ color: 'var(--color-text-secondary)', textDecoration: 'none', fontSize: '0.9rem' }}
               title="Tier 1 tests using existing datasets"
             >
               Tier 1: Existing Data
-            </Link>
-            <Link
+            </NavLink>
+            <NavLink
               href="/test-catalog"
-              style={{ color: 'var(--color-text-secondary)', textDecoration: 'none', fontSize: '0.9rem' }}
               title="26 test IDs by tier (24 registry + 2 added later)"
             >
               Test Roadmap
-            </Link>
-            <Link
+            </NavLink>
+            <NavLink
               href="/interactive-tools"
-              style={{ color: 'var(--color-text-secondary)', textDecoration: 'none', fontSize: '0.9rem' }}
               title="Interactive tools"
             >
               Interactive Tools
-            </Link>
-            <Link
+            </NavLink>
+            <NavLink
               href="/research-philosophy"
-              style={{ color: 'var(--color-text-secondary)', textDecoration: 'none', fontSize: '0.9rem' }}
               title="Methodology, falsifiability, badge families (definitions on Honest Assessment)"
             >
               Research Philosophy
-            </Link>
+            </NavLink>
             {/* Promoted from footer-only to the top nav 2026-09-18. Three of four visitor
                 personas on 2026-09-18 independently named this the site's actual product and
                 the clearest IA misalignment on the site: the landing page says the autopsy is
                 the product, and the page packaging the autopsy was reachable only by scrolling. */}
-            <Link
+            <NavLink
               href="/for-researchers"
-              style={{ color: 'var(--color-text-secondary)', textDecoration: 'none', fontSize: '0.9rem' }}
               title="The citable negative results — what this program produced that transfers"
             >
               For Researchers
-            </Link>
+            </NavLink>
           </nav>
         </header>
         <main>{children}</main>

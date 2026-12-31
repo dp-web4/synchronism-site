@@ -70,7 +70,8 @@ export default function TestCatalog() {
         <thead><tr style={{ textAlign: 'left' }}><th style={{ padding: '0.3rem 0.75rem 0.3rem 0' }}>Outcome</th><th style={{ padding: '0.3rem 0.75rem' }}>Test IDs</th><th style={{ padding: '0.3rem 0' }}>Which</th></tr></thead>
         <tbody>
           {[
-            ['Failed (4 runs)', '6', 'TEST-09, 10 and 25, one run each; 01, 03 and 05, one environment run between them. That run (TEST-03s) replaced the registered TEST-03, which was never run'],
+            ['Failed (4 runs)', '5', 'TEST-09, 10 and 25, one run each; 01 and 05, one environment run between them'],
+            ['Answered by a substitute', '1', 'TEST-03. It was never run as registered; the same environment run (TEST-03s) stood in for it, and failed'],
             ['Withdrawn', '1', 'TEST-04'],
             ['Known physics in new notation', '1', 'TEST-08'],
             ['Not run', '18', 'TEST-02, 06, 07, 11–24, 26'],
@@ -125,7 +126,7 @@ export default function TestCatalog() {
             <li><strong>Galaxy rotation</strong> (14,610 galaxies): matches in outline, as a <span style={{ color: '#f59e0b' }}>reparametrization of MOND</span>. Not novel.</li>
             <li><strong>Does a galaxy&apos;s surroundings change its rotation?</strong> (TEST-03s, 141 galaxies): <span style={{ color: '#ef4444' }}>refuted</span>, r&sup2; claimed more than 20%; would fail below 0.09; measured 0.0001. The larger registered test, TEST-03, has never been run.</li>
             <li><strong>Growth of cosmic structure</strong> (TEST-04a, DESI): <span style={{ color: '#f59e0b' }}>too weak to decide</span>, about 0.9&sigma; where 3&sigma; was asked. Not counted as a refutation.</li>
-            <li><strong>Chemistry boundary</strong> (1,703 logged sessions): 89% consistent, on a <span style={{ color: '#f59e0b' }}>calibration set, not a blind test</span>.</li>
+            <li><strong>Chemistry boundary</strong>: 89% of 1,703 logged sessions were marked consistent, on a <span style={{ color: '#f59e0b' }}>calibration set, not a blind test</span>.</li>
             <li><strong>Superconductivity (&eta; factor)</strong>: reproduces the Abrikosov-Gor&apos;kov formula. <span style={{ color: '#f59e0b' }}>Reparametrization</span>.</li>
             <li><strong>Born rule</strong>: reproduces |&alpha;|&sup2;. <span style={{ color: '#f59e0b' }}>Reparametrization</span>, with no deviation predicted.</li>
           </ul>

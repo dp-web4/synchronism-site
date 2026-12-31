@@ -55,12 +55,8 @@ export default function GammaParameter() {
           </p>
           <ol style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', margin: '0.5rem 0 0', paddingLeft: '1.25rem' }}>
             <li style={{ marginBottom: '0.5rem' }}>
-              <strong>The CLT invocation is self-contradictory.</strong> &ldquo;Fluctuations scale as
-              1/&#x221A;N&rdquo; is the result for <em>independent</em> (iid) degrees of freedom.
-              N<sub>corr</sub> counts <em>correlated</em> degrees of freedom &mdash; exactly the regime
-              where iid scaling breaks down. The &#x03B3; Calculator&apos;s caveat 1 already disavows
-              this: &#x03B3; = 2/&#x221A;N<sub>corr</sub> is &ldquo;a dimensional ansatz inspired by
-              fluctuation theory &mdash; not a consequence of the CLT.&rdquo;
+              <strong>The statistics point the other way.</strong> Units that move together in blocks of N<sub>corr</sub> leave only
+              N/N<sub>corr</sub> independent blocks, so relative fluctuations grow as &#x221A;N<sub>corr</sub>. The rule has the opposite exponent.
             </li>
             <li style={{ margin: 0 }}>
               <strong>The sign is inverted.</strong> 1/&#x221A;N is a fluctuation <em>width</em>{' '}

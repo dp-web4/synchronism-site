@@ -87,6 +87,7 @@ export default function Changelog() {
           <li><a href="#from-handling-failure" style={{ color: 'var(--color-accent-blue)' }}>How We Handle Failure</a></li>
           <li><a href="#from-freemans-law" style={{ color: 'var(--color-accent-blue)' }}>Freeman&apos;s Law</a></li>
           <li><a href="#from-why-synchronism" style={{ color: 'var(--color-accent-blue)' }}>Why Synchronism?</a></li>
+          <li><a href="#from-count-rules" style={{ color: 'var(--color-accent-blue)' }}>How the 6 Is Counted, and What Is Undecided</a></li>
         </ul>
         <section id="from-home" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/" style={{ color: 'inherit' }}>Home (landing page)</Link></h2>
@@ -859,6 +860,15 @@ export default function Changelog() {
           </div>
         </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/for-researchers/ai-review" style={{ color: 'var(--color-accent-blue)' }}>/for-researchers/ai-review</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-31, earlier wording: &ldquo;J &ge; 0.3 takes about 41 per arm&rdquo;</summary>
+          <div>
+          <p>That assumed 80% on both arms. The pilot measured 83% and 46%, which is J = 0.29, so a larger run could not show J above 0.3 at those rates. The plan is now to estimate J, with about 150 items per arm for &plusmn;0.1.</p>
+          </div>
+        </details>
+          </div>
         </section>
         <section id="from-tier-1-existing" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/tier-1-existing" style={{ color: 'inherit' }}>Tier 1: Existing Data</Link></h2>
@@ -1135,6 +1145,15 @@ export default function Changelog() {
           </div>
         </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/tier-1-existing" style={{ color: 'var(--color-accent-blue)' }}>/tier-1-existing</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-31, earlier wording: TEST-10 &ldquo;convention-dependent&rdquo; on one page and not on another</summary>
+          <div>
+          <p>One statement now: it fires at face value at every candidate cap. After allowing for 153 tries, rotation curves exclude caps up to about 5.7; the loosest candidate, 6.39, is excluded by the dwarf galaxy Draco.</p>
+          </div>
+        </details>
+          </div>
         </section>
         <section id="from-key-claims" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/key-claims" style={{ color: 'inherit' }}>Key Claims</Link></h2>
@@ -1394,6 +1413,15 @@ export default function Changelog() {
           <summary style={{ cursor: 'pointer' }}>2026-12-30, earlier wording: Draco&apos;s limit, and what a derivation &ldquo;must&rdquo; recover</summary>
           <div>
           <p>Item 8 gave Draco&apos;s limit on the boost cap as about 7&ndash;11. On its modern velocity dispersion it is about 11&ndash;23 (explorer 2026-11-24). Item 1 said any first-principles derivation &ldquo;must recover &gamma; that increases with N<sub>corr</sub>&rdquo;; that rested on an analogy and is gone.</p>
+          </div>
+        </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>/parameter-derivations</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-31, earlier wording: the boost cap is &ldquo;the only parameter the galaxy sector is sensitive to&rdquo;</summary>
+          <div>
+          <p>That came from a scan whose knee had a units slip, so it could not see the knee at all. The knee matters: &Delta;BIC runs from +2,843 to +8,404 depending on it. Item 8 also leaned on one galaxy needing a boost of 13.7. That is a sample maximum, not a bound, and is gone from the argument.</p>
           </div>
         </details>
           </div>
@@ -2038,6 +2066,15 @@ export default function Changelog() {
           The pilot was given as &ldquo;24 of 41 known&rdquo; against &ldquo;22 of 41 fresh&rdquo;. The 24 counts flags that also named the right result; the 22 counts bare flags. The matching pair is 34 and 22. Several pages also still said the post-cutoff arm had not been run at all.
         </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/a2acw" style={{ color: 'var(--color-accent-blue)' }}>/a2acw</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-31, earlier wording: &ldquo;the diagnosis this null supports&rdquo;</summary>
+          <div>
+          <p>The same page says further down that this is not a citable null. The idea that AI debate needs an outside check is now presented as a hypothesis.</p>
+          </div>
+        </details>
+          </div>
         </section>
         <section id="from-coherence-explorer" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/coherence-explorer" style={{ color: 'inherit' }}>Coherence Explorer</Link></h2>
@@ -2468,6 +2505,15 @@ export default function Changelog() {
           </div>
         </details>
           </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>/wide-binaries</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-31, earlier wording: history notes in the live text</summary>
+          <div>
+          <p>Until 2026-11-20 the page said the Oort limit excludes the size of the boost itself; laboratory G carries the same boost, so it cancels. Until 2026-11-13 it quoted 0.029&middot;V&sup2; as the published calibration, which is a units slip. Until 2026-11-30 it gave Cassini as 14.5&ndash;19.3&sigma;, from an older likelihood.</p>
+          </div>
+        </details>
+          </div>
         </section>
         <section id="from-glossary" style={{ scrollMarginTop: '5rem' }}>
           <h2><Link href="/glossary" style={{ color: 'inherit' }}>Glossary</Link></h2>
@@ -2766,6 +2812,15 @@ export default function Changelog() {
           <summary style={{ cursor: 'pointer' }}>2026-12-30, earlier wording: &ldquo;No formal error has been worked out&rdquo;</summary>
           <div>
           <p>Part of the error was already on file (explorer 2026-11-18): the stars with no measured velocity add about 4% at 1 pc. The page now also says what happens without &alpha; Centauri and Barnard&apos;s Star: the limit weakens about five times.</p>
+          </div>
+        </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/lunar-ranging-bound" style={{ color: 'var(--color-accent-blue)' }}>/lunar-ranging-bound</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-31, earlier wording: a 1 pc limit of 1&times;10<sup>&minus;9</sup>, bearing on Refracted Gravity</summary>
+          <div>
+          <p>The limit divided by a smooth star density while the rate used individual stars. Using the same stars for both gives about 1.3&times;10<sup>&minus;9</sup>. The page now says which published theories the argument reaches, and on what conditions (explorer 2026-12-30).</p>
           </div>
         </details>
           </div>
@@ -3110,6 +3165,18 @@ export default function Changelog() {
           <summary style={{ cursor: 'pointer' }}>2026-12-29, earlier wording: the opening and the three-line summary</summary>
           <div>
           <p>The page opened with separate rules for the small and the large, a numbered summary and an explanation of MOND. It now opens with a whirlpool, from the plan in <code>forum/2026-12-28-whitepaper-to-first-visit.md</code>. The MOND explanation was already in the optional detail, and the count of 0 and 6 stays in view.</p>
+          </div>
+        </details>
+          </div>
+        </section>
+        <section id="from-count-rules" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/count-rules" style={{ color: 'inherit' }}>How the 6 Is Counted, and What Is Undecided</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/count-rules#how-firm-is-the-6" style={{ color: 'var(--color-accent-blue)' }}>/count-rules#how-firm-is-the-6</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2026-12-31, earlier wording: three of the six refute the framework&apos;s own content</summary>
+          <div>
+          <p>One paragraph said three rows and the criterion printed beside it said two. Two is right: #1 and #2. The &gamma; = 2 row is disfavoured at about 2&sigma;, not refuted. The paragraph is now a six-row table. The count of 6 and the range 4 to 8 are unchanged.</p>
           </div>
         </details>
           </div>

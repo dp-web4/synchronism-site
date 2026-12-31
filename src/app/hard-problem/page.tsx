@@ -109,7 +109,7 @@ export default function HardProblem() {
           the right range for consciousness to arise.
         </p>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
-          Derived in the Consciousness Arc (Sessions #280-282) and Consciousness Arc 2.0 (Sessions #356-359).
+          Written down in the Consciousness Arc (Sessions #280-282) and Consciousness Arc 2.0 (Sessions #356-359).
         </p>
 
         <div className="card" style={{ borderLeft: '3px solid #f59e0b', marginBottom: '1.5rem' }}>

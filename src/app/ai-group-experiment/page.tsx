@@ -42,7 +42,7 @@ export default function AiGroupExperiment() {
             name. In pairs it sometimes got lost.
           </li>
           <li>
-            <strong>A planted number faded.</strong> Asked how far a light had moved, agents alone say about 5 inches. We planted 15 to 16. In groups of six,
+            <strong>A planted number faded.</strong> The question described a dark room where a point of light seemed to drift, and asked how far it moved. There was no light, only the question. Agents alone say about 5 inches. We planted 15 to 16. In groups of six,
             63% of the difference was left after one full replacement, then 21%, then 11%.
           </li>
           <li>

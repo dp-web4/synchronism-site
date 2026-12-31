@@ -67,7 +67,7 @@ export default function WideBinaries() {
             tests the same &#x03BD;, the same QUMOND field equation and the same Milky Way external field that make the
             wide-binary boost. Across the compander family the dial &#x03B3; sets both: a &asymp;1.4&ndash;1.5&times; boost maps to
             &#x03B3; &asymp; 0.4&ndash;0.64 and &#x03B3; = 2 predicts 1.05&ndash;1.13&times; (quasi-linear QUMOND, orientation-averaged, 2026-11-06). No
-            &#x03B3; passes Cassini once a<sub>0</sub> is taken from SPARC at each &#x03B3; and M/L is held at stellar-population values: on the footing calibrated against the published analyses it fails at 5&ndash;7&sigma; for &#x03B3; = 2 and 4&ndash;5.5&sigma; for &#x03B3; = 3 (galaxy-level vs point-level errors) even with bulges removed and M/L free, with a floor of 2.2&sigma; only as &#x03B3; &rarr; &infin; (until 2026-11-30 this said 14.5&ndash;19.3&sigma;, and that passing would take a disc M/L more than twice the stellar value; both came from an older likelihood) (<Link href="/tier-1-existing#TEST-25" style={{ color: 'var(--color-accent-blue)' }}>TEST-25</Link>).
+            &#x03B3; passes Cassini once a<sub>0</sub> is taken from SPARC at each &#x03B3; and M/L is held at stellar-population values: on the footing calibrated against the published analyses it fails at 5&ndash;7&sigma; for &#x03B3; = 2 and 4&ndash;5.5&sigma; for &#x03B3; = 3 (galaxy-level vs point-level errors) even with bulges removed and M/L free, with a floor of 2.2&sigma; only as &#x03B3; &rarr; &infin; (<Link href="/tier-1-existing#TEST-25" style={{ color: 'var(--color-accent-blue)' }}>TEST-25</Link>).
           </p>
         </div>
         <div className="card card-highlight" style={{ margin: '1.5rem 0' }}>
@@ -85,14 +85,9 @@ export default function WideBinaries() {
             <li><strong>The archive&apos;s own calibration</strong> &#x03C1;<sub>crit</sub> = 0.028&middot;V<sup>0.5</sup> &asymp; 0.42&nbsp;M&#x2609;/pc&sup3;
               (Sessions 52, 62, 64, 65; Milky Way): <strong>+64%</strong> (&#x03B3; = 2) to <strong>+223%</strong> (&#x03B3; = 0.489), a factor 2.7 to 10.5 in g with the unfloored C; with the &Omega;<sub>m</sub> floor (C<sub>f</sub> = &Omega;<sub>m</sub> + (1&minus;&Omega;<sub>m</sub>)C, the form the plotter draws) it is +33% to +62%, a factor 1.8 to 2.6 in g.
               Unfloored, it is excluded through its change with height: the boost grows 18&ndash;44&times; from the midplane to 1.1&nbsp;kpc, so the predicted
-              &Sigma;(|z| &lt; 1.1&nbsp;kpc) is &asymp; 900&ndash;1,800&nbsp;M&#x2609;/pc&sup2; against Bovy &amp; Rix&apos;s 68 &plusmn; 4 (&asymp; 10&sigma;). With the &Omega;<sub>m</sub> floor
+              &Sigma;(|z| &lt; 1.1&nbsp;kpc) is &asymp; 900&ndash;1,800&nbsp;M&#x2609;/pc&sup2; against Bovy &amp; Rix&apos;s 68 &plusmn; 4: 13 to 27 times too much. That is about 10&sigma; once the error on the visible matter is multiplied by the same predicted boost. With the &Omega;<sub>m</sub> floor
               it passes at &#x03B3; = 2 and falls 2&ndash;3&sigma; short at &#x03B3; = 0.489 (estimate, maintainer 2026-11-20,{' '}
-              <code>maintainer/scripts/oort_vertical_gradient_density_keyed.py</code>; 3 of 4 predictions written before the run held). Until 2026-11-20 this line said the Oort limit
-              excludes the amplitude itself, &ldquo;leaving room for a few tens of percent at most&rdquo;; a researcher simulated-visitor persona pointed out that laboratory G carries the same
-              amplitude, so it cancels. (Corrected 2026-11-13. This line used to
-              quote &ldquo;0.029&middot;V&sup2; = 1.5&times;10&sup3;, +1.8&times;10&#x2074;%, a factor ~3.5&times;10&#x2074; in g&rdquo; as the published calibration.
-              That form puts the V<sup>0.5</sup> coefficient on a V&sup2; law, a units slip the explorer traced on 2026-08-27, and no archive fit uses it. Explorer
-              2026-11-12, <code>exclusion_table_by_equation.py</code>.) (Planetary
+              <code>maintainer/scripts/oort_vertical_gradient_density_keyed.py</code>; 3 of 4 predictions written before the run held). (Planetary
               ephemerides cannot see a boost that is uniform across the Solar System, because it is degenerate with the Sun&apos;s
               GM. They constrain only its variation, so they bite only if density is read pointwise, not smoothed over
               &ge; 30 AU.)</li>
@@ -190,7 +185,7 @@ export default function WideBinaries() {
           This paragraph previously said &ldquo;Gaia can see that; a confirmed Newtonian null would exclude those knees too&rdquo;, which contradicted TEST-02; a researcher
           simulated-visitor persona put the two side by side.) So no wide-binary outcome selects Synchronism: a MOND-scale anomaly favours MOND and gives this framework no support over
           MOND (its acceleration-keyed version is a MOND interpolating function, and the &#x03B3; an anomaly needs is Cassini-excluded), and a Newtonian null favours Newton.
-          (Until 2026-11-18 this sentence said an anomaly favours MOND &ldquo;and the acceleration-keyed version equally&rdquo;; the card below already said &ldquo;no support&rdquo;.)
+          
           <p style={{ margin: '0.6rem 0 0' }}>
             <strong>Why isn&apos;t the local exclusion booked as a refutation?</strong> This is not because it is weak. It is
             cleaner than TEST-09&apos;s 3.3&sigma;. It follows from the knee calibration, and the archive&apos;s calibration (0.028&middot;V<sup>0.5</sup>) is

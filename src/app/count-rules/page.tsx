@@ -9,6 +9,16 @@ export const metadata: Metadata = {
   description: 'The counting rules behind the 6 refutations, why other rules give 4 to 8, and the decisions still waiting on the project lead.',
 };
 
+/** One row per refutation (2026-12-31): prose and rules box disagreed on how many rows refute the framework's own content. */
+const SIX_ROWS: string[][] = [
+  ['#1 Galaxy mass\u2013speed slope (TEST-09)', 'Yes', 'Yes', 'No. Fails only at the 3.17 cap'],
+  ['#2 Dwarf galaxies against the cap (TEST-10)', 'Yes', 'Yes', 'Yes'],
+  ['#3 The \u03b3 = 2 curve shape', 'Yes', 'Yes, but only at about 2\u03c3', 'No'],
+  ['#4 The environment run', 'No. The equation never implied the amount tested', 'Yes', 'Yes'],
+  ['#5 Galaxies and Cassini together (TEST-25)', 'No. Shared with MOND\u2019s simple function', 'Yes', 'Yes'],
+  ['#6 Bell check', 'No. It checks a construction', 'No, a simulation', 'Yes'],
+];
+
 /* Split out of Honest Assessment on 2026-12-28. Old /honest-assessment#anchors redirect here (MovedAnchors). */
 export default function CountRules() {
   return (
@@ -22,36 +32,48 @@ export default function CountRules() {
       </p>
 
       <h2>How firm is the 6?</h2>
-            <div id="how-firm-is-the-6" style={{ marginBottom: '1rem', fontSize: '0.9rem', maxWidth: '75ch', color: 'var(--color-text-secondary)', scrollMarginTop: '5rem' }}>
-              <span style={{ display: 'block', marginTop: '0.3rem' }}>
-                The number depends on counting rules the project lead has not chosen: 4 to 8 under rules already on file
-                (<a href="#count-rule" style={{ color: 'var(--color-accent-blue)' }}>the rules</a>), and at most 5 of the six are independent.
-                Not all six are decisive tests on outside data. The &gamma;&nbsp;=&nbsp;2 pin (row #3) sits at
-                the threshold once each galaxy counts once instead of each data point, and row #6 is a construction check, not data.
-                Two of them (TEST-09, TEST-10) test one cap (a ceiling on how much extra gravity the formula can add). On
-                rotation curves TEST-09 fires only under the site&apos;s choice of cap; TEST-10 fires under every candidate cap,
-                though at the most permissive one (6.39) its M/L-independent part rests on two gas-dominated galaxies; there the cap is
-                excluded instead by one dwarf spheroidal, Draco (5&ndash;11&sigma; at the heaviest plausible stars under Wolf et al. 2010&apos;s mass estimator with every error source carried, no gas and no rule about light needed; about 12&sigma; on the dispersion error alone under Walker et al. 2009&apos;s smaller estimator). Crater II, which gave 4.2&sigma;, is observed to be disrupting (Limberg et al. 2025: a &asymp;7&sigma; velocity gradient along its tidal debris track), so it is not an equilibrium test (explorer 2026-11-19). Galaxy
-                weak-lensing data exclude the framework&apos;s own cap whichever way light is assumed to bend, and the most permissive cap only if hidden baryons are below about 6&times; the stars and cold gas. Those two share one cause, so no more than
-                five are independent. Under every counting rule on file four of the six stay: row #2 (TEST-10), row #4 (the
-                environment run), row #5 (TEST-25, the Cassini row inherited from MOND) and row #6 (the Bell/CHSH construction
-                check). The other two (row #1 TEST-09, row #3 the &gamma;&nbsp;=&nbsp;2 pin) depend on the rule. Of those four, only row #2 refutes
-                the framework&apos;s own content on outside data; of all six, three do (#1, #2, #3). <em>Criterion, stated once:</em> {FRAMEWORK_CONTENT_CRITERION} The TEST-25 row survives dropping bulge-dominated galaxies too: 5&ndash;7&sigma; at &gamma; = 2 and 4&ndash;5.5&sigma; at &gamma; = 3 on the calibrated footing (galaxy-level vs point-level errors).
-              </span>
-            </div>
+      <div id="how-firm-is-the-6" style={{ marginBottom: '1rem', fontSize: '0.9rem', color: 'var(--color-text-secondary)', scrollMarginTop: '5rem' }}>
+        <p style={{ maxWidth: '65ch' }}>
+          Four rows stay under every rule. Two move. One row, #2, does all three things a reader might want: it refutes something this framework itself
+          asserts, on outside data, whichever rule is used. #1 and #2 test the same cap, so at most five of the six are independent.
+        </p>
+        <div style={{ overflowX: 'auto' }}>
+          <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.88rem' }}>
+            <thead>
+              <tr style={{ textAlign: 'left', borderBottom: '1px solid var(--color-dark-border)' }}>
+                {['Row', 'Its own claim?', 'Outside data?', 'Always counted?'].map(h => <th key={h} style={{ padding: '0.35rem 0.5rem 0.35rem 0' }}>{h}</th>)}
+              </tr>
+            </thead>
+            <tbody>
+              {SIX_ROWS.map(r => (
+                <tr key={r[0]} style={{ borderBottom: '1px solid var(--color-dark-border)', verticalAlign: 'top' }}>
+                  {r.map((c, i) => <td key={i} style={{ padding: '0.35rem 0.5rem 0.35rem 0' }}>{c}</td>)}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p style={{ maxWidth: '65ch' }}>
+          <strong>What the middle columns mean.</strong> {FRAMEWORK_CONTENT_CRITERION} The evidence behind each row is in the{' '}
+          <Link href="/test-record" style={{ color: 'var(--color-accent-blue)' }}>Test Record</Link>.
+        </p>
+      </div>
 
       <h2>The rules</h2>
-      <p id="count-rule" style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', background: 'rgba(245,158,11,0.06)', border: '1px solid rgba(245,158,11,0.25)', borderRadius: '0.375rem', padding: '0.5rem 0.75rem', scrollMarginTop: '5rem', marginBottom: '0.75rem' }}>
-        <strong>The counting rules on file, and what each does to the 6</strong>. Deltas from the research ledger (2026-10-13, 10-16, 10-18, 10-24):
-        &minus;1 if TEST-09 must exclude its threshold at 2&sigma; (the margin is 0.95&sigma; on a paired galaxy bootstrap, ~1.2&sigma; in the 07-18 run; this is a different rule from the zero-tolerance 2&sigma; <em>separation</em> on Tier 1, under which TEST-09 fires at all three ceilings); &minus;1 under any rule with a significance term for the &gamma; = 2 pin, which is a preference of about 2&sigma; once each law gets its own global &Upsilon;
-        (&Delta;BIC +46 by point, galaxy-bootstrap 95% &minus;26 to +132; +2.7 by galaxy); TEST-25 does not move;
-        +1 if the executed uniform G/C growth reading is admitted as a run; +1 if TEST-04a fires on a point-estimate rule
-        (0.516 &gt; 0.46, on a withdrawn mechanism). Range 4&ndash;8; at most 5 of the six are independent. The floor of 4 is
-        rows #2 (TEST-10), #4 (environment), #5 (TEST-25, inherited from MOND) and #6 (Bell/CHSH, not data); rows #1 and #3 are the ones that move. Of the four, only
-        TEST-10 is an external-data refutation of content the framework itself asserts: #6 is a simulation, outside the rule&apos;s
-        &ldquo;on data&rdquo; wording, #4 refuted a registered &gt; 20% amplitude that the framework&apos;s own equation cannot produce, and #5 fails McGaugh&apos;s own function too. TEST-10, the floor&apos;s one data refutation of the framework&apos;s own content, is census-conditional on both of its legs: on rotation curves, three galaxies stay above the most permissive cap at &ge; 3&sigma; with distance, inclination and M/L propagated, unless their gas is under-counted by &times;2&ndash;3 (explorer 2026-10-29); on lensing, unless hidden baryons exceed about 2&ndash;3&times; stars plus cold gas, and conditional on a light-deflection rule the framework has not written (<a href="/honest-assessment#lensing-ceiling" style={{ color: 'var(--color-accent-blue)' }}>conditions</a>). The criterion behind &ldquo;content the framework itself asserts, on outside data&rdquo; is stated once in the paragraph above. Choosing the rule is the
-        project lead&apos;s decision, not the site&apos;s. <strong>Read &ldquo;floor&rdquo; as &ldquo;survives every counting rule on file&rdquo;, not as a floor of empirical tests:</strong> #6&apos;s outcome was fixed by Bell&apos;s theorem before it ran (a local construction cannot exceed S = 2), so the floor holds 3 tests on data, and 1 outside-data refutation of the framework&apos;s own content. In one line: <em>6 as counted (3 on the framework&apos;s own content; 1 of those in every rule on file)</em>.
-      </p>
+      <div id="count-rule" style={{ fontSize: '0.9rem', color: 'var(--color-text-secondary)', maxWidth: '65ch', scrollMarginTop: '5rem', marginBottom: '0.75rem' }}>
+        <p>The site counts a run when a failure condition was written down, the test was run, and the condition was met. Other rules on file change the 6:</p>
+        <ul>
+          <li><strong>&minus;1</strong> if TEST-09 must miss its pass line by 2&sigma;. It misses by about 1&sigma; (0.95 on a paired galaxy bootstrap).</li>
+          <li><strong>&minus;1</strong> if a refutation needs any significance level. The &gamma; = 2 row is a preference of about 2&sigma;
+            (&Delta;BIC +46 by point, with a 95% range of &minus;26 to +132; +2.7 by galaxy).</li>
+          <li><strong>+1</strong> if the run in which gravity is stronger everywhere by the same rule (uniform G/C growth) is let in. No archive document claimed it.</li>
+          <li><strong>+1</strong> if TEST-04a may count on its central value alone (0.516 against a line at 0.46). Its mechanism has been withdrawn.</li>
+        </ul>
+        <p>That gives 4 to 8. Choosing the rule is the project lead&apos;s decision. &ldquo;Always counted&rdquo; is about bookkeeping, not strength: row #6
+          stays, and Bell&apos;s theorem had fixed its result before it ran.</p>
+        <p>Row #2 has two conditions of its own. The rotation curves count only if the gas in those galaxies is not underestimated by 2 to 3 times. The lensing evidence
+          needs a rule for how light bends, which the framework has not written (<a href="/honest-assessment#lensing-ceiling" style={{ color: 'var(--color-accent-blue)' }}>conditions</a>).</p>
+      </div>
 
       <h2 id="decisions-pending">Decisions Pending on the Project Lead</h2>
       <div id="pending-decisions" className="card" style={{ scrollMarginTop: '5rem', marginBottom: '1rem', fontSize: '0.85rem', borderLeft: '3px solid #8b5cf6' }}>

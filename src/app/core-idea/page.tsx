@@ -131,7 +131,7 @@ export default function CoreIdea() {
             <div style={{ fontSize: '1.5rem', color: 'var(--color-accent-violet)', fontFamily: 'serif', fontStyle: 'italic' }}>&#x03C1;</div>
             <div style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem' }}>
               Density: how many relevant elements are packed in a given region (e.g. stars per cubic light-year, atoms per unit volume). &ldquo;Relevant&rdquo; means inside the system&apos;s{' '}
-              <Link href="/mrh" style={{ color: 'var(--color-accent-blue)' }}>MRH (Markov Relevancy Horizon)</Link>: the bubble of neighbours close enough to actually influence it.
+              <Link href="/mrh" style={{ color: 'var(--color-accent-blue)' }}>MRH (Markov Relevancy Horizon)</Link>: the neighbourhood that matters to a thing: past its edge, the rest of the world can be ignored.
             </div>
           </div>
           <div className="card" style={{ textAlign: 'center' }}>

@@ -16,7 +16,7 @@ export default function MRH() {
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         <p>
-          <strong>The MRH is the bubble of neighbors that matter to a thing.</strong> Past its edge, the rest of the world stops mattering.{' '}
+          <strong>The MRH is the neighbourhood that matters to a thing: past its edge, the rest of the world can be ignored.</strong>{' '}
           The Markov Relevancy Horizon (MRH) is a term proposed by Dennis Palatov, inspired
           by <strong>Markov blankets</strong> &mdash; a concept from probabilistic graphical models
           where a node&apos;s Markov blanket is the minimal set of other nodes that makes it

@@ -284,9 +284,7 @@ export default function Home() {
             ordinary local mass density (galaxies; refuted on SPARC, a catalogue of 175 measured rotation curves), acceleration (galaxies;
             this is MOND&apos;s interpolating function), or a property-specific proxy (chemistry: T/&theta;<sub>D</sub> or 13.6&nbsp;eV/ionization energy).
             No single definition yet reduces to all three.{' '}
-            The relevancy boundary is the <strong>MRH (Markov Relevancy Horizon)</strong> &mdash; the
-            bubble of nearest neighbors that actually influence a system; everything outside it can be
-            ignored.{' '}
+            The relevancy boundary is the <strong>MRH (Markov Relevancy Horizon)</strong> &mdash; the neighbourhood that matters to a thing: past its edge, the rest of the world can be ignored.{' '}
             <Link href="/mrh" style={{ color: 'var(--color-accent-blue)' }}>See MRH &rarr;</Link>
           </p>
         </div>

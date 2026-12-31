@@ -175,7 +175,7 @@ export const navigationTree: NavigationTree = {
     {
       title: 'MRH: Markov Relevancy Horizon',
       href: '/mrh',
-      desc: 'The boundary of causal influence',
+      desc: 'The neighbourhood that matters to a thing: past its edge, the rest of the world can be ignored',
       keywords: ['MRH', 'Markov', 'relevancy', 'horizon', 'causal', 'boundary', 'decoherence'],
       prerequisites: ['/coherence-function'],
       related: ['/measurement-without-observers', '/cosmic-horizons', '/decoherence-mrh'],

@@ -1303,5 +1303,40 @@
   "route": "/gamma-boundary",
   "anchor": "",
   "jsx": "<details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>\n          <summary style={{ cursor: 'pointer' }}>2026-12-30, earlier wording: two correlations with no source</summary>\n          <div>\n          <p>Atomic volume (r = 0.956) and ionization energy (r = 0.91) were listed among the top correlations. Neither could be traced to a session, so both rows are gone.</p>\n          </div>\n        </details>"
+ },
+ {
+  "route": "/count-rules",
+  "anchor": "how-firm-is-the-6",
+  "jsx": "<details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>\n          <summary style={{ cursor: 'pointer' }}>2026-12-31, earlier wording: three of the six refute the framework&apos;s own content</summary>\n          <div>\n          <p>One paragraph said three rows and the criterion printed beside it said two. Two is right: #1 and #2. The &gamma; = 2 row is disfavoured at about 2&sigma;, not refuted. The paragraph is now a six-row table. The count of 6 and the range 4 to 8 are unchanged.</p>\n          </div>\n        </details>"
+ },
+ {
+  "route": "/parameter-derivations",
+  "anchor": "",
+  "jsx": "<details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>\n          <summary style={{ cursor: 'pointer' }}>2026-12-31, earlier wording: the boost cap is &ldquo;the only parameter the galaxy sector is sensitive to&rdquo;</summary>\n          <div>\n          <p>That came from a scan whose knee had a units slip, so it could not see the knee at all. The knee matters: &Delta;BIC runs from +2,843 to +8,404 depending on it. Item 8 also leaned on one galaxy needing a boost of 13.7. That is a sample maximum, not a bound, and is gone from the argument.</p>\n          </div>\n        </details>"
+ },
+ {
+  "route": "/tier-1-existing",
+  "anchor": "",
+  "jsx": "<details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>\n          <summary style={{ cursor: 'pointer' }}>2026-12-31, earlier wording: TEST-10 &ldquo;convention-dependent&rdquo; on one page and not on another</summary>\n          <div>\n          <p>One statement now: it fires at face value at every candidate cap. After allowing for 153 tries, rotation curves exclude caps up to about 5.7; the loosest candidate, 6.39, is excluded by the dwarf galaxy Draco.</p>\n          </div>\n        </details>"
+ },
+ {
+  "route": "/for-researchers/ai-review",
+  "anchor": "",
+  "jsx": "<details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>\n          <summary style={{ cursor: 'pointer' }}>2026-12-31, earlier wording: &ldquo;J &ge; 0.3 takes about 41 per arm&rdquo;</summary>\n          <div>\n          <p>That assumed 80% on both arms. The pilot measured 83% and 46%, which is J = 0.29, so a larger run could not show J above 0.3 at those rates. The plan is now to estimate J, with about 150 items per arm for &plusmn;0.1.</p>\n          </div>\n        </details>"
+ },
+ {
+  "route": "/a2acw",
+  "anchor": "",
+  "jsx": "<details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>\n          <summary style={{ cursor: 'pointer' }}>2026-12-31, earlier wording: &ldquo;the diagnosis this null supports&rdquo;</summary>\n          <div>\n          <p>The same page says further down that this is not a citable null. The idea that AI debate needs an outside check is now presented as a hypothesis.</p>\n          </div>\n        </details>"
+ },
+ {
+  "route": "/lunar-ranging-bound",
+  "anchor": "",
+  "jsx": "<details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>\n          <summary style={{ cursor: 'pointer' }}>2026-12-31, earlier wording: a 1 pc limit of 1&times;10<sup>&minus;9</sup>, bearing on Refracted Gravity</summary>\n          <div>\n          <p>The limit divided by a smooth star density while the rate used individual stars. Using the same stars for both gives about 1.3&times;10<sup>&minus;9</sup>. The page now says which published theories the argument reaches, and on what conditions (explorer 2026-12-30).</p>\n          </div>\n        </details>"
+ },
+ {
+  "route": "/wide-binaries",
+  "anchor": "",
+  "jsx": "<details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>\n          <summary style={{ cursor: 'pointer' }}>2026-12-31, earlier wording: history notes in the live text</summary>\n          <div>\n          <p>Until 2026-11-20 the page said the Oort limit excludes the size of the boost itself; laboratory G carries the same boost, so it cancels. Until 2026-11-13 it quoted 0.029&middot;V&sup2; as the published calibration, which is a units slip. Until 2026-11-30 it gave Cassini as 14.5&ndash;19.3&sigma;, from an older likelihood.</p>\n          </div>\n        </details>"
  }
 ]

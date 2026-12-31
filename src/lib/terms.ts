@@ -56,7 +56,7 @@ export const terms: Record<string, TermDefinition> = {
   'MRH': {
     term: 'MRH',
     fullName: 'Markov Relevancy Horizon',
-    brief: 'An "event horizon for influence" \u2014 the bubble of nearest neighbors that matter. Everything outside it can be ignored without losing predictive accuracy.',
+    brief: 'The neighbourhood that matters to a thing: past its edge, the rest of the world can be ignored.',
     explanation: 'Think of an atom: Andromeda exists, but its gravitational and electromagnetic influence on a single atom is below the noise floor. The MRH is the minimal neighborhood such that removing anything inside degrades prediction, and adding anything outside does not improve it. Formally: the minimal set of interacting degrees of freedom whose state transitions materially influence coherence evolution. In quantum mechanics, crossing the MRH IS measurement/decoherence. Presence (\u03C1) is defined relative to an MRH: change the MRH, presence changes. Not to be confused with the MRH-relationship badges (Active-MRH, Parallel-Paths, Sidelined, Superseded, Audited-Negative): those borrow the name for the research inventory, not for physics. See "Active-MRH (badge)".',
     learnMore: '/mrh',
   },

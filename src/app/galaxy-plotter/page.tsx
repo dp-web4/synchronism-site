@@ -319,7 +319,7 @@ export default function GalaxyPlotter() {
         <ul style={{ margin: '0.4rem 0 0', paddingLeft: '1.2rem', display: 'flex', flexDirection: 'column', gap: '0.25rem' }}>
           <li><strong>The dots</strong> are what telescopes measure: stars keep orbiting fast far from the centre.</li>
           <li><strong>The dashed gray line</strong> is what the visible matter alone would give. It sags below the dots. That gap is the dark-matter puzzle.</li>
-          <li><strong>The green line</strong> is MOND, a 1983 theory in which very weak gravity is a little stronger than Newton says. It comes close to the dots.</li>
+          <li><strong>The green line</strong> is MOND, a 1983 theory in which very weak gravity is a little stronger than Newton says. It gets much closer to the dots, though not perfectly.</li>
           <li><strong>The solid violet line</strong> is this framework&apos;s equation. In faint galaxies it falls short of the dots. The only version that fits is MOND&apos;s formula written differently.</li>
         </ul>
         <p id="beginner-stop" style={{ margin: '0.5rem 0 0', padding: '0.45rem 0.7rem', background: 'rgba(16,185,129,0.12)', borderRadius: '0.3rem', scrollMarginTop: '5rem' }}>
@@ -369,7 +369,7 @@ export default function GalaxyPlotter() {
         </div>
         <p style={{ margin: '0 0 1rem', fontSize: '0.88rem', color: 'var(--color-text-secondary)' }}>
           <strong>Try one thing:</strong> switch between NGC&nbsp;2403 and UGC&nbsp;128. They have the same top speed, but UGC&nbsp;128 is much fainter.
-          On UGC&nbsp;128, green rises to the dots and violet stops at about 60% of the measured speed. A bright galaxy like NGC&nbsp;7331 hides the problem.
+          On UGC&nbsp;128, green gets within about 20% of the dots and violet stops at about 60% of the measured speed. A bright galaxy like NGC&nbsp;7331 hides the problem.
         </p>
 
         <div className="card" style={{ marginBottom: '1.5rem' }}>

@@ -73,9 +73,9 @@ export default function HonestAssessment() {
           <strong>On the Beginner Path? You&apos;re done.</strong> You know what was proposed and how it failed. The
           front-page question is still open. An answer would be a rule that says what ice, cells and cities must <em>all</em> do, and that we could
           check and find false. This project has not written one yet.
-          To see something still being tried, read <Link href="/ai-group-experiment" style={{ color: 'var(--color-accent-blue)' }}>what happened when we swapped the members of an AI group</Link>.
           Everything below is the audit trail, written for physicists.
         </p>
+        <Link href="/ai-group-experiment" className="btn-primary" style={{ display: 'inline-block', marginTop: '0.75rem' }}>One more: what we tried next &rarr;</Link>
 
       </div>
       <p style={{ maxWidth: '65ch', fontSize: '0.9rem', color: 'var(--color-text-secondary)', margin: '0 0 1.75rem' }}>
@@ -265,10 +265,8 @@ export default function HonestAssessment() {
           n&nbsp;=&nbsp;3.35, |&Delta;n|&nbsp;=&nbsp;0.41&nbsp;&gt;&nbsp;0.3; the prediction sits 3.3σ from the data: (3.753 − 3.347)/√(0.10² + 0.07²) = 3.3, with the observed slope&apos;s ±0.10 and the predicted slope&apos;s ±0.07 (both bootstrap 1σ, N = 123) combined in quadrature; dividing by the observed error alone gives ~4σ), but the 2026-09-18 ceiling sweep finds it does not fire at (&Omega;<sub>m</sub>&minus;&Omega;<sub>b</sub>)/&Omega;<sub>b</sub>{' '}
           (|&Delta;n|&nbsp;=&nbsp;0.297 against a strict &gt;&nbsp;0.3) or at &Omega;<sub>m</sub>/&Omega;<sub>b</sub> (0.26), so it
           does not survive its own pre-fixed rule; whether it stays in the count of 6 is pending the project lead. The same ceiling caps how
-          dark-matter-dominated a galaxy can appear at 68.5% — a convention-dependent figure (see the Verdict
-          section below); the number that survives regardless of convention is the tail: SPARC&apos;s maximum
-          observed DM fraction (0.927) requires a boost of 13.7 at face value (about 7.5 is the most that survives at 3σ once distance, inclination, M/L and gas are propagated), which no ratio built from Ω<sub>m</sub>{' '}
-          supplies (TEST-10, 2026-07-15); the one cosmic ratio that clears it, 1/Ω<sub>b</sub> = 20.3, counts no dark matter and is
+          dark-matter-dominated a galaxy can appear at 68.5%. In TEST-10 (2026-07-15) 106 of 153 discs exceed that, and discs still exceed it at face value at every candidate
+          cap. After allowing for 153 tries, rotation curves exclude caps up to about 5.7. The loosest candidate, 6.39, is excluded by Draco instead. A cap of 1/Ω<sub>b</sub> = 20.3, which counts no dark matter, is
           open: the gas-free dwarf spheroidal Draco excludes caps up to about 11&ndash;23 at M/L = 4 and leaves 20.3 at 1.5&ndash;4.3&sigma;, limited by its luminosity (explorer 2026-11-24). Weak lensing
           corroborates only conditionally: on the published KiDS-1000 bins (Brouwer et al. 2021, read 2026-10-04) it excludes
           1/Ω<sub>b</sub> only if galaxies carry less than ~2&ndash;3× their stars plus cold gas out to ~0.3&ndash;1 Mpc, and the
@@ -322,8 +320,8 @@ export default function HonestAssessment() {
           <Link href="/dark-energy" style={{ color: '#f59e0b' }}>Dark Energy</Link>.) That ceiling forces a BTFR slope prediction (n&nbsp;=&nbsp;3.35)
           that genuinely differs from MOND&apos;s 3.81 (fitted over the SPARC range with the same pipeline; asymptotically 4); observed n&nbsp;=&nbsp;3.75&nbsp;±&nbsp;0.10 sits
           3.3σ from the prediction and fired the registered kill (|&Delta;n|&nbsp;=&nbsp;0.41&nbsp;&gt;&nbsp;0.3, from unrounded slopes; the rounded 3.75&nbsp;&minus;&nbsp;3.35 reads 0.40; the data sit 3.3σ from the prediction but only about 1σ past the pass/fail line, which was set with slack), and
-          no choice of the other parameters rescues it. <strong>But the kill is convention-dependent, like
-          TEST-10&apos;s:</strong> it fires at B<sub>max</sub>&nbsp;=&nbsp;1/&Omega;<sub>m</sub>, and the 2026-09-18
+          no choice of the other parameters rescues it. <strong>But the kill depends on which cap is
+          used:</strong> it fires at B<sub>max</sub>&nbsp;=&nbsp;1/&Omega;<sub>m</sub>, and the 2026-09-18
           ceiling sweep finds it does not fire at (&Omega;<sub>m</sub>&minus;&Omega;<sub>b</sub>)/&Omega;<sub>b</sub>{' '}
           (|&Delta;n|&nbsp;=&nbsp;0.297, strict &gt;&nbsp;0.3) or &Omega;<sub>m</sub>/&Omega;<sub>b</sub> (0.26), so it does
           not survive its own pre-fixed rule. The convention-free result: <strong>a bounded-boost law with
@@ -343,18 +341,15 @@ export default function HonestAssessment() {
           1&minus;Ω<sub>m</sub> convention — the headline &ldquo;69% of SPARC exceeds it&rdquo; figure is
           convention-dependent: under the alternative baryon-budget convention (Ω<sub>m</sub>/Ω<sub>b</sub>&nbsp;≈&nbsp;6.40,
           giving f<sub>DM,max</sub>&nbsp;≈&nbsp;0.844) the reported <em>median</em> (0.755) actually passes, and
-          the 69% figure does not hold. What survives under <em>either</em> convention is the tail: SPARC&apos;s
-          maximum observed DM fraction is 0.927, which requires a boost of at least 13.7 — no ratio built from Ω<sub>m</sub>{' '}
-          supplies that (the swept set: 1/Ω<sub>m</sub> = 3.17, (Ω<sub>m</sub>−Ω<sub>b</sub>)/Ω<sub>b</sub> = 5.4, Ω<sub>m</sub>/Ω<sub>b</sub> = 6.4); the no-CDM ratio
-          1/Ω<sub>b</sub> = 20.3 does clear 13.7 on SPARC. Weak lensing excludes it only conditionally: on the published KiDS-1000
+          the 69% figure does not hold. At 6.39, 28 discs still exceed the cap at face value, but none after allowing for 153 tries; rotation curves exclude caps up to about 5.7, and Draco excludes 6.39. That leaves the no-CDM ratio 1/Ω<sub>b</sub> = 20.3. Weak lensing excludes it only conditionally: on the published KiDS-1000
           bins (Brouwer et al. 2021; explorer 2026-10-04, registered, script{' '}
           <code style={{ fontSize: '0.78rem' }}>explorer/findings/scripts/lensing_cap_on_kids_bins.py</code>) it is excluded only if
           galaxies carry less than ~2&ndash;3× their stars plus cold gas out to ~0.3&ndash;1 Mpc, and the face-value exclusion
           (observed boost ≈ 300 on the lowest published bin, g<sub>bar</sub> ≈ 1.4×10⁻¹⁵ m/s²; MOND&apos;s √(a₀/g) there is ≈ 295 at a₀ = 1.2×10⁻¹⁰) sits in bins the data paper flags for satellite contamination. The dwarfs were expected to close that cap instead, and at plausible stellar M/L they do not: the classical dwarf spheroidals (Draco, Ursa Minor, Sextans) have dynamical
           M/L<sub>V</sub> ≈ 100–300 (Mateo 1998; Walker et al. 2009), boosts of 30–100 at typical stellar M/L (an estimate that used Wolf&apos;s projected coefficient on a 3D radius; Draco ≈ 76–85 at M/L = 2 once corrected), above every Ω<sub>m</sub>-based cap (at the heaviest plausible stars, M/L = 4, Draco still excludes caps up to about 11&ndash;23 after a six-system trials correction under Wolf et al. 2010&apos;s mass estimator, on its modern dispersion with every error source carried, so 1/Ω<sub>b</sub> = 20.3 is open (1.5&ndash;4.3&sigma;, limited by Draco&apos;s luminosity and its provenance, explorer 2026-11-24; &ldquo;excluded at fiducial M/L&rdquo; until 2026-11-20, withdrawn by the explorer on 2026-11-19); maintainer 2026-11-15, corrected 2026-11-19 from 18.5 / 14.7, which applied Wolf&apos;s projected-radius coefficient to the 3D radius); MOND has its own
           dSph problems (external field, tides), so cite this against the ceiling, not as a discriminator against MOND. Stated as a class: <strong>no boost ceiling built from &Omega;<sub>m</sub> survives SPARC&apos;s most dark-dominated dwarfs</strong> (the no-dark-matter ratio 1/&Omega;<sub>b</sub> = 20.3 is the exception, open as above), because those dwarfs are baryon-poor
-          relative to the cosmic mean and the largest such ratio, &Omega;<sub>m</sub>/&Omega;<sub>b</sub> &asymp; 6.4, falls short of what Draco and Crater II need at any plausible stellar M/L
-          under Wolf et al. 2010&apos;s estimator (the SPARC disc maximum of 13.7 is a sample maximum, not the requirement). The class statement belongs to TEST-10 only; the BTFR-slope limb (TEST-09) does <em>not</em>{' '}
+          relative to the cosmic mean and the largest such ratio, &Omega;<sub>m</sub>/&Omega;<sub>b</sub> &asymp; 6.4, falls short of what Draco needs at any plausible stellar M/L
+          under Wolf et al. 2010&apos;s estimator. The class statement belongs to TEST-10 only; the BTFR-slope limb (TEST-09) does <em>not</em>{' '}
           generalise this way, since it stops firing at ceilings of about 5.3 and above. The
           framework&apos;s registered environment effect (&gt;20% of RAR scatter) was also run as
           registered: r²&nbsp;=&nbsp;0.0001 — refuted by execution. These, plus the RAR shape test and the

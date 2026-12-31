@@ -123,9 +123,11 @@ export default function AiReview() {
               <li>
                 <strong>Power, before anyone runs it.</strong> Take the lower 95% Clopper&ndash;Pearson bound on each arm (two-sided)
                 and combine them: J &ge; sens<sub>lo</sub> + spec<sub>lo</sub> &minus; 1. A perfect 6/6 on both arms gives
-                J &ge; 0.08. Scoring 16/20 on both (80%/80%) gives J &ge; 0.13, and 12/15 on both gives J &ge; 0.04. At 80%/80%,
-                J &ge; 0.3 takes about 41 per arm. With joint (Bonferroni) coverage, the first two bounds fall to &minus;0.04 and
-                0.06. Register n and the decision rule first.
+                J &ge; 0.08. Scoring 16/20 on both (80%/80%) gives J &ge; 0.13, and 12/15 on both gives J &ge; 0.04. The pilot scored
+                83% and 46%, not 80% and 80%, so J is about 0.29. If that holds, no sample size will show it is above 0.3. Plan the full arm to
+                <em> estimate</em> J: at the pilot&apos;s rates, about 150 items per arm give &plusmn;0.1 (95%). A rule fixed beforehand could be: call the critic
+                useful for judging novelty only if the whole interval lies above 0.3, not useful if it lies wholly below, and undecided otherwise. &ldquo;Fresh&rdquo; items in the pilot were results
+                whose own abstracts claim them as new; no outsider confirmed that they were.
               </li>
             </ul>
             <p style={{ margin: '0.5rem 0 0', fontSize: '0.82rem' }}>

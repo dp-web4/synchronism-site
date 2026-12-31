@@ -31,8 +31,8 @@ const steps = [
   {
     title: 'Step 4: Multiply by γ',
     equation: 'γ × ln(ρ/ρ_crit + 1) — scaled by γ, the switch-width setting',
-    explanation: 'γ sets how gradual the rise is. Today it is fitted to data. The original rule for it, γ = 2/√N_corr, failed. That rule gives single uncorrelated particles (N_corr = 1) γ = 2, an early rise, and highly correlated systems (large N_corr, γ → 0) a curve so FLAT that C stays low at every physical density. This is the inversion the site warns about: the most collective systems (BCS superconductors, BECs) get the flattest curves and land at C ≈ 0, not high C. See the Audited-Negative honesty note below — the formula has a sign problem and a self-contradictory CLT motivation.',
-    key: 'γ is the only "knob" — Audited-Negative. Sign inverted vs. mean-field physics. The γ Calculator shows the BCS reductio directly.',
+    explanation: 'γ sets how gradual the rise is. Today it is fitted to data. The original rule for it, γ = 2/√N_corr, failed. That rule gives single uncorrelated particles (N_corr = 1) γ = 2, an early rise, and highly correlated systems (large N_corr, γ → 0) a curve so FLAT that C stays low at every physical density. This is the inversion the site warns about: the most collective systems (BCS superconductors, BECs) get the flattest curves and land at C ≈ 0, not high C. See the Audited-Negative honesty note below — the formula has the wrong sign, and block statistics give the opposite exponent.',
+    key: 'γ is one of two knobs (the other is ρ_crit) — Audited-Negative. Sign inverted vs. mean-field physics. The γ Calculator shows the BCS reductio directly.',
   },
   {
     title: 'Step 5: Apply tanh',
@@ -223,12 +223,10 @@ export default function EquationWalkthrough() {
             but sitting in the <em>rate</em> slot of tanh, larger N<sub>corr</sub> gives a{' '}
             <em>flatter</em> curve. A BCS superconductor (N<sub>corr</sub> ≈ 10<sup>7</sup>, among the
             sharpest real transitions) gets γ ≈ 6×10<sup>&#x2212;4</sup>, the flattest possible curve.
-            An ideal gas (N<sub>corr</sub> = 1, no real transition) gets γ = 2, the earliest, steepest-starting rise the family allows (no γ gives a sharp switch).
+            An ideal gas (N<sub>corr</sub> = 1, no real transition) gets γ = 2, the earliest, steepest-starting rise the rule allows (no γ gives a sharp switch).
             Backwards at the level of the physics, not just the prefactor.{' '}
-            <strong>(2) CLT self-contradiction.</strong> The 2/√N formula invokes the Central Limit
-            Theorem, which requires <em>independent</em> variables — but N<sub>corr</sub> is defined
-            as the count of <em>correlated</em> ones. The statistical motivation undercuts itself before
-            you reach the sign.{' '}
+            <strong>(2) The statistics point the other way.</strong> Units that move together in blocks of N<sub>corr</sub> leave only N/N<sub>corr</sub> independent
+            blocks, so relative fluctuations grow as &#x221A;N<sub>corr</sub>. The rule has the opposite exponent.{' '}
             <Link href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>
               See the γ Calculator for the full reductio with interactive BCS/ideal-gas examples →
             </Link>

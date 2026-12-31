@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import Breadcrumbs from '@/components/Breadcrumbs';
 import { navigationTree } from '@/lib/navigation';
 
 export const metadata = {
@@ -11,7 +10,9 @@ export const metadata = {
 export default function AllPages() {
   return (
     <>
-      <Breadcrumbs currentPath="/all-pages" />
+      <nav aria-label="Breadcrumb" style={{ marginBottom: '1.5rem', fontSize: '0.875rem', color: 'var(--color-text-muted)' }}>
+        <Link href="/" style={{ color: 'inherit' }}>Home</Link> / <span aria-current="page">All Pages</span>
+      </nav>
       <h1>All Pages</h1>
       <section className="section content-width">
         {Object.entries(navigationTree).map(([category, pages]) => (

@@ -26,7 +26,7 @@ export default function UpcomingData() {
           <span style={{ display: 'block', margin: '0.35rem 0 0' }}>
             <strong>The one experiment here whose outcome is unknown either way needs no outside data:</strong> the{' '}
             <a href="/for-researchers/ai-review#a2acw-open-question" style={{ color: 'var(--color-accent-blue)' }}>full A2ACW post-cutoff arm</a> (can adversarial AI review recognise a genuinely
-            new result, or only flag what it has memorised?). About 41 items per arm reach J &ge; 0.3 at 80%/80%; it is cheaper than any physics row below. It has been
+            new result, or only flag what it has memorised?). At the rates the pilot found, about 150 items per arm would measure J to &plusmn;0.1. It is cheaper than any physics row below. It has been
             routed to the project lead since 2026-09-10. A small in-family pilot ran on 2026-12-20: flags on 34 of 41 known and 22 of 41 fresh results, J = 0.29. The multi-vendor arm has not been run.
           </span>
           <div style={{ overflowX: 'auto' }}>

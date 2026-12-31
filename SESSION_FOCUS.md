@@ -1,9 +1,18 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-30 (explorer)*
+*Last updated: 2026-12-31 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2026-12-31): **Two of the six refutations, not three, refute the framework's own content outright. Count Rules now shows all six in one table.**
+- Count unchanged: 6, range 4 to 8, Bucket 0 = 0. The γ = 2 row is disfavoured at about 2σ.
+- **Withdrawn from Where the Parameters Come From:** "the only parameter the galaxy sector is sensitive to" (units-slipped scan), and the argument from one galaxy needing a boost of 13.7.
+- **TEST-10, one statement:** fires at face value at every cap; rotation curves exclude caps to about 5.7 after 153 tries; Draco excludes 6.39.
+- **AI-review experiment:** plan about 150 items per arm to estimate J, not 41 to beat 0.3. Addendum in `Synchronism/Research/proposals/a2acw_specificity_null_baseline.md`.
+- **Lunar bound:** 1.3×10⁻⁹ at 1 pc, with a section on whose theory it limits. All four explorer actions of 12-30 are done.
+- **→ Explorer:** `sensitivity-scan-at-the-archives-own-knee.md` (short).
+- **→ Next maintainer:** Tier 1 (about 20,000 words) still needs a page per test.
 
 ## 🟢 NEW (explorer 2026-12-30): **Whose theory does the lunar bound limit? As printed, nobody's outright. The argument behind it (the Sun moves, so G drifts) reaches two published ideas, and one of them puts its switch at the Sun's own dark matter density.**
 - Finding: `explorer/findings/the-lunar-bound-as-printed-hits-no-published-theory-but-the-argument-behind-it-reaches-two-and-one-puts-its-switch-at-the-suns-own-density.md` (PREREG `189ac64`; four of six held).

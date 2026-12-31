@@ -21,7 +21,7 @@ export default function ParameterDerivations() {
         <details style={{ marginTop: '0.5rem', color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
           <summary style={{ cursor: 'pointer' }}>Parameter by parameter</summary>
           γ = 2/√N<sub>corr</sub> is a <strong>motivated ansatz</strong> (the
-          factor 2 is not rigorously derived; CLT is invoked for correlated DOF where CLT doesn&apos;t apply).
+          factor 2 is not rigorously derived, and block statistics give the opposite exponent).
           ρ<sub>crit</sub> = 0.028·V<sub>flat</sub><sup>0.5</sup> (the archive&apos;s form) is <strong>calibrated</strong>: it comes from a Jeans-style estimate whose length scale was fitted, and V<sub>flat</sub> is the input. The form ρ<sub>crit</sub> = 0.029·V<sub>flat</sub>² that some pages reason from puts that coefficient on a different power of V, a units slip (item 3).
           The scaling constants are dimensional analyses, not predictions: a&#x2080; comes out about 13% low, &#x03A3;&#x2080; is the same number rewritten, and R&#x2080;&apos;s factor is fitted. The functional form tanh is <strong>motivated</strong> by analogy with the sigmoid/compander family (μ-law, Hill, logistic), not uniquely derived. A-from-Jeans, the last first-principles candidate, is audited-negative: the derivation that produces 0.029 uses a different scaling law (ρ<sub>crit</sub> ∝ V<sup>0.5</sup>) than the one it was quoted for (∝ V²), and the knee&apos;s velocity dependence, measured on SPARC, is ρ<sub>crit</sub> ∝ V<sup>−0.16 ± 0.19</sup>, 3.5σ from the archive&apos;s V<sup>0.5</sup>. (The often-quoted &ldquo;600× off&rdquo; is a ratio of coefficients in different units; item 3 explains why it is not the number to lead with.) (The URL keeps its old name, &ldquo;derivations&rdquo;.)
         </details>
@@ -51,12 +51,10 @@ export default function ParameterDerivations() {
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', background: 'rgba(239,68,68,0.07)', border: '1px solid rgba(239,68,68,0.3)', borderRadius: '0.375rem', padding: '0.5rem 0.75rem' }}>
               <strong style={{ color: '#f87171' }}>Sensitivity ordering (explorer 2026-09-03 and 2026-11-02, L2 field equation on SPARC):</strong>{' '}
               with one free global knee, &#x03B3; and &#x03C1;<sub>c</sub> are separately identified on the galaxy discs (correlation +0.89), and at the
-              archive&apos;s 0.028&middot;V<sup>0.5</sup> 45 of 122 SPARC galaxies have points above the knee. What the fits are most sensitive to is the
-              <em> floor</em> (item 8): moving it at fixed (&#x03B3;, A) changes &#x03C7;&sup2;/N by up to 6.35&times;10<sup>4</sup>. So this page audits hardest
-              the parameters the fits are <em>least</em> sensitive to. <strong>The degenerate special case:</strong> a scan on the units-slipped
-              A&middot;V&sup2; (A = 0.029, item 3) puts every disc in the linear regime C &asymp; &#x03B3;&#x03C1;/(A&middot;V&sup2;), where only &#x03B3;/A enters, so the
-              Fisher correlation of (ln &#x03B3;, ln A) is +1.000000 automatically and moving &#x03B3; by 40&times; and A by 10<sup>9</sup>&times; changes
-              &#x03C7;&sup2;/N by only 1.07&ndash;2.7&times;. That scan has not been repeated at 0.028&middot;V<sup>0.5</sup> (untested, not refuted).
+              archive&apos;s 0.028&middot;V<sup>0.5</sup> 45 of 122 SPARC galaxies have points above the knee. Where the knee sits matters a great deal: the density law loses to MOND by
+              &Delta;BIC +2,843 with the knee free and +8,404 at the archive&apos;s knee. An earlier scan found the fits sensitive only to the floor (item 8). It used a
+              knee with a units slip (item 3), which put every disc far below it, where &#x03B3; and A enter only as a ratio. It says nothing about the archive&apos;s own knee,
+              and it has not been repeated there.
               Finding: <code>explorer/findings/the-parameter-ledger-is-unfalsifiable-and-the-knee-is-misplaced-by-25000x.md</code>.
             </p>
             <p style={{ color: 'var(--color-text-secondary)' }}>
@@ -66,12 +64,9 @@ export default function ParameterDerivations() {
               mass-dependent factors, not a clean factor of 2. Best understood as a physically motivated ansatz.
             </p>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.82rem' }}>
-              <strong>Internal inconsistency (2026-05-20):</strong> The CLT&apos;s 1/&#x221A;N scaling governs
-              the standard error of the mean for <em>iid</em> (independent, identically distributed) variables.
-              But N<sub>corr</sub> is by construction the count of <em>correlated</em> degrees of freedom —
-              exactly the regime where the iid hypothesis fails and 1/&#x221A;N does not apply.
-              Invoking CLT for correlated N<sub>corr</sub> is self-contradictory. The scaling is
-              borrowed by analogy, not derived from the CLT. It is an ansatz with a fitted prefactor.
+              <strong>The statistics point the other way.</strong> If units move together in blocks of N<sub>corr</sub>, there are only
+              N/N<sub>corr</sub> independent blocks, so relative fluctuations <em>grow</em> as &#x221A;N<sub>corr</sub>. The rule has the opposite exponent. It is
+              an ansatz with a fitted prefactor.
             </p>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.82rem' }}>
               <strong>Sign inversion (2026-06-06 / 2026-06-29):</strong> Beyond being underived, the
@@ -618,54 +613,22 @@ export default function ParameterDerivations() {
           <div className="card">
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '0.5rem' }}>
               <h3>8. B<sub>max</sub> = 1/&#x03A9;<sub>m</sub> &#x2248; 3.17 (the bounded boost ceiling)</h3>
-              <ValidationBadge status="audited-negative" label="Audited-Negative — the one load-bearing parameter, refuted (was: Speculative — Asserted, Not Derived)" />
+              <ValidationBadge status="audited-negative" label="Audited-Negative: asserted, then excluded by data" />
             </div>
-            <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', background: 'rgba(239,68,68,0.07)', border: '1px solid rgba(239,68,68,0.3)', borderRadius: '0.375rem', padding: '0.5rem 0.75rem' }}>
-              <strong style={{ color: '#f87171' }}>Audited-Negative on the explorer&apos;s 2026-09-03 sensitivity scan.</strong>{' '}
-              The floor C<sub>min</sub> = &#x03A9;<sub>m</sub> (equivalently B<sub>max</sub> = 1/&#x03A9;<sub>m</sub>)
-              is the <em>only</em> parameter the galaxy sector is sensitive to (&#x03C7;&sup2;/N moves up to 6.35&times;10<sup>4</sup> with
-              the floor, 1.07&ndash;2.7&times; with &#x03B3; and A together), it is <em>measurable</em> (best-fit &#x03B5;<sub>0</sub> = 0.220,
-              B<sub>max</sub> = 4.55, 2026-08-30), and its asserted value is excluded (TEST-09/TEST-10; RG&apos;s own fits demand
-              4&ndash;22; the weak-lensing RAR of Brouwer+2021 demands &#x03BD; = 110&ndash;347 against any ceiling &le; 18). So TEST-09/10
-              refute the chain&apos;s load-bearing parameter, not an optional closure. The 08-26 derivation-from-disc-geometry
-              (Gauss averaging gives 1/C<sub>min</sub> as the L2/L3 maximum) explains where the ceiling <em>comes from</em>; it
-              does not make the value right.
-            </p>
-            <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', background: 'rgba(245,158,11,0.07)', border: '1px solid rgba(245,158,11,0.35)', borderRadius: '0.375rem', padding: '0.5rem 0.75rem' }}>
-              <strong style={{ color: '#f59e0b' }}>The floor is not what fails in globular clusters; the knee is (explorer 2026-09-07).</strong> On 42 Galactic globular clusters (Baumgardt &amp; Hilker database) the outer
-              velocity-dispersion slope is insensitive to the floor value &mdash; substituting this framework&apos;s
-              &#x03A9;<sub>m</sub> = 0.315 into Refracted Gravity&apos;s permittivity at RG&apos;s own knee
-              (0.0083 M<sub>&#x2609;</sub>/pc&sup3;, RG&apos;s elliptical-galaxy calibration from Cesare et al. 2022; its disc knees are lower) changes nothing and passes &mdash; while every knee this framework uses
-              (0.11–1,400 M<sub>&#x2609;</sub>/pc&sup3;) is excluded or marginal <em>at &#x03B3; = 0.489</em>; at the registered
-              &#x03B3; = 2 the excluded band narrows to 0.5–100 and the framework&apos;s measured 0.161 becomes marginal rather
-              than excluded (the fork). The one placement that escapes the shape test
-              (host V = 220 km/s ⇒ knee at ~1 pc, whole cluster at the floor) is a pure G → G/&#x03A9;<sub>m</sub> rescaling,
-              which divides every cluster&apos;s stellar M/L<sub>V</sub> by 3.175 and pushes 96% of 167 clusters below
-              M/L<sub>V</sub> = 1.2, beneath any 12 Gyr metal-poor population. So this row&apos;s parameter is refuted on
-              SPARC by its <em>value</em> and on clusters by its <em>mass budget</em>; item 3&apos;s A is refuted on clusters by
-              its <em>location</em>. Full result: <Link href="/test-record#gc-fork" style={{ color: '#f59e0b' }}>Honest Assessment</Link>.
-            </p>
-            <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', background: 'rgba(245,158,11,0.07)', border: '1px solid rgba(245,158,11,0.35)', borderRadius: '0.375rem', padding: '0.5rem 0.75rem' }}>
-              <strong style={{ color: '#f59e0b' }}>And freeing this parameter does not repair the galaxy sector &mdash; it makes it
-              worse (measured 2026-09-08, read 2026-09-09).</strong> The obvious repair, given that 77&ndash;88 % of SPARC discs
-              demand a boost above 1/Ω<sub>m</sub> = 3.17, is to lower the floor and raise the ceiling. Run on 153 SPARC discs at
-              Refracted Gravity&apos;s E0 floor f = 0.089 (ceiling 11.2), the diagnosis is confirmed and the cure fails: the
-              fraction of discs that cannot be lifted falls from ~80 % to 10&ndash;23 %, and χ²/N rises from 69&ndash;85 to
-              195&ndash;2700 &mdash; <strong>3 to 17× worse</strong> (computed by solving the field equation in disc
-              geometry, not by the algebraic g<sub>bar</sub>/C shortcut, and with this framework&apos;s switch at RG&apos;s floor
-              &mdash; Refracted Gravity at its own published parameters was run separately and is reported on For Researchers). The extra boost arrives in the inner disc, where SPARC wants
-              none. So this row&apos;s number is refuted, but replacing it with a better number does not rescue anything: the
-              failure is that a switch keyed to <em>local density</em> turns on inside the baryonic disc. The ceiling is a symptom;
-              the argument of C is the disease. See{' '}
-              <Link href="/test-record#gc-fork" style={{ color: '#f59e0b' }}>Honest Assessment</Link> for the table.
-            </p>
+            <ul style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
+              <li><strong>Asserted:</strong> 3.17, from reading C as the cosmic matter share &#x03A9;<sub>m</sub> and using it as a floor in galaxies.</li>
+              <li><strong>Measured:</strong> 4.55 (best-fit floor 0.220) when left free on SPARC, for the density law.</li>
+              <li><strong>What excludes 3.17:</strong> TEST-10. At 3&sigma; one galaxy excludes caps up to about 7.5; allowing for 153 tries that becomes about 5.7. The dwarf
+                galaxy Draco excludes caps up to about 11&ndash;23. TEST-09 excludes caps up to about 5.3.</li>
+              <li><strong>A better number doesn&apos;t rescue the density law.</strong> With a cap of 11.2, fewer discs fall short, but the fit gets 3 to 17 times worse, because
+                the extra gravity turns on in the inner disc (<Link href="/test-record#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>table, and the globular-cluster test</Link>).</li>
+            </ul>
             <p style={{ color: 'var(--color-text-secondary)' }}>
               <a href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</a> calls
               the bounded acceleration boost B &#8804; 1/&#x03A9;<sub>m</sub> &#8776; 3.17 the framework&apos;s
               structural difference from MOND in the low-acceleration regime (C<sub>a</sub>&apos;s 0.618 exponent is a second
               one, above about 2a<sub>0</sub>, excluded by planetary perihelia), and both executed discriminating tests (TEST-09&apos;s
-              BTFR slope, TEST-10&apos;s dwarf DM fractions) are corollaries of this one number. It carries the
-              site&apos;s entire discriminating weight, and it is listed here as an inventory entry, not a derivation.
+              BTFR slope, TEST-10&apos;s dwarf DM fractions) are corollaries of this one number.
             </p>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.82rem' }}>
               <strong>No archive document derives 1/&#x03A9;<sub>m</sub> from the galaxy compander.</strong> It is not unmotivated,
@@ -685,16 +648,11 @@ export default function ParameterDerivations() {
               0.685 under 1/&Omega;<sub>m</sub>. TEST-10&apos;s reported <em>median</em> f<sub>DM</sub> is 0.755, so the
               median passes the 0.844 ceiling. Separately, the &ldquo;69% of SPARC exceeds the ceiling&rdquo; headline
               counts all 153 galaxies against the 0.685 ceiling (106/153), so it holds only under the 1/&Omega;<sub>m</sub>{' '}
-              convention. The kill does not depend on the convention
-              choice at the tail: SPARC&apos;s maximum observed f<sub>DM</sub> = 0.927 requires B &#8805; 13.7,
-              which no ratio built from &Omega;<sub>m</sub> supplies (1/&Omega;<sub>b</sub> = 20.3 does; the weak-lensing RAR excludes it only under a light-deflection rule and a baryon census the framework has not fixed, and
-              the dwarf spheroidals no longer close it once Wolf&apos;s coefficient is used correctly, explorer 2026-11-19) &mdash; so the convention-free statement is a
-              class exclusion, not the median-based percentage. Its size: 13.7 is a sample maximum, not a bound. One disc excludes B<sub>max</sub> up to about 7.5 at 3&sigma;,
-              about 5.7 after a 153-disc trials correction (2026-11-08), and the dwarf spheroidal Draco alone excludes caps up to about 11&ndash;23 on its modern dispersion (2026-11-24; under Wolf et al. 2010&apos;s mass estimator, stars at M/L = 4).
+              convention.
             </p>
             <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', background: 'rgba(245,158,11,0.07)', border: '1px solid rgba(245,158,11,0.35)', borderRadius: '0.375rem', padding: '0.5rem 0.75rem' }}>
-              <strong style={{ color: '#f59e0b' }}>The sweep, executed: TEST-09&apos;s half (run
-              2026-09-18) comes out the same way as TEST-10&apos;s (run 2026-07-29).</strong> The
+              <strong style={{ color: '#f59e0b' }}>The sweep, executed: TEST-09&apos;s verdict depends on the
+              cap chosen (run 2026-09-18).</strong> The
               ceiling enters TEST-09 as the floor of C(a) = C<sub>min</sub> + (1&minus;C<sub>min</sub>)&middot;x/(1+x),
               so the sweep is a one-parameter change with everything else &mdash; sample cuts, V<sub>flat</sub>{' '}
               estimator, bootstrap &mdash; held at TEST-09&apos;s own values. The identity control reproduces the
@@ -704,9 +662,8 @@ export default function ParameterDerivations() {
               <br />&bull; B<sub>max</sub> = 6.389 (&#x03A9;<sub>m</sub>/&#x03A9;<sub>b</sub>): n = 3.492, |&#x0394;n| = 0.260 &mdash; <strong>does not fire</strong> (data slope n<sub>obs</sub> = 3.753 &plusmn; 0.100 throughout; the |&#x0394;n| = 0.300 edge falls at B<sub>max</sub> &asymp; 5.31, re-run 2026-10-30)
               <br />What each ceiling presupposes: 1/&#x03A9;<sub>m</sub> is the framework as written (C floored at the cosmic C<sub>0</sub> = &#x03A9;<sub>m</sub>, which contains cold dark matter); &#x03A9;<sub>m</sub>/&#x03A9;<sub>b</sub> is a galaxy sector that replaces dark matter, a premise the dark-energy sector cannot carry (2026-09-22). The non-firing branch is a variant whose cosmology fails.
               <br />
-              Pre-fixed rule: the kill stands iff it fires under every candidate. It does not. <strong>Both
-              discriminating galaxy-sector kills now rest on the same undefended choice of cosmic ratio</strong>, and
-              the convention-free form of TEST-09 is the class exclusion <em>B<sub>max</sub> &#8818; 5.3 is excluded
+              Pre-fixed rule: the kill stands iff it fires under every candidate. It does not. TEST-10 does fire at face value under each of them.
+              The form of TEST-09 that needs no choice is the class exclusion <em>B<sub>max</sub> &#8818; 5.3 is excluded
               by the SPARC BTFR slope</em> &mdash; the slope analogue of TEST-10&apos;s B<sub>max</sub> &#8818; 7.5 (3&sigma;, one disc; &asymp; 5.7 after a 153-disc trials correction).
               A free scan shows why the sweep bites at all: the predicted slope moves monotonically from 3.26 at
               B<sub>max</sub> = 2 to 3.89 at B<sub>max</sub> = 100, a range of 0.62, so the ceiling is a real lever on
@@ -811,7 +768,7 @@ export default function ParameterDerivations() {
           a&#x2080; and &#x03A3;&#x2080; reproduce known observational relations (Milgrom 1983; Freeman 1970)
           via dimensional bookkeeping &mdash; Reparametrization, not derivation &mdash; and are one number, not
           two (&#x03A3;&#x2080; = a&#x2080;/(2&#x03C0;G) exactly). How near they land says nothing about a derivation, because none exists. B<sub>max</sub> = 1/&#x03A9;<sub>m</sub>{' '}
-          (item 8) is the parameter the galaxy fits are most sensitive to, and its asserted value is excluded. With one free
+          (item 8) was asserted, and that value is excluded. With one free
           global knee, &#x03B3; and the knee are separately measurable on the galaxy discs (correlation +0.89, item 1). <strong>One citable negative falls out of this (explorer 2026-09-03), and it
           transfers to the whole density-keyed &#x03B5;(&#x03C1;) class:</strong> <em>for a density-keyed algebraic
           modification whose knee is calibrated above galactic midplane densities, the interpolating function is

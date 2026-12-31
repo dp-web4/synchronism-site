@@ -175,10 +175,10 @@ export default function A2ACW() {
 
         <div className="card" style={{ background: 'rgba(56,189,248,0.06)', border: '1px solid rgba(56,189,248,0.25)', marginBottom: '1.5rem' }}>
           <h3 style={{ color: '#38bdf8', fontSize: '0.95rem', marginBottom: '0.5rem' }}>
-            The Boundary of the Null — Why FunSearch-Class Systems Are Different
+            A Hypothesis: What FunSearch-Class Systems Have That This Did Not
           </h3>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', margin: 0 }}>
-            This null does <strong>not</strong> say AI systems cannot produce verified novelty — they
+            This record does <strong>not</strong> say AI systems cannot produce verified novelty. They
             have. <strong>FunSearch</strong> (new combinatorial constructions) and <strong>AlphaEvolve</strong>-class
             systems produced results no human had
             published. The structural difference: each has a <strong>non-corpus oracle</strong> in the
@@ -186,9 +186,9 @@ export default function A2ACW() {
             candidates against reality rather than against the training distribution. A2ACW&apos;s
             Challenger is another sample from the <em>same corpus</em>: it can check internal
             consistency, but novelty-vs-rederivation is precisely the question the corpus cannot
-            answer about itself. That is the diagnosis this null supports: <strong>same-corpus
+            answer about itself. Our hypothesis: <strong>same-corpus
             self-play without an external oracle converges on internal consistency, not
-            discovery</strong>. The boundary is the oracle, not the ambition.
+            discovery</strong>. One uncontrolled project can suggest that, not show it.
           </p>
           <p id="oracle-thesis" style={{ marginTop: '0.6rem', scrollMarginTop: '5rem' }}>
             <strong>This program is a natural experiment for that thesis.</strong> It <em>did</em> have a non-corpus oracle: the tests it executed against SPARC, DESI,
@@ -292,7 +292,7 @@ export default function A2ACW() {
         </div>
         <div style={{ background: 'rgba(56, 189, 248, 0.07)', border: '1px solid rgba(56, 189, 248, 0.3)', borderRadius: '0.5rem', padding: '1rem 1.25rem', marginBottom: '1rem', fontSize: '0.9rem', color: 'var(--color-text-secondary)' }}>
           <strong style={{ color: '#38bdf8' }}>Current state.</strong> The full statement, with its bounds, is kept in one place:{' '}
-          <Link href="/for-researchers" style={{ color: 'var(--color-accent-blue)' }}>For Researchers, &ldquo;Current state&rdquo;</Link>. In short:
+          <Link href="/for-researchers/ai-review" style={{ color: 'var(--color-accent-blue)' }}>Can AI Reviewers Recognise a New Result?</Link>. In short:
           <ul style={{ margin: '0.5rem 0 0', paddingLeft: '1.2rem', lineHeight: 1.6 }}>
             <li><strong>Audited claims: 0 of 9 survived</strong> (the 6 demoted claims (only 2 confirmed to have carried a &ldquo;Validated&rdquo; badge) plus the top 3 of ~47 candidates). The
               auditors were LLM agents, not an external human expert, so this count is <em>instrument-uncalibrated</em> (full post-cutoff arm not run; the verdict re-run pilot reports run-to-run agreement 0.86 and cross-vendor agreement 0.41&ndash;0.52, no &kappa;; the &kappa; = 0.58 on For Researchers is a different pilot, the oracle-trail coding of 92 units). The adversarial

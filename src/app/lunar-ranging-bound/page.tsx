@@ -6,7 +6,7 @@ import ValidationBadge from '@/components/ValidationBadge';
 
 export const metadata: Metadata = {
   title: 'Lunar Ranging vs Density-Dependent Gravity',
-  description: 'If G depends on the matter density smoothed over parsecs, it drifts as the Sun moves past its neighbours. Lunar laser ranging limits that to |d ln G/d ln rho| below about 1e-9 at 1 pc if the smoothing is a bell curve put in by hand; a field\'s own kernel escapes. Assumptions, escapes and prior art.',
+  description: 'If G depends on the matter density smoothed over parsecs, it drifts as the Sun moves past its neighbours. Lunar laser ranging limits that to |d ln G/d ln rho| below about 1.3e-9 at 1 pc if the smoothing is a bell curve put in by hand; a field\'s own kernel escapes. Assumptions, escapes and prior art.',
 };
 
 const P = { color: 'var(--color-text-secondary)' } as const;
@@ -25,9 +25,9 @@ export default function LunarRangingBound() {
         <p style={{ fontSize: '1.05rem' }}>
           <strong>If the strength of gravity depends on the matter density around you, averaged over a few light-years, it has to drift as the
           Sun moves past its neighbours. Laser ranging to the Moon sees no drift.</strong> If the averaging is put in by hand, with a weighting
-          that is flat near its centre (a bell curve, for example), G can follow the density only very weakly: |d ln G/d ln &rho;| &lt; 10<sup>&minus;9</sup> at 1 pc.
+          that is flat near its centre (a bell curve, for example), G can follow the density only very weakly: |d ln G/d ln &rho;| below about 1.3&times;10<sup>&minus;9</sup> at 1 pc.
           If a simple field does the averaging, the Sun&apos;s own weight hides the drift and this limit does not apply.
-          The published theory it bears on is Refracted Gravity, which leaves the averaging length open (<a href="#refracted-gravity" style={{ color: 'var(--color-accent-blue)' }}>details</a>).
+          <a href="#whose-theory" style={{ color: 'var(--color-accent-blue)' }}>Which published theories it limits</a> depends on choices their authors have left open.
         </p>
 
         <h2>The argument</h2>
@@ -50,7 +50,7 @@ export default function LunarRangingBound() {
               <th style={{ ...TD, textAlign: 'left' }}>Sharp-edged kernel</th>
             </tr></thead>
             <tbody>
-              <tr><td style={TD}>1 pc</td><td style={TD}>1&times;10<sup>&minus;9</sup></td><td style={TD} rowSpan={2}>4&times;10<sup>&minus;8</sup> to 1&times;10<sup>&minus;6</sup> (at 1 and 3 pc)</td></tr>
+              <tr><td style={TD}>1 pc</td><td style={TD}>about 1.3&times;10<sup>&minus;9</sup></td><td style={TD} rowSpan={2}>4&times;10<sup>&minus;8</sup> to 1&times;10<sup>&minus;6</sup> (at 1 and 3 pc)</td></tr>
               <tr><td style={TD}>3 pc</td><td style={TD}>1.6&times;10<sup>&minus;8</sup></td></tr>
               <tr><td style={TD}>10 pc</td><td style={TD}>3 to 7&times;10<sup>&minus;7</sup></td><td style={TD}>1&times;10<sup>&minus;5</sup> to 4&times;10<sup>&minus;4</sup></td></tr>
             </tbody>
@@ -62,8 +62,8 @@ export default function LunarRangingBound() {
         </p>
         <p id="two-stars" style={{ ...P, scrollMarginTop: '5rem' }}>
           <strong>Does it hang on two stars?</strong> At 1 pc, &alpha; Centauri supplies about 60% of the rate and Barnard&apos;s Star about 20%. Drop
-          both and the rate falls to 4.4&times;10<sup>&minus;6</sup> per year, which weakens the limit about five times, to 5.5&times;10<sup>&minus;9</sup>.
-          Errors in the stars&apos; masses and in the local density have not been carried through.
+          both and the rate falls to 4.4&times;10<sup>&minus;6</sup> per year, which weakens the limit about four times, to 5.5&times;10<sup>&minus;9</sup>.
+          Counting the stars actually inside the average weakens the 1 pc limit by about 30%, which is included above. Uncertainty in the local density adds 10 to 15%.
         </p>
         <p style={P}>
           <strong>In practice, with the Gaussian kernel:</strong> of 74 density-keyed laws on this project&apos;s own grid, 68 are excluded at 1 pc and 62 at 10 pc, using a looser cut
@@ -74,8 +74,8 @@ export default function LunarRangingBound() {
         <p style={P}>
           If G changes from place to place, a star is pushed along the change, in proportion to its own gravitational binding energy (Dicke 1962). The Sun would be
           pushed and its planets hardly at all, so their orbits would slowly shift. They don&apos;t. At 1 pc, with the bell-curve weighting, this limits the same slope to about
-          8&times;10<sup>&minus;11</sup>, some 13 times tighter than the Moon, <strong>if the published orbit errors are taken at face value</strong>. With errors ten times larger it is only
-          slightly tighter, and with the most cautious published table it is weaker. It shares the blind spots below: a field&apos;s own kernel, and very short smoothing.
+          8&times;10<sup>&minus;11</sup>, more than ten times tighter than the Moon, <strong>if the published orbit errors are taken at face value</strong>. With errors ten times larger it is only
+          about twice as tight, and with the most cautious published table it is weaker. It shares the blind spots below: a field&apos;s own kernel, and very short smoothing.
         </p>
         <p style={P}>
           <strong>Pulsars?</strong> If the density that matters is smooth across the whole disc, PSR J1713+0747 does about 90 times better than the Sun. At a few light-years it
@@ -102,6 +102,24 @@ export default function LunarRangingBound() {
           <li>Laws that respond more slowly than about 83 million years.</li>
           <li>Smoothing below about 0.3 pc: there the Sun&apos;s own mass hides the effect.</li>
         </ul>
+        <p style={P}>
+          Screening is not always an escape. Babichev, Deffayet &amp; Esposito-Far&egrave;se (<a href="https://arxiv.org/abs/1107.1569" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-accent-blue)' }}>2011</a>)
+          showed that Vainshtein screening does not stop G drifting with cosmic time, so limits on that drift still bite when the field couples to matter about as strongly as gravity does.
+        </p>
+
+        <h2 id="whose-theory" style={{ scrollMarginTop: '5rem' }}>Whose theory does it limit?</h2>
+        <p style={P}>
+          As printed, the 1 pc limit rules out no published theory outright. Refracted Gravity leaves its averaging length open
+          (<a href="#refracted-gravity" style={{ color: 'var(--color-accent-blue)' }}>details</a>). Pascoli&apos;s &kappa;-model
+          (<a href="https://arxiv.org/abs/2307.01555" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-accent-blue)' }}>2023</a>) averages over a few parsecs,
+          but its papers also say gravity measured locally never changes, and the two statements conflict once the Sun moves.
+        </p>
+        <p style={P}>
+          The same argument reaches one more idea. Sakstein, Desmond &amp; Jain
+          (<a href="https://arxiv.org/abs/1907.03775" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-accent-blue)' }}>2019</a>) let G depend on the
+          local <em>dark matter</em> density, with the switch near the Sun&apos;s own value. Because the Sun is drifting inward, G there must be flat to about 2
+          parts in 100,000. A sharp step passes; a gradual one doesn&apos;t. This is an AI agent&apos;s estimate, and the authors haven&apos;t been asked.
+        </p>
 
         <h2>Is it new?</h2>
         <p style={P}>
@@ -147,7 +165,7 @@ export default function LunarRangingBound() {
             cloud-edge model, the weakest input here). A star crossing a top-hat edge during the 48-year LLR span is a step LLR would see (chance 0.1&ndash;0.3 % at 1 pc, 8&ndash;23 % at 10 pc).
             <strong>Bound edition:</strong> Biskupek, M&uuml;ller &amp; Torre 2021 (Universe 7, 34; arXiv:2012.12032) give &#x0120;/G = (&minus;5.0 &plusmn; 9.6)&times;10<sup>&minus;15</sup> yr<sup>&minus;1</sup>,
             a 2&sigma; edge of 2.4&times;10<sup>&minus;14</sup>, 9.2&times; tighter than the 2018 edge used above (2&sigma; edges, central values included; the &sigma;s differ by 7.9&times;); every bound in this paragraph tightens by that factor
-            (Gaussian 1&times;10<sup>&minus;9</sup> at 1 pc; top-hat 10 pc 1&times;10<sup>&minus;5</sup>&ndash;4&times;10<sup>&minus;4</sup>). So the bound sits at least about four orders below an O(1)
+            (Gaussian 1&times;10<sup>&minus;9</sup> at 1 pc, or about 1.3&times;10<sup>&minus;9</sup> once the density counts the same stars as the rate; top-hat 10 pc 1&times;10<sup>&minus;5</sup>&ndash;4&times;10<sup>&minus;4</sup>). So the bound sits at least about four orders below an O(1)
             sensitivity for a smooth kernel, and at least about 2.4 orders (2018) or 3.4 orders (2021) for a sharp-edged one (maintainer 2026-11-28,{' '}
             <code>llr_density_keyed_kernel_and_bound_edition.py</code>, registered at <code>13639ec</code>, reusing the explorer&apos;s 11-18 and 11-27 inputs).(The 68/74 count uses a looser cut, 10<sup>&minus;12</sup> yr<sup>&minus;1</sup>.) <strong>Which density carries that gradient matters, and a referee will ask:</strong> an e-fold over 1&ndash;10 pc is the lumpy part of &rho;<sub>s</sub>, the individual stars and gas clouds that pass through the smoothing volume. If &rho;<sub>s</sub> is the total mass density and is smooth over 100 pc or more, the gradient is the Galaxy&apos;s and the bound is &#x2272; 5&times;10<sup>&minus;5</sup> (2&sigma;), about four orders below O(1), weaker near &#x2113; &asymp; 100 pc where disc terms can partly cancel. In the small-x regime of this framework&apos;s C, d ln C/d ln &rho; = 1,
             so the whole gradient lands on &#x0120;/G.

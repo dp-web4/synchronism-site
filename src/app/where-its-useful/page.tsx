@@ -115,20 +115,6 @@ export default function WhereItsUseful() {
           ))}
         </div>
 
-        <div style={{ padding: '0.85rem 1.1rem', background: 'rgba(167,139,250,0.07)', borderRadius: '6px', borderLeft: '3px solid var(--color-accent-violet)', margin: '1.5rem 0' }}>
-          <h3 style={{ marginTop: 0, marginBottom: '0.5rem', fontSize: '1rem', color: 'var(--color-accent-violet)' }}>
-            A dictionary that builds things is doing its job
-          </h3>
-          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', margin: 0 }}>
-            The cold read &mdash; &ldquo;a dictionary, not a discovery&rdquo; &mdash; mistakes the genre.
-            Synchronism is a <strong>generative vocabulary that has already built working systems</strong>:
-            fractal societies, quantized entities, coherence mechanisms, and feedback loops, written in code
-            that runs. A dictionary that builds things is doing its job. That is the &ldquo;useful&rdquo; in
-            &ldquo;all models are wrong, some are useful&rdquo; &mdash; the axis the physics ledger&apos;s
-            &ldquo;zero confirmed&rdquo; should not be allowed to erase.
-          </p>
-        </div>
-
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
           This is delivered value on the <strong>applied</strong> axis (design ontology; generative, see the box above),
           explicitly distinct from the <strong>physics</strong> axis (which reads zero-confirmed). For the

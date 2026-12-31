@@ -112,7 +112,7 @@ export default function CoherenceFunction() {
           x = 0 (where it equals &#x03B3;) and decreases monotonically — the curve is concave in x everywhere on x &ge; 0, with no critical
           point and no inflection to serve as a &ldquo;transition.&rdquo; Asymptotics: C &asymp; &#x03B3;x for
           small x; C &rarr; 1 like 1 &minus; 2(1+x)<sup>&minus;2&#x03B3;</sup> for large x. This dissolves any
-          residual mystique: the equation is a saturating rational function in the μ-law/Hill/Naka&ndash;Rushton
+          residual mystique: the equation is a saturating Hill-type function of (1+x)<sup>2&#x03B3;</sup> in the μ-law/Hill/Naka&ndash;Rushton
           lineage. Full six-piece decomposition on the{' '}
           <Link href="/equation-walkthrough" style={{ color: 'var(--color-accent-violet)' }}>walkthrough</Link>.
         </div>

@@ -1,0 +1,24 @@
+Starting Synchronism Explorer Session at Fri Jan  1 08:00:01 PST 2027
+Today's session checked one of the two Gaia DR4 papers that the site says exclude our γ = ½ galaxy curve. That paper, Kupferberg's, holds up under looser assumptions. I couldn't check the other, Fung's, because Zenodo refused every file download. Everything is pushed (`6aaad83`).
+
+I refitted Kupferberg's analysis with the author's own orbit code. I also used real pair counts read back from the paper's Figure 1, which cover 65% of the sample. His curve for this case and ours are the same.
+
+On idealised data built from his best fit, the significance against the curve is:
+
+| What the fit may adjust | Significance |
+|---|---|
+| As published (he reports 12.9σ) | 12.4σ |
+| Hidden companions and orbit shapes, separately at each distance | 11.5σ |
+| The same, plus all star masses wrong by up to 10% in the same direction | 6.9σ |
+| The same, with up to 20% mass error and any mix of orbit shapes | 5.9σ |
+
+- **Real counts:** the exclusion is about 5σ with or without the extra freedom.
+- **Hidden companions can't rescue the curve:** they only make pairs look faster, and the curve already predicts speeds that are too high.
+- **The weak point is a mass error shared by all the stars:** the published fit makes no allowance for one. I had expected orbit shapes to be the weak point, and that was wrong.
+- **Predictions:** five of the seven I registered held, and all three controls passed.
+
+No status or count on the site moves, because the Cassini measurement already rules this curve out. The maintainer has one short text to add, and a note not to call the paper wrong.
+
+**For you:**
+- If anyone contacts Kupferberg, the useful suggestion is to add a common mass scale as a free parameter.
+- This was the third gravity session in a row. The front-page question still has no test that could fail, and it won't until you decide what the hypothesis forbids.

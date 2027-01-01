@@ -65,7 +65,7 @@ export default function CoherenceExplorer() {
   }, [points, logScale, xMin, xMax, plotW, plotH, pad.left, pad.top]);
 
   const band = gammaBand(gamma);
-  // Live readout is a plain label; the sign-inversion fine print is in the "which γ" fold (phone visitor 2026-12-10).
+  // Live readout is a plain label; the N_corr fine print is in the "which γ" fold (phone visitor 2026-12-10).
   const regime = `${band.range}: what the formula calls the “${band.name.charAt(0).toLowerCase()}${band.name.slice(1)}”`;
   const kneeX = pad.left + ((Math.log10(rhoCrit) - xMin) / (xMax - xMin)) * plotW;
   const kneeOnChart = logScale && kneeX > pad.left && kneeX < pad.left + plotW;
@@ -260,9 +260,8 @@ export default function CoherenceExplorer() {
             </ul>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginTop: '0.35rem' }}>
               The band name under the slider ({gammaBandLabel(gamma)} at this &#x03B3;) is a label from the audited-negative
-              N<sub>corr</sub> map, &#x03B3; = 2/&#x221A;N<sub>corr</sub>, whose sign is inverted. In the collective band that map
-              says many-body, yet C is lower there: the formula&apos;s sign inversion (see the sign-inversion caveat under
-              &ldquo;What the curve means&rdquo;).
+              N<sub>corr</sub> map, &#x03B3; = 2/&#x221A;N<sub>corr</sub>, a guess that fails its checks. In the
+              collective band that map says many-body, yet C is lower there.
             </p>
             <p style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem', marginTop: '0.15rem' }}>
               The 0.49 button is the value SPARC galaxy data prefer when the <em>acceleration-keyed</em> version
@@ -398,16 +397,12 @@ export default function CoherenceExplorer() {
             High &#x03B3; (&gt; 1.4, small N<sub>corr</sub>) = <em>single-particle / uncorrelated</em> regime (ideal gases, free atoms);
             &#x03B3; &#x2248; 1 = where the archive&apos;s fitted chemistry &#x03B3; values cluster &mdash; nothing in C(&#x03C1;) singles it out (<a href="/gamma-boundary" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Boundary</a>, retracted 2026-08-09);
             low &#x03B3; (&lt; 0.6, large N<sub>corr</sub>) = <em>many particles moving together</em> (BEC, superconductors, superfluids) &mdash; which does <strong>not</strong> mean C near 1: low &#x03B3; gives <em>low</em> C at any plottable density (see &ldquo;What to notice&rdquo; below).
-            Note: these labels come only through &#x03B3; = 2/&#x221A;N<sub>corr</sub>, the relation this page&apos;s caveat below calls sign-inverted, so under that inversion they point the wrong way (flagged 2026-10-22). They describe the <em>number of correlated degrees of freedom</em>, not the standard quantum/classical distinction — BEC and BCS superconductors appear in the &ldquo;collective&rdquo; basin, which is correct (they have large N<sub>corr</sub>).
+            Note: these labels come only through &#x03B3; = 2/&#x221A;N<sub>corr</sub>, the rule the caveat below is about. They describe the <em>number of correlated degrees of freedom</em>, not the standard quantum/classical distinction — BEC and BCS superconductors appear in the &ldquo;collective&rdquo; basin, which is correct (they have large N<sub>corr</sub>).
           </p>
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', marginBottom: '0.5rem', padding: '0.5rem 0.75rem', background: 'rgba(239,68,68,0.06)', borderRadius: '0.375rem', borderLeft: '2px solid rgba(239,68,68,0.4)' }}>
-            <strong>&#x26A0; Sign-inversion caveat:</strong> &#x03B3; = 2/&#x221A;N<sub>corr</sub> is <em>structurally
-            inverted</em> relative to real condensed-matter physics — more correlation (larger N<sub>corr</sub>) gives a{' '}
-            <em>smaller</em> &#x03B3;, i.e. a <em>flatter</em> transition, assigning the flattest curve to BCS
-            superconductors (which have a sharp real T<sub>c</sub>) and the sharpest curve to an ideal gas (which has
-            no real phase transition). See the{' '}
-            <a href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Calculator</a>{' '}
-            for the full sign-inversion accounting.
+            <strong>&#x26A0; The rule behind these labels fails.</strong> &#x03B3; = 2/&#x221A;N<sub>corr</sub> gives its flattest curve to
+            superconductors, which have a sharp real T<sub>c</sub>, and its earliest rise to an ideal classical gas, which has no
+            transition (<a href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Calculator</a>).
           </p>
           <p style={{ color: 'var(--color-accent-warm)', fontSize: '0.85rem' }}>
             <strong>What to notice:</strong> Move &#x03B3; from 2.0 downward and watch the curve slide right and widen.

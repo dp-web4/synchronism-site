@@ -489,7 +489,7 @@ export default function GalaxyPlotter() {
           <label htmlFor="upsd" style={{ display: 'block', marginBottom: '0.3rem' }}>
             <strong>How heavy are the stars? &Upsilon;<sub>disk</sub> = {upsD.toFixed(2)}</strong>
           </label>
-          <input id="upsd" type="range" min="0.2" max="1.0" step="0.05" value={upsD} onChange={e => setUpsD(parseFloat(e.target.value))} style={{ width: '100%' }} />
+          <input id="upsd" aria-label="Star weight: mass per unit of starlight in the disc" type="range" min="0.2" max="1.0" step="0.05" value={upsD} onChange={e => setUpsD(parseFloat(e.target.value))} style={{ width: '100%' }} />
           Heavier stars raise the gray line, but even at the top setting it stays below the outer dots in all five galaxies.
         </div>
           <details style={{ fontSize: '0.78rem', color: 'var(--color-text-muted)', margin: '0.3rem 0 0' }}>

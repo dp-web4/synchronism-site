@@ -50,31 +50,14 @@ export default function GammaParameter() {
         <h2>Where &#x221A;N<sub>corr</sub> Comes From &mdash; and Why the Argument Fails</h2>
         <div className="card" style={{ background: 'rgba(239, 68, 68, 0.08)', border: '1px solid rgba(239, 68, 68, 0.3)', marginBottom: '1rem' }}>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', margin: 0 }}>
-            <strong style={{ color: '#ef4444' }}>This page used to state the standard justification uncritically.
-            The site&apos;s own audit rejects it, on two grounds:</strong>
+            <strong style={{ color: '#ef4444' }}>The argument borrowed 1/&#x221A;N from the statistics of fluctuations. Those statistics don&apos;t settle it.</strong>{' '}
+            Count the whole system and the exponent comes out one way; count the blocks that move together and it comes out the other
+            (<Link href="/parameter-derivations#gamma-rule" style={{ color: 'var(--color-accent-blue)' }}>why</Link>). And no &#x03B3; turns C = tanh(&#x03B3; ln(1+x)) into a sharp switch.
           </p>
-          <ol style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', margin: '0.5rem 0 0', paddingLeft: '1.25rem' }}>
-            <li style={{ marginBottom: '0.5rem' }}>
-              <strong>The statistics point the other way.</strong> Units that move together in blocks of N<sub>corr</sub> leave only
-              N/N<sub>corr</sub> independent blocks, so relative fluctuations grow as &#x221A;N<sub>corr</sub>. The rule has the opposite exponent.
-            </li>
-            <li style={{ margin: 0 }}>
-              <strong>The sign is inverted.</strong> 1/&#x221A;N is a fluctuation <em>width</em>{' '}
-              (more particles &rarr; narrower), but &#x03B3; sits in a transition-<em>sharpness</em> slot
-              (larger &rarr; sharper). The formula therefore gives the most collective systems the{' '}
-              <em>flattest</em> coherence curves &mdash; which is how a BCS superconductor, a system with
-              a real macroscopic transition, is assigned C &#x2248; 0. That value is the formula&apos;s output from a hand-assigned N<sub>corr</sub>, not a calculation: no electron density or critical density is used, and C(ρ) has no temperature, so it cannot see a transition that happens at fixed density. The{' '}
-              <Link href="/coherence-function" style={{ color: 'var(--color-accent-blue)' }}>coherence function page</Link>{' '}
-              discloses that consequence; it originates here. The standard result this rests on: in mean-field finite-size
-              scaling the rounding width of a transition shrinks as N<sup>&minus;1/2</sup>, so a sharpness parameter should
-              <em> grow</em> like &#x221A;N; 2/&#x221A;N runs the other way. One caveat weakens the slot itself: in C = tanh(&#x03B3; ln(1+x))
-              &#x03B3; is the initial slope and half the saturation exponent, and at large &#x03B3; it mostly relocates the knee
-              (degenerate with &#x03C1;<sub>crit</sub>) instead of sharpening it, so no &#x03B3; makes a step on a log-density axis
-              (<Link href="/gamma-boundary" style={{ color: 'var(--color-accent-blue)' }}>&#x03B3; Boundary</Link>). The sign argument holds
-              on a linear axis at fixed &#x03C1;<sub>crit</sub>. <em style={{ color: 'var(--color-text-muted)' }}>(Both sentences added
-              2026-10-23 from a simulated-visitor graduate persona.)</em>
-            </li>
-          </ol>
+          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', margin: '0.6rem 0 0' }}>
+            Its results are wrong too. A large N<sub>corr</sub> gives a tiny &#x03B3; and a flat curve, so a BCS superconductor is assigned C &#x2248; 0. That value comes from an N<sub>corr</sub> assigned by
+            hand: no electron density is used, and C(&#x03C1;) has no temperature, so it cannot see a transition that happens at fixed density.
+          </p>
         </div>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.9rem' }}>
           What survives: dimensional bookkeeping. N<sub>corr</sub> = 1 gives &#x03B3; = 2,

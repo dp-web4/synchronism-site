@@ -67,7 +67,7 @@ export default function HonestAssessment() {
           <li><strong>Where it fits galaxies, it is MOND in different notation.</strong> The framework&apos;s own setting does worse.</li>
           <li><strong>&ldquo;Coherence&rdquo; here is <em>not</em> quantum coherence.</strong> The question means parts acting as one; the equation measured only how crowded a region is. See{' '}
             <a href="#coherence-meaning" style={{ color: 'var(--color-accent-blue)' }}>the section on what the word means</a>.</li>
-          <li><strong>What survives is the record, not the physics:</strong> a public, reproducible account of how a theory kills itself honestly, and a few negative results other theories can reuse. One test on star clusters is still open (<a href="/test-record#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>details</a>). &ldquo;Untested&rdquo; on this page means nobody has looked yet; &ldquo;Failed&rdquo; means someone looked.</li>
+          <li><strong>What survives is the record, not the physics:</strong> a public, reproducible account of how a theory kills itself honestly, and a few negative results other theories can reuse. One test, on star clusters, was run but is undecided (<a href="/test-record#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>details</a>). &ldquo;Untested&rdquo; on this page means nobody has looked yet; &ldquo;Failed&rdquo; means someone looked.</li>
         </ul>
         <p style={{ margin: '0.75rem 0 0', padding: '0.5rem 0.75rem', background: 'rgba(16,185,129,0.08)', borderRadius: '0.375rem', color: 'var(--color-text-secondary)' }}>
           <strong>On the Beginner Path? You&apos;re done.</strong> You know what was proposed and how it failed. The
@@ -475,7 +475,7 @@ export default function HonestAssessment() {
           substrate was tested directly against Bell&apos;s inequality and refuted on both no-signaling
           arms &mdash; see{' '}
           <Link href="/open-tensions#a2acw-self-audit" style={{ color: 'var(--color-accent-blue)' }}>below</Link> for
-          detail. A simulation run (a construction check), not laboratory data; none of the six refutations uses laboratory data.
+          detail. Ours is a simulation (a construction check), not laboratory data. The laboratory result it has to match is strong: Giustina et al. 2015 put the chance of their data under local realism at no more than 3.74&times;10<sup>&minus;31</sup>, about 11.5&sigma;.
         </p>
         <p style={{ color: 'var(--color-text-secondary)' }}>
           <strong>The entity criterion Γ&nbsp;&lt;&nbsp;m</strong>, previously labeled the sole surviving novel
@@ -517,7 +517,7 @@ export default function HonestAssessment() {
         <h2 id="full-record">The full record</h2>
         <ul style={{ color: 'var(--color-text-secondary)' }}>
           <li><Link href="/test-record" style={{ color: 'var(--color-accent-blue)' }}>Test Record</Link>: every test that was run and everything that failed, including the{' '}
-            <Link href="/test-record#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>globular-cluster fork</Link>, the one test still open.</li>
+            <Link href="/test-record#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>globular-cluster fork</Link>, which was run but is undecided (<Link href="/test-catalog#status-words" style={{ color: 'var(--color-accent-blue)' }}>what the words mean</Link>).</li>
           <li><Link href="/open-tensions" style={{ color: 'var(--color-accent-blue)' }}>Open Tensions</Link>: where the framework strains, what is untested, the problems it
             inherits from MOND, and how it compares with other theories.</li>
         </ul>

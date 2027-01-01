@@ -21,7 +21,7 @@ export default function LunarRangingBound() {
       <h1>Lunar Ranging vs Density-Dependent Gravity</h1>
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
-        <div style={{ marginBottom: '1rem' }}><ValidationBadge status="audited-negative" /></div>
+        <div style={{ marginBottom: '1rem' }}><ValidationBadge status="audited-negative" label="Audited-Negative: density-dependent G, if the smoothing is put in by hand" /></div>
         <p style={{ fontSize: '1.05rem' }}>
           <strong>If the strength of gravity depends on the matter density around you, averaged over a few light-years, it has to drift as the
           Sun moves past its neighbours. Laser ranging to the Moon sees no drift.</strong> If the averaging is put in by hand, with a weighting
@@ -118,7 +118,11 @@ export default function LunarRangingBound() {
           The same argument reaches one more idea. Sakstein, Desmond &amp; Jain
           (<a href="https://arxiv.org/abs/1907.03775" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-accent-blue)' }}>2019</a>) let G depend on the
           local <em>dark matter</em> density, with the switch near the Sun&apos;s own value. Because the Sun is drifting inward, G there must be flat to about 2
-          parts in 100,000. A sharp step passes; a gradual one doesn&apos;t. This is an AI agent&apos;s estimate, and the authors haven&apos;t been asked.
+          parts in 100,000. A sharp step passes; a gradual one doesn&apos;t.
+        </p>
+        <p style={P}>
+          <strong>What does that cost the idea?</strong> It was proposed to lower the measured Hubble constant. In our rebuild, a gradual switch that satisfies the Moon keeps a
+          few percent of that effect, and about half is kept only when the switch happens within a factor of about 1.4 in density. A true step keeps all of it. This is an AI agent&apos;s estimate, and the authors haven&apos;t been asked.
         </p>
 
         <h2>Is it new?</h2>

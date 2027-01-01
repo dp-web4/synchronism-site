@@ -38,6 +38,11 @@ export default function FrontPageQuestion() {
             hypothesis adds no quantity to any of them.
           </p>
           <p style={{ margin: '0 0 0.4rem' }}>
+            Earlier work in the archive: <a href="https://github.com/dp-web4/Synchronism/blob/main/simulations/ENVIRONMENT_AND_EMERGENCE.md" style={{ color: 'var(--color-accent-blue)' }}>environment and emergence</a>,{' '}
+            <a href="https://github.com/dp-web4/Synchronism/blob/main/whitepaper/sections/04-fundamental-concepts/10-coherence/coherence.md" style={{ color: 'var(--color-accent-blue)' }}>coherence and feedback</a>,{' '}
+            <a href="https://github.com/dp-web4/Synchronism/blob/main/explorations/2026-08-17-markov-governance-arc-synthesis.md" style={{ color: 'var(--color-accent-blue)' }}>Markov and governance synthesis</a>.
+          </p>
+          <p style={{ margin: '0 0 0.4rem' }}>
             <strong>A standard variable for &ldquo;acting together&rdquo; exists:</strong> long-range mutual information (Gu, Yu &amp; Lin 2012;
             Jian, Kim &amp; Qi 2015). Run here 2026-12-22 on ice/water, flock/crowd and superconductor/metal, it orders all three; density does
             not. It can&apos;t tell interaction from a common driver, which needs an intervention. It is not a result of this framework.

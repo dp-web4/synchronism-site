@@ -30,7 +30,7 @@ export default function Fundamentals() {
             tests borrowed data could run <strong>were run and lost</strong>, and confirming anything new{' '}
             <strong>first needs a prediction that differs from known physics, and no surviving version makes one</strong>.
             <em> The quantitative probes are refuted where testable. The ontology is partly tested: as a local grid it is
-            excluded by Bell experiments (<Link href="/#bell-and-clock" style={{ color: 'var(--color-accent-blue)' }}>details</Link>),
+            excluded by Bell experiments (<Link href="/scoreboard#bell-and-clock" style={{ color: 'var(--color-accent-blue)' }}>details</Link>),
             and no non-local version has been built.</em>
           </p>
           <p style={{ color: 'var(--color-text-secondary)', margin: 0, fontSize: '0.9rem' }}>

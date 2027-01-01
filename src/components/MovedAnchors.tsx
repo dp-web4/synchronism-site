@@ -28,6 +28,16 @@ const MOVED: Record<string, Record<string, string>> = {
     'what-was-tested': '/test-record',
     'whats-untested': '/open-tensions',
   },
+  // The landing's scoreboard moved to its own page on 2027-01-01.
+  '/': {
+    'activity': '/scoreboard',
+    'alive-or-dead-detail': '/scoreboard',
+    'bell-and-clock': '/scoreboard',
+    'family-not-one-theory': '/scoreboard',
+    'sector-status': '/scoreboard',
+    'terms-on-this-page': '/scoreboard',
+    'why-keep-reading': '/scoreboard',
+  },
   // Split into one page per result on 2026-12-27.
   '/for-researchers': {
     'a2acw-open-question': '/for-researchers/ai-review',

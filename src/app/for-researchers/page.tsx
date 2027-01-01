@@ -29,7 +29,7 @@ export default function ForResearchers() {
         </p>
         <p id="start-here" style={{ color: 'var(--color-text-secondary)', scrollMarginTop: '5rem' }}>
           <strong>If you read one thing,</strong> read <Link href="/lunar-ranging-bound" style={{ color: 'var(--color-accent-blue)' }}>the lunar-ranging bound</Link>. It doesn&rsquo;t
-          depend on this framework and uses no galaxies.
+          depend on this framework and uses no galaxies. Two limits: the smoothing it tests is put in by hand, and as printed it rules out no published theory outright.
         </p>
 
         <div style={{ overflowX: 'auto' }}>
@@ -38,7 +38,7 @@ export default function ForResearchers() {
             <tbody>
               <tr><td colSpan={2} style={{ padding: '0.8rem 0 0.2rem', fontWeight: 600 }}>Other people&rsquo;s theories</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={TD}><Link href="/lunar-ranging-bound" style={{ color: 'var(--color-accent-blue)' }}>Lunar ranging against density-dependent G</Link></td><td style={TD}>If G follows the local density, it drifts as the Sun moves. With Gaussian smoothing put in by hand, 68 of 74 laws are excluded at 1 pc; with a simple field&rsquo;s own kernel, none. Bears on Refracted Gravity, the &kappa;-model and dark-matter-density gravity, each <Link href="/lunar-ranging-bound#whose-theory" style={{ color: 'var(--color-accent-blue)' }}>with conditions</Link></td></tr>
-              <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={TD}><Link href="/for-researchers/other-theories#ot-wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>Wide binaries</Link></td><td style={TD}>Newton needs 0.45&ndash;0.5 hidden companions per star in Chae&rsquo;s 36 systems, but only 0.2&ndash;0.3 in the parent sample</td></tr>
+              <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={TD}><Link href="/for-researchers/other-theories#ot-wide-binaries" style={{ color: 'var(--color-accent-blue)' }}>Wide binaries</Link></td><td style={TD}>To fit Newton, Chae&rsquo;s 36 systems need 0.45&ndash;0.5 hidden companions per star. That is about the normal rate for Sun-like stars before any cleaning. The larger sample they came from shows 0.2&ndash;0.3 after similar cuts</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={TD}><Link href="/for-researchers/other-theories#ot-open-clusters" style={{ color: 'var(--color-accent-blue)' }}>Open clusters</Link></td><td style={TD}>The Hyades sit 3.3&sigma; below Milgrom&rsquo;s 2011 frequency-by-frequency rule, if binaries are cleaned out. Other modified-inertia rules are not tested</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={TD}><Link href="/for-researchers/other-theories#ot-draco" style={{ color: 'var(--color-accent-blue)' }}>Draco</Link></td><td style={TD}>Excludes any gravity boost capped below about 11&ndash;23</td></tr>
               <tr style={{ borderTop: '1px solid var(--color-border)' }}><td style={TD}><Link href="/for-researchers/other-theories#ot-a0z" style={{ color: 'var(--color-accent-blue)' }}>Does a&#x2080; change with redshift?</Link></td><td style={TD}>Unsettled: the published datasets disagree</td></tr>

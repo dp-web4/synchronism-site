@@ -61,12 +61,6 @@ export default function RootLayout({
               Glossary
             </NavLink>
             <NavLink
-              href="/tier-1-existing"
-              title="Tier 1 tests using existing datasets"
-            >
-              Tier 1: Existing Data
-            </NavLink>
-            <NavLink
               href="/test-catalog"
               title="26 test IDs by tier (24 registry + 2 added later)"
             >
@@ -112,6 +106,8 @@ export default function RootLayout({
             <Link href="/key-claims">Key Claims</Link>
             {' \u00B7 '}
             <Link href="/honest-assessment">Honest Assessment</Link>
+            {' \u00B7 '}
+            <Link href="/scoreboard">Scoreboard</Link>
             {' \u00B7 '}
             <Link href="/tier-1-existing">Tier 1: Existing Data</Link>
             {' \u00B7 '}

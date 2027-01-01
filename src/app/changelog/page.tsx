@@ -25,6 +25,7 @@ export default function Changelog() {
         </p>
         <ul>
           <li><a href="#from-home" style={{ color: 'var(--color-accent-blue)' }}>Home (landing page)</a></li>
+          <li><a href="#from-scoreboard" style={{ color: 'var(--color-accent-blue)' }}>Scoreboard</a></li>
           <li><a href="#from-honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</a></li>
           <li><a href="#from-for-researchers" style={{ color: 'var(--color-accent-blue)' }}>For Researchers: What You Can Reuse</a></li>
           <li><a href="#from-for-researchers-what-differs" style={{ color: 'var(--color-accent-blue)' }}>Everything That Differs From Known Physics</a></li>
@@ -126,44 +127,6 @@ export default function Changelog() {
             </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
-            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/#terms-on-this-page" style={{ color: 'var(--color-accent-blue)' }}>/#terms-on-this-page</Link></p>
-            <details style={{ marginTop: '0.3rem' }}>
-                  <summary style={{ cursor: 'pointer' }}>2026-09-17 revision note: the TEST-25 row read “tanh-log compander in μ-form (as TEST-09’s…</summary>
-                  <p style={{ margin: '0.4rem 0 0' }}>
-                    2026-09-17: the TEST-25 row read &ldquo;tanh-log compander in μ-form (as TEST-09&apos;s RAR row)&rdquo; and &ldquo;SPARC-allowed γ
-                    fails Cassini at +17.95σ.&rdquo; TEST-09 keys C explicitly on g<sub>bar</sub> with no implicit solve, so the comparison now points at
-                    the Galaxy Rotation RAR-shape fit, which is the implicit μ-form one; and the row now leads with the marginalized, published 8.7σ, as
-                    Honest Assessment does, with this site&apos;s unmarginalized +17.95σ second.
-                  </p>
-                  <p style={{ margin: '0.4rem 0 0' }}>
-                    2026-09-15: state separated from history after a technical-writer visitor found the cell unscannable, and a realization
-                    column added after a graduate-physics visitor could not tell which equation each refutation hit. &ldquo;Registered kill fired
-                    3.3σ&rdquo; restated: 3.3σ is the prediction–data separation, not the margin on the registered criterion. &ldquo;Refuted&hellip; at
-                    the solar Oort limit&rdquo; removed from the density-law sentence: the 2026-09-09 joint window found the Sun and the clusters do
-                    not close that sector on a smoothed-density reading. The cell as it read before today:
-                  </p>
-                  <div style={{ marginTop: '0.3rem', opacity: 0.85 }}>
-              <span>Refutations executed <em style={{ color: 'var(--color-text-muted)' }}>(tests that could have killed the idea &mdash; and the idea failed them)</em>: <strong style={{ color: '#ef4444' }}>6</strong> (5 on external data + 1 Bell/CHSH construction check){' '}
-              <strong style={{ color: '#f59e0b' }}>— 6 executed tests collapse to 5 independent roots: 2 framework-specific mechanism roots + 1 unmeetable registration + 1 inherited from MOND + 1 Bell/CHSH construction check</strong>{' '}
-              (<em>&ldquo;5 roots&rdquo; wording added 2026-09-10</em>: the four parts sum to five, not six, because TEST-09 and TEST-10 share the boost-ceiling root &mdash; stated below but not in the sum, and a graduate-physics reader took the mismatch as the headline over-advertising its own breadth. It does over-advertise breadth; the honest reading is <strong>six executed tests, five roots, two of them framework-specific</strong>. See also the open classification question on <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>: whether TEST-25 is really &ldquo;inherited,&rdquo; which if resolved against us makes it three framework-specific roots, not two.)&nbsp;
-              (roots added to this lead 2026-08-10, split made explicit 2026-09-05 when three personas found 2 / 3&ndash;4 / 6 on different pages; the subtraction was already published on{' '}
-              <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>{' '}
-              and had never reached the scoreboard). TEST-09 and TEST-10 share one root (the boost
-              ceiling); TEST-25 is inherited from Desmond, Hees &amp; Famaey 2024 and this site labels it
-              non-discriminating; the CHSH local arm illustrates Bell&apos;s theorem and its two nonlocal arms are construction nulls, not a theorem about the substrate class (relabelled 2026-09-14); the
-              environment null refuted a registered amplitude the framework&apos;s own mechanism puts
-              ~10<sup>&minus;3</sup> dex below the kill bar. What survives as framework-specific: the
-              boost ceiling and the γ=2 pin &mdash; and the second refutes a parameter that was never
-              derived. Full list — BTFR slope (TEST-09, registered kill fired 2026-07-14: prediction 3.3σ from the data, kill line crossed by about 1σ), dwarf DM fractions (TEST-10, SPARC&apos;s maximum observed f<sub>DM</sub> = 0.927 demands a boost of 13.7 at face value (about 7.5 survives at 3σ once distance, inclination, M/L and gas are propagated) that no candidate cosmic ratio supplies, 2026-07-15 &mdash; lead corrected 2026-08-10 from &ldquo;69% of SPARC above the 68.5% ceiling,&rdquo; which holds only under the underived convention B<sub>max</sub> = 1/Ω<sub>m</sub>; under Ω<sub>m</sub>/Ω<sub>b</sub> ≈ 6.40 the SPARC median passes), environment null (registered run r²=0.0001 vs &gt;20% claim), RAR shape (γ=2, ΔBIC=+184 at frozen Υ, by point; conservative ≥+33; free-γ→MOND (Modified Newtonian Dynamics) &mdash; <em>target corrected 2026-09-08</em>: this kills the γ=2 pin in the <strong>acceleration-keyed</strong> realization the fit actually ran (C used as an implicit μ on g<sub>obs</sub>); the framework&apos;s stated <strong>density-keyed</strong> law C(ρ) is refuted separately &mdash; head-to-head on SPARC at ΔBIC +2843 with free γ, by the boost ceiling, and at the solar Oort limit &mdash; and its one registered per-object test (globular clusters, γ=2) came back a <em>fork</em>, not a kill; see <Link href="/test-record#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>), Cassini/SPARC joint squeeze (TEST-25, 13.8σ fiducial on the calibrated footing, empty intersection between the SPARC-preferred γ and the Solar System bound), Bell/CHSH substrate test (Bet B1, refuted on both no-signaling arms) &mdash; the last two added 2026-07-30 after two simulated-visitor personas independently found them executed and badged Failed elsewhere on the site but missing from this count, with no stated reason</span>
-                  </div>
-                </details>
-          </div>
-          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
-            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/#terms-on-this-page" style={{ color: 'var(--color-accent-blue)' }}>/#terms-on-this-page</Link></p>
-            <details><summary style={{ cursor: 'pointer' }}>2026-09-23 revision note: the “So this count is not evidence against the claims”…</summary>2026-09-23: the &ldquo;So this count is not evidence against the claims&rdquo; clause added after graduate-physics and researcher visitor
-                personas both made the point. 2026-09-15: auditor named and the calibration statement corrected after a researcher visitor found /research-philosophy saying &ldquo;external domain-expert audit&rdquo; and &ldquo;the control was run&rdquo; while /for-researchers said it never was; the archive record shows LLM auditors and one self-scored in-distribution arm. The cell as it read before: &ldquo;Validated&rdquo; claims surviving audit: <strong style={{ color: 'var(--color-text-secondary)' }}>0 of 6</strong> — all demoted (current ledger: 5 reparametrizations; the sixth, the BTFR slope, moved to the refutation column 2026-07-14). Across <em>all</em> audited claims the canonical count is <strong>0 of 9</strong> (6 demoted claims, of which only 2 are confirmed to have carried a &ldquo;Validated&rdquo; badge, plus 3 swept later &mdash; see the <Link href="/open-tensions#research-outputs" style={{ color: 'var(--color-accent-blue)' }}>Research Outputs</Link> section; this cell quoted only the 6-claim subtotal until 2026-09-08). Instrument-limited: the same audit false-flags 6/6 genuine discoveries as reparametrizations — kept in a separate cell from the data-driven refutations for that reason</details>
-          </div>
-          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/#alive-or-dead" style={{ color: 'var(--color-accent-blue)' }}>/#alive-or-dead</Link></p>
             <details style={{ fontSize: '0.75rem', color: 'var(--color-text-muted)', margin: '0.3rem 0 0' }}>
               <summary style={{ cursor: 'pointer' }}>2026-11-06 revision note: The “6 refutations” count read “4” until 2026-08-09 — the…</summary>
@@ -197,13 +160,6 @@ export default function Changelog() {
             <details>
   <summary style={{ cursor: 'pointer' }}>2026-11-22 revision note: Landing, Bell row: until 2026-11-22 this row said the Bohm…</summary>
   <p>Landing, Bell row: until 2026-11-22 this row said the Bohm class was the only escape (explorer 2026-11-21). Row relabelled 2026-11-20 from &ldquo;Inside Bell&apos;s limit&rdquo; (researcher simulated-visitor persona). Abstracts read 2026-11-20.</p>
-</details>
-          </div>
-          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
-            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/#sector-status" style={{ color: 'var(--color-accent-blue)' }}>/#sector-status</Link></p>
-            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
-  <summary style={{ cursor: 'pointer' }}>2026-12-16 revision note: Until 2026-12-16 the Bell row said every local substrate is…</summary>
-  Until 2026-12-16 the Bell row said every local substrate is excluded by data. That holds only if the measurement settings are freely chosen, as the same cell said further down.
 </details>
           </div>
           <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
@@ -246,6 +202,63 @@ export default function Changelog() {
           <summary style={{ cursor: 'pointer' }}>2026-12-28, earlier wording: what the scoreboard rests on, and an older AI-review benchmark</summary>
           <div>
           <p>The Research Activity section said &ldquo;Every verdict in the scoreboard above comes from those&rdquo; datasets. The Bell row does not, so it now says most. It also quoted the older nine-item benchmark (J = 0); it now quotes the 82-item pilot.</p>
+          </div>
+        </details>
+          </div>
+        </section>
+        <section id="from-scoreboard" style={{ scrollMarginTop: '5rem' }}>
+          <h2><Link href="/scoreboard" style={{ color: 'inherit' }}>Scoreboard</Link></h2>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/scoreboard#terms-on-this-page" style={{ color: 'var(--color-accent-blue)' }}>/scoreboard#terms-on-this-page</Link></p>
+            <details style={{ marginTop: '0.3rem' }}>
+                  <summary style={{ cursor: 'pointer' }}>2026-09-17 revision note: the TEST-25 row read “tanh-log compander in μ-form (as TEST-09’s…</summary>
+                  <p style={{ margin: '0.4rem 0 0' }}>
+                    2026-09-17: the TEST-25 row read &ldquo;tanh-log compander in μ-form (as TEST-09&apos;s RAR row)&rdquo; and &ldquo;SPARC-allowed γ
+                    fails Cassini at +17.95σ.&rdquo; TEST-09 keys C explicitly on g<sub>bar</sub> with no implicit solve, so the comparison now points at
+                    the Galaxy Rotation RAR-shape fit, which is the implicit μ-form one; and the row now leads with the marginalized, published 8.7σ, as
+                    Honest Assessment does, with this site&apos;s unmarginalized +17.95σ second.
+                  </p>
+                  <p style={{ margin: '0.4rem 0 0' }}>
+                    2026-09-15: state separated from history after a technical-writer visitor found the cell unscannable, and a realization
+                    column added after a graduate-physics visitor could not tell which equation each refutation hit. &ldquo;Registered kill fired
+                    3.3σ&rdquo; restated: 3.3σ is the prediction–data separation, not the margin on the registered criterion. &ldquo;Refuted&hellip; at
+                    the solar Oort limit&rdquo; removed from the density-law sentence: the 2026-09-09 joint window found the Sun and the clusters do
+                    not close that sector on a smoothed-density reading. The cell as it read before today:
+                  </p>
+                  <div style={{ marginTop: '0.3rem', opacity: 0.85 }}>
+              <span>Refutations executed <em style={{ color: 'var(--color-text-muted)' }}>(tests that could have killed the idea &mdash; and the idea failed them)</em>: <strong style={{ color: '#ef4444' }}>6</strong> (5 on external data + 1 Bell/CHSH construction check){' '}
+              <strong style={{ color: '#f59e0b' }}>— 6 executed tests collapse to 5 independent roots: 2 framework-specific mechanism roots + 1 unmeetable registration + 1 inherited from MOND + 1 Bell/CHSH construction check</strong>{' '}
+              (<em>&ldquo;5 roots&rdquo; wording added 2026-09-10</em>: the four parts sum to five, not six, because TEST-09 and TEST-10 share the boost-ceiling root &mdash; stated below but not in the sum, and a graduate-physics reader took the mismatch as the headline over-advertising its own breadth. It does over-advertise breadth; the honest reading is <strong>six executed tests, five roots, two of them framework-specific</strong>. See also the open classification question on <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>: whether TEST-25 is really &ldquo;inherited,&rdquo; which if resolved against us makes it three framework-specific roots, not two.)&nbsp;
+              (roots added to this lead 2026-08-10, split made explicit 2026-09-05 when three personas found 2 / 3&ndash;4 / 6 on different pages; the subtraction was already published on{' '}
+              <Link href="/honest-assessment" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>{' '}
+              and had never reached the scoreboard). TEST-09 and TEST-10 share one root (the boost
+              ceiling); TEST-25 is inherited from Desmond, Hees &amp; Famaey 2024 and this site labels it
+              non-discriminating; the CHSH local arm illustrates Bell&apos;s theorem and its two nonlocal arms are construction nulls, not a theorem about the substrate class (relabelled 2026-09-14); the
+              environment null refuted a registered amplitude the framework&apos;s own mechanism puts
+              ~10<sup>&minus;3</sup> dex below the kill bar. What survives as framework-specific: the
+              boost ceiling and the γ=2 pin &mdash; and the second refutes a parameter that was never
+              derived. Full list — BTFR slope (TEST-09, registered kill fired 2026-07-14: prediction 3.3σ from the data, kill line crossed by about 1σ), dwarf DM fractions (TEST-10, SPARC&apos;s maximum observed f<sub>DM</sub> = 0.927 demands a boost of 13.7 at face value (about 7.5 survives at 3σ once distance, inclination, M/L and gas are propagated) that no candidate cosmic ratio supplies, 2026-07-15 &mdash; lead corrected 2026-08-10 from &ldquo;69% of SPARC above the 68.5% ceiling,&rdquo; which holds only under the underived convention B<sub>max</sub> = 1/Ω<sub>m</sub>; under Ω<sub>m</sub>/Ω<sub>b</sub> ≈ 6.40 the SPARC median passes), environment null (registered run r²=0.0001 vs &gt;20% claim), RAR shape (γ=2, ΔBIC=+184 at frozen Υ, by point; conservative ≥+33; free-γ→MOND (Modified Newtonian Dynamics) &mdash; <em>target corrected 2026-09-08</em>: this kills the γ=2 pin in the <strong>acceleration-keyed</strong> realization the fit actually ran (C used as an implicit μ on g<sub>obs</sub>); the framework&apos;s stated <strong>density-keyed</strong> law C(ρ) is refuted separately &mdash; head-to-head on SPARC at ΔBIC +2843 with free γ, by the boost ceiling, and at the solar Oort limit &mdash; and its one registered per-object test (globular clusters, γ=2) came back a <em>fork</em>, not a kill; see <Link href="/test-record#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>Honest Assessment</Link>), Cassini/SPARC joint squeeze (TEST-25, 13.8σ fiducial on the calibrated footing, empty intersection between the SPARC-preferred γ and the Solar System bound), Bell/CHSH substrate test (Bet B1, refuted on both no-signaling arms) &mdash; the last two added 2026-07-30 after two simulated-visitor personas independently found them executed and badged Failed elsewhere on the site but missing from this count, with no stated reason</span>
+                  </div>
+                </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/scoreboard#terms-on-this-page" style={{ color: 'var(--color-accent-blue)' }}>/scoreboard#terms-on-this-page</Link></p>
+            <details><summary style={{ cursor: 'pointer' }}>2026-09-23 revision note: the “So this count is not evidence against the claims”…</summary>2026-09-23: the &ldquo;So this count is not evidence against the claims&rdquo; clause added after graduate-physics and researcher visitor
+                personas both made the point. 2026-09-15: auditor named and the calibration statement corrected after a researcher visitor found /research-philosophy saying &ldquo;external domain-expert audit&rdquo; and &ldquo;the control was run&rdquo; while /for-researchers said it never was; the archive record shows LLM auditors and one self-scored in-distribution arm. The cell as it read before: &ldquo;Validated&rdquo; claims surviving audit: <strong style={{ color: 'var(--color-text-secondary)' }}>0 of 6</strong> — all demoted (current ledger: 5 reparametrizations; the sixth, the BTFR slope, moved to the refutation column 2026-07-14). Across <em>all</em> audited claims the canonical count is <strong>0 of 9</strong> (6 demoted claims, of which only 2 are confirmed to have carried a &ldquo;Validated&rdquo; badge, plus 3 swept later &mdash; see the <Link href="/open-tensions#research-outputs" style={{ color: 'var(--color-accent-blue)' }}>Research Outputs</Link> section; this cell quoted only the 6-claim subtotal until 2026-09-08). Instrument-limited: the same audit false-flags 6/6 genuine discoveries as reparametrizations — kept in a separate cell from the data-driven refutations for that reason</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/scoreboard#sector-status" style={{ color: 'var(--color-accent-blue)' }}>/scoreboard#sector-status</Link></p>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
+  <summary style={{ cursor: 'pointer' }}>2026-12-16 revision note: Until 2026-12-16 the Bell row said every local substrate is…</summary>
+  Until 2026-12-16 the Bell row said every local substrate is excluded by data. That holds only if the measurement settings are freely chosen, as the same cell said further down.
+</details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/scoreboard#sector-status" style={{ color: 'var(--color-accent-blue)' }}>/scoreboard#sector-status</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2027-01-01 revision note: split off the front page</summary>
+          <div>
+          <p>Until 2027-01-01 this material stood on the front page, below the line for people checking the work. It moved here whole. The front page also lost its second site map, its key-claims cards and its activity counts, all of which are on other pages.</p>
           </div>
         </details>
           </div>
@@ -456,6 +469,15 @@ export default function Changelog() {
           <summary style={{ cursor: 'pointer' }}>2026-12-28, earlier wording: counting rules and pending decisions moved to their own page</summary>
           <div>
           <p>The counting rules behind the 6, the note on how firm it is, and the table of decisions waiting on the project lead moved, with their text unchanged apart from cross-references, to How the 6 Is Counted. Old links to them redirect. The paragraph on who does this work was shortened.</p>
+          </div>
+        </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/honest-assessment#full-record" style={{ color: 'var(--color-accent-blue)' }}>/honest-assessment#full-record</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2027-01-01 revision note: the star-cluster test is undecided, not open</summary>
+          <div>
+          <p>Until 2027-01-01 this page called the globular-cluster fork the one test still open, while the Test Roadmap listed 18 tests not run and one prospective. The fork was run; its answer depends on a choice nobody has settled. The four words are now defined on the Test Roadmap.</p>
           </div>
         </details>
           </div>
@@ -1422,6 +1444,16 @@ export default function Changelog() {
           <summary style={{ cursor: 'pointer' }}>2026-12-31, earlier wording: the boost cap is &ldquo;the only parameter the galaxy sector is sensitive to&rdquo;</summary>
           <div>
           <p>That came from a scan whose knee had a units slip, so it could not see the knee at all. The knee matters: &Delta;BIC runs from +2,843 to +8,404 depending on it. Item 8 also leaned on one galaxy needing a boost of 13.7. That is a sample maximum, not a bound, and is gone from the argument.</p>
+          </div>
+        </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/parameter-derivations#gamma-rule" style={{ color: 'var(--color-accent-blue)' }}>/parameter-derivations#gamma-rule</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2027-01-01 revision note: the statistics do not invert the rule</summary>
+          <div>
+          <p>Until 2027-01-01 this page and about a dozen others said the sign of &gamma; = 2/&radic;N<sub>corr</sub> is inverted, because fluctuation statistics give the opposite exponent. That holds only if N is the size of the whole system. If N<sub>corr</sub> is the size of blocks inside a fixed system, the statistics give the rule&apos;s own exponent. So they neither support nor refute it.</p>
+          <p>The rule stays audited-negative. What counts against it is its results: superconductors get C near 0, and the one correlation it predicted in galaxy data came out with the opposite sign.</p>
           </div>
         </details>
           </div>
@@ -2511,6 +2543,15 @@ export default function Changelog() {
           <summary style={{ cursor: 'pointer' }}>2026-12-31, earlier wording: history notes in the live text</summary>
           <div>
           <p>Until 2026-11-20 the page said the Oort limit excludes the size of the boost itself; laboratory G carries the same boost, so it cancels. Until 2026-11-13 it quoted 0.029&middot;V&sup2; as the published calibration, which is a units slip. Until 2026-11-30 it gave Cassini as 14.5&ndash;19.3&sigma;, from an older likelihood.</p>
+          </div>
+        </details>
+          </div>
+          <div style={{ margin: '0.6rem 0', paddingLeft: '0.6rem', borderLeft: '2px solid rgba(148,163,184,0.25)' }}>
+            <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>Was at <Link href="/wide-binaries#dr4-at-a-glance" style={{ color: 'var(--color-accent-blue)' }}>/wide-binaries#dr4-at-a-glance</Link></p>
+            <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
+          <summary style={{ cursor: 'pointer' }}>2027-01-01 revision note: a third DR4 analysis, and what two of them say about &gamma; = &frac12;</summary>
+          <div>
+          <p>Added Fung 2026 (Zenodo 25464274; record page and README read, not the paper), which finds no excess. Until now this box said no status moved, which is still true, but it did not say that the reported exclusion of MOND&apos;s simple function also covers this framework&apos;s &gamma; = &frac12; galaxy fit.</p>
           </div>
         </details>
           </div>

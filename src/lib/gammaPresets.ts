@@ -82,7 +82,7 @@ export const GAMMA_PRESETS: GammaPreset[] = [
     label: 'BCS superconductor (10⁷, within the physical 10³–10¹², which depends on how pairs are counted and on the metal)',
     ncorr: 10000000,
     story:
-      'Ten million Cooper pairs overlap in a superconductor, so γ collapses to ~0.0006 — the flattest curve on this tool. That is the audited failure in one click: a real superconductor has one of the SHARPEST transitions in nature, and this formula gives it the flattest. The formula’s sharpness direction is inverted.',
+      'Ten million Cooper pairs overlap in a superconductor, so γ collapses to ~0.0006 — the flattest curve on this tool. That is the audited failure in one click: a real superconductor has one of the SHARPEST transitions in nature, and this formula gives it the flattest.',
   },
 ];
 

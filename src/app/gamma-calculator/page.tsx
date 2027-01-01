@@ -13,8 +13,8 @@ import { typeset } from '@/lib/typeset';
 function regimeInfo(g: number): { label: string; color: string; desc: string } {
   if (g > 1.4) return { label: `${GAMMA_BANDS.single.name} (${GAMMA_BANDS.single.range}: earliest rise)`, color: GAMMA_BANDS.single.color, desc: 'Few correlated particles; large γ makes C(ρ) rise earliest (the knee moves to about 0.77 ρ_crit/γ), but no steeper: the 10–90% width falls only from 1.50 dex at γ = 1 toward a 1.17-dex limit, so the family has no sharp member. Note: per Caveat 2, γ assigns the earliest rise to the least collective systems, opposite to condensed-matter intuition.' };
   if (g >= 0.6) return { label: `${GAMMA_BANDS.crossover.name} (${GAMMA_BANDS.crossover.range}; the "boundary" reading is retracted)`, color: GAMMA_BANDS.crossover.color, desc: 'Crossover band (0.6 ≤ γ ≤ 1.4, i.e. N_corr ≈ 2.04–11.1, whole counts 3–11). C(ρ) has no phase transition here: tanh is smooth, so this is a crossover in γ, not a critical point. Fitted chemistry γ values cluster near this band, and the consciousness-threshold conjecture was placed here historically; neither placement follows from the equation.' };
-  if (g >= GAMMA_DEEP_COLLECTIVE_EDGE) return { label: `${GAMMA_BANDS.collective.name}, upper part (0.2 ≤ γ < 0.6: later rise)`, color: GAMMA_BANDS.collective.color, desc: 'Enzymes, magnets, large cooperative ensembles. C(ρ) rises late and slowly (C(ρ_crit) runs from 0.14 at γ = 0.2 to 0.39 at γ = 0.6). Note (Caveat 2): large N_corr → small γ → latest, lowest-slope rise — γ assigns the flattest curve to strongly correlated systems, which is inverted relative to real condensed-matter physics where strong correlations produce sharp transitions.' };
-  return { label: `${GAMMA_BANDS.collective.name}, deep end (γ < 0.2: flattest)`, color: GAMMA_BANDS.collective.color, desc: 'Superconductors, BEC, superfluids (N_corr ≫ 1). C(ρ) rises very slowly: across this chart it stays near 0, reaching 1 only at far higher densities. Note (Caveat 2): the smallest γ values (flattest C(ρ) curves) go to the most collective systems — BCS superconductors (N_corr~10⁷, γ~6×10⁻⁴) have the flattest transition in this formula, while real BCS has a very sharp Tc. See Caveat 2 for the sign-inversion explanation.' };
+  if (g >= GAMMA_DEEP_COLLECTIVE_EDGE) return { label: `${GAMMA_BANDS.collective.name}, upper part (0.2 ≤ γ < 0.6: later rise)`, color: GAMMA_BANDS.collective.color, desc: 'Enzymes, magnets, large cooperative ensembles. C(ρ) rises late and slowly (C(ρ_crit) runs from 0.14 at γ = 0.2 to 0.39 at γ = 0.6). Note (Caveat 2): large N_corr → small γ → latest, lowest-slope rise — γ assigns the flattest curve to strongly correlated systems, although superconductors have sharp ones.' };
+  return { label: `${GAMMA_BANDS.collective.name}, deep end (γ < 0.2: flattest)`, color: GAMMA_BANDS.collective.color, desc: 'Superconductors, BEC, superfluids (N_corr ≫ 1). C(ρ) rises very slowly: across this chart it stays near 0, reaching 1 only at far higher densities. Note (Caveat 2): the smallest γ values (flattest C(ρ) curves) go to the most collective systems — BCS superconductors (N_corr~10⁷, γ~6×10⁻⁴) have the flattest transition in this formula, while real BCS has a very sharp Tc.' };
 }
 
 const presets = GAMMA_PRESETS;
@@ -43,7 +43,7 @@ export default function GammaCalculator() {
       <div style={{ display: 'flex', alignItems: 'baseline', gap: '1rem', flexWrap: 'wrap', marginBottom: '0.5rem' }}>
         <h1 style={{ margin: 0 }}>&#x03B3; Calculator <span style={{ fontSize: '0.55em', fontWeight: 400, color: 'var(--color-text-muted)' }}>&mdash; a &#x03B3; formula kept to show how it fails</span></h1>
         {/* Plain-words variant of NCORR_FORMULA_BADGE_LABEL (technical-writer visitor 2026-12-11: "BCS"/"BECs" before expansion). */}
-        <ValidationBadge status="audited-negative" label="no temperature axis; sign inverted for superconductors and ultracold gases (not liquid helium)" />
+        <ValidationBadge status="audited-negative" label="a guess; wrong for superconductors, and no temperature axis" />
       </div>
       <p style={{ color: 'var(--color-text-primary)', fontSize: '1rem', marginBottom: '0.5rem' }}>
         <strong>This formula is wrong, and the tool shows where.</strong> It computes
@@ -70,13 +70,16 @@ export default function GammaCalculator() {
           {logMode ? (
             <input
               type="range" min="0" max="7" step="0.01"
+              aria-label="N_corr, number of particles that move together (logarithmic scale)"
+              aria-valuetext={ncorr.toLocaleString()}
               value={Math.log10(ncorr)}
               onChange={e => { setTouched(true); setNcorr(Math.round(Math.pow(10, parseFloat(e.target.value)))); }}
               style={{ width: '100%' }}
             />
           ) : (
             <input
-              type="range" min="1" max="1000" step="1" value={Math.min(ncorr, 1000)}
+              type="range" min="1" max="1000" step="1"
+              aria-label="N_corr, number of particles that move together" value={Math.min(ncorr, 1000)}
               onChange={e => { setTouched(true); setNcorr(parseInt(e.target.value)); }}
               style={{ width: '100%' }}
             />
@@ -178,9 +181,7 @@ export default function GammaCalculator() {
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.8rem', margin: '0.5rem 0 0' }}>
             Try it: click &ldquo;Ideal gas&rdquo; (&#x03B3;=2, the violet curve that rises earliest) then
             &ldquo;BCS superconductor&rdquo; (&#x03B3;&asymp;6&times;10<sup>&minus;4</sup>) and watch the curve
-            collapse to nearly flat — the inversion in Caveat 2, drawn live: the <em>most</em> collective
-            system gets the <em>flattest</em> curve. A superconductor is one of the most collective states known,
-            so it should get the sharpest switch. The formula gives it the flattest.
+            collapse to nearly flat. A superconductor is one of the most collective states known, and the formula gives it the flattest curve.
           </p>
         </div>
 
@@ -196,7 +197,7 @@ export default function GammaCalculator() {
           <p style={{ color: regime.color, fontSize: '1rem', fontWeight: 'bold' }}>
             {typeset(regime.label)}{' '}
             <span style={{ fontSize: '0.75rem', fontWeight: 'normal', color: 'var(--color-text-muted)' }}>
-              — a label per the inverted formula (Caveat 2, below), not a physical classification
+              — a label from the formula, not a physical classification
             </span>
           </p>
           <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginTop: '0.5rem' }}>{typeset(regime.desc)}</p>
@@ -228,12 +229,8 @@ export default function GammaCalculator() {
         <strong>Does that contradict &ldquo;superconductors score low C&rdquo; on other pages?</strong> No, it is the same fact. The flat curve <em>is</em> the low C. &ldquo;Backwards&rdquo; compares that output with the real material. And C(ρ) has no temperature in it, so it cannot describe a superconductor&apos;s transition at all: the only input is an N<sub>corr</sub> assigned by hand, which has no measurement protocol.
       </p>
       <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', marginBottom: '1rem' }}>
-        &#x03B3; = 2/&#x221A;N<sub>corr</sub> assigns the <em>narrowest</em> coherence curve to the
-        least-correlated system (ideal gas) and the <em>flattest</em> to the most-correlated (BCS
-        superconductor) — the opposite of real condensed-matter transitions. This is a structural
-        inversion in the formula (Caveat 2 below), not a calibration issue. <strong>The deeper defect is the family, not the sign:</strong> flipping the sign would not produce a sharp transition, because this curve has none at any &#x03B3;. One vivid case: &#x03B3; = 2, the framework&apos;s original galaxy value, maps to N<sub>corr</sub> = 1, the ideal-gas row, so on its own map the galaxy guess says a galaxy is &ldquo;uncorrelated&rdquo;. This tool is preserved
-        for exploration; treat its outputs as &ldquo;what the inverted formula predicts&rdquo; rather
-        than as physical estimates.
+        So the rule gives the flattest curve to the most collective system. Changing its sign would not help, because this curve has no sharp version at any &#x03B3;.
+        Read the numbers here as what the formula says, not as physical estimates.
       </p>
 
         {/* Load-bearing caveats — promoted to top */}
@@ -247,7 +244,9 @@ export default function GammaCalculator() {
               {' '}<a href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)', fontSize: '0.85rem' }}>See Where the Parameters Come From for what is and isn&apos;t derived &rarr;</a>
             </li>
             <li>
-              <strong>The direction of the N<sub>corr</sub>→sharpness mapping is inverted relative to the stated analogy (2026-06-06).</strong> In fluctuation theory, 1/&#x221A;N is a <em>width</em> — more correlation &#x2192; smaller width &#x2192; sharper transition. But in &#x03B3; = 2/&#x221A;N<sub>corr</sub>, more correlation &#x2192; larger N<sub>corr</sub> &#x2192; smaller &#x03B3; &#x2192; <em>flatter</em> tanh. This assigns the earliest, steepest-starting rise this family allows (&#x03B3;=2; no member of the family is a sharp switch) to the least-correlated system (ideal gas, no real phase transition) and the flattest (&#x03B3;&#x2248;6&#xD7;10<sup>&#x2212;4</sup>) to the most-correlated (BCS superconductor, which has a real sharp T<sub>c</sub>). The sign of the analogy is inverted — a structural issue independent of the prefactor. See <a href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</a> and research proposal <a href="https://github.com/dp-web4/Synchronism/blob/main/Research/proposals/gamma_ncorr_sign_inversion_sharpness.md" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-accent-blue)' }}><code>gamma_ncorr_sign_inversion_sharpness.md</code></a>.
+              <strong>Statistics do not fix the exponent, and the result is wrong.</strong> A transition&apos;s rounding shrinks as 1/&#x221A;N with the total size of a system, and grows as &#x221A;N<sub>corr</sub> with the
+              size of the blocks that move together. The two counts point opposite ways (<a href="/parameter-derivations#gamma-rule" style={{ color: 'var(--color-accent-blue)' }}>more</a>). What counts against the rule is its output: the earliest rise goes to an ideal gas,
+              which has no real transition, and the flattest curve to a BCS superconductor, which has a sharp T<sub>c</sub>.
             </li>
             <li>
               <strong>Preset N<sub>corr</sub> values are back-fits, not measurements.</strong> For BCS superconductors, the physical count is about 10<sup>3</sup>–10<sup>12</sup>, depending on the counting convention and the metal; the preset uses N<sub>corr</sub> = 10<sup>7</sup>, within that range — fitted to produce a plausible γ (6.32×10<sup>−4</sup>), not derived from the Hamiltonian (the energy function that sets the dynamics). No protocol exists for converting a system&apos;s Hamiltonian into N<sub>corr</sub> without first fitting γ to observed behavior. Every γ &ldquo;prediction&rdquo; is therefore a consistency check on a back-fitted parameter, not a first-principles result.
@@ -255,31 +254,17 @@ export default function GammaCalculator() {
           </ol>
         </div>
 
-        <div className="card" style={{ marginBottom: '1.5rem', borderLeft: '3px solid #ef4444', background: 'rgba(239, 68, 68, 0.05)' }}>
-          <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.85rem', margin: 0, lineHeight: 1.7 }}>
-              <strong>Run the framework&apos;s own galaxy parameters through this tool and it refutes them.</strong>{' '}
-              The galaxy sector is the one place where the framework actually uses γ. Inverting the framework&apos;s own relation, N<sub>corr</sub> = (2/&#x03B3;)²:
-              the galaxy pin &#x03B3; = {GALAXY_PIN_GAMMA} quoted on <a href="/core-idea" style={{ color: 'var(--color-accent-blue)' }}>Core Idea</a> gives
-              N<sub>corr</sub> = <strong>1</strong> — the <em>ideal gas</em> preset, exactly; and the SPARC best fit
-              &#x03B3; &#x2248; {GALAXY_SPARC_GAMMA} quoted on <a href="/galaxy-rotation" style={{ color: 'var(--color-accent-blue)' }}>Galaxy Rotation</a> gives
-              N<sub>corr</sub> &#x2248; <strong>17</strong>, between liquid water (4) and an enzyme active site (30).
-              So the framework&apos;s original galaxy-scale parameter says a galaxy is a system of one
-              correlated unit, and its data-preferred value says a galaxy is about as collectively
-              organized as a small protein pocket — while a BCS superconductor in the same table gets 10⁷.
-              Both galaxy numbers were published on this site for months, one arithmetic step apart, on
-              pages that never cited each other. <strong>Either &#x03B3; = 2/&#x221A;N<sub>corr</sub> is void at
-              galaxy scale — in which case it is not a framework-wide relation and should stop being
-              presented as one — or the framework asserts the above.</strong> The SPARC row is in the
-              presets above, so the arithmetic is one click away.{' '}
-              <strong>Flipping the sign does not rescue it either.</strong> An earlier finding (2026-06-06) was that flipping to
-              &#x03B3; = 2&#x221A;N<sub>corr</sub> &ldquo;changes nothing calibrated&rdquo;. That held only because
-              &#x03B3; = 2 sits at the fixed point N<sub>corr</sub> = 1. At N<sub>corr</sub> = 17 the flip moves &#x03B3;
-              by a factor of 17, from 2/&#x221A;17 &#x2248; 0.485 to 2&#x221A;17 &#x2248; 8.25. Run the other way, the
-              flipped map needs N<sub>corr</sub> = (0.489/2)&sup2; &#x2248; 0.06 to give the SPARC &#x03B3; = 0.489. That is
-              less than one correlated unit, which no count of correlated units can reach. And &#x03B3; = 8.25 is not sharp either: its 10&ndash;90% width is 1.2 dex (dex = a factor of 10, so about a factor of 16 in density), against 1.17 dex at any larger &#x03B3;.
+        <details className="card" style={{ marginBottom: '1.5rem', borderLeft: '3px solid #ef4444', background: 'rgba(239, 68, 68, 0.05)', color: 'var(--color-text-secondary)', fontSize: '0.88rem', lineHeight: 1.65 }}>
+          <summary style={{ cursor: 'pointer' }}><strong>What the framework&apos;s own galaxy numbers give in this tool</strong></summary>
+          <p>
+            Turning the rule around, N<sub>corr</sub> = (2/&#x03B3;)&sup2;. The original galaxy guess, &#x03B3; = {GALAXY_PIN_GAMMA}, gives N<sub>corr</sub> = 1: an ideal gas. The best fit to galaxy
+            rotation, &#x03B3; &#x2248; {GALAXY_SPARC_GAMMA}, gives about 17, between liquid water (4) and an enzyme&apos;s active site (30). A superconductor gets 10⁷.
           </p>
-          
-        </div>
+          <p style={{ marginBottom: 0 }}>
+            So either the rule does not apply to galaxies, and is not a framework-wide relation, or a galaxy is about as organized as a small protein pocket.
+            Flipping the exponent to &#x03B3; = 2&#x221A;N<sub>corr</sub> does not help: the fitted value would need 0.06 correlated units, less than one.
+          </p>
+        </details>
 
         <div className="card" style={{ marginBottom: '1.5rem', borderLeft: '3px solid var(--color-accent-blue)' }}>
           <p style={{ color: 'var(--color-text-secondary)', marginBottom: '0.5rem' }}>

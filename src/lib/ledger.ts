@@ -121,7 +121,7 @@ export const GAMMA2_VERDICT_DETAIL =
  * (visitor technical-writer persona, 2026-12-04). Every badge for this formula renders this string.
  */
 export const NCORR_FORMULA_BADGE_LABEL =
-  'Audited-Negative — no temperature axis; sign inverted for superconductors and ultracold gases (not liquid helium)';
+  'Audited-Negative — a guess; wrong for superconductors, and no temperature axis';
 
 /** Every γ is a MOND μ (2026-11-09, graduate persona; checked by hand). */
 export const EVERY_GAMMA_IS_A_MU_SENTENCE =
@@ -388,7 +388,7 @@ export const EXCLUSION_ROWS: ExclusionRow[] = [
     data: 'Bell\'s theorem plus loophole-free Bell experiments (Hensen 2015, Giustina 2015, Shalm 2015)',
     strength: 'Excluded: S = 2.42 ± 0.20 against the local bound 2 (Hensen); no in-house construction passes 2 without signalling',
     counted: 'Yes (#6, booked as a construction check)',
-    where: '/#bell-and-clock',
+    where: '/scoreboard#bell-and-clock',
   },
   {
     what: 'The compander C_g under a modified-Poisson (QUMOND) completion',

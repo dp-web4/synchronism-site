@@ -25,7 +25,7 @@ export default function MeasurementWithoutObservers() {
       <p style={{ background: 'rgba(239,68,68,0.07)', border: '1px solid rgba(239,68,68,0.28)', borderRadius: '0.375rem', padding: '0.6rem 0.9rem', fontSize: '0.85rem', color: 'var(--color-text-secondary)', marginTop: '0.75rem' }}>
         <strong style={{ color: '#ef4444' }}>Why the protocols below cannot be run yet.</strong> Each one runs on
         &#x03B3;&nbsp;=&nbsp;2/&#x221A;N<sub>corr</sub>, which is <strong>audited-negative</strong>: the N<sub>corr</sub>&nbsp;&rarr;&nbsp;&#x03B3;
-        ladder has no anchored rung, the relation inverts the sign of the correlation-to-sharpness mapping, and no calibration maps a
+        ladder has no anchored rung, the relation gives wrong results for superconductors, and no calibration maps a
         real apparatus to &#x03B3; or N<sub>corr</sub>. Read them as what the framework would predict <em>if</em> the ladder were anchored
         (<Link href="/parameter-derivations" style={{ color: '#ef4444' }}>Where the Parameters Come From</Link>). The badge is Speculative, not
         Reparametrization, because a mechanism with no rate cannot be equivalent to decoherence theory, which has rates.
@@ -76,18 +76,15 @@ export default function MeasurementWithoutObservers() {
         </p>
         <p style={{ color: '#f87171', fontSize: '0.85rem', borderLeft: '2px solid #f87171', paddingLeft: '0.6rem' }}>
           <strong>This chain runs through an audited-negative relation.</strong> The middle arrow is &#x03B3; = 2/&#x221A;N<sub>corr</sub>,
-          whose sign is inverted against real finite-size physics (more correlated systems have <em>sharper</em> transitions) and whose
+          a guess that gives wrong results where it can be checked (<Link href="/parameter-derivations#gamma-rule" style={{ color: 'var(--color-accent-blue)' }}>why</Link>), and whose
           N<sub>corr</sub> ladder has no anchored rungs. Read the paragraph above as the story the framework tells, not as a mechanism
-          that has survived its own audit; the next paragraph asks whether the direction survives the sign correction.
+          that has survived its own audit.
         </p>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
-          <strong>Does the direction survive the sign correction?</strong>{' '}
-          No, not on its own. The chain has two steps, and neither is derived: N<sub>corr</sub>&nbsp;&rarr;&nbsp;&#x03B3; (audited as
-          sign-inverted: real correlated systems get <em>sharper</em> transitions as N<sub>corr</sub> grows) and
-          &#x03B3;&nbsp;&rarr;&nbsp;MRH size (asserted here, written nowhere as an equation). Correct the first step and keep the
-          second, and the story runs backwards: a bigger apparatus gives a larger &#x03B3;, a larger MRH, and no crossing.
-          Flip the second step too and the story survives, but only because two unanchored steps were both reversed. Either
-          way the direction of the measurement story comes from the inverted relation, not from anything independent of it.
+          <strong>Does the direction of the story hold without that rule?</strong>{' '}
+          Nothing supports it. The chain has two steps, and neither is derived: N<sub>corr</sub>&nbsp;&rarr;&nbsp;&#x03B3; (a guess) and
+          &#x03B3;&nbsp;&rarr;&nbsp;MRH size (asserted here, written nowhere as an equation). Reverse either step and a bigger apparatus
+          gives a larger MRH and no crossing.
         </p>
 
         <h2>The Decoherence View, in MRH Vocabulary</h2>

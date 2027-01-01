@@ -154,8 +154,8 @@ export default function CoreIdea() {
               2/&#x221A;N<sub>corr</sub>: <strong>first proposed as a transition sharpness</strong>{' '}
               <span style={{ display: 'block', fontSize: '0.95em' }}>(N<sub>corr</sub> = how many particles move together as one unit)</span>
               <span style={{ color: 'var(--color-text-muted)', display: 'block', marginTop: '0.35rem', fontSize: '0.95em' }}>
-                {GAMMA_GLOSS} The map 2/&#x221A;N<sub>corr</sub> is audited{' '}
-                <a href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>sign-inverted</a>,
+                {GAMMA_GLOSS} The map 2/&#x221A;N<sub>corr</sub> is{' '}
+                <a href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>audited-negative</a> (it gives superconductors the flattest curve),
                 and the galaxy pin &#x03B3;&nbsp;=&nbsp;2 inverts to N<sub>corr</sub>&nbsp;=&nbsp;1, the
                 ideal-gas value.
               </span>

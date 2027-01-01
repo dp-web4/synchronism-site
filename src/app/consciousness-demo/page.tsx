@@ -78,7 +78,7 @@ export default function ConsciousnessDemo() {
           different variable. <strong>And it cannot move across these transitions at all.</strong> Brain tissue is about 1&nbsp;g/cm&sup3;
           (&asymp;&nbsp;1.5&times;10<sup>22</sup>&nbsp;M&#x2609;/pc&sup3;), some 22 orders of magnitude above every knee the site uses, so C<sub>&rho;</sub> &ge; 0.98 for every
           &gamma; &ge; 0.046 on file (reaching 0.50 would need &gamma; &asymp; 0.01). More basically, anesthesia and falling asleep happen at fixed tissue
-          density. The landing page&apos;s superconductor objection applies word for word: a metal has the same electron density above and below its
+          density. The superconductor objection (<a href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>&gamma; Calculator</a>) applies word for word: a metal has the same electron density above and below its
           transition, so a density-keyed formula cannot describe that transition. These rows would need a non-density input the framework has not
           defined. See the glossary&apos;s{' '}
           <Link href="/glossary#which-c-which-gamma" style={{ color: 'var(--color-accent-blue)' }}>Which C? Which &gamma;?</Link> entry. This demo asks

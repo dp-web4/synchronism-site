@@ -85,6 +85,16 @@ export default function TestCatalog() {
           ))}
         </tbody>
       </table>
+      <div id="status-words" style={{ scrollMarginTop: '5rem', color: 'var(--color-text-secondary)', fontSize: '0.9rem', maxWidth: '65ch', margin: '0.9rem 0 0' }}>
+        <strong>Four words that are easy to mix up</strong>
+        <ul style={{ margin: '0.3rem 0 0', paddingLeft: '1.2rem' }}>
+          <li><strong>Not run:</strong> nobody has done it. Most of the 18 can&apos;t be run as written.</li>
+          <li><strong>Prospective:</strong> written down before the data exist. Only TEST-26 is.</li>
+          <li><strong>Undecided:</strong> run, but the answer depends on a choice nobody has settled. The{' '}
+            <Link href="/test-record#gc-fork" style={{ color: 'var(--color-accent-blue)' }}>star-cluster test</Link> is the case.</li>
+          <li><strong>Alive:</strong> a prediction that differs from known physics and hasn&apos;t been ruled out. There is none.</li>
+        </ul>
+      </div>
       <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem', margin: '0.4rem 0 0' }}>TEST-04a is a later variant of TEST-04 and is not one of the 26. It ran and was too weak to decide.</p>
       
 

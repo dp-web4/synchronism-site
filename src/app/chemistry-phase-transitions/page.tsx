@@ -23,7 +23,7 @@ export default function ChemistryPhaseTransitions() {
           prediction. The framework also says nothing about <em>how</em> transitions unfold (its curve has no critical point, so it
           gives no critical exponents), and melting points are 53% off on average. The per-material &#x03B3; values below come from
           &#x03B3;&nbsp;=&nbsp;2/&#x221A;N<sub>corr</sub>, a formula that is{' '}
-          <Link href="/gamma-calculator">audited-negative</Link> (its sign is inverted for collective systems). Read
+          <Link href="/gamma-calculator">audited-negative</Link> (a guess that gives wrong results for superconductors). Read
           them as the archive&apos;s original picture, not current results.
         </p>
 

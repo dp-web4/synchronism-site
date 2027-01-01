@@ -7,7 +7,7 @@ import RelatedConcepts from '@/components/RelatedConcepts';
 import ValidationBadge from '@/components/ValidationBadge';
 import { THIRD_PARTY_CLAIM_LABEL } from '@/lib/ledger';
 import EquationDisplay from '@/components/EquationDisplay';
-import Dr4Glance from '@/components/Dr4Glance';
+import Dr4Glance, { DR4_ANALYSES } from '@/components/Dr4Glance';
 
 export default function WideBinaries() {
   return (
@@ -147,7 +147,7 @@ export default function WideBinaries() {
           <div className="card" style={{ textAlign: 'center' }}>
             <div style={{ fontSize: '1.3rem', fontWeight: 700, color: '#38bdf8' }}>Gaia DR4</div>
             <div style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)' }}>
-              Released 2 December 2026 (per ESA); two unreviewed analyses public
+              Released 2 December 2026 (per ESA); {DR4_ANALYSES}
             </div>
           </div>
           <div className="card" style={{ textAlign: 'center' }}>

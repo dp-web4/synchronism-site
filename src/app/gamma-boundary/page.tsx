@@ -57,7 +57,7 @@ export default function GammaBoundary() {
           </p>
         </div>
 
-        <h2>Top Correlations</h2>
+        <h2>The Archive&apos;s Highest Correlations</h2>
         <div style={{
           background: 'rgba(245, 158, 11, 0.07)',
           border: '1px solid rgba(245, 158, 11, 0.25)',

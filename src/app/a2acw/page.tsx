@@ -24,8 +24,8 @@ export default function A2ACW() {
           so it says nothing about other models.
           <details style={{ margin: '0.5rem 0' }}>
           <summary style={{ cursor: 'pointer' }}>What the wider record shows</summary>
-          About 3,300 AI debate sessions produced none of the six scoreboard refutations on their own. One elimination did come from reasoning alone: the sign
-          inversion in &#x03B3; = 2/&radic;N<sub>corr</sub>, from textbook condensed-matter physics (it is not one of the six). Five of the six refutations on the
+          About 3,300 AI debate sessions produced none of the six scoreboard refutations on their own. One elimination did come from reasoning alone: the
+          rule &#x03B3; = 2/&radic;N<sub>corr</sub>, which gives superconductors almost no coherence (it is not one of the six). Five of the six refutations on the
           scoreboard came from executing code against external data (SPARC, Cosmicflows-4, Cassini; the unmeetable registration is one of the five, run on
           Cosmicflows-4); the sixth is a construction check whose oracle is a theorem. <strong>It has no measured catch rate.</strong> Six claims that passed
           the adversarial loop were demoted by a later audit, so the loop misses some. That gives no rate: the six were picked because they had passed,
@@ -208,7 +208,7 @@ export default function A2ACW() {
             measurements&rdquo; mixes two channels. The radiative-gravity refutation, coded as argument, cites a Hulse&ndash;Taylor ratio of
             1.0013 &plusmn; 0.0021 with no locator. The paper says 0.9983 &plusmn; 0.0016 (abstract read 2026-10-19). So that measurement
             was most likely recalled, not retrieved: the verdict came out right and the number wrong. The γ&nbsp;=&nbsp;2/√N<sub>corr</sub>{' '}
-            sign inversion, a world-facing kill from textbook condensed-matter reasoning, predates the 92 units. If recall counts as an
+            failure on superconductors, a world-facing kill from textbook condensed-matter reasoning, predates the 92 units. If recall counts as an
             external oracle, the thesis is close to definitional; if it does not, these two cases test it. A recall code has been proposed.)
             So
             the narrowed thesis is: an oracle-free loop can correct the record and the logic, but none of the

@@ -21,7 +21,7 @@ Below 0 °C, each molecule slightly prefers joining ice to leaving it. Neighbour
 
 Every step is real, and physics already explains each one. So for ice, the idea only describes. It predicts nothing new.
 
-Synchronism went further and tried to write the idea as one equation. Imagine we knew only how tightly the molecules were packed. Would we pick the right one as the crystal?`,
+Synchronism went further and tried to write the idea as one equation. Suppose someone told us only how tightly ice and water are packed. Could we tell which one is the crystal?`,
     highlight: 'Parts make a whole; the whole guides its parts',
   },
   {

@@ -63,7 +63,7 @@ export default function Electronegativity() {
           coherence function captures the underlying correlation structure that drives both.
           <strong> Both correlations carry the circularity caveat above</strong> &mdash; see{' '}
           <Link href="/sound-velocity" style={{ color: 'var(--color-accent-blue)' }}>Sound Velocity</Link>{' '}
-          for that page&apos;s additional sign-inversion problem, which is specific to density-defined
+          for that page&apos;s additional wrong-sign problem, which is specific to density-defined
           quantities and has not been separately checked for electronegativity.
         </p>
 

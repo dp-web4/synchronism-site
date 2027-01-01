@@ -24,6 +24,11 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    # Added 2027-01-01 (visitor log 2027-01-01).
+    (r"block statistics give the opposite|statistics point the other way|sign is inverted (?:against|for collective|vs)|<em>sign-inverted</em> against|[Ss]ign inverted (?:vs|for superconductors)|[Ss]ign-inversion caveat|inverts mean-field physics", "2027-01-01", "the exponent from statistics depends on which N is counted; what fails is the rule's output", True),
+    (r"the one test still open|star clusters is still open", "2027-01-01", "the globular-cluster fork was run and is undecided; see /test-catalog#status-words", True),
+    (r"(?<!catalogue with )two (?:outside |unreviewed )(?:wide-binary )?analyses|Two outside analyses", "2027-01-01", "render DR4_ANALYSES", True),
+    (r"href=\"/#(?:bell-and-clock|sector-status|alive-or-dead-detail)", "2027-01-01", "moved to /scoreboard", True),
     # Added 2026-12-29 (visitor log 2026-12-29).
     (r"strict submodel of MOND|a nested submodel|MOND &cap;", "2026-12-29", "true of C_g only; C_a's boost is above simple MOND's past 1.9 a0 and below a capped simple nu at low g", True),
     (r"No-signall?ing alone would allow up to 2|(?:importing|importing that)\s+Hilbert-space\s+structure\s+wholesale|only by importing that Hilbert-space structure", "2026-12-29", "no-signalling allows 4; information causality bounds S at 2 sqrt 2 without assuming Hilbert space", True),

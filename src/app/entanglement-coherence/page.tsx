@@ -39,7 +39,7 @@ export default function EntanglementCoherence() {
         </p>
         <p style={{ color: 'var(--color-text-secondary)' }}>
           The idea also has a single clock that updates the whole grid, which raises its own Bell question. That one is
-          discussed under <Link href="/#bell-and-clock" style={{ color: 'var(--color-accent-blue)' }}>Bell and the clock</Link>.
+          discussed under <Link href="/scoreboard#bell-and-clock" style={{ color: 'var(--color-accent-blue)' }}>Bell and the clock</Link>.
         </p>
 
         <h2>What is left</h2>

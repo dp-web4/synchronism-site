@@ -7,7 +7,7 @@
  * Every band label on those pages now renders from here. The edges map to N_corr through γ = 2/√N_corr:
  * γ = 1.4 ⇔ N_corr ≈ 2.04 and γ = 0.6 ⇔ N_corr ≈ 11.1, so the integer counts are 1–2, 3–11 and ≥ 12.
  *
- * The names describe the N_corr assignment, not the physics: the assignment is audited-negative (sign inverted), so the
+ * The names describe the N_corr assignment, not the physics: the assignment is audited-negative, and the
  * "collective" band gets the flattest curves while real collective transitions are the sharpest.
  */
 

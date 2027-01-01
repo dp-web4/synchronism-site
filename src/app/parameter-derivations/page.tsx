@@ -21,7 +21,7 @@ export default function ParameterDerivations() {
         <details style={{ marginTop: '0.5rem', color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
           <summary style={{ cursor: 'pointer' }}>Parameter by parameter</summary>
           γ = 2/√N<sub>corr</sub> is a <strong>motivated ansatz</strong> (the
-          factor 2 is not rigorously derived, and block statistics give the opposite exponent).
+          factor 2 is not derived, and fluctuation statistics do not fix the exponent).
           ρ<sub>crit</sub> = 0.028·V<sub>flat</sub><sup>0.5</sup> (the archive&apos;s form) is <strong>calibrated</strong>: it comes from a Jeans-style estimate whose length scale was fitted, and V<sub>flat</sub> is the input. The form ρ<sub>crit</sub> = 0.029·V<sub>flat</sub>² that some pages reason from puts that coefficient on a different power of V, a units slip (item 3).
           The scaling constants are dimensional analyses, not predictions: a&#x2080; comes out about 13% low, &#x03A3;&#x2080; is the same number rewritten, and R&#x2080;&apos;s factor is fitted. The functional form tanh is <strong>motivated</strong> by analogy with the sigmoid/compander family (μ-law, Hill, logistic), not uniquely derived. A-from-Jeans, the last first-principles candidate, is audited-negative: the derivation that produces 0.029 uses a different scaling law (ρ<sub>crit</sub> ∝ V<sup>0.5</sup>) than the one it was quoted for (∝ V²), and the knee&apos;s velocity dependence, measured on SPARC, is ρ<sub>crit</sub> ∝ V<sup>−0.16 ± 0.19</sup>, 3.5σ from the archive&apos;s V<sup>0.5</sup>. (The often-quoted &ldquo;600× off&rdquo; is a ratio of coefficients in different units; item 3 explains why it is not the number to lead with.) (The URL keeps its old name, &ldquo;derivations&rdquo;.)
         </details>
@@ -57,37 +57,32 @@ export default function ParameterDerivations() {
               and it has not been repeated there.
               Finding: <code>explorer/findings/the-parameter-ledger-is-unfalsifiable-and-the-knee-is-misplaced-by-25000x.md</code>.
             </p>
-            <p style={{ color: 'var(--color-text-secondary)' }}>
-              The 1/&#x221A;N<sub>corr</sub> scaling borrows from central-limit-theorem (CLT) statistics.
-              The factor of 2 is motivated by phase-space dimensionality arguments (6D to 3 effective)
-              but is not rigorously derived &mdash; integrating out momenta introduces temperature- and
-              mass-dependent factors, not a clean factor of 2. Best understood as a physically motivated ansatz.
+            <p id="gamma-rule" style={{ color: 'var(--color-text-secondary)', scrollMarginTop: '5rem' }}>
+              <strong>The rule is a guess, and it gave wrong answers.</strong>
             </p>
-            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.82rem' }}>
-              <strong>The statistics point the other way.</strong> If units move together in blocks of N<sub>corr</sub>, there are only
-              N/N<sub>corr</sub> independent blocks, so relative fluctuations <em>grow</em> as &#x221A;N<sub>corr</sub>. The rule has the opposite exponent. It is
-              an ansatz with a fitted prefactor.
-            </p>
-            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.82rem' }}>
-              <strong>Sign inversion (2026-06-06 / 2026-06-29):</strong> Beyond being underived, the
-              N<sub>corr</sub>-dependence is <em>sign-inverted relative to the mean-field physics it borrows</em>.
-              In any mean-field model (Ising, Curie–Weiss), increasing the number of correlated units
-              makes the transition <em>sharper</em>: in Curie–Weiss the finite-size rounding width shrinks as N<sup>&minus;1/2</sup>,
-              so a mean-field sharpness parameter would grow as &#x221A;N, the reciprocal of the ansatz. That holds when N is the total size of an all-to-all model; N<sub>corr</sub> is closer to the count in one coherence volume, where the Ginzburg criterion applies and the scaling is steeper (for BCS the fluctuation window goes roughly as (T<sub>c</sub>/E<sub>F</sub>)&#x2074;; textbook, recalled, not re-derived), and that sharpness is in temperature while C&apos;s axis is density. The direction of the audit survives; &ldquo;exact&rdquo; did not. The deeper defect is the family: no &#x03B3; makes this curve sharp. Here, &#x03B3; = 2/&#x221A;N<sub>corr</sub> <em>decreases</em> with
-              N<sub>corr</sub>, giving the most-correlated systems (BCS, BEC) the <em>flattest</em> transitions. How large
-              N<sub>corr</sub> is for them is a <strong>counting convention</strong>, not a measured invariant: a BCS coherence
-              volume holds about 10³&ndash;10¹² electrons, depending on the counting convention and the metal (&xi;³n with
-              textbook &xi;₀ gives 3&times;10⁶ in Nb to 7&times;10¹¹ in Al; counting only the pairs in the shell near the Fermi
-              surface gives ~10³ in Nb to ~10⁷ in Al), and the{' '}
-              <Link href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>&gamma; Calculator</Link>{' '}
-              uses 10⁷. Every count in that range puts &#x03B3; far below 1, and a bigger count makes the inversion worse,
-              not better. The γ-calculator (try γ = 10⁻³) shows this directly:
-              the "sharpest" transition (γ = 2) belongs to the single uncorrelated particle, while
-              BCS superconductors — among the most collectively ordered systems known — sit near C ≈ 0,
-              the flattest possible curve. &ldquo;Underived ansatz&rdquo; understates the problem:
-              the relation is anti-correlated with the physical intuition that motivates it.
-              So the formula contradicts the mean-field intuition it borrows (an audit verdict built on a temperature-axis analogy; on C&apos;s own axis, density, see the ideal-Bose-gas row in <a href="/coherence-function#what-the-template-forbids" style={{ color: 'var(--color-accent-blue)' }}>What the Template Forbids</a>): a placeholder that failed audit, not a gap to fill.
-            </p>
+            <ul style={{ color: 'var(--color-text-secondary)', paddingLeft: '1.25rem', lineHeight: 1.65 }}>
+              <li><strong>What &#x03B3; does.</strong> It sets where C starts to rise and how gradual the rise is. No &#x03B3; makes the curve a sharp switch. Statistics
+                don&apos;t fix how &#x03B3; should depend on N<sub>corr</sub>: the answer changes with which N you count (box below).</li>
+              <li><strong>The factor 2</strong> came from an argument about the dimensions of phase space. It is not a derivation: integrating out the momenta gives factors that
+                depend on temperature and mass.</li>
+              <li><strong>Test.</strong> On galaxies the rule predicted a correlation of +0.55 with each galaxy&apos;s offset from the standard relation. The data gave &minus;0.55
+                (archive Session 430).</li>
+              <li><strong>Superconductors.</strong> Any count of their correlated electrons (10&sup3; to 10&sup1;&sup2;, by convention) puts &#x03B3; far below 1, so C stays near 0
+                for one of the most collectively ordered systems known. The <Link href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>&gamma; Calculator</Link> shows this.</li>
+              <li><strong>N<sub>corr</sub></strong> has no measurement protocol.</li>
+            </ul>
+            <details style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
+              <summary style={{ cursor: 'pointer' }}>Do the statistics support the rule or contradict it? Neither</summary>
+              <p>
+                Two different counts pull in opposite directions. In a mean-field model the rounding of a transition shrinks as 1/&#x221A;N with the <em>total</em> size N, so a
+                sharpness would grow as &#x221A;N, the opposite of the rule. If instead units move in blocks of N<sub>corr</sub> inside a system of fixed size, there are fewer independent
+                units and the rounding <em>grows</em> as &#x221A;N<sub>corr</sub>. A sharpness would then fall as 1/&#x221A;N<sub>corr</sub>, which is the rule&apos;s own exponent. Near a real critical point neither count is
+                right, and the Ginzburg criterion applies.
+              </p>
+              <p>
+                Until 2027-01-01 this page said the statistics &ldquo;point the other way&rdquo; and that the rule&apos;s sign is inverted. That mixed the two counts.
+              </p>
+            </details>
           </div>
 
           <div className="card">
@@ -764,7 +759,7 @@ export default function ParameterDerivations() {
           <strong>Honest bottom line:</strong> zero parameters in this chain have independent first-principles derivations.
           A is audited-negative (item 3: the stated formula gives a coefficient 600&times; below the units-hybrid 0.029, and a density within &times;0.27&ndash;&times;8.5 of the archive&apos;s own V<sup>0.5</sup> law over 30&ndash;300 km/s;
           the computation that hits 5% uses a scaling law the framework does not use). The exponent &#x03C6; is
-          fitted-then-named (item 7). &#x03B3; = 2/&#x221A;N<sub>corr</sub> is a sign-inverted ansatz (item 1).
+          fitted-then-named (item 7). &#x03B3; = 2/&#x221A;N<sub>corr</sub> is a guess that fails its checks (item 1).
           a&#x2080; and &#x03A3;&#x2080; reproduce known observational relations (Milgrom 1983; Freeman 1970)
           via dimensional bookkeeping &mdash; Reparametrization, not derivation &mdash; and are one number, not
           two (&#x03A3;&#x2080; = a&#x2080;/(2&#x03C0;G) exactly). How near they land says nothing about a derivation, because none exists. B<sub>max</sub> = 1/&#x03A9;<sub>m</sub>{' '}

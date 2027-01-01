@@ -14,7 +14,7 @@ export default function KeyClaims() {
       <h1>Key Claims</h1>
       <p className="hero-subtitle" style={{ marginBottom: '0.5rem' }}>
         The project&apos;s question is on the landing page: how does coherence enable emergence across scales? Below are the
-        framework&apos;s three physics claims, which come from its picture of reality (one substrate, with observers as patterns
+        framework&apos;s three claims, which come from its picture of reality (one substrate, with observers as patterns
         inside it): what is new in each, and how each fared.
       </p>
 
@@ -91,7 +91,7 @@ export default function KeyClaims() {
             parameter, and its substrate constructions stay at the classical Bell bound (S &le; 2). Loophole-free Bell
             experiments (2015) exceed that bound, so a <em>local</em> substrate is excluded by data. The interpretation the
             badge scores survives only as a non-local, retrocausal or superdeterministic substrate, none of them built here
-            (<Link href="/#bell-and-clock" style={{ color: 'var(--color-accent-blue)' }}>the Bell row</Link>).
+            (<Link href="/scoreboard#bell-and-clock" style={{ color: 'var(--color-accent-blue)' }}>the Bell row</Link>).
           </p>
 
           <h3 style={{ fontSize: '0.9rem', color: 'var(--color-accent-violet)', marginBottom: '0.5rem' }}>The reframe</h3>

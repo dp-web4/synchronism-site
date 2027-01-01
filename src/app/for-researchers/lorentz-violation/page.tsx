@@ -18,7 +18,15 @@ export default function LorentzViolation() {
 
       <section className="section content-width" style={{ marginTop: '1.5rem' }}>
         <p style={{ fontSize: '1.05rem' }}>
-          <strong>A discrete grid with one universal clock has a preferred frame, and quantum corrections should make that frame visible.</strong> The natural size of the effect is 15&ndash;27 orders of magnitude above experimental limits, unless some mechanism suppresses it. None has been shown. This is a worked instance of Collins et al. 2004.
+          <strong>A discrete grid with one universal clock has a preferred frame, and quantum corrections should make that frame visible.</strong> The natural size of the effect is 15&ndash;27 orders of magnitude above experimental limits, unless some mechanism suppresses it. Three kinds are <a href="#escapes" style={{ color: 'var(--color-accent-blue)' }}>known in the literature</a>; none has been shown for this grid. This is a worked instance of Collins et al. 2004.
+        </p>
+
+        <p id="escapes" style={{ color: 'var(--color-text-secondary)', scrollMarginTop: '5rem' }}>
+          <strong>Ways out that others have proposed.</strong> Supersymmetry can forbid the dangerous terms. A custodial symmetry can protect against them.
+          Or Lorentz symmetry can <em>emerge</em>: in some theories the violations shrink as energy falls (Chadha &amp; Nielsen 1983), and with strong
+          coupling they can shrink as a power of the energy ratio (Bednik, Pujol&agrave;s &amp; Sibiryakov,{' '}
+          <a href="https://arxiv.org/abs/1305.0011" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-accent-blue)' }}>2013</a>; abstracts only read here). The framework
+          would have to show that its own rule does one of these.
         </p>
 
         <div id="dim4-liv" className="card" style={{ marginBottom: '1.5rem', borderLeft: '3px solid #f59e0b', scrollMarginTop: '5rem' }}>

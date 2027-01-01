@@ -73,6 +73,13 @@ export const navigationTree: NavigationTree = {
       related: ['/test-record', '/open-tensions', '/why-synchronism', '/research-philosophy', '/what-synchronism-is-not'],
     },
     {
+      title: 'Scoreboard',
+      href: '/scoreboard',
+      desc: 'Each piece of the framework and how it did against data, plus the counts',
+      keywords: ['scoreboard', 'status', 'results', 'count', 'refutations', 'sector', 'Excluded', 'Is MOND', 'abbreviations'],
+      related: ['/honest-assessment', '/count-rules', '/test-record', '/for-researchers'],
+    },
+    {
       title: 'Test Record',
       href: '/test-record',
       desc: 'Every test that was run and what failed, in full: the detail behind Honest Assessment',

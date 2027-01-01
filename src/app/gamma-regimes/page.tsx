@@ -61,10 +61,8 @@ export default function GammaRegimes() {
           &ldquo;classical&rdquo; (macroscopic). That reading is backwards against statistical mechanics: quantum degeneracy needs
           <em> many</em> overlapping particles (n&#x03BB;<sub>dB</sub>&sup3; &#x2273; 1), so the most quantum many-body states,
           condensates and superconductors, have N<sub>corr</sub> &#x226B; 1 and land at the far right, the &ldquo;classical&rdquo;
-          end. That is the formula&apos;s sign inversion in one picture. The deeper reason is on{' '}
-          <Link href="/parameter-derivations" style={{ color: 'var(--color-accent-blue)' }}>parameter derivations</Link>: in every
-          mean-field model a transition gets <em>sharper</em> as more units correlate (the Curie&ndash;Weiss rounding width shrinks
-          as N<sup>&minus;1/2</sup>), so a sharpness parameter should grow as &#x221A;N, the reciprocal of &#x03B3; = 2/&#x221A;N<sub>corr</sub>.
+          end. The rule behind the placement is a guess that fails its checks:{' '}
+          <Link href="/parameter-derivations#gamma-rule" style={{ color: 'var(--color-accent-blue)' }}>Where the Parameters Come From</Link>.
           The band cutoffs (0.6 and 1.4 on the{' '}
           <Link href="/crossover-regime-visualizer" style={{ color: 'var(--color-accent-blue)' }}>visualizer</Link>) are display
           conventions with no derivation behind them, and N<sub>corr</sub> itself has no operational definition (see the

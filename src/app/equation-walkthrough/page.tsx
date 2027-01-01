@@ -31,8 +31,8 @@ const steps = [
   {
     title: 'Step 4: Multiply by γ',
     equation: 'γ × ln(ρ/ρ_crit + 1) — scaled by γ, the switch-width setting',
-    explanation: 'γ sets how gradual the rise is. Today it is fitted to data. The original rule for it, γ = 2/√N_corr, failed. That rule gives single uncorrelated particles (N_corr = 1) γ = 2, an early rise, and highly correlated systems (large N_corr, γ → 0) a curve so FLAT that C stays low at every physical density. This is the inversion the site warns about: the most collective systems (BCS superconductors, BECs) get the flattest curves and land at C ≈ 0, not high C. See the Audited-Negative honesty note below — the formula has the wrong sign, and block statistics give the opposite exponent.',
-    key: 'γ is one of two knobs (the other is ρ_crit) — Audited-Negative. Sign inverted vs. mean-field physics. The γ Calculator shows the BCS reductio directly.',
+    explanation: 'γ sets how gradual the rise is. Today it is fitted to data. The original rule for it, γ = 2/√N_corr, failed. That rule gives single uncorrelated particles (N_corr = 1) γ = 2, an early rise, and highly correlated systems (large N_corr, γ → 0) a curve so FLAT that C stays low at every physical density. This is the inversion the site warns about: the most collective systems (BCS superconductors, BECs) get the flattest curves and land at C ≈ 0, not high C. See the Audited-Negative honesty note below — the formula is a guess that gives wrong results, and statistics do not fix its exponent.',
+    key: 'γ is one of two knobs (the other is ρ_crit) — Audited-Negative. The rule gives superconductors the flattest curve; the γ Calculator shows it.',
   },
   {
     title: 'Step 5: Apply tanh',
@@ -94,11 +94,8 @@ export default function EquationWalkthrough() {
         </p>
         <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem', padding: '0.5rem 0.75rem', background: 'rgba(139,92,246,0.07)', borderRadius: '0.375rem', borderLeft: '2px solid rgba(139,92,246,0.4)' }}>
           <strong>Read this before Step 1:</strong> one of the terms you are about to tour is
-          known-broken. The &#x03B3; = 2/&#x221A;N<sub>corr</sub> rule is <em>sign-inverted</em> against
-          real finite-size scaling &mdash; more correlated systems should sharpen transitions, but this
-          formula flattens them (it files BCS superconductors, among nature&apos;s sharpest transitions,
-          at the flattest end). The step for &#x03B3; repeats this in its honesty note; it is stated here
-          first so you don&apos;t absorb the formula as-is and get the correction only at the end.
+          known to fail. The rule &#x03B3; = 2/&#x221A;N<sub>corr</sub> gives its flattest curve to superconductors, which have some of
+          nature&apos;s sharpest transitions. The step for &#x03B3; says more.
         </p>
 
         {/* Variable glossary — teach before walking */}
@@ -112,7 +109,7 @@ export default function EquationWalkthrough() {
               <tr><td style={{ padding: '0.2rem 0.5rem 0.2rem 0', fontFamily: 'monospace', color: 'var(--color-accent-violet)', whiteSpace: 'nowrap' }}>C(&#x03C1;)</td><td>The output: a crowding score from 0 (sparse) to 1 (dense). It was <em>proposed</em> as a measure of parts acting together, and it does not measure that. <span style={{ color: 'rgba(239,68,68,0.8)', fontSize: '0.8em' }}>⚠ Nor is it quantum phase coherence: BEC/BCS condensates get a low C.</span></td></tr>
               <tr><td style={{ padding: '0.2rem 0.5rem 0.2rem 0', fontFamily: 'monospace', color: 'var(--color-accent-violet)', whiteSpace: 'nowrap' }}>&#x03C1;</td><td>The local mass/energy density, the same definition Step 1 and every <em>density-keyed</em> test use (the galaxy RAR fits and the Cassini squeeze key C on acceleration instead). The universal input. (The ontology pages read &#x03C1; more broadly, as &ldquo;presence&rdquo; within a relevancy boundary; that broader reading has never been operationalized.)</td></tr>
               <tr><td style={{ padding: '0.2rem 0.5rem 0.2rem 0', fontFamily: 'monospace', color: 'var(--color-accent-violet)', whiteSpace: 'nowrap' }}>&#x03C1;<sub>crit</sub></td><td>Reference density &mdash; a saturation knee, not a critical point (the &ldquo;crit&rdquo; in the name is historical). <strong>Important:</strong> not the midpoint of C, and <em>where</em> it sits is set by &#x03B3; &mdash; C(&#x03C1;<sub>crit</sub>) = tanh(&#x03B3;&middot;ln&nbsp;2). At &#x03B3;&nbsp;=&nbsp;2 that is 0.88 (near saturation); at the SPARC-fitted &#x03B3;&nbsp;&#x2248;&nbsp;0.49 (acceleration-keyed fit) it is 0.33 (below the half-way point). Always quote the &#x03B3;: a bare &ldquo;0.88&rdquo; silently assumes the &#x03B3; = 2 pin, which the RAR disfavours at about 2&sigma; (&#x0394;BIC +2.7 by galaxy with each law&apos;s own Υ; +184 only with Υ frozen and the points treated as independent; an acceleration-keyed fit).</td></tr>
-              <tr><td style={{ padding: '0.2rem 0.5rem 0.2rem 0', fontFamily: 'monospace', color: 'var(--color-accent-violet)', whiteSpace: 'nowrap' }}>&#x03B3;</td><td>Sets the width of the switch, with a floor. Small &#x03B3; widens it (the 10&ndash;90% width is 13 dex at &#x03B3; = 0.046, 1.93 at 0.49, 1.50 at 1), but no &#x03B3; narrows it below 1.17 dex (the &#x03B3; &rarr; &infin; limit; 1 dex = a factor of 10), so there is no sharp switch, and above &#x03B3; &asymp; 1 raising it mostly moves the knee. It also sets the low-density slope (C &asymp; &#x03B3;x). The original proposal was &#x03B3; = 2/&#x221A;N<sub>corr</sub>, with N<sub>corr</sub> = number of particles moving together, so one particle would give &#x03B3;=2 (the earliest rise) and a million &#x03B3;=2&times;10&#x207B;&#x00B3; (a late, very flat one). That proposal failed: its sign is inverted against real collective physics (audited-negative; see the red box below). Where &#x03B3; is used today it is fitted, not computed from N<sub>corr</sub>.</td></tr>
+              <tr><td style={{ padding: '0.2rem 0.5rem 0.2rem 0', fontFamily: 'monospace', color: 'var(--color-accent-violet)', whiteSpace: 'nowrap' }}>&#x03B3;</td><td>Sets the width of the switch, with a floor. Small &#x03B3; widens it (the 10&ndash;90% width is 13 dex at &#x03B3; = 0.046, 1.93 at 0.49, 1.50 at 1), but no &#x03B3; narrows it below 1.17 dex (the &#x03B3; &rarr; &infin; limit; 1 dex = a factor of 10), so there is no sharp switch, and above &#x03B3; &asymp; 1 raising it mostly moves the knee. It also sets the low-density slope (C &asymp; &#x03B3;x). The original proposal was &#x03B3; = 2/&#x221A;N<sub>corr</sub>, with N<sub>corr</sub> = number of particles moving together, so one particle would give &#x03B3;=2 (the earliest rise) and a million &#x03B3;=2&times;10&#x207B;&#x00B3; (a late, very flat one). That proposal failed: it gives the most collective systems the flattest curve (audited-negative; see the red box below). Where &#x03B3; is used today it is fitted, not computed from N<sub>corr</sub>.</td></tr>
               <tr><td style={{ padding: '0.2rem 0.5rem 0.2rem 0', fontFamily: 'monospace', color: 'var(--color-accent-violet)', whiteSpace: 'nowrap' }}>ln</td><td>Natural logarithm — grows slowly. Doubling x doesn&apos;t double ln(x). A number 1,000&times; bigger comes out only ~7 units bigger (ln(1000)&nbsp;&#x2248;&nbsp;6.9). Note: the ln is not an independent feature — tanh(&#x03B3;&middot;ln(1+x)) is <em>exactly</em> [(1+x)<sup>2&#x03B3;</sup>&minus;1]/[(1+x)<sup>2&#x03B3;</sup>+1], a rational function of (1+x)<sup>2&#x03B3;</sup>, Hill-type (rational in x itself only when 2&#x03B3; is an integer; see Step 3). But it is not cosmetic: it turns the tail into a power law, 1&minus;C &asymp; 2x<sup>&minus;2&#x03B3;</sup>, and that is what makes &#x03B3;&nbsp;=&nbsp;&frac12; equal MOND&apos;s simple &mu;. Without it, tanh(&#x03B3;x) has an exponential tail and leaves the simple-&mu; family, with no power-law return. It would still have the right limits for a MOND &mu;. (Until 2026-11-07 this note said &ldquo;the ln is cosmetic&rdquo;; a graduate simulated-visitor persona corrected it.)</td></tr>
               <tr><td style={{ padding: '0.2rem 0.5rem 0.2rem 0', fontFamily: 'monospace', color: 'var(--color-accent-violet)', whiteSpace: 'nowrap' }}>tanh</td><td>Hyperbolic tangent — an S-shaped saturation function mapping any real number to (−1, +1); with this equation&apos;s argument (always ≥ 0) the output C stays in [0, 1). Like a dimmer switch: input near 0 → output near 0; input very large → output near 1.</td></tr>
             </tbody>
@@ -218,17 +215,12 @@ export default function EquationWalkthrough() {
             <ValidationBadge status="audited-negative" label={NCORR_FORMULA_BADGE_LABEL} />
           </div>
           <p style={{ margin: 0, lineHeight: 1.6 }}>
-            Two independent failures in the formula&apos;s motivation: <strong>(1) Sign inverted.</strong>{' '}
-            1/√N is a fluctuation <em>width</em> that shrinks as N grows (sharper collective behavior) —
-            but sitting in the <em>rate</em> slot of tanh, larger N<sub>corr</sub> gives a{' '}
-            <em>flatter</em> curve. A BCS superconductor (N<sub>corr</sub> ≈ 10<sup>7</sup>, among the
-            sharpest real transitions) gets γ ≈ 6×10<sup>&#x2212;4</sup>, the flattest possible curve.
-            An ideal gas (N<sub>corr</sub> = 1, no real transition) gets γ = 2, the earliest, steepest-starting rise the rule allows (no γ gives a sharp switch).
-            Backwards at the level of the physics, not just the prefactor.{' '}
-            <strong>(2) The statistics point the other way.</strong> Units that move together in blocks of N<sub>corr</sub> leave only N/N<sub>corr</sub> independent
-            blocks, so relative fluctuations grow as &#x221A;N<sub>corr</sub>. The rule has the opposite exponent.{' '}
+            the rule is a guess. Statistics do not fix its exponent, and nobody can count N<sub>corr</sub> independently.
+            Its results are wrong: a superconductor, one of the most collective systems known, gets &#x03B3; &asymp; 6&times;10<sup>&#x2212;4</sup> and a curve that stays near 0,
+            and the one correlation it predicted in galaxy data came out with the opposite sign.{' '}
+            <Link href="/parameter-derivations#gamma-rule" style={{ color: 'var(--color-accent-blue)' }}>The argument</Link>.{' '}
             <Link href="/gamma-calculator" style={{ color: 'var(--color-accent-blue)' }}>
-              See the γ Calculator for the full reductio with interactive BCS/ideal-gas examples →
+              Try it in the γ Calculator →
             </Link>
           </p>
         </div>

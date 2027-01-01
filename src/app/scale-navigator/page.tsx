@@ -120,7 +120,7 @@ export default function ScaleNavigator() {
         </div>
 
         <input
-          type="range" min="0" max="100" value={sliderVal}
+          type="range" aria-label="Scale, from smallest to largest" min="0" max="100" value={sliderVal}
           onChange={e => setSliderVal(parseInt(e.target.value))}
           style={{ width: '100%', marginBottom: '1.5rem' }}
         />

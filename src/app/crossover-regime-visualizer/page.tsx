@@ -178,8 +178,7 @@ export default function PhaseBoundaryVisualizer() {
         <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>
           <strong style={{ color: 'var(--color-accent-blue)' }}>What this tool is for:</strong> drag
           the slider to see which physical systems the &#x03B3; formula groups together &mdash; and why
-          that grouping is now known to be misleading (the placements carry the formula&apos;s
-          documented sign inversion: real BCS superconductor transitions are among the sharpest in nature, yet
+          that grouping is now known to be misleading (real BCS superconductor transitions are among the sharpest in nature, yet
           the formula files them at the flat end. Superfluid helium-4, by contrast, has a famously broad critical region, so &ldquo;collective&rdquo; is not what orders transition width either; the number of particles per coherence volume is).
         </p>
         <p style={{ color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>

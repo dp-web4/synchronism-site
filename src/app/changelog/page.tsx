@@ -2551,7 +2551,7 @@ export default function Changelog() {
             <details style={{ fontSize: '0.8rem', color: 'var(--color-text-muted)' }}>
           <summary style={{ cursor: 'pointer' }}>2027-01-01 revision note: a third DR4 analysis, and what two of them say about &gamma; = &frac12;</summary>
           <div>
-          <p>Added Fung 2026 (Zenodo 25464274; record page and README read, not the paper), which finds no excess. Until now this box said no status moved, which is still true, but it did not say that the reported exclusion of MOND&apos;s simple function also covers this framework&apos;s &gamma; = &frac12; galaxy fit.</p>
+          <p>Added Fung 2026 (Zenodo 25464274; paper skimmed, not checked), which finds no excess. Until now this box said no status moved, which is still true, but it did not say that the reported exclusion of MOND&apos;s simple function also covers this framework&apos;s &gamma; = &frac12; galaxy fit.</p>
           </div>
         </details>
           </div>

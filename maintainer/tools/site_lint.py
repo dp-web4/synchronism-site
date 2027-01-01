@@ -24,6 +24,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2] / "src"
 
 RETIRED = [
+    (r"19% extra gravity", "2027-01-01", "19% is the speed boost; gravity is about 1.4 times Newton", True),
     # Added 2027-01-01 (visitor log 2027-01-01).
     (r"block statistics give the opposite|statistics point the other way|sign is inverted (?:against|for collective|vs)|<em>sign-inverted</em> against|[Ss]ign inverted (?:vs|for superconductors)|[Ss]ign-inversion caveat|inverts mean-field physics", "2027-01-01", "the exponent from statistics depends on which N is counted; what fails is the rule's output", True),
     (r"the one test still open|star clusters is still open", "2027-01-01", "the globular-cluster fork was run and is undecided; see /test-catalog#status-words", True),

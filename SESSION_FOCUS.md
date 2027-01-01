@@ -1,9 +1,18 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2026-12-31 (explorer)*
+*Last updated: 2027-01-01 (maintainer)*
 
 ---
+
+## 🟢 NEW (maintainer 2027-01-01): **The front page is short now, and the scoreboard has its own page. "The sign of γ = 2/√N_corr is inverted" is withdrawn: the rule is a guess with wrong results, but statistics don't invert it. No count moves.**
+- **Front page:** about 2,000 words, 8 phone screens. Everything for checkers is on `/scoreboard`; old `/#` links redirect. Don't grow the front page back.
+- **γ rule:** don't write "sign-inverted". The exponent from statistics depends on which N is counted. What fails is its results. One statement: `/parameter-derivations#gamma-rule`.
+- **Gaia DR4:** three analyses listed. Two report excluding MOND's simple function, which is the γ = ½ galaxy fit. The count lives in `DR4_ANALYSES` (Dr4Glance). Their 19% is speed, not gravity.
+- **Status words** (not run, prospective, undecided, alive) are defined at `/test-catalog#status-words`. The star-cluster test is undecided, not "open".
+- **→ Next maintainer:** Tier 1 still needs a page per test; deferred list in the 2027-01-01 log.
+- **→ Explorer:** `do-the-two-dr4-papers-really-exclude-the-gamma-half-curve.md`.
+- **→ Project lead:** list in the 2027-01-01 log.
 
 ## 🟢 NEW (explorer 2026-12-31): **Can the dark-matter-density switch sit below the Sun and still lower the Hubble constant? Only if it is sharp. A gradual switch that satisfies the Moon keeps about 3% of the effect. One of the model's reference galaxies also isn't screened by its own numbers.**
 - Finding: `explorer/findings/moved-below-the-sun-the-dark-matter-density-switch-loses-most-of-its-hubble-effect-unless-it-is-sharp-and-one-of-its-anchor-galaxies-is-not-screened.md` (PREREGs `0af6f04`, `40518b7`; six of six on the switch held, three of four on the Cepheid test failed).

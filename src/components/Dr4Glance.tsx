@@ -69,14 +69,14 @@ export default function Dr4Glance() {
             <tr style={{ verticalAlign: 'top' }}>
               <td style={{ padding: '0.3rem 0.5rem 0.3rem 0' }}><a href="https://zenodo.org/records/25464274" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-accent-blue)' }}>Fung 2026</a></td>
               <td style={{ padding: '0.3rem 0.5rem' }}>No excess: &minus;0.003 &plusmn; 0.075 of the boost MOND predicts</td>
-              <td style={{ padding: '0.3rem 0 0.3rem 0.5rem' }}>Only its record page and README were read here, not the paper. Neither says whether the analysis was blind. It removes every pair with a companion flagged in DR4&apos;s own tables</td>
+              <td style={{ padding: '0.3rem 0 0.3rem 0.5rem' }}>Paper skimmed here, not checked. Its injected test signals were blind; it mentions no plan registered in advance. It removes every pair with a companion flagged in DR4&apos;s own tables</td>
             </tr>
           </tbody>
         </table>
       </div>
       <p id="dr4-simple-nu" style={{ ...row, scrollMarginTop: '5rem' }}>
         <strong>What it means for this framework&apos;s galaxy fit.</strong> That fit (&gamma; &asymp; &frac12;) is the same curve as MOND&apos;s
-        &ldquo;simple&rdquo; function. With the Milky Way&apos;s pull included, that function predicts about 19% extra gravity in these pairs (QUMOND form). Kupferberg
+        &ldquo;simple&rdquo; function. With the Milky Way&apos;s pull included, that function predicts gravity about 1.4 times Newton&apos;s in the widest pairs (QUMOND form), which makes them move about 19% faster. Kupferberg
         reports excluding it at 12.9&sigma; and 14.8&sigma; (pairs within 200 and 250 pc; revised after unblinding, 10.8 and 12.7 in the frozen version), and Fung at 13.2&sigma;. If that holds up,
         it is a second route to a result Cassini already gave, and it doesn&apos;t use the Solar System. It applies to the acceleration version only; the
         density version predicts no difference between wide and close pairs.

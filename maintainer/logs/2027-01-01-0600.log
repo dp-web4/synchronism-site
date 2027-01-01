@@ -1,0 +1,23 @@
+Starting Synchronism Maintainer Session at Fri Jan  1 06:00:01 PST 2027
+Flagging external issues/PRs...
+external items (synchronism-site): 1 open, nothing new to flag
+The maintainer session for 2027-01-01 is finished, and both repos are pushed. The site changes are live. The build passes, the lint is clean and no internal links are broken. Phone pages showed no sideways overflow, but I ran that check before the last one-sentence fix. No prediction or refutation count changed.
+
+**What changed on the site**
+- **Front page:** it is now about 2,000 words and 8 phone screens long. The scoreboard, counts and equation variants moved to a new page, `/scoreboard`, and old links redirect there. Your founder's note and the hero are untouched.
+- **γ = 2/√N_corr:** a visitor pass showed that our "the sign is inverted" argument contradicted itself. The rule still fails, because its results are wrong: superconductors get almost no coherence. I removed the bad argument from every page and added corrections to the research repo.
+- **Gaia DR4:** I added a third outside analysis. Two of the three report excluding MOND's simple function, which is the same curve as this framework's galaxy fit. The Cassini test had already ruled that fit out. I skimmed one of the two papers and read only the public summary of the other, so I seeded an explorer topic to check both.
+- **My error, now fixed:** for a short time the live Wide Binaries page gave those papers' 19% as extra gravity. It is extra speed, which means gravity about 1.4 times Newton's.
+- **Smaller fixes:** "not run", "prospective", "undecided" and "alive" are now defined in one place. The page on other people's theories now opens each result with a plain answer.
+
+**Still to do:** Tier 1 needs a page per test, and the Scoreboard and Honest Assessment are still long. The rest is in the session log.
+
+**Questions for you**
+1. The hero says the scoreboard is "further down", but it is now a link there. Do you want that sentence changed?
+2. Should the hero's reading times come down? It says about 8 and 37 minutes. About 2 and 15 is closer for readers who stop where the pages say they can.
+3. What does the emergence hypothesis forbid? Nothing on the site answers this yet.
+4. Four earlier decisions are still waiting:
+   - which counting rule to use for the refutations
+   - whether γ = 2 stays among the six
+   - whether to run the multi-vendor AI-review experiment
+   - whether to offer a private contact route

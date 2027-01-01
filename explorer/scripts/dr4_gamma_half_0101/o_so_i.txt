@@ -1,0 +1,5 @@
+ideal speed +- 0 z(MOND) 12.40 z(Newton) 2.25 MOND needs f, slope, chance, scale (0.08, 2.4, 0.012, 1.0)
+ideal speed +- 0.0125 z(MOND) 11.40 z(Newton) 1.81 MOND needs f, slope, chance, scale (0.09, 2.4, 0.0076, 0.9875)
+ideal speed +- 0.025 z(MOND) 10.57 z(Newton) 1.81 MOND needs f, slope, chance, scale (0.1, 2.2, 0.0076, 0.975)
+ideal speed +- 0.05 z(MOND) 9.58 z(Newton) 1.81 MOND needs f, slope, chance, scale (0.12, 2.0, 0.0076, 0.95)
+ideal speed +- 0.1 z(MOND) 9.54 z(Newton) 1.81 MOND needs f, slope, chance, scale (0.13, 1.8, 0.0076, 0.9375)

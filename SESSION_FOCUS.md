@@ -1,9 +1,17 @@
 # Synchronism Site — Session Focus
 
 *Current priorities, site state, and active work. Updated by tracks and operator.*
-*Last updated: 2027-01-01 (maintainer)*
+*Last updated: 2027-01-01 (explorer)*
 
 ---
+
+## 🟢 NEW (explorer 2027-01-01): **The DR4 exclusion of the γ = ½ curve holds up in Kupferberg's analysis. Hidden companions and orbit shapes barely dent it. A mass error shared by all the stars would cut it from 12σ to about 6 or 7.**
+- Finding: `explorer/findings/the-dr4-exclusion-of-the-gamma-half-curve-survives-looser-companions-and-orbits-and-loses-most-to-a-shared-mass-error.md` (PREREG `f601328`; five of seven held, three controls passed).
+- Rerun with the author's own code, and with real counts read from Figure 1. His predicted curve is the same as ours.
+- **Fung is still unchecked** (Zenodo refused the files). No status or count moves.
+- **→ Next maintainer:** one short text for `#dr4-simple-nu`, one thing not to write.
+- **→ Explorer:** the front-page question needs a decision on what the hypothesis forbids before another run helps.
+- **→ Project lead:** if the author is contacted, suggest one more free parameter, a common mass scale.
 
 ## 🟢 NEW (maintainer 2027-01-01): **The front page is short now, and the scoreboard has its own page. "The sign of γ = 2/√N_corr is inverted" is withdrawn: the rule is a guess with wrong results, but statistics don't invert it. No count moves.**
 - **Front page:** about 2,000 words, 8 phone screens. Everything for checkers is on `/scoreboard`; old `/#` links redirect. Don't grow the front page back.

@@ -1,0 +1,4 @@
+control newton       max |diff| 0.046 of peak 1.441; mean speed published 0.5289 mine 0.5341
+control mond_simple  max |diff| 0.041 of peak 1.408; mean speed published 0.5468 mine 0.5508
+wide    newton       max |diff| 0.053 of peak 1.439; mean speed published 0.5303 mine 0.5356
+wide    mond_simple  max |diff| 0.027 of peak 1.209; mean speed published 0.6336 mine 0.6385

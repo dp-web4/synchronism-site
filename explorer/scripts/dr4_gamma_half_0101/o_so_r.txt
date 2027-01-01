@@ -1,0 +1,5 @@
+real speed +- 0 z(MOND) 5.32 z(Newton) 2.63 MOND needs f, slope, chance, scale (0.1, 2.4, 0.0076, 1.0)
+real speed +- 0.0125 z(MOND) 4.79 z(Newton) 1.84 MOND needs f, slope, chance, scale (0.12, 2.4, 0.004, 0.9875)
+real speed +- 0.025 z(MOND) 4.51 z(Newton) 1.84 MOND needs f, slope, chance, scale (0.13, 2.2, 0.004, 0.975)
+real speed +- 0.05 z(MOND) 4.51 z(Newton) 1.84 MOND needs f, slope, chance, scale (0.13, 2.2, 0.004, 0.975)
+real speed +- 0.1 z(MOND) 4.51 z(Newton) 1.84 MOND needs f, slope, chance, scale (0.13, 2.2, 0.004, 0.975)
